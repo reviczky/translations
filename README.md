@@ -1,4 +1,4 @@
-# Inkscape translations
+# Welcome to the Inkscape translations repository!
 
 This repository contains Inkscape translations.
 
@@ -18,8 +18,8 @@ This website provides an overview of translatable strings, translation statistic
 
 
 ## Contacts and help
- - Chat: [#translators](https://chat.inkscape.org/channel/team_translation) 
- - Mailing-list : [inkscape-translators](https://lists.inkscape.org/postorius/lists/inkscape-translator.lists.inkscape.org/)
+ - Chat: [#team_translation](https://chat.inkscape.org/channel/team_translation) 
+ - Mailing-list : [inkscape-translators](https://lists.inkscape.org/postorius/lists/inkscape-translator.lists.inkscape.org/) - Make sure you are fully subscribed to the mailing list before sending an email or it will not be sent to the list
 
 
 ## Update process
