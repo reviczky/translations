@@ -73,7 +73,7 @@ Documentation is handled in the [Documentation](https://gitlab.com/inkscape/inks
 ## LICENCE: GPL-2.0-or-later
 Just like the rest of the Inkscape source code, this repository is available under the GNU General Public License, version 2 or later.
 
-## "I made a typo fix in the source and don't want to fuzzy all its translations"
+## (for Devs) "I made a typo fix in the source and don't want to fuzzy all its translations"
 
 If you make a change in a translatable string in the Inkscape source code, it will get a different `msgid` in the translations, and become *fuzzy*. You can avoid this and keep all previous translations active :
  - Prepare a MR to this repo with a search-and-replace of the string in all po files
