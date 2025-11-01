@@ -6,14 +6,13 @@
 # Robert Sedak <robert.sedak@sk.tel.hr>
 # Davorin Šego <davorin.sego@gmail.com>
 # Marin F <mf.sile@gmail.com>, 2018.
-# Milo Ivir <mail@milotype.de>, 2019., 2020., 2022., 2023.
-#
+# Milo Ivir <mail@milotype.de>, 2019., 2020., 2022., 2023, 2025.
 msgid ""
 msgstr ""
 "Project-Id-Version: Incscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
 "POT-Creation-Date: 2025-10-31 22:05+0000\n"
-"PO-Revision-Date: 2025-05-24 08:56+0000\n"
+"PO-Revision-Date: 2025-11-01 20:10+0000\n"
 "Last-Translator: Milo Ivir <mail@milotype.de>\n"
 "Language-Team: Croatian <https://translate.inkscape.org/projects/inkscape/"
 "inkscape-master/hr/>\n"
@@ -1615,7 +1614,7 @@ msgstr "Alati za piksele"
 
 #: ../build/share/filters/filters.svg.h:596
 msgid "Reduce or remove antialiasing around shapes"
-msgstr "Smanji ili ukloni zaglađene rubove oblika"
+msgstr "Smanji ili ukloni zaglađivanje rubova oblika"
 
 #: ../build/share/filters/filters.svg.h:598
 msgid "Basic Diffuse Bump"
@@ -9374,16 +9373,12 @@ msgid "Set compression level for PNG export"
 msgstr "Postavi modus boja za PNG izvoz"
 
 #: ../src/actions/actions-output.cpp:280
-#, fuzzy
-#| msgid "Export PNG Dithering"
 msgid "Export PNG Antialiasing"
-msgstr "Izvezi PNG točkanje"
+msgstr "Izvezi zaglađivanje PNG-a"
 
 #: ../src/actions/actions-output.cpp:280
-#, fuzzy
-#| msgid "Set dithering for PNG export"
 msgid "Set antialiasing level for PNG export"
-msgstr "Postavi točkanje za PNG izvoz"
+msgstr "Postavi razinu zaglađivanja za PNG izvoz"
 
 #: ../src/actions/actions-output.cpp:282
 msgid "Do Export"
@@ -9502,6 +9497,7 @@ msgstr ""
 #: ../src/actions/actions-output.cpp:317
 msgid "Enter integer for PNG antialiasing level (0 (none) to 3 (best))"
 msgstr ""
+"Unesi cijeli broj za razinu zaglađivanja PNG-a (0 (bez) do 3 (najbolje))"
 
 #: ../src/actions/actions-pages.cpp:95
 #: ../src/actions/actions-selection-object.cpp:145
@@ -14135,7 +14131,7 @@ msgstr "Širina"
 #: ../src/extension/internal/filter/morphology.h:71
 #: ../src/extension/internal/filter/morphology.h:196
 msgid "Antialiasing"
-msgstr "Zaglađeni rubovi"
+msgstr "Zaglađivanje rubova"
 
 #: ../src/extension/internal/filter/morphology.h:72
 msgid "Blur content"
@@ -14516,7 +14512,7 @@ msgstr "Naknadna zasićenost"
 
 #: ../src/extension/internal/filter/paint.h:865
 msgid "Simulate antialiasing"
-msgstr "Simulacija zaglađivanja"
+msgstr "Simuliraj zaglađivanje rubova"
 
 #: ../src/extension/internal/filter/paint.h:873
 msgid "Poster and painting effects"
@@ -15145,16 +15141,12 @@ msgstr "Objekt"
 
 #: ../src/extension/internal/pdfinput/pdf-input.h:51
 #: ../share/ui/extension-pdfinput.glade:124
-#, fuzzy
-#| msgid "Layer"
 msgid "PDF Layer"
-msgstr "Sloj"
+msgstr "PDF sloj"
 
 #: ../src/extension/internal/pdfoutput/pdf-output.cpp:141
-#, fuzzy
-#| msgid "PDF 1.5"
 msgid "PDF 1.7"
-msgstr "PDF 1.5"
+msgstr "PDF 1.7"
 
 #: ../src/extension/internal/png-output.cpp:52
 msgid "Portable Network Graphic"
@@ -15238,13 +15230,11 @@ msgstr "pHYs DPI"
 
 #: ../src/extension/internal/png-output.cpp:81
 msgid "Antialias"
-msgstr "Zaglađivanje rubova"
+msgstr "Zaglađivanje"
 
 #: ../src/extension/internal/png-output.cpp:85
-#, fuzzy
-#| msgid "JPEG (*.jpg)"
 msgid "PNG (*.png)"
-msgstr "JPEG (*.jpg)"
+msgstr "PNG (*.png)"
 
 #: ../src/extension/internal/png-output.cpp:86
 msgid "Default raster graphic export"
@@ -15271,10 +15261,8 @@ msgid "Select page:"
 msgstr "Odaberi stranicu:"
 
 #: ../src/extension/internal/rvng-import-dialog.cpp:58
-#, fuzzy
-#| msgid "out of %i"
 msgid "out of %1"
-msgstr "od %i"
+msgstr "od %1"
 
 #: ../src/extension/internal/rvng-import-dialog.cpp:130
 msgid "No preview"
@@ -16863,10 +16851,9 @@ msgid "Compression level for PNG export (0 to 9); default is 6"
 msgstr "Postscript razina (2 ili 3). Standardna razina je 3"
 
 #: ../src/inkscape-application.cpp:704
-#, fuzzy
-#| msgid "Postscript level (2 or 3); default is 3"
 msgid "Antialias level for PNG export (0 to 3); default is 2"
-msgstr "Postscript razina (2 ili 3). Standardna razina je 3"
+msgstr ""
+"Razina zaglađivanja rubova za PNG izvoz (0 do 3); standardna vrijednost je 2"
 
 #: ../src/inkscape-application.cpp:705
 #, fuzzy
@@ -52123,7 +52110,7 @@ msgstr ""
 "Brzina kojom će se pisaljka pomicati u centimetrima ili milimetrima u "
 "sekundi (ovisno o modelu plotera). Postavi na 0 za ispuštanje naredbe. "
 "Većina plotera zanemaruje ovu naredbu (standardno: 0). Može se definirati u "
-"imenu sloja zajedno s brojem pisaljke, npr. („Pisaljka 3 Brzina 10”)"
+"imenu sloja zajedno s brojem pisaljke, npr. („Pisaljka 3 Brzina 10”)."
 
 #: ../share/extensions/plotter.inx:71
 msgid "Rotation (°, clockwise):"
