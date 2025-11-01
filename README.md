@@ -28,13 +28,16 @@ This website provides an overview of translatable strings, translation statistic
 
 To coordinate with other translators for your language, please introduce yourself to the ML and join the chat mentioned above :) In some cases, we did not have a translator for your language for a long time, for other languages we have an active translator community happy to help you started!
 
-### 1. Create a Gitlab account
+### 1. Create a Gitlab account and login to Weblate
 
 You will need a Gitlab account to login into Weblate. If you are unable create one for some reason, please contact us on the chat.
 
+Then, just go to https://translate.inkscape.org and login with your account :) 
+
+
 ### 2a. Translate: Option 1: from Weblate
 
-Just login on https://translate.inkscape.org with your gitlab account, select your language, and start translating right there online!
+On https://translate.inkscape.org , select your language, and start translating right there online!
 
 ### 2b. Translate: Option 2: With a translation software (poedit, etc)
 
@@ -81,4 +84,25 @@ If you make a change in a translatable string in the Inkscape source code, it wi
  - Make sure both MRs are merged at approximately the same time
 
 If you did change the meaning, wording, or presentation of the string, DO NOT do this - You'll want translators to decide how to translate.
+
+## (for Maintainers) — Branching
+
+ - Once a branch is retired, we can delete the corresponding elements from Weblate.
+ - When branching a new release branch (`1.5.x` for instance), one should:
+   - branch master into the new branch in this repo
+   - branch master into the new branch name in documentation repo
+   - create the new component hierarchy on weblate pointing to the new branches.
+
+## (for Maintainers) — Releases
+
+The main point will be around timing coordination. At the deadline,
+ - Force the translations into commits in Weblate
+ - Push weblate changes to this repo
+ - Wait for the translations-weekly job to happen, or force it to run (or make it manually), to update the submodule.
+
+> [!warning]
+> Weblate works with a clone of the repo it pushes to (this repo, and the documentation repo), so any operation that will conflict with this, even more so if rebase or history change is involved, will need manual intervention on the weblate side.
+
+
+
 
