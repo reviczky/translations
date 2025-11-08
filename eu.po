@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape 0.91\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2025-11-07 20:09+0000\n"
+"POT-Creation-Date: 2025-11-08 19:49+0000\n"
 "PO-Revision-Date: 2023-11-11 05:01+0100\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -2285,7 +2285,7 @@ msgstr "Begizta formako estalkia, biribildua"
 #. TRANSLATORS: Butt cap: the line shape does not extend beyond the end point
 #. of the line; the ends of the line are square
 #: ../build/share/markers/markers.svg.h:37
-#: ../src/ui/widget/stroke-options.cpp:43 ../src/ui/widget/stroke-style.cpp:413
+#: ../src/ui/widget/stroke-options.cpp:43 ../src/ui/widget/stroke-style.cpp:364
 msgid "Butt cap"
 msgstr "Topekako estalkia"
 
@@ -7873,7 +7873,7 @@ msgstr "Leihoa"
 #: ../src/actions/actions-file-window.cpp:148
 #: ../src/ui/dialog/document-properties.cpp:894
 #: ../src/ui/dialog/inkscape-preferences.cpp:3160
-#: ../share/ui/toolbar-commands.ui:13
+#: ../share/ui/toolbar-commands.ui:13 ../share/ui/widget-recolor.ui:50
 msgid "New"
 msgstr "Berria"
 
@@ -8961,8 +8961,8 @@ msgstr "Ezarri atributua"
 
 #: ../src/actions/actions-object.cpp:452
 msgid ""
-"Set or update an attribute of selected objects; usage: object-set-attribute:"
-"attribute name, attribute value;"
+"Set or update an attribute of selected objects; usage: object-set-"
+"attribute:attribute name, attribute value;"
 msgstr ""
 "Ezarri edo eguneratu hautatutako objektuen atributu bat; erabilera: object-"
 "set-attribute:attribute name, attribute value;"
@@ -8973,8 +8973,8 @@ msgstr "Ezarri propietatea"
 
 #: ../src/actions/actions-object.cpp:453
 msgid ""
-"Set or update a property on selected objects; usage: object-set-property:"
-"property name, property value;"
+"Set or update a property on selected objects; usage: object-set-"
+"property:property name, property value;"
 msgstr ""
 "Ezarri edo eguneratu hautatutako objektuen propietate bat; erabilera: object-"
 "set-property:property name, property value;"
@@ -9006,11 +9006,11 @@ msgstr "Ezarri propietatea"
 #: ../src/actions/actions-object.cpp:455
 #, fuzzy
 #| msgid ""
-#| "Set or update a property on selected objects; usage: object-set-property:"
-#| "property name, property value;"
+#| "Set or update a property on selected objects; usage: object-set-"
+#| "property:property name, property value;"
 msgid ""
-"Get the value of a property on selected objects; usage: object-get-property:"
-"property name;"
+"Get the value of a property on selected objects; usage: object-get-"
+"property:property name;"
 msgstr ""
 "Ezarri edo eguneratu hautatutako objektuen propietate bat; erabilera: object-"
 "set-property:property name, property value;"
@@ -9027,8 +9027,8 @@ msgstr "Kendu atributuak"
 #| "Set or update an attribute of selected objects; usage: object-set-"
 #| "attribute:attribute name, attribute value;"
 msgid ""
-"Remove an attribute on selected objects; usage: object-remove-attribute:"
-"property name;"
+"Remove an attribute on selected objects; usage: object-remove-"
+"attribute:property name;"
 msgstr ""
 "Ezarri edo eguneratu hautatutako objektuen atributu bat; erabilera: object-"
 "set-attribute:attribute name, attribute value;"
@@ -9042,11 +9042,11 @@ msgstr "Ezarri propietatea"
 #: ../src/actions/actions-object.cpp:457
 #, fuzzy
 #| msgid ""
-#| "Set or update a property on selected objects; usage: object-set-property:"
-#| "property name, property value;"
+#| "Set or update a property on selected objects; usage: object-set-"
+#| "property:property name, property value;"
 msgid ""
-"Remove a property on selected objects; usage: object-remove-property:"
-"property name;"
+"Remove a property on selected objects; usage: object-remove-"
+"property:property name;"
 msgstr ""
 "Ezarri edo eguneratu hautatutako objektuen propietate bat; erabilera: object-"
 "set-property:property name, property value;"
@@ -9982,8 +9982,8 @@ msgid ""
 "Select all objects with the same stroke style (width, dash, markers) as the "
 "selected objects"
 msgstr ""
-"Hautatu objektu guztiak, hautatutakoen trazu-estilo (zabalera, marra,"
-"markatzaileak) berdinak dituztenak"
+"Hautatu objektu guztiak, hautatutakoen trazu-estilo (zabalera, "
+"marra,markatzaileak) berdinak dituztenak"
 
 #: ../src/actions/actions-selection-window.cpp:132
 msgid "Object Type"
@@ -11552,11 +11552,11 @@ msgstr "Ezabatu gida"
 msgid "<b>Guideline</b>: %s"
 msgstr "<b>Gida-lerroa</b>: %s"
 
-#: ../src/desktop.cpp:400
+#: ../src/desktop.cpp:408
 msgid "No previous transform."
 msgstr "Ez dago aurreko transformaziorik."
 
-#: ../src/desktop.cpp:421
+#: ../src/desktop.cpp:429
 msgid "No next transform."
 msgstr "Ez dago hurrengo transformaziorik."
 
@@ -12044,8 +12044,9 @@ msgstr "'%s' osatu da, emaitzak kargatzen..."
 
 #: ../src/extension/extension.cpp:259
 msgid ""
-"  This is caused by an improper .inx file for this extension.  An improper ."
-"inx file could have been caused by a faulty installation of Inkscape."
+"  This is caused by an improper .inx file for this extension.  An "
+"improper .inx file could have been caused by a faulty installation of "
+"Inkscape."
 msgstr ""
 "  Zergatia: okerreko '.inx' fitxategia da hedapen honentzako. Okerreko 'inx' "
 "fitxategi batek Inkscapen instalazioak huts egitea eragin duela dirudi."
@@ -15144,8 +15145,8 @@ msgstr "Ezabatu testu guztia"
 
 #. TRANSLATORS: None - no marker selected for a path
 #: ../src/extension/internal/pdfinput/pdf-input.h:42
-#: ../src/ui/widget/gradient-editor.cpp:143
-#: ../src/ui/widget/marker-combo-box.cpp:400
+#: ../src/ui/widget/gradient-editor.cpp:142
+#: ../src/ui/widget/marker-combo-box.cpp:418
 #: ../share/ui/extension-pdfinput.glade:12 ../share/ui/menus.ui:527
 #: ../share/extensions/plotter.inx:53
 #: ../share/extensions/raster_output_tiff.inx:9
@@ -16389,7 +16390,7 @@ msgstr "Aldatu gradientearen etenaren kolorea"
 msgid "Invert gradient colors"
 msgstr "Alderantzikatu gradientearen koloreak"
 
-#: ../src/gradient-chemistry.cpp:1830 ../src/ui/widget/gradient-editor.cpp:328
+#: ../src/gradient-chemistry.cpp:1830 ../src/ui/widget/gradient-editor.cpp:327
 msgid "Reverse gradient"
 msgstr "Alderantzikatu gradientea"
 
@@ -16625,8 +16626,8 @@ msgstr "Zerrendatu ekintza erabilgarri guztiak"
 
 #: ../src/inkscape-application.cpp:653
 msgid ""
-"Create a unique instance of Inkscape with the application ID 'org.inkscape."
-"Inkscape.TAG'"
+"Create a unique instance of Inkscape with the application ID "
+"'org.inkscape.Inkscape.TAG'"
 msgstr ""
 "Sortu Inkscape aplikazioaren instantzia bakarra, 'org.inkscape.Inkscape.TAG' "
 "aplikazio IDa duena"
@@ -20257,7 +20258,7 @@ msgstr "Bidearen hasierako forma zehazten du"
 #. TRANSLATORS: The line join style specifies the shape to be used at the
 #. corners of paths. It can be "miter", "round" or "bevel".
 #: ../src/live_effects/lpe-powerstroke.cpp:162
-#: ../src/ui/widget/stroke-options.cpp:35 ../src/ui/widget/stroke-style.cpp:349
+#: ../src/ui/widget/stroke-options.cpp:35 ../src/ui/widget/stroke-style.cpp:385
 msgid "Join"
 msgstr "Elkartu"
 
@@ -20266,7 +20267,7 @@ msgid "Miter limit"
 msgstr "Inglete-muga"
 
 #: ../src/live_effects/lpe-powerstroke.cpp:163
-#: ../src/ui/widget/stroke-options.cpp:60 ../src/ui/widget/stroke-style.cpp:389
+#: ../src/ui/widget/stroke-options.cpp:60 ../src/ui/widget/stroke-style.cpp:429
 msgid "Maximum length of the miter (in units of stroke width)"
 msgstr "Angeluaren gehieneko luzera (trazu-zabaleraren unitatean)"
 
@@ -22530,7 +22531,7 @@ msgstr "Eredu guztiak"
 msgid "Dip pen"
 msgstr "Idazluma"
 
-#: ../src/preferences-skeleton.h:552
+#: ../src/preferences-skeleton.h:552 ../src/ui/widget/style/paint-order.h:26
 msgid "Marker"
 msgstr "Markatzailea"
 
@@ -23065,11 +23066,11 @@ msgstr ""
 
 #: ../src/selection-chemistry.cpp:2859
 msgid ""
-"The object you're trying to select is <b>not visible</b> (it is in &lt;"
-"defs&gt;)"
+"The object you're trying to select is <b>not visible</b> (it is in "
+"&lt;defs&gt;)"
 msgstr ""
-"Hautatzen saiatzen ari zaren objektua <b>ez dago ikusgai</b> (&lt;"
-"definizioak&gt;en dago)"
+"Hautatzen saiatzen ari zaren objektua <b>ez dago ikusgai</b> "
+"(&lt;definizioak&gt;en dago)"
 
 #: ../src/selection-chemistry.cpp:2975
 msgid "Fill between many"
@@ -25593,7 +25594,7 @@ msgstr "Ikurrak"
 #. TRANSLATORS: Path markers are an SVG feature that allows you to attach arbitrary shapes
 #. (arrowheads, bullets, faces, whatever) to the start, end, or middle nodes of a path.
 #: ../src/ui/dialog/document-resources.cpp:957
-#: ../src/ui/widget/stroke-style.cpp:316
+#: ../src/ui/widget/stroke-style.cpp:317
 #: ../share/ui/dialog-document-resources.glade:61
 #: ../share/ui/paint-attribute.ui:79
 msgid "Markers"
@@ -32856,7 +32857,7 @@ msgstr "Hautatu jatorrizkoa"
 
 #: ../src/ui/dialog/object-attributes.cpp:2028
 #: ../src/ui/dialog/object-attributes.cpp:2038
-#: ../src/ui/dialog/object-attributes.cpp:2057
+#: ../src/ui/dialog/object-attributes.cpp:2057 ../share/ui/widget-recolor.ui:28
 #, fuzzy
 #| msgid "Origin"
 msgid "Original"
@@ -33777,9 +33778,10 @@ msgstr "E eta F unitateak"
 
 #: ../src/ui/dialog/transformation.cpp:450
 msgid ""
-"<small><a href=\"https://www.w3.org/TR/SVG11/coords."
-"html#TransformMatrixDefined\">2D transformation matrix</a> that combines "
-"translation (E,F), scaling (A,D), rotation (A-D) and shearing (B,C).</small>"
+"<small><a href=\"https://www.w3.org/TR/SVG11/"
+"coords.html#TransformMatrixDefined\">2D transformation matrix</a> that "
+"combines translation (E,F), scaling (A,D), rotation (A-D) and shearing (B,C)."
+"</small>"
 msgstr ""
 
 #: ../src/ui/dialog/transformation.cpp:826
@@ -35282,12 +35284,12 @@ msgid "None"
 msgstr "Bat ere ez"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:407
-#: ../src/ui/widget/gradient-editor.cpp:145
+#: ../src/ui/widget/gradient-editor.cpp:144
 msgid "Reflected"
 msgstr "Islatuta"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:408
-#: ../src/ui/widget/gradient-editor.cpp:144
+#: ../src/ui/widget/gradient-editor.cpp:143
 msgid "Direct"
 msgstr "Zuzena"
 
@@ -35317,12 +35319,12 @@ msgid "Assign gradient to object"
 msgstr "Esleitu gradientea objektuari"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:599
-#: ../src/ui/widget/gradient-editor.cpp:343
+#: ../src/ui/widget/gradient-editor.cpp:342
 msgid "Set gradient repeat"
 msgstr "Ezarri gradientearen errepikapena"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:700
-#: ../src/ui/widget/gradient-editor.cpp:466
+#: ../src/ui/widget/gradient-editor.cpp:465
 msgid "Change gradient stop offset"
 msgstr "Aldatu gradientearen etenaren desplazamendua"
 
@@ -37231,7 +37233,7 @@ msgstr ""
 "<b>Egin klik</b> testua hautatzeko edo sortzeko, <b>arrastatu</b> testu "
 "mugikorra sortzeko; eta, ondoren, idatzi."
 
-#: ../src/ui/tools/tool-base.cpp:601
+#: ../src/ui/tools/tool-base.cpp:603
 msgid "<b>Space+mouse move</b> to pan canvas"
 msgstr "<b>Zuriunea tekla + mugitu sagua</b> oihalean bahetzeko"
 
@@ -37583,6 +37585,7 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/widget/color-notebook.cpp:98
+#: ../src/ui/widget/multi-marker-color-plate.cpp:42
 msgid "Choose style of color selection"
 msgstr "Aukeratu kolore-hautapenaren estiloa"
 
@@ -37602,7 +37605,7 @@ msgstr "Tindu gehiegi"
 msgid "RGB"
 msgstr "RGB"
 
-#: ../src/ui/widget/color-page.cpp:34 ../src/ui/widget/gradient-editor.cpp:112
+#: ../src/ui/widget/color-page.cpp:34 ../src/ui/widget/gradient-editor.cpp:111
 #, fuzzy
 #| msgid "Color Wheel"
 msgid "Color wheel"
@@ -37670,62 +37673,62 @@ msgstr "Atzizkia"
 msgid "Format"
 msgstr "Formatua"
 
-#: ../src/ui/widget/fill-style.cpp:295 ../src/ui/widget/paint-attribute.cpp:294
+#: ../src/ui/widget/fill-style.cpp:298 ../src/ui/widget/paint-attribute.cpp:294
 msgid "Change fill rule"
 msgstr "Aldatu betegarriaren erregela"
 
-#: ../src/ui/widget/fill-style.cpp:368 ../src/ui/widget/fill-style.cpp:447
+#: ../src/ui/widget/fill-style.cpp:371 ../src/ui/widget/fill-style.cpp:450
 #: ../src/ui/widget/paint-attribute.cpp:330
 msgid "Set fill color"
 msgstr "Ezarri kolorea"
 
-#: ../src/ui/widget/fill-style.cpp:368 ../src/ui/widget/fill-style.cpp:447
+#: ../src/ui/widget/fill-style.cpp:371 ../src/ui/widget/fill-style.cpp:450
 #: ../src/ui/widget/paint-attribute.cpp:330
 msgid "Set stroke color"
 msgstr "Ezarri trazuaren kolorea"
 
-#: ../src/ui/widget/fill-style.cpp:438 ../src/ui/widget/paint-attribute.cpp:282
+#: ../src/ui/widget/fill-style.cpp:441 ../src/ui/widget/paint-attribute.cpp:282
 #: ../src/ui/widget/selected-style.cpp:283
 msgid "Remove fill"
 msgstr "Kendu betegarria"
 
-#: ../src/ui/widget/fill-style.cpp:438 ../src/ui/widget/paint-attribute.cpp:282
+#: ../src/ui/widget/fill-style.cpp:441 ../src/ui/widget/paint-attribute.cpp:282
 #: ../src/ui/widget/selected-style.cpp:291
 msgid "Remove stroke"
 msgstr "Kendu trazua"
 
-#: ../src/ui/widget/fill-style.cpp:521 ../src/ui/widget/paint-attribute.cpp:360
+#: ../src/ui/widget/fill-style.cpp:524 ../src/ui/widget/paint-attribute.cpp:360
 msgid "Set gradient on fill"
 msgstr "Ezarri gradientea betegarrian"
 
-#: ../src/ui/widget/fill-style.cpp:521 ../src/ui/widget/paint-attribute.cpp:360
+#: ../src/ui/widget/fill-style.cpp:524 ../src/ui/widget/paint-attribute.cpp:360
 msgid "Set gradient on stroke"
 msgstr "Ezarri gradientea trazuan"
 
-#: ../src/ui/widget/fill-style.cpp:617 ../src/ui/widget/paint-attribute.cpp:372
+#: ../src/ui/widget/fill-style.cpp:620 ../src/ui/widget/paint-attribute.cpp:372
 msgid "Set mesh on fill"
 msgstr "Ezarri sarea betegarrian"
 
-#: ../src/ui/widget/fill-style.cpp:617 ../src/ui/widget/paint-attribute.cpp:372
+#: ../src/ui/widget/fill-style.cpp:620 ../src/ui/widget/paint-attribute.cpp:372
 msgid "Set mesh on stroke"
 msgstr "Ezarri sarea trazuan"
 
-#: ../src/ui/widget/fill-style.cpp:703 ../src/ui/widget/paint-attribute.cpp:348
+#: ../src/ui/widget/fill-style.cpp:706 ../src/ui/widget/paint-attribute.cpp:348
 msgid "Set pattern on fill"
 msgstr "Ezarri eredua betegarrian"
 
-#: ../src/ui/widget/fill-style.cpp:703 ../src/ui/widget/paint-attribute.cpp:348
+#: ../src/ui/widget/fill-style.cpp:706 ../src/ui/widget/paint-attribute.cpp:348
 msgid "Set pattern on stroke"
 msgstr "Ezarri eredua trazuan"
 
-#: ../src/ui/widget/fill-style.cpp:733 ../src/ui/widget/paint-attribute.cpp:436
+#: ../src/ui/widget/fill-style.cpp:736 ../src/ui/widget/paint-attribute.cpp:436
 #: ../src/ui/widget/selected-style.cpp:68
 #: ../src/ui/widget/selected-style.cpp:299
 #: ../src/ui/widget/style-swatch.cpp:250
 msgid "Unset fill"
 msgstr "Kendu betegarria"
 
-#: ../src/ui/widget/fill-style.cpp:733 ../src/ui/widget/paint-attribute.cpp:436
+#: ../src/ui/widget/fill-style.cpp:736 ../src/ui/widget/paint-attribute.cpp:436
 #: ../src/ui/widget/selected-style.cpp:69
 #: ../src/ui/widget/selected-style.cpp:315
 #: ../src/ui/widget/style-swatch.cpp:250
@@ -38744,7 +38747,7 @@ msgstr "Luzeraren aldaera:"
 msgid "Controls the glyph’s feature variation"
 msgstr ""
 
-#: ../src/ui/widget/gradient-editor.cpp:319
+#: ../src/ui/widget/gradient-editor.cpp:318
 #, fuzzy
 msgid "Rotate gradient"
 msgstr "Aldatu gradientearen izena"
@@ -38767,7 +38770,7 @@ msgid "Edit gradient"
 msgstr "Editatu gradientea"
 
 #: ../src/ui/widget/gradient-selector.cpp:176
-#: ../src/ui/widget/paint-selector.cpp:140
+#: ../src/ui/widget/paint-selector.cpp:153
 msgid "Swatch"
 msgstr "Kolore-laginak"
 
@@ -38776,7 +38779,7 @@ msgid "Rename gradient"
 msgstr "Aldatu gradientearen izena"
 
 #: ../src/ui/widget/gradient-vector-selector.cpp:177
-#: ../src/ui/widget/paint-selector.cpp:695
+#: ../src/ui/widget/paint-selector.cpp:760
 msgid "No document selected"
 msgstr "Ez da dokumenturik hautatu"
 
@@ -38907,6 +38910,12 @@ msgstr "Ezarri markatzaileak"
 msgid "Document marker:"
 msgstr "Dokumentua gorde da."
 
+#: ../src/ui/widget/marker-combo-box.cpp:349
+#, fuzzy
+#| msgid "Color Markers"
+msgid "Recolor Marker"
+msgstr "Koloreen markatzaileak"
+
 #: ../src/ui/widget/memory.cpp:46
 msgid "Heap"
 msgstr "Pila"
@@ -38968,6 +38977,17 @@ msgstr "Egunkarian erregistratzea hasita."
 msgid "Log capture stopped."
 msgstr "Egunkarian erregistratzea geldituta."
 
+#: ../src/ui/widget/multi-marker-color-plate.cpp:68
+#: ../src/ui/widget/multi-marker-color-plate.cpp:78
+#, fuzzy
+#| msgid "Pick the saturation of the color"
+msgid "change saturation for all if hue lock is on"
+msgstr "Hautatu kolorearen saturazioa"
+
+#: ../src/ui/widget/multi-marker-color-plate.cpp:101
+msgid "lock hue angles for colors set"
+msgstr ""
+
 #: ../src/ui/widget/object-composite-settings.cpp:124
 msgid "Change blur/blend filter"
 msgstr "Aldatu lausotze/nahaste iragazkia"
@@ -39008,6 +39028,7 @@ msgid "Current page"
 msgstr "Uneko orria"
 
 #: ../src/ui/widget/paint-attribute.cpp:46 ../src/ui/widget/style-swatch.cpp:77
+#: ../src/ui/widget/style/paint-order.h:28
 #: ../share/ui/dialog-paint-servers.glade:45 ../share/ui/paint-strip.ui:11
 #: ../share/extensions/frame.inx:25 ../share/extensions/interp_att_g.inx:13
 #: ../share/extensions/markers_strokepaint.inx:17
@@ -39015,6 +39036,7 @@ msgid "Fill"
 msgstr "Bete"
 
 #: ../src/ui/widget/paint-attribute.cpp:47 ../src/ui/widget/style-swatch.cpp:78
+#: ../src/ui/widget/style/paint-order.h:27
 #: ../share/ui/dialog-paint-servers.glade:54 ../share/extensions/frame.inx:22
 #: ../share/extensions/markers_strokepaint.inx:21
 msgid "Stroke"
@@ -39103,7 +39125,7 @@ msgid "Set marker"
 msgstr "Ezarri markatzaileak"
 
 #: ../src/ui/widget/paint-attribute.cpp:621
-#: ../src/ui/widget/stroke-style.cpp:1012
+#: ../src/ui/widget/stroke-style.cpp:976
 msgid "Set stroke width"
 msgstr "Ezarri trazuaren zabalera"
 
@@ -39114,18 +39136,18 @@ msgid "Set stroke unit"
 msgstr "Ezarri trazuaren zabalera"
 
 #: ../src/ui/widget/paint-attribute.cpp:657
-#: ../src/ui/widget/stroke-style.cpp:1133
+#: ../src/ui/widget/stroke-style.cpp:1093
 msgid "Set stroke style"
 msgstr "Ezarri trazu-estiloa"
 
 #: ../src/ui/widget/paint-attribute.cpp:665
-#: ../src/ui/widget/stroke-style.cpp:1076
+#: ../src/ui/widget/stroke-style.cpp:1040
 msgid "Set stroke miter"
 msgstr "Ezarri trazuaren ingletea"
 
 #: ../src/ui/widget/paint-attribute.cpp:671
 #: ../src/ui/widget/selected-style.cpp:903
-#: ../src/ui/widget/stroke-style.cpp:256 ../src/ui/widget/style-swatch.cpp:259
+#: ../src/ui/widget/stroke-style.cpp:257 ../src/ui/widget/style-swatch.cpp:259
 #: ../src/ui/widget/style-swatch.cpp:262
 msgid "Hairline"
 msgstr "Ile-lerroa"
@@ -39160,38 +39182,38 @@ msgstr "Aldatu nahaste modua"
 msgid "Set blending mode"
 msgstr "Aldatu nahaste modua"
 
-#: ../src/ui/widget/paint-selector.cpp:129 ../src/ui/widget/paint-switch.cpp:88
+#: ../src/ui/widget/paint-selector.cpp:142 ../src/ui/widget/paint-switch.cpp:88
 msgid "No paint"
 msgstr "Pinturarik ez"
 
-#: ../src/ui/widget/paint-selector.cpp:130 ../src/ui/widget/paint-switch.cpp:80
+#: ../src/ui/widget/paint-selector.cpp:143 ../src/ui/widget/paint-switch.cpp:80
 msgid "Flat color"
 msgstr "Kolore laua"
 
-#: ../src/ui/widget/paint-selector.cpp:132 ../share/ui/gradient-edit.glade:53
+#: ../src/ui/widget/paint-selector.cpp:145 ../share/ui/gradient-edit.glade:53
 msgid "Linear gradient"
 msgstr "Gradiente lineala"
 
-#: ../src/ui/widget/paint-selector.cpp:134 ../share/ui/gradient-edit.glade:61
+#: ../src/ui/widget/paint-selector.cpp:147 ../share/ui/gradient-edit.glade:61
 msgid "Radial gradient"
 msgstr "Gradiente erradiala"
 
-#: ../src/ui/widget/paint-selector.cpp:137
+#: ../src/ui/widget/paint-selector.cpp:150
 msgid "Mesh gradient"
 msgstr "Sare-gradientea"
 
-#: ../src/ui/widget/paint-selector.cpp:139
+#: ../src/ui/widget/paint-selector.cpp:152
 #: ../src/ui/widget/selected-style.cpp:72
 #: ../src/ui/widget/selected-style.cpp:73 ../src/ui/widget/style-swatch.cpp:225
 #: ../share/ui/dash-selector.ui:47
 msgid "Pattern"
 msgstr "Eredua"
 
-#: ../src/ui/widget/paint-selector.cpp:142
+#: ../src/ui/widget/paint-selector.cpp:155
 msgid "Unset paint (make it undefined so it can be inherited)"
 msgstr "Kendu pintura (jarri definitu gabe heredatua ez izateko)"
 
-#: ../src/ui/widget/paint-selector.cpp:153
+#: ../src/ui/widget/paint-selector.cpp:166
 msgid ""
 "Any path self-intersections or subpaths create holes in the fill (fill-rule: "
 "evenodd)"
@@ -39200,54 +39222,66 @@ msgstr ""
 "dituzte betegarrian (betetze-araua: bakoitia-bikoitia)"
 
 #. TRANSLATORS: for info, see http://www.w3.org/TR/2000/CR-SVG-20000802/painting.html#FillRuleProperty
-#: ../src/ui/widget/paint-selector.cpp:164
+#: ../src/ui/widget/paint-selector.cpp:177
 msgid ""
 "Fill is solid unless a subpath is counterdirectional (fill-rule: nonzero)"
 msgstr ""
 "Betegarria lisoa da azpibide bat aurkako noranzkokoa ez bada (betetze-araua: "
 "zero ez denean)"
 
-#: ../src/ui/widget/paint-selector.cpp:415
+#: ../src/ui/widget/paint-selector.cpp:206
+#, fuzzy
+#| msgid "Color Selector"
+msgid "Recolor Selection"
+msgstr "Kolore-hautatzailea"
+
+#: ../src/ui/widget/paint-selector.cpp:476
 msgid "<b>No objects</b>"
 msgstr "<b>Objekturik ez</b>"
 
-#: ../src/ui/widget/paint-selector.cpp:423
+#: ../src/ui/widget/paint-selector.cpp:484
 msgid "<b>Multiple styles</b>"
 msgstr "<b>Hainbat estilo</b>"
 
-#: ../src/ui/widget/paint-selector.cpp:431
+#: ../src/ui/widget/paint-selector.cpp:492
 msgid "<b>Paint is undefined</b>"
 msgstr "<b>Margoa definitu gabe dago</b>"
 
-#: ../src/ui/widget/paint-selector.cpp:439
+#: ../src/ui/widget/paint-selector.cpp:500
 msgid "<b>No paint</b>"
 msgstr "<b>Margorik ez</b>"
 
-#: ../src/ui/widget/paint-selector.cpp:502
+#: ../src/ui/widget/paint-selector.cpp:565
 msgid "<b>Flat color</b>"
 msgstr "<b>Kolore laua</b>"
 
-#: ../src/ui/widget/paint-selector.cpp:566
+#: ../src/ui/widget/paint-selector.cpp:631
 msgid "<b>Linear gradient</b>"
 msgstr "<b>Gradiente lineala</b>"
 
-#: ../src/ui/widget/paint-selector.cpp:570
+#: ../src/ui/widget/paint-selector.cpp:635
 msgid "<b>Radial gradient</b>"
 msgstr "<b>Gradiente erradiala</b>"
 
-#: ../src/ui/widget/paint-selector.cpp:812
+#: ../src/ui/widget/paint-selector.cpp:877
 msgid "Use the <b>Mesh tool</b> to modify the mesh."
 msgstr "Erabili <b>'Sarea' tresna</b> sarea aldatzeko."
 
-#: ../src/ui/widget/paint-selector.cpp:822
+#: ../src/ui/widget/paint-selector.cpp:888
 msgid "<b>Mesh fill</b>"
 msgstr "<b>Sare-betegarria</b>"
 
-#: ../src/ui/widget/paint-selector.cpp:961
+#: ../src/ui/widget/paint-selector.cpp:1003
+#, fuzzy
+#| msgid "Objects to Pattern"
+msgid "Recolor Pattern"
+msgstr "Objektuak eredu"
+
+#: ../src/ui/widget/paint-selector.cpp:1031
 msgid "<b>Hatch fill</b>"
 msgstr "<b>Itzaleztaduraren betegarria</b>"
 
-#: ../src/ui/widget/paint-selector.cpp:1069
+#: ../src/ui/widget/paint-selector.cpp:1141
 msgid "<b>Swatch fill</b>"
 msgstr "<b>Paletaren betegarria</b>"
 
@@ -39427,6 +39461,30 @@ msgid ""
 msgstr ""
 "Eman hazi berria ausazko zenbaki sortzaileari; honek ausazko zenbakien "
 "sekuentzia desberdina sortzen du."
+
+#: ../src/ui/widget/recolor-art.cpp:247
+#, fuzzy
+#| msgid "Change gradient stop color"
+msgid "Change item color"
+msgstr "Aldatu gradientearen etenaren kolorea"
+
+#: ../src/ui/widget/recolor-art.cpp:290
+#, fuzzy
+#| msgid "<b>Flat color</b>"
+msgid "<b>Selected Color</b>"
+msgstr "<b>Kolore laua</b>"
+
+#: ../src/ui/widget/recolor-art.cpp:429
+#, fuzzy
+#| msgid "Change swatch color"
+msgid "changed Item color"
+msgstr "Aldatu kolore-laginaren kolorea"
+
+#: ../src/ui/widget/recolor-art.cpp:429
+#, fuzzy
+#| msgid "Remove item"
+msgid "Recolor items"
+msgstr "Ezabatu elementua"
 
 #: ../src/ui/widget/registered-widget.cpp:615
 msgid "Distance:"
@@ -39825,28 +39883,28 @@ msgstr ""
 #. TRANSLATORS: Bevel join: joining lines with a blunted (flattened) corner.
 #. For an example, draw a triangle with a large stroke width and modify the
 #. "Join" option (in the Fill and Stroke dialog).
-#: ../src/ui/widget/stroke-options.cpp:36 ../src/ui/widget/stroke-style.cpp:361
+#: ../src/ui/widget/stroke-options.cpp:36 ../src/ui/widget/stroke-style.cpp:397
 msgid "Bevel join"
 msgstr "Alaka-elkartzea"
 
 #. TRANSLATORS: Round join: joining lines with a rounded corner.
 #. For an example, draw a triangle with a large stroke width and modify the
 #. "Join" option (in the Fill and Stroke dialog).
-#: ../src/ui/widget/stroke-options.cpp:37 ../src/ui/widget/stroke-style.cpp:369
+#: ../src/ui/widget/stroke-options.cpp:37 ../src/ui/widget/stroke-style.cpp:405
 msgid "Round join"
 msgstr "Biribil-elkartzea"
 
 #. TRANSLATORS: Miter join: joining lines with a sharp (pointed) corner.
 #. For an example, draw a triangle with a large stroke width and modify the
 #. "Join" option (in the Fill and Stroke dialog).
-#: ../src/ui/widget/stroke-options.cpp:38 ../src/ui/widget/stroke-style.cpp:377
+#: ../src/ui/widget/stroke-options.cpp:38 ../src/ui/widget/stroke-style.cpp:413
 msgid "Miter join"
 msgstr "Angelu-elkartzea"
 
 #. TRANSLATORS: cap type specifies the shape for the ends of lines
 #. TRANSLATORS: cap type specifies the shape for the ends of lines
 #. spw_label(t, _("_Cap:"), 0, i);
-#: ../src/ui/widget/stroke-options.cpp:42 ../src/ui/widget/stroke-style.cpp:402
+#: ../src/ui/widget/stroke-options.cpp:42 ../src/ui/widget/stroke-style.cpp:353
 #, fuzzy
 #| msgid "Caps"
 msgid "Cap"
@@ -39854,18 +39912,18 @@ msgstr "Estalkiak"
 
 #. TRANSLATORS: Round cap: the line shape extends beyond the end point of the
 #. line; the ends of the line are rounded
-#: ../src/ui/widget/stroke-options.cpp:44 ../src/ui/widget/stroke-style.cpp:420
+#: ../src/ui/widget/stroke-options.cpp:44 ../src/ui/widget/stroke-style.cpp:371
 msgid "Round cap"
 msgstr "Estalki biribila"
 
 #. TRANSLATORS: Square cap: the line shape extends beyond the end point of the
 #. line; the ends of the line are square
-#: ../src/ui/widget/stroke-options.cpp:45 ../src/ui/widget/stroke-style.cpp:427
+#: ../src/ui/widget/stroke-options.cpp:45 ../src/ui/widget/stroke-style.cpp:378
 msgid "Square cap"
 msgstr "Estalki karratua"
 
 #. TRANSLATORS: Paint order determines the order the 'fill', 'stroke', and 'markers are painted.
-#: ../src/ui/widget/stroke-options.cpp:49 ../src/ui/widget/stroke-style.cpp:433
+#: ../src/ui/widget/stroke-options.cpp:49 ../src/ui/widget/stroke-style.cpp:440
 #, fuzzy
 #| msgid "Order:"
 msgid "Order"
@@ -39895,37 +39953,37 @@ msgstr "Trazua, markatzaileak, betegarria"
 msgid "Markers, Stroke, Fill"
 msgstr "Markatzaileak, trazua, betegarria"
 
-#: ../src/ui/widget/stroke-style.cpp:244 ../share/ui/paint-attribute.ui:12
+#: ../src/ui/widget/stroke-style.cpp:245 ../share/ui/paint-attribute.ui:12
 msgid "Stroke width"
 msgstr "Trazu-zabalera"
 
-#: ../src/ui/widget/stroke-style.cpp:246
+#: ../src/ui/widget/stroke-style.cpp:247
 #, fuzzy
 #| msgid "_Width"
 msgctxt "Stroke width"
 msgid "_Width"
 msgstr "_Zabalera"
 
-#: ../src/ui/widget/stroke-style.cpp:272
+#: ../src/ui/widget/stroke-style.cpp:273
 msgid "Dashes"
 msgstr "Marratxoak"
 
-#: ../src/ui/widget/stroke-style.cpp:307
+#: ../src/ui/widget/stroke-style.cpp:308
 #, fuzzy
 #| msgid "_Pattern:"
 msgid "_Pattern"
 msgstr "_Eredua:"
 
-#: ../src/ui/widget/stroke-style.cpp:308
+#: ../src/ui/widget/stroke-style.cpp:309
 msgid "Repeating \"dash gap ...\" pattern"
 msgstr "\"marratxoa tartea ...\" eredu errepikatua"
 
-#: ../src/ui/widget/stroke-style.cpp:322
+#: ../src/ui/widget/stroke-style.cpp:324
 msgid "Start Markers are drawn on the first node of a path or shape"
 msgstr ""
 "Hasierako markatzaileak bide edo forma bateko aurreneko nodoan marrazten dira"
 
-#: ../src/ui/widget/stroke-style.cpp:330
+#: ../src/ui/widget/stroke-style.cpp:333
 msgid ""
 "Mid Markers are drawn on every node of a path or shape except the first and "
 "last nodes"
@@ -39933,57 +39991,21 @@ msgstr ""
 "Erdiko markatzaileak bide edo forma baten nodo bakoitzean marrazten dira "
 "aurreneko eta azkenengo nodoetan ezik"
 
-#: ../src/ui/widget/stroke-style.cpp:338
+#: ../src/ui/widget/stroke-style.cpp:342
 msgid "End Markers are drawn on the last node of a path or shape"
 msgstr ""
 "Hasierako markatzaileak bide edo forma bateko azkenengo nodoan marrazten dira"
 
-#: ../src/ui/widget/stroke-style.cpp:441
-#, fuzzy
-#| msgid "Fill, Stroke, Markers"
-msgid "1.Fill, 2.Stroke, 3.Markers"
-msgstr "Betegarria, trazua, markatzaileak"
-
-#: ../src/ui/widget/stroke-style.cpp:445
-#, fuzzy
-#| msgid "Stroke, Fill, Markers"
-msgid "1.Stroke, 2.Fill, 3.Markers"
-msgstr "Trazua, betegarria, markatzaileak"
-
-#: ../src/ui/widget/stroke-style.cpp:449
-#, fuzzy
-#| msgid "Fill, Markers, Stroke"
-msgid "1.Fill, 2.Markers, 3.Stroke"
-msgstr "Betegarria, markatzaileak, trazua"
-
-#: ../src/ui/widget/stroke-style.cpp:457
-#, fuzzy
-#| msgid "Markers, Fill, Stroke"
-msgid "1.Markers, 2.Fill, 3.Stroke"
-msgstr "Markatzaileak, betegarria, trazua"
-
-#: ../src/ui/widget/stroke-style.cpp:461
-#, fuzzy
-#| msgid "Stroke, Markers, Fill"
-msgid "1.Stroke, 2.Markers, 3.Fill"
-msgstr "Trazua, markatzaileak, betegarria"
-
-#: ../src/ui/widget/stroke-style.cpp:465
-#, fuzzy
-#| msgid "Markers, Stroke, Fill"
-msgid "1.Markers, 2.Stroke, 3.Fill"
-msgstr "Markatzaileak, trazua, betegarria"
-
-#: ../src/ui/widget/stroke-style.cpp:594
+#: ../src/ui/widget/stroke-style.cpp:583
 msgid "Set markers"
 msgstr "Ezarri markatzaileak"
 
-#: ../src/ui/widget/stroke-style.cpp:642
+#: ../src/ui/widget/stroke-style.cpp:631
 #, fuzzy
 msgid "Remove hairline stroke"
 msgstr "Kendu trazua"
 
-#: ../src/ui/widget/stroke-style.cpp:1054
+#: ../src/ui/widget/stroke-style.cpp:1018
 msgid "Set stroke dash"
 msgstr "Ezarri trazuaren marratxoa"
 
@@ -40040,6 +40062,22 @@ msgstr "O: %2.0f"
 #, c-format
 msgid "Opacity: %2.1f %%"
 msgstr "Opakutasuna: %%%2.1f"
+
+#: ../src/ui/widget/style/paint-order.h:26
+msgid "Arrows, markers and points"
+msgstr ""
+
+#: ../src/ui/widget/style/paint-order.h:27
+#, fuzzy
+#| msgid "Hide lines behind the sphere"
+msgid "The border line around the shape"
+msgstr "Ezkutatu marrak esferaren atzean"
+
+#: ../src/ui/widget/style/paint-order.h:28
+#, fuzzy
+#| msgid "The ending position of the taper"
+msgid "The content of the shape"
+msgstr "Konoaren amaierako kokalekua"
 
 #: ../src/ui/widget/swatch-editor.cpp:51
 #, fuzzy
@@ -45051,6 +45089,24 @@ msgstr "Zooma 1-2"
 msgid "Zoom 2-1"
 msgstr "Zooma 2-1"
 
+#: ../share/ui/widget-recolor.ui:108
+#, fuzzy
+#| msgid "Color Shift"
+msgid "Color List"
+msgstr "Kolorearen desplazamendua"
+
+#: ../share/ui/widget-recolor.ui:139
+#, fuzzy
+#| msgid "Color Wheel"
+msgid "Color Wheel"
+msgstr "Kolore-gurpila"
+
+#: ../share/ui/widget-recolor.ui:159
+#, fuzzy
+#| msgid "Live preview"
+msgid "Live Preview"
+msgstr "Zuzeneko aurrebista"
+
 #: ../share/extensions/barcode/Base.py:49
 msgid "Error encoding '{}' as {} barcode: {}\n"
 msgstr ""
@@ -45380,34 +45436,34 @@ msgstr ""
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:112
 msgid ""
-"{} is now a method in the SvgDocumentElement class. Use `self.svg."
-"get_current_layer()` instead."
+"{} is now a method in the SvgDocumentElement class. Use "
+"`self.svg.get_current_layer()` instead."
 msgstr ""
-"{} orain SvgDocumentElement klasearen metodoa da. Erabili `self.svg."
-"get_current_layer()` horren ordez."
+"{} orain SvgDocumentElement klasearen metodoa da. Erabili "
+"`self.svg.get_current_layer()` horren ordez."
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:123
 msgid ""
-"{} is now a method in the SvgDocumentElement class. Use `self.svg."
-"get_center_position()` instead."
+"{} is now a method in the SvgDocumentElement class. Use "
+"`self.svg.get_center_position()` instead."
 msgstr ""
-"{} orain SvgDocumentElement klasearen metodoa da. Erabili `self.svg."
-"get_center_position()` horren ordez."
+"{} orain SvgDocumentElement klasearen metodoa da. Erabili "
+"`self.svg.get_center_position()` horren ordez."
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:134
 msgid ""
 "{} is now a dict in the SvgDocumentElement class. Use `self.svg.selected`."
 msgstr ""
-"{} orain SvgDocumentElement klasearen metodoa da. Erabili `self.svg."
-"get_center_position()` horren ordez."
+"{} orain SvgDocumentElement klasearen metodoa da. Erabili "
+"`self.svg.get_center_position()` horren ordez."
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:145
 msgid ""
 "{} is now a method in the SvgDocumentElement class. Use `self.svg.get_ids()` "
 "instead."
 msgstr ""
-"{} orain SvgDocumentElement klaseko hiztegi bat da. Erabili `self.svg."
-"selected`."
+"{} orain SvgDocumentElement klaseko hiztegi bat da. Erabili "
+"`self.svg.selected`."
 
 #
 # File: ../share/extensions/inkex/deprecated.py, line: 148
@@ -45417,19 +45473,19 @@ msgstr "{} kendu egin da"
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:160
 msgid ""
-"{} is now a method in the SvgDocumentElement class. Use `self.svg."
-"getElementById(eid)` instead."
+"{} is now a method in the SvgDocumentElement class. Use "
+"`self.svg.getElementById(eid)` instead."
 msgstr ""
-"{} orain SvgDocumentElement klasearen metodoa da. Erabili `self.svg."
-"get_ids()` horren ordez."
+"{} orain SvgDocumentElement klasearen metodoa da. Erabili "
+"`self.svg.get_ids()` horren ordez."
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:170
 msgid ""
-"{} is now a new method in the SvgDocumentElement class. Use `self.svg."
-"getElement(path)` instead."
+"{} is now a new method in the SvgDocumentElement class. Use "
+"`self.svg.getElement(path)` instead."
 msgstr ""
-"{} orain SvgDocumentElement klasearen metodoa da. Erabili `self.svg."
-"getElementById()` horren ordez."
+"{} orain SvgDocumentElement klasearen metodoa da. Erabili "
+"`self.svg.getElementById()` horren ordez."
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:179
 msgid "{} is no longer in use. Use the lxml `.getparent()` method instead."
@@ -45438,19 +45494,19 @@ msgstr ""
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:187
 msgid ""
-"{} is now a property of the SvgDocumentElement class. Use `self.svg."
-"namedview` to access this element."
+"{} is now a property of the SvgDocumentElement class. Use "
+"`self.svg.namedview` to access this element."
 msgstr ""
-"{} orain SvgDocumentElement klasearen propietatea da. Erabili `self.svg."
-"namedview` elementu hori atzitzeko."
+"{} orain SvgDocumentElement klasearen propietatea da. Erabili "
+"`self.svg.namedview` elementu hori atzitzeko."
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:199
 msgid ""
-"{} is now a method of the namedview element object. Use `self.svg.namedview."
-"add(Guide().move_to(x, y, a))` instead."
+"{} is now a method of the namedview element object. Use "
+"`self.svg.namedview.add(Guide().move_to(x, y, a))` instead."
 msgstr ""
-"{} orain SvgDocumentElement klasearen propietatea da. Erabili `self.svg."
-"namedview` elementu hori atzitzeko."
+"{} orain SvgDocumentElement klasearen propietatea da. Erabili "
+"`self.svg.namedview` elementu hori atzitzeko."
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:208
 msgid "{} is now `Effect.run()`. The `output` argument has changed."
@@ -45470,59 +45526,59 @@ msgstr "self.svg_file orain self.options.input_file da"
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:236
 msgid ""
-"{} is now a method in the SvgDocumentElement class.  Use `self.svg."
-"get_unique_id(old_id)` instead."
+"{} is now a method in the SvgDocumentElement class.  Use "
+"`self.svg.get_unique_id(old_id)` instead."
 msgstr ""
-"{} orain SvgDocumentElement klasearen metodoa da. Erabili `self.svg."
-"get_unique_id(old_id)` horren ordez."
+"{} orain SvgDocumentElement klasearen metodoa da. Erabili "
+"`self.svg.get_unique_id(old_id)` horren ordez."
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:246
 msgid ""
 "{} is now a property of the SvgDocumentElement class. Use `self.svg.width` "
 "instead."
 msgstr ""
-"{} orain SvgDocumentElement klasearen propietatea da. Erabili `self.svg."
-"width` horren ordez."
+"{} orain SvgDocumentElement klasearen propietatea da. Erabili "
+"`self.svg.width` horren ordez."
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:256
 msgid ""
 "{} is now a property of the SvgDocumentElement class. Use `self.svg.height` "
 "instead."
 msgstr ""
-"{} orain SvgDocumentElement klasearen propietatea da. Erabili `self.svg."
-"height` horren ordez."
+"{} orain SvgDocumentElement klasearen propietatea da. Erabili "
+"`self.svg.height` horren ordez."
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:266
 msgid ""
 "{} is now a property of the SvgDocumentElement class. Use `self.svg.unit` "
 "instead."
 msgstr ""
-"{} orain SvgDocumentElement klasearen propietatea da. Erabili `self.svg."
-"unit` horren ordez."
+"{} orain SvgDocumentElement klasearen propietatea da. Erabili "
+"`self.svg.unit` horren ordez."
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:276
 msgid ""
-"{} is now a method in the SvgDocumentElement class. Use `self.svg."
-"unittouu(str)` instead."
+"{} is now a method in the SvgDocumentElement class. Use "
+"`self.svg.unittouu(str)` instead."
 msgstr ""
-"{} orain SvgDocumentElement klasearen metodoa da. Erabili `self.svg."
-"unittouu(str)` horren ordez."
+"{} orain SvgDocumentElement klasearen metodoa da. Erabili "
+"`self.svg.unittouu(str)` horren ordez."
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:286
 msgid ""
-"{} is now a method in the SvgDocumentElement class. Use `self.svg."
-"uutounit(value, unit)` instead."
+"{} is now a method in the SvgDocumentElement class. Use "
+"`self.svg.uutounit(value, unit)` instead."
 msgstr ""
-"{} orain SvgDocumentElement klasearen metodoa da. Erabili `self.svg."
-"uutounit(value, unit)` horren ordez."
+"{} orain SvgDocumentElement klasearen metodoa da. Erabili "
+"`self.svg.uutounit(value, unit)` horren ordez."
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:296
 msgid ""
-"{} is now a method in the SvgDocumentElement class. Use `self.svg."
-"add_unit(value)` instead."
+"{} is now a method in the SvgDocumentElement class. Use "
+"`self.svg.add_unit(value)` instead."
 msgstr ""
-"{} orain SvgDocumentElement klasearen metodoa da. Erabili `self.svg."
-"add_unit(value)` horren ordez."
+"{} orain SvgDocumentElement klasearen metodoa da. Erabili "
+"`self.svg.add_unit(value)` horren ordez."
 
 #: ../share/extensions/inkex/elements/_image.py:79
 msgid "Attribute \"xlink:href\" not set on node {}."
@@ -49215,12 +49271,12 @@ msgstr "Laburpena"
 #: ../share/extensions/jessyink_summary.inx:7
 msgid ""
 "This extension allows you to obtain information about the JessyInk script, "
-"effects and transitions contained in this SVG file. Please see code.google."
-"com/p/jessyink for more details."
+"effects and transitions contained in this SVG file. Please see "
+"code.google.com/p/jessyink for more details."
 msgstr ""
 "Hedapen honekin SVG fitxategi honetan dagoen JessyInk scriptari, efektu eta "
-"trantsizioei buruzko informazioa eskura dezakezu. Irakurri http://code."
-"google.com/p/jessyink zehetasun gehiagorako."
+"trantsizioei buruzko informazioa eskura dezakezu. Irakurri http://"
+"code.google.com/p/jessyink zehetasun gehiagorako."
 
 #: ../share/extensions/jessyink_transitions.inx:3
 msgid "Transitions"
@@ -49282,11 +49338,11 @@ msgstr "Kendu ikuspegiak"
 
 #: ../share/extensions/jessyink_uninstall.inx:16
 msgid ""
-"This extension allows you to uninstall the JessyInk script. Please see code."
-"google.com/p/jessyink for more details."
+"This extension allows you to uninstall the JessyInk script. Please see "
+"code.google.com/p/jessyink for more details."
 msgstr ""
-"Hedapen honekin JessyInk scripta desinstala dezakezu. Irakurri http://code."
-"google.com/p/jessyink zehetasun gehiagorako."
+"Hedapen honekin JessyInk scripta desinstala dezakezu. Irakurri http://"
+"code.google.com/p/jessyink zehetasun gehiagorako."
 
 #: ../share/extensions/jessyink_video.inx:3
 msgid "Video"
@@ -50153,9 +50209,9 @@ msgid ""
 "Canvas (wrapped in a ViewBox). The layer name will be used as x:Key."
 msgstr ""
 "Aukera hori, erabiltzeko prest dauden ikono-liburutegiak esportatzeko erabil "
-"daiteke. Geruza bakoitza (ikusgaitasunarekiko independente) "
-"«DrawingGroup» («DrawingImage») / «Canvas» (ikuspegi-koadro batean bildua) "
-"bereizi bat izango da. Geruzaren izena x:Gakoa bezala erabiliko da."
+"daiteke. Geruza bakoitza (ikusgaitasunarekiko independente) «DrawingGroup» "
+"(«DrawingImage») / «Canvas» (ikuspegi-koadro batean bildua) bereizi bat "
+"izango da. Geruzaren izena x:Gakoa bezala erabiliko da."
 
 #: ../share/extensions/other/extension-xaml/inkxaml/svg2xaml.inx:31
 msgid "Treat solid swatches as"
@@ -50786,8 +50842,8 @@ msgstr "Z sakonera:"
 #: ../share/extensions/other/gcodetools/gcodetools_graffiti.inx:40
 msgid ""
 "\n"
-"Orientation points are used to calculate transformation (offset,scale,mirror,"
-"rotation in XY plane) of the path.\n"
+"Orientation points are used to calculate transformation "
+"(offset,scale,mirror,rotation in XY plane) of the path.\n"
 "3-points mode only: do not put all three into one line (use 2-points mode "
 "instead).\n"
 "\n"
@@ -50883,8 +50939,8 @@ msgstr "Orientazio-puntuak"
 #: ../share/extensions/other/gcodetools/gcodetools_orientation_points.inx:24
 msgid ""
 "\n"
-"Orientation points are used to calculate transformation (offset,scale,mirror,"
-"rotation in XY plane) of the path.\n"
+"Orientation points are used to calculate transformation "
+"(offset,scale,mirror,rotation in XY plane) of the path.\n"
 "3-points mode only: do not put all three into one line (use 2-points mode "
 "instead).\n"
 "You can modify Z surface, Z depth values later using text tool (3rd "
@@ -55093,6 +55149,36 @@ msgstr "half-ems"
 #: ../share/ui/units.xml:151
 msgid "Half of font height"
 msgstr "Letra-altueraren erdia"
+
+#, fuzzy
+#~| msgid "Fill, Stroke, Markers"
+#~ msgid "1.Fill, 2.Stroke, 3.Markers"
+#~ msgstr "Betegarria, trazua, markatzaileak"
+
+#, fuzzy
+#~| msgid "Stroke, Fill, Markers"
+#~ msgid "1.Stroke, 2.Fill, 3.Markers"
+#~ msgstr "Trazua, betegarria, markatzaileak"
+
+#, fuzzy
+#~| msgid "Fill, Markers, Stroke"
+#~ msgid "1.Fill, 2.Markers, 3.Stroke"
+#~ msgstr "Betegarria, markatzaileak, trazua"
+
+#, fuzzy
+#~| msgid "Markers, Fill, Stroke"
+#~ msgid "1.Markers, 2.Fill, 3.Stroke"
+#~ msgstr "Markatzaileak, betegarria, trazua"
+
+#, fuzzy
+#~| msgid "Stroke, Markers, Fill"
+#~ msgid "1.Stroke, 2.Markers, 3.Fill"
+#~ msgstr "Trazua, markatzaileak, betegarria"
+
+#, fuzzy
+#~| msgid "Markers, Stroke, Fill"
+#~ msgid "1.Markers, 2.Stroke, 3.Fill"
+#~ msgstr "Markatzaileak, trazua, betegarria"
 
 #~ msgid "Angle X/Y:"
 #~ msgstr "Angelua X/Y:"

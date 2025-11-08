@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 1\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2025-11-07 20:09+0000\n"
+"POT-Creation-Date: 2025-11-08 19:49+0000\n"
 "PO-Revision-Date: 2011-06-03 17:05+0530\n"
 "Last-Translator: Sushma Joshi <shshma_joshi8266@vsnl.net>\n"
 "Language-Team: Gujarati <info.gist@cdac.in>\n"
@@ -2426,7 +2426,7 @@ msgstr "પર્યાપ્ત રૂપથી ગોળાકાર"
 #. TRANSLATORS: Butt cap: the line shape does not extend beyond the end point
 #. of the line; the ends of the line are square
 #: ../build/share/markers/markers.svg.h:37
-#: ../src/ui/widget/stroke-options.cpp:43 ../src/ui/widget/stroke-style.cpp:413
+#: ../src/ui/widget/stroke-options.cpp:43 ../src/ui/widget/stroke-style.cpp:364
 msgid "Butt cap"
 msgstr "સંધાન ટોપી"
 
@@ -8531,7 +8531,7 @@ msgstr "વિંડો"
 #: ../src/actions/actions-file-window.cpp:148
 #: ../src/ui/dialog/document-properties.cpp:894
 #: ../src/ui/dialog/inkscape-preferences.cpp:3160
-#: ../share/ui/toolbar-commands.ui:13
+#: ../share/ui/toolbar-commands.ui:13 ../share/ui/widget-recolor.ui:50
 msgid "New"
 msgstr "નવું"
 
@@ -9714,8 +9714,8 @@ msgstr "ગુણધર્મો સેટ કરો"
 
 #: ../src/actions/actions-object.cpp:452
 msgid ""
-"Set or update an attribute of selected objects; usage: object-set-attribute:"
-"attribute name, attribute value;"
+"Set or update an attribute of selected objects; usage: object-set-"
+"attribute:attribute name, attribute value;"
 msgstr ""
 
 #: ../src/actions/actions-object.cpp:453
@@ -9725,8 +9725,8 @@ msgstr "માર્ગદર્શિકા ગુણો સેટ કરો"
 
 #: ../src/actions/actions-object.cpp:453
 msgid ""
-"Set or update a property on selected objects; usage: object-set-property:"
-"property name, property value;"
+"Set or update a property on selected objects; usage: object-set-"
+"property:property name, property value;"
 msgstr ""
 
 #: ../src/actions/actions-object.cpp:454
@@ -9747,8 +9747,8 @@ msgstr "માર્ગદર્શિકા ગુણો સેટ કરો"
 
 #: ../src/actions/actions-object.cpp:455
 msgid ""
-"Get the value of a property on selected objects; usage: object-get-property:"
-"property name;"
+"Get the value of a property on selected objects; usage: object-get-"
+"property:property name;"
 msgstr ""
 
 #: ../src/actions/actions-object.cpp:456
@@ -9758,8 +9758,8 @@ msgstr "ગુણધર્મ સેટ કરો"
 
 #: ../src/actions/actions-object.cpp:456
 msgid ""
-"Remove an attribute on selected objects; usage: object-remove-attribute:"
-"property name;"
+"Remove an attribute on selected objects; usage: object-remove-"
+"attribute:property name;"
 msgstr ""
 
 #: ../src/actions/actions-object.cpp:457
@@ -9769,8 +9769,8 @@ msgstr "માર્ગદર્શિકા ગુણો સેટ કરો"
 
 #: ../src/actions/actions-object.cpp:457
 msgid ""
-"Remove a property on selected objects; usage: object-remove-property:"
-"property name;"
+"Remove a property on selected objects; usage: object-remove-"
+"property:property name;"
 msgstr ""
 
 #: ../src/actions/actions-object.cpp:459
@@ -12399,12 +12399,12 @@ msgstr "માર્ગદર્શિકા હટાવો"
 msgid "<b>Guideline</b>: %s"
 msgstr "<b>માર્ગદર્શિકા</b>: %s"
 
-#: ../src/desktop.cpp:400
+#: ../src/desktop.cpp:408
 #, fuzzy
 msgid "No previous transform."
 msgstr "અગાઉનું કોઈ ઝૂમ નથી."
 
-#: ../src/desktop.cpp:421
+#: ../src/desktop.cpp:429
 #, fuzzy
 msgid "No next transform."
 msgstr "પછીનું કોઈ ઝૂમ નથી."
@@ -12870,8 +12870,9 @@ msgstr ""
 
 #: ../src/extension/extension.cpp:259
 msgid ""
-"  This is caused by an improper .inx file for this extension.  An improper ."
-"inx file could have been caused by a faulty installation of Inkscape."
+"  This is caused by an improper .inx file for this extension.  An "
+"improper .inx file could have been caused by a faulty installation of "
+"Inkscape."
 msgstr ""
 "આ વિસ્તારણ માટેની એક અનુચિત .inx ફાઇલનાં કારણે આ થયું છે. કોઈ અનુચિત .inx ફાઇલ થવાનું "
 "કારણ Inkscapeની ખામીયુક્ત પ્રસ્થાપના હોઈ શકે છે."
@@ -16162,8 +16163,8 @@ msgstr "પાઠ હટાવો"
 
 #. TRANSLATORS: None - no marker selected for a path
 #: ../src/extension/internal/pdfinput/pdf-input.h:42
-#: ../src/ui/widget/gradient-editor.cpp:143
-#: ../src/ui/widget/marker-combo-box.cpp:400
+#: ../src/ui/widget/gradient-editor.cpp:142
+#: ../src/ui/widget/marker-combo-box.cpp:418
 #: ../share/ui/extension-pdfinput.glade:12 ../share/ui/menus.ui:527
 #: ../share/extensions/plotter.inx:53
 #: ../share/extensions/raster_output_tiff.inx:9
@@ -17503,7 +17504,7 @@ msgstr "ગ્રેડિઅન્ટ વિરામ રંગ બદલો"
 msgid "Invert gradient colors"
 msgstr "ગ્રેડિઅન્ટ ઊલટો કરો"
 
-#: ../src/gradient-chemistry.cpp:1830 ../src/ui/widget/gradient-editor.cpp:328
+#: ../src/gradient-chemistry.cpp:1830 ../src/ui/widget/gradient-editor.cpp:327
 #, fuzzy
 msgid "Reverse gradient"
 msgstr "ગ્રેડિઅન્ટ ઊલટો કરો"
@@ -17738,8 +17739,8 @@ msgstr "બધાં ફૉન્ટ્સને સૂચીબદ્ધ કર
 
 #: ../src/inkscape-application.cpp:653
 msgid ""
-"Create a unique instance of Inkscape with the application ID 'org.inkscape."
-"Inkscape.TAG'"
+"Create a unique instance of Inkscape with the application ID "
+"'org.inkscape.Inkscape.TAG'"
 msgstr ""
 
 #: ../src/inkscape-application.cpp:654
@@ -21537,7 +21538,7 @@ msgstr "પ્રારંભથી અંત પથ સુધીનાં પ�
 #. TRANSLATORS: The line join style specifies the shape to be used at the
 #. corners of paths. It can be "miter", "round" or "bevel".
 #: ../src/live_effects/lpe-powerstroke.cpp:162
-#: ../src/ui/widget/stroke-options.cpp:35 ../src/ui/widget/stroke-style.cpp:349
+#: ../src/ui/widget/stroke-options.cpp:35 ../src/ui/widget/stroke-style.cpp:385
 msgid "Join"
 msgstr "જોડો"
 
@@ -21547,7 +21548,7 @@ msgid "Miter limit"
 msgstr "માઇટર _સીમા:"
 
 #: ../src/live_effects/lpe-powerstroke.cpp:163
-#: ../src/ui/widget/stroke-options.cpp:60 ../src/ui/widget/stroke-style.cpp:389
+#: ../src/ui/widget/stroke-options.cpp:60 ../src/ui/widget/stroke-style.cpp:429
 msgid "Maximum length of the miter (in units of stroke width)"
 msgstr "માઇટરની અધિકતમ લાંબી (સ્ટ્રોક પહોળાઈનાં એકમોમાં)"
 
@@ -23949,7 +23950,7 @@ msgstr "બધું નિષ્ક્રિય"
 msgid "Dip pen"
 msgstr "ડિપ પેન"
 
-#: ../src/preferences-skeleton.h:552
+#: ../src/preferences-skeleton.h:552 ../src/ui/widget/style/paint-order.h:26
 msgid "Marker"
 msgstr "માર્કર"
 
@@ -24496,11 +24497,11 @@ msgstr "(એકલ ક્લોન, ઑફસેટ, પાઠપથ, પ્ર�
 
 #: ../src/selection-chemistry.cpp:2859
 msgid ""
-"The object you're trying to select is <b>not visible</b> (it is in &lt;"
-"defs&gt;)"
+"The object you're trying to select is <b>not visible</b> (it is in "
+"&lt;defs&gt;)"
 msgstr ""
-"જે ઑબ્જેક્ટને તમે પસંદ કરવાનો પ્રયત્ન કરી રહ્યાં છો તે <b>દૃશ્યમાન નથી</b> (એ &lt;defs&gt;"
-"માં છે)"
+"જે ઑબ્જેક્ટને તમે પસંદ કરવાનો પ્રયત્ન કરી રહ્યાં છો તે <b>દૃશ્યમાન નથી</b> (એ "
+"&lt;defs&gt;માં છે)"
 
 #: ../src/selection-chemistry.cpp:2975
 msgid "Fill between many"
@@ -27178,7 +27179,7 @@ msgstr "ખ્મેર સંકેતચિહ્નો"
 #. TRANSLATORS: Path markers are an SVG feature that allows you to attach arbitrary shapes
 #. (arrowheads, bullets, faces, whatever) to the start, end, or middle nodes of a path.
 #: ../src/ui/dialog/document-resources.cpp:957
-#: ../src/ui/widget/stroke-style.cpp:316
+#: ../src/ui/widget/stroke-style.cpp:317
 #: ../share/ui/dialog-document-resources.glade:61
 #: ../share/ui/paint-attribute.ui:79
 #, fuzzy
@@ -34561,7 +34562,7 @@ msgstr "_મૂળ પસંદ કરો"
 
 #: ../src/ui/dialog/object-attributes.cpp:2028
 #: ../src/ui/dialog/object-attributes.cpp:2038
-#: ../src/ui/dialog/object-attributes.cpp:2057
+#: ../src/ui/dialog/object-attributes.cpp:2057 ../share/ui/widget-recolor.ui:28
 #, fuzzy
 msgid "Original"
 msgstr "મૂળ X:"
@@ -35542,9 +35543,10 @@ msgstr "અંદર અને બહાર"
 
 #: ../src/ui/dialog/transformation.cpp:450
 msgid ""
-"<small><a href=\"https://www.w3.org/TR/SVG11/coords."
-"html#TransformMatrixDefined\">2D transformation matrix</a> that combines "
-"translation (E,F), scaling (A,D), rotation (A-D) and shearing (B,C).</small>"
+"<small><a href=\"https://www.w3.org/TR/SVG11/"
+"coords.html#TransformMatrixDefined\">2D transformation matrix</a> that "
+"combines translation (E,F), scaling (A,D), rotation (A-D) and shearing (B,C)."
+"</small>"
 msgstr ""
 
 #: ../src/ui/dialog/transformation.cpp:826
@@ -37093,13 +37095,13 @@ msgid "None"
 msgstr "એકેય નહીં"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:407
-#: ../src/ui/widget/gradient-editor.cpp:145
+#: ../src/ui/widget/gradient-editor.cpp:144
 #, fuzzy
 msgid "Reflected"
 msgstr "પ્રતિબિંબિત"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:408
-#: ../src/ui/widget/gradient-editor.cpp:144
+#: ../src/ui/widget/gradient-editor.cpp:143
 #, fuzzy
 msgid "Direct"
 msgstr "પ્રત્યક્ષ"
@@ -37131,13 +37133,13 @@ msgid "Assign gradient to object"
 msgstr "ઑબ્જેક્ટને ગ્રેડિઅન્ટ નિમો"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:599
-#: ../src/ui/widget/gradient-editor.cpp:343
+#: ../src/ui/widget/gradient-editor.cpp:342
 #, fuzzy
 msgid "Set gradient repeat"
 msgstr "સ્ટ્રોક પર ગ્રેડિઅન્ટ સેટ કરો"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:700
-#: ../src/ui/widget/gradient-editor.cpp:466
+#: ../src/ui/widget/gradient-editor.cpp:465
 msgid "Change gradient stop offset"
 msgstr "ગ્રેડિઅન્ટ વિરામ ઑફસેટ બદલો"
 
@@ -39015,7 +39017,7 @@ msgstr ""
 "પાઠ પસંદ કરવાં અથવા બનાવવાં માટે<b>ક્લિક</b> કરો, પ્રવાહિત પાઠ બનાવવાં માટે<b>ડ્રૅગ</"
 "b>કરો; પછી ટાઇપ કરો."
 
-#: ../src/ui/tools/tool-base.cpp:601
+#: ../src/ui/tools/tool-base.cpp:603
 #, fuzzy
 msgid "<b>Space+mouse move</b> to pan canvas"
 msgstr "પૅન કૅન્વાસ માટે<b>સ્પેસ+માઉસ ખેંચાણ</b>"
@@ -39355,6 +39357,7 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/widget/color-notebook.cpp:98
+#: ../src/ui/widget/multi-marker-color-plate.cpp:42
 #, fuzzy
 msgid "Choose style of color selection"
 msgstr "નકલ બનાવેલાં ઑબ્જેક્ટની શૈલી ચૂંટણીમાં લાગૂ કરો"
@@ -39375,7 +39378,7 @@ msgstr "ઘણી બધી શાહી!"
 msgid "RGB"
 msgstr "RGB"
 
-#: ../src/ui/widget/color-page.cpp:34 ../src/ui/widget/gradient-editor.cpp:112
+#: ../src/ui/widget/color-page.cpp:34 ../src/ui/widget/gradient-editor.cpp:111
 #, fuzzy
 msgid "Color wheel"
 msgstr "રંગો:"
@@ -39449,64 +39452,64 @@ msgstr ""
 msgid "Format"
 msgstr "ફૉર્મેટ:"
 
-#: ../src/ui/widget/fill-style.cpp:295 ../src/ui/widget/paint-attribute.cpp:294
+#: ../src/ui/widget/fill-style.cpp:298 ../src/ui/widget/paint-attribute.cpp:294
 msgid "Change fill rule"
 msgstr "ભરણ નિયમ બદલો"
 
-#: ../src/ui/widget/fill-style.cpp:368 ../src/ui/widget/fill-style.cpp:447
+#: ../src/ui/widget/fill-style.cpp:371 ../src/ui/widget/fill-style.cpp:450
 #: ../src/ui/widget/paint-attribute.cpp:330
 msgid "Set fill color"
 msgstr "ભરણ રંગ સેટ કરો"
 
-#: ../src/ui/widget/fill-style.cpp:368 ../src/ui/widget/fill-style.cpp:447
+#: ../src/ui/widget/fill-style.cpp:371 ../src/ui/widget/fill-style.cpp:450
 #: ../src/ui/widget/paint-attribute.cpp:330
 msgid "Set stroke color"
 msgstr "સ્ટ્રોક રંગ સેટ કરો"
 
-#: ../src/ui/widget/fill-style.cpp:438 ../src/ui/widget/paint-attribute.cpp:282
+#: ../src/ui/widget/fill-style.cpp:441 ../src/ui/widget/paint-attribute.cpp:282
 #: ../src/ui/widget/selected-style.cpp:283
 msgid "Remove fill"
 msgstr "ભરણ કાઢી નાખો"
 
-#: ../src/ui/widget/fill-style.cpp:438 ../src/ui/widget/paint-attribute.cpp:282
+#: ../src/ui/widget/fill-style.cpp:441 ../src/ui/widget/paint-attribute.cpp:282
 #: ../src/ui/widget/selected-style.cpp:291
 msgid "Remove stroke"
 msgstr "સ્ટ્રોક કાઢી નાખો"
 
-#: ../src/ui/widget/fill-style.cpp:521 ../src/ui/widget/paint-attribute.cpp:360
+#: ../src/ui/widget/fill-style.cpp:524 ../src/ui/widget/paint-attribute.cpp:360
 msgid "Set gradient on fill"
 msgstr "ભરણ પર ગ્રેડિઅન્ટ સેટ કરો"
 
-#: ../src/ui/widget/fill-style.cpp:521 ../src/ui/widget/paint-attribute.cpp:360
+#: ../src/ui/widget/fill-style.cpp:524 ../src/ui/widget/paint-attribute.cpp:360
 msgid "Set gradient on stroke"
 msgstr "સ્ટ્રોક પર ગ્રેડિઅન્ટ સેટ કરો"
 
-#: ../src/ui/widget/fill-style.cpp:617 ../src/ui/widget/paint-attribute.cpp:372
+#: ../src/ui/widget/fill-style.cpp:620 ../src/ui/widget/paint-attribute.cpp:372
 #, fuzzy
 msgid "Set mesh on fill"
 msgstr "ભરણ પર નમૂનો સેટ કરો"
 
-#: ../src/ui/widget/fill-style.cpp:617 ../src/ui/widget/paint-attribute.cpp:372
+#: ../src/ui/widget/fill-style.cpp:620 ../src/ui/widget/paint-attribute.cpp:372
 #, fuzzy
 msgid "Set mesh on stroke"
 msgstr "સ્ટ્રોક પર નમૂનો સેટ કરો"
 
-#: ../src/ui/widget/fill-style.cpp:703 ../src/ui/widget/paint-attribute.cpp:348
+#: ../src/ui/widget/fill-style.cpp:706 ../src/ui/widget/paint-attribute.cpp:348
 msgid "Set pattern on fill"
 msgstr "ભરણ પર નમૂનો સેટ કરો"
 
-#: ../src/ui/widget/fill-style.cpp:703 ../src/ui/widget/paint-attribute.cpp:348
+#: ../src/ui/widget/fill-style.cpp:706 ../src/ui/widget/paint-attribute.cpp:348
 msgid "Set pattern on stroke"
 msgstr "સ્ટ્રોક પર નમૂનો સેટ કરો"
 
-#: ../src/ui/widget/fill-style.cpp:733 ../src/ui/widget/paint-attribute.cpp:436
+#: ../src/ui/widget/fill-style.cpp:736 ../src/ui/widget/paint-attribute.cpp:436
 #: ../src/ui/widget/selected-style.cpp:68
 #: ../src/ui/widget/selected-style.cpp:299
 #: ../src/ui/widget/style-swatch.cpp:250
 msgid "Unset fill"
 msgstr "સેટ ન કરેલું ભરણ"
 
-#: ../src/ui/widget/fill-style.cpp:733 ../src/ui/widget/paint-attribute.cpp:436
+#: ../src/ui/widget/fill-style.cpp:736 ../src/ui/widget/paint-attribute.cpp:436
 #: ../src/ui/widget/selected-style.cpp:69
 #: ../src/ui/widget/selected-style.cpp:315
 #: ../src/ui/widget/style-swatch.cpp:250
@@ -40540,7 +40543,7 @@ msgstr "લાંબી વિવિધતા:"
 msgid "Controls the glyph’s feature variation"
 msgstr ""
 
-#: ../src/ui/widget/gradient-editor.cpp:319
+#: ../src/ui/widget/gradient-editor.cpp:318
 #, fuzzy
 msgid "Rotate gradient"
 msgstr "ગ્રેડિઅન્ટ ઊલટો કરો"
@@ -40566,7 +40569,7 @@ msgid "Edit gradient"
 msgstr "કિરણોત્સર્ગી ગ્રેડિઅન્ટ"
 
 #: ../src/ui/widget/gradient-selector.cpp:176
-#: ../src/ui/widget/paint-selector.cpp:140
+#: ../src/ui/widget/paint-selector.cpp:153
 msgid "Swatch"
 msgstr "સ્વૅચ કરો"
 
@@ -40576,7 +40579,7 @@ msgid "Rename gradient"
 msgstr "ગ્રેડિઅન્ટ ઊલટો કરો"
 
 #: ../src/ui/widget/gradient-vector-selector.cpp:177
-#: ../src/ui/widget/paint-selector.cpp:695
+#: ../src/ui/widget/paint-selector.cpp:760
 msgid "No document selected"
 msgstr "કોઈ દસ્તાવેજ પસંદ કરેલું નથી"
 
@@ -40717,6 +40720,12 @@ msgstr "માર્કર સેટ કરો"
 msgid "Document marker:"
 msgstr "દસ્તાવેજ સાચવવામાં આવ્યું છે."
 
+#: ../src/ui/widget/marker-combo-box.cpp:349
+#, fuzzy
+#| msgid "Color Markers"
+msgid "Recolor Marker"
+msgstr "રંગ માર્કર્સ"
+
 #: ../src/ui/widget/memory.cpp:46
 msgid "Heap"
 msgstr "ઢગલો"
@@ -40779,6 +40788,17 @@ msgstr ""
 msgid "Log capture stopped."
 msgstr ""
 
+#: ../src/ui/widget/multi-marker-color-plate.cpp:68
+#: ../src/ui/widget/multi-marker-color-plate.cpp:78
+#, fuzzy
+#| msgid "Pick the saturation of the color"
+msgid "change saturation for all if hue lock is on"
+msgstr "રંગના સંતૃપ્તિની ચૂંટણી કરો"
+
+#: ../src/ui/widget/multi-marker-color-plate.cpp:101
+msgid "lock hue angles for colors set"
+msgstr ""
+
 #: ../src/ui/widget/object-composite-settings.cpp:124
 #, fuzzy
 msgid "Change blur/blend filter"
@@ -40828,6 +40848,7 @@ msgid "Current page"
 msgstr "ચાલુ સ્તર"
 
 #: ../src/ui/widget/paint-attribute.cpp:46 ../src/ui/widget/style-swatch.cpp:77
+#: ../src/ui/widget/style/paint-order.h:28
 #: ../share/ui/dialog-paint-servers.glade:45 ../share/ui/paint-strip.ui:11
 #: ../share/extensions/frame.inx:25 ../share/extensions/interp_att_g.inx:13
 #: ../share/extensions/markers_strokepaint.inx:17
@@ -40835,6 +40856,7 @@ msgid "Fill"
 msgstr "ભરણ"
 
 #: ../src/ui/widget/paint-attribute.cpp:47 ../src/ui/widget/style-swatch.cpp:78
+#: ../src/ui/widget/style/paint-order.h:27
 #: ../share/ui/dialog-paint-servers.glade:54 ../share/extensions/frame.inx:22
 #: ../share/extensions/markers_strokepaint.inx:21
 msgid "Stroke"
@@ -40916,7 +40938,7 @@ msgid "Set marker"
 msgstr "માર્કર સેટ કરો"
 
 #: ../src/ui/widget/paint-attribute.cpp:621
-#: ../src/ui/widget/stroke-style.cpp:1012
+#: ../src/ui/widget/stroke-style.cpp:976
 #, fuzzy
 msgid "Set stroke width"
 msgstr "સ્ટ્રોક પહોળાઈ પ્રમાણિત કરો"
@@ -40927,19 +40949,19 @@ msgid "Set stroke unit"
 msgstr "સ્ટ્રોક પહોળાઈ પ્રમાણિત કરો"
 
 #: ../src/ui/widget/paint-attribute.cpp:657
-#: ../src/ui/widget/stroke-style.cpp:1133
+#: ../src/ui/widget/stroke-style.cpp:1093
 msgid "Set stroke style"
 msgstr "સ્ટ્રોક શૈલી સેટ કરો"
 
 #: ../src/ui/widget/paint-attribute.cpp:665
-#: ../src/ui/widget/stroke-style.cpp:1076
+#: ../src/ui/widget/stroke-style.cpp:1040
 #, fuzzy
 msgid "Set stroke miter"
 msgstr "સ્ટ્રોક શૈલી સેટ કરો"
 
 #: ../src/ui/widget/paint-attribute.cpp:671
 #: ../src/ui/widget/selected-style.cpp:903
-#: ../src/ui/widget/stroke-style.cpp:256 ../src/ui/widget/style-swatch.cpp:259
+#: ../src/ui/widget/stroke-style.cpp:257 ../src/ui/widget/style-swatch.cpp:259
 #: ../src/ui/widget/style-swatch.cpp:262
 #, fuzzy
 msgid "Hairline"
@@ -40970,100 +40992,110 @@ msgstr "ઝાંખપ બદલો"
 msgid "Set blending mode"
 msgstr "ઝાંખપ બદલો"
 
-#: ../src/ui/widget/paint-selector.cpp:129 ../src/ui/widget/paint-switch.cpp:88
+#: ../src/ui/widget/paint-selector.cpp:142 ../src/ui/widget/paint-switch.cpp:88
 msgid "No paint"
 msgstr "કોઈ પેંટ નથી"
 
-#: ../src/ui/widget/paint-selector.cpp:130 ../src/ui/widget/paint-switch.cpp:80
+#: ../src/ui/widget/paint-selector.cpp:143 ../src/ui/widget/paint-switch.cpp:80
 msgid "Flat color"
 msgstr "સપાટ રંગ"
 
-#: ../src/ui/widget/paint-selector.cpp:132 ../share/ui/gradient-edit.glade:53
+#: ../src/ui/widget/paint-selector.cpp:145 ../share/ui/gradient-edit.glade:53
 msgid "Linear gradient"
 msgstr "રેખામય ગ્રેડિઅન્ટ"
 
-#: ../src/ui/widget/paint-selector.cpp:134 ../share/ui/gradient-edit.glade:61
+#: ../src/ui/widget/paint-selector.cpp:147 ../share/ui/gradient-edit.glade:61
 msgid "Radial gradient"
 msgstr "કિરણોત્સર્ગી ગ્રેડિઅન્ટ"
 
-#: ../src/ui/widget/paint-selector.cpp:137
+#: ../src/ui/widget/paint-selector.cpp:150
 #, fuzzy
 msgid "Mesh gradient"
 msgstr "ગ્રેડિઅન્ટ્સ ખસેડો"
 
-#: ../src/ui/widget/paint-selector.cpp:139
+#: ../src/ui/widget/paint-selector.cpp:152
 #: ../src/ui/widget/selected-style.cpp:72
 #: ../src/ui/widget/selected-style.cpp:73 ../src/ui/widget/style-swatch.cpp:225
 #: ../share/ui/dash-selector.ui:47
 msgid "Pattern"
 msgstr "નમૂનો"
 
-#: ../src/ui/widget/paint-selector.cpp:142
+#: ../src/ui/widget/paint-selector.cpp:155
 msgid "Unset paint (make it undefined so it can be inherited)"
 msgstr "સેટ ન કરેલો પેંટ (એને અપરિભાષિત કરો જેથી એ મેળવી શકાશે)"
 
-#: ../src/ui/widget/paint-selector.cpp:153
+#: ../src/ui/widget/paint-selector.cpp:166
 msgid ""
 "Any path self-intersections or subpaths create holes in the fill (fill-rule: "
 "evenodd)"
 msgstr "કોઈપણ પથ સ્વયં-વિચ્છેદનો અથવા ઉપપથો ભરણમાં કાણાં બનાવે છે (ભરણ-નિયમ: સમવિષમ)"
 
 #. TRANSLATORS: for info, see http://www.w3.org/TR/2000/CR-SVG-20000802/painting.html#FillRuleProperty
-#: ../src/ui/widget/paint-selector.cpp:164
+#: ../src/ui/widget/paint-selector.cpp:177
 msgid ""
 "Fill is solid unless a subpath is counterdirectional (fill-rule: nonzero)"
 msgstr "ભરણ ઘનપદાર્થ છે જ્યાંસુધી કોઈ ઉપપથ ઊલટીદિશામાં ન હોય (ભરણ-નિયમ: શૂન્યનહીં)"
 
-#: ../src/ui/widget/paint-selector.cpp:415
+#: ../src/ui/widget/paint-selector.cpp:206
+#, fuzzy
+msgid "Recolor Selection"
+msgstr "પસંદકર્તા"
+
+#: ../src/ui/widget/paint-selector.cpp:476
 #, fuzzy
 msgid "<b>No objects</b>"
 msgstr "<b>ઑબ્જેક્ટ્સમાં સ્નૅપ કરો</b>"
 
-#: ../src/ui/widget/paint-selector.cpp:423
+#: ../src/ui/widget/paint-selector.cpp:484
 #, fuzzy
 msgid "<b>Multiple styles</b>"
 msgstr "એકાધિક શૈલીઓ"
 
-#: ../src/ui/widget/paint-selector.cpp:431
+#: ../src/ui/widget/paint-selector.cpp:492
 #, fuzzy
 msgid "<b>Paint is undefined</b>"
 msgstr "પેંટ અપરિભાષિત છે"
 
-#: ../src/ui/widget/paint-selector.cpp:439
+#: ../src/ui/widget/paint-selector.cpp:500
 #, fuzzy
 msgid "<b>No paint</b>"
 msgstr "<b>પાઠમાંનું અંતર</b>"
 
-#: ../src/ui/widget/paint-selector.cpp:502
+#: ../src/ui/widget/paint-selector.cpp:565
 #, fuzzy
 msgid "<b>Flat color</b>"
 msgstr "સપાટ રંગ"
 
-#: ../src/ui/widget/paint-selector.cpp:566
+#: ../src/ui/widget/paint-selector.cpp:631
 #, fuzzy
 msgid "<b>Linear gradient</b>"
 msgstr "રેખામય ગ્રેડિઅન્ટ"
 
-#: ../src/ui/widget/paint-selector.cpp:570
+#: ../src/ui/widget/paint-selector.cpp:635
 #, fuzzy
 msgid "<b>Radial gradient</b>"
 msgstr "કિરણોત્સર્ગી ગ્રેડિઅન્ટ"
 
-#: ../src/ui/widget/paint-selector.cpp:812
+#: ../src/ui/widget/paint-selector.cpp:877
 msgid "Use the <b>Mesh tool</b> to modify the mesh."
 msgstr ""
 
-#: ../src/ui/widget/paint-selector.cpp:822
+#: ../src/ui/widget/paint-selector.cpp:888
 #, fuzzy
 msgid "<b>Mesh fill</b>"
 msgstr "સ્વૅચ ભરણ"
 
-#: ../src/ui/widget/paint-selector.cpp:961
+#: ../src/ui/widget/paint-selector.cpp:1003
+#, fuzzy
+msgid "Recolor Pattern"
+msgstr "નમૂ_નામાં ઑબ્જેક્ટ્સ"
+
+#: ../src/ui/widget/paint-selector.cpp:1031
 #, fuzzy
 msgid "<b>Hatch fill</b>"
 msgstr "સ્વૅચ ભરણ"
 
-#: ../src/ui/widget/paint-selector.cpp:1069
+#: ../src/ui/widget/paint-selector.cpp:1141
 #, fuzzy
 msgid "<b>Swatch fill</b>"
 msgstr "સ્વૅચ ભરણ"
@@ -41225,6 +41257,28 @@ msgid ""
 "random numbers."
 msgstr ""
 "યાદૃચ્છિક નંબર જનરેટરને ફરી સીડ કરો; આનાથી યાદૃચ્છિક સંખ્યાઓની એક અલગ શ્રેણી બને છે."
+
+#: ../src/ui/widget/recolor-art.cpp:247
+#, fuzzy
+#| msgid "Change gradient stop color"
+msgid "Change item color"
+msgstr "ગ્રેડિઅન્ટ વિરામ રંગ બદલો"
+
+#: ../src/ui/widget/recolor-art.cpp:290
+#, fuzzy
+msgid "<b>Selected Color</b>"
+msgstr "સપાટ રંગ"
+
+#: ../src/ui/widget/recolor-art.cpp:429
+#, fuzzy
+#| msgid "Change swatch color"
+msgid "changed Item color"
+msgstr "સ્વૅચ રંગ બદલો"
+
+#: ../src/ui/widget/recolor-art.cpp:429
+#, fuzzy
+msgid "Recolor items"
+msgstr "ફિલ્ટર કાઢી નાખો"
 
 #: ../src/ui/widget/registered-widget.cpp:615
 #, fuzzy
@@ -41663,46 +41717,46 @@ msgstr "<b>સ્ટ્રોક પહોળાઈ</b>બંધબેસતી 
 #. TRANSLATORS: Bevel join: joining lines with a blunted (flattened) corner.
 #. For an example, draw a triangle with a large stroke width and modify the
 #. "Join" option (in the Fill and Stroke dialog).
-#: ../src/ui/widget/stroke-options.cpp:36 ../src/ui/widget/stroke-style.cpp:361
+#: ../src/ui/widget/stroke-options.cpp:36 ../src/ui/widget/stroke-style.cpp:397
 msgid "Bevel join"
 msgstr "બેવેલ જોડો"
 
 #. TRANSLATORS: Round join: joining lines with a rounded corner.
 #. For an example, draw a triangle with a large stroke width and modify the
 #. "Join" option (in the Fill and Stroke dialog).
-#: ../src/ui/widget/stroke-options.cpp:37 ../src/ui/widget/stroke-style.cpp:369
+#: ../src/ui/widget/stroke-options.cpp:37 ../src/ui/widget/stroke-style.cpp:405
 msgid "Round join"
 msgstr "ગોળ જોડો"
 
 #. TRANSLATORS: Miter join: joining lines with a sharp (pointed) corner.
 #. For an example, draw a triangle with a large stroke width and modify the
 #. "Join" option (in the Fill and Stroke dialog).
-#: ../src/ui/widget/stroke-options.cpp:38 ../src/ui/widget/stroke-style.cpp:377
+#: ../src/ui/widget/stroke-options.cpp:38 ../src/ui/widget/stroke-style.cpp:413
 msgid "Miter join"
 msgstr "માઇટર જોડો"
 
 #. TRANSLATORS: cap type specifies the shape for the ends of lines
 #. TRANSLATORS: cap type specifies the shape for the ends of lines
 #. spw_label(t, _("_Cap:"), 0, i);
-#: ../src/ui/widget/stroke-options.cpp:42 ../src/ui/widget/stroke-style.cpp:402
+#: ../src/ui/widget/stroke-options.cpp:42 ../src/ui/widget/stroke-style.cpp:353
 #, fuzzy
 msgid "Cap"
 msgstr "કૅપ્સ:"
 
 #. TRANSLATORS: Round cap: the line shape extends beyond the end point of the
 #. line; the ends of the line are rounded
-#: ../src/ui/widget/stroke-options.cpp:44 ../src/ui/widget/stroke-style.cpp:420
+#: ../src/ui/widget/stroke-options.cpp:44 ../src/ui/widget/stroke-style.cpp:371
 msgid "Round cap"
 msgstr "ગોળાકાર ટોપી"
 
 #. TRANSLATORS: Square cap: the line shape extends beyond the end point of the
 #. line; the ends of the line are square
-#: ../src/ui/widget/stroke-options.cpp:45 ../src/ui/widget/stroke-style.cpp:427
+#: ../src/ui/widget/stroke-options.cpp:45 ../src/ui/widget/stroke-style.cpp:378
 msgid "Square cap"
 msgstr "ચોરસ ટોપી"
 
 #. TRANSLATORS: Paint order determines the order the 'fill', 'stroke', and 'markers are painted.
-#: ../src/ui/widget/stroke-options.cpp:49 ../src/ui/widget/stroke-style.cpp:433
+#: ../src/ui/widget/stroke-options.cpp:49 ../src/ui/widget/stroke-style.cpp:440
 #, fuzzy
 #| msgid "Order:"
 msgid "Order"
@@ -41737,35 +41791,35 @@ msgstr "_પ્રારંભિક માર્કર્સ:"
 msgid "Markers, Stroke, Fill"
 msgstr ""
 
-#: ../src/ui/widget/stroke-style.cpp:244 ../share/ui/paint-attribute.ui:12
+#: ../src/ui/widget/stroke-style.cpp:245 ../share/ui/paint-attribute.ui:12
 msgid "Stroke width"
 msgstr "સ્ટ્રોક પહોળાઈ"
 
-#: ../src/ui/widget/stroke-style.cpp:246
+#: ../src/ui/widget/stroke-style.cpp:247
 #, fuzzy
 msgctxt "Stroke width"
 msgid "_Width"
 msgstr "_પહોળાઈ:"
 
-#: ../src/ui/widget/stroke-style.cpp:272
+#: ../src/ui/widget/stroke-style.cpp:273
 #, fuzzy
 msgid "Dashes"
 msgstr "ડૅશ:"
 
-#: ../src/ui/widget/stroke-style.cpp:307
+#: ../src/ui/widget/stroke-style.cpp:308
 #, fuzzy
 msgid "_Pattern"
 msgstr "નમૂનો"
 
-#: ../src/ui/widget/stroke-style.cpp:308
+#: ../src/ui/widget/stroke-style.cpp:309
 msgid "Repeating \"dash gap ...\" pattern"
 msgstr ""
 
-#: ../src/ui/widget/stroke-style.cpp:322
+#: ../src/ui/widget/stroke-style.cpp:324
 msgid "Start Markers are drawn on the first node of a path or shape"
 msgstr "પ્રારંભિક માર્કર્સ પથ અથવા આકારનાં પહેલાં નોડ પર દોરવામાં આવે છે"
 
-#: ../src/ui/widget/stroke-style.cpp:330
+#: ../src/ui/widget/stroke-style.cpp:333
 msgid ""
 "Mid Markers are drawn on every node of a path or shape except the first and "
 "last nodes"
@@ -41773,50 +41827,20 @@ msgstr ""
 "મધ્ય માર્કર્સ પથ અથવા આકારનો પહેલો અને છેલ્લો નોડ છોડીને બાકી બધાં નોડ્સ પર દોરવામાં આવે "
 "છે"
 
-#: ../src/ui/widget/stroke-style.cpp:338
+#: ../src/ui/widget/stroke-style.cpp:342
 msgid "End Markers are drawn on the last node of a path or shape"
 msgstr "અંત માર્કર્સ પથ અથવા આકારનાં છેલ્લાં નોડ પર દોરવામાં આવે છે"
 
-#: ../src/ui/widget/stroke-style.cpp:441
-#, fuzzy
-msgid "1.Fill, 2.Stroke, 3.Markers"
-msgstr "_પ્રારંભિક માર્કર્સ:"
-
-#: ../src/ui/widget/stroke-style.cpp:445
-#, fuzzy
-msgid "1.Stroke, 2.Fill, 3.Markers"
-msgstr "_પ્રારંભિક માર્કર્સ:"
-
-#: ../src/ui/widget/stroke-style.cpp:449
-#, fuzzy
-msgid "1.Fill, 2.Markers, 3.Stroke"
-msgstr "_ભરણ અને સ્ટ્રોક..."
-
-#: ../src/ui/widget/stroke-style.cpp:457
-#, fuzzy
-msgid "1.Markers, 2.Fill, 3.Stroke"
-msgstr "_ભરણ અને સ્ટ્રોક..."
-
-#: ../src/ui/widget/stroke-style.cpp:461
-#, fuzzy
-msgid "1.Stroke, 2.Markers, 3.Fill"
-msgstr "_પ્રારંભિક માર્કર્સ:"
-
-#: ../src/ui/widget/stroke-style.cpp:465
-#, fuzzy
-msgid "1.Markers, 2.Stroke, 3.Fill"
-msgstr "_ભરણ અને સ્ટ્રોક..."
-
-#: ../src/ui/widget/stroke-style.cpp:594
+#: ../src/ui/widget/stroke-style.cpp:583
 msgid "Set markers"
 msgstr "માર્કર સેટ કરો"
 
-#: ../src/ui/widget/stroke-style.cpp:642
+#: ../src/ui/widget/stroke-style.cpp:631
 #, fuzzy
 msgid "Remove hairline stroke"
 msgstr "સ્ટ્રોક કાઢી નાખો"
 
-#: ../src/ui/widget/stroke-style.cpp:1054
+#: ../src/ui/widget/stroke-style.cpp:1018
 #, fuzzy
 msgid "Set stroke dash"
 msgstr "સ્ટ્રોક સેટ કરો"
@@ -41878,6 +41902,21 @@ msgstr ""
 #, fuzzy, c-format
 msgid "Opacity: %2.1f %%"
 msgstr "અપારદર્શકતા: %.3g"
+
+#: ../src/ui/widget/style/paint-order.h:26
+msgid "Arrows, markers and points"
+msgstr ""
+
+#: ../src/ui/widget/style/paint-order.h:27
+#, fuzzy
+#| msgid "Hide lines behind the sphere"
+msgid "The border line around the shape"
+msgstr "ગોળાની પાછળ લીટીઓ છુપાવો"
+
+#: ../src/ui/widget/style/paint-order.h:28
+#, fuzzy
+msgid "The content of the shape"
+msgstr "ડૉક કરેલાં આયટમનું ઓરિએન્ટેશન"
 
 #: ../src/ui/widget/swatch-editor.cpp:51
 #, fuzzy
@@ -46983,6 +47022,21 @@ msgstr "ઝૂમ 1:_2"
 msgid "Zoom 2-1"
 msgstr "_ઝૂમ 2:1"
 
+#: ../share/ui/widget-recolor.ui:108
+#, fuzzy
+msgid "Color List"
+msgstr "રંગીન છાયાંકન"
+
+#: ../share/ui/widget-recolor.ui:139
+#, fuzzy
+msgid "Color Wheel"
+msgstr "રંગો:"
+
+#: ../share/ui/widget-recolor.ui:159
+#, fuzzy
+msgid "Live Preview"
+msgstr "જીવંત પૂર્વદૃશ્ય"
+
 #: ../share/extensions/barcode/Base.py:49
 msgid "Error encoding '{}' as {} barcode: {}\n"
 msgstr ""
@@ -47304,14 +47358,14 @@ msgstr ""
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:112
 msgid ""
-"{} is now a method in the SvgDocumentElement class. Use `self.svg."
-"get_current_layer()` instead."
+"{} is now a method in the SvgDocumentElement class. Use "
+"`self.svg.get_current_layer()` instead."
 msgstr ""
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:123
 msgid ""
-"{} is now a method in the SvgDocumentElement class. Use `self.svg."
-"get_center_position()` instead."
+"{} is now a method in the SvgDocumentElement class. Use "
+"`self.svg.get_center_position()` instead."
 msgstr ""
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:134
@@ -47333,14 +47387,14 @@ msgstr ""
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:160
 msgid ""
-"{} is now a method in the SvgDocumentElement class. Use `self.svg."
-"getElementById(eid)` instead."
+"{} is now a method in the SvgDocumentElement class. Use "
+"`self.svg.getElementById(eid)` instead."
 msgstr ""
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:170
 msgid ""
-"{} is now a new method in the SvgDocumentElement class. Use `self.svg."
-"getElement(path)` instead."
+"{} is now a new method in the SvgDocumentElement class. Use "
+"`self.svg.getElement(path)` instead."
 msgstr ""
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:179
@@ -47349,14 +47403,14 @@ msgstr ""
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:187
 msgid ""
-"{} is now a property of the SvgDocumentElement class. Use `self.svg."
-"namedview` to access this element."
+"{} is now a property of the SvgDocumentElement class. Use "
+"`self.svg.namedview` to access this element."
 msgstr ""
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:199
 msgid ""
-"{} is now a method of the namedview element object. Use `self.svg.namedview."
-"add(Guide().move_to(x, y, a))` instead."
+"{} is now a method of the namedview element object. Use "
+"`self.svg.namedview.add(Guide().move_to(x, y, a))` instead."
 msgstr ""
 
 #
@@ -47375,8 +47429,8 @@ msgstr ""
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:236
 msgid ""
-"{} is now a method in the SvgDocumentElement class.  Use `self.svg."
-"get_unique_id(old_id)` instead."
+"{} is now a method in the SvgDocumentElement class.  Use "
+"`self.svg.get_unique_id(old_id)` instead."
 msgstr ""
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:246
@@ -47399,20 +47453,20 @@ msgstr ""
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:276
 msgid ""
-"{} is now a method in the SvgDocumentElement class. Use `self.svg."
-"unittouu(str)` instead."
+"{} is now a method in the SvgDocumentElement class. Use "
+"`self.svg.unittouu(str)` instead."
 msgstr ""
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:286
 msgid ""
-"{} is now a method in the SvgDocumentElement class. Use `self.svg."
-"uutounit(value, unit)` instead."
+"{} is now a method in the SvgDocumentElement class. Use "
+"`self.svg.uutounit(value, unit)` instead."
 msgstr ""
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:296
 msgid ""
-"{} is now a method in the SvgDocumentElement class. Use `self.svg."
-"add_unit(value)` instead."
+"{} is now a method in the SvgDocumentElement class. Use "
+"`self.svg.add_unit(value)` instead."
 msgstr ""
 
 #: ../share/extensions/inkex/elements/_image.py:79
@@ -51129,8 +51183,8 @@ msgstr "સારાંશ"
 #: ../share/extensions/jessyink_summary.inx:7
 msgid ""
 "This extension allows you to obtain information about the JessyInk script, "
-"effects and transitions contained in this SVG file. Please see code.google."
-"com/p/jessyink for more details."
+"effects and transitions contained in this SVG file. Please see "
+"code.google.com/p/jessyink for more details."
 msgstr ""
 "આ વિસ્તારણ તમને આ SVG ફાઇલમાં સમાવિષ્ટ JessyInk સ્ક્રિપ્ટ, પ્રભાવો અને સંક્રમણ વિશે "
 "જાણકારી મેળવવાં દે છે. વધુ વિગતો માટે કૃપયા code.google.com/p/jessyink જુઓ."
@@ -51194,11 +51248,11 @@ msgstr "દૃશ્યો કાઢી નાખો"
 
 #: ../share/extensions/jessyink_uninstall.inx:16
 msgid ""
-"This extension allows you to uninstall the JessyInk script. Please see code."
-"google.com/p/jessyink for more details."
+"This extension allows you to uninstall the JessyInk script. Please see "
+"code.google.com/p/jessyink for more details."
 msgstr ""
-"આ વિસ્તારણ તમને JessyInk લિપિ વિસ્થાપિત કરવાં દે છે. વધુ વિગતો માટે કૃપયા code.google."
-"com/p/jessyink જુઓ."
+"આ વિસ્તારણ તમને JessyInk લિપિ વિસ્થાપિત કરવાં દે છે. વધુ વિગતો માટે કૃપયા "
+"code.google.com/p/jessyink જુઓ."
 
 #: ../share/extensions/jessyink_video.inx:3
 msgid "Video"
@@ -52209,8 +52263,8 @@ msgstr ""
 "જીકોડટૂલ્સ પ્લગ-ઇન: પથોને જીકોડમાં રૂપાંતરિત કરે છે (ગોળાકાર ઉમેરાનો ઉપયોગ કરીને), ઑફસેટ "
 "પથો બનાવે છે અને શંકું કટર્સનો ઉપયોગ કરીને તીક્ષ્ણ ખૂણાઓ કોતરે છે. આ પ્લગ-ઇન જરૂર હોય ત્યારે "
 "ગોળાકાર ઉમેરા અથવા રેખામય ગતિનો ઉપયોગ કરીને પથો માટે જીકોડની ગણતરી કરે છે. "
-"ટ્યૂટોરિયલ્સ, મૅન્યુઅલ્સ અને સમર્થન ઇંગ્લિશ સમર્થન ફોરમ પર મળી શકે છે: http://www.cnc-club."
-"ru/gcodetools અને રશિયન સમર્થન ફોરમ: http://www.cnc-club.ru/gcodetoolsru "
+"ટ્યૂટોરિયલ્સ, મૅન્યુઅલ્સ અને સમર્થન ઇંગ્લિશ સમર્થન ફોરમ પર મળી શકે છે: http://www.cnc-"
+"club.ru/gcodetools અને રશિયન સમર્થન ફોરમ: http://www.cnc-club.ru/gcodetoolsru "
 "ક્રેડિટ્સ: નિક ડ્રોબચેન્કો, લૅડિમિર કાલયેવ, જૉન બ્રૂકર, હેન્રી નિકોલસ. જીકોડટૂલ્સ આવૃત્તી. "
 "1.6.01"
 
@@ -52759,8 +52813,8 @@ msgstr "Z ઊંડાણ:"
 #, fuzzy
 msgid ""
 "\n"
-"Orientation points are used to calculate transformation (offset,scale,mirror,"
-"rotation in XY plane) of the path.\n"
+"Orientation points are used to calculate transformation "
+"(offset,scale,mirror,rotation in XY plane) of the path.\n"
 "3-points mode only: do not put all three into one line (use 2-points mode "
 "instead).\n"
 "\n"
@@ -52847,8 +52901,8 @@ msgstr "ઓરિએન્ટેશન બિંદુઓ"
 #, fuzzy
 msgid ""
 "\n"
-"Orientation points are used to calculate transformation (offset,scale,mirror,"
-"rotation in XY plane) of the path.\n"
+"Orientation points are used to calculate transformation "
+"(offset,scale,mirror,rotation in XY plane) of the path.\n"
 "3-points mode only: do not put all three into one line (use 2-points mode "
 "instead).\n"
 "You can modify Z surface, Z depth values later using text tool (3rd "
@@ -52890,8 +52944,8 @@ msgstr ""
 "જીકોડટૂલ્સ પ્લગ-ઇન: પથોને જીકોડમાં રૂપાંતરિત કરે છે (ગોળાકાર ઉમેરાનો ઉપયોગ કરીને), ઑફસેટ "
 "પથો બનાવે છે અને શંકું કટર્સનો ઉપયોગ કરીને તીક્ષ્ણ ખૂણાઓ કોતરે છે. આ પ્લગ-ઇન જરૂર હોય ત્યારે "
 "ગોળાકાર ઉમેરા અથવા રેખામય ગતિનો ઉપયોગ કરીને પથો માટે જીકોડની ગણતરી કરે છે. "
-"ટ્યૂટોરિયલ્સ, મૅન્યુઅલ્સ અને સમર્થન ઇંગ્લિશ સમર્થન ફોરમ પર મળી શકે છે: http://www.cnc-club."
-"ru/gcodetools અને રશિયન સમર્થન ફોરમ: http://www.cnc-club.ru/gcodetoolsru "
+"ટ્યૂટોરિયલ્સ, મૅન્યુઅલ્સ અને સમર્થન ઇંગ્લિશ સમર્થન ફોરમ પર મળી શકે છે: http://www.cnc-"
+"club.ru/gcodetools અને રશિયન સમર્થન ફોરમ: http://www.cnc-club.ru/gcodetoolsru "
 "ક્રેડિટ્સ: નિક ડ્રોબચેન્કો, લૅડિમિર કાલયેવ, જૉન બ્રૂકર, હેન્રી નિકોલસ. જીકોડટૂલ્સ આવૃત્તી. "
 "1.6.01"
 
@@ -53058,8 +53112,8 @@ msgstr ""
 "જીકોડટૂલ્સ પ્લગ-ઇન: પથોને જીકોડમાં રૂપાંતરિત કરે છે (ગોળાકાર ઉમેરાનો ઉપયોગ કરીને), ઑફસેટ "
 "પથો બનાવે છે અને શંકું કટર્સનો ઉપયોગ કરીને તીક્ષ્ણ ખૂણાઓ કોતરે છે. આ પ્લગ-ઇન જરૂર હોય ત્યારે "
 "ગોળાકાર ઉમેરા અથવા રેખામય ગતિનો ઉપયોગ કરીને પથો માટે જીકોડની ગણતરી કરે છે. "
-"ટ્યૂટોરિયલ્સ, મૅન્યુઅલ્સ અને સમર્થન ઇંગ્લિશ સમર્થન ફોરમ પર મળી શકે છે: http://www.cnc-club."
-"ru/gcodetools અને રશિયન સમર્થન ફોરમ: http://www.cnc-club.ru/gcodetoolsru "
+"ટ્યૂટોરિયલ્સ, મૅન્યુઅલ્સ અને સમર્થન ઇંગ્લિશ સમર્થન ફોરમ પર મળી શકે છે: http://www.cnc-"
+"club.ru/gcodetools અને રશિયન સમર્થન ફોરમ: http://www.cnc-club.ru/gcodetoolsru "
 "ક્રેડિટ્સ: નિક ડ્રોબચેન્કો, લૅડિમિર કાલયેવ, જૉન બ્રૂકર, હેન્રી નિકોલસ. જીકોડટૂલ્સ આવૃત્તી. "
 "1.6.01"
 
@@ -57125,6 +57179,30 @@ msgstr ""
 #: ../share/ui/units.xml:151
 msgid "Half of font height"
 msgstr ""
+
+#, fuzzy
+#~ msgid "1.Fill, 2.Stroke, 3.Markers"
+#~ msgstr "_પ્રારંભિક માર્કર્સ:"
+
+#, fuzzy
+#~ msgid "1.Stroke, 2.Fill, 3.Markers"
+#~ msgstr "_પ્રારંભિક માર્કર્સ:"
+
+#, fuzzy
+#~ msgid "1.Fill, 2.Markers, 3.Stroke"
+#~ msgstr "_ભરણ અને સ્ટ્રોક..."
+
+#, fuzzy
+#~ msgid "1.Markers, 2.Fill, 3.Stroke"
+#~ msgstr "_ભરણ અને સ્ટ્રોક..."
+
+#, fuzzy
+#~ msgid "1.Stroke, 2.Markers, 3.Fill"
+#~ msgstr "_પ્રારંભિક માર્કર્સ:"
+
+#, fuzzy
+#~ msgid "1.Markers, 2.Stroke, 3.Fill"
+#~ msgstr "_ભરણ અને સ્ટ્રોક..."
 
 #, fuzzy
 #~ msgid "Angle X/Y:"
@@ -61303,10 +61381,6 @@ msgstr ""
 #~ msgstr "SIOX અગ્રભૂમિ ચૂંટણી"
 
 #, fuzzy
-#~ msgid "Live Preview"
-#~ msgstr "જીવંત પૂર્વદૃશ્ય"
-
-#, fuzzy
 #~ msgid "_Update"
 #~ msgstr "અદ્યતન"
 
@@ -61498,10 +61572,6 @@ msgstr ""
 #~ msgstr ""
 #~ "ચૂંટણીમાંના બધાં પથોને પિક્સેલમાં સ્નૅપ કરો. સીમાઓને અર્ધ-બિંદુ અને ભરણોને પૂર્ણ બિંદુઓમાં સ્નૅપ "
 #~ "કરો."
-
-#, fuzzy
-#~ msgid "The orientation of the ruler"
-#~ msgstr "ડૉક કરેલાં આયટમનું ઓરિએન્ટેશન"
 
 #~ msgid "Toggle Subscript"
 #~ msgstr "સબસ્ક્રિપ્ટ ટૉગલ કરો"
@@ -62136,15 +62206,15 @@ msgstr ""
 #~ "only! All other objects will be ignored!\n"
 #~ "Solution 1: press Path->Object to path or Shift+Ctrl+C.\n"
 #~ "Solution 2: Path->Dynamic offset or Ctrl+J.\n"
-#~ "Solution 3: export all contours to PostScript level 2 (File->Save As->."
-#~ "ps) and File->Import this file."
+#~ "Solution 3: export all contours to PostScript level 2 (File->Save As-"
+#~ ">.ps) and File->Import this file."
 #~ msgstr ""
 #~ "આ વિસ્તારણ પથો અને ગતિશીલ ઑફસેટ્સ અને તેમનાં જૂથો સાથે જ કામ કરે છે! બાકી બધાં "
 #~ "ઑબ્જેક્ટ્સની અવગણના કરવામાં આવેશ!\n"
 #~ "ઉકેલ 1: પથ->પથ માટે ઑબ્જેક્ટ અથવા શિફ્ટ+Ctrl+C દબાવો.\n"
 #~ "ઉકેલ 2: પથ->ગતિશીલ ઑફસેટ અથવા Ctrl+J.\n"
-#~ "ઉકેલ 3: બધાં કૉન્ટોર્સ પોસ્ટસ્ક્રિપ્ટ સ્તર 2 ને નિર્યાત કરો (ફાઇલ->આનાં રૂપમાં સાચવો->."
-#~ "ps) અને ફાઇલ->આ ફાઇલ આયાત કરો."
+#~ "ઉકેલ 3: બધાં કૉન્ટોર્સ પોસ્ટસ્ક્રિપ્ટ સ્તર 2 ને નિર્યાત કરો (ફાઇલ->આનાં રૂપમાં સાચવો-"
+#~ ">.ps) અને ફાઇલ->આ ફાઇલ આયાત કરો."
 
 #~ msgid ""
 #~ "Warning! Tool's and default tool's parameter's (%s) types are not the "
@@ -64051,8 +64121,8 @@ msgstr ""
 
 #~ msgid ""
 #~ "Failed to receive the Open Clip Art Library RSS feed. Verify if the "
-#~ "server name is correct in Configuration->Import/Export (e.g.: openclipart."
-#~ "org)"
+#~ "server name is correct in Configuration->Import/Export (e.g.: "
+#~ "openclipart.org)"
 #~ msgstr ""
 #~ "ખુલ્લી ક્લિપ આર્ટ લાયબ્રેરી RSS ફીડ પ્રાપ્ત કરવામાં અસફળ. કૉન્ફિગરેશન->આયાત/નિર્યાતમાં "
 #~ "આપેલું સર્વર નામ બરાબર છે કે નહીં એની ચકાસણી કરી લો (દા.ત.: openclipart.org)"

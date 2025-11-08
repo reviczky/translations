@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape master\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2025-11-07 20:09+0000\n"
+"POT-Creation-Date: 2025-11-08 19:49+0000\n"
 "PO-Revision-Date: 2024-10-14 18:02+0700\n"
 "Last-Translator: Andika Triwidada <andika@gmail.com>\n"
 "Language-Team: Indonesian <was.uthm@gmail.com>\n"
@@ -2490,7 +2490,7 @@ msgstr "bulatan besar"
 #. TRANSLATORS: Butt cap: the line shape does not extend beyond the end point
 #. of the line; the ends of the line are square
 #: ../build/share/markers/markers.svg.h:37
-#: ../src/ui/widget/stroke-options.cpp:43 ../src/ui/widget/stroke-style.cpp:413
+#: ../src/ui/widget/stroke-options.cpp:43 ../src/ui/widget/stroke-style.cpp:364
 msgid "Butt cap"
 msgstr "Ujung tumpul"
 
@@ -8560,7 +8560,7 @@ msgstr "Jendela"
 #: ../src/actions/actions-file-window.cpp:148
 #: ../src/ui/dialog/document-properties.cpp:894
 #: ../src/ui/dialog/inkscape-preferences.cpp:3160
-#: ../share/ui/toolbar-commands.ui:13
+#: ../share/ui/toolbar-commands.ui:13 ../share/ui/widget-recolor.ui:50
 msgid "New"
 msgstr "Baru"
 
@@ -9799,8 +9799,8 @@ msgstr "Atur Atribut"
 #: ../src/actions/actions-object.cpp:452
 #, fuzzy
 msgid ""
-"Set or update an attribute of selected objects; usage: object-set-attribute:"
-"attribute name, attribute value;"
+"Set or update an attribute of selected objects; usage: object-set-"
+"attribute:attribute name, attribute value;"
 msgstr ""
 "Atur atau perbarui atribut objek yang dipilih; penggunaan: object-set-"
 "attribute: nama atribut, nilai atribut;"
@@ -9812,8 +9812,8 @@ msgstr "Atur Properti"
 #: ../src/actions/actions-object.cpp:453
 #, fuzzy
 msgid ""
-"Set or update a property on selected objects; usage: object-set-property:"
-"property name, property value;"
+"Set or update a property on selected objects; usage: object-set-"
+"property:property name, property value;"
 msgstr ""
 "Mengatur atau memperbarui properti pada objek yang dipilih; penggunaan: "
 "object-set-property: nama properti, nilai properti;"
@@ -9842,8 +9842,8 @@ msgstr "Atur Properti"
 #: ../src/actions/actions-object.cpp:455
 #, fuzzy
 msgid ""
-"Get the value of a property on selected objects; usage: object-get-property:"
-"property name;"
+"Get the value of a property on selected objects; usage: object-get-"
+"property:property name;"
 msgstr ""
 "Mengatur atau memperbarui properti pada objek yang dipilih; penggunaan: "
 "object-set-property: nama properti, nilai properti;"
@@ -9857,8 +9857,8 @@ msgstr "Hapus atribut"
 #: ../src/actions/actions-object.cpp:456
 #, fuzzy
 msgid ""
-"Remove an attribute on selected objects; usage: object-remove-attribute:"
-"property name;"
+"Remove an attribute on selected objects; usage: object-remove-"
+"attribute:property name;"
 msgstr ""
 "Atur atau perbarui atribut objek yang dipilih; penggunaan: object-set-"
 "attribute: nama atribut, nilai atribut;"
@@ -9872,8 +9872,8 @@ msgstr "Atur Properti"
 #: ../src/actions/actions-object.cpp:457
 #, fuzzy
 msgid ""
-"Remove a property on selected objects; usage: object-remove-property:"
-"property name;"
+"Remove a property on selected objects; usage: object-remove-"
+"property:property name;"
 msgstr ""
 "Mengatur atau memperbarui properti pada objek yang dipilih; penggunaan: "
 "object-set-property: nama properti, nilai properti;"
@@ -12586,12 +12586,12 @@ msgstr "Menghapus panduan"
 msgid "<b>Guideline</b>: %s"
 msgstr "<b>Panduan</b>: %s"
 
-#: ../src/desktop.cpp:400
+#: ../src/desktop.cpp:408
 #, fuzzy
 msgid "No previous transform."
 msgstr "Tidak ada transformasi sebelumnya."
 
-#: ../src/desktop.cpp:421
+#: ../src/desktop.cpp:429
 #, fuzzy
 msgid "No next transform."
 msgstr "Tidak ada transformasi berikutnya."
@@ -13098,8 +13098,9 @@ msgstr "'%s' selesai, memuat hasil..."
 
 #: ../src/extension/extension.cpp:259
 msgid ""
-"  This is caused by an improper .inx file for this extension.  An improper ."
-"inx file could have been caused by a faulty installation of Inkscape."
+"  This is caused by an improper .inx file for this extension.  An "
+"improper .inx file could have been caused by a faulty installation of "
+"Inkscape."
 msgstr ""
 "  Ini disebabkan oleh ekstensi berkas .inx yang tidak betul.  Kesalahan "
 "berkas .inx  kemungkinan disebabkan adanya kesalahan ketika memasang "
@@ -16380,8 +16381,8 @@ msgstr "Hapus teks"
 
 #. TRANSLATORS: None - no marker selected for a path
 #: ../src/extension/internal/pdfinput/pdf-input.h:42
-#: ../src/ui/widget/gradient-editor.cpp:143
-#: ../src/ui/widget/marker-combo-box.cpp:400
+#: ../src/ui/widget/gradient-editor.cpp:142
+#: ../src/ui/widget/marker-combo-box.cpp:418
 #: ../share/ui/extension-pdfinput.glade:12 ../share/ui/menus.ui:527
 #: ../share/extensions/plotter.inx:53
 #: ../share/extensions/raster_output_tiff.inx:9
@@ -17700,7 +17701,7 @@ msgstr "Ubah warna hentian gradiasi"
 msgid "Invert gradient colors"
 msgstr "Tukar balik gradiasi"
 
-#: ../src/gradient-chemistry.cpp:1830 ../src/ui/widget/gradient-editor.cpp:328
+#: ../src/gradient-chemistry.cpp:1830 ../src/ui/widget/gradient-editor.cpp:327
 #, fuzzy
 msgid "Reverse gradient"
 msgstr "Tukar balik gradiasi"
@@ -17943,8 +17944,8 @@ msgstr "Daftar semua tindakan yang tersedia"
 #: ../src/inkscape-application.cpp:653
 #, fuzzy
 msgid ""
-"Create a unique instance of Inkscape with the application ID 'org.inkscape."
-"Inkscape.TAG'"
+"Create a unique instance of Inkscape with the application ID "
+"'org.inkscape.Inkscape.TAG'"
 msgstr ""
 "Buat instans unik Inkscape dengan ID aplikasi 'org.inkscape.Inkscape.TAG'"
 
@@ -22120,7 +22121,7 @@ msgstr "Menentukan jumlah langkah dari awal sampai akhir"
 #. TRANSLATORS: The line join style specifies the shape to be used at the
 #. corners of paths. It can be "miter", "round" or "bevel".
 #: ../src/live_effects/lpe-powerstroke.cpp:162
-#: ../src/ui/widget/stroke-options.cpp:35 ../src/ui/widget/stroke-style.cpp:349
+#: ../src/ui/widget/stroke-options.cpp:35 ../src/ui/widget/stroke-style.cpp:385
 msgid "Join"
 msgstr "Gabungkan"
 
@@ -22130,7 +22131,7 @@ msgid "Miter limit"
 msgstr "Batas run_cing:"
 
 #: ../src/live_effects/lpe-powerstroke.cpp:163
-#: ../src/ui/widget/stroke-options.cpp:60 ../src/ui/widget/stroke-style.cpp:389
+#: ../src/ui/widget/stroke-options.cpp:60 ../src/ui/widget/stroke-style.cpp:429
 msgid "Maximum length of the miter (in units of stroke width)"
 msgstr "Panjang maksimum dari keruncingan (dalam satuan lebar sapuan)"
 
@@ -24696,7 +24697,7 @@ msgstr "Semua pola"
 msgid "Dip pen"
 msgstr "Nomor pena"
 
-#: ../src/preferences-skeleton.h:552
+#: ../src/preferences-skeleton.h:552 ../src/ui/widget/style/paint-order.h:26
 msgid "Marker"
 msgstr "Penanda"
 
@@ -25264,8 +25265,8 @@ msgstr ""
 
 #: ../src/selection-chemistry.cpp:2859
 msgid ""
-"The object you're trying to select is <b>not visible</b> (it is in &lt;"
-"defs&gt;)"
+"The object you're trying to select is <b>not visible</b> (it is in "
+"&lt;defs&gt;)"
 msgstr ""
 "Obyek yang anda coba pilih <b>tidak tampakj</b> (ini ada dalam &lt;defs&gt;)"
 
@@ -28003,7 +28004,7 @@ msgstr "Simbol"
 #. TRANSLATORS: Path markers are an SVG feature that allows you to attach arbitrary shapes
 #. (arrowheads, bullets, faces, whatever) to the start, end, or middle nodes of a path.
 #: ../src/ui/dialog/document-resources.cpp:957
-#: ../src/ui/widget/stroke-style.cpp:316
+#: ../src/ui/widget/stroke-style.cpp:317
 #: ../share/ui/dialog-document-resources.glade:61
 #: ../share/ui/paint-attribute.ui:79
 msgid "Markers"
@@ -35804,7 +35805,7 @@ msgstr "Pilih sebagai Asli"
 
 #: ../src/ui/dialog/object-attributes.cpp:2028
 #: ../src/ui/dialog/object-attributes.cpp:2038
-#: ../src/ui/dialog/object-attributes.cpp:2057
+#: ../src/ui/dialog/object-attributes.cpp:2057 ../share/ui/widget-recolor.ui:28
 #, fuzzy
 msgid "Original"
 msgstr "Titik asal X"
@@ -36817,13 +36818,15 @@ msgstr "Unit grid"
 #: ../src/ui/dialog/transformation.cpp:450
 #, fuzzy
 msgid ""
-"<small><a href=\"https://www.w3.org/TR/SVG11/coords."
-"html#TransformMatrixDefined\">2D transformation matrix</a> that combines "
-"translation (E,F), scaling (A,D), rotation (A-D) and shearing (B,C).</small>"
+"<small><a href=\"https://www.w3.org/TR/SVG11/"
+"coords.html#TransformMatrixDefined\">2D transformation matrix</a> that "
+"combines translation (E,F), scaling (A,D), rotation (A-D) and shearing (B,C)."
+"</small>"
 msgstr ""
-"<small><a href=\"https://www.w3.org/TR/SVG11/coords."
-"html#TransformMatrixDefined\">Matriks transformasi 2D</a> yang menggabungkan "
-"translasi (E,F), penskalaan (A,D), rotasi (A-D) dan geser (B,C).</small>"
+"<small><a href=\"https://www.w3.org/TR/SVG11/"
+"coords.html#TransformMatrixDefined\">Matriks transformasi 2D</a> yang "
+"menggabungkan translasi (E,F), penskalaan (A,D), rotasi (A-D) dan geser "
+"(B,C).</small>"
 
 #: ../src/ui/dialog/transformation.cpp:826
 #: ../src/ui/dialog/transformation.cpp:837
@@ -38434,12 +38437,12 @@ msgid "None"
 msgstr "Tidak ada"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:407
-#: ../src/ui/widget/gradient-editor.cpp:145
+#: ../src/ui/widget/gradient-editor.cpp:144
 msgid "Reflected"
 msgstr "Dipantulkan"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:408
-#: ../src/ui/widget/gradient-editor.cpp:144
+#: ../src/ui/widget/gradient-editor.cpp:143
 msgid "Direct"
 msgstr "Langsung"
 
@@ -38470,13 +38473,13 @@ msgid "Assign gradient to object"
 msgstr "Terapkan gradiasi ke obyek"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:599
-#: ../src/ui/widget/gradient-editor.cpp:343
+#: ../src/ui/widget/gradient-editor.cpp:342
 #, fuzzy
 msgid "Set gradient repeat"
 msgstr "Pilih gradiasi sapuan"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:700
-#: ../src/ui/widget/gradient-editor.cpp:466
+#: ../src/ui/widget/gradient-editor.cpp:465
 msgid "Change gradient stop offset"
 msgstr "Geser hentian gradiasi"
 
@@ -40439,7 +40442,7 @@ msgstr ""
 "<b>Klik</b> untuk memilih atau membuat teks, <b>seret</b> untuk membuat teks "
 "yang mengalir; lalu ketik."
 
-#: ../src/ui/tools/tool-base.cpp:601
+#: ../src/ui/tools/tool-base.cpp:603
 #, fuzzy
 msgid "<b>Space+mouse move</b> to pan canvas"
 msgstr "<b>Spasi+seret tetikus</b> untuk menggeser kanvas"
@@ -40800,6 +40803,7 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/widget/color-notebook.cpp:98
+#: ../src/ui/widget/multi-marker-color-plate.cpp:42
 #, fuzzy
 msgid "Choose style of color selection"
 msgstr "Tempelkan gaya dari obyek yang disalin ke yang dipilih"
@@ -40822,7 +40826,7 @@ msgstr "Terlalu banyak tinta!"
 msgid "RGB"
 msgstr "RGB 8"
 
-#: ../src/ui/widget/color-page.cpp:34 ../src/ui/widget/gradient-editor.cpp:112
+#: ../src/ui/widget/color-page.cpp:34 ../src/ui/widget/gradient-editor.cpp:111
 #, fuzzy
 msgid "Color wheel"
 msgstr "Warna:"
@@ -40895,64 +40899,64 @@ msgstr "Akhiran"
 msgid "Format"
 msgstr "Format"
 
-#: ../src/ui/widget/fill-style.cpp:295 ../src/ui/widget/paint-attribute.cpp:294
+#: ../src/ui/widget/fill-style.cpp:298 ../src/ui/widget/paint-attribute.cpp:294
 msgid "Change fill rule"
 msgstr "Ubah aturan isian"
 
-#: ../src/ui/widget/fill-style.cpp:368 ../src/ui/widget/fill-style.cpp:447
+#: ../src/ui/widget/fill-style.cpp:371 ../src/ui/widget/fill-style.cpp:450
 #: ../src/ui/widget/paint-attribute.cpp:330
 msgid "Set fill color"
 msgstr "Pilih warna isian"
 
-#: ../src/ui/widget/fill-style.cpp:368 ../src/ui/widget/fill-style.cpp:447
+#: ../src/ui/widget/fill-style.cpp:371 ../src/ui/widget/fill-style.cpp:450
 #: ../src/ui/widget/paint-attribute.cpp:330
 msgid "Set stroke color"
 msgstr "Pilih warna sapuan"
 
-#: ../src/ui/widget/fill-style.cpp:438 ../src/ui/widget/paint-attribute.cpp:282
+#: ../src/ui/widget/fill-style.cpp:441 ../src/ui/widget/paint-attribute.cpp:282
 #: ../src/ui/widget/selected-style.cpp:283
 msgid "Remove fill"
 msgstr "Hapus isian"
 
-#: ../src/ui/widget/fill-style.cpp:438 ../src/ui/widget/paint-attribute.cpp:282
+#: ../src/ui/widget/fill-style.cpp:441 ../src/ui/widget/paint-attribute.cpp:282
 #: ../src/ui/widget/selected-style.cpp:291
 msgid "Remove stroke"
 msgstr "Hapus sapuan"
 
-#: ../src/ui/widget/fill-style.cpp:521 ../src/ui/widget/paint-attribute.cpp:360
+#: ../src/ui/widget/fill-style.cpp:524 ../src/ui/widget/paint-attribute.cpp:360
 msgid "Set gradient on fill"
 msgstr "Pilih gradiasi isian"
 
-#: ../src/ui/widget/fill-style.cpp:521 ../src/ui/widget/paint-attribute.cpp:360
+#: ../src/ui/widget/fill-style.cpp:524 ../src/ui/widget/paint-attribute.cpp:360
 msgid "Set gradient on stroke"
 msgstr "Pilih gradiasi sapuan"
 
-#: ../src/ui/widget/fill-style.cpp:617 ../src/ui/widget/paint-attribute.cpp:372
+#: ../src/ui/widget/fill-style.cpp:620 ../src/ui/widget/paint-attribute.cpp:372
 #, fuzzy
 msgid "Set mesh on fill"
 msgstr "Pilih pola isian"
 
-#: ../src/ui/widget/fill-style.cpp:617 ../src/ui/widget/paint-attribute.cpp:372
+#: ../src/ui/widget/fill-style.cpp:620 ../src/ui/widget/paint-attribute.cpp:372
 #, fuzzy
 msgid "Set mesh on stroke"
 msgstr "Pilih pola sapuan"
 
-#: ../src/ui/widget/fill-style.cpp:703 ../src/ui/widget/paint-attribute.cpp:348
+#: ../src/ui/widget/fill-style.cpp:706 ../src/ui/widget/paint-attribute.cpp:348
 msgid "Set pattern on fill"
 msgstr "Pilih pola isian"
 
-#: ../src/ui/widget/fill-style.cpp:703 ../src/ui/widget/paint-attribute.cpp:348
+#: ../src/ui/widget/fill-style.cpp:706 ../src/ui/widget/paint-attribute.cpp:348
 msgid "Set pattern on stroke"
 msgstr "Pilih pola sapuan"
 
-#: ../src/ui/widget/fill-style.cpp:733 ../src/ui/widget/paint-attribute.cpp:436
+#: ../src/ui/widget/fill-style.cpp:736 ../src/ui/widget/paint-attribute.cpp:436
 #: ../src/ui/widget/selected-style.cpp:68
 #: ../src/ui/widget/selected-style.cpp:299
 #: ../src/ui/widget/style-swatch.cpp:250
 msgid "Unset fill"
 msgstr "Sapuan berbeda"
 
-#: ../src/ui/widget/fill-style.cpp:733 ../src/ui/widget/paint-attribute.cpp:436
+#: ../src/ui/widget/fill-style.cpp:736 ../src/ui/widget/paint-attribute.cpp:436
 #: ../src/ui/widget/selected-style.cpp:69
 #: ../src/ui/widget/selected-style.cpp:315
 #: ../src/ui/widget/style-swatch.cpp:250
@@ -42018,7 +42022,7 @@ msgstr "Variasi panjang:"
 msgid "Controls the glyph’s feature variation"
 msgstr "Mengontrol variasi fitur mesin terbang"
 
-#: ../src/ui/widget/gradient-editor.cpp:319
+#: ../src/ui/widget/gradient-editor.cpp:318
 #, fuzzy
 msgid "Rotate gradient"
 msgstr "Gradiasi linear"
@@ -42044,7 +42048,7 @@ msgid "Edit gradient"
 msgstr "Gradiasi radial"
 
 #: ../src/ui/widget/gradient-selector.cpp:176
-#: ../src/ui/widget/paint-selector.cpp:140
+#: ../src/ui/widget/paint-selector.cpp:153
 msgid "Swatch"
 msgstr "Contoh kecil"
 
@@ -42054,7 +42058,7 @@ msgid "Rename gradient"
 msgstr "Gradiasi linear"
 
 #: ../src/ui/widget/gradient-vector-selector.cpp:177
-#: ../src/ui/widget/paint-selector.cpp:695
+#: ../src/ui/widget/paint-selector.cpp:760
 msgid "No document selected"
 msgstr "Tidak ada dokumen dipilih"
 
@@ -42193,6 +42197,12 @@ msgstr "Pilih penanda"
 msgid "Document marker:"
 msgstr "Dokumen telah disimpan."
 
+#: ../src/ui/widget/marker-combo-box.cpp:349
+#, fuzzy
+#| msgid "Color Markers"
+msgid "Recolor Marker"
+msgstr "Warna Tanda"
+
 #: ../src/ui/widget/memory.cpp:46
 msgid "Heap"
 msgstr "Tumpukan"
@@ -42258,6 +42268,17 @@ msgstr "Pengambilan log dimulai."
 msgid "Log capture stopped."
 msgstr "Pengambilan log dihentikan."
 
+#: ../src/ui/widget/multi-marker-color-plate.cpp:68
+#: ../src/ui/widget/multi-marker-color-plate.cpp:78
+#, fuzzy
+#| msgid "Pick the saturation of the color"
+msgid "change saturation for all if hue lock is on"
+msgstr "Pilih kejenuhan dari warna "
+
+#: ../src/ui/widget/multi-marker-color-plate.cpp:101
+msgid "lock hue angles for colors set"
+msgstr ""
+
 #: ../src/ui/widget/object-composite-settings.cpp:124
 #, fuzzy
 msgid "Change blur/blend filter"
@@ -42304,6 +42325,7 @@ msgid "Current page"
 msgstr "Lapis sekarang"
 
 #: ../src/ui/widget/paint-attribute.cpp:46 ../src/ui/widget/style-swatch.cpp:77
+#: ../src/ui/widget/style/paint-order.h:28
 #: ../share/ui/dialog-paint-servers.glade:45 ../share/ui/paint-strip.ui:11
 #: ../share/extensions/frame.inx:25 ../share/extensions/interp_att_g.inx:13
 #: ../share/extensions/markers_strokepaint.inx:17
@@ -42311,6 +42333,7 @@ msgid "Fill"
 msgstr "Isi"
 
 #: ../src/ui/widget/paint-attribute.cpp:47 ../src/ui/widget/style-swatch.cpp:78
+#: ../src/ui/widget/style/paint-order.h:27
 #: ../share/ui/dialog-paint-servers.glade:54 ../share/extensions/frame.inx:22
 #: ../share/extensions/markers_strokepaint.inx:21
 msgid "Stroke"
@@ -42397,7 +42420,7 @@ msgid "Set marker"
 msgstr "Pilih penanda"
 
 #: ../src/ui/widget/paint-attribute.cpp:621
-#: ../src/ui/widget/stroke-style.cpp:1012
+#: ../src/ui/widget/stroke-style.cpp:976
 #, fuzzy
 msgid "Set stroke width"
 msgstr "Skalakan lebar sapuan"
@@ -42408,19 +42431,19 @@ msgid "Set stroke unit"
 msgstr "Skalakan lebar sapuan"
 
 #: ../src/ui/widget/paint-attribute.cpp:657
-#: ../src/ui/widget/stroke-style.cpp:1133
+#: ../src/ui/widget/stroke-style.cpp:1093
 msgid "Set stroke style"
 msgstr "Pilih gaya sapuan"
 
 #: ../src/ui/widget/paint-attribute.cpp:665
-#: ../src/ui/widget/stroke-style.cpp:1076
+#: ../src/ui/widget/stroke-style.cpp:1040
 #, fuzzy
 msgid "Set stroke miter"
 msgstr "Pilih gaya sapuan"
 
 #: ../src/ui/widget/paint-attribute.cpp:671
 #: ../src/ui/widget/selected-style.cpp:903
-#: ../src/ui/widget/stroke-style.cpp:256 ../src/ui/widget/style-swatch.cpp:259
+#: ../src/ui/widget/stroke-style.cpp:257 ../src/ui/widget/style-swatch.cpp:259
 #: ../src/ui/widget/style-swatch.cpp:262
 #, fuzzy
 msgid "Hairline"
@@ -42453,39 +42476,39 @@ msgstr "Ubah pengaburan"
 msgid "Set blending mode"
 msgstr "Ubah pengaburan"
 
-#: ../src/ui/widget/paint-selector.cpp:129 ../src/ui/widget/paint-switch.cpp:88
+#: ../src/ui/widget/paint-selector.cpp:142 ../src/ui/widget/paint-switch.cpp:88
 msgid "No paint"
 msgstr "Tanpa warna"
 
-#: ../src/ui/widget/paint-selector.cpp:130 ../src/ui/widget/paint-switch.cpp:80
+#: ../src/ui/widget/paint-selector.cpp:143 ../src/ui/widget/paint-switch.cpp:80
 msgid "Flat color"
 msgstr "Warna datar"
 
-#: ../src/ui/widget/paint-selector.cpp:132 ../share/ui/gradient-edit.glade:53
+#: ../src/ui/widget/paint-selector.cpp:145 ../share/ui/gradient-edit.glade:53
 msgid "Linear gradient"
 msgstr "Gradiasi linear"
 
-#: ../src/ui/widget/paint-selector.cpp:134 ../share/ui/gradient-edit.glade:61
+#: ../src/ui/widget/paint-selector.cpp:147 ../share/ui/gradient-edit.glade:61
 msgid "Radial gradient"
 msgstr "Gradiasi radial"
 
-#: ../src/ui/widget/paint-selector.cpp:137
+#: ../src/ui/widget/paint-selector.cpp:150
 #, fuzzy
 msgid "Mesh gradient"
 msgstr "Pindah gradiasi"
 
-#: ../src/ui/widget/paint-selector.cpp:139
+#: ../src/ui/widget/paint-selector.cpp:152
 #: ../src/ui/widget/selected-style.cpp:72
 #: ../src/ui/widget/selected-style.cpp:73 ../src/ui/widget/style-swatch.cpp:225
 #: ../share/ui/dash-selector.ui:47
 msgid "Pattern"
 msgstr "Pola"
 
-#: ../src/ui/widget/paint-selector.cpp:142
+#: ../src/ui/widget/paint-selector.cpp:155
 msgid "Unset paint (make it undefined so it can be inherited)"
 msgstr "Hilangkan cat (diubah menjadi tidak didefinisikan)"
 
-#: ../src/ui/widget/paint-selector.cpp:153
+#: ../src/ui/widget/paint-selector.cpp:166
 #, fuzzy
 msgid ""
 "Any path self-intersections or subpaths create holes in the fill (fill-rule: "
@@ -42495,65 +42518,76 @@ msgstr ""
 "pengisian: ganjil)"
 
 #. TRANSLATORS: for info, see http://www.w3.org/TR/2000/CR-SVG-20000802/painting.html#FillRuleProperty
-#: ../src/ui/widget/paint-selector.cpp:164
+#: ../src/ui/widget/paint-selector.cpp:177
 #, fuzzy
 msgid ""
 "Fill is solid unless a subpath is counterdirectional (fill-rule: nonzero)"
 msgstr "Fill solid kecuali subpath berlawanan arah (aturan isian: bukan nol)"
 
-#: ../src/ui/widget/paint-selector.cpp:415
+#: ../src/ui/widget/paint-selector.cpp:206
+#, fuzzy
+#| msgid "Color Selector"
+msgid "Recolor Selection"
+msgstr "Pemilih Warna"
+
+#: ../src/ui/widget/paint-selector.cpp:476
 #, fuzzy
 msgid "<b>No objects</b>"
 msgstr "<b>Kancing ke obyek</b>"
 
-#: ../src/ui/widget/paint-selector.cpp:423
+#: ../src/ui/widget/paint-selector.cpp:484
 #, fuzzy
 msgid "<b>Multiple styles</b>"
 msgstr "Gaya ganda"
 
-#: ../src/ui/widget/paint-selector.cpp:431
+#: ../src/ui/widget/paint-selector.cpp:492
 #, fuzzy
 msgid "<b>Paint is undefined</b>"
 msgstr "Cat tidak didefinisikan"
 
-#: ../src/ui/widget/paint-selector.cpp:439
+#: ../src/ui/widget/paint-selector.cpp:500
 #, fuzzy
 msgid "<b>No paint</b>"
 msgstr "Opasitas:"
 
-#: ../src/ui/widget/paint-selector.cpp:502
+#: ../src/ui/widget/paint-selector.cpp:565
 #, fuzzy
 msgid "<b>Flat color</b>"
 msgstr "Warna datar"
 
-#: ../src/ui/widget/paint-selector.cpp:566
+#: ../src/ui/widget/paint-selector.cpp:631
 #, fuzzy
 #| msgid "Linear gradient"
 msgid "<b>Linear gradient</b>"
 msgstr "Gradiasi linear"
 
-#: ../src/ui/widget/paint-selector.cpp:570
+#: ../src/ui/widget/paint-selector.cpp:635
 #, fuzzy
 #| msgid "Radial gradient"
 msgid "<b>Radial gradient</b>"
 msgstr "Gradiasi radial"
 
-#: ../src/ui/widget/paint-selector.cpp:812
+#: ../src/ui/widget/paint-selector.cpp:877
 #, fuzzy
 msgid "Use the <b>Mesh tool</b> to modify the mesh."
 msgstr "Gunakan <b>alat Mesh</b> untuk memodifikasi mesh."
 
-#: ../src/ui/widget/paint-selector.cpp:822
+#: ../src/ui/widget/paint-selector.cpp:888
 #, fuzzy
 msgid "<b>Mesh fill</b>"
 msgstr "Kejelasan isi, %"
 
-#: ../src/ui/widget/paint-selector.cpp:961
+#: ../src/ui/widget/paint-selector.cpp:1003
+#, fuzzy
+msgid "Recolor Pattern"
+msgstr "Obyek ke Pola"
+
+#: ../src/ui/widget/paint-selector.cpp:1031
 #, fuzzy
 msgid "<b>Hatch fill</b>"
 msgstr "Kejelasan isi, %"
 
-#: ../src/ui/widget/paint-selector.cpp:1069
+#: ../src/ui/widget/paint-selector.cpp:1141
 #, fuzzy
 msgid "<b>Swatch fill</b>"
 msgstr "Kejelasan isi, %"
@@ -42724,6 +42758,26 @@ msgid ""
 msgstr ""
 "Tanam ulang generator angka acak; Ini menciptakan urutan angka acak yang "
 "berbeda."
+
+#: ../src/ui/widget/recolor-art.cpp:247
+#, fuzzy
+msgid "Change item color"
+msgstr "Ubah warna hentian gradiasi"
+
+#: ../src/ui/widget/recolor-art.cpp:290
+#, fuzzy
+msgid "<b>Selected Color</b>"
+msgstr "Warna datar"
+
+#: ../src/ui/widget/recolor-art.cpp:429
+#, fuzzy
+msgid "changed Item color"
+msgstr "Ubah definisi warna"
+
+#: ../src/ui/widget/recolor-art.cpp:429
+#, fuzzy
+msgid "Recolor items"
+msgstr "Hapus penapis"
 
 #: ../src/ui/widget/registered-widget.cpp:615
 msgid "Distance:"
@@ -43153,46 +43207,46 @@ msgstr ""
 #. TRANSLATORS: Bevel join: joining lines with a blunted (flattened) corner.
 #. For an example, draw a triangle with a large stroke width and modify the
 #. "Join" option (in the Fill and Stroke dialog).
-#: ../src/ui/widget/stroke-options.cpp:36 ../src/ui/widget/stroke-style.cpp:361
+#: ../src/ui/widget/stroke-options.cpp:36 ../src/ui/widget/stroke-style.cpp:397
 msgid "Bevel join"
 msgstr "Pertemuan miring"
 
 #. TRANSLATORS: Round join: joining lines with a rounded corner.
 #. For an example, draw a triangle with a large stroke width and modify the
 #. "Join" option (in the Fill and Stroke dialog).
-#: ../src/ui/widget/stroke-options.cpp:37 ../src/ui/widget/stroke-style.cpp:369
+#: ../src/ui/widget/stroke-options.cpp:37 ../src/ui/widget/stroke-style.cpp:405
 msgid "Round join"
 msgstr "Pertemuan bulat"
 
 #. TRANSLATORS: Miter join: joining lines with a sharp (pointed) corner.
 #. For an example, draw a triangle with a large stroke width and modify the
 #. "Join" option (in the Fill and Stroke dialog).
-#: ../src/ui/widget/stroke-options.cpp:38 ../src/ui/widget/stroke-style.cpp:377
+#: ../src/ui/widget/stroke-options.cpp:38 ../src/ui/widget/stroke-style.cpp:413
 msgid "Miter join"
 msgstr "Pertemuan runcing"
 
 #. TRANSLATORS: cap type specifies the shape for the ends of lines
 #. TRANSLATORS: cap type specifies the shape for the ends of lines
 #. spw_label(t, _("_Cap:"), 0, i);
-#: ../src/ui/widget/stroke-options.cpp:42 ../src/ui/widget/stroke-style.cpp:402
+#: ../src/ui/widget/stroke-options.cpp:42 ../src/ui/widget/stroke-style.cpp:353
 #, fuzzy
 msgid "Cap"
 msgstr "Ujung:"
 
 #. TRANSLATORS: Round cap: the line shape extends beyond the end point of the
 #. line; the ends of the line are rounded
-#: ../src/ui/widget/stroke-options.cpp:44 ../src/ui/widget/stroke-style.cpp:420
+#: ../src/ui/widget/stroke-options.cpp:44 ../src/ui/widget/stroke-style.cpp:371
 msgid "Round cap"
 msgstr "Ujung bulat"
 
 #. TRANSLATORS: Square cap: the line shape extends beyond the end point of the
 #. line; the ends of the line are square
-#: ../src/ui/widget/stroke-options.cpp:45 ../src/ui/widget/stroke-style.cpp:427
+#: ../src/ui/widget/stroke-options.cpp:45 ../src/ui/widget/stroke-style.cpp:378
 msgid "Square cap"
 msgstr "Ujung persegi"
 
 #. TRANSLATORS: Paint order determines the order the 'fill', 'stroke', and 'markers are painted.
-#: ../src/ui/widget/stroke-options.cpp:49 ../src/ui/widget/stroke-style.cpp:433
+#: ../src/ui/widget/stroke-options.cpp:49 ../src/ui/widget/stroke-style.cpp:440
 #, fuzzy
 #| msgid "Order:"
 msgid "Order"
@@ -43228,38 +43282,38 @@ msgstr "_Gaya sapuan"
 msgid "Markers, Stroke, Fill"
 msgstr "Penanda, Goresan, Isi"
 
-#: ../src/ui/widget/stroke-style.cpp:244 ../share/ui/paint-attribute.ui:12
+#: ../src/ui/widget/stroke-style.cpp:245 ../share/ui/paint-attribute.ui:12
 msgid "Stroke width"
 msgstr "Lebar sapuan"
 
-#: ../src/ui/widget/stroke-style.cpp:246
+#: ../src/ui/widget/stroke-style.cpp:247
 #, fuzzy
 #| msgid "_Width"
 msgctxt "Stroke width"
 msgid "_Width"
 msgstr "Lebar"
 
-#: ../src/ui/widget/stroke-style.cpp:272
+#: ../src/ui/widget/stroke-style.cpp:273
 #, fuzzy
 #| msgid "Dashes:"
 msgid "Dashes"
 msgstr "Strip:"
 
-#: ../src/ui/widget/stroke-style.cpp:307
+#: ../src/ui/widget/stroke-style.cpp:308
 #, fuzzy
 msgid "_Pattern"
 msgstr "Pola"
 
-#: ../src/ui/widget/stroke-style.cpp:308
+#: ../src/ui/widget/stroke-style.cpp:309
 #, fuzzy
 msgid "Repeating \"dash gap ...\" pattern"
 msgstr "Mengulangi \"celah dasbor ...\" pola"
 
-#: ../src/ui/widget/stroke-style.cpp:322
+#: ../src/ui/widget/stroke-style.cpp:324
 msgid "Start Markers are drawn on the first node of a path or shape"
 msgstr "Tanda awal garis pada nodal pertama dari tapak atau bentuk"
 
-#: ../src/ui/widget/stroke-style.cpp:330
+#: ../src/ui/widget/stroke-style.cpp:333
 msgid ""
 "Mid Markers are drawn on every node of a path or shape except the first and "
 "last nodes"
@@ -43267,50 +43321,20 @@ msgstr ""
 "Tanda tengah garis pada setiap nodal dari tapak atau bentuk kecuali nodal "
 "pertama dan terakhir"
 
-#: ../src/ui/widget/stroke-style.cpp:338
+#: ../src/ui/widget/stroke-style.cpp:342
 msgid "End Markers are drawn on the last node of a path or shape"
 msgstr "Tanda akhir garis pada nodal terakhir dari tapak atau bentuk"
 
-#: ../src/ui/widget/stroke-style.cpp:441
-#, fuzzy
-msgid "1.Fill, 2.Stroke, 3.Markers"
-msgstr "_Gaya sapuan"
-
-#: ../src/ui/widget/stroke-style.cpp:445
-#, fuzzy
-msgid "1.Stroke, 2.Fill, 3.Markers"
-msgstr "_Gaya sapuan"
-
-#: ../src/ui/widget/stroke-style.cpp:449
-#, fuzzy
-msgid "1.Fill, 2.Markers, 3.Stroke"
-msgstr "_Isi dan Sapuan"
-
-#: ../src/ui/widget/stroke-style.cpp:457
-#, fuzzy
-msgid "1.Markers, 2.Fill, 3.Stroke"
-msgstr "_Isi dan Sapuan"
-
-#: ../src/ui/widget/stroke-style.cpp:461
-#, fuzzy
-msgid "1.Stroke, 2.Markers, 3.Fill"
-msgstr "_Gaya sapuan"
-
-#: ../src/ui/widget/stroke-style.cpp:465
-#, fuzzy
-msgid "1.Markers, 2.Stroke, 3.Fill"
-msgstr "Penanda, Goresan, Isi"
-
-#: ../src/ui/widget/stroke-style.cpp:594
+#: ../src/ui/widget/stroke-style.cpp:583
 msgid "Set markers"
 msgstr "Pilih penanda"
 
-#: ../src/ui/widget/stroke-style.cpp:642
+#: ../src/ui/widget/stroke-style.cpp:631
 #, fuzzy
 msgid "Remove hairline stroke"
 msgstr "Hapus sapuan"
 
-#: ../src/ui/widget/stroke-style.cpp:1054
+#: ../src/ui/widget/stroke-style.cpp:1018
 #, fuzzy
 msgid "Set stroke dash"
 msgstr "Pilih warna sapuan"
@@ -43367,6 +43391,21 @@ msgstr "O: %2.0f"
 #, fuzzy, c-format
 msgid "Opacity: %2.1f %%"
 msgstr "Opasitas: %.3g"
+
+#: ../src/ui/widget/style/paint-order.h:26
+msgid "Arrows, markers and points"
+msgstr ""
+
+#: ../src/ui/widget/style/paint-order.h:27
+#, fuzzy
+#| msgid "Hide lines behind the sphere"
+msgid "The border line around the shape"
+msgstr "Sembunyikan garis dibelakang bola"
+
+#: ../src/ui/widget/style/paint-order.h:28
+#, fuzzy
+msgid "The content of the shape"
+msgstr "Gunakan ukuran dan posisi yang disimpan untuk ubin"
 
 #: ../src/ui/widget/swatch-editor.cpp:51
 #, fuzzy
@@ -48690,6 +48729,22 @@ msgstr "Perbesar 1:_2"
 msgid "Zoom 2-1"
 msgstr "Per_besar 2:1"
 
+#: ../share/ui/widget-recolor.ui:108
+#, fuzzy
+msgid "Color List"
+msgstr "Menggambar pinggiran berwarna sekitar obyek"
+
+#: ../share/ui/widget-recolor.ui:139
+#, fuzzy
+msgid "Color Wheel"
+msgstr "Warna:"
+
+#: ../share/ui/widget-recolor.ui:159
+#, fuzzy
+#| msgid "Live preview"
+msgid "Live Preview"
+msgstr "Pratampilan"
+
 #: ../share/extensions/barcode/Base.py:49
 #, fuzzy
 msgid "Error encoding '{}' as {} barcode: {}\n"
@@ -49062,8 +49117,8 @@ msgid ""
 "arguments are similar."
 msgstr ""
 "{} atau 'optparse' telah tidak digunakan lagi dan diganti dengan "
-"'argparser'. Anda harus mengubah 'diri. OptionParser.add_option' ke 'self."
-"arg_parser.add_argument'; Argumennya serupa."
+"'argparser'. Anda harus mengubah 'diri. OptionParser.add_option' ke "
+"'self.arg_parser.add_argument'; Argumennya serupa."
 
 #
 # File: ../share/extensions/inkex/deprecated.py, line: 108
@@ -49079,28 +49134,28 @@ msgstr ""
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:112
 #, fuzzy
 msgid ""
-"{} is now a method in the SvgDocumentElement class. Use `self.svg."
-"get_current_layer()` instead."
+"{} is now a method in the SvgDocumentElement class. Use "
+"`self.svg.get_current_layer()` instead."
 msgstr ""
-"{} sekarang menjadi metode di kelas SvgDocumentElement. Gunakan 'self.svg."
-"get_current_layer()' sebagai gantinya."
+"{} sekarang menjadi metode di kelas SvgDocumentElement. Gunakan "
+"'self.svg.get_current_layer()' sebagai gantinya."
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:123
 #, fuzzy
 msgid ""
-"{} is now a method in the SvgDocumentElement class. Use `self.svg."
-"get_center_position()` instead."
+"{} is now a method in the SvgDocumentElement class. Use "
+"`self.svg.get_center_position()` instead."
 msgstr ""
-"{} sekarang menjadi metode di kelas SvgDocumentElement. Gunakan 'self.svg."
-"get_center_position()' sebagai gantinya."
+"{} sekarang menjadi metode di kelas SvgDocumentElement. Gunakan "
+"'self.svg.get_center_position()' sebagai gantinya."
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:134
 #, fuzzy
 msgid ""
 "{} is now a dict in the SvgDocumentElement class. Use `self.svg.selected`."
 msgstr ""
-"{} sekarang menjadi dict di kelas SvgDocumentElement. Gunakan 'self.svg."
-"selected'."
+"{} sekarang menjadi dict di kelas SvgDocumentElement. Gunakan "
+"'self.svg.selected'."
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:145
 #, fuzzy
@@ -49108,8 +49163,8 @@ msgid ""
 "{} is now a method in the SvgDocumentElement class. Use `self.svg.get_ids()` "
 "instead."
 msgstr ""
-"{} sekarang menjadi metode di kelas SvgDocumentElement. Gunakan 'self.svg."
-"get_ids()' sebagai gantinya."
+"{} sekarang menjadi metode di kelas SvgDocumentElement. Gunakan "
+"'self.svg.get_ids()' sebagai gantinya."
 
 #
 # File: ../share/extensions/inkex/deprecated.py, line: 148
@@ -49120,20 +49175,20 @@ msgstr "{} telah dihapus"
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:160
 #, fuzzy
 msgid ""
-"{} is now a method in the SvgDocumentElement class. Use `self.svg."
-"getElementById(eid)` instead."
+"{} is now a method in the SvgDocumentElement class. Use "
+"`self.svg.getElementById(eid)` instead."
 msgstr ""
-"{} sekarang menjadi metode di kelas SvgDocumentElement. Gunakan 'self.svg."
-"getElementById(eid)' sebagai gantinya."
+"{} sekarang menjadi metode di kelas SvgDocumentElement. Gunakan "
+"'self.svg.getElementById(eid)' sebagai gantinya."
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:170
 #, fuzzy
 msgid ""
-"{} is now a new method in the SvgDocumentElement class. Use `self.svg."
-"getElement(path)` instead."
+"{} is now a new method in the SvgDocumentElement class. Use "
+"`self.svg.getElement(path)` instead."
 msgstr ""
-"{} sekarang menjadi metode baru di kelas SvgDocumentElement. Gunakan 'self."
-"svg.getElement(path)' sebagai gantinya."
+"{} sekarang menjadi metode baru di kelas SvgDocumentElement. Gunakan "
+"'self.svg.getElement(path)' sebagai gantinya."
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:179
 #, fuzzy
@@ -49144,20 +49199,20 @@ msgstr ""
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:187
 #, fuzzy
 msgid ""
-"{} is now a property of the SvgDocumentElement class. Use `self.svg."
-"namedview` to access this element."
+"{} is now a property of the SvgDocumentElement class. Use "
+"`self.svg.namedview` to access this element."
 msgstr ""
-"{} sekarang menjadi properti dari kelas SvgDocumentElement. Gunakan 'self."
-"svg.namedview' untuk mengakses elemen ini."
+"{} sekarang menjadi properti dari kelas SvgDocumentElement. Gunakan "
+"'self.svg.namedview' untuk mengakses elemen ini."
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:199
 #, fuzzy
 msgid ""
-"{} is now a method of the namedview element object. Use `self.svg.namedview."
-"add(Guide().move_to(x, y, a))` instead."
+"{} is now a method of the namedview element object. Use "
+"`self.svg.namedview.add(Guide().move_to(x, y, a))` instead."
 msgstr ""
-"{} sekarang menjadi metode objek elemen namedview. Gunakan 'self.svg."
-"namedview.add(Guide().move_to(x, y, a))' sebagai gantinya."
+"{} sekarang menjadi metode objek elemen namedview. Gunakan "
+"'self.svg.namedview.add(Guide().move_to(x, y, a))' sebagai gantinya."
 
 #
 # File: ../share/extensions/inkex/deprecated.py, line: 178
@@ -49179,11 +49234,11 @@ msgstr "self.svg_file sekarang self.options.input_file."
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:236
 #, fuzzy
 msgid ""
-"{} is now a method in the SvgDocumentElement class.  Use `self.svg."
-"get_unique_id(old_id)` instead."
+"{} is now a method in the SvgDocumentElement class.  Use "
+"`self.svg.get_unique_id(old_id)` instead."
 msgstr ""
-"{} sekarang menjadi metode di kelas SvgDocumentElement.  Gunakan 'self.svg."
-"get_unique_id(old_id)' sebagai gantinya."
+"{} sekarang menjadi metode di kelas SvgDocumentElement.  Gunakan "
+"'self.svg.get_unique_id(old_id)' sebagai gantinya."
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:246
 #, fuzzy
@@ -49191,8 +49246,8 @@ msgid ""
 "{} is now a property of the SvgDocumentElement class. Use `self.svg.width` "
 "instead."
 msgstr ""
-"{} sekarang menjadi properti dari kelas SvgDocumentElement. Gunakan 'self."
-"svg.width' sebagai gantinya."
+"{} sekarang menjadi properti dari kelas SvgDocumentElement. Gunakan "
+"'self.svg.width' sebagai gantinya."
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:256
 #, fuzzy
@@ -49200,8 +49255,8 @@ msgid ""
 "{} is now a property of the SvgDocumentElement class. Use `self.svg.height` "
 "instead."
 msgstr ""
-"{} sekarang menjadi properti dari kelas SvgDocumentElement. Gunakan 'self."
-"svg.height' sebagai gantinya."
+"{} sekarang menjadi properti dari kelas SvgDocumentElement. Gunakan "
+"'self.svg.height' sebagai gantinya."
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:266
 #, fuzzy
@@ -49209,35 +49264,35 @@ msgid ""
 "{} is now a property of the SvgDocumentElement class. Use `self.svg.unit` "
 "instead."
 msgstr ""
-"{} sekarang menjadi properti dari kelas SvgDocumentElement. Gunakan 'self."
-"svg.unit' sebagai gantinya."
+"{} sekarang menjadi properti dari kelas SvgDocumentElement. Gunakan "
+"'self.svg.unit' sebagai gantinya."
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:276
 #, fuzzy
 msgid ""
-"{} is now a method in the SvgDocumentElement class. Use `self.svg."
-"unittouu(str)` instead."
+"{} is now a method in the SvgDocumentElement class. Use "
+"`self.svg.unittouu(str)` instead."
 msgstr ""
-"{} sekarang menjadi metode di kelas SvgDocumentElement. Gunakan 'self.svg."
-"unittouu(str)' sebagai gantinya."
+"{} sekarang menjadi metode di kelas SvgDocumentElement. Gunakan "
+"'self.svg.unittouu(str)' sebagai gantinya."
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:286
 #, fuzzy
 msgid ""
-"{} is now a method in the SvgDocumentElement class. Use `self.svg."
-"uutounit(value, unit)` instead."
+"{} is now a method in the SvgDocumentElement class. Use "
+"`self.svg.uutounit(value, unit)` instead."
 msgstr ""
-"{} sekarang menjadi metode di kelas SvgDocumentElement. Gunakan 'self.svg."
-"uutounit(value, unit)' sebagai gantinya."
+"{} sekarang menjadi metode di kelas SvgDocumentElement. Gunakan "
+"'self.svg.uutounit(value, unit)' sebagai gantinya."
 
 #: ../share/extensions/inkex/deprecated/deprecatedeffect.py:296
 #, fuzzy
 msgid ""
-"{} is now a method in the SvgDocumentElement class. Use `self.svg."
-"add_unit(value)` instead."
+"{} is now a method in the SvgDocumentElement class. Use "
+"`self.svg.add_unit(value)` instead."
 msgstr ""
-"{} sekarang menjadi metode di kelas SvgDocumentElement. Gunakan 'self.svg."
-"add_unit(value)' sebagai gantinya."
+"{} sekarang menjadi metode di kelas SvgDocumentElement. Gunakan "
+"'self.svg.add_unit(value)' sebagai gantinya."
 
 #: ../share/extensions/inkex/elements/_image.py:79
 #, fuzzy
@@ -53341,8 +53396,8 @@ msgstr "Ringkasan"
 #: ../share/extensions/jessyink_summary.inx:7
 msgid ""
 "This extension allows you to obtain information about the JessyInk script, "
-"effects and transitions contained in this SVG file. Please see code.google."
-"com/p/jessyink for more details."
+"effects and transitions contained in this SVG file. Please see "
+"code.google.com/p/jessyink for more details."
 msgstr ""
 "Ekstensi ini untuk memperoleh informasi tentang skrip JessyInk, efek dan "
 "transisi yang ada dalam berkas SVG. Silahkan baca di code.google.com/p/"
@@ -53407,11 +53462,11 @@ msgstr "Hapus tampilan"
 
 #: ../share/extensions/jessyink_uninstall.inx:16
 msgid ""
-"This extension allows you to uninstall the JessyInk script. Please see code."
-"google.com/p/jessyink for more details."
+"This extension allows you to uninstall the JessyInk script. Please see "
+"code.google.com/p/jessyink for more details."
 msgstr ""
-"Ekstensi ini untuk menghapus skrip JessyInk. Silahkan baca di code.google."
-"com/p/jessyink untuk penjelasan lanjut."
+"Ekstensi ini untuk menghapus skrip JessyInk. Silahkan baca di "
+"code.google.com/p/jessyink untuk penjelasan lanjut."
 
 #: ../share/extensions/jessyink_video.inx:3
 msgid "Video"
@@ -55063,8 +55118,8 @@ msgstr "Kedalaman Z:"
 #, fuzzy
 msgid ""
 "\n"
-"Orientation points are used to calculate transformation (offset,scale,mirror,"
-"rotation in XY plane) of the path.\n"
+"Orientation points are used to calculate transformation "
+"(offset,scale,mirror,rotation in XY plane) of the path.\n"
 "3-points mode only: do not put all three into one line (use 2-points mode "
 "instead).\n"
 "\n"
@@ -55172,8 +55227,8 @@ msgstr "Orientasi"
 #, fuzzy
 msgid ""
 "\n"
-"Orientation points are used to calculate transformation (offset,scale,mirror,"
-"rotation in XY plane) of the path.\n"
+"Orientation points are used to calculate transformation "
+"(offset,scale,mirror,rotation in XY plane) of the path.\n"
 "3-points mode only: do not put all three into one line (use 2-points mode "
 "instead).\n"
 "You can modify Z surface, Z depth values later using text tool (3rd "
@@ -59808,6 +59863,30 @@ msgstr "setengah-EMS"
 #, fuzzy
 msgid "Half of font height"
 msgstr "Setengah dari tinggi font"
+
+#, fuzzy
+#~ msgid "1.Fill, 2.Stroke, 3.Markers"
+#~ msgstr "_Gaya sapuan"
+
+#, fuzzy
+#~ msgid "1.Stroke, 2.Fill, 3.Markers"
+#~ msgstr "_Gaya sapuan"
+
+#, fuzzy
+#~ msgid "1.Fill, 2.Markers, 3.Stroke"
+#~ msgstr "_Isi dan Sapuan"
+
+#, fuzzy
+#~ msgid "1.Markers, 2.Fill, 3.Stroke"
+#~ msgstr "_Isi dan Sapuan"
+
+#, fuzzy
+#~ msgid "1.Stroke, 2.Markers, 3.Fill"
+#~ msgstr "_Gaya sapuan"
+
+#, fuzzy
+#~ msgid "1.Markers, 2.Stroke, 3.Fill"
+#~ msgstr "Penanda, Goresan, Isi"
 
 #~ msgid "Angle X/Y:"
 #~ msgstr "Sudut X/Y:"
