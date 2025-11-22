@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Inkscape master\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2025-11-21 03:08+0000\n"
+"POT-Creation-Date: 2025-11-22 03:08+0000\n"
 "PO-Revision-Date: 2025-11-17 11:43+0000\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian <https://translate.inkscape.org/projects/inkscape/"
@@ -7714,7 +7714,7 @@ msgid "Select file(s) to import"
 msgstr "Izberite datoteke, ki jih želite uvoziti"
 
 #: ../src/actions/actions-file-window.cpp:97
-#: ../src/actions/actions-file-window.cpp:156 ../src/file.cpp:712
+#: ../src/actions/actions-file-window.cpp:156 ../src/file.cpp:705
 #: ../src/ui/dialog/command-palette.cpp:213
 #: ../src/ui/dialog/inkscape-preferences.cpp:3134
 msgid "Import"
@@ -7962,7 +7962,7 @@ msgstr "Specifikacija SVG 2"
 
 #. TRANSLATORS: 'en' is an ISO 639-1 language code.
 #. Replace with language code for your language, i.e. the name of your .po file
-#: ../src/actions/actions-help-url.cpp:136 ../src/file.cpp:521
+#: ../src/actions/actions-help-url.cpp:136 ../src/file.cpp:514
 #: ../src/io/resource.cpp:182 ../src/io/resource.cpp:187
 msgid "en"
 msgstr "sl"
@@ -11593,21 +11593,27 @@ msgstr "V redu"
 msgid "Update Document"
 msgstr "Posodobi dokument"
 
-#: ../src/document.cpp:839
+#: ../src/document-update.cpp:761
+#, fuzzy
+#| msgid "Convert Dashes to Path"
+msgid "Convert Pages to SVG2"
+msgstr "Pretvori črtice v pot"
+
+#: ../src/document.cpp:843
 #, c-format
 msgid "New document %d"
 msgstr "Nov dokument %d"
 
-#: ../src/document.cpp:849
+#: ../src/document.cpp:853
 #, c-format
 msgid "Memory document %d"
 msgstr "Pomnilniški dokument %d"
 
-#: ../src/document.cpp:883
+#: ../src/document.cpp:887
 msgid "Memory document %1"
 msgstr "Pomnilniški dokument %1"
 
-#: ../src/document.cpp:1226
+#: ../src/document.cpp:1230
 #, c-format
 msgid "Unnamed document %d"
 msgstr "Neimenovan dokument %d"
@@ -14682,7 +14688,7 @@ msgstr "Vdelaj slike"
 msgid "Convert Colors to sRGB"
 msgstr "Pretvori barve v sRGB"
 
-#: ../src/extension/internal/pdfinput/pdf-input.h:31 ../src/file.cpp:673
+#: ../src/extension/internal/pdfinput/pdf-input.h:31 ../src/file.cpp:666
 #: ../share/ui/extension-pdfinput.glade:323
 msgid "Import Pages"
 msgstr "Uvozi strani"
@@ -15720,7 +15726,7 @@ msgstr "Dokument povrnjen."
 msgid "Document not reverted."
 msgstr "Dokument ni povrnjen."
 
-#: ../src/file.cpp:196
+#: ../src/file.cpp:189
 #, c-format
 msgid ""
 "No Inkscape extension found to save document (%s).  This may have been "
@@ -15729,13 +15735,13 @@ msgstr ""
 "Razširitve Inkscape za shranjevanje dokumenta (%s) ni mogoče najti. To se "
 "lahko zgodi zaradi neznane ali manjkajoče končnice datoteke."
 
-#: ../src/file.cpp:197 ../src/file.cpp:202 ../src/file.cpp:207
-#: ../src/file.cpp:211 ../src/file.cpp:215 ../src/file.cpp:224
-#: ../src/file.cpp:230
+#: ../src/file.cpp:190 ../src/file.cpp:195 ../src/file.cpp:200
+#: ../src/file.cpp:204 ../src/file.cpp:208 ../src/file.cpp:217
+#: ../src/file.cpp:223
 msgid "Document not saved."
 msgstr "Dokument ni shranjen."
 
-#: ../src/file.cpp:201
+#: ../src/file.cpp:194
 #, c-format
 msgid ""
 "File %s is write protected. Please remove write protection and try again."
@@ -15743,12 +15749,12 @@ msgstr ""
 "Datoteka %s je zaščitena proti pisanju. Odstranite zaščito pisanja in "
 "poskusite znova."
 
-#: ../src/file.cpp:206 ../src/file.cpp:229
+#: ../src/file.cpp:199 ../src/file.cpp:222
 #, c-format
 msgid "File %s could not be saved."
 msgstr "Datoteke %s ni mogoče shraniti."
 
-#: ../src/file.cpp:214
+#: ../src/file.cpp:207
 #, c-format
 msgid ""
 "File could not be saved:\n"
@@ -15757,7 +15763,7 @@ msgstr ""
 "Datoteke ni bilo mogoče shraniti:\n"
 "Ni najdenega predmeta z ID »%s«."
 
-#: ../src/file.cpp:221
+#: ../src/file.cpp:214
 #, c-format
 msgid ""
 "File %s could not be saved.\n"
@@ -15770,31 +15776,31 @@ msgstr ""
 "Razširitev izhoda je vrnila naslednje dodatne informacije:\n"
 "»%s«"
 
-#: ../src/file.cpp:251 ../src/file.cpp:253
+#: ../src/file.cpp:244 ../src/file.cpp:246
 msgid "Document saved."
 msgstr "Dokument shranjen."
 
-#: ../src/file.cpp:293
+#: ../src/file.cpp:286
 msgid "drawing"
 msgstr "risba"
 
-#: ../src/file.cpp:298
+#: ../src/file.cpp:291
 msgid "drawing-%1"
 msgstr "risba-%1"
 
-#: ../src/file.cpp:306
+#: ../src/file.cpp:299
 msgid "Select file to save a copy to"
 msgstr "Izberite datoteko za shranjevanje kopije"
 
-#: ../src/file.cpp:307
+#: ../src/file.cpp:300
 msgid "Select file to save to"
 msgstr "Izberi datoteko za shranjevanje"
 
-#: ../src/file.cpp:403
+#: ../src/file.cpp:396
 msgid "Saving document..."
 msgstr "Shranjevanje dokumenta ..."
 
-#: ../src/file.cpp:654 ../src/inkscape-application.cpp:814
+#: ../src/file.cpp:647 ../src/inkscape-application.cpp:814
 #, c-format
 msgid "Failed to load the requested file %s"
 msgstr "Želene datoteke %s ni mogoče naložiti"
@@ -21693,7 +21699,7 @@ msgstr "razširi"
 msgid "inset"
 msgstr "zožaj"
 
-#: ../src/object/sp-page.cpp:653
+#: ../src/object/sp-page.cpp:619
 #, c-format
 msgid "Page %d"
 msgstr "Stran %d"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2025-11-21 03:08+0000\n"
+"POT-Creation-Date: 2025-11-22 03:08+0000\n"
 "PO-Revision-Date: 2025-04-19 09:29+0000\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <https://translate.inkscape.org/projects/inkscape/"
@@ -7721,7 +7721,7 @@ msgid "Select file(s) to import"
 msgstr "בחירת קובץ ליבוא"
 
 #: ../src/actions/actions-file-window.cpp:97
-#: ../src/actions/actions-file-window.cpp:156 ../src/file.cpp:712
+#: ../src/actions/actions-file-window.cpp:156 ../src/file.cpp:705
 #: ../src/ui/dialog/command-palette.cpp:213
 #: ../src/ui/dialog/inkscape-preferences.cpp:3134
 msgid "Import"
@@ -7973,7 +7973,7 @@ msgstr "מפרט SVG 2"
 
 #. TRANSLATORS: 'en' is an ISO 639-1 language code.
 #. Replace with language code for your language, i.e. the name of your .po file
-#: ../src/actions/actions-help-url.cpp:136 ../src/file.cpp:521
+#: ../src/actions/actions-help-url.cpp:136 ../src/file.cpp:514
 #: ../src/io/resource.cpp:182 ../src/io/resource.cpp:187
 msgid "en"
 msgstr "he"
@@ -11639,21 +11639,27 @@ msgstr "אישור"
 msgid "Update Document"
 msgstr "עדכון מסמך"
 
-#: ../src/document.cpp:839
+#: ../src/document-update.cpp:761
+#, fuzzy
+#| msgid "Convert shapes to paths"
+msgid "Convert Pages to SVG2"
+msgstr "המרת צורות לנתיבים"
+
+#: ../src/document.cpp:843
 #, c-format
 msgid "New document %d"
 msgstr "מסמך חדש %d"
 
-#: ../src/document.cpp:849
+#: ../src/document.cpp:853
 #, c-format
 msgid "Memory document %d"
 msgstr ""
 
-#: ../src/document.cpp:883
+#: ../src/document.cpp:887
 msgid "Memory document %1"
 msgstr ""
 
-#: ../src/document.cpp:1226
+#: ../src/document.cpp:1230
 #, c-format
 msgid "Unnamed document %d"
 msgstr "מסמך ללא שם %d"
@@ -14721,7 +14727,7 @@ msgstr "הטמעת תמונות"
 msgid "Convert Colors to sRGB"
 msgstr "המרת קווי מתאר לנתיבים"
 
-#: ../src/extension/internal/pdfinput/pdf-input.h:31 ../src/file.cpp:673
+#: ../src/extension/internal/pdfinput/pdf-input.h:31 ../src/file.cpp:666
 #: ../share/ui/extension-pdfinput.glade:323
 msgid "Import Pages"
 msgstr "ייבוא עמודים"
@@ -15767,7 +15773,7 @@ msgstr "המסמך שוחזר."
 msgid "Document not reverted."
 msgstr "המסמך לא שוחזר."
 
-#: ../src/file.cpp:196
+#: ../src/file.cpp:189
 #, c-format
 msgid ""
 "No Inkscape extension found to save document (%s).  This may have been "
@@ -15776,24 +15782,24 @@ msgstr ""
 "לא נמצאו הרחבות אינסקייפ לשמירת המסמך (%s). יתכן שבעיה זו נגרמה עקב סיומת "
 "קובץ לא ידועה או חסרה."
 
-#: ../src/file.cpp:197 ../src/file.cpp:202 ../src/file.cpp:207
-#: ../src/file.cpp:211 ../src/file.cpp:215 ../src/file.cpp:224
-#: ../src/file.cpp:230
+#: ../src/file.cpp:190 ../src/file.cpp:195 ../src/file.cpp:200
+#: ../src/file.cpp:204 ../src/file.cpp:208 ../src/file.cpp:217
+#: ../src/file.cpp:223
 msgid "Document not saved."
 msgstr "המסמך לא נשמר."
 
-#: ../src/file.cpp:201
+#: ../src/file.cpp:194
 #, c-format
 msgid ""
 "File %s is write protected. Please remove write protection and try again."
 msgstr "הקובץ %s מוגן בפני כתיבה. יש להסיר את ההגנה מפני כתיבה ולנסות שוב."
 
-#: ../src/file.cpp:206 ../src/file.cpp:229
+#: ../src/file.cpp:199 ../src/file.cpp:222
 #, c-format
 msgid "File %s could not be saved."
 msgstr "שמירת הקובץ %s נכשלה."
 
-#: ../src/file.cpp:214
+#: ../src/file.cpp:207
 #, c-format
 msgid ""
 "File could not be saved:\n"
@@ -15802,7 +15808,7 @@ msgstr ""
 "לא ניתן לשמור את הקובץ:\n"
 "לא נמצא פריט עם המזהה ‚%s’."
 
-#: ../src/file.cpp:221
+#: ../src/file.cpp:214
 #, c-format
 msgid ""
 "File %s could not be saved.\n"
@@ -15815,31 +15821,31 @@ msgstr ""
 "הפרטים הנוספים הבאים הוחזרו על ידי הרחבת הפלט:\n"
 "‚%s’"
 
-#: ../src/file.cpp:251 ../src/file.cpp:253
+#: ../src/file.cpp:244 ../src/file.cpp:246
 msgid "Document saved."
 msgstr "המסמך נשמר."
 
-#: ../src/file.cpp:293
+#: ../src/file.cpp:286
 msgid "drawing"
 msgstr "ציור"
 
-#: ../src/file.cpp:298
+#: ../src/file.cpp:291
 msgid "drawing-%1"
 msgstr "ציור-%1"
 
-#: ../src/file.cpp:306
+#: ../src/file.cpp:299
 msgid "Select file to save a copy to"
 msgstr "בחירת קובץ אליו יישמר עותק"
 
-#: ../src/file.cpp:307
+#: ../src/file.cpp:300
 msgid "Select file to save to"
 msgstr "בחירת קובץ לשמירה אליו"
 
-#: ../src/file.cpp:403
+#: ../src/file.cpp:396
 msgid "Saving document..."
 msgstr "המסמך נשמר…"
 
-#: ../src/file.cpp:654 ../src/inkscape-application.cpp:814
+#: ../src/file.cpp:647 ../src/inkscape-application.cpp:814
 #, c-format
 msgid "Failed to load the requested file %s"
 msgstr "שגיאה בטעינת הקובץ המבוקש %s"
@@ -21462,7 +21468,7 @@ msgstr "הרחבה"
 msgid "inset"
 msgstr "צמצום"
 
-#: ../src/object/sp-page.cpp:653
+#: ../src/object/sp-page.cpp:619
 #, c-format
 msgid "Page %d"
 msgstr ""

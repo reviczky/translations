@@ -22,7 +22,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2025-11-21 03:08+0000\n"
+"POT-Creation-Date: 2025-11-22 03:08+0000\n"
 "PO-Revision-Date: 2025-11-10 18:45+0000\n"
 "Last-Translator: Christian Wia <w9204-gi@yahoo.com>\n"
 "Language-Team: French <https://translate.inkscape.org/projects/inkscape/"
@@ -7783,7 +7783,7 @@ msgid "Select file(s) to import"
 msgstr "Sélectionner un fichier à importer"
 
 #: ../src/actions/actions-file-window.cpp:97
-#: ../src/actions/actions-file-window.cpp:156 ../src/file.cpp:712
+#: ../src/actions/actions-file-window.cpp:156 ../src/file.cpp:705
 #: ../src/ui/dialog/command-palette.cpp:213
 #: ../src/ui/dialog/inkscape-preferences.cpp:3134
 msgid "Import"
@@ -8040,7 +8040,7 @@ msgstr "Spécification SVG 2"
 
 #. TRANSLATORS: 'en' is an ISO 639-1 language code.
 #. Replace with language code for your language, i.e. the name of your .po file
-#: ../src/actions/actions-help-url.cpp:136 ../src/file.cpp:521
+#: ../src/actions/actions-help-url.cpp:136 ../src/file.cpp:514
 #: ../src/io/resource.cpp:182 ../src/io/resource.cpp:187
 msgid "en"
 msgstr "fr"
@@ -11810,21 +11810,27 @@ msgstr "OK"
 msgid "Update Document"
 msgstr "Actualiser le document"
 
-#: ../src/document.cpp:839
+#: ../src/document-update.cpp:761
+#, fuzzy
+#| msgid "Convert Dashes to Path"
+msgid "Convert Pages to SVG2"
+msgstr "Convertir les tirets en chemins"
+
+#: ../src/document.cpp:843
 #, c-format
 msgid "New document %d"
 msgstr "Nouveau document %d"
 
-#: ../src/document.cpp:849
+#: ../src/document.cpp:853
 #, c-format
 msgid "Memory document %d"
 msgstr "Document en mémoire %d"
 
-#: ../src/document.cpp:883
+#: ../src/document.cpp:887
 msgid "Memory document %1"
 msgstr "Document d'information %1"
 
-#: ../src/document.cpp:1226
+#: ../src/document.cpp:1230
 #, c-format
 msgid "Unnamed document %d"
 msgstr "Document sans nom %d"
@@ -14929,7 +14935,7 @@ msgstr "Incorporer les images"
 msgid "Convert Colors to sRGB"
 msgstr "Convertir les couleurs en sRVB"
 
-#: ../src/extension/internal/pdfinput/pdf-input.h:31 ../src/file.cpp:673
+#: ../src/extension/internal/pdfinput/pdf-input.h:31 ../src/file.cpp:666
 #: ../share/ui/extension-pdfinput.glade:323
 msgid "Import Pages"
 msgstr "Importer des Pages"
@@ -15980,7 +15986,7 @@ msgstr "Document rechargé."
 msgid "Document not reverted."
 msgstr "Document non rechargé."
 
-#: ../src/file.cpp:196
+#: ../src/file.cpp:189
 #, c-format
 msgid ""
 "No Inkscape extension found to save document (%s).  This may have been "
@@ -15989,13 +15995,13 @@ msgstr ""
 "Aucune extension Inkscape pour enregistrer le document (%s) n'a été trouvée. "
 "Cela peut venir d'une extension de fichier inconnue ou non spécifiée."
 
-#: ../src/file.cpp:197 ../src/file.cpp:202 ../src/file.cpp:207
-#: ../src/file.cpp:211 ../src/file.cpp:215 ../src/file.cpp:224
-#: ../src/file.cpp:230
+#: ../src/file.cpp:190 ../src/file.cpp:195 ../src/file.cpp:200
+#: ../src/file.cpp:204 ../src/file.cpp:208 ../src/file.cpp:217
+#: ../src/file.cpp:223
 msgid "Document not saved."
 msgstr "Document non enregistré."
 
-#: ../src/file.cpp:201
+#: ../src/file.cpp:194
 #, c-format
 msgid ""
 "File %s is write protected. Please remove write protection and try again."
@@ -16003,12 +16009,12 @@ msgstr ""
 "Le fichier %s est protégé en écriture. Veuillez supprimer cette protection "
 "et recommencer."
 
-#: ../src/file.cpp:206 ../src/file.cpp:229
+#: ../src/file.cpp:199 ../src/file.cpp:222
 #, c-format
 msgid "File %s could not be saved."
 msgstr "Le fichier %s n'a pas pu être enregistré."
 
-#: ../src/file.cpp:214
+#: ../src/file.cpp:207
 #, c-format
 msgid ""
 "File could not be saved:\n"
@@ -16017,7 +16023,7 @@ msgstr ""
 "Le fichier n'a pas pu être enregistré :\n"
 "Aucun objet avec l'ID « %s »."
 
-#: ../src/file.cpp:221
+#: ../src/file.cpp:214
 #, c-format
 msgid ""
 "File %s could not be saved.\n"
@@ -16031,31 +16037,31 @@ msgstr ""
 "sortie :\n"
 "« %s »"
 
-#: ../src/file.cpp:251 ../src/file.cpp:253
+#: ../src/file.cpp:244 ../src/file.cpp:246
 msgid "Document saved."
 msgstr "Document enregistré."
 
-#: ../src/file.cpp:293
+#: ../src/file.cpp:286
 msgid "drawing"
 msgstr "dessin"
 
-#: ../src/file.cpp:298
+#: ../src/file.cpp:291
 msgid "drawing-%1"
 msgstr "dessin-%1"
 
-#: ../src/file.cpp:306
+#: ../src/file.cpp:299
 msgid "Select file to save a copy to"
 msgstr "Sélectionner le fichier dans lequel enregistrer une copie"
 
-#: ../src/file.cpp:307
+#: ../src/file.cpp:300
 msgid "Select file to save to"
 msgstr "Sélectionner le fichier dans lequel enregistrer"
 
-#: ../src/file.cpp:403
+#: ../src/file.cpp:396
 msgid "Saving document..."
 msgstr "Enregistrement du document..."
 
-#: ../src/file.cpp:654 ../src/inkscape-application.cpp:814
+#: ../src/file.cpp:647 ../src/inkscape-application.cpp:814
 #, c-format
 msgid "Failed to load the requested file %s"
 msgstr "Échec du chargement du fichier %s"
@@ -22111,7 +22117,7 @@ msgstr "dilaté"
 msgid "inset"
 msgstr "érodé"
 
-#: ../src/object/sp-page.cpp:653
+#: ../src/object/sp-page.cpp:619
 #, c-format
 msgid "Page %d"
 msgstr "Page %d"

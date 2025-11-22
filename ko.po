@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 잉크스케이프 한국어 번역\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2025-11-21 03:08+0000\n"
+"POT-Creation-Date: 2025-11-22 03:08+0000\n"
 "PO-Revision-Date: 2025-07-30 00:12+0900\n"
 "Last-Translator: Junghee Lee <daemul72@gmail.com>\n"
 "Language-Team: 이정희 <daemul72@gmail.com>\n"
@@ -7707,7 +7707,7 @@ msgid "Select file(s) to import"
 msgstr "가져올 파일 선택"
 
 #: ../src/actions/actions-file-window.cpp:97
-#: ../src/actions/actions-file-window.cpp:156 ../src/file.cpp:712
+#: ../src/actions/actions-file-window.cpp:156 ../src/file.cpp:705
 #: ../src/ui/dialog/command-palette.cpp:213
 #: ../src/ui/dialog/inkscape-preferences.cpp:3134
 msgid "Import"
@@ -7957,7 +7957,7 @@ msgstr "SVG 2 사양"
 
 #. TRANSLATORS: 'en' is an ISO 639-1 language code.
 #. Replace with language code for your language, i.e. the name of your .po file
-#: ../src/actions/actions-help-url.cpp:136 ../src/file.cpp:521
+#: ../src/actions/actions-help-url.cpp:136 ../src/file.cpp:514
 #: ../src/io/resource.cpp:182 ../src/io/resource.cpp:187
 msgid "en"
 msgstr "영어 (en)"
@@ -11686,21 +11686,27 @@ msgstr "확인"
 msgid "Update Document"
 msgstr "문서 업데이트"
 
-#: ../src/document.cpp:839
+#: ../src/document-update.cpp:761
+#, fuzzy
+#| msgid "Convert Dashes to Path"
+msgid "Convert Pages to SVG2"
+msgstr "파선을 경로로 전환시키기"
+
+#: ../src/document.cpp:843
 #, c-format
 msgid "New document %d"
 msgstr "새 문서 %d"
 
-#: ../src/document.cpp:849
+#: ../src/document.cpp:853
 #, c-format
 msgid "Memory document %d"
 msgstr "메모리 문서 %d"
 
-#: ../src/document.cpp:883
+#: ../src/document.cpp:887
 msgid "Memory document %1"
 msgstr "메모리 문서 %1"
 
-#: ../src/document.cpp:1226
+#: ../src/document.cpp:1230
 #, c-format
 msgid "Unnamed document %d"
 msgstr "이름이 없는 문서 %d"
@@ -14773,7 +14779,7 @@ msgstr "이미지 끼워넣기"
 msgid "Convert Colors to sRGB"
 msgstr "자획을 경로로 변환"
 
-#: ../src/extension/internal/pdfinput/pdf-input.h:31 ../src/file.cpp:673
+#: ../src/extension/internal/pdfinput/pdf-input.h:31 ../src/file.cpp:666
 #: ../share/ui/extension-pdfinput.glade:323
 msgid "Import Pages"
 msgstr "페이지 가져오기"
@@ -15817,7 +15823,7 @@ msgstr "문서를 되돌렸습니다."
 msgid "Document not reverted."
 msgstr "문서를 되돌리지 못했습니다."
 
-#: ../src/file.cpp:196
+#: ../src/file.cpp:189
 #, fuzzy, c-format
 #| msgid ""
 #| "No Inkscape extension found to save document (%s).  This may have been "
@@ -15829,25 +15835,25 @@ msgstr ""
 "문서(%s)를 저장할 수 있는 잉크스케이프 확장 프로그램이 없습니다.  이것은 알 "
 "수 없는 파일 이름 확장자로 인해 발생했을 수 있습니다."
 
-#: ../src/file.cpp:197 ../src/file.cpp:202 ../src/file.cpp:207
-#: ../src/file.cpp:211 ../src/file.cpp:215 ../src/file.cpp:224
-#: ../src/file.cpp:230
+#: ../src/file.cpp:190 ../src/file.cpp:195 ../src/file.cpp:200
+#: ../src/file.cpp:204 ../src/file.cpp:208 ../src/file.cpp:217
+#: ../src/file.cpp:223
 msgid "Document not saved."
 msgstr "문서가 저장되지 않았습니다."
 
-#: ../src/file.cpp:201
+#: ../src/file.cpp:194
 #, c-format
 msgid ""
 "File %s is write protected. Please remove write protection and try again."
 msgstr ""
 "%s 파일이 쓰기 금지되어 있습니다. 쓰기 방지를 제거하고 다시 시도하십시오."
 
-#: ../src/file.cpp:206 ../src/file.cpp:229
+#: ../src/file.cpp:199 ../src/file.cpp:222
 #, c-format
 msgid "File %s could not be saved."
 msgstr "%s 파일을 저장할 수 없습니다."
 
-#: ../src/file.cpp:214
+#: ../src/file.cpp:207
 #, c-format
 msgid ""
 "File could not be saved:\n"
@@ -15856,7 +15862,7 @@ msgstr ""
 "파일을 저장할 수 없습니다:\n"
 "ID가 '%s'인 객체를 찾을 수 없습니다."
 
-#: ../src/file.cpp:221
+#: ../src/file.cpp:214
 #, c-format
 msgid ""
 "File %s could not be saved.\n"
@@ -15869,31 +15875,31 @@ msgstr ""
 "다음 추가 정보가 출력 확장에서 반환되었습니다.\n"
 "'%s'"
 
-#: ../src/file.cpp:251 ../src/file.cpp:253
+#: ../src/file.cpp:244 ../src/file.cpp:246
 msgid "Document saved."
 msgstr "문서가 저장되었습니다."
 
-#: ../src/file.cpp:293
+#: ../src/file.cpp:286
 msgid "drawing"
 msgstr "그리기"
 
-#: ../src/file.cpp:298
+#: ../src/file.cpp:291
 msgid "drawing-%1"
 msgstr "그리기-%1"
 
-#: ../src/file.cpp:306
+#: ../src/file.cpp:299
 msgid "Select file to save a copy to"
 msgstr "사본을 저장할 파일 선택"
 
-#: ../src/file.cpp:307
+#: ../src/file.cpp:300
 msgid "Select file to save to"
 msgstr "저장할 파일 선택"
 
-#: ../src/file.cpp:403
+#: ../src/file.cpp:396
 msgid "Saving document..."
 msgstr "문서 저장 중..."
 
-#: ../src/file.cpp:654 ../src/inkscape-application.cpp:814
+#: ../src/file.cpp:647 ../src/inkscape-application.cpp:814
 #, c-format
 msgid "Failed to load the requested file %s"
 msgstr "요청한 %s 파일을 불러오지 못했습니다"
@@ -21675,7 +21681,7 @@ msgstr "넓히기"
 msgid "inset"
 msgstr "좁히기"
 
-#: ../src/object/sp-page.cpp:653
+#: ../src/object/sp-page.cpp:619
 #, c-format
 msgid "Page %d"
 msgstr "페이지 %d장"

@@ -20,7 +20,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2025-11-21 03:08+0000\n"
+"POT-Creation-Date: 2025-11-22 03:08+0000\n"
 "PO-Revision-Date: 2019-10-30 13:30+0100\n"
 "Last-Translator: empar <montoro_mde@gva.es>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -8240,7 +8240,7 @@ msgid "Select file(s) to import"
 msgstr "Seleccioneu el fitxer a importar"
 
 #: ../src/actions/actions-file-window.cpp:97
-#: ../src/actions/actions-file-window.cpp:156 ../src/file.cpp:712
+#: ../src/actions/actions-file-window.cpp:156 ../src/file.cpp:705
 #: ../src/ui/dialog/command-palette.cpp:213
 #: ../src/ui/dialog/inkscape-preferences.cpp:3134
 msgid "Import"
@@ -8514,7 +8514,7 @@ msgstr "Especificació SVG 1.1"
 
 #. TRANSLATORS: 'en' is an ISO 639-1 language code.
 #. Replace with language code for your language, i.e. the name of your .po file
-#: ../src/actions/actions-help-url.cpp:136 ../src/file.cpp:521
+#: ../src/actions/actions-help-url.cpp:136 ../src/file.cpp:514
 #: ../src/io/resource.cpp:182 ../src/io/resource.cpp:187
 msgid "en"
 msgstr "ca@valencia"
@@ -12607,21 +12607,26 @@ msgstr "D'acord"
 msgid "Update Document"
 msgstr "Actualitza el document"
 
-#: ../src/document.cpp:839
+#: ../src/document-update.cpp:761
+#, fuzzy
+msgid "Convert Pages to SVG2"
+msgstr "Converteix texts en camins"
+
+#: ../src/document.cpp:843
 #, c-format
 msgid "New document %d"
 msgstr "Document nou %d"
 
-#: ../src/document.cpp:849
+#: ../src/document.cpp:853
 #, c-format
 msgid "Memory document %d"
 msgstr "Document de memòria %d"
 
-#: ../src/document.cpp:883
+#: ../src/document.cpp:887
 msgid "Memory document %1"
 msgstr "Document de memòria %1"
 
-#: ../src/document.cpp:1226
+#: ../src/document.cpp:1230
 #, c-format
 msgid "Unnamed document %d"
 msgstr "Document sense nom %d"
@@ -15738,7 +15743,7 @@ msgstr "Incrusta les imatges"
 msgid "Convert Colors to sRGB"
 msgstr "Converteix un traç en camí"
 
-#: ../src/extension/internal/pdfinput/pdf-input.h:31 ../src/file.cpp:673
+#: ../src/extension/internal/pdfinput/pdf-input.h:31 ../src/file.cpp:666
 #: ../share/ui/extension-pdfinput.glade:323
 #, fuzzy
 msgid "Import Pages"
@@ -16900,7 +16905,7 @@ msgstr "S'ha recuperat el document anterior."
 msgid "Document not reverted."
 msgstr "No s'ha recuperat el document anterior."
 
-#: ../src/file.cpp:196
+#: ../src/file.cpp:189
 #, fuzzy, c-format
 #| msgid ""
 #| "No Inkscape extension found to save document (%s).  This may have been "
@@ -16912,13 +16917,13 @@ msgstr ""
 "No s'ha trobat cap extensió de l'Inkscape per a guardar el document (%s). És "
 "possible que es desconega l'extensió del fitxer."
 
-#: ../src/file.cpp:197 ../src/file.cpp:202 ../src/file.cpp:207
-#: ../src/file.cpp:211 ../src/file.cpp:215 ../src/file.cpp:224
-#: ../src/file.cpp:230
+#: ../src/file.cpp:190 ../src/file.cpp:195 ../src/file.cpp:200
+#: ../src/file.cpp:204 ../src/file.cpp:208 ../src/file.cpp:217
+#: ../src/file.cpp:223
 msgid "Document not saved."
 msgstr "No s'ha guardat el document."
 
-#: ../src/file.cpp:201
+#: ../src/file.cpp:194
 #, c-format
 msgid ""
 "File %s is write protected. Please remove write protection and try again."
@@ -16926,12 +16931,12 @@ msgstr ""
 "El fitxer %s està protegit contra escriptura. Traieu la protecció i torneu-"
 "ho a provar."
 
-#: ../src/file.cpp:206 ../src/file.cpp:229
+#: ../src/file.cpp:199 ../src/file.cpp:222
 #, c-format
 msgid "File %s could not be saved."
 msgstr "No s'ha pogut guardar el fitxer %s."
 
-#: ../src/file.cpp:214
+#: ../src/file.cpp:207
 #, c-format
 msgid ""
 "File could not be saved:\n"
@@ -16940,7 +16945,7 @@ msgstr ""
 "El fitxer no es pot guardar:\n"
 "No s'ha trobat cap objecte amb ID: «%s»."
 
-#: ../src/file.cpp:221
+#: ../src/file.cpp:214
 #, c-format
 msgid ""
 "File %s could not be saved.\n"
@@ -16953,31 +16958,31 @@ msgstr ""
 "L'extensió ha retornat la següent informació addicional:\n"
 "«%s»"
 
-#: ../src/file.cpp:251 ../src/file.cpp:253
+#: ../src/file.cpp:244 ../src/file.cpp:246
 msgid "Document saved."
 msgstr "S'ha guardat el document."
 
-#: ../src/file.cpp:293
+#: ../src/file.cpp:286
 msgid "drawing"
 msgstr "Dibuix"
 
-#: ../src/file.cpp:298
+#: ../src/file.cpp:291
 msgid "drawing-%1"
 msgstr "dibuix-%1"
 
-#: ../src/file.cpp:306
+#: ../src/file.cpp:299
 msgid "Select file to save a copy to"
 msgstr "Seleccioneu el fitxer per a guardar-ne una còpia"
 
-#: ../src/file.cpp:307
+#: ../src/file.cpp:300
 msgid "Select file to save to"
 msgstr "Seleccioneu el fitxer que cal guardar"
 
-#: ../src/file.cpp:403
+#: ../src/file.cpp:396
 msgid "Saving document..."
 msgstr "S'està guardant el document..."
 
-#: ../src/file.cpp:654 ../src/inkscape-application.cpp:814
+#: ../src/file.cpp:647 ../src/inkscape-application.cpp:814
 #, c-format
 msgid "Failed to load the requested file %s"
 msgstr "No s'ha pogut carregar el fitxer demanat %s"
@@ -23133,7 +23138,7 @@ msgstr "expandir"
 msgid "inset"
 msgstr "contraure"
 
-#: ../src/object/sp-page.cpp:653
+#: ../src/object/sp-page.cpp:619
 #, fuzzy, c-format
 msgid "Page %d"
 msgstr "Pàgina"

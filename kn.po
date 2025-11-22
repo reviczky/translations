@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2025-11-21 03:08+0000\n"
+"POT-Creation-Date: 2025-11-22 03:08+0000\n"
 "PO-Revision-Date: 2013-09-26 07:10+0530\n"
 "Last-Translator: \n"
 "Language-Team: Kannada\n"
@@ -8365,7 +8365,7 @@ msgid "Select file(s) to import"
 msgstr "ಆಮದು ಮಾಡಿಕೊಳ್ಳಲು ಕಡತವನ್ನು ಆರಿಸಿ"
 
 #: ../src/actions/actions-file-window.cpp:97
-#: ../src/actions/actions-file-window.cpp:156 ../src/file.cpp:712
+#: ../src/actions/actions-file-window.cpp:156 ../src/file.cpp:705
 #: ../src/ui/dialog/command-palette.cpp:213
 #: ../src/ui/dialog/inkscape-preferences.cpp:3134
 msgid "Import"
@@ -8642,7 +8642,7 @@ msgstr "ಎಸ್‌ವಿಜಿ ೧.೧ ವಿಶಿಷ್ಟತೆ"
 
 #. TRANSLATORS: 'en' is an ISO 639-1 language code.
 #. Replace with language code for your language, i.e. the name of your .po file
-#: ../src/actions/actions-help-url.cpp:136 ../src/file.cpp:521
+#: ../src/actions/actions-help-url.cpp:136 ../src/file.cpp:514
 #: ../src/io/resource.cpp:182 ../src/io/resource.cpp:187
 msgid "en"
 msgstr "kn"
@@ -12694,22 +12694,27 @@ msgstr "ಒ"
 msgid "Update Document"
 msgstr "ದಸ್ತಾವೇಜನ್ನು ಉಳಿಸಿ"
 
-#: ../src/document.cpp:839
+#: ../src/document-update.cpp:761
+#, fuzzy
+msgid "Convert Pages to SVG2"
+msgstr "ಪಠ್ಯಗಳನ್ನು ಮಾರ್ಗವಾಗಿ ಬದಲಿಸಿ"
+
+#: ../src/document.cpp:843
 #, c-format
 msgid "New document %d"
 msgstr "ಹೊಸ ದಸ್ತಾವೇಜು %d"
 
-#: ../src/document.cpp:849
+#: ../src/document.cpp:853
 #, c-format
 msgid "Memory document %d"
 msgstr "ಮೆಮೊರಿ ದಸ್ತಾವೇಜು %d"
 
-#: ../src/document.cpp:883
+#: ../src/document.cpp:887
 #, fuzzy
 msgid "Memory document %1"
 msgstr "ಮೆಮೊರಿ ದಸ್ತಾವೇಜು %d"
 
-#: ../src/document.cpp:1226
+#: ../src/document.cpp:1230
 #, c-format
 msgid "Unnamed document %d"
 msgstr "ಹೆಸರಿಸದ ದಸ್ತಾವೇಜು %d"
@@ -16007,7 +16012,7 @@ msgstr "ಚಿತ್ರಗಳನ್ನು ಅಡಕಗೊಳಿಸಿ"
 msgid "Convert Colors to sRGB"
 msgstr "ಗೆರೆಯನ್ನು ಮಾರ್ಗವಾಗಿ ಪರಿವರ್ತಿಸಿ"
 
-#: ../src/extension/internal/pdfinput/pdf-input.h:31 ../src/file.cpp:673
+#: ../src/extension/internal/pdfinput/pdf-input.h:31 ../src/file.cpp:666
 #: ../share/ui/extension-pdfinput.glade:323
 #, fuzzy
 msgid "Import Pages"
@@ -17163,7 +17168,7 @@ msgstr "ದಸ್ತಾವೇಜನ್ನು ಹಿಮ್ಮರಳಿಸಲಾ�
 msgid "Document not reverted."
 msgstr "ದಸ್ತಾವೇಜನ್ನು ಹಿಮ್ಮರಳಿಸಲು ಸಾಧ್ಯವಾಗಿಲ್ಲ."
 
-#: ../src/file.cpp:196
+#: ../src/file.cpp:189
 #, fuzzy, c-format
 #| msgid ""
 #| "No Inkscape extension found to save document (%s).  This may have been "
@@ -17175,13 +17180,13 @@ msgstr ""
 "ದಸ್ತಾವೇಜನ್ನು ಉಳಿಸಲು ಯಾವುದೆ ಇಂಕ್‌ಸ್ಕೇಪ್ ವಿಸ್ತರಣೆಯು ಕಂಡುಬಂದಿಲ್ಲ (%s).  ಇದಕ್ಕೆ ಕಾರಣ "
 "ಬಹುಷಃ ಗೊತ್ತಿರದ ಕಡತದಹೆಸರಿನ ವಿಸ್ತರಣೆ ಇರಬೇಕು."
 
-#: ../src/file.cpp:197 ../src/file.cpp:202 ../src/file.cpp:207
-#: ../src/file.cpp:211 ../src/file.cpp:215 ../src/file.cpp:224
-#: ../src/file.cpp:230
+#: ../src/file.cpp:190 ../src/file.cpp:195 ../src/file.cpp:200
+#: ../src/file.cpp:204 ../src/file.cpp:208 ../src/file.cpp:217
+#: ../src/file.cpp:223
 msgid "Document not saved."
 msgstr "ದಸ್ತಾವೇಜನ್ನು ಉಳಿಸಲು ಸಾಧ್ಯವಾಗಿಲ್ಲ."
 
-#: ../src/file.cpp:201
+#: ../src/file.cpp:194
 #, c-format
 msgid ""
 "File %s is write protected. Please remove write protection and try again."
@@ -17189,19 +17194,19 @@ msgstr ""
 "%s ಕಡತವನ್ನು ಬರೆಯದಂತೆ ಸಂರಕ್ಷಿಸಲಾಗಿದೆ. ದಯವಿಟ್ಟು ಸಂರಕ್ಷಣೆಯನ್ನು ತೆಗೆದುಹಾಕಿ ಇನ್ನೊಮ್ಮೆ "
 "ಪ್ರಯತ್ನಿಸಿ."
 
-#: ../src/file.cpp:206 ../src/file.cpp:229
+#: ../src/file.cpp:199 ../src/file.cpp:222
 #, c-format
 msgid "File %s could not be saved."
 msgstr "%s ಕಡತವನ್ನು ಉಳಿಸಲಾಗಿಲ್ಲ."
 
-#: ../src/file.cpp:214
+#: ../src/file.cpp:207
 #, c-format
 msgid ""
 "File could not be saved:\n"
 "No object with ID '%s' found."
 msgstr ""
 
-#: ../src/file.cpp:221
+#: ../src/file.cpp:214
 #, c-format
 msgid ""
 "File %s could not be saved.\n"
@@ -17210,33 +17215,33 @@ msgid ""
 "'%s'"
 msgstr ""
 
-#: ../src/file.cpp:251 ../src/file.cpp:253
+#: ../src/file.cpp:244 ../src/file.cpp:246
 msgid "Document saved."
 msgstr "ದಸ್ತಾವೇಜನ್ನು ಉಳಿಸಲಾಗಿದೆ."
 
-#: ../src/file.cpp:293
+#: ../src/file.cpp:286
 #, fuzzy
 msgid "drawing"
 msgstr "ಡ್ರಾಯಿಂಗ್%s"
 
-#: ../src/file.cpp:298
+#: ../src/file.cpp:291
 #, fuzzy
 msgid "drawing-%1"
 msgstr "ಡ್ರಾಯಿಂಗ್%s"
 
-#: ../src/file.cpp:306
+#: ../src/file.cpp:299
 msgid "Select file to save a copy to"
 msgstr "ಒಂದು ಪ್ರತಿಯನ್ನು ಉಳಿಸಲು ಕಡತವನ್ನು ಆಯ್ಕೆ ಮಾಡಿ"
 
-#: ../src/file.cpp:307
+#: ../src/file.cpp:300
 msgid "Select file to save to"
 msgstr "ಉಳಿಸಲು ಕಡತವನ್ನು ಆಯ್ಕೆ ಮಾಡಿ"
 
-#: ../src/file.cpp:403
+#: ../src/file.cpp:396
 msgid "Saving document..."
 msgstr "ದಸ್ತಾವೇಜನ್ನು ಉಳಿಸಲಾಗುತ್ತಿದೆ..."
 
-#: ../src/file.cpp:654 ../src/inkscape-application.cpp:814
+#: ../src/file.cpp:647 ../src/inkscape-application.cpp:814
 #, c-format
 msgid "Failed to load the requested file %s"
 msgstr "ಮನವಿ ಸಲ್ಲಿಸಲಾದ %s ಕಡತವನ್ನು ಕಂಡುಬಂದಿಲ್ಲ"
@@ -23599,7 +23604,7 @@ msgstr "ಹೊರಹೊಂದಿಸಿದ"
 msgid "inset"
 msgstr "ಒಳಹೊಂದಿಸಿದ"
 
-#: ../src/object/sp-page.cpp:653
+#: ../src/object/sp-page.cpp:619
 #, fuzzy, c-format
 msgid "Page %d"
 msgstr "ಪುಟ "

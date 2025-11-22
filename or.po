@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2025-11-21 03:08+0000\n"
+"POT-Creation-Date: 2025-11-22 03:08+0000\n"
 "PO-Revision-Date: 2011-09-20 12:32+0530\n"
 "Last-Translator: \n"
 "Language-Team: Hindi <Indlinux>\n"
@@ -8333,7 +8333,7 @@ msgid "Select file(s) to import"
 msgstr "ଆମଦାନୀ କରିବାକୁ ଫାଇଲ ମନୋନୟନ କରନ୍ତୁ"
 
 #: ../src/actions/actions-file-window.cpp:97
-#: ../src/actions/actions-file-window.cpp:156 ../src/file.cpp:712
+#: ../src/actions/actions-file-window.cpp:156 ../src/file.cpp:705
 #: ../src/ui/dialog/command-palette.cpp:213
 #: ../src/ui/dialog/inkscape-preferences.cpp:3134
 msgid "Import"
@@ -8608,7 +8608,7 @@ msgstr "SVG 1.1 ବିଶେଷ ବିବରଣୀ"
 
 #. TRANSLATORS: 'en' is an ISO 639-1 language code.
 #. Replace with language code for your language, i.e. the name of your .po file
-#: ../src/actions/actions-help-url.cpp:136 ../src/file.cpp:521
+#: ../src/actions/actions-help-url.cpp:136 ../src/file.cpp:514
 #: ../src/io/resource.cpp:182 ../src/io/resource.cpp:187
 msgid "en"
 msgstr "or"
@@ -12642,22 +12642,27 @@ msgstr "O"
 msgid "Update Document"
 msgstr "ଦଲିଲ ସଂଚୟ କର"
 
-#: ../src/document.cpp:839
+#: ../src/document-update.cpp:761
+#, fuzzy
+msgid "Convert Pages to SVG2"
+msgstr "ଟେକ୍ସଟ ଗୁଡିକୁ ପଥରେ ପରିବର୍ତ୍ତିତ କରନ୍ତୁ"
+
+#: ../src/document.cpp:843
 #, c-format
 msgid "New document %d"
 msgstr "ନୂତନ ଦଲିଳ %d"
 
-#: ../src/document.cpp:849
+#: ../src/document.cpp:853
 #, c-format
 msgid "Memory document %d"
 msgstr "ସ୍ମରଣ ଦଲିଲ %d"
 
-#: ../src/document.cpp:883
+#: ../src/document.cpp:887
 #, fuzzy
 msgid "Memory document %1"
 msgstr "ସ୍ମରଣ ଦଲିଲ %d"
 
-#: ../src/document.cpp:1226
+#: ../src/document.cpp:1230
 #, c-format
 msgid "Unnamed document %d"
 msgstr "ବେନାମୀ ଦଲିଲ %d"
@@ -15945,7 +15950,7 @@ msgstr "ଚିତ୍ରଗୁଡିକୁ ଏମବେଡ କର"
 msgid "Convert Colors to sRGB"
 msgstr "ଷ୍୍ଟ୍ରୋକକୁ ପଥରେ ପରିବର୍ତିତ କର"
 
-#: ../src/extension/internal/pdfinput/pdf-input.h:31 ../src/file.cpp:673
+#: ../src/extension/internal/pdfinput/pdf-input.h:31 ../src/file.cpp:666
 #: ../share/ui/extension-pdfinput.glade:323
 #, fuzzy
 msgid "Import Pages"
@@ -17100,7 +17105,7 @@ msgstr "ଦଲିଲ ପୁନଃ ଫେରାଇ ଅଣାଗଲା ୤"
 msgid "Document not reverted."
 msgstr "ଦଲିଲ ପୁନଃ ଫରସ୍ତ କରାଗଲା ନାହିଁ ୤"
 
-#: ../src/file.cpp:196
+#: ../src/file.cpp:189
 #, fuzzy, c-format
 #| msgid ""
 #| "No Inkscape extension found to save document (%s).  This may have been "
@@ -17112,31 +17117,31 @@ msgstr ""
 "ଦଲିଲ (%s)କୁ ସଂଚୟ କରିବା ପାଇଁ କୌଣସି ଇଙ୍କସ୍କେପ ବିସ୍ତାର ମିଳିଲା ନାହିଁ ୤ ଏହା ଏକ ଅନାମୀ ଫାଇଲ ନାମ "
 "ବିସ୍ତାର ଦ୍ବାରା ହୋଇଥାଇପାରେ ୤"
 
-#: ../src/file.cpp:197 ../src/file.cpp:202 ../src/file.cpp:207
-#: ../src/file.cpp:211 ../src/file.cpp:215 ../src/file.cpp:224
-#: ../src/file.cpp:230
+#: ../src/file.cpp:190 ../src/file.cpp:195 ../src/file.cpp:200
+#: ../src/file.cpp:204 ../src/file.cpp:208 ../src/file.cpp:217
+#: ../src/file.cpp:223
 msgid "Document not saved."
 msgstr "ଦଲିଲ ସଞ୍ଚିତ ହୋଇନାହିଁ ୤"
 
-#: ../src/file.cpp:201
+#: ../src/file.cpp:194
 #, c-format
 msgid ""
 "File %s is write protected. Please remove write protection and try again."
 msgstr "ଫାଇଲ %s ଲେଖା ସୁରକ୍ଷିତ ଅଟେ ୤ ଦୟାକରି ଲେଖା ସୁରକ୍ଷା କୁ ହଟାନ୍ତୁ ଏବଂ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ ୤"
 
-#: ../src/file.cpp:206 ../src/file.cpp:229
+#: ../src/file.cpp:199 ../src/file.cpp:222
 #, c-format
 msgid "File %s could not be saved."
 msgstr "ଫାଇଲ %s ସଂଚିତ ହେଇପାରିଲା ନାହିଁ ୤"
 
-#: ../src/file.cpp:214
+#: ../src/file.cpp:207
 #, c-format
 msgid ""
 "File could not be saved:\n"
 "No object with ID '%s' found."
 msgstr ""
 
-#: ../src/file.cpp:221
+#: ../src/file.cpp:214
 #, c-format
 msgid ""
 "File %s could not be saved.\n"
@@ -17145,33 +17150,33 @@ msgid ""
 "'%s'"
 msgstr ""
 
-#: ../src/file.cpp:251 ../src/file.cpp:253
+#: ../src/file.cpp:244 ../src/file.cpp:246
 msgid "Document saved."
 msgstr "ଦଲିଲ ସଞ୍ଚିତ ହୋଇଛି ୤"
 
-#: ../src/file.cpp:293
+#: ../src/file.cpp:286
 #, fuzzy
 msgid "drawing"
 msgstr "ଡ୍ରଇଂ %s"
 
-#: ../src/file.cpp:298
+#: ../src/file.cpp:291
 #, fuzzy
 msgid "drawing-%1"
 msgstr "ଡ୍ରଇଂ %s"
 
-#: ../src/file.cpp:306
+#: ../src/file.cpp:299
 msgid "Select file to save a copy to"
 msgstr "ରେ ଗୋଟିଏ ନକଲ ସଂଚୟ କରିବା ପାଇଁ ଫାଇଲ ମନୋନୟନ କରନ୍ତୁ"
 
-#: ../src/file.cpp:307
+#: ../src/file.cpp:300
 msgid "Select file to save to"
 msgstr "ରେ ସଂଚୟ କରିବା ପାଇଁ ଫାଇଲ ମନୋନୟନ କରନ୍ତୁ"
 
-#: ../src/file.cpp:403
+#: ../src/file.cpp:396
 msgid "Saving document..."
 msgstr "ଦଲିଲକୁ ସଂଚୟ କରାଯାଉଛି..."
 
-#: ../src/file.cpp:654 ../src/inkscape-application.cpp:814
+#: ../src/file.cpp:647 ../src/inkscape-application.cpp:814
 #, c-format
 msgid "Failed to load the requested file %s"
 msgstr "ମଗାଯାଇଥିବା ଫାଇଲ %s ଲୋଡ ହେବା ବିଫଳ ହେଲା "
@@ -23507,7 +23512,7 @@ msgstr "ବାହାରସେଟ"
 msgid "inset"
 msgstr "ଭିତରସେଟ"
 
-#: ../src/object/sp-page.cpp:653
+#: ../src/object/sp-page.cpp:619
 #, fuzzy, c-format
 msgid "Page %d"
 msgstr "ପୃଷ୍ଠା"
