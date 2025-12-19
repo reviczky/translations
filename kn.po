@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2025-12-18 03:08+0000\n"
+"POT-Creation-Date: 2025-12-19 03:08+0000\n"
 "PO-Revision-Date: 2013-09-26 07:10+0530\n"
 "Last-Translator: \n"
 "Language-Team: Kannada\n"
@@ -23730,7 +23730,7 @@ msgstr "ಖಮೇರ್ ಚಿಹ್ನೆಗಳು"
 #. TRANSLATORS: Used for statusbar description for long <use> chains:
 #. * "Clone of: Clone of: ... in Layer 1".
 #: ../src/object/sp-use.cpp:280 ../src/ui/widget/preferences-widget.cpp:884
-#: ../share/ui/font-list.glade:483
+#: ../share/ui/font-list.glade:281
 msgid "..."
 msgstr "..."
 
@@ -30446,13 +30446,13 @@ msgid "List fonts and styles separately"
 msgstr "ಪ್ರಕಾಶ ಹಾಗು ವೈದೃಶ್ಯವನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ ಅಥವ ಕಡಿಮೆ ಮಾಡುತ್ತದೆ"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2136
-msgid "Unified font browser (experimental)"
+msgid "Unified font browser"
 msgstr ""
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2136
 #, fuzzy
 #| msgid "Show font samples in the drop-down list"
-msgid "Show all font styles in a single list"
+msgid "Show all font styles in a single list or tree view"
 msgstr "ಬೀಳಿಕೆ-ಪಟ್ಟಿಯಲ್ಲಿ ಅಕ್ಷರಶೈಲಿಯ ಮಾದರಿಗಳನ್ನು ತೋರಿಸು"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2138
@@ -36669,7 +36669,8 @@ msgstr "ಅಕ್ಷರಶೈಲಿ ಗಾತ್ರ:"
 #: ../src/ui/toolbar/text-toolbar.cpp:303
 #: ../src/ui/toolbar/text-toolbar.cpp:1575
 #: ../src/ui/widget/font-selector.cpp:38 ../src/ui/widget/font-selector.cpp:232
-#: ../share/ui/font-list.glade:405 ../share/ui/object-attributes.glade:768
+#: ../share/ui/font-list.glade:418 ../share/ui/font-list.glade:620
+#: ../share/ui/object-attributes.glade:768
 #, fuzzy
 msgid "Font size"
 msgstr "ಅಕ್ಷರಶೈಲಿ ಗಾತ್ರ:"
@@ -38660,37 +38661,50 @@ msgstr "ಹದಗೊಳಿಕೆ ಕ್ರಮ:"
 msgid "Are you sure want to delete the \"%1\" font collection?\n"
 msgstr ""
 
-#: ../src/ui/widget/font-list.cpp:90
+#: ../src/ui/widget/font-list.cpp:50
 msgid "Sans Serif"
 msgstr ""
 
-#: ../src/ui/widget/font-list.cpp:272
+#: ../src/ui/widget/font-list.cpp:109
+msgid "This font is missing"
+msgstr ""
+
+#: ../src/ui/widget/font-list.cpp:113
+msgid "This is an alias or synthetic font"
+msgstr ""
+
+#: ../src/ui/widget/font-list.cpp:554
+#, fuzzy
+msgid "Group by family"
+msgstr "ಗುಂಪು"
+
+#: ../src/ui/widget/font-list.cpp:555
 msgid "Sort alphabetically"
 msgstr ""
 
-#: ../src/ui/widget/font-list.cpp:273
+#: ../src/ui/widget/font-list.cpp:556
 #, fuzzy
 msgid "Light to heavy"
 msgstr "ಬಲದಿಂದ ಎಡಕ್ಕೆ (೧೮೦)"
 
-#: ../src/ui/widget/font-list.cpp:274
+#: ../src/ui/widget/font-list.cpp:557
 #, fuzzy
 msgid "Condensed to expanded"
 msgstr "ವಿಸ್ತರಿಸಿದ ಗ್ರೀಕ್"
 
-#: ../src/ui/widget/font-list.cpp:818
+#: ../src/ui/widget/font-list.cpp:1141
 #, fuzzy
 msgctxt "N-of-fonts"
 msgid "All fonts"
 msgstr "ಅಕ್ಷರಶೈಲಿ (_F)"
 
-#: ../src/ui/widget/font-list.cpp:818
+#: ../src/ui/widget/font-list.cpp:1141
 #, fuzzy
 msgctxt "N-of-fonts"
 msgid "of"
 msgstr "ಎನ್‌ಕೊ"
 
-#: ../src/ui/widget/font-list.cpp:818
+#: ../src/ui/widget/font-list.cpp:1141
 #, fuzzy
 #| msgid "font"
 msgctxt "N-of-fonts"
@@ -39099,14 +39113,14 @@ msgstr ""
 
 #. TRANSLATORS: “Grade” (GRAD in CSS) is an axis that can be used to alter stroke thicknesses (or other forms)
 #. without affecting the type's overall width, inter-letter spacing, or kerning — unlike altering weight.
-#: ../src/ui/widget/font-variations.cpp:54
+#: ../src/ui/widget/font-variations.cpp:58
 #, fuzzy
 #| msgid "Gradient"
 msgctxt "Variable font axis"
 msgid "Grade"
 msgstr "ಗ್ರೇಡಿಯಂಟ್"
 
-#: ../src/ui/widget/font-variations.cpp:54
+#: ../src/ui/widget/font-variations.cpp:58
 msgid ""
 "Alter stroke thicknesses (or other forms) without affecting the type’s "
 "overall width"
@@ -39114,161 +39128,161 @@ msgstr ""
 
 #. TRANSLATORS: “Parametric Thick Stroke”, XOPQ, is a reference to its logical name, “X Opaque”,
 #. which describes how it alters the opaque stroke forms of glyphs typically in the X dimension
-#: ../src/ui/widget/font-variations.cpp:57
+#: ../src/ui/widget/font-variations.cpp:61
 #, fuzzy
 #| msgid "100% (opaque)"
 msgctxt "Variable font axis"
 msgid "X opaque"
 msgstr "೧೦೦% (ಅಪಾರದರ್ಶಕ)"
 
-#: ../src/ui/widget/font-variations.cpp:57
+#: ../src/ui/widget/font-variations.cpp:61
 msgid "Alter the opaque stroke forms of glyphs in the X dimension"
 msgstr ""
 
 #. TRANSLATORS: “Parametric Thin Stroke”, YOPQ, is a reference to its logical name, “Y Opaque”,
 #. which describes how it alters the opaque stroke forms of glyphs typically in the Y dimension
-#: ../src/ui/widget/font-variations.cpp:60
+#: ../src/ui/widget/font-variations.cpp:64
 #, fuzzy
 #| msgid "100% (opaque)"
 msgctxt "Variable font axis"
 msgid "Y opaque"
 msgstr "೧೦೦% (ಅಪಾರದರ್ಶಕ)"
 
-#: ../src/ui/widget/font-variations.cpp:60
+#: ../src/ui/widget/font-variations.cpp:64
 msgid "Alter the opaque stroke forms of glyphs in the Y dimension"
 msgstr ""
 
 #. TRANSLATORS: “Parametric Counter Width”, XTRA, is a reference to its logical name, “X-Transparent,”
 #. which describes how it alters a font’s transparent spaces (also known as negative shapes)
 #. inside and around all glyphs along the X dimension
-#: ../src/ui/widget/font-variations.cpp:64
+#: ../src/ui/widget/font-variations.cpp:68
 #, fuzzy
 #| msgid "0 (transparent)"
 msgctxt "Variable font axis"
 msgid "X transparent"
 msgstr "೦ (ಪಾರದರ್ಶಕ)"
 
-#: ../src/ui/widget/font-variations.cpp:64
+#: ../src/ui/widget/font-variations.cpp:68
 msgid ""
 "Alter the transparent spaces inside and around all glyphs along the X "
 "dimension"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:65
+#: ../src/ui/widget/font-variations.cpp:69
 #, fuzzy
 #| msgid "0 (transparent)"
 msgctxt "Variable font axis"
 msgid "Y transparent"
 msgstr "೦ (ಪಾರದರ್ಶಕ)"
 
-#: ../src/ui/widget/font-variations.cpp:65
+#: ../src/ui/widget/font-variations.cpp:69
 msgid ""
 "Alter the transparent spaces inside and around all glyphs along the Y "
 "dimension"
 msgstr ""
 
 #. TRANSLATORS: Width/height of Chinese glyphs
-#: ../src/ui/widget/font-variations.cpp:67
+#: ../src/ui/widget/font-variations.cpp:71
 #, fuzzy
 #| msgid "0 (transparent)"
 msgctxt "Variable font axis"
 msgid "X transparent Chinese"
 msgstr "೦ (ಪಾರದರ್ಶಕ)"
 
-#: ../src/ui/widget/font-variations.cpp:67
+#: ../src/ui/widget/font-variations.cpp:71
 #, fuzzy
 #| msgid "Scale the width of the stitch path"
 msgid "Alter the width of Chinese glyphs"
 msgstr "ಹೊಲಿಗೆ ಮಾರ್ಗದ ಅಗಲದ ಗಾತ್ರವನ್ನು ಬದಲಿಸಿ"
 
-#: ../src/ui/widget/font-variations.cpp:68
+#: ../src/ui/widget/font-variations.cpp:72
 #, fuzzy
 #| msgid "0 (transparent)"
 msgctxt "Variable font axis"
 msgid "Y transparent Chinese"
 msgstr "೦ (ಪಾರದರ್ಶಕ)"
 
-#: ../src/ui/widget/font-variations.cpp:68
+#: ../src/ui/widget/font-variations.cpp:72
 msgid "Alter the height of Chinese glyphs"
 msgstr ""
 
 #. TRANSLATORS: “Parametric Lowercase Height”
-#: ../src/ui/widget/font-variations.cpp:70
+#: ../src/ui/widget/font-variations.cpp:74
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Lowercase height"
 msgstr "ಸ್ಥಳೀಯ ಬೆಳಕು:"
 
-#: ../src/ui/widget/font-variations.cpp:70
+#: ../src/ui/widget/font-variations.cpp:74
 msgid ""
 "Vary the height of counters and other spaces between the baseline and x-"
 "height"
 msgstr ""
 
 #. TRANSLATORS: “Parametric Uppercase Counter Height”
-#: ../src/ui/widget/font-variations.cpp:72
+#: ../src/ui/widget/font-variations.cpp:76
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Uppercase height"
 msgstr "ಪಟ್ಟಿಯ ಎತ್ತರ:"
 
-#: ../src/ui/widget/font-variations.cpp:72
+#: ../src/ui/widget/font-variations.cpp:76
 msgid "Vary the height of uppercase letterforms"
 msgstr ""
 
 #. TRANSLATORS: “Parametric Ascender Height”
-#: ../src/ui/widget/font-variations.cpp:74
+#: ../src/ui/widget/font-variations.cpp:78
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Ascender height"
 msgstr "ಸಾಲುಗಳನ್ನು ಬಲಕ್ಕೆ ಹೊಂದಿಸಿ"
 
-#: ../src/ui/widget/font-variations.cpp:74
+#: ../src/ui/widget/font-variations.cpp:78
 msgid "Vary the height of lowercase ascenders"
 msgstr ""
 
 #. TRANSLATORS: “Parametric Descender Depth”
-#: ../src/ui/widget/font-variations.cpp:76
+#: ../src/ui/widget/font-variations.cpp:80
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Descender depth"
 msgstr "ಅವಲಂಬನೆ:"
 
-#: ../src/ui/widget/font-variations.cpp:76
+#: ../src/ui/widget/font-variations.cpp:80
 msgid "Vary the depth of lowercase descenders"
 msgstr ""
 
 #. TRANSLATORS: “Parametric Figure Height”
-#: ../src/ui/widget/font-variations.cpp:78
+#: ../src/ui/widget/font-variations.cpp:82
 #, fuzzy
 #| msgid "Blur height:"
 msgctxt "Variable font axis"
 msgid "Figure height"
 msgstr "ಮಸುಕಿನ ಎತ್ತರ:"
 
-#: ../src/ui/widget/font-variations.cpp:78
+#: ../src/ui/widget/font-variations.cpp:82
 msgid "Vary the height of figures"
 msgstr ""
 
 #. TRANSLATORS: "Serif rise" - found in the wild (https://github.com/googlefonts/amstelvar)
-#: ../src/ui/widget/font-variations.cpp:80
+#: ../src/ui/widget/font-variations.cpp:84
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Serif rise"
 msgstr "ಸಾಮಗ್ರಿಗಳು"
 
-#: ../src/ui/widget/font-variations.cpp:80
+#: ../src/ui/widget/font-variations.cpp:84
 #, fuzzy
 msgid "Vary the shape of the serifs"
 msgstr "ಬೆಳಕಿನ ಮೂಲದ ಬಣ್ಣವನ್ನು ಸೂಚಿಸುತ್ತದೆ"
 
 #. TRANSLATORS: Flare - flaring of the stems
-#: ../src/ui/widget/font-variations.cpp:82
+#: ../src/ui/widget/font-variations.cpp:86
 msgctxt "Variable font axis"
 msgid "Flare"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:82
+#: ../src/ui/widget/font-variations.cpp:86
 #, fuzzy
 #| msgid "Controlling dock item"
 msgid "Controls the flaring of the stems"
@@ -39276,299 +39290,503 @@ msgstr "ಡಾಕ್ ಅಂಶವನ್ನು ನಿಯಂತ್ರಿಸುವ�
 
 #. TRANSLATORS: Volume - The volume axis works only in combination with the Flare axis. It transforms the serifs
 #. and adds a little more edge to details.
-#: ../src/ui/widget/font-variations.cpp:85
+#: ../src/ui/widget/font-variations.cpp:89
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Volume"
 msgstr "ಲಂಬಸಾಲುಗಳು (_C):"
 
-#: ../src/ui/widget/font-variations.cpp:85
+#: ../src/ui/widget/font-variations.cpp:89
 msgid "Volume works in combination with flare to transform serifs"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:87
+#: ../src/ui/widget/font-variations.cpp:91
 #, fuzzy
 #| msgid "Smoothness"
 msgctxt "Variable font axis"
 msgid "Softness"
 msgstr "ಮೃದುತ್ವ"
 
-#: ../src/ui/widget/font-variations.cpp:87
+#: ../src/ui/widget/font-variations.cpp:91
 msgid "Softness makes letterforms more soft and rounded"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:89
+#: ../src/ui/widget/font-variations.cpp:93
 #, fuzzy
 #| msgid "Visual"
 msgctxt "Variable font axis"
 msgid "Casual"
 msgstr "ದೃಗ್ಗೋಚರ"
 
-#: ../src/ui/widget/font-variations.cpp:89
+#: ../src/ui/widget/font-variations.cpp:93
 msgid "Adjust the letterforms from a more serious style to a more casual style"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:91
+#: ../src/ui/widget/font-variations.cpp:95
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Cursive"
 msgstr "ನಿಯತಾಂಕ ವಕ್ರರೇಖೆಗಳು"
 
-#: ../src/ui/widget/font-variations.cpp:91
+#: ../src/ui/widget/font-variations.cpp:95
 msgid "Control the substitution of cursive forms"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:93
+#: ../src/ui/widget/font-variations.cpp:97
 #, fuzzy
 #| msgid "Fill"
 msgctxt "Variable font axis"
 msgid "Fill"
 msgstr "ತುಂಬಿಸಿ"
 
-#: ../src/ui/widget/font-variations.cpp:93
+#: ../src/ui/widget/font-variations.cpp:97
 msgid "Fill can turn transparent forms opaque"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:95
+#: ../src/ui/widget/font-variations.cpp:99
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Monospace"
 msgstr "ತಿಂಗಳಿನ ಅಂಚು:"
 
-#: ../src/ui/widget/font-variations.cpp:95
+#: ../src/ui/widget/font-variations.cpp:99
 msgid "Adjust the glyphs from a proportional width to a fixed width"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:97
+#: ../src/ui/widget/font-variations.cpp:101
 msgctxt "Variable font axis"
 msgid "Wonky"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:97
+#: ../src/ui/widget/font-variations.cpp:101
 msgid "Binary switch used to control substitution of “wonky” forms"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:99
+#: ../src/ui/widget/font-variations.cpp:103
+#: ../src/ui/widget/font-variations.cpp:105
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Element shape"
 msgstr "ಹಂತಗಳು:"
 
-#: ../src/ui/widget/font-variations.cpp:99
+#: ../src/ui/widget/font-variations.cpp:103
 msgid "Selection of the base element glyphs are composed of"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:101
+#: ../src/ui/widget/font-variations.cpp:105
+msgid "Controls element shape characteristics"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:107
+#: ../src/ui/widget/font-variations.cpp:109
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Element grid"
 msgstr "ಚೌಕಜಾಲವನ್ನು ತೆಗೆದುಹಾಕಿ"
 
-#: ../src/ui/widget/font-variations.cpp:101
+#: ../src/ui/widget/font-variations.cpp:107
+#: ../src/ui/widget/font-variations.cpp:109
 msgid "Controls how many elements are used per one grid unit"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:111
+#, fuzzy
+#| msgid "Height"
+msgctxt "Variable font axis"
+msgid "Height"
+msgstr "ಎತ್ತರ"
+
+#: ../src/ui/widget/font-variations.cpp:111
+#, fuzzy
+#| msgid "Controlling dock item"
+msgid "Controls the font file’s height parameter"
+msgstr "ಡಾಕ್ ಅಂಶವನ್ನು ನಿಯಂತ್ರಿಸುವಿಕೆ"
+
+#: ../src/ui/widget/font-variations.cpp:113
+#, fuzzy
+#| msgid "Y-Axis"
+msgctxt "Variable font axis"
+msgid "Y-Axis"
+msgstr "ವೈ-ಅಕ್ಷ"
+
+#: ../src/ui/widget/font-variations.cpp:113
+#, fuzzy
+#| msgid "Convert selection:"
+msgid "Controls stem thickness in vertical direction"
+msgstr "ಆಯ್ಕೆಯನ್ನು ಪರಿವರ್ತಿಸಿ:"
+
+#: ../src/ui/widget/font-variations.cpp:115
+#, fuzzy
+msgctxt "Variable font axis"
+msgid "Vertical align"
+msgstr "ಲಂಬ ತ್ರಿಜ್ಯ"
+
+#: ../src/ui/widget/font-variations.cpp:115
+msgid "Controls vertical element alignment"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:117
+#, fuzzy
+#| msgid "Rounded"
+msgctxt "Variable font axis"
+msgid "Roundness"
+msgstr "ವೃತ್ತಾಕಾರವಾದ"
+
+#: ../src/ui/widget/font-variations.cpp:117
+#, fuzzy
+msgid "Controls corner roundness"
+msgstr "ಬಣ್ಣದ ಹೊರರೇಖೆ"
+
+#: ../src/ui/widget/font-variations.cpp:119
+#, fuzzy
+msgctxt "Variable font axis"
+msgid "Bleed"
+msgstr "ಶಾಯಿ ಸೋರಿಕೆ"
+
+#: ../src/ui/widget/font-variations.cpp:119
+#, fuzzy
+#| msgid "Convert selection:"
+msgid "Controls ink bleed effect"
+msgstr "ಆಯ್ಕೆಯನ್ನು ಪರಿವರ್ತಿಸಿ:"
+
+#: ../src/ui/widget/font-variations.cpp:121
+#, fuzzy
+#| msgid "lines"
+msgctxt "Variable font axis"
+msgid "Scanlines"
+msgstr "ರೇಖೆಗಳು"
+
+#: ../src/ui/widget/font-variations.cpp:121
+#, fuzzy
+#| msgid "Convert selection:"
+msgid "Controls scanline effect"
+msgstr "ಆಯ್ಕೆಯನ್ನು ಪರಿವರ್ತಿಸಿ:"
+
+#: ../src/ui/widget/font-variations.cpp:123
+#, fuzzy
+#| msgid "Morphology"
+msgctxt "Variable font axis"
+msgid "Morph"
+msgstr "ರಚನೆ"
+
+#: ../src/ui/widget/font-variations.cpp:123
+msgid "Controls morphing characteristics"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:125
+#, fuzzy
+msgctxt "Variable font axis"
+msgid "Extrusion depth"
+msgstr "ಹೊರದಬ್ಬು"
+
+#: ../src/ui/widget/font-variations.cpp:125
+#, fuzzy
+#| msgid "Convert selection:"
+msgid "Controls depth of extrusion"
+msgstr "ಆಯ್ಕೆಯನ್ನು ಪರಿವರ್ತಿಸಿ:"
+
+#: ../src/ui/widget/font-variations.cpp:127
+#, fuzzy
+msgctxt "Variable font axis"
+msgid "Edge highlight"
+msgstr "ಸುಪ್ರಕಾಶದ ಬಣ್ಣ (_H):"
+
+#: ../src/ui/widget/font-variations.cpp:127
+#, fuzzy
+msgid "Controls edge highlighting"
+msgstr "ಒಗ್ಗೂಡಿಸಲಾದ ಬೆಳಕಿನ ವ್ಯವಸ್ಥೆ"
+
+#: ../src/ui/widget/font-variations.cpp:129
+#, fuzzy
+msgctxt "Variable font axis"
+msgid "Hyper expansion"
+msgstr "ವಿಸ್ತರಣೆ:"
+
+#: ../src/ui/widget/font-variations.cpp:129
+msgid "Controls hyper expansion characteristics"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:131
+msgctxt "Variable font axis"
+msgid "Bounce"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:131
+msgid "Controls bounce/spring effect"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:133
+#, fuzzy
+msgctxt "Variable font axis"
+msgid "Informality"
+msgstr "ಮಾಹಿತಿ"
+
+#: ../src/ui/widget/font-variations.cpp:133
+#, fuzzy
+msgid "Controls informality characteristics"
+msgstr "ಯೂನಿಕೋಡ್ ಅಕ್ಷರವನ್ನು ಸೇರಿಸಿ"
+
+#: ../src/ui/widget/font-variations.cpp:135
+#, fuzzy
+msgctxt "Variable font axis"
+msgid "Spacing"
+msgstr "ಅಂತರ:"
+
+#: ../src/ui/widget/font-variations.cpp:135
+#, fuzzy
+#| msgid "Contract letter spacing"
+msgid "Controls character spacing"
+msgstr "ಅಕ್ಷರದ ನಡುವಿನ ಅಂತರವನ್ನು ಕಡಿಮೆ ಮಾಡಿ"
+
+#: ../src/ui/widget/font-variations.cpp:137
+#, fuzzy
+#| msgid "Negative spacing"
+msgctxt "Variable font axis"
+msgid "Negative space"
+msgstr "ಋಣ ಅಂತರ"
+
+#: ../src/ui/widget/font-variations.cpp:137
+#, fuzzy
+#| msgid "Contract line spacing"
+msgid "Controls negative spacing"
+msgstr "ಸಾಲಿನ ನಡುವಿನ ಅಂತರವನ್ನು ಕಡಿಮೆ ಮಾಡಿ"
+
+#: ../src/ui/widget/font-variations.cpp:139
+#, fuzzy
+msgctxt "Variable font axis"
+msgid "X rotation"
+msgstr "  ಸ್ಥಳ: "
+
+#: ../src/ui/widget/font-variations.cpp:139
+#, fuzzy
+#| msgid "Character rotation (degrees)"
+msgid "Controls character 3D horizontal rotation"
+msgstr "ಚಿಹ್ನೆಯನ್ನು ತಿರುಗಿಸುವಿಕೆ (ಡಿಗ್ರಿಗಳು)"
+
+#: ../src/ui/widget/font-variations.cpp:141
+#, fuzzy
+msgctxt "Variable font axis"
+msgid "Y rotation"
+msgstr "  ಸ್ಥಳ: "
+
+#: ../src/ui/widget/font-variations.cpp:141
+#, fuzzy
+#| msgid "Character rotation (degrees)"
+msgid "Controls character 3D vertical rotation"
+msgstr "ಚಿಹ್ನೆಯನ್ನು ತಿರುಗಿಸುವಿಕೆ (ಡಿಗ್ರಿಗಳು)"
+
+#: ../src/ui/widget/font-variations.cpp:143
+#, fuzzy
+#| msgid "Sharpen"
+msgctxt "Variable font axis"
+msgid "Sharpness"
+msgstr "ಮೊನಚಾದ"
+
+#: ../src/ui/widget/font-variations.cpp:143
+msgid "Controls sharpness characteristics"
 msgstr ""
 
 #. TRANSLATORS: “Optical Size”
 #. Optical sizes in a variable font are different versions of a typeface optimized for use at singular specific sizes,
 #. such as 14 pt or 144 pt. Small (or body) optical sizes tend to have less stroke contrast, more open and wider spacing,
 #. and a taller x-height than those of their large (or display) counterparts.
-#: ../src/ui/widget/font-variations.cpp:106
+#: ../src/ui/widget/font-variations.cpp:148
 #, fuzzy
 #| msgid "Initial size:"
 msgctxt "Variable font axis"
 msgid "Optical size"
 msgstr "ಆರಂಭಿಕ ಗಾತ್ರ:"
 
-#: ../src/ui/widget/font-variations.cpp:106
+#: ../src/ui/widget/font-variations.cpp:148
 #, fuzzy
 msgid "Optimize the typeface for use at specific size"
 msgstr "ಸೂಕ್ತಗೊಳಿಸಲಾದ ಎಸ್‌ವಿಜಿ ಪ್ರದಾನ"
 
 #. TRANSLATORS: Slant controls the font file’s slant parameter for oblique styles.
-#: ../src/ui/widget/font-variations.cpp:108
+#: ../src/ui/widget/font-variations.cpp:150
 msgctxt "Variable font axis"
 msgid "Slant"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:108
+#: ../src/ui/widget/font-variations.cpp:150
 msgid "Controls the font file’s slant parameter for oblique styles"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:110
+#: ../src/ui/widget/font-variations.cpp:152
 #, fuzzy
 #| msgid "Old Italic"
 msgctxt "Variable font axis"
 msgid "Italic"
 msgstr "ಹಳೆಯ ಇಟಾಲಿಕ್"
 
-#: ../src/ui/widget/font-variations.cpp:110
+#: ../src/ui/widget/font-variations.cpp:152
 msgid "Turns on the font’s italic forms"
 msgstr ""
 
 #. TRANSLATORS: Weight controls the font file’s weight parameter.
-#: ../src/ui/widget/font-variations.cpp:112
+#: ../src/ui/widget/font-variations.cpp:154
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Weight"
 msgstr "ಎತ್ತರ"
 
-#: ../src/ui/widget/font-variations.cpp:112
+#: ../src/ui/widget/font-variations.cpp:154
 msgid "Controls the font file’s weight parameter"
 msgstr ""
 
 #. TRANSLATORS: Width controls the font file’s width parameter.
-#: ../src/ui/widget/font-variations.cpp:114
+#: ../src/ui/widget/font-variations.cpp:156
 #, fuzzy
 #| msgid "Width"
 msgctxt "Variable font axis"
 msgid "Width"
 msgstr "ಅಗಲ"
 
-#: ../src/ui/widget/font-variations.cpp:114
+#: ../src/ui/widget/font-variations.cpp:156
 msgid "Controls the font file’s width parameter"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:116
+#: ../src/ui/widget/font-variations.cpp:158
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Tabular width"
 msgstr "ಮಸುಕಿನ ಅಗಲ:"
 
-#: ../src/ui/widget/font-variations.cpp:116
+#: ../src/ui/widget/font-variations.cpp:158
 #, fuzzy
 msgid "Controls the tabular width"
 msgstr "ಮಾರ್ಗದ ಅಡ್ಡ ಹಾಯುವಿಕೆ ಗೆರೆಯ ಅಗಲ"
 
-#: ../src/ui/widget/font-variations.cpp:117
+#: ../src/ui/widget/font-variations.cpp:159
 #, fuzzy
 #| msgid "Guideline"
 msgctxt "Variable font axis"
 msgid "Underline"
 msgstr "ಮಾರ್ಗದರ್ಶಿರೇಖೆ"
 
-#: ../src/ui/widget/font-variations.cpp:117
+#: ../src/ui/widget/font-variations.cpp:159
 msgid "Controls the weight of an underline"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:118
+#: ../src/ui/widget/font-variations.cpp:160
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Shadow"
 msgstr "ಛಾಯೆಗಳು:"
 
-#: ../src/ui/widget/font-variations.cpp:118
+#: ../src/ui/widget/font-variations.cpp:160
 msgid "Controls the depth of a shadow"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:119
+#: ../src/ui/widget/font-variations.cpp:161
 #, fuzzy
 #| msgid "Selection"
 msgctxt "Variable font axis"
 msgid "Reflection"
 msgstr "ಆಯ್ಕೆ"
 
-#: ../src/ui/widget/font-variations.cpp:119
+#: ../src/ui/widget/font-variations.cpp:161
 #, fuzzy
 #| msgid "Convert selection:"
 msgid "Controls the Y reflection"
 msgstr "ಆಯ್ಕೆಯನ್ನು ಪರಿವರ್ತಿಸಿ:"
 
-#: ../src/ui/widget/font-variations.cpp:120
+#: ../src/ui/widget/font-variations.cpp:162
 #, fuzzy
 #| msgid "Outline"
 msgctxt "Variable font axis"
 msgid "Outline"
 msgstr "ಬಾಹ್ಯರೇಖೆ"
 
-#: ../src/ui/widget/font-variations.cpp:120
+#: ../src/ui/widget/font-variations.cpp:162
 msgid "Controls the weight of a font’s outline"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:121
+#: ../src/ui/widget/font-variations.cpp:163
 #, fuzzy
 #| msgid "Engraving"
 msgctxt "Variable font axis"
 msgid "Engrave"
 msgstr "ಕೊರೆಯುವಿಕೆ"
 
-#: ../src/ui/widget/font-variations.cpp:121
+#: ../src/ui/widget/font-variations.cpp:163
 msgid "Controls the width of an engraving"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:122
+#: ../src/ui/widget/font-variations.cpp:164
 #, fuzzy
 #| msgid "Emboss"
 msgctxt "Variable font axis"
 msgid "Emboss"
 msgstr "ಉಬ್ಬುಚಿತ್ರ"
 
-#: ../src/ui/widget/font-variations.cpp:122
+#: ../src/ui/widget/font-variations.cpp:164
 msgid "Controls the depth of an emboss"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:123
+#: ../src/ui/widget/font-variations.cpp:165
 #, fuzzy
 #| msgid "Rela_tive change"
 msgctxt "Variable font axis"
 msgid "Relative X advance"
 msgstr "ಅನುಗುಣವಾದ ಬದಲಾವಣೆ (_t)"
 
-#: ../src/ui/widget/font-variations.cpp:123
+#: ../src/ui/widget/font-variations.cpp:165
 msgid "Controls the relative X advance - horizontal motion of the glyph"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:124
+#: ../src/ui/widget/font-variations.cpp:166
 #, fuzzy
 #| msgid "Rela_tive change"
 msgctxt "Variable font axis"
 msgid "Relative Y advance"
 msgstr "ಅನುಗುಣವಾದ ಬದಲಾವಣೆ (_t)"
 
-#: ../src/ui/widget/font-variations.cpp:124
+#: ../src/ui/widget/font-variations.cpp:166
 msgid "Controls the relative Y advance - vertical motion of the glyph"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:125
+#: ../src/ui/widget/font-variations.cpp:167
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Relative second"
 msgstr "ಇದಕ್ಕೆ ಅನುಗುಣವಾದ:"
 
-#: ../src/ui/widget/font-variations.cpp:125
+#: ../src/ui/widget/font-variations.cpp:167
 msgid "Controls the relative second value - as in one second of animation time"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:126
+#: ../src/ui/widget/font-variations.cpp:168
 #, fuzzy
 #| msgid "_Rotation"
 msgctxt "Variable font axis"
 msgid "Rotation"
 msgstr "ಪರಿಭ್ರಮಣ (_R)"
 
-#: ../src/ui/widget/font-variations.cpp:126
+#: ../src/ui/widget/font-variations.cpp:168
 msgid "Controls the rotation of the glyph in degrees"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:127
+#: ../src/ui/widget/font-variations.cpp:169
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Unicode variation"
 msgstr "ಯೂನಿಕೋಡ್ ಅಕ್ಷರವನ್ನು ಸೇರಿಸಿ"
 
-#: ../src/ui/widget/font-variations.cpp:127
+#: ../src/ui/widget/font-variations.cpp:169
 #, fuzzy
 #| msgid "Set glyph unicode"
 msgid "Controls the glyph’s unicode ID"
 msgstr "ಲಿಪಿಚಿತ್ರದ ಯೂನಿಕೋಡ್ ಅನ್ನು ಹೊಂದಿಸಿ"
 
-#: ../src/ui/widget/font-variations.cpp:128
+#: ../src/ui/widget/font-variations.cpp:170
 #, fuzzy
 #| msgid "Length variation:"
 msgctxt "Variable font axis"
 msgid "Feature variation"
 msgstr "ಉದ್ದದ ಬದಲಾವಣೆ:"
 
-#: ../src/ui/widget/font-variations.cpp:128
+#: ../src/ui/widget/font-variations.cpp:170
 msgid "Controls the glyph’s feature variation"
 msgstr ""
 
@@ -41944,14 +42162,14 @@ msgstr ""
 msgid "Image Size"
 msgstr "ಚಿತ್ರ ಕಡತ"
 
-#: ../share/ui/dialog-export.glade:287 ../share/extensions/restack.inx:32
-#: ../share/extensions/text_extract.inx:19
+#: ../share/ui/dialog-export.glade:287 ../share/ui/font-list.glade:638
+#: ../share/extensions/restack.inx:32 ../share/extensions/text_extract.inx:19
 #: ../share/extensions/text_merge.inx:19
 msgid "Bottom"
 msgstr "ಕೆಳಗೆ"
 
-#: ../share/ui/dialog-export.glade:299 ../share/extensions/restack.inx:30
-#: ../share/extensions/text_extract.inx:17
+#: ../share/ui/dialog-export.glade:299 ../share/ui/font-list.glade:632
+#: ../share/extensions/restack.inx:30 ../share/extensions/text_extract.inx:17
 #: ../share/extensions/text_merge.inx:17
 msgid "Top"
 msgstr "ಮೇಲೆ"
@@ -42343,7 +42561,7 @@ msgstr "ಆಮದು ಮಾಡಿಕೊಳ್ಳಲು ಕಡತವನ್ನು 
 msgid "Reset filters and show all available fonts"
 msgstr ""
 
-#: ../share/ui/dialog-text-edit.glade:106 ../share/ui/font-list.glade:124
+#: ../share/ui/dialog-text-edit.glade:106 ../share/ui/font-list.glade:134
 #, fuzzy
 msgid "Collections"
 msgstr "ಸಂಪರ್ಕಗಳು"
@@ -42879,127 +43097,132 @@ msgid "<b>Cairo import</b>"
 msgstr "<b>ರಚನೆ</b>"
 
 #. A few alphanumeric characters to see what font glyphs look like
-#: ../share/ui/font-list.glade:18
+#: ../share/ui/font-list.glade:24
 msgctxt "font-sample-text"
 msgid "AbcdEfgh1234"
 msgstr ""
 
 #. Sample text consisting of Arabic numerals
-#: ../share/ui/font-list.glade:19
+#: ../share/ui/font-list.glade:25
 msgctxt "font-sample-text"
 msgid "1234567890"
 msgstr ""
 
 #. Sample text of lowercase Latin letters. Feel free to add diacritics if your language uses Latin script.
-#: ../share/ui/font-list.glade:20
+#: ../share/ui/font-list.glade:26
 msgctxt "font-sample-text"
 msgid "abcdefghijklmnopqrstuvwxyz"
 msgstr ""
 
 #. Sample text of uppercase Latin letters. Feel free to add diacritics if your language uses Latin script.
-#: ../share/ui/font-list.glade:21
+#: ../share/ui/font-list.glade:27
 msgctxt "font-sample-text"
 msgid "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 msgstr ""
 
 #. Provide a sentence in your language that uses every letter in your alphabet. If your language uses logographs, you may want to include a few to give a glimpse of what selected font looks like.  https://en.wikipedia.org/wiki/The_quick_brown_fox_jumps_over_the_lazy_dog
-#: ../share/ui/font-list.glade:22
+#: ../share/ui/font-list.glade:28
 msgctxt "font-sample-text"
 msgid "The quick brown fox jumps over the lazy dog."
 msgstr ""
 
 #. Sample text using diacritical marks and special characters. Add diacritics if your alphabet supports them, or other character variants that may be of interest to speakers of your language, like currency sign, etc. The idea is to test if selected font defines those variants.
-#: ../share/ui/font-list.glade:23
+#: ../share/ui/font-list.glade:29
 msgctxt "font-sample-text"
 msgid "Yélløw ťüřtle fröm Áłphårettä íś čōmińġ fôr ďïññęr tòđây."
 msgstr ""
 
 #. This is an option to select to show font name as a font preview in font browser
-#: ../share/ui/font-list.glade:29
+#: ../share/ui/font-list.glade:35
 #, fuzzy
 msgid "Font name"
 msgstr "ಅಕ್ಷರಶೈಲಿ ಗಾತ್ರ:"
 
-#: ../share/ui/font-list.glade:49 ../org.inkscape.Inkscape.appdata.xml.in:71
+#: ../share/ui/font-list.glade:57 ../org.inkscape.Inkscape.appdata.xml.in:71
 #, fuzzy
 msgid "Font collections"
 msgstr "ಆಯ್ಕೆಗಾರ"
 
-#: ../share/ui/font-list.glade:61
+#: ../share/ui/font-list.glade:69
 #, fuzzy
 msgid "Show all fonts"
 msgstr "ಎಲ್ಲಾ ಅಕ್ಷರಶೈಲಿಗಳ ಪಟ್ಟಿ"
 
-#: ../share/ui/font-list.glade:73
+#: ../share/ui/font-list.glade:81
 #, fuzzy
 msgid "All fonts"
 msgstr "ಅಕ್ಷರಶೈಲಿ (_F)"
 
-#: ../share/ui/font-list.glade:110
+#: ../share/ui/font-list.glade:120
 #, fuzzy
 msgid "Edit font collections"
 msgstr "ಆಯ್ಕೆಗಾರ"
 
-#: ../share/ui/font-list.glade:192
+#: ../share/ui/font-list.glade:169
 #, fuzzy
-msgid "Font list sorting"
+msgid "Show fonts in a list"
+msgstr "ಹಿಡಿಕೆಗಳನ್ನು ತೋರಿಸಿ"
+
+#: ../share/ui/font-list.glade:176
+#, fuzzy
+msgid "Show fonts in a grid"
+msgstr "ಚೌಕಜಾಲವನ್ನು ತೋರಿಸಿ ಅಥವ ಅಡಗಿಸಿ"
+
+#: ../share/ui/font-list.glade:186
+#, fuzzy
+msgid "Font sorting"
 msgstr "ಬಿಂದು ಬೆಳಕು"
 
-#: ../share/ui/font-list.glade:204
+#: ../share/ui/font-list.glade:201
 #, fuzzy
 msgid "Font filtering"
 msgstr "ಯಾವುದೆ ಶೋಧಕಗಳಿಲ್ಲ (_F)"
 
-#: ../share/ui/font-list.glade:219
+#: ../share/ui/font-list.glade:221
 #, fuzzy
-msgid "Character viewer"
+msgid "Open character viewer"
 msgstr "ನಿಯತಾಂಕಗಳು"
 
-#: ../share/ui/font-list.glade:235
+#: ../share/ui/font-list.glade:238
 #, fuzzy
 msgid "Dialog options"
 msgstr "ಚೌಕಜಾಲದ ಏಕಮಾನಗಳು (_u):"
 
-#: ../share/ui/font-list.glade:266
-#, fuzzy
-#| msgid "Samples:"
-msgid "Sample"
-msgstr "ಮಾದರಿಗಳು:"
-
-#: ../share/ui/font-list.glade:276
-#, fuzzy
-msgid "Preview size"
-msgstr "ಚೌಕದ ಗಾತ್ರ (ಪಿಎಕ್ಸ್):"
-
-#: ../share/ui/font-list.glade:285
-#, fuzzy
-msgid "Show font name"
-msgstr "ಹಿಡಿಕೆಗಳನ್ನು ತೋರಿಸಿ"
-
-#: ../share/ui/font-list.glade:321 ../share/extensions/jessyink_view.inx:3
-#: ../share/extensions/polyhedron_3d.inx:32
-msgid "View"
-msgstr "ನೋಟ"
-
-#. A short text sample for when fonts are arranged in grid
-#: ../share/ui/font-list.glade:374
-#, fuzzy
-#| msgid "Area"
-msgctxt "font-sample-text"
-msgid "Aa"
-msgstr "ವಿಸ್ತೀರ್ಣ"
-
-#: ../share/ui/font-list.glade:471
+#: ../share/ui/font-list.glade:269
 #, fuzzy
 msgctxt "loading-fonts"
 msgid "Initializing"
 msgstr "ಆಂಟಿಅಲಿಯಾಸ"
 
-#: ../share/ui/font-list.glade:525
+#: ../share/ui/font-list.glade:323
 #, fuzzy
 #| msgid "<small>Per row:</small>"
 msgid "<small>256 fonts</small>"
 msgstr "<small>ಪ್ರತಿ ಅಡ್ಡಸಾಲಿನಲ್ಲಿ:</small>"
+
+#: ../share/ui/font-list.glade:503
+#, fuzzy
+#| msgid "Samples:"
+msgid "Sample"
+msgstr "ಮಾದರಿಗಳು:"
+
+#: ../share/ui/font-list.glade:513
+#, fuzzy
+msgid "Preview size"
+msgstr "ಚೌಕದ ಗಾತ್ರ (ಪಿಎಕ್ಸ್):"
+
+#: ../share/ui/font-list.glade:522
+#, fuzzy
+msgid "Show font name"
+msgstr "ಹಿಡಿಕೆಗಳನ್ನು ತೋರಿಸಿ"
+
+#. A short text sample for when fonts are arranged in grid
+#: ../share/ui/font-list.glade:608
+#, fuzzy
+#| msgid "Area"
+msgctxt "font-sample-text"
+msgid "Aa"
+msgstr "ವಿಸ್ತೀರ್ಣ"
 
 #: ../share/ui/gradient-edit.glade:35
 #, fuzzy
@@ -51017,6 +51240,11 @@ msgstr ""
 "ಈ ಘಟಕವು ನಿಮ್ಮ ಜೆಸ್ಸಿಲಿಂಕ್ ಪ್ರಸ್ತುತಿಗೆ ಒಂದು ವೀಡಿಯೊವನ್ನು ಅಳವಡಿಸಲು ನಿಮಗೆ ಅನುವು "
 "ಮಾಡುತ್ತದೆ.  ದಯವಿಟ್ಟು ಹೆಚ್ಚಿನ ವಿವರಗಳಿಗಾಗಿ code.google.com/p/jessyink ಅನ್ನು ನೋಡಿ."
 
+#: ../share/extensions/jessyink_view.inx:3
+#: ../share/extensions/polyhedron_3d.inx:32
+msgid "View"
+msgstr "ನೋಟ"
+
 #: ../share/extensions/jessyink_view.inx:9
 msgid "Remove view"
 msgstr "ನೋಟವನ್ನು ತೆಗೆದುಹಾಕಿ"
@@ -57923,9 +58151,6 @@ msgstr "ಶೇಕಡ"
 #~ msgid "_Major grid line every:"
 #~ msgstr "ಪ್ರತಿ ಇದರಲ್ಲಿನ ಪ್ರಮುಖ ಚೌಕಜಾಲ ರೇಖೆ(_M):"
 
-#~ msgid "lines"
-#~ msgstr "ರೇಖೆಗಳು"
-
 #~ msgid "<b>Creation</b>"
 #~ msgstr "<b>ರಚನೆ</b>"
 
@@ -58357,9 +58582,6 @@ msgstr "ಶೇಕಡ"
 
 #~ msgid "Text alignment"
 #~ msgstr "ಪಠ್ಯದ ಹೊಂದಿಕೆ"
-
-#~ msgid "Negative spacing"
-#~ msgstr "ಋಣ ಅಂತರ"
 
 #~ msgid "Positive spacing"
 #~ msgstr "ಧನ ಅಂತರ"
@@ -59432,10 +59654,6 @@ msgstr "ಶೇಕಡ"
 #, fuzzy
 #~ msgid "Switcher style (requires restart):"
 #~ msgstr "(ಮರಳಿ ಆರಂಭಿಸುವ ಅಗತ್ಯವಿರುತ್ತದೆ)"
-
-#, fuzzy
-#~ msgid "Highlights"
-#~ msgstr "ಸುಪ್ರಕಾಶದ ಬಣ್ಣ (_H):"
 
 #, fuzzy
 #~ msgctxt "Icon size"

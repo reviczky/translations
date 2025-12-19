@@ -18,7 +18,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Inkscape 0.92.x\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2025-12-18 03:08+0000\n"
+"POT-Creation-Date: 2025-12-19 03:08+0000\n"
 "PO-Revision-Date: 2025-10-30 20:37+0000\n"
 "Last-Translator: Wen-Wei Kao <ltlnx@disroot.org>\n"
 "Language-Team: Chinese (Simplified Han script) <https://"
@@ -21586,7 +21586,7 @@ msgstr "未命名的符号"
 #. TRANSLATORS: Used for statusbar description for long <use> chains:
 #. * "Clone of: Clone of: ... in Layer 1".
 #: ../src/object/sp-use.cpp:280 ../src/ui/widget/preferences-widget.cpp:884
-#: ../share/ui/font-list.glade:483
+#: ../share/ui/font-list.glade:281
 msgid "..."
 msgstr "…"
 
@@ -27657,11 +27657,15 @@ msgid "List fonts and styles separately"
 msgstr "分别修改光照和阴影"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2136
-msgid "Unified font browser (experimental)"
+#, fuzzy
+#| msgid "Unified font browser (experimental)"
+msgid "Unified font browser"
 msgstr "统一字体浏览器(实验功能)"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2136
-msgid "Show all font styles in a single list"
+#, fuzzy
+#| msgid "Show all font styles in a single list"
+msgid "Show all font styles in a single list or tree view"
 msgstr "下拉列表中显示字体示例"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2138
@@ -33335,7 +33339,8 @@ msgstr "字体样式"
 #: ../src/ui/toolbar/text-toolbar.cpp:303
 #: ../src/ui/toolbar/text-toolbar.cpp:1575
 #: ../src/ui/widget/font-selector.cpp:38 ../src/ui/widget/font-selector.cpp:232
-#: ../share/ui/font-list.glade:405 ../share/ui/object-attributes.glade:768
+#: ../share/ui/font-list.glade:418 ../share/ui/font-list.glade:620
+#: ../share/ui/object-attributes.glade:768
 msgid "Font size"
 msgstr "字体大小"
 
@@ -35150,33 +35155,47 @@ msgstr "混合模式"
 msgid "Are you sure want to delete the \"%1\" font collection?\n"
 msgstr "确实要删除 \"%1\" 字体集吗？\n"
 
-#: ../src/ui/widget/font-list.cpp:90
+#: ../src/ui/widget/font-list.cpp:50
 msgid "Sans Serif"
 msgstr "Sans Serif"
 
-#: ../src/ui/widget/font-list.cpp:272
+#: ../src/ui/widget/font-list.cpp:109
+msgid "This font is missing"
+msgstr ""
+
+#: ../src/ui/widget/font-list.cpp:113
+msgid "This is an alias or synthetic font"
+msgstr ""
+
+#: ../src/ui/widget/font-list.cpp:554
+#, fuzzy
+#| msgid "Group by"
+msgid "Group by family"
+msgstr "分组依据"
+
+#: ../src/ui/widget/font-list.cpp:555
 msgid "Sort alphabetically"
 msgstr "按字母顺序"
 
-#: ../src/ui/widget/font-list.cpp:273
+#: ../src/ui/widget/font-list.cpp:556
 msgid "Light to heavy"
 msgstr "从右到左翻转"
 
-#: ../src/ui/widget/font-list.cpp:274
+#: ../src/ui/widget/font-list.cpp:557
 msgid "Condensed to expanded"
 msgstr "扩展希腊字符"
 
-#: ../src/ui/widget/font-list.cpp:818
+#: ../src/ui/widget/font-list.cpp:1141
 msgctxt "N-of-fonts"
 msgid "All fonts"
 msgstr "所有字体"
 
-#: ../src/ui/widget/font-list.cpp:818
+#: ../src/ui/widget/font-list.cpp:1141
 msgctxt "N-of-fonts"
 msgid "of"
 msgstr "恩科文"
 
-#: ../src/ui/widget/font-list.cpp:818
+#: ../src/ui/widget/font-list.cpp:1141
 msgctxt "N-of-fonts"
 msgid "fonts"
 msgstr "字体"
@@ -35549,12 +35568,12 @@ msgstr "CSS 表单中的特性设置（例如 “wxyz” 或 “wxyz” 3）。"
 
 #. TRANSLATORS: “Grade” (GRAD in CSS) is an axis that can be used to alter stroke thicknesses (or other forms)
 #. without affecting the type's overall width, inter-letter spacing, or kerning — unlike altering weight.
-#: ../src/ui/widget/font-variations.cpp:54
+#: ../src/ui/widget/font-variations.cpp:58
 msgctxt "Variable font axis"
 msgid "Grade"
 msgstr "渐变"
 
-#: ../src/ui/widget/font-variations.cpp:54
+#: ../src/ui/widget/font-variations.cpp:58
 msgid ""
 "Alter stroke thicknesses (or other forms) without affecting the type’s "
 "overall width"
@@ -35562,391 +35581,609 @@ msgstr "改变笔划粗细(或其它样式)，而不影响字体的整体宽度�
 
 #. TRANSLATORS: “Parametric Thick Stroke”, XOPQ, is a reference to its logical name, “X Opaque”,
 #. which describes how it alters the opaque stroke forms of glyphs typically in the X dimension
-#: ../src/ui/widget/font-variations.cpp:57
+#: ../src/ui/widget/font-variations.cpp:61
 msgctxt "Variable font axis"
 msgid "X opaque"
 msgstr "竖笔粗细"
 
-#: ../src/ui/widget/font-variations.cpp:57
+#: ../src/ui/widget/font-variations.cpp:61
 msgid "Alter the opaque stroke forms of glyphs in the X dimension"
 msgstr "修改字形X轴方向的笔划粗细"
 
 #. TRANSLATORS: “Parametric Thin Stroke”, YOPQ, is a reference to its logical name, “Y Opaque”,
 #. which describes how it alters the opaque stroke forms of glyphs typically in the Y dimension
-#: ../src/ui/widget/font-variations.cpp:60
+#: ../src/ui/widget/font-variations.cpp:64
 msgctxt "Variable font axis"
 msgid "Y opaque"
 msgstr "横笔粗细"
 
-#: ../src/ui/widget/font-variations.cpp:60
+#: ../src/ui/widget/font-variations.cpp:64
 msgid "Alter the opaque stroke forms of glyphs in the Y dimension"
 msgstr "修改字形Y轴方向笔划粗细"
 
 #. TRANSLATORS: “Parametric Counter Width”, XTRA, is a reference to its logical name, “X-Transparent,”
 #. which describes how it alters a font’s transparent spaces (also known as negative shapes)
 #. inside and around all glyphs along the X dimension
-#: ../src/ui/widget/font-variations.cpp:64
+#: ../src/ui/widget/font-variations.cpp:68
 msgctxt "Variable font axis"
 msgid "X transparent"
 msgstr "横向留白"
 
-#: ../src/ui/widget/font-variations.cpp:64
+#: ../src/ui/widget/font-variations.cpp:68
 msgid ""
 "Alter the transparent spaces inside and around all glyphs along the X "
 "dimension"
 msgstr "修改字形X轴方向内外留白"
 
-#: ../src/ui/widget/font-variations.cpp:65
+#: ../src/ui/widget/font-variations.cpp:69
 msgctxt "Variable font axis"
 msgid "Y transparent"
 msgstr "纵向留白"
 
-#: ../src/ui/widget/font-variations.cpp:65
+#: ../src/ui/widget/font-variations.cpp:69
 msgid ""
 "Alter the transparent spaces inside and around all glyphs along the Y "
 "dimension"
 msgstr "修改字形内外Y轴方向留白"
 
 #. TRANSLATORS: Width/height of Chinese glyphs
-#: ../src/ui/widget/font-variations.cpp:67
+#: ../src/ui/widget/font-variations.cpp:71
 msgctxt "Variable font axis"
 msgid "X transparent Chinese"
 msgstr "横向中文留白"
 
-#: ../src/ui/widget/font-variations.cpp:67
+#: ../src/ui/widget/font-variations.cpp:71
 msgid "Alter the width of Chinese glyphs"
 msgstr "修改中文字符的宽度"
 
-#: ../src/ui/widget/font-variations.cpp:68
+#: ../src/ui/widget/font-variations.cpp:72
 msgctxt "Variable font axis"
 msgid "Y transparent Chinese"
 msgstr "纵向中文留白"
 
-#: ../src/ui/widget/font-variations.cpp:68
+#: ../src/ui/widget/font-variations.cpp:72
 msgid "Alter the height of Chinese glyphs"
 msgstr "修改中文字形的高度"
 
 #. TRANSLATORS: “Parametric Lowercase Height”
-#: ../src/ui/widget/font-variations.cpp:70
+#: ../src/ui/widget/font-variations.cpp:74
 msgctxt "Variable font axis"
 msgid "Lowercase height"
 msgstr "小写字母高度"
 
-#: ../src/ui/widget/font-variations.cpp:70
+#: ../src/ui/widget/font-variations.cpp:74
 msgid ""
 "Vary the height of counters and other spaces between the baseline and x-"
 "height"
 msgstr "修改字腔及其它基线与x-字高之间的留白"
 
 #. TRANSLATORS: “Parametric Uppercase Counter Height”
-#: ../src/ui/widget/font-variations.cpp:72
+#: ../src/ui/widget/font-variations.cpp:76
 msgctxt "Variable font axis"
 msgid "Uppercase height"
 msgstr "大写字母高度"
 
-#: ../src/ui/widget/font-variations.cpp:72
+#: ../src/ui/widget/font-variations.cpp:76
 msgid "Vary the height of uppercase letterforms"
 msgstr "变化大写字母的字高"
 
 #. TRANSLATORS: “Parametric Ascender Height”
-#: ../src/ui/widget/font-variations.cpp:74
+#: ../src/ui/widget/font-variations.cpp:78
 msgctxt "Variable font axis"
 msgid "Ascender height"
 msgstr "上伸部高度"
 
-#: ../src/ui/widget/font-variations.cpp:74
+#: ../src/ui/widget/font-variations.cpp:78
 msgid "Vary the height of lowercase ascenders"
 msgstr "变化小写字母上伸部高度"
 
 #. TRANSLATORS: “Parametric Descender Depth”
-#: ../src/ui/widget/font-variations.cpp:76
+#: ../src/ui/widget/font-variations.cpp:80
 msgctxt "Variable font axis"
 msgid "Descender depth"
 msgstr "下伸部深度"
 
-#: ../src/ui/widget/font-variations.cpp:76
+#: ../src/ui/widget/font-variations.cpp:80
 msgid "Vary the depth of lowercase descenders"
 msgstr "变化小写字母下伸部深度"
 
 #. TRANSLATORS: “Parametric Figure Height”
-#: ../src/ui/widget/font-variations.cpp:78
+#: ../src/ui/widget/font-variations.cpp:82
 msgctxt "Variable font axis"
 msgid "Figure height"
 msgstr "数字高度"
 
-#: ../src/ui/widget/font-variations.cpp:78
+#: ../src/ui/widget/font-variations.cpp:82
 msgid "Vary the height of figures"
 msgstr "变化数字高度"
 
 #. TRANSLATORS: "Serif rise" - found in the wild (https://github.com/googlefonts/amstelvar)
-#: ../src/ui/widget/font-variations.cpp:80
+#: ../src/ui/widget/font-variations.cpp:84
 msgctxt "Variable font axis"
 msgid "Serif rise"
 msgstr "衬线宽度"
 
-#: ../src/ui/widget/font-variations.cpp:80
+#: ../src/ui/widget/font-variations.cpp:84
 msgid "Vary the shape of the serifs"
 msgstr "变化衬线的外形"
 
 #. TRANSLATORS: Flare - flaring of the stems
-#: ../src/ui/widget/font-variations.cpp:82
+#: ../src/ui/widget/font-variations.cpp:86
 msgctxt "Variable font axis"
 msgid "Flare"
 msgstr "喇叭口"
 
-#: ../src/ui/widget/font-variations.cpp:82
+#: ../src/ui/widget/font-variations.cpp:86
 msgid "Controls the flaring of the stems"
 msgstr "控制字干的喇叭口"
 
 #. TRANSLATORS: Volume - The volume axis works only in combination with the Flare axis. It transforms the serifs
 #. and adds a little more edge to details.
-#: ../src/ui/widget/font-variations.cpp:85
+#: ../src/ui/widget/font-variations.cpp:89
 msgctxt "Variable font axis"
 msgid "Volume"
 msgstr "细节变化"
 
-#: ../src/ui/widget/font-variations.cpp:85
+#: ../src/ui/widget/font-variations.cpp:89
 msgid "Volume works in combination with flare to transform serifs"
 msgstr "细节变化与喇叭口同时作用能转移视线"
 
-#: ../src/ui/widget/font-variations.cpp:87
+#: ../src/ui/widget/font-variations.cpp:91
 msgctxt "Variable font axis"
 msgid "Softness"
 msgstr "圆滑程度"
 
-#: ../src/ui/widget/font-variations.cpp:87
+#: ../src/ui/widget/font-variations.cpp:91
 msgid "Softness makes letterforms more soft and rounded"
 msgstr "圆滑程度可以润化字母，更加圆润"
 
-#: ../src/ui/widget/font-variations.cpp:89
+#: ../src/ui/widget/font-variations.cpp:93
 msgctxt "Variable font axis"
 msgid "Casual"
 msgstr "休闲程度"
 
-#: ../src/ui/widget/font-variations.cpp:89
+#: ../src/ui/widget/font-variations.cpp:93
 msgid "Adjust the letterforms from a more serious style to a more casual style"
 msgstr "把字母从严肃风格调整到休闲风格"
 
-#: ../src/ui/widget/font-variations.cpp:91
+#: ../src/ui/widget/font-variations.cpp:95
 msgctxt "Variable font axis"
 msgid "Cursive"
 msgstr "草书化"
 
-#: ../src/ui/widget/font-variations.cpp:91
+#: ../src/ui/widget/font-variations.cpp:95
 msgid "Control the substitution of cursive forms"
 msgstr "控制草书写法的字形替换"
 
-#: ../src/ui/widget/font-variations.cpp:93
+#: ../src/ui/widget/font-variations.cpp:97
 msgctxt "Variable font axis"
 msgid "Fill"
 msgstr "填充"
 
-#: ../src/ui/widget/font-variations.cpp:93
+#: ../src/ui/widget/font-variations.cpp:97
 msgid "Fill can turn transparent forms opaque"
 msgstr "留白填充能使用留白处不被填充"
 
-#: ../src/ui/widget/font-variations.cpp:95
+#: ../src/ui/widget/font-variations.cpp:99
 msgctxt "Variable font axis"
 msgid "Monospace"
 msgstr "等宽"
 
-#: ../src/ui/widget/font-variations.cpp:95
+#: ../src/ui/widget/font-variations.cpp:99
 msgid "Adjust the glyphs from a proportional width to a fixed width"
 msgstr "把字符从比例式调整为等宽式"
 
-#: ../src/ui/widget/font-variations.cpp:97
+#: ../src/ui/widget/font-variations.cpp:101
 msgctxt "Variable font axis"
 msgid "Wonky"
 msgstr "歪扭风格"
 
-#: ../src/ui/widget/font-variations.cpp:97
+#: ../src/ui/widget/font-variations.cpp:101
 msgid "Binary switch used to control substitution of “wonky” forms"
 msgstr "控制'歪扭风格'字符替换的开关"
 
-#: ../src/ui/widget/font-variations.cpp:99
+#: ../src/ui/widget/font-variations.cpp:103
+#: ../src/ui/widget/font-variations.cpp:105
 msgctxt "Variable font axis"
 msgid "Element shape"
 msgstr "元素图形"
 
-#: ../src/ui/widget/font-variations.cpp:99
+#: ../src/ui/widget/font-variations.cpp:103
 msgid "Selection of the base element glyphs are composed of"
 msgstr "选择的基本元素字形包括"
 
-#: ../src/ui/widget/font-variations.cpp:101
+#: ../src/ui/widget/font-variations.cpp:105
+msgid "Controls element shape characteristics"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:107
+#: ../src/ui/widget/font-variations.cpp:109
 msgctxt "Variable font axis"
 msgid "Element grid"
 msgstr "元素网格"
 
-#: ../src/ui/widget/font-variations.cpp:101
+#: ../src/ui/widget/font-variations.cpp:107
+#: ../src/ui/widget/font-variations.cpp:109
 msgid "Controls how many elements are used per one grid unit"
 msgstr "控制一个风格单位包含几个元素"
+
+#: ../src/ui/widget/font-variations.cpp:111
+#, fuzzy
+#| msgid "Height"
+msgctxt "Variable font axis"
+msgid "Height"
+msgstr "高度"
+
+#: ../src/ui/widget/font-variations.cpp:111
+#, fuzzy
+#| msgid "Controls the font file’s weight parameter"
+msgid "Controls the font file’s height parameter"
+msgstr "控制字体的字重参数"
+
+#: ../src/ui/widget/font-variations.cpp:113
+#, fuzzy
+#| msgid "Y-Axis"
+msgctxt "Variable font axis"
+msgid "Y-Axis"
+msgstr "Y 轴"
+
+#: ../src/ui/widget/font-variations.cpp:113
+#, fuzzy
+#| msgid "Controls the Y reflection"
+msgid "Controls stem thickness in vertical direction"
+msgstr "控制Y轴向的反射程度"
+
+#: ../src/ui/widget/font-variations.cpp:115
+#, fuzzy
+#| msgid "Vertical lines"
+msgctxt "Variable font axis"
+msgid "Vertical align"
+msgstr "垂直线"
+
+#: ../src/ui/widget/font-variations.cpp:115
+msgid "Controls vertical element alignment"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:117
+#, fuzzy
+#| msgid "Rounded"
+msgctxt "Variable font axis"
+msgid "Roundness"
+msgstr "倒圆"
+
+#: ../src/ui/widget/font-variations.cpp:117
+#, fuzzy
+#| msgid "Color Blindness"
+msgid "Controls corner roundness"
+msgstr "色盲"
+
+#: ../src/ui/widget/font-variations.cpp:119
+#, fuzzy
+#| msgid "Ink Bleed"
+msgctxt "Variable font axis"
+msgid "Bleed"
+msgstr "墨水晕开"
+
+#: ../src/ui/widget/font-variations.cpp:119
+#, fuzzy
+#| msgid "Controls the Y reflection"
+msgid "Controls ink bleed effect"
+msgstr "控制Y轴向的反射程度"
+
+#: ../src/ui/widget/font-variations.cpp:121
+#, fuzzy
+#| msgid "lines"
+msgctxt "Variable font axis"
+msgid "Scanlines"
+msgstr "线"
+
+#: ../src/ui/widget/font-variations.cpp:121
+#, fuzzy
+#| msgid "Controls the Y reflection"
+msgid "Controls scanline effect"
+msgstr "控制Y轴向的反射程度"
+
+#: ../src/ui/widget/font-variations.cpp:123
+#, fuzzy
+#| msgid "Morphology"
+msgctxt "Variable font axis"
+msgid "Morph"
+msgstr "形态"
+
+#: ../src/ui/widget/font-variations.cpp:123
+msgid "Controls morphing characteristics"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:125
+#, fuzzy
+#| msgid "Extrude"
+msgctxt "Variable font axis"
+msgid "Extrusion depth"
+msgstr "拉伸"
+
+#: ../src/ui/widget/font-variations.cpp:125
+#, fuzzy
+#| msgid "Controls the depth of a shadow"
+msgid "Controls depth of extrusion"
+msgstr "控制阴影深度"
+
+#: ../src/ui/widget/font-variations.cpp:127
+#, fuzzy
+#| msgid "Highlights"
+msgctxt "Variable font axis"
+msgid "Edge highlight"
+msgstr "高亮混合"
+
+#: ../src/ui/widget/font-variations.cpp:127
+#, fuzzy
+#| msgid "Combined Lighting"
+msgid "Controls edge highlighting"
+msgstr "混合光照"
+
+#: ../src/ui/widget/font-variations.cpp:129
+#, fuzzy
+#| msgid "Expansion"
+msgctxt "Variable font axis"
+msgid "Hyper expansion"
+msgstr "扩张"
+
+#: ../src/ui/widget/font-variations.cpp:129
+msgid "Controls hyper expansion characteristics"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:131
+msgctxt "Variable font axis"
+msgid "Bounce"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:131
+#, fuzzy
+#| msgid "Convoluted emboss effect"
+msgid "Controls bounce/spring effect"
+msgstr "旋绕浮雕效果"
+
+#: ../src/ui/widget/font-variations.cpp:133
+#, fuzzy
+#| msgid "Information"
+msgctxt "Variable font axis"
+msgid "Informality"
+msgstr "信息"
+
+#: ../src/ui/widget/font-variations.cpp:133
+#, fuzzy
+#| msgid "ID contains invalid characters"
+msgid "Controls informality characteristics"
+msgstr "ID 含有无效字符"
+
+#: ../src/ui/widget/font-variations.cpp:135
+#, fuzzy
+#| msgid "Spacing"
+msgctxt "Variable font axis"
+msgid "Spacing"
+msgstr "间距"
+
+#: ../src/ui/widget/font-variations.cpp:135
+#, fuzzy
+#| msgid "Contract letter spacing"
+msgid "Controls character spacing"
+msgstr "缩紧字距"
+
+#: ../src/ui/widget/font-variations.cpp:137
+#, fuzzy
+#| msgid "Negative spacing"
+msgctxt "Variable font axis"
+msgid "Negative space"
+msgstr "负间距"
+
+#: ../src/ui/widget/font-variations.cpp:137
+#, fuzzy
+#| msgid "Contract line spacing"
+msgid "Controls negative spacing"
+msgstr "缩紧行距"
+
+#: ../src/ui/widget/font-variations.cpp:139
+#, fuzzy
+#| msgid "X location"
+msgctxt "Variable font axis"
+msgid "X rotation"
+msgstr "X 位置"
+
+#: ../src/ui/widget/font-variations.cpp:139
+#, fuzzy
+#| msgid "Character rotation"
+msgid "Controls character 3D horizontal rotation"
+msgstr "字符旋转"
+
+#: ../src/ui/widget/font-variations.cpp:141
+#, fuzzy
+#| msgid "Y location"
+msgctxt "Variable font axis"
+msgid "Y rotation"
+msgstr "Y 位置"
+
+#: ../src/ui/widget/font-variations.cpp:141
+#, fuzzy
+#| msgid "Character rotation"
+msgid "Controls character 3D vertical rotation"
+msgstr "字符旋转"
+
+#: ../src/ui/widget/font-variations.cpp:143
+#, fuzzy
+#| msgid "Sharpen"
+msgctxt "Variable font axis"
+msgid "Sharpness"
+msgstr "锐化"
+
+#: ../src/ui/widget/font-variations.cpp:143
+msgid "Controls sharpness characteristics"
+msgstr ""
 
 #. TRANSLATORS: “Optical Size”
 #. Optical sizes in a variable font are different versions of a typeface optimized for use at singular specific sizes,
 #. such as 14 pt or 144 pt. Small (or body) optical sizes tend to have less stroke contrast, more open and wider spacing,
 #. and a taller x-height than those of their large (or display) counterparts.
-#: ../src/ui/widget/font-variations.cpp:106
+#: ../src/ui/widget/font-variations.cpp:148
 msgctxt "Variable font axis"
 msgid "Optical size"
 msgstr "视觉尺寸"
 
-#: ../src/ui/widget/font-variations.cpp:106
+#: ../src/ui/widget/font-variations.cpp:148
 msgid "Optimize the typeface for use at specific size"
 msgstr "优化特定尺寸使用时的样式"
 
 #. TRANSLATORS: Slant controls the font file’s slant parameter for oblique styles.
-#: ../src/ui/widget/font-variations.cpp:108
+#: ../src/ui/widget/font-variations.cpp:150
 msgctxt "Variable font axis"
 msgid "Slant"
 msgstr "倾斜程度"
 
-#: ../src/ui/widget/font-variations.cpp:108
+#: ../src/ui/widget/font-variations.cpp:150
 msgid "Controls the font file’s slant parameter for oblique styles"
 msgstr "倾斜字体达到假斜体效果"
 
-#: ../src/ui/widget/font-variations.cpp:110
+#: ../src/ui/widget/font-variations.cpp:152
 msgctxt "Variable font axis"
 msgid "Italic"
 msgstr "斜体"
 
-#: ../src/ui/widget/font-variations.cpp:110
+#: ../src/ui/widget/font-variations.cpp:152
 msgid "Turns on the font’s italic forms"
 msgstr "开启字体的倾斜样式"
 
 #. TRANSLATORS: Weight controls the font file’s weight parameter.
-#: ../src/ui/widget/font-variations.cpp:112
+#: ../src/ui/widget/font-variations.cpp:154
 msgctxt "Variable font axis"
 msgid "Weight"
 msgstr "字重"
 
-#: ../src/ui/widget/font-variations.cpp:112
+#: ../src/ui/widget/font-variations.cpp:154
 msgid "Controls the font file’s weight parameter"
 msgstr "控制字体的字重参数"
 
 #. TRANSLATORS: Width controls the font file’s width parameter.
-#: ../src/ui/widget/font-variations.cpp:114
+#: ../src/ui/widget/font-variations.cpp:156
 msgctxt "Variable font axis"
 msgid "Width"
 msgstr "宽度"
 
-#: ../src/ui/widget/font-variations.cpp:114
+#: ../src/ui/widget/font-variations.cpp:156
 msgid "Controls the font file’s width parameter"
 msgstr "控制字体的宽度"
 
-#: ../src/ui/widget/font-variations.cpp:116
+#: ../src/ui/widget/font-variations.cpp:158
 msgctxt "Variable font axis"
 msgid "Tabular width"
 msgstr "表格式字宽"
 
-#: ../src/ui/widget/font-variations.cpp:116
+#: ../src/ui/widget/font-variations.cpp:158
 msgid "Controls the tabular width"
 msgstr "控制表格式字宽的宽度"
 
-#: ../src/ui/widget/font-variations.cpp:117
+#: ../src/ui/widget/font-variations.cpp:159
 msgctxt "Variable font axis"
 msgid "Underline"
 msgstr "底线宽度"
 
-#: ../src/ui/widget/font-variations.cpp:117
+#: ../src/ui/widget/font-variations.cpp:159
 msgid "Controls the weight of an underline"
 msgstr "控制底线宽度"
 
-#: ../src/ui/widget/font-variations.cpp:118
+#: ../src/ui/widget/font-variations.cpp:160
 msgctxt "Variable font axis"
 msgid "Shadow"
 msgstr "阴影深度"
 
-#: ../src/ui/widget/font-variations.cpp:118
+#: ../src/ui/widget/font-variations.cpp:160
 msgid "Controls the depth of a shadow"
 msgstr "控制阴影深度"
 
-#: ../src/ui/widget/font-variations.cpp:119
+#: ../src/ui/widget/font-variations.cpp:161
 msgctxt "Variable font axis"
 msgid "Reflection"
 msgstr "反射程度"
 
-#: ../src/ui/widget/font-variations.cpp:119
+#: ../src/ui/widget/font-variations.cpp:161
 msgid "Controls the Y reflection"
 msgstr "控制Y轴向的反射程度"
 
-#: ../src/ui/widget/font-variations.cpp:120
+#: ../src/ui/widget/font-variations.cpp:162
 msgctxt "Variable font axis"
 msgid "Outline"
 msgstr "轮廓"
 
-#: ../src/ui/widget/font-variations.cpp:120
+#: ../src/ui/widget/font-variations.cpp:162
 msgid "Controls the weight of a font’s outline"
 msgstr "控制字体外框粗细"
 
-#: ../src/ui/widget/font-variations.cpp:121
+#: ../src/ui/widget/font-variations.cpp:163
 msgctxt "Variable font axis"
 msgid "Engrave"
 msgstr "雕刻"
 
-#: ../src/ui/widget/font-variations.cpp:121
+#: ../src/ui/widget/font-variations.cpp:163
 msgid "Controls the width of an engraving"
 msgstr "控制雕刻宽度"
 
-#: ../src/ui/widget/font-variations.cpp:122
+#: ../src/ui/widget/font-variations.cpp:164
 msgctxt "Variable font axis"
 msgid "Emboss"
 msgstr "浮雕"
 
-#: ../src/ui/widget/font-variations.cpp:122
+#: ../src/ui/widget/font-variations.cpp:164
 msgid "Controls the depth of an emboss"
 msgstr "控制浮雕深度"
 
-#: ../src/ui/widget/font-variations.cpp:123
+#: ../src/ui/widget/font-variations.cpp:165
 msgctxt "Variable font axis"
 msgid "Relative X advance"
 msgstr "相对横向位移"
 
-#: ../src/ui/widget/font-variations.cpp:123
+#: ../src/ui/widget/font-variations.cpp:165
 msgid "Controls the relative X advance - horizontal motion of the glyph"
 msgstr "控制相对X轴向位移--字形横向动作"
 
-#: ../src/ui/widget/font-variations.cpp:124
+#: ../src/ui/widget/font-variations.cpp:166
 msgctxt "Variable font axis"
 msgid "Relative Y advance"
 msgstr "相对纵向位移"
 
-#: ../src/ui/widget/font-variations.cpp:124
+#: ../src/ui/widget/font-variations.cpp:166
 msgid "Controls the relative Y advance - vertical motion of the glyph"
 msgstr "控制相对Y轴向位移--字形纵向动作"
 
-#: ../src/ui/widget/font-variations.cpp:125
+#: ../src/ui/widget/font-variations.cpp:167
 msgctxt "Variable font axis"
 msgid "Relative second"
 msgstr "相对秒数"
 
-#: ../src/ui/widget/font-variations.cpp:125
+#: ../src/ui/widget/font-variations.cpp:167
 msgid "Controls the relative second value - as in one second of animation time"
 msgstr "控制相对秒数--对比动画的一秒"
 
-#: ../src/ui/widget/font-variations.cpp:126
+#: ../src/ui/widget/font-variations.cpp:168
 msgctxt "Variable font axis"
 msgid "Rotation"
 msgstr "旋转度数"
 
-#: ../src/ui/widget/font-variations.cpp:126
+#: ../src/ui/widget/font-variations.cpp:168
 msgid "Controls the rotation of the glyph in degrees"
 msgstr "以度为单位控制字形旋转"
 
-#: ../src/ui/widget/font-variations.cpp:127
+#: ../src/ui/widget/font-variations.cpp:169
 msgctxt "Variable font axis"
 msgid "Unicode variation"
 msgstr "Unicode变化"
 
-#: ../src/ui/widget/font-variations.cpp:127
+#: ../src/ui/widget/font-variations.cpp:169
 msgid "Controls the glyph’s unicode ID"
 msgstr "控制字形的unicode ID"
 
-#: ../src/ui/widget/font-variations.cpp:128
+#: ../src/ui/widget/font-variations.cpp:170
 msgctxt "Variable font axis"
 msgid "Feature variation"
 msgstr "特色变化"
 
-#: ../src/ui/widget/font-variations.cpp:128
+#: ../src/ui/widget/font-variations.cpp:170
 msgid "Controls the glyph’s feature variation"
 msgstr "控制字形的特色变化"
 
@@ -38094,14 +38331,14 @@ msgstr "通过指定坐标导出自定义区域"
 msgid "Image Size"
 msgstr "图像大小"
 
-#: ../share/ui/dialog-export.glade:287 ../share/extensions/restack.inx:32
-#: ../share/extensions/text_extract.inx:19
+#: ../share/ui/dialog-export.glade:287 ../share/ui/font-list.glade:638
+#: ../share/extensions/restack.inx:32 ../share/extensions/text_extract.inx:19
 #: ../share/extensions/text_merge.inx:19
 msgid "Bottom"
 msgstr "底部"
 
-#: ../share/ui/dialog-export.glade:299 ../share/extensions/restack.inx:30
-#: ../share/extensions/text_extract.inx:17
+#: ../share/ui/dialog-export.glade:299 ../share/ui/font-list.glade:632
+#: ../share/extensions/restack.inx:30 ../share/extensions/text_extract.inx:17
 #: ../share/extensions/text_merge.inx:17
 msgid "Top"
 msgstr "顶层"
@@ -38431,7 +38668,7 @@ msgstr "清除全部滤镜"
 msgid "Reset filters and show all available fonts"
 msgstr "重置滤镜并显示所有可用字体"
 
-#: ../share/ui/dialog-text-edit.glade:106 ../share/ui/font-list.glade:124
+#: ../share/ui/dialog-text-edit.glade:106 ../share/ui/font-list.glade:134
 msgid "Collections"
 msgstr "字集"
 
@@ -38942,117 +39179,124 @@ msgid "<b>Cairo import</b>"
 msgstr "<b>创建</b>"
 
 #. A few alphanumeric characters to see what font glyphs look like
-#: ../share/ui/font-list.glade:18
+#: ../share/ui/font-list.glade:24
 msgctxt "font-sample-text"
 msgid "AbcdEfgh1234"
 msgstr "AbcdEfgh1234永乐大典"
 
 #. Sample text consisting of Arabic numerals
-#: ../share/ui/font-list.glade:19
+#: ../share/ui/font-list.glade:25
 msgctxt "font-sample-text"
 msgid "1234567890"
 msgstr "1234567890"
 
 #. Sample text of lowercase Latin letters. Feel free to add diacritics if your language uses Latin script.
-#: ../share/ui/font-list.glade:20
+#: ../share/ui/font-list.glade:26
 msgctxt "font-sample-text"
 msgid "abcdefghijklmnopqrstuvwxyz"
 msgstr "abcdefghijklmnopqrstuvwxyz"
 
 #. Sample text of uppercase Latin letters. Feel free to add diacritics if your language uses Latin script.
-#: ../share/ui/font-list.glade:21
+#: ../share/ui/font-list.glade:27
 msgctxt "font-sample-text"
 msgid "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 msgstr "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 
 #. Provide a sentence in your language that uses every letter in your alphabet. If your language uses logographs, you may want to include a few to give a glimpse of what selected font looks like.  https://en.wikipedia.org/wiki/The_quick_brown_fox_jumps_over_the_lazy_dog
-#: ../share/ui/font-list.glade:22
+#: ../share/ui/font-list.glade:28
 msgctxt "font-sample-text"
 msgid "The quick brown fox jumps over the lazy dog."
 msgstr "知人都智，自知者明。胜人者有力，自胜者强。"
 
 #. Sample text using diacritical marks and special characters. Add diacritics if your alphabet supports them, or other character variants that may be of interest to speakers of your language, like currency sign, etc. The idea is to test if selected font defines those variants.
-#: ../share/ui/font-list.glade:23
+#: ../share/ui/font-list.glade:29
 msgctxt "font-sample-text"
 msgid "Yélløw ťüřtle fröm Áłphårettä íś čōmińġ fôr ďïññęr tòđây."
 msgstr "Yélløw ťüřtle fröm Áłphårettä íś čōmińġ fôr ďïññęr tòđây."
 
 #. This is an option to select to show font name as a font preview in font browser
-#: ../share/ui/font-list.glade:29
+#: ../share/ui/font-list.glade:35
 msgid "Font name"
 msgstr "字体名称"
 
-#: ../share/ui/font-list.glade:49 ../org.inkscape.Inkscape.appdata.xml.in:71
+#: ../share/ui/font-list.glade:57 ../org.inkscape.Inkscape.appdata.xml.in:71
 msgid "Font collections"
 msgstr "字体集合"
 
-#: ../share/ui/font-list.glade:61
+#: ../share/ui/font-list.glade:69
 msgid "Show all fonts"
 msgstr "列出全部字体"
 
-#: ../share/ui/font-list.glade:73
+#: ../share/ui/font-list.glade:81
 msgid "All fonts"
 msgstr "所有字体"
 
-#: ../share/ui/font-list.glade:110
+#: ../share/ui/font-list.glade:120
 msgid "Edit font collections"
 msgstr "编辑字体集"
 
-#: ../share/ui/font-list.glade:192
+#: ../share/ui/font-list.glade:169
+#, fuzzy
+#| msgid "Show font name"
+msgid "Show fonts in a list"
+msgstr "显示字体名称"
+
+#: ../share/ui/font-list.glade:176
+#, fuzzy
+#| msgid "Show colors in a grid"
+msgid "Show fonts in a grid"
+msgstr "显示或隐藏页面网格"
+
+#: ../share/ui/font-list.glade:186
 #, fuzzy
 #| msgid "Point light options"
-msgid "Font list sorting"
+msgid "Font sorting"
 msgstr "点光源选项"
 
-#: ../share/ui/font-list.glade:204
+#: ../share/ui/font-list.glade:201
 #, fuzzy
 #| msgid "Font Rendering:"
 msgid "Font filtering"
 msgstr "字体渲染："
 
-#: ../share/ui/font-list.glade:219
+#: ../share/ui/font-list.glade:221
 #, fuzzy
 #| msgid "Characters"
-msgid "Character viewer"
+msgid "Open character viewer"
 msgstr "字符"
 
-#: ../share/ui/font-list.glade:235
+#: ../share/ui/font-list.glade:238
 #, fuzzy
 #| msgid "Display options"
 msgid "Dialog options"
 msgstr "显示选项"
 
-#: ../share/ui/font-list.glade:266
-msgid "Sample"
-msgstr "示例"
-
-#: ../share/ui/font-list.glade:276
-msgid "Preview size"
-msgstr "预览尺寸"
-
-#: ../share/ui/font-list.glade:285
-msgid "Show font name"
-msgstr "显示字体名称"
-
-#: ../share/ui/font-list.glade:321 ../share/extensions/jessyink_view.inx:3
-#: ../share/extensions/polyhedron_3d.inx:32
-msgid "View"
-msgstr "视图"
-
-#. A short text sample for when fonts are arranged in grid
-#: ../share/ui/font-list.glade:374
-msgctxt "font-sample-text"
-msgid "Aa"
-msgstr "Aa"
-
-#: ../share/ui/font-list.glade:471
+#: ../share/ui/font-list.glade:269
 msgctxt "loading-fonts"
 msgid "Initializing"
 msgstr "初始化"
 
-#: ../share/ui/font-list.glade:525
+#: ../share/ui/font-list.glade:323
 msgid "<small>256 fonts</small>"
 msgstr "<small>256 款字体</small>"
+
+#: ../share/ui/font-list.glade:503
+msgid "Sample"
+msgstr "示例"
+
+#: ../share/ui/font-list.glade:513
+msgid "Preview size"
+msgstr "预览尺寸"
+
+#: ../share/ui/font-list.glade:522
+msgid "Show font name"
+msgstr "显示字体名称"
+
+#. A short text sample for when fonts are arranged in grid
+#: ../share/ui/font-list.glade:608
+msgctxt "font-sample-text"
+msgid "Aa"
+msgstr "Aa"
 
 #: ../share/ui/gradient-edit.glade:35
 msgid "Gradient library"
@@ -46531,6 +46775,11 @@ msgstr ""
 "这个扩展将 Jessink 视频元素放在当前幻灯片（图层）上。此元素允许你将视频集成"
 "到 Jessink 演示文稿中。详情请见 code.google.com/p/jessyink。"
 
+#: ../share/extensions/jessyink_view.inx:3
+#: ../share/extensions/polyhedron_3d.inx:32
+msgid "View"
+msgstr "视图"
+
 #: ../share/extensions/jessyink_view.inx:9
 msgid "Remove view"
 msgstr "移除视图"
@@ -53303,9 +53552,6 @@ msgstr "百分比"
 #~ msgid "_Major grid line every:"
 #~ msgstr "主网格线间隔(_M):"
 
-#~ msgid "lines"
-#~ msgstr "线"
-
 #~ msgid "Color used to fill the image background"
 #~ msgstr "用来填充背景的颜色"
 
@@ -53729,9 +53975,6 @@ msgstr "百分比"
 
 #~ msgid "Kerning, word spacing, character positioning"
 #~ msgstr "字母间距、字间距、字符位置"
-
-#~ msgid "Negative spacing"
-#~ msgstr "负间距"
 
 #~ msgid "Positive spacing"
 #~ msgstr "正间距"
@@ -54700,9 +54943,6 @@ msgstr "百分比"
 
 #~ msgid "Edge 3D"
 #~ msgstr "边缘 3D"
-
-#~ msgid "Extrude"
-#~ msgstr "拉伸"
 
 #~ msgid ""
 #~ "\n"
@@ -55891,9 +56131,6 @@ msgstr "百分比"
 #~ msgid ""
 #~ "Selects whether the dockbar switcher will show text labels, icons, or both"
 #~ msgstr "选择面板栏切换器是否显示文本标签、图标等"
-
-#~ msgid "Highlights"
-#~ msgstr "高亮混合"
 
 #~ msgid "Dockable"
 #~ msgstr "可停靠"

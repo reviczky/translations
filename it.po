@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Inkscape 1.3.0\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2025-12-18 03:08+0000\n"
+"POT-Creation-Date: 2025-12-19 03:08+0000\n"
 "PO-Revision-Date: 2025-12-09 17:29+0000\n"
 "Last-Translator: Firas Hanife <firashanife@gmail.com>\n"
 "Language-Team: Italian <https://translate.inkscape.org/projects/inkscape/"
@@ -22562,7 +22562,7 @@ msgstr "Simbolo senza nome"
 #. TRANSLATORS: Used for statusbar description for long <use> chains:
 #. * "Clone of: Clone of: ... in Layer 1".
 #: ../src/object/sp-use.cpp:280 ../src/ui/widget/preferences-widget.cpp:884
-#: ../share/ui/font-list.glade:483
+#: ../share/ui/font-list.glade:281
 msgid "..."
 msgstr "..."
 
@@ -29130,13 +29130,13 @@ msgid "List fonts and styles separately"
 msgstr "Modifica luci e ombre separatamente"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2136
-msgid "Unified font browser (experimental)"
+msgid "Unified font browser"
 msgstr ""
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2136
 #, fuzzy
 #| msgid "Show font samples in the drop-down list"
-msgid "Show all font styles in a single list"
+msgid "Show all font styles in a single list or tree view"
 msgstr "Mostra esempi di caratteri nella lista a discesa"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2138
@@ -35282,7 +35282,8 @@ msgstr "Stile carattere"
 #: ../src/ui/toolbar/text-toolbar.cpp:303
 #: ../src/ui/toolbar/text-toolbar.cpp:1575
 #: ../src/ui/widget/font-selector.cpp:38 ../src/ui/widget/font-selector.cpp:232
-#: ../share/ui/font-list.glade:405 ../share/ui/object-attributes.glade:768
+#: ../share/ui/font-list.glade:418 ../share/ui/font-list.glade:620
+#: ../share/ui/object-attributes.glade:768
 msgid "Font size"
 msgstr "Dimensione carattere"
 
@@ -37293,32 +37294,46 @@ msgstr "Modalità miscela"
 msgid "Are you sure want to delete the \"%1\" font collection?\n"
 msgstr "Sei sicuro di voler eliminare la collezione caratteri \"%1\"?\n"
 
-#: ../src/ui/widget/font-list.cpp:90
+#: ../src/ui/widget/font-list.cpp:50
 msgid "Sans Serif"
 msgstr ""
 
-#: ../src/ui/widget/font-list.cpp:272
+#: ../src/ui/widget/font-list.cpp:109
+msgid "This font is missing"
+msgstr ""
+
+#: ../src/ui/widget/font-list.cpp:113
+msgid "This is an alias or synthetic font"
+msgstr ""
+
+#: ../src/ui/widget/font-list.cpp:554
+#, fuzzy
+#| msgid "Group 3"
+msgid "Group by family"
+msgstr "Gruppo 3"
+
+#: ../src/ui/widget/font-list.cpp:555
 msgid "Sort alphabetically"
 msgstr ""
 
-#: ../src/ui/widget/font-list.cpp:273
+#: ../src/ui/widget/font-list.cpp:556
 #, fuzzy
 #| msgid "Right to left"
 msgid "Light to heavy"
 msgstr "Da destra a sinistra"
 
-#: ../src/ui/widget/font-list.cpp:274
+#: ../src/ui/widget/font-list.cpp:557
 msgid "Condensed to expanded"
 msgstr ""
 
-#: ../src/ui/widget/font-list.cpp:818
+#: ../src/ui/widget/font-list.cpp:1141
 #, fuzzy
 #| msgid "All Fonts"
 msgctxt "N-of-fonts"
 msgid "All fonts"
 msgstr "Tutti i caratteri"
 
-#: ../src/ui/widget/font-list.cpp:818
+#: ../src/ui/widget/font-list.cpp:1141
 #, fuzzy
 #| msgctxt "Symbol"
 #| msgid "Golf"
@@ -37326,7 +37341,7 @@ msgctxt "N-of-fonts"
 msgid "of"
 msgstr "Golf"
 
-#: ../src/ui/widget/font-list.cpp:818
+#: ../src/ui/widget/font-list.cpp:1141
 #, fuzzy
 #| msgid "font"
 msgctxt "N-of-fonts"
@@ -37709,14 +37724,14 @@ msgstr ""
 
 #. TRANSLATORS: “Grade” (GRAD in CSS) is an axis that can be used to alter stroke thicknesses (or other forms)
 #. without affecting the type's overall width, inter-letter spacing, or kerning — unlike altering weight.
-#: ../src/ui/widget/font-variations.cpp:54
+#: ../src/ui/widget/font-variations.cpp:58
 #, fuzzy
 #| msgid "Gradient"
 msgctxt "Variable font axis"
 msgid "Grade"
 msgstr "Gradiente"
 
-#: ../src/ui/widget/font-variations.cpp:54
+#: ../src/ui/widget/font-variations.cpp:58
 msgid ""
 "Alter stroke thicknesses (or other forms) without affecting the type’s "
 "overall width"
@@ -37724,332 +37739,548 @@ msgstr ""
 
 #. TRANSLATORS: “Parametric Thick Stroke”, XOPQ, is a reference to its logical name, “X Opaque”,
 #. which describes how it alters the opaque stroke forms of glyphs typically in the X dimension
-#: ../src/ui/widget/font-variations.cpp:57
+#: ../src/ui/widget/font-variations.cpp:61
 #, fuzzy
 #| msgid "100% (opaque)"
 msgctxt "Variable font axis"
 msgid "X opaque"
 msgstr "100% (opaco)"
 
-#: ../src/ui/widget/font-variations.cpp:57
+#: ../src/ui/widget/font-variations.cpp:61
 msgid "Alter the opaque stroke forms of glyphs in the X dimension"
 msgstr ""
 
 #. TRANSLATORS: “Parametric Thin Stroke”, YOPQ, is a reference to its logical name, “Y Opaque”,
 #. which describes how it alters the opaque stroke forms of glyphs typically in the Y dimension
-#: ../src/ui/widget/font-variations.cpp:60
+#: ../src/ui/widget/font-variations.cpp:64
 #, fuzzy
 #| msgid "100% (opaque)"
 msgctxt "Variable font axis"
 msgid "Y opaque"
 msgstr "100% (opaco)"
 
-#: ../src/ui/widget/font-variations.cpp:60
+#: ../src/ui/widget/font-variations.cpp:64
 msgid "Alter the opaque stroke forms of glyphs in the Y dimension"
 msgstr ""
 
 #. TRANSLATORS: “Parametric Counter Width”, XTRA, is a reference to its logical name, “X-Transparent,”
 #. which describes how it alters a font’s transparent spaces (also known as negative shapes)
 #. inside and around all glyphs along the X dimension
-#: ../src/ui/widget/font-variations.cpp:64
+#: ../src/ui/widget/font-variations.cpp:68
 #, fuzzy
 #| msgid "0 (transparent)"
 msgctxt "Variable font axis"
 msgid "X transparent"
 msgstr "0 (trasparente)"
 
-#: ../src/ui/widget/font-variations.cpp:64
+#: ../src/ui/widget/font-variations.cpp:68
 msgid ""
 "Alter the transparent spaces inside and around all glyphs along the X "
 "dimension"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:65
+#: ../src/ui/widget/font-variations.cpp:69
 #, fuzzy
 #| msgid "0 (transparent)"
 msgctxt "Variable font axis"
 msgid "Y transparent"
 msgstr "0 (trasparente)"
 
-#: ../src/ui/widget/font-variations.cpp:65
+#: ../src/ui/widget/font-variations.cpp:69
 msgid ""
 "Alter the transparent spaces inside and around all glyphs along the Y "
 "dimension"
 msgstr ""
 
 #. TRANSLATORS: Width/height of Chinese glyphs
-#: ../src/ui/widget/font-variations.cpp:67
+#: ../src/ui/widget/font-variations.cpp:71
 #, fuzzy
 #| msgid "0 (transparent)"
 msgctxt "Variable font axis"
 msgid "X transparent Chinese"
 msgstr "0 (trasparente)"
 
-#: ../src/ui/widget/font-variations.cpp:67
+#: ../src/ui/widget/font-variations.cpp:71
 #, fuzzy
 #| msgid "Scale the width of the stitch path"
 msgid "Alter the width of Chinese glyphs"
 msgstr "Ridimensiona la larghezza del tracciato di cucitura"
 
-#: ../src/ui/widget/font-variations.cpp:68
+#: ../src/ui/widget/font-variations.cpp:72
 #, fuzzy
 #| msgid "0 (transparent)"
 msgctxt "Variable font axis"
 msgid "Y transparent Chinese"
 msgstr "0 (trasparente)"
 
-#: ../src/ui/widget/font-variations.cpp:68
+#: ../src/ui/widget/font-variations.cpp:72
 msgid "Alter the height of Chinese glyphs"
 msgstr ""
 
 #. TRANSLATORS: “Parametric Lowercase Height”
-#: ../src/ui/widget/font-variations.cpp:70
+#: ../src/ui/widget/font-variations.cpp:74
 #, fuzzy
 #| msgid "Local light"
 msgctxt "Variable font axis"
 msgid "Lowercase height"
 msgstr "Illuminazione locale"
 
-#: ../src/ui/widget/font-variations.cpp:70
+#: ../src/ui/widget/font-variations.cpp:74
 msgid ""
 "Vary the height of counters and other spaces between the baseline and x-"
 "height"
 msgstr ""
 
 #. TRANSLATORS: “Parametric Uppercase Counter Height”
-#: ../src/ui/widget/font-variations.cpp:72
+#: ../src/ui/widget/font-variations.cpp:76
 #, fuzzy
 #| msgid "Caps height:"
 msgctxt "Variable font axis"
 msgid "Uppercase height"
 msgstr "Altezza maiuscola:"
 
-#: ../src/ui/widget/font-variations.cpp:72
+#: ../src/ui/widget/font-variations.cpp:76
 msgid "Vary the height of uppercase letterforms"
 msgstr ""
 
 #. TRANSLATORS: “Parametric Ascender Height”
-#: ../src/ui/widget/font-variations.cpp:74
+#: ../src/ui/widget/font-variations.cpp:78
 #, fuzzy
 #| msgid "Ascender:"
 msgctxt "Variable font axis"
 msgid "Ascender height"
 msgstr "Ascendente:"
 
-#: ../src/ui/widget/font-variations.cpp:74
+#: ../src/ui/widget/font-variations.cpp:78
 msgid "Vary the height of lowercase ascenders"
 msgstr ""
 
 #. TRANSLATORS: “Parametric Descender Depth”
-#: ../src/ui/widget/font-variations.cpp:76
+#: ../src/ui/widget/font-variations.cpp:80
 #, fuzzy
 #| msgid "Descender:"
 msgctxt "Variable font axis"
 msgid "Descender depth"
 msgstr "Discendente:"
 
-#: ../src/ui/widget/font-variations.cpp:76
+#: ../src/ui/widget/font-variations.cpp:80
 msgid "Vary the depth of lowercase descenders"
 msgstr ""
 
 #. TRANSLATORS: “Parametric Figure Height”
-#: ../src/ui/widget/font-variations.cpp:78
+#: ../src/ui/widget/font-variations.cpp:82
 #, fuzzy
 #| msgid "Blur height:"
 msgctxt "Variable font axis"
 msgid "Figure height"
 msgstr "Altezza sfocatura:"
 
-#: ../src/ui/widget/font-variations.cpp:78
+#: ../src/ui/widget/font-variations.cpp:82
 msgid "Vary the height of figures"
 msgstr ""
 
 #. TRANSLATORS: "Serif rise" - found in the wild (https://github.com/googlefonts/amstelvar)
-#: ../src/ui/widget/font-variations.cpp:80
+#: ../src/ui/widget/font-variations.cpp:84
 #, fuzzy
 #| msgid "Serif cap"
 msgctxt "Variable font axis"
 msgid "Serif rise"
 msgstr "Estremità a bastone"
 
-#: ../src/ui/widget/font-variations.cpp:80
+#: ../src/ui/widget/font-variations.cpp:84
 #, fuzzy
 #| msgid "Determines the shape of the path's corners"
 msgid "Vary the shape of the serifs"
 msgstr "Determina la forma degli spigoli del tracciato"
 
 #. TRANSLATORS: Flare - flaring of the stems
-#: ../src/ui/widget/font-variations.cpp:82
+#: ../src/ui/widget/font-variations.cpp:86
 msgctxt "Variable font axis"
 msgid "Flare"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:82
+#: ../src/ui/widget/font-variations.cpp:86
 msgid "Controls the flaring of the stems"
 msgstr ""
 
 #. TRANSLATORS: Volume - The volume axis works only in combination with the Flare axis. It transforms the serifs
 #. and adds a little more edge to details.
-#: ../src/ui/widget/font-variations.cpp:85
+#: ../src/ui/widget/font-variations.cpp:89
 #, fuzzy
 #| msgid "Columns"
 msgctxt "Variable font axis"
 msgid "Volume"
 msgstr "Colonne"
 
-#: ../src/ui/widget/font-variations.cpp:85
+#: ../src/ui/widget/font-variations.cpp:89
 msgid "Volume works in combination with flare to transform serifs"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:87
+#: ../src/ui/widget/font-variations.cpp:91
 #, fuzzy
 #| msgid "Smoothness"
 msgctxt "Variable font axis"
 msgid "Softness"
 msgstr "Smussatura"
 
-#: ../src/ui/widget/font-variations.cpp:87
+#: ../src/ui/widget/font-variations.cpp:91
 msgid "Softness makes letterforms more soft and rounded"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:89
+#: ../src/ui/widget/font-variations.cpp:93
 #, fuzzy
 #| msgid "Visual"
 msgctxt "Variable font axis"
 msgid "Casual"
 msgstr "Visivo"
 
-#: ../src/ui/widget/font-variations.cpp:89
+#: ../src/ui/widget/font-variations.cpp:93
 msgid "Adjust the letterforms from a more serious style to a more casual style"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:91
+#: ../src/ui/widget/font-variations.cpp:95
 #, fuzzy
 #| msgid "Meroitic Cursive"
 msgctxt "Variable font axis"
 msgid "Cursive"
 msgstr "Meroitico corsivo"
 
-#: ../src/ui/widget/font-variations.cpp:91
+#: ../src/ui/widget/font-variations.cpp:95
 msgid "Control the substitution of cursive forms"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:93
+#: ../src/ui/widget/font-variations.cpp:97
 #, fuzzy
 #| msgid "Fill"
 msgctxt "Variable font axis"
 msgid "Fill"
 msgstr "Riempimento"
 
-#: ../src/ui/widget/font-variations.cpp:93
+#: ../src/ui/widget/font-variations.cpp:97
 msgid "Fill can turn transparent forms opaque"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:95
+#: ../src/ui/widget/font-variations.cpp:99
 #, fuzzy
 #| msgid "Monospaced font:"
 msgctxt "Variable font axis"
 msgid "Monospace"
 msgstr "Carattere monospaziato:"
 
-#: ../src/ui/widget/font-variations.cpp:95
+#: ../src/ui/widget/font-variations.cpp:99
 msgid "Adjust the glyphs from a proportional width to a fixed width"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:97
+#: ../src/ui/widget/font-variations.cpp:101
 msgctxt "Variable font axis"
 msgid "Wonky"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:97
+#: ../src/ui/widget/font-variations.cpp:101
 msgid "Binary switch used to control substitution of “wonky” forms"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:99
+#: ../src/ui/widget/font-variations.cpp:103
+#: ../src/ui/widget/font-variations.cpp:105
 #, fuzzy
 #| msgid "Level shape"
 msgctxt "Variable font axis"
 msgid "Element shape"
 msgstr "Forma a livello"
 
-#: ../src/ui/widget/font-variations.cpp:99
+#: ../src/ui/widget/font-variations.cpp:103
 msgid "Selection of the base element glyphs are composed of"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:101
+#: ../src/ui/widget/font-variations.cpp:105
+msgid "Controls element shape characteristics"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:107
+#: ../src/ui/widget/font-variations.cpp:109
 #, fuzzy
 #| msgid "Reset grid"
 msgctxt "Variable font axis"
 msgid "Element grid"
 msgstr "Reimposta griglia"
 
-#: ../src/ui/widget/font-variations.cpp:101
+#: ../src/ui/widget/font-variations.cpp:107
+#: ../src/ui/widget/font-variations.cpp:109
 msgid "Controls how many elements are used per one grid unit"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:111
+#, fuzzy
+#| msgid "Height"
+msgctxt "Variable font axis"
+msgid "Height"
+msgstr "Altezza"
+
+#: ../src/ui/widget/font-variations.cpp:111
+msgid "Controls the font file’s height parameter"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:113
+#, fuzzy
+#| msgid "Y-Axis"
+msgctxt "Variable font axis"
+msgid "Y-Axis"
+msgstr "Asse Y"
+
+#: ../src/ui/widget/font-variations.cpp:113
+#, fuzzy
+#| msgid "Convert selection:"
+msgid "Controls stem thickness in vertical direction"
+msgstr "Converti selezione:"
+
+#: ../src/ui/widget/font-variations.cpp:115
+#, fuzzy
+#| msgid "Vertical lines"
+msgctxt "Variable font axis"
+msgid "Vertical align"
+msgstr "Linee verticali"
+
+#: ../src/ui/widget/font-variations.cpp:115
+msgid "Controls vertical element alignment"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:117
+#, fuzzy
+#| msgid "Rounded"
+msgctxt "Variable font axis"
+msgid "Roundness"
+msgstr "Arrotondati"
+
+#: ../src/ui/widget/font-variations.cpp:117
+#, fuzzy
+#| msgid "Color Blindness"
+msgid "Controls corner roundness"
+msgstr "Cecità ai colori"
+
+#: ../src/ui/widget/font-variations.cpp:119
+#, fuzzy
+#| msgid "Ink Bleed"
+msgctxt "Variable font axis"
+msgid "Bleed"
+msgstr "Macchie d'inchiostro"
+
+#: ../src/ui/widget/font-variations.cpp:119
+#, fuzzy
+#| msgid "Convert selection:"
+msgid "Controls ink bleed effect"
+msgstr "Converti selezione:"
+
+#: ../src/ui/widget/font-variations.cpp:121
+#, fuzzy
+#| msgid "lines"
+msgctxt "Variable font axis"
+msgid "Scanlines"
+msgstr "linee"
+
+#: ../src/ui/widget/font-variations.cpp:121
+#, fuzzy
+#| msgid "Convert selection:"
+msgid "Controls scanline effect"
+msgstr "Converti selezione:"
+
+#: ../src/ui/widget/font-variations.cpp:123
+#, fuzzy
+#| msgid "Morphology"
+msgctxt "Variable font axis"
+msgid "Morph"
+msgstr "Morfologia"
+
+#: ../src/ui/widget/font-variations.cpp:123
+msgid "Controls morphing characteristics"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:125
+#, fuzzy
+#| msgctxt "path effect"
+#| msgid "Extrude"
+msgctxt "Variable font axis"
+msgid "Extrusion depth"
+msgstr "Estrudi"
+
+#: ../src/ui/widget/font-variations.cpp:125
+#, fuzzy
+#| msgid "Convert selection:"
+msgid "Controls depth of extrusion"
+msgstr "Converti selezione:"
+
+#: ../src/ui/widget/font-variations.cpp:127
+msgctxt "Variable font axis"
+msgid "Edge highlight"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:127
+#, fuzzy
+#| msgid "Combined Lighting"
+msgid "Controls edge highlighting"
+msgstr "Illuminazione combinata"
+
+#: ../src/ui/widget/font-variations.cpp:129
+#, fuzzy
+#| msgid "Expansion"
+msgctxt "Variable font axis"
+msgid "Hyper expansion"
+msgstr "Espansione"
+
+#: ../src/ui/widget/font-variations.cpp:129
+msgid "Controls hyper expansion characteristics"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:131
+msgctxt "Variable font axis"
+msgid "Bounce"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:131
+#, fuzzy
+#| msgid "Convoluted emboss effect"
+msgid "Controls bounce/spring effect"
+msgstr "Effetto rilievo complesso"
+
+#: ../src/ui/widget/font-variations.cpp:133
+#, fuzzy
+#| msgctxt "Symbol"
+#| msgid "Information"
+msgctxt "Variable font axis"
+msgid "Informality"
+msgstr "Informazioni"
+
+#: ../src/ui/widget/font-variations.cpp:133
+#, fuzzy
+#| msgid "Indentation characters:"
+msgid "Controls informality characteristics"
+msgstr "Caratteri di indentazione:"
+
+#: ../src/ui/widget/font-variations.cpp:135
+#, fuzzy
+#| msgid "Spacing"
+msgctxt "Variable font axis"
+msgid "Spacing"
+msgstr "Spaziatura"
+
+#: ../src/ui/widget/font-variations.cpp:135
+#, fuzzy
+#| msgid "Contract letter spacing"
+msgid "Controls character spacing"
+msgstr "Riduci spaziatura lettere"
+
+#: ../src/ui/widget/font-variations.cpp:137
+#, fuzzy
+#| msgid "Negative spacing"
+msgctxt "Variable font axis"
+msgid "Negative space"
+msgstr "Spaziatura negativa"
+
+#: ../src/ui/widget/font-variations.cpp:137
+#, fuzzy
+#| msgid "Contract line spacing"
+msgid "Controls negative spacing"
+msgstr "Contrai spaziatura linea"
+
+#: ../src/ui/widget/font-variations.cpp:139
+#, fuzzy
+#| msgid "X location"
+msgctxt "Variable font axis"
+msgid "X rotation"
+msgstr "Posizione X"
+
+#: ../src/ui/widget/font-variations.cpp:139
+#, fuzzy
+#| msgid "Character rotation (degrees)"
+msgid "Controls character 3D horizontal rotation"
+msgstr "Rotazione del carattere (in gradi)"
+
+#: ../src/ui/widget/font-variations.cpp:141
+#, fuzzy
+#| msgid "Y location"
+msgctxt "Variable font axis"
+msgid "Y rotation"
+msgstr "Posizione Y"
+
+#: ../src/ui/widget/font-variations.cpp:141
+#, fuzzy
+#| msgid "Character rotation (degrees)"
+msgid "Controls character 3D vertical rotation"
+msgstr "Rotazione del carattere (in gradi)"
+
+#: ../src/ui/widget/font-variations.cpp:143
+#, fuzzy
+#| msgid "Sharpen"
+msgctxt "Variable font axis"
+msgid "Sharpness"
+msgstr "Rende nitido"
+
+#: ../src/ui/widget/font-variations.cpp:143
+msgid "Controls sharpness characteristics"
 msgstr ""
 
 #. TRANSLATORS: “Optical Size”
 #. Optical sizes in a variable font are different versions of a typeface optimized for use at singular specific sizes,
 #. such as 14 pt or 144 pt. Small (or body) optical sizes tend to have less stroke contrast, more open and wider spacing,
 #. and a taller x-height than those of their large (or display) counterparts.
-#: ../src/ui/widget/font-variations.cpp:106
+#: ../src/ui/widget/font-variations.cpp:148
 #, fuzzy
 #| msgid "Initial size:"
 msgctxt "Variable font axis"
 msgid "Optical size"
 msgstr "Dimensione iniziale:"
 
-#: ../src/ui/widget/font-variations.cpp:106
+#: ../src/ui/widget/font-variations.cpp:148
 #, fuzzy
 #| msgid "Optimize PNG output for file size."
 msgid "Optimize the typeface for use at specific size"
 msgstr "Ottimizza dimensione file PNG"
 
 #. TRANSLATORS: Slant controls the font file’s slant parameter for oblique styles.
-#: ../src/ui/widget/font-variations.cpp:108
+#: ../src/ui/widget/font-variations.cpp:150
 msgctxt "Variable font axis"
 msgid "Slant"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:108
+#: ../src/ui/widget/font-variations.cpp:150
 msgid "Controls the font file’s slant parameter for oblique styles"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:110
+#: ../src/ui/widget/font-variations.cpp:152
 #, fuzzy
 #| msgid "Old Italic"
 msgctxt "Variable font axis"
 msgid "Italic"
 msgstr "Italiano antico"
 
-#: ../src/ui/widget/font-variations.cpp:110
+#: ../src/ui/widget/font-variations.cpp:152
 msgid "Turns on the font’s italic forms"
 msgstr ""
 
 #. TRANSLATORS: Weight controls the font file’s weight parameter.
-#: ../src/ui/widget/font-variations.cpp:112
+#: ../src/ui/widget/font-variations.cpp:154
 #, fuzzy
 #| msgid "Weight"
 msgctxt "Variable font axis"
 msgid "Weight"
 msgstr "Peso"
 
-#: ../src/ui/widget/font-variations.cpp:112
+#: ../src/ui/widget/font-variations.cpp:154
 msgid "Controls the font file’s weight parameter"
 msgstr ""
 
 #. TRANSLATORS: Width controls the font file’s width parameter.
-#: ../src/ui/widget/font-variations.cpp:114
+#: ../src/ui/widget/font-variations.cpp:156
 #, fuzzy
 #| msgid "Width"
 msgctxt "Variable font axis"
 msgid "Width"
 msgstr "Larghezza"
 
-#: ../src/ui/widget/font-variations.cpp:114
+#: ../src/ui/widget/font-variations.cpp:156
 msgid "Controls the font file’s width parameter"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:116
+#: ../src/ui/widget/font-variations.cpp:158
 #, fuzzy
 #| msgctxt "Font feature"
 #| msgid "Tabular"
@@ -38057,144 +38288,144 @@ msgctxt "Variable font axis"
 msgid "Tabular width"
 msgstr "Tabulare"
 
-#: ../src/ui/widget/font-variations.cpp:116
+#: ../src/ui/widget/font-variations.cpp:158
 msgid "Controls the tabular width"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:117
+#: ../src/ui/widget/font-variations.cpp:159
 #, fuzzy
 #| msgid "Guideline"
 msgctxt "Variable font axis"
 msgid "Underline"
 msgstr "Linea guida"
 
-#: ../src/ui/widget/font-variations.cpp:117
+#: ../src/ui/widget/font-variations.cpp:159
 msgid "Controls the weight of an underline"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:118
+#: ../src/ui/widget/font-variations.cpp:160
 #, fuzzy
 #| msgid "Shadows"
 msgctxt "Variable font axis"
 msgid "Shadow"
 msgstr "Ombre"
 
-#: ../src/ui/widget/font-variations.cpp:118
+#: ../src/ui/widget/font-variations.cpp:160
 msgid "Controls the depth of a shadow"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:119
+#: ../src/ui/widget/font-variations.cpp:161
 #, fuzzy
 #| msgid "Selection"
 msgctxt "Variable font axis"
 msgid "Reflection"
 msgstr "Selezione"
 
-#: ../src/ui/widget/font-variations.cpp:119
+#: ../src/ui/widget/font-variations.cpp:161
 #, fuzzy
 #| msgid "Convert selection:"
 msgid "Controls the Y reflection"
 msgstr "Converti selezione:"
 
-#: ../src/ui/widget/font-variations.cpp:120
+#: ../src/ui/widget/font-variations.cpp:162
 #, fuzzy
 #| msgid "Outline"
 msgctxt "Variable font axis"
 msgid "Outline"
 msgstr "Contorno"
 
-#: ../src/ui/widget/font-variations.cpp:120
+#: ../src/ui/widget/font-variations.cpp:162
 msgid "Controls the weight of a font’s outline"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:121
+#: ../src/ui/widget/font-variations.cpp:163
 #, fuzzy
 #| msgid "Engraving"
 msgctxt "Variable font axis"
 msgid "Engrave"
 msgstr "Incisione"
 
-#: ../src/ui/widget/font-variations.cpp:121
+#: ../src/ui/widget/font-variations.cpp:163
 msgid "Controls the width of an engraving"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:122
+#: ../src/ui/widget/font-variations.cpp:164
 #, fuzzy
 #| msgid "Emboss"
 msgctxt "Variable font axis"
 msgid "Emboss"
 msgstr "Rilievo"
 
-#: ../src/ui/widget/font-variations.cpp:122
+#: ../src/ui/widget/font-variations.cpp:164
 msgid "Controls the depth of an emboss"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:123
+#: ../src/ui/widget/font-variations.cpp:165
 #, fuzzy
 #| msgid "Rela_tive change"
 msgctxt "Variable font axis"
 msgid "Relative X advance"
 msgstr "Cambiamento rela_tivo"
 
-#: ../src/ui/widget/font-variations.cpp:123
+#: ../src/ui/widget/font-variations.cpp:165
 msgid "Controls the relative X advance - horizontal motion of the glyph"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:124
+#: ../src/ui/widget/font-variations.cpp:166
 #, fuzzy
 #| msgid "Rela_tive change"
 msgctxt "Variable font axis"
 msgid "Relative Y advance"
 msgstr "Cambiamento rela_tivo"
 
-#: ../src/ui/widget/font-variations.cpp:124
+#: ../src/ui/widget/font-variations.cpp:166
 msgid "Controls the relative Y advance - vertical motion of the glyph"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:125
+#: ../src/ui/widget/font-variations.cpp:167
 #, fuzzy
 #| msgid "Relative to:"
 msgctxt "Variable font axis"
 msgid "Relative second"
 msgstr "Relativo a:"
 
-#: ../src/ui/widget/font-variations.cpp:125
+#: ../src/ui/widget/font-variations.cpp:167
 msgid "Controls the relative second value - as in one second of animation time"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:126
+#: ../src/ui/widget/font-variations.cpp:168
 #, fuzzy
 #| msgid "_Rotation"
 msgctxt "Variable font axis"
 msgid "Rotation"
 msgstr "_Rotazione"
 
-#: ../src/ui/widget/font-variations.cpp:126
+#: ../src/ui/widget/font-variations.cpp:168
 msgid "Controls the rotation of the glyph in degrees"
 msgstr ""
 
 # taken off number as not used for the other extensions Giambattista Caltabiano
-#: ../src/ui/widget/font-variations.cpp:127
+#: ../src/ui/widget/font-variations.cpp:169
 #, fuzzy
 #| msgid "Unicode character:"
 msgctxt "Variable font axis"
 msgid "Unicode variation"
 msgstr "Carattere Unicode:"
 
-#: ../src/ui/widget/font-variations.cpp:127
+#: ../src/ui/widget/font-variations.cpp:169
 #, fuzzy
 #| msgid "Set glyph unicode"
 msgid "Controls the glyph’s unicode ID"
 msgstr "Imposta unicode glifo"
 
-#: ../src/ui/widget/font-variations.cpp:128
+#: ../src/ui/widget/font-variations.cpp:170
 #, fuzzy
 #| msgid "Saturation"
 msgctxt "Variable font axis"
 msgid "Feature variation"
 msgstr "Saturazione"
 
-#: ../src/ui/widget/font-variations.cpp:128
+#: ../src/ui/widget/font-variations.cpp:170
 msgid "Controls the glyph’s feature variation"
 msgstr ""
 
@@ -40569,14 +40800,14 @@ msgstr "Esporta un'area Ad Hoc specificandone le coordinate"
 msgid "Image Size"
 msgstr "Dimensione immagine"
 
-#: ../share/ui/dialog-export.glade:287 ../share/extensions/restack.inx:32
-#: ../share/extensions/text_extract.inx:19
+#: ../share/ui/dialog-export.glade:287 ../share/ui/font-list.glade:638
+#: ../share/extensions/restack.inx:32 ../share/extensions/text_extract.inx:19
 #: ../share/extensions/text_merge.inx:19
 msgid "Bottom"
 msgstr "Fondo"
 
-#: ../share/ui/dialog-export.glade:299 ../share/extensions/restack.inx:30
-#: ../share/extensions/text_extract.inx:17
+#: ../share/ui/dialog-export.glade:299 ../share/ui/font-list.glade:632
+#: ../share/extensions/restack.inx:30 ../share/extensions/text_extract.inx:17
 #: ../share/extensions/text_merge.inx:17
 msgid "Top"
 msgstr "Cima"
@@ -40945,7 +41176,7 @@ msgstr "Seleziona un filtro"
 msgid "Reset filters and show all available fonts"
 msgstr "Reimposta filtri e visualizza tutti i caratteri disponibili"
 
-#: ../share/ui/dialog-text-edit.glade:106 ../share/ui/font-list.glade:124
+#: ../share/ui/dialog-text-edit.glade:106 ../share/ui/font-list.glade:134
 msgid "Collections"
 msgstr "Collezioni"
 
@@ -41490,79 +41721,91 @@ msgid "<b>Cairo import</b>"
 msgstr "<b>Importazione con Cairo</b>"
 
 #. A few alphanumeric characters to see what font glyphs look like
-#: ../share/ui/font-list.glade:18
+#: ../share/ui/font-list.glade:24
 msgctxt "font-sample-text"
 msgid "AbcdEfgh1234"
 msgstr ""
 
 #. Sample text consisting of Arabic numerals
-#: ../share/ui/font-list.glade:19
+#: ../share/ui/font-list.glade:25
 msgctxt "font-sample-text"
 msgid "1234567890"
 msgstr ""
 
 #. Sample text of lowercase Latin letters. Feel free to add diacritics if your language uses Latin script.
-#: ../share/ui/font-list.glade:20
+#: ../share/ui/font-list.glade:26
 msgctxt "font-sample-text"
 msgid "abcdefghijklmnopqrstuvwxyz"
 msgstr ""
 
 #. Sample text of uppercase Latin letters. Feel free to add diacritics if your language uses Latin script.
-#: ../share/ui/font-list.glade:21
+#: ../share/ui/font-list.glade:27
 msgctxt "font-sample-text"
 msgid "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 msgstr ""
 
 #. Provide a sentence in your language that uses every letter in your alphabet. If your language uses logographs, you may want to include a few to give a glimpse of what selected font looks like.  https://en.wikipedia.org/wiki/The_quick_brown_fox_jumps_over_the_lazy_dog
-#: ../share/ui/font-list.glade:22
+#: ../share/ui/font-list.glade:28
 msgctxt "font-sample-text"
 msgid "The quick brown fox jumps over the lazy dog."
 msgstr ""
 
 #. Sample text using diacritical marks and special characters. Add diacritics if your alphabet supports them, or other character variants that may be of interest to speakers of your language, like currency sign, etc. The idea is to test if selected font defines those variants.
-#: ../share/ui/font-list.glade:23
+#: ../share/ui/font-list.glade:29
 msgctxt "font-sample-text"
 msgid "Yélløw ťüřtle fröm Áłphårettä íś čōmińġ fôr ďïññęr tòđây."
 msgstr ""
 
 #. This is an option to select to show font name as a font preview in font browser
-#: ../share/ui/font-list.glade:29
+#: ../share/ui/font-list.glade:35
 #, fuzzy
 #| msgid "Font sample"
 msgid "Font name"
 msgstr "Esempio carattere"
 
-#: ../share/ui/font-list.glade:49 ../org.inkscape.Inkscape.appdata.xml.in:71
+#: ../share/ui/font-list.glade:57 ../org.inkscape.Inkscape.appdata.xml.in:71
 #, fuzzy
 #| msgid "Font Collections"
 msgid "Font collections"
 msgstr "Collezioni caratteri"
 
-#: ../share/ui/font-list.glade:61
+#: ../share/ui/font-list.glade:69
 #, fuzzy
 #| msgid "Show all available fonts"
 msgid "Show all fonts"
 msgstr "Mostra tutti i caratteri disponibili"
 
-#: ../share/ui/font-list.glade:73
+#: ../share/ui/font-list.glade:81
 #, fuzzy
 #| msgid "All Fonts"
 msgid "All fonts"
 msgstr "Tutti i caratteri"
 
-#: ../share/ui/font-list.glade:110
+#: ../share/ui/font-list.glade:120
 #, fuzzy
 #| msgid "Font Collections"
 msgid "Edit font collections"
 msgstr "Collezioni caratteri"
 
-#: ../share/ui/font-list.glade:192
+#: ../share/ui/font-list.glade:169
+#, fuzzy
+#| msgid "Show names"
+msgid "Show fonts in a list"
+msgstr "Mostra nomi"
+
+#: ../share/ui/font-list.glade:176
+#, fuzzy
+#| msgid "Show or hide guides"
+msgid "Show fonts in a grid"
+msgstr "Mostra o nasconde le guide"
+
+#: ../share/ui/font-list.glade:186
 #, fuzzy
 #| msgid "Point light options"
-msgid "Font list sorting"
+msgid "Font sorting"
 msgstr "Opzioni illuminazione puntiforme"
 
-#: ../share/ui/font-list.glade:204
+#: ../share/ui/font-list.glade:201
 #, fuzzy
 #| msgid "no filters"
 msgid "Font filtering"
@@ -41570,61 +41813,56 @@ msgstr "nessun filtro"
 
 #
 # File: ../share/extensions/nicechart.inx, line: 54
-#: ../share/ui/font-list.glade:219
+#: ../share/ui/font-list.glade:221
 #, fuzzy
 #| msgid "Characters"
-msgid "Character viewer"
+msgid "Open character viewer"
 msgstr "Caratteri"
 
-#: ../share/ui/font-list.glade:235
+#: ../share/ui/font-list.glade:238
 #, fuzzy
 #| msgid "Display options"
 msgid "Dialog options"
 msgstr "Opzioni visualizzazione"
 
-#: ../share/ui/font-list.glade:266
-#, fuzzy
-#| msgid "Samples:"
-msgid "Sample"
-msgstr "Campioni:"
-
-#: ../share/ui/font-list.glade:276
-#, fuzzy
-#| msgid "Preview's size (px):"
-msgid "Preview size"
-msgstr "Dimensione anteprima (px):"
-
-#: ../share/ui/font-list.glade:285
-#, fuzzy
-#| msgid "Show names"
-msgid "Show font name"
-msgstr "Mostra nomi"
-
-#: ../share/ui/font-list.glade:321 ../share/extensions/jessyink_view.inx:3
-#: ../share/extensions/polyhedron_3d.inx:32
-msgid "View"
-msgstr "Visualizza"
-
-#. A short text sample for when fonts are arranged in grid
-#: ../share/ui/font-list.glade:374
-#, fuzzy
-#| msgid "Area"
-msgctxt "font-sample-text"
-msgid "Aa"
-msgstr "Area"
-
-#: ../share/ui/font-list.glade:471
+#: ../share/ui/font-list.glade:269
 #, fuzzy
 #| msgid "Antialiasing"
 msgctxt "loading-fonts"
 msgid "Initializing"
 msgstr "Antialias"
 
-#: ../share/ui/font-list.glade:525
+#: ../share/ui/font-list.glade:323
 #, fuzzy
 #| msgid "<small>Per row:</small>"
 msgid "<small>256 fonts</small>"
 msgstr "<small>Per riga:</small>"
+
+#: ../share/ui/font-list.glade:503
+#, fuzzy
+#| msgid "Samples:"
+msgid "Sample"
+msgstr "Campioni:"
+
+#: ../share/ui/font-list.glade:513
+#, fuzzy
+#| msgid "Preview's size (px):"
+msgid "Preview size"
+msgstr "Dimensione anteprima (px):"
+
+#: ../share/ui/font-list.glade:522
+#, fuzzy
+#| msgid "Show names"
+msgid "Show font name"
+msgstr "Mostra nomi"
+
+#. A short text sample for when fonts are arranged in grid
+#: ../share/ui/font-list.glade:608
+#, fuzzy
+#| msgid "Area"
+msgctxt "font-sample-text"
+msgid "Aa"
+msgstr "Area"
 
 #: ../share/ui/gradient-edit.glade:35
 msgid "Gradient library"
@@ -49812,6 +50050,11 @@ msgstr ""
 "presentazione JessyInk. Visita code.google.com/p/jessyink per ulteriori "
 "dettagli."
 
+#: ../share/extensions/jessyink_view.inx:3
+#: ../share/extensions/polyhedron_3d.inx:32
+msgid "View"
+msgstr "Visualizza"
+
 #: ../share/extensions/jessyink_view.inx:9
 msgid "Remove view"
 msgstr "Rimuovi visualizzazione"
@@ -56987,9 +57230,6 @@ msgstr "Percentuale"
 #~ msgid "_Major grid line every:"
 #~ msgstr "Li_nee principali della griglia ogni:"
 
-#~ msgid "lines"
-#~ msgstr "linee"
-
 #~ msgid "<b>Creation</b>"
 #~ msgstr "<b>Creazione</b>"
 
@@ -57459,9 +57699,6 @@ msgstr "Percentuale"
 
 #~ msgid "Kerning, word spacing, character positioning"
 #~ msgstr "Crenatura, spaziatura tra le parole, posizionamento dei caratteri"
-
-#~ msgid "Negative spacing"
-#~ msgstr "Spaziatura negativa"
 
 #~ msgid "Positive spacing"
 #~ msgstr "Spaziatura positiva"

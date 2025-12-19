@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2025-12-18 03:08+0000\n"
+"POT-Creation-Date: 2025-12-19 03:08+0000\n"
 "PO-Revision-Date: 2025-12-17 02:12+0000\n"
 "Last-Translator: Sveinn í Felli <sv1@fellsnet.is>\n"
 "Language-Team: Icelandic <https://translate.inkscape.org/projects/inkscape/"
@@ -21589,7 +21589,7 @@ msgstr "Ónefnt tákn"
 #. TRANSLATORS: Used for statusbar description for long <use> chains:
 #. * "Clone of: Clone of: ... in Layer 1".
 #: ../src/object/sp-use.cpp:280 ../src/ui/widget/preferences-widget.cpp:884
-#: ../share/ui/font-list.glade:483
+#: ../share/ui/font-list.glade:281
 msgid "..."
 msgstr "..."
 
@@ -27750,11 +27750,15 @@ msgid "List fonts and styles separately"
 msgstr "Birta letur og stíla aðskilið"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2136
-msgid "Unified font browser (experimental)"
+#, fuzzy
+#| msgid "Unified font browser (experimental)"
+msgid "Unified font browser"
 msgstr "Sameinaður leturvafri (á tilraunastigi)"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2136
-msgid "Show all font styles in a single list"
+#, fuzzy
+#| msgid "Show all font styles in a single list"
+msgid "Show all font styles in a single list or tree view"
 msgstr "Birta alla letrurstíla í einum lista"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2138
@@ -33517,7 +33521,8 @@ msgstr "Leturstíll"
 #: ../src/ui/toolbar/text-toolbar.cpp:303
 #: ../src/ui/toolbar/text-toolbar.cpp:1575
 #: ../src/ui/widget/font-selector.cpp:38 ../src/ui/widget/font-selector.cpp:232
-#: ../share/ui/font-list.glade:405 ../share/ui/object-attributes.glade:768
+#: ../share/ui/font-list.glade:418 ../share/ui/font-list.glade:620
+#: ../share/ui/object-attributes.glade:768
 msgid "Font size"
 msgstr "Leturstærð"
 
@@ -35414,33 +35419,47 @@ msgstr "Blöndunarhamur"
 msgid "Are you sure want to delete the \"%1\" font collection?\n"
 msgstr "Ertu viss um að þú viljir eyða \"%1\" letursafninu?\n"
 
-#: ../src/ui/widget/font-list.cpp:90
+#: ../src/ui/widget/font-list.cpp:50
 msgid "Sans Serif"
 msgstr "Steinskrift (sans)"
 
-#: ../src/ui/widget/font-list.cpp:272
+#: ../src/ui/widget/font-list.cpp:109
+msgid "This font is missing"
+msgstr ""
+
+#: ../src/ui/widget/font-list.cpp:113
+msgid "This is an alias or synthetic font"
+msgstr ""
+
+#: ../src/ui/widget/font-list.cpp:554
+#, fuzzy
+#| msgid "Group by"
+msgid "Group by family"
+msgstr "Hópa eftir"
+
+#: ../src/ui/widget/font-list.cpp:555
 msgid "Sort alphabetically"
 msgstr "Raða í stafrófsröð"
 
-#: ../src/ui/widget/font-list.cpp:273
+#: ../src/ui/widget/font-list.cpp:556
 msgid "Light to heavy"
 msgstr "Létt til svert"
 
-#: ../src/ui/widget/font-list.cpp:274
+#: ../src/ui/widget/font-list.cpp:557
 msgid "Condensed to expanded"
 msgstr "Þjappað til gisið"
 
-#: ../src/ui/widget/font-list.cpp:818
+#: ../src/ui/widget/font-list.cpp:1141
 msgctxt "N-of-fonts"
 msgid "All fonts"
 msgstr "Allt letur"
 
-#: ../src/ui/widget/font-list.cpp:818
+#: ../src/ui/widget/font-list.cpp:1141
 msgctxt "N-of-fonts"
 msgid "of"
 msgstr "af"
 
-#: ../src/ui/widget/font-list.cpp:818
+#: ../src/ui/widget/font-list.cpp:1141
 msgctxt "N-of-fonts"
 msgid "fonts"
 msgstr "letur"
@@ -35820,12 +35839,12 @@ msgstr "Stillingar eiginleika á CSS-formi (t.d. \"wxyz\" eða \"wxyz\" 3)."
 
 #. TRANSLATORS: “Grade” (GRAD in CSS) is an axis that can be used to alter stroke thicknesses (or other forms)
 #. without affecting the type's overall width, inter-letter spacing, or kerning — unlike altering weight.
-#: ../src/ui/widget/font-variations.cpp:54
+#: ../src/ui/widget/font-variations.cpp:58
 msgctxt "Variable font axis"
 msgid "Grade"
 msgstr "Vægi/Gráða"
 
-#: ../src/ui/widget/font-variations.cpp:54
+#: ../src/ui/widget/font-variations.cpp:58
 msgid ""
 "Alter stroke thicknesses (or other forms) without affecting the type’s "
 "overall width"
@@ -35835,393 +35854,612 @@ msgstr ""
 
 #. TRANSLATORS: “Parametric Thick Stroke”, XOPQ, is a reference to its logical name, “X Opaque”,
 #. which describes how it alters the opaque stroke forms of glyphs typically in the X dimension
-#: ../src/ui/widget/font-variations.cpp:57
+#: ../src/ui/widget/font-variations.cpp:61
 msgctxt "Variable font axis"
 msgid "X opaque"
 msgstr "X ógegnsætt"
 
-#: ../src/ui/widget/font-variations.cpp:57
+#: ../src/ui/widget/font-variations.cpp:61
 msgid "Alter the opaque stroke forms of glyphs in the X dimension"
 msgstr "Breytir ógegnsæum strokuformum staftákna eftir X-ás"
 
 #. TRANSLATORS: “Parametric Thin Stroke”, YOPQ, is a reference to its logical name, “Y Opaque”,
 #. which describes how it alters the opaque stroke forms of glyphs typically in the Y dimension
-#: ../src/ui/widget/font-variations.cpp:60
+#: ../src/ui/widget/font-variations.cpp:64
 msgctxt "Variable font axis"
 msgid "Y opaque"
 msgstr "Y ógegnsætt"
 
-#: ../src/ui/widget/font-variations.cpp:60
+#: ../src/ui/widget/font-variations.cpp:64
 msgid "Alter the opaque stroke forms of glyphs in the Y dimension"
 msgstr "Breytir ógegnsæum strokuformum staftákna eftir Y-ás"
 
 #. TRANSLATORS: “Parametric Counter Width”, XTRA, is a reference to its logical name, “X-Transparent,”
 #. which describes how it alters a font’s transparent spaces (also known as negative shapes)
 #. inside and around all glyphs along the X dimension
-#: ../src/ui/widget/font-variations.cpp:64
+#: ../src/ui/widget/font-variations.cpp:68
 msgctxt "Variable font axis"
 msgid "X transparent"
 msgstr "X gegnsætt"
 
-#: ../src/ui/widget/font-variations.cpp:64
+#: ../src/ui/widget/font-variations.cpp:68
 msgid ""
 "Alter the transparent spaces inside and around all glyphs along the X "
 "dimension"
 msgstr "Breytir gegnsæum svæðum innan og utan staftákna eftir X-ás"
 
-#: ../src/ui/widget/font-variations.cpp:65
+#: ../src/ui/widget/font-variations.cpp:69
 msgctxt "Variable font axis"
 msgid "Y transparent"
 msgstr "Y gegnsætt"
 
-#: ../src/ui/widget/font-variations.cpp:65
+#: ../src/ui/widget/font-variations.cpp:69
 msgid ""
 "Alter the transparent spaces inside and around all glyphs along the Y "
 "dimension"
 msgstr "Breytir gegnsæum svæðum innan og utan staftákna eftir Y-ás"
 
 #. TRANSLATORS: Width/height of Chinese glyphs
-#: ../src/ui/widget/font-variations.cpp:67
+#: ../src/ui/widget/font-variations.cpp:71
 msgctxt "Variable font axis"
 msgid "X transparent Chinese"
 msgstr "X gegnsætt kínverskt"
 
-#: ../src/ui/widget/font-variations.cpp:67
+#: ../src/ui/widget/font-variations.cpp:71
 msgid "Alter the width of Chinese glyphs"
 msgstr "Breytir breidd kínverskra staftákna"
 
-#: ../src/ui/widget/font-variations.cpp:68
+#: ../src/ui/widget/font-variations.cpp:72
 msgctxt "Variable font axis"
 msgid "Y transparent Chinese"
 msgstr "Y gegnsætt kínverskt"
 
-#: ../src/ui/widget/font-variations.cpp:68
+#: ../src/ui/widget/font-variations.cpp:72
 msgid "Alter the height of Chinese glyphs"
 msgstr "Breytir hæð kínverskra staftákna"
 
 #. TRANSLATORS: “Parametric Lowercase Height”
-#: ../src/ui/widget/font-variations.cpp:70
+#: ../src/ui/widget/font-variations.cpp:74
 msgctxt "Variable font axis"
 msgid "Lowercase height"
 msgstr "Hæð lágstafa"
 
-#: ../src/ui/widget/font-variations.cpp:70
+#: ../src/ui/widget/font-variations.cpp:74
 msgid ""
 "Vary the height of counters and other spaces between the baseline and x-"
 "height"
 msgstr "Aðlagaðu hæð teljara og annarra bila milli grunnlínu og X-hæðar"
 
 #. TRANSLATORS: “Parametric Uppercase Counter Height”
-#: ../src/ui/widget/font-variations.cpp:72
+#: ../src/ui/widget/font-variations.cpp:76
 msgctxt "Variable font axis"
 msgid "Uppercase height"
 msgstr "Hæð hástafa"
 
-#: ../src/ui/widget/font-variations.cpp:72
+#: ../src/ui/widget/font-variations.cpp:76
 msgid "Vary the height of uppercase letterforms"
 msgstr "Aðlagaðu hæð hástafa leturs"
 
 #. TRANSLATORS: “Parametric Ascender Height”
-#: ../src/ui/widget/font-variations.cpp:74
+#: ../src/ui/widget/font-variations.cpp:78
 msgctxt "Variable font axis"
 msgid "Ascender height"
 msgstr "Hæð háleggs"
 
-#: ../src/ui/widget/font-variations.cpp:74
+#: ../src/ui/widget/font-variations.cpp:78
 msgid "Vary the height of lowercase ascenders"
 msgstr "Aðlagaðu hve langt upp háleggir lágstafa ná"
 
 #. TRANSLATORS: “Parametric Descender Depth”
-#: ../src/ui/widget/font-variations.cpp:76
+#: ../src/ui/widget/font-variations.cpp:80
 msgctxt "Variable font axis"
 msgid "Descender depth"
 msgstr "Dýpt lágleggs"
 
-#: ../src/ui/widget/font-variations.cpp:76
+#: ../src/ui/widget/font-variations.cpp:80
 msgid "Vary the depth of lowercase descenders"
 msgstr "Aðlagaðu hve langt niður lágleggir lágstafa ná"
 
 #. TRANSLATORS: “Parametric Figure Height”
-#: ../src/ui/widget/font-variations.cpp:78
+#: ../src/ui/widget/font-variations.cpp:82
 msgctxt "Variable font axis"
 msgid "Figure height"
 msgstr "Hæð lögunar"
 
-#: ../src/ui/widget/font-variations.cpp:78
+#: ../src/ui/widget/font-variations.cpp:82
 msgid "Vary the height of figures"
 msgstr "Aðlagaðu hæð lagana"
 
 #. TRANSLATORS: "Serif rise" - found in the wild (https://github.com/googlefonts/amstelvar)
-#: ../src/ui/widget/font-variations.cpp:80
+#: ../src/ui/widget/font-variations.cpp:84
 msgctxt "Variable font axis"
 msgid "Serif rise"
 msgstr "Hæð brodds"
 
-#: ../src/ui/widget/font-variations.cpp:80
+#: ../src/ui/widget/font-variations.cpp:84
 msgid "Vary the shape of the serifs"
 msgstr "Hafa breytilega lögun á broddum"
 
 #. TRANSLATORS: Flare - flaring of the stems
-#: ../src/ui/widget/font-variations.cpp:82
+#: ../src/ui/widget/font-variations.cpp:86
 msgctxt "Variable font axis"
 msgid "Flare"
 msgstr "Blossi"
 
-#: ../src/ui/widget/font-variations.cpp:82
+#: ../src/ui/widget/font-variations.cpp:86
 msgid "Controls the flaring of the stems"
 msgstr "Stýrir hvernig broddar sveigjast frá legg (flare)"
 
 #. TRANSLATORS: Volume - The volume axis works only in combination with the Flare axis. It transforms the serifs
 #. and adds a little more edge to details.
-#: ../src/ui/widget/font-variations.cpp:85
+#: ../src/ui/widget/font-variations.cpp:89
 msgctxt "Variable font axis"
 msgid "Volume"
 msgstr "Umfang"
 
-#: ../src/ui/widget/font-variations.cpp:85
+#: ../src/ui/widget/font-variations.cpp:89
 msgid "Volume works in combination with flare to transform serifs"
 msgstr ""
 "Umfang (volume) virkar saman með sveigjum frá legg til að ummynda brodda"
 
-#: ../src/ui/widget/font-variations.cpp:87
+#: ../src/ui/widget/font-variations.cpp:91
 msgctxt "Variable font axis"
 msgid "Softness"
 msgstr "Mýking"
 
-#: ../src/ui/widget/font-variations.cpp:87
+#: ../src/ui/widget/font-variations.cpp:91
 msgid "Softness makes letterforms more soft and rounded"
 msgstr "Mýking gerir stafaform mýkri og rúnnaðri"
 
-#: ../src/ui/widget/font-variations.cpp:89
+#: ../src/ui/widget/font-variations.cpp:93
 msgctxt "Variable font axis"
 msgid "Casual"
 msgstr "Afslappað"
 
-#: ../src/ui/widget/font-variations.cpp:89
+#: ../src/ui/widget/font-variations.cpp:93
 msgid "Adjust the letterforms from a more serious style to a more casual style"
 msgstr ""
 "Aðlagar stafaform frá því að vera alvarleg og formleg yfir í afslappaðri stíl"
 
-#: ../src/ui/widget/font-variations.cpp:91
+#: ../src/ui/widget/font-variations.cpp:95
 msgctxt "Variable font axis"
 msgid "Cursive"
 msgstr "Skriftletur"
 
-#: ../src/ui/widget/font-variations.cpp:91
+#: ../src/ui/widget/font-variations.cpp:95
 msgid "Control the substitution of cursive forms"
 msgstr "Stýrðu útskiptingu skriftlíkra lagana"
 
-#: ../src/ui/widget/font-variations.cpp:93
+#: ../src/ui/widget/font-variations.cpp:97
 msgctxt "Variable font axis"
 msgid "Fill"
 msgstr "Fylling"
 
-#: ../src/ui/widget/font-variations.cpp:93
+#: ../src/ui/widget/font-variations.cpp:97
 msgid "Fill can turn transparent forms opaque"
 msgstr "Fylling getur breytt gegnsæum lögunum yfir í ógegnsæ"
 
-#: ../src/ui/widget/font-variations.cpp:95
+#: ../src/ui/widget/font-variations.cpp:99
 msgctxt "Variable font axis"
 msgid "Monospace"
 msgstr "Jafnbreitt"
 
-#: ../src/ui/widget/font-variations.cpp:95
+#: ../src/ui/widget/font-variations.cpp:99
 msgid "Adjust the glyphs from a proportional width to a fixed width"
 msgstr "Aðlagar staftáknin úr hlutfallslegri breidd yfir í jafnbreið"
 
-#: ../src/ui/widget/font-variations.cpp:97
+#: ../src/ui/widget/font-variations.cpp:101
 msgctxt "Variable font axis"
 msgid "Wonky"
 msgstr "Óreglulegt"
 
-#: ../src/ui/widget/font-variations.cpp:97
+#: ../src/ui/widget/font-variations.cpp:101
 msgid "Binary switch used to control substitution of “wonky” forms"
 msgstr "Af/á rofi sem stýrir útskiptingu óreglulegra eða óvenjulegra lagana"
 
-#: ../src/ui/widget/font-variations.cpp:99
+#: ../src/ui/widget/font-variations.cpp:103
+#: ../src/ui/widget/font-variations.cpp:105
 msgctxt "Variable font axis"
 msgid "Element shape"
 msgstr "Lögun staks"
 
-#: ../src/ui/widget/font-variations.cpp:99
+#: ../src/ui/widget/font-variations.cpp:103
 msgid "Selection of the base element glyphs are composed of"
 msgstr "Veldu grunneiningarnar sem staftákn eru samsett úr"
 
-#: ../src/ui/widget/font-variations.cpp:101
+#: ../src/ui/widget/font-variations.cpp:105
+msgid "Controls element shape characteristics"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:107
+#: ../src/ui/widget/font-variations.cpp:109
 msgctxt "Variable font axis"
 msgid "Element grid"
 msgstr "Stakanet"
 
-#: ../src/ui/widget/font-variations.cpp:101
+#: ../src/ui/widget/font-variations.cpp:107
+#: ../src/ui/widget/font-variations.cpp:109
 msgid "Controls how many elements are used per one grid unit"
 msgstr "Stýrir hve mörg stök eru notuð á hverja einingu hnitanets"
+
+#: ../src/ui/widget/font-variations.cpp:111
+#, fuzzy
+#| msgid "Height"
+msgctxt "Variable font axis"
+msgid "Height"
+msgstr "Hæð"
+
+#: ../src/ui/widget/font-variations.cpp:111
+#, fuzzy
+#| msgid "Controls the font file’s weight parameter"
+msgid "Controls the font file’s height parameter"
+msgstr "Stýrir þykktarviðfangi leturskrárinnar"
+
+#: ../src/ui/widget/font-variations.cpp:113
+#, fuzzy
+#| msgid "Y-Axis"
+msgctxt "Variable font axis"
+msgid "Y-Axis"
+msgstr "Y-ás"
+
+#: ../src/ui/widget/font-variations.cpp:113
+#, fuzzy
+#| msgid "Controls the Y reflection"
+msgid "Controls stem thickness in vertical direction"
+msgstr "Stýrir Y-endurkasti"
+
+#: ../src/ui/widget/font-variations.cpp:115
+#, fuzzy
+#| msgid "Vertical lines"
+msgctxt "Variable font axis"
+msgid "Vertical align"
+msgstr "Lóðréttar línur"
+
+#: ../src/ui/widget/font-variations.cpp:115
+msgid "Controls vertical element alignment"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:117
+#, fuzzy
+#| msgid "Rounded"
+msgctxt "Variable font axis"
+msgid "Roundness"
+msgstr "Rúnnað"
+
+#: ../src/ui/widget/font-variations.cpp:117
+#, fuzzy
+#| msgid "Color Blindness"
+msgid "Controls corner roundness"
+msgstr "Litblinduhermir"
+
+#: ../src/ui/widget/font-variations.cpp:119
+#, fuzzy
+#| msgid "Ink Bleed"
+msgctxt "Variable font axis"
+msgid "Bleed"
+msgstr "Blekblæðing"
+
+#: ../src/ui/widget/font-variations.cpp:119
+#, fuzzy
+#| msgid "Controls the Y reflection"
+msgid "Controls ink bleed effect"
+msgstr "Stýrir Y-endurkasti"
+
+#: ../src/ui/widget/font-variations.cpp:121
+#, fuzzy
+#| msgid "lines"
+msgctxt "Variable font axis"
+msgid "Scanlines"
+msgstr "línur"
+
+#: ../src/ui/widget/font-variations.cpp:121
+#, fuzzy
+#| msgid "Controls the Y reflection"
+msgid "Controls scanline effect"
+msgstr "Stýrir Y-endurkasti"
+
+#: ../src/ui/widget/font-variations.cpp:123
+#, fuzzy
+#| msgid "Morphology"
+msgctxt "Variable font axis"
+msgid "Morph"
+msgstr "Lögun"
+
+#: ../src/ui/widget/font-variations.cpp:123
+msgid "Controls morphing characteristics"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:125
+#, fuzzy
+#| msgctxt "path effect"
+#| msgid "Extrude"
+msgctxt "Variable font axis"
+msgid "Extrusion depth"
+msgstr "Pressa út"
+
+#: ../src/ui/widget/font-variations.cpp:125
+#, fuzzy
+#| msgid "Controls the depth of a shadow"
+msgid "Controls depth of extrusion"
+msgstr "Stýrir dýpt á skugga"
+
+#: ../src/ui/widget/font-variations.cpp:127
+#, fuzzy
+#| msgid "Highlights"
+msgctxt "Variable font axis"
+msgid "Edge highlight"
+msgstr "Hátónar"
+
+#: ../src/ui/widget/font-variations.cpp:127
+#, fuzzy
+#| msgid "Combined Lighting"
+msgid "Controls edge highlighting"
+msgstr "Samsett lýsing"
+
+#: ../src/ui/widget/font-variations.cpp:129
+#, fuzzy
+#| msgid "Expansion"
+msgctxt "Variable font axis"
+msgid "Hyper expansion"
+msgstr "Útþensla"
+
+#: ../src/ui/widget/font-variations.cpp:129
+msgid "Controls hyper expansion characteristics"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:131
+msgctxt "Variable font axis"
+msgid "Bounce"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:131
+#, fuzzy
+#| msgid "Convoluted emboss effect"
+msgid "Controls bounce/spring effect"
+msgstr "Flókin upphleypingaráferð"
+
+#: ../src/ui/widget/font-variations.cpp:133
+#, fuzzy
+#| msgid "Information"
+msgctxt "Variable font axis"
+msgid "Informality"
+msgstr "Upplýsingar"
+
+#: ../src/ui/widget/font-variations.cpp:133
+#, fuzzy
+#| msgid "ID contains invalid characters"
+msgid "Controls informality characteristics"
+msgstr "Auðkenni inniheldur ógilda stafi"
+
+#: ../src/ui/widget/font-variations.cpp:135
+#, fuzzy
+#| msgid "Spacing"
+msgctxt "Variable font axis"
+msgid "Spacing"
+msgstr "Millibil"
+
+#: ../src/ui/widget/font-variations.cpp:135
+#, fuzzy
+#| msgid "Contract letter spacing"
+msgid "Controls character spacing"
+msgstr "Minnka stafabil"
+
+#: ../src/ui/widget/font-variations.cpp:137
+#, fuzzy
+#| msgid "Negative spacing"
+msgctxt "Variable font axis"
+msgid "Negative space"
+msgstr "Neikvætt bil"
+
+#: ../src/ui/widget/font-variations.cpp:137
+#, fuzzy
+#| msgid "Contract line spacing"
+msgid "Controls negative spacing"
+msgstr "Minnka línubil"
+
+#: ../src/ui/widget/font-variations.cpp:139
+#, fuzzy
+#| msgid "X location"
+msgctxt "Variable font axis"
+msgid "X rotation"
+msgstr "X-staðsetning"
+
+#: ../src/ui/widget/font-variations.cpp:139
+#, fuzzy
+#| msgid "Character rotation"
+msgid "Controls character 3D horizontal rotation"
+msgstr "Snúningur staftákna"
+
+#: ../src/ui/widget/font-variations.cpp:141
+#, fuzzy
+#| msgid "Y location"
+msgctxt "Variable font axis"
+msgid "Y rotation"
+msgstr "Y-staðsetning"
+
+#: ../src/ui/widget/font-variations.cpp:141
+#, fuzzy
+#| msgid "Character rotation"
+msgid "Controls character 3D vertical rotation"
+msgstr "Snúningur staftákna"
+
+#: ../src/ui/widget/font-variations.cpp:143
+#, fuzzy
+#| msgid "Sharpen"
+msgctxt "Variable font axis"
+msgid "Sharpness"
+msgstr "Skerpa"
+
+#: ../src/ui/widget/font-variations.cpp:143
+msgid "Controls sharpness characteristics"
+msgstr ""
 
 #. TRANSLATORS: “Optical Size”
 #. Optical sizes in a variable font are different versions of a typeface optimized for use at singular specific sizes,
 #. such as 14 pt or 144 pt. Small (or body) optical sizes tend to have less stroke contrast, more open and wider spacing,
 #. and a taller x-height than those of their large (or display) counterparts.
-#: ../src/ui/widget/font-variations.cpp:106
+#: ../src/ui/widget/font-variations.cpp:148
 msgctxt "Variable font axis"
 msgid "Optical size"
 msgstr "Sjónræn stærð"
 
-#: ../src/ui/widget/font-variations.cpp:106
+#: ../src/ui/widget/font-variations.cpp:148
 msgid "Optimize the typeface for use at specific size"
 msgstr "Besta letrið fyrir notkun í tiltekinni stærð"
 
 #. TRANSLATORS: Slant controls the font file’s slant parameter for oblique styles.
-#: ../src/ui/widget/font-variations.cpp:108
+#: ../src/ui/widget/font-variations.cpp:150
 msgctxt "Variable font axis"
 msgid "Slant"
 msgstr "Halli"
 
-#: ../src/ui/widget/font-variations.cpp:108
+#: ../src/ui/widget/font-variations.cpp:150
 msgid "Controls the font file’s slant parameter for oblique styles"
 msgstr "Stýrir hallaviðfangi leturskrárinnar fyrir skáletraða stíla"
 
-#: ../src/ui/widget/font-variations.cpp:110
+#: ../src/ui/widget/font-variations.cpp:152
 msgctxt "Variable font axis"
 msgid "Italic"
 msgstr "Skáletrað"
 
-#: ../src/ui/widget/font-variations.cpp:110
+#: ../src/ui/widget/font-variations.cpp:152
 msgid "Turns on the font’s italic forms"
 msgstr "Virkjar skáleturseiginleika letursins"
 
 #. TRANSLATORS: Weight controls the font file’s weight parameter.
-#: ../src/ui/widget/font-variations.cpp:112
+#: ../src/ui/widget/font-variations.cpp:154
 msgctxt "Variable font axis"
 msgid "Weight"
 msgstr "Þykkt"
 
-#: ../src/ui/widget/font-variations.cpp:112
+#: ../src/ui/widget/font-variations.cpp:154
 msgid "Controls the font file’s weight parameter"
 msgstr "Stýrir þykktarviðfangi leturskrárinnar"
 
 #. TRANSLATORS: Width controls the font file’s width parameter.
-#: ../src/ui/widget/font-variations.cpp:114
+#: ../src/ui/widget/font-variations.cpp:156
 msgctxt "Variable font axis"
 msgid "Width"
 msgstr "Breidd"
 
-#: ../src/ui/widget/font-variations.cpp:114
+#: ../src/ui/widget/font-variations.cpp:156
 msgid "Controls the font file’s width parameter"
 msgstr "Stýrir breiddarviðfangi leturskrárinnar"
 
-#: ../src/ui/widget/font-variations.cpp:116
+#: ../src/ui/widget/font-variations.cpp:158
 msgctxt "Variable font axis"
 msgid "Tabular width"
 msgstr "Breidd í töflu"
 
-#: ../src/ui/widget/font-variations.cpp:116
+#: ../src/ui/widget/font-variations.cpp:158
 msgid "Controls the tabular width"
 msgstr "Stýrir breidd í töflu"
 
-#: ../src/ui/widget/font-variations.cpp:117
+#: ../src/ui/widget/font-variations.cpp:159
 msgctxt "Variable font axis"
 msgid "Underline"
 msgstr "Undirstrikað"
 
-#: ../src/ui/widget/font-variations.cpp:117
+#: ../src/ui/widget/font-variations.cpp:159
 msgid "Controls the weight of an underline"
 msgstr "Stýrir breidd undirstrikunar"
 
-#: ../src/ui/widget/font-variations.cpp:118
+#: ../src/ui/widget/font-variations.cpp:160
 msgctxt "Variable font axis"
 msgid "Shadow"
 msgstr "Skuggi"
 
-#: ../src/ui/widget/font-variations.cpp:118
+#: ../src/ui/widget/font-variations.cpp:160
 msgid "Controls the depth of a shadow"
 msgstr "Stýrir dýpt á skugga"
 
-#: ../src/ui/widget/font-variations.cpp:119
+#: ../src/ui/widget/font-variations.cpp:161
 msgctxt "Variable font axis"
 msgid "Reflection"
 msgstr "Endurkast"
 
-#: ../src/ui/widget/font-variations.cpp:119
+#: ../src/ui/widget/font-variations.cpp:161
 msgid "Controls the Y reflection"
 msgstr "Stýrir Y-endurkasti"
 
-#: ../src/ui/widget/font-variations.cpp:120
+#: ../src/ui/widget/font-variations.cpp:162
 msgctxt "Variable font axis"
 msgid "Outline"
 msgstr "Útlína"
 
-#: ../src/ui/widget/font-variations.cpp:120
+#: ../src/ui/widget/font-variations.cpp:162
 msgid "Controls the weight of a font’s outline"
 msgstr "Stýrir breidd útlínu á letri"
 
-#: ../src/ui/widget/font-variations.cpp:121
+#: ../src/ui/widget/font-variations.cpp:163
 msgctxt "Variable font axis"
 msgid "Engrave"
 msgstr "Myndrista"
 
-#: ../src/ui/widget/font-variations.cpp:121
+#: ../src/ui/widget/font-variations.cpp:163
 msgid "Controls the width of an engraving"
 msgstr "Stýrir breidd útskurðar"
 
-#: ../src/ui/widget/font-variations.cpp:122
+#: ../src/ui/widget/font-variations.cpp:164
 msgctxt "Variable font axis"
 msgid "Emboss"
 msgstr "Upphleypt"
 
-#: ../src/ui/widget/font-variations.cpp:122
+#: ../src/ui/widget/font-variations.cpp:164
 msgid "Controls the depth of an emboss"
 msgstr "Stýrir dýpt upphleypingar"
 
-#: ../src/ui/widget/font-variations.cpp:123
+#: ../src/ui/widget/font-variations.cpp:165
 msgctxt "Variable font axis"
 msgid "Relative X advance"
 msgstr "Afstætt X-framskrið"
 
-#: ../src/ui/widget/font-variations.cpp:123
+#: ../src/ui/widget/font-variations.cpp:165
 msgid "Controls the relative X advance - horizontal motion of the glyph"
 msgstr "Stýrir afstæðu X-framskriði - láréttri hreyfingu staftáknsins"
 
-#: ../src/ui/widget/font-variations.cpp:124
+#: ../src/ui/widget/font-variations.cpp:166
 msgctxt "Variable font axis"
 msgid "Relative Y advance"
 msgstr "Afstætt Y-framskrið"
 
-#: ../src/ui/widget/font-variations.cpp:124
+#: ../src/ui/widget/font-variations.cpp:166
 msgid "Controls the relative Y advance - vertical motion of the glyph"
 msgstr "Stýrir afstæðu Y-framskriði - lóðréttri hreyfingu staftáknsins"
 
-#: ../src/ui/widget/font-variations.cpp:125
+#: ../src/ui/widget/font-variations.cpp:167
 msgctxt "Variable font axis"
 msgid "Relative second"
 msgstr "Afstæð sekúnda"
 
-#: ../src/ui/widget/font-variations.cpp:125
+#: ../src/ui/widget/font-variations.cpp:167
 msgid "Controls the relative second value - as in one second of animation time"
 msgstr "Stýrir afstæðu sekúndugildi - eins og í einni sekúndu af hreyfingu"
 
-#: ../src/ui/widget/font-variations.cpp:126
+#: ../src/ui/widget/font-variations.cpp:168
 msgctxt "Variable font axis"
 msgid "Rotation"
 msgstr "Snúningur"
 
-#: ../src/ui/widget/font-variations.cpp:126
+#: ../src/ui/widget/font-variations.cpp:168
 msgid "Controls the rotation of the glyph in degrees"
 msgstr "Stýrir snúningi staftáknsins í gráðum"
 
-#: ../src/ui/widget/font-variations.cpp:127
+#: ../src/ui/widget/font-variations.cpp:169
 msgctxt "Variable font axis"
 msgid "Unicode variation"
 msgstr "Unicode-tilbrigði"
 
-#: ../src/ui/widget/font-variations.cpp:127
+#: ../src/ui/widget/font-variations.cpp:169
 msgid "Controls the glyph’s unicode ID"
 msgstr "Stýrir Unicode-auðkenni staftákns"
 
-#: ../src/ui/widget/font-variations.cpp:128
+#: ../src/ui/widget/font-variations.cpp:170
 msgctxt "Variable font axis"
 msgid "Feature variation"
 msgstr "Tilbrigðaeiginleikar"
 
-#: ../src/ui/widget/font-variations.cpp:128
+#: ../src/ui/widget/font-variations.cpp:170
 msgid "Controls the glyph’s feature variation"
 msgstr "Stýrir tilbrigðaeiginleikum staftákns (feature variation)"
 
@@ -38392,14 +38630,14 @@ msgstr "Flytja út sérsniðið svæði með því að gefa upp hnit"
 msgid "Image Size"
 msgstr "Stærð myndar"
 
-#: ../share/ui/dialog-export.glade:287 ../share/extensions/restack.inx:32
-#: ../share/extensions/text_extract.inx:19
+#: ../share/ui/dialog-export.glade:287 ../share/ui/font-list.glade:638
+#: ../share/extensions/restack.inx:32 ../share/extensions/text_extract.inx:19
 #: ../share/extensions/text_merge.inx:19
 msgid "Bottom"
 msgstr "Neðst"
 
-#: ../share/ui/dialog-export.glade:299 ../share/extensions/restack.inx:30
-#: ../share/extensions/text_extract.inx:17
+#: ../share/ui/dialog-export.glade:299 ../share/ui/font-list.glade:632
+#: ../share/extensions/restack.inx:30 ../share/extensions/text_extract.inx:17
 #: ../share/extensions/text_merge.inx:17
 msgid "Top"
 msgstr "Efst"
@@ -38734,7 +38972,7 @@ msgstr "Hreinsa allar síur"
 msgid "Reset filters and show all available fonts"
 msgstr "Frumstilla síur og sýna allar tiltækar leturgerðir"
 
-#: ../share/ui/dialog-text-edit.glade:106 ../share/ui/font-list.glade:124
+#: ../share/ui/dialog-text-edit.glade:106 ../share/ui/font-list.glade:134
 msgid "Collections"
 msgstr "Söfn"
 
@@ -39212,111 +39450,122 @@ msgid "<b>Cairo import</b>"
 msgstr "<b>Cairo innflutningur</b>"
 
 #. A few alphanumeric characters to see what font glyphs look like
-#: ../share/ui/font-list.glade:18
+#: ../share/ui/font-list.glade:24
 msgctxt "font-sample-text"
 msgid "AbcdEfgh1234"
 msgstr "AbcdEfgh1234"
 
 #. Sample text consisting of Arabic numerals
-#: ../share/ui/font-list.glade:19
+#: ../share/ui/font-list.glade:25
 msgctxt "font-sample-text"
 msgid "1234567890"
 msgstr "1234567890"
 
 #. Sample text of lowercase Latin letters. Feel free to add diacritics if your language uses Latin script.
-#: ../share/ui/font-list.glade:20
+#: ../share/ui/font-list.glade:26
 msgctxt "font-sample-text"
 msgid "abcdefghijklmnopqrstuvwxyz"
 msgstr "aábcdðeéfghiíjklmnoópqrstuúvwxyzþæö"
 
 #. Sample text of uppercase Latin letters. Feel free to add diacritics if your language uses Latin script.
-#: ../share/ui/font-list.glade:21
+#: ../share/ui/font-list.glade:27
 msgctxt "font-sample-text"
 msgid "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 msgstr "AÁBCDÐEÉFGHIÍJKLMNOÓPQRSTUÚVWXYZÞÆÖ"
 
 #. Provide a sentence in your language that uses every letter in your alphabet. If your language uses logographs, you may want to include a few to give a glimpse of what selected font looks like.  https://en.wikipedia.org/wiki/The_quick_brown_fox_jumps_over_the_lazy_dog
-#: ../share/ui/font-list.glade:22
+#: ../share/ui/font-list.glade:28
 msgctxt "font-sample-text"
 msgid "The quick brown fox jumps over the lazy dog."
 msgstr "Öllum dýrunum í skóginum þætti bezt að vera vinir."
 
 #. Sample text using diacritical marks and special characters. Add diacritics if your alphabet supports them, or other character variants that may be of interest to speakers of your language, like currency sign, etc. The idea is to test if selected font defines those variants.
-#: ../share/ui/font-list.glade:23
+#: ../share/ui/font-list.glade:29
 msgctxt "font-sample-text"
 msgid "Yélløw ťüřtle fröm Áłphårettä íś čōmińġ fôr ďïññęr tòđây."
 msgstr "Güła ønđiñ frå Ármōtï śńæðíř hâlmkökúr méð bezťu lýst."
 
 #. This is an option to select to show font name as a font preview in font browser
-#: ../share/ui/font-list.glade:29
+#: ../share/ui/font-list.glade:35
 msgid "Font name"
 msgstr "Heiti leturs"
 
-#: ../share/ui/font-list.glade:49 ../org.inkscape.Inkscape.appdata.xml.in:71
+#: ../share/ui/font-list.glade:57 ../org.inkscape.Inkscape.appdata.xml.in:71
 msgid "Font collections"
 msgstr "Letursöfn"
 
-#: ../share/ui/font-list.glade:61
+#: ../share/ui/font-list.glade:69
 msgid "Show all fonts"
 msgstr "Sýna allar leturgerðir"
 
-#: ../share/ui/font-list.glade:73
+#: ../share/ui/font-list.glade:81
 msgid "All fonts"
 msgstr "Allt letur"
 
-#: ../share/ui/font-list.glade:110
+#: ../share/ui/font-list.glade:120
 msgid "Edit font collections"
 msgstr "Breyta letursöfnum"
 
-#: ../share/ui/font-list.glade:192
-msgid "Font list sorting"
+#: ../share/ui/font-list.glade:169
+#, fuzzy
+#| msgid "Show font name"
+msgid "Show fonts in a list"
+msgstr "Sýna heiti leturs"
+
+#: ../share/ui/font-list.glade:176
+#, fuzzy
+#| msgid "Show colors in a grid"
+msgid "Show fonts in a grid"
+msgstr "Sýna liti í reitum"
+
+#: ../share/ui/font-list.glade:186
+#, fuzzy
+#| msgid "Font list sorting"
+msgid "Font sorting"
 msgstr "Röðun leturlista"
 
-#: ../share/ui/font-list.glade:204
+#: ../share/ui/font-list.glade:201
 msgid "Font filtering"
 msgstr "Síun leturs"
 
-#: ../share/ui/font-list.glade:219
-msgid "Character viewer"
+#: ../share/ui/font-list.glade:221
+#, fuzzy
+#| msgid "Character viewer"
+msgid "Open character viewer"
 msgstr "Stafaskoðari"
 
-#: ../share/ui/font-list.glade:235
+#: ../share/ui/font-list.glade:238
 #, fuzzy
 #| msgid "Display options"
 msgid "Dialog options"
 msgstr "Valkostir birtingar"
 
-#: ../share/ui/font-list.glade:266
-msgid "Sample"
-msgstr "Sýnishorn"
-
-#: ../share/ui/font-list.glade:276
-msgid "Preview size"
-msgstr "Stærð forskoðunar"
-
-#: ../share/ui/font-list.glade:285
-msgid "Show font name"
-msgstr "Sýna heiti leturs"
-
-#: ../share/ui/font-list.glade:321 ../share/extensions/jessyink_view.inx:3
-#: ../share/extensions/polyhedron_3d.inx:32
-msgid "View"
-msgstr "Skoða"
-
-#. A short text sample for when fonts are arranged in grid
-#: ../share/ui/font-list.glade:374
-msgctxt "font-sample-text"
-msgid "Aa"
-msgstr "Aa"
-
-#: ../share/ui/font-list.glade:471
+#: ../share/ui/font-list.glade:269
 msgctxt "loading-fonts"
 msgid "Initializing"
 msgstr "Frumstilli"
 
-#: ../share/ui/font-list.glade:525
+#: ../share/ui/font-list.glade:323
 msgid "<small>256 fonts</small>"
 msgstr "<small>256 letur</small>"
+
+#: ../share/ui/font-list.glade:503
+msgid "Sample"
+msgstr "Sýnishorn"
+
+#: ../share/ui/font-list.glade:513
+msgid "Preview size"
+msgstr "Stærð forskoðunar"
+
+#: ../share/ui/font-list.glade:522
+msgid "Show font name"
+msgstr "Sýna heiti leturs"
+
+#. A short text sample for when fonts are arranged in grid
+#: ../share/ui/font-list.glade:608
+msgctxt "font-sample-text"
+msgid "Aa"
+msgstr "Aa"
 
 #: ../share/ui/gradient-edit.glade:35
 msgid "Gradient library"
@@ -46648,6 +46897,11 @@ msgstr ""
 "Sú eining gerir þér síðan kleift að setja myndskeið inn í JessyInk "
 "glærukynningu. Skoðaðu code.google.com/p/jessyink fyrir nánari upplýsingar."
 
+#: ../share/extensions/jessyink_view.inx:3
+#: ../share/extensions/polyhedron_3d.inx:32
+msgid "View"
+msgstr "Skoða"
+
 #: ../share/extensions/jessyink_view.inx:9
 msgid "Remove view"
 msgstr "Fjarlægja sýn"
@@ -53086,9 +53340,6 @@ msgstr "Prósentuhlutfall"
 #~ msgid "_Major grid line every:"
 #~ msgstr "Aðal_hnitalínur hverja:"
 
-#~ msgid "lines"
-#~ msgstr "línur"
-
 #~ msgid "<b>Creation</b>"
 #~ msgstr "<b>Útbúa</b>"
 
@@ -53519,9 +53770,6 @@ msgstr "Prósentuhlutfall"
 
 #~ msgid "Kerning, word spacing, character positioning"
 #~ msgstr "Stafhnikun, orðabil, staðsetning stafa"
-
-#~ msgid "Negative spacing"
-#~ msgstr "Neikvætt bil"
 
 #~ msgid "Positive spacing"
 #~ msgstr "Jákvætt bil"
@@ -55823,9 +56071,6 @@ msgstr "Prósentuhlutfall"
 
 #~ msgid "Use legacy Gradient Editor"
 #~ msgstr "Nota eldri litstiglaritil"
-
-#~ msgid "Highlights"
-#~ msgstr "Hátónar"
 
 #~ msgid "Add label comments to printing output"
 #~ msgstr "Bæta skýringum á prentað úttak"

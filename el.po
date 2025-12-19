@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: greek translation of inkscape-master\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2025-12-18 03:08+0000\n"
+"POT-Creation-Date: 2025-12-19 03:08+0000\n"
 "PO-Revision-Date: 2025-12-09 03:58+0000\n"
 "Last-Translator: Dimitris Spingos <dmtrs34@gmail.com>\n"
 "Language-Team: Greek <https://translate.inkscape.org/projects/inkscape/"
@@ -24352,7 +24352,7 @@ msgstr "Ανώνυμο σύμβολο"
 #. TRANSLATORS: Used for statusbar description for long <use> chains:
 #. * "Clone of: Clone of: ... in Layer 1".
 #: ../src/object/sp-use.cpp:280 ../src/ui/widget/preferences-widget.cpp:884
-#: ../share/ui/font-list.glade:483
+#: ../share/ui/font-list.glade:281
 msgid "..."
 msgstr "..."
 
@@ -31210,11 +31210,15 @@ msgid "List fonts and styles separately"
 msgstr "Ξεχωριστή παράθεση γραμματοσειρών και τεχνοτροπιών"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2136
-msgid "Unified font browser (experimental)"
+#, fuzzy
+#| msgid "Unified font browser (experimental)"
+msgid "Unified font browser"
 msgstr "Ενοποιημένο πρόγραμμα περιήγησης γραμματοσειρών (πειραματικό)"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2136
-msgid "Show all font styles in a single list"
+#, fuzzy
+#| msgid "Show all font styles in a single list"
+msgid "Show all font styles in a single list or tree view"
 msgstr "Εμφάνιση όλων των τεχνοτροπιών γραμματοσειρών σε έναν μόνο κατάλογο"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2138
@@ -37565,7 +37569,8 @@ msgstr "Τεχνοτροπία γραμματοσειράς"
 #: ../src/ui/toolbar/text-toolbar.cpp:303
 #: ../src/ui/toolbar/text-toolbar.cpp:1575
 #: ../src/ui/widget/font-selector.cpp:38 ../src/ui/widget/font-selector.cpp:232
-#: ../share/ui/font-list.glade:405 ../share/ui/object-attributes.glade:768
+#: ../share/ui/font-list.glade:418 ../share/ui/font-list.glade:620
+#: ../share/ui/object-attributes.glade:768
 msgid "Font size"
 msgstr "Μέγεθος γραμματοσειράς"
 
@@ -39576,33 +39581,47 @@ msgid "Are you sure want to delete the \"%1\" font collection?\n"
 msgstr ""
 "Είστε βέβαιοι ότι θέλετε να διαγράψετε τη συλλογή γραμματοσειρών \"% 1\";\n"
 
-#: ../src/ui/widget/font-list.cpp:90
+#: ../src/ui/widget/font-list.cpp:50
 msgid "Sans Serif"
 msgstr "Χωρίς πατούρα"
 
-#: ../src/ui/widget/font-list.cpp:272
+#: ../src/ui/widget/font-list.cpp:109
+msgid "This font is missing"
+msgstr ""
+
+#: ../src/ui/widget/font-list.cpp:113
+msgid "This is an alias or synthetic font"
+msgstr ""
+
+#: ../src/ui/widget/font-list.cpp:554
+#, fuzzy
+#| msgid "Group 3"
+msgid "Group by family"
+msgstr "Ομάδα 3"
+
+#: ../src/ui/widget/font-list.cpp:555
 msgid "Sort alphabetically"
 msgstr "Ταξινόμηση αλφαβητικά"
 
-#: ../src/ui/widget/font-list.cpp:273
+#: ../src/ui/widget/font-list.cpp:556
 msgid "Light to heavy"
 msgstr "Ελαφρύ έως βαρύ"
 
-#: ../src/ui/widget/font-list.cpp:274
+#: ../src/ui/widget/font-list.cpp:557
 msgid "Condensed to expanded"
 msgstr "Συμπυκνωμένο σε εκτεταμένο"
 
-#: ../src/ui/widget/font-list.cpp:818
+#: ../src/ui/widget/font-list.cpp:1141
 msgctxt "N-of-fonts"
 msgid "All fonts"
 msgstr "Όλες οι γραμματοσειρές"
 
-#: ../src/ui/widget/font-list.cpp:818
+#: ../src/ui/widget/font-list.cpp:1141
 msgctxt "N-of-fonts"
 msgid "of"
 msgstr "του/της"
 
-#: ../src/ui/widget/font-list.cpp:818
+#: ../src/ui/widget/font-list.cpp:1141
 msgctxt "N-of-fonts"
 msgid "fonts"
 msgstr "γραμματοσειρές"
@@ -40010,12 +40029,12 @@ msgstr "Ρυθμίσεις γνωρίσματος σε μορφή CSS (π.χ. \"
 
 #. TRANSLATORS: “Grade” (GRAD in CSS) is an axis that can be used to alter stroke thicknesses (or other forms)
 #. without affecting the type's overall width, inter-letter spacing, or kerning — unlike altering weight.
-#: ../src/ui/widget/font-variations.cpp:54
+#: ../src/ui/widget/font-variations.cpp:58
 msgctxt "Variable font axis"
 msgid "Grade"
 msgstr "Διαβάθμιση"
 
-#: ../src/ui/widget/font-variations.cpp:54
+#: ../src/ui/widget/font-variations.cpp:58
 msgid ""
 "Alter stroke thicknesses (or other forms) without affecting the type’s "
 "overall width"
@@ -40025,35 +40044,35 @@ msgstr ""
 
 #. TRANSLATORS: “Parametric Thick Stroke”, XOPQ, is a reference to its logical name, “X Opaque”,
 #. which describes how it alters the opaque stroke forms of glyphs typically in the X dimension
-#: ../src/ui/widget/font-variations.cpp:57
+#: ../src/ui/widget/font-variations.cpp:61
 msgctxt "Variable font axis"
 msgid "X opaque"
 msgstr "Αδιαφάνεια Χ"
 
-#: ../src/ui/widget/font-variations.cpp:57
+#: ../src/ui/widget/font-variations.cpp:61
 msgid "Alter the opaque stroke forms of glyphs in the X dimension"
 msgstr "Τροποποίηση των αδιάφανων μορφών πινελιάς των γλυφών στη διάσταση Χ"
 
 #. TRANSLATORS: “Parametric Thin Stroke”, YOPQ, is a reference to its logical name, “Y Opaque”,
 #. which describes how it alters the opaque stroke forms of glyphs typically in the Y dimension
-#: ../src/ui/widget/font-variations.cpp:60
+#: ../src/ui/widget/font-variations.cpp:64
 msgctxt "Variable font axis"
 msgid "Y opaque"
 msgstr "Αδιαφάνεια Υ"
 
-#: ../src/ui/widget/font-variations.cpp:60
+#: ../src/ui/widget/font-variations.cpp:64
 msgid "Alter the opaque stroke forms of glyphs in the Y dimension"
 msgstr "Τροποποίηση των αδιαφανών μορφών πινελιάς των γλυφών στη διάσταση Y"
 
 #. TRANSLATORS: “Parametric Counter Width”, XTRA, is a reference to its logical name, “X-Transparent,”
 #. which describes how it alters a font’s transparent spaces (also known as negative shapes)
 #. inside and around all glyphs along the X dimension
-#: ../src/ui/widget/font-variations.cpp:64
+#: ../src/ui/widget/font-variations.cpp:68
 msgctxt "Variable font axis"
 msgid "X transparent"
 msgstr "Διαφάνεια Χ"
 
-#: ../src/ui/widget/font-variations.cpp:64
+#: ../src/ui/widget/font-variations.cpp:68
 msgid ""
 "Alter the transparent spaces inside and around all glyphs along the X "
 "dimension"
@@ -40061,12 +40080,12 @@ msgstr ""
 "Τροποποίηση των διαφανών χώρων μέσα και γύρω από όλες τις γλυφές κατά μήκος "
 "της διάστασης Χ"
 
-#: ../src/ui/widget/font-variations.cpp:65
+#: ../src/ui/widget/font-variations.cpp:69
 msgctxt "Variable font axis"
 msgid "Y transparent"
 msgstr "Διαφάνεια Υ"
 
-#: ../src/ui/widget/font-variations.cpp:65
+#: ../src/ui/widget/font-variations.cpp:69
 msgid ""
 "Alter the transparent spaces inside and around all glyphs along the Y "
 "dimension"
@@ -40075,31 +40094,31 @@ msgstr ""
 "της διάστασης Y"
 
 #. TRANSLATORS: Width/height of Chinese glyphs
-#: ../src/ui/widget/font-variations.cpp:67
+#: ../src/ui/widget/font-variations.cpp:71
 msgctxt "Variable font axis"
 msgid "X transparent Chinese"
 msgstr "Κινέζικη διαφάνεια Χ"
 
-#: ../src/ui/widget/font-variations.cpp:67
+#: ../src/ui/widget/font-variations.cpp:71
 msgid "Alter the width of Chinese glyphs"
 msgstr "Αλλαγή του πλάτους των κινεζικών γλυφών"
 
-#: ../src/ui/widget/font-variations.cpp:68
+#: ../src/ui/widget/font-variations.cpp:72
 msgctxt "Variable font axis"
 msgid "Y transparent Chinese"
 msgstr "Κινέζικη διαφάνεια Υ"
 
-#: ../src/ui/widget/font-variations.cpp:68
+#: ../src/ui/widget/font-variations.cpp:72
 msgid "Alter the height of Chinese glyphs"
 msgstr "Αλλαγή του ύψους των κινεζικών γλυφών"
 
 #. TRANSLATORS: “Parametric Lowercase Height”
-#: ../src/ui/widget/font-variations.cpp:70
+#: ../src/ui/widget/font-variations.cpp:74
 msgctxt "Variable font axis"
 msgid "Lowercase height"
 msgstr "Ύψος πεζών γραμμάτων"
 
-#: ../src/ui/widget/font-variations.cpp:70
+#: ../src/ui/widget/font-variations.cpp:74
 msgid ""
 "Vary the height of counters and other spaces between the baseline and x-"
 "height"
@@ -40108,324 +40127,563 @@ msgstr ""
 "του ύψους x"
 
 #. TRANSLATORS: “Parametric Uppercase Counter Height”
-#: ../src/ui/widget/font-variations.cpp:72
+#: ../src/ui/widget/font-variations.cpp:76
 msgctxt "Variable font axis"
 msgid "Uppercase height"
 msgstr "Ύψος κεφαλαίων γραμμάτων"
 
-#: ../src/ui/widget/font-variations.cpp:72
+#: ../src/ui/widget/font-variations.cpp:76
 msgid "Vary the height of uppercase letterforms"
 msgstr "Μεταβολή του ύψους των κεφαλαίων γραμμάτων"
 
 #. TRANSLATORS: “Parametric Ascender Height”
-#: ../src/ui/widget/font-variations.cpp:74
+#: ../src/ui/widget/font-variations.cpp:78
 msgctxt "Variable font axis"
 msgid "Ascender height"
 msgstr "Ύψος ανόδου"
 
-#: ../src/ui/widget/font-variations.cpp:74
+#: ../src/ui/widget/font-variations.cpp:78
 msgid "Vary the height of lowercase ascenders"
 msgstr "Μεταβολή του ύψους των πεζών ανοδικών γραμμάτων"
 
 #. TRANSLATORS: “Parametric Descender Depth”
-#: ../src/ui/widget/font-variations.cpp:76
+#: ../src/ui/widget/font-variations.cpp:80
 msgctxt "Variable font axis"
 msgid "Descender depth"
 msgstr "Βάθος κατάβασης"
 
-#: ../src/ui/widget/font-variations.cpp:76
+#: ../src/ui/widget/font-variations.cpp:80
 msgid "Vary the depth of lowercase descenders"
 msgstr "Μεταβολή του βάθους των κατερχόμενων πεζών γραμμάτων"
 
 #. TRANSLATORS: “Parametric Figure Height”
-#: ../src/ui/widget/font-variations.cpp:78
+#: ../src/ui/widget/font-variations.cpp:82
 msgctxt "Variable font axis"
 msgid "Figure height"
 msgstr "Ύψος φιγούρας"
 
-#: ../src/ui/widget/font-variations.cpp:78
+#: ../src/ui/widget/font-variations.cpp:82
 msgid "Vary the height of figures"
 msgstr "Μεταβολή του ύψους των μορφών"
 
 #. TRANSLATORS: "Serif rise" - found in the wild (https://github.com/googlefonts/amstelvar)
-#: ../src/ui/widget/font-variations.cpp:80
+#: ../src/ui/widget/font-variations.cpp:84
 msgctxt "Variable font axis"
 msgid "Serif rise"
 msgstr "Άνοδος πατούρας"
 
-#: ../src/ui/widget/font-variations.cpp:80
+#: ../src/ui/widget/font-variations.cpp:84
 msgid "Vary the shape of the serifs"
 msgstr "Αλλαγή του σχήματος με πατούρα"
 
 #. TRANSLATORS: Flare - flaring of the stems
-#: ../src/ui/widget/font-variations.cpp:82
+#: ../src/ui/widget/font-variations.cpp:86
 msgctxt "Variable font axis"
 msgid "Flare"
 msgstr "Αναλαμπή"
 
-#: ../src/ui/widget/font-variations.cpp:82
+#: ../src/ui/widget/font-variations.cpp:86
 msgid "Controls the flaring of the stems"
 msgstr "Ελέγχει τις αναλαμπές των στελεχών"
 
 #. TRANSLATORS: Volume - The volume axis works only in combination with the Flare axis. It transforms the serifs
 #. and adds a little more edge to details.
-#: ../src/ui/widget/font-variations.cpp:85
+#: ../src/ui/widget/font-variations.cpp:89
 msgctxt "Variable font axis"
 msgid "Volume"
 msgstr "Όγκος"
 
-#: ../src/ui/widget/font-variations.cpp:85
+#: ../src/ui/widget/font-variations.cpp:89
 msgid "Volume works in combination with flare to transform serifs"
 msgstr ""
 "Ο όγκος λειτουργεί σε συνδυασμό με την αναλαμπή για να μεταμορφώσει τις "
 "πατούρες"
 
-#: ../src/ui/widget/font-variations.cpp:87
+#: ../src/ui/widget/font-variations.cpp:91
 msgctxt "Variable font axis"
 msgid "Softness"
 msgstr "Απαλότητα"
 
-#: ../src/ui/widget/font-variations.cpp:87
+#: ../src/ui/widget/font-variations.cpp:91
 msgid "Softness makes letterforms more soft and rounded"
 msgstr "Η απαλότητα κάνει τα γράμματα πιο απαλά και στρογγυλεμένα"
 
-#: ../src/ui/widget/font-variations.cpp:89
+#: ../src/ui/widget/font-variations.cpp:93
 msgctxt "Variable font axis"
 msgid "Casual"
 msgstr "Ανέμελο"
 
-#: ../src/ui/widget/font-variations.cpp:89
+#: ../src/ui/widget/font-variations.cpp:93
 msgid "Adjust the letterforms from a more serious style to a more casual style"
 msgstr ""
 "Προσαρμογή των μορφών των γραμμάτων από μια πιο σοβαρή τεχνοτροπία σε μία "
 "πιο απλή τεχνοτροπία"
 
-#: ../src/ui/widget/font-variations.cpp:91
+#: ../src/ui/widget/font-variations.cpp:95
 msgctxt "Variable font axis"
 msgid "Cursive"
 msgstr "Μονοκονδυλιά"
 
-#: ../src/ui/widget/font-variations.cpp:91
+#: ../src/ui/widget/font-variations.cpp:95
 msgid "Control the substitution of cursive forms"
 msgstr "Έλεγχος της αντικατάστασης των μορφών μονοκοντυλιάς"
 
-#: ../src/ui/widget/font-variations.cpp:93
+#: ../src/ui/widget/font-variations.cpp:97
 msgctxt "Variable font axis"
 msgid "Fill"
 msgstr "Γέμισμα"
 
-#: ../src/ui/widget/font-variations.cpp:93
+#: ../src/ui/widget/font-variations.cpp:97
 msgid "Fill can turn transparent forms opaque"
 msgstr "Το γέμισμα μπορεί να μετατρέψει τις διαφανείς φόρμες σε αδιαφανείς"
 
-#: ../src/ui/widget/font-variations.cpp:95
+#: ../src/ui/widget/font-variations.cpp:99
 msgctxt "Variable font axis"
 msgid "Monospace"
 msgstr "Σταθερό πλάτος"
 
-#: ../src/ui/widget/font-variations.cpp:95
+#: ../src/ui/widget/font-variations.cpp:99
 msgid "Adjust the glyphs from a proportional width to a fixed width"
 msgstr "Προσαρμογή των γλυφών από ένα αναλογικό πλάτος σε ένα σταθερό πλάτος"
 
-#: ../src/ui/widget/font-variations.cpp:97
+#: ../src/ui/widget/font-variations.cpp:101
 msgctxt "Variable font axis"
 msgid "Wonky"
 msgstr "Γυρτό"
 
-#: ../src/ui/widget/font-variations.cpp:97
+#: ../src/ui/widget/font-variations.cpp:101
 msgid "Binary switch used to control substitution of “wonky” forms"
 msgstr ""
 "Δυαδικός διακόπτης που χρησιμοποιείται για τον έλεγχο της αντικατάστασης "
 "''γυρτών'' μορφών"
 
-#: ../src/ui/widget/font-variations.cpp:99
+#: ../src/ui/widget/font-variations.cpp:103
+#: ../src/ui/widget/font-variations.cpp:105
 msgctxt "Variable font axis"
 msgid "Element shape"
 msgstr "Σχήμα στοιχείου"
 
-#: ../src/ui/widget/font-variations.cpp:99
+#: ../src/ui/widget/font-variations.cpp:103
 msgid "Selection of the base element glyphs are composed of"
 msgstr "Η επιλογή των βασικών στοιχείων γλυφών αποτελείται από"
 
-#: ../src/ui/widget/font-variations.cpp:101
+#: ../src/ui/widget/font-variations.cpp:105
+msgid "Controls element shape characteristics"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:107
+#: ../src/ui/widget/font-variations.cpp:109
 msgctxt "Variable font axis"
 msgid "Element grid"
 msgstr "Πλέγμα στοιχείου"
 
-#: ../src/ui/widget/font-variations.cpp:101
+#: ../src/ui/widget/font-variations.cpp:107
+#: ../src/ui/widget/font-variations.cpp:109
 msgid "Controls how many elements are used per one grid unit"
 msgstr "Ελέγχει πόσα στοιχεία χρησιμοποιούνται ανά μονάδα πλέγματος"
+
+#: ../src/ui/widget/font-variations.cpp:111
+#, fuzzy
+#| msgid "Height"
+msgctxt "Variable font axis"
+msgid "Height"
+msgstr "Ύψος"
+
+#: ../src/ui/widget/font-variations.cpp:111
+#, fuzzy
+#| msgid "Controls the font file’s weight parameter"
+msgid "Controls the font file’s height parameter"
+msgstr "Ελέγχει την παράμετρο πάχους του αρχείου της γραμματοσειράς"
+
+#: ../src/ui/widget/font-variations.cpp:113
+#, fuzzy
+#| msgid "Y-Axis"
+msgctxt "Variable font axis"
+msgid "Y-Axis"
+msgstr "Άξονας Υ"
+
+#: ../src/ui/widget/font-variations.cpp:113
+#, fuzzy
+#| msgid "Controls the Y reflection"
+msgid "Controls stem thickness in vertical direction"
+msgstr "Ελέγχει την αντανάκλαση Y"
+
+#: ../src/ui/widget/font-variations.cpp:115
+#, fuzzy
+#| msgid "Vertical lines"
+msgctxt "Variable font axis"
+msgid "Vertical align"
+msgstr "Κάθετες γραμμές"
+
+#: ../src/ui/widget/font-variations.cpp:115
+msgid "Controls vertical element alignment"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:117
+#, fuzzy
+#| msgid "Rounded"
+msgctxt "Variable font axis"
+msgid "Roundness"
+msgstr "Στρογγυλεμένο"
+
+#: ../src/ui/widget/font-variations.cpp:117
+#, fuzzy
+#| msgid "Color Blindness"
+msgid "Controls corner roundness"
+msgstr "Αχρωματοψία"
+
+#: ../src/ui/widget/font-variations.cpp:119
+#, fuzzy
+#| msgid "Ink Bleed"
+msgctxt "Variable font axis"
+msgid "Bleed"
+msgstr "Διαρροή μελανιού"
+
+#: ../src/ui/widget/font-variations.cpp:119
+#, fuzzy
+#| msgid "Controls the Y reflection"
+msgid "Controls ink bleed effect"
+msgstr "Ελέγχει την αντανάκλαση Y"
+
+#: ../src/ui/widget/font-variations.cpp:121
+#, fuzzy
+#| msgid "lines"
+msgctxt "Variable font axis"
+msgid "Scanlines"
+msgstr "γραμμές"
+
+#: ../src/ui/widget/font-variations.cpp:121
+#, fuzzy
+#| msgid "Controls the Y reflection"
+msgid "Controls scanline effect"
+msgstr "Ελέγχει την αντανάκλαση Y"
+
+#: ../src/ui/widget/font-variations.cpp:123
+#, fuzzy
+#| msgid "Morphology"
+msgctxt "Variable font axis"
+msgid "Morph"
+msgstr "Μορφολογία"
+
+#: ../src/ui/widget/font-variations.cpp:123
+msgid "Controls morphing characteristics"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:125
+#, fuzzy
+#| msgid "Extrude"
+msgctxt "Variable font axis"
+msgid "Extrusion depth"
+msgstr "Εξώθηση"
+
+#: ../src/ui/widget/font-variations.cpp:125
+#, fuzzy
+#| msgid "Controls the depth of a shadow"
+msgid "Controls depth of extrusion"
+msgstr "Ελέγχει το βάθος μιας σκιάς"
+
+#: ../src/ui/widget/font-variations.cpp:127
+#, fuzzy
+#| msgid "Highlights"
+msgctxt "Variable font axis"
+msgid "Edge highlight"
+msgstr "Τονισμοί"
+
+#: ../src/ui/widget/font-variations.cpp:127
+#, fuzzy
+#| msgid "Combined Lighting"
+msgid "Controls edge highlighting"
+msgstr "Συνδυασμός φωτισμού"
+
+#: ../src/ui/widget/font-variations.cpp:129
+#, fuzzy
+#| msgid "Expansion"
+msgctxt "Variable font axis"
+msgid "Hyper expansion"
+msgstr "Επέκταση"
+
+#: ../src/ui/widget/font-variations.cpp:129
+msgid "Controls hyper expansion characteristics"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:131
+msgctxt "Variable font axis"
+msgid "Bounce"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:131
+#, fuzzy
+#| msgid "Convoluted emboss effect"
+msgid "Controls bounce/spring effect"
+msgstr "Επίδραση σπειροειδούς χάραξης"
+
+# #-#-#-#-#  libgnomeui.master.el.po (el)  #-#-#-#-#
+# #-#-#-#-#  memory.el.po (abiword 1.0)  #-#-#-#-#
+# #-#-#-#-#  anjuta-el.po (anjuta 0.1.9)  #-#-#-#-#
+#
+# #-#-#-#-#  atomix-el.po (atomix 1.0)  #-#-#-#-#
+#
+# #-#-#-#-#  glimmer-el.po (glimmer 1.0)  #-#-#-#-#
+#
+# #-#-#-#-#  gnome-libs-el.po (gnome-libs 1.2.12)  #-#-#-#-#
+#
+# #-#-#-#-#  guppi3-el.po (guppi3 1.0)  #-#-#-#-#
+#
+# #-#-#-#-#  screem-el.po (screem 1.0)  #-#-#-#-#
+#
+# #-#-#-#-#  anjuta.master.el.po (anjuta.HEAD)  #-#-#-#-#
+#
+# #-#-#-#-#  anjuta-extras.master.el.po (anjuta.HEAD)  #-#-#-#-#
+#
+#: ../src/ui/widget/font-variations.cpp:133
+#, fuzzy
+#| msgid "Information"
+msgctxt "Variable font axis"
+msgid "Informality"
+msgstr "Πληροφορίες"
+
+#: ../src/ui/widget/font-variations.cpp:133
+#, fuzzy
+#| msgid "Indentation characters:"
+msgid "Controls informality characteristics"
+msgstr "Χαρακτήρες εσοχής:"
+
+# #-#-#-#-#  gtkhtml.master.el.po (gtkhtml.HEAD)  #-#-#-#-#
+#
+# # NOTE: (see previous note)
+#: ../src/ui/widget/font-variations.cpp:135
+#, fuzzy
+#| msgid "Spacing"
+msgctxt "Variable font axis"
+msgid "Spacing"
+msgstr "Απόσταση"
+
+#: ../src/ui/widget/font-variations.cpp:135
+#, fuzzy
+#| msgid "Contract letter spacing"
+msgid "Controls character spacing"
+msgstr "Μείωση διάκενου γραμμάτων"
+
+#: ../src/ui/widget/font-variations.cpp:137
+#, fuzzy
+#| msgid "Negative spacing"
+msgctxt "Variable font axis"
+msgid "Negative space"
+msgstr "Αρνητικό διάκενο"
+
+#: ../src/ui/widget/font-variations.cpp:137
+#, fuzzy
+#| msgid "Contract line spacing"
+msgid "Controls negative spacing"
+msgstr "Μείωση διάκενου γραμμής"
+
+#: ../src/ui/widget/font-variations.cpp:139
+#, fuzzy
+#| msgid "X location"
+msgctxt "Variable font axis"
+msgid "X rotation"
+msgstr "Θέση Χ"
+
+#: ../src/ui/widget/font-variations.cpp:139
+#, fuzzy
+#| msgid "Character rotation (degrees)"
+msgid "Controls character 3D horizontal rotation"
+msgstr "Περιστροφή χαρακτήρων (μοίρες)"
+
+#: ../src/ui/widget/font-variations.cpp:141
+#, fuzzy
+#| msgid "Y location"
+msgctxt "Variable font axis"
+msgid "Y rotation"
+msgstr "Θέση Υ"
+
+#: ../src/ui/widget/font-variations.cpp:141
+#, fuzzy
+#| msgid "Character rotation (degrees)"
+msgid "Controls character 3D vertical rotation"
+msgstr "Περιστροφή χαρακτήρων (μοίρες)"
+
+#: ../src/ui/widget/font-variations.cpp:143
+#, fuzzy
+#| msgid "Sharpen"
+msgctxt "Variable font axis"
+msgid "Sharpness"
+msgstr "Όξυνση"
+
+#: ../src/ui/widget/font-variations.cpp:143
+msgid "Controls sharpness characteristics"
+msgstr ""
 
 #. TRANSLATORS: “Optical Size”
 #. Optical sizes in a variable font are different versions of a typeface optimized for use at singular specific sizes,
 #. such as 14 pt or 144 pt. Small (or body) optical sizes tend to have less stroke contrast, more open and wider spacing,
 #. and a taller x-height than those of their large (or display) counterparts.
-#: ../src/ui/widget/font-variations.cpp:106
+#: ../src/ui/widget/font-variations.cpp:148
 msgctxt "Variable font axis"
 msgid "Optical size"
 msgstr "Οπτικό μέγεθος"
 
-#: ../src/ui/widget/font-variations.cpp:106
+#: ../src/ui/widget/font-variations.cpp:148
 msgid "Optimize the typeface for use at specific size"
 msgstr "Βελτιστοποίηση γραμματοσειράς για χρήση σε συγκεκριμένο μέγεθος"
 
 #. TRANSLATORS: Slant controls the font file’s slant parameter for oblique styles.
-#: ../src/ui/widget/font-variations.cpp:108
+#: ../src/ui/widget/font-variations.cpp:150
 msgctxt "Variable font axis"
 msgid "Slant"
 msgstr "Κλίση"
 
-#: ../src/ui/widget/font-variations.cpp:108
+#: ../src/ui/widget/font-variations.cpp:150
 msgid "Controls the font file’s slant parameter for oblique styles"
 msgstr ""
 "Ελέγχει την παράμετρο κλίσης του αρχείου γραμματοσειράς για πλάγιες "
 "τεχνοτροπίες"
 
-#: ../src/ui/widget/font-variations.cpp:110
+#: ../src/ui/widget/font-variations.cpp:152
 msgctxt "Variable font axis"
 msgid "Italic"
 msgstr "Πλάγια γράμματα"
 
-#: ../src/ui/widget/font-variations.cpp:110
+#: ../src/ui/widget/font-variations.cpp:152
 msgid "Turns on the font’s italic forms"
 msgstr "Ενεργοποιεί τις πλάγιες μορφές της γραμματοσειράς"
 
 #. TRANSLATORS: Weight controls the font file’s weight parameter.
-#: ../src/ui/widget/font-variations.cpp:112
+#: ../src/ui/widget/font-variations.cpp:154
 msgctxt "Variable font axis"
 msgid "Weight"
 msgstr "Πάχος"
 
-#: ../src/ui/widget/font-variations.cpp:112
+#: ../src/ui/widget/font-variations.cpp:154
 msgid "Controls the font file’s weight parameter"
 msgstr "Ελέγχει την παράμετρο πάχους του αρχείου της γραμματοσειράς"
 
 #. TRANSLATORS: Width controls the font file’s width parameter.
-#: ../src/ui/widget/font-variations.cpp:114
+#: ../src/ui/widget/font-variations.cpp:156
 msgctxt "Variable font axis"
 msgid "Width"
 msgstr "Πλάτος"
 
-#: ../src/ui/widget/font-variations.cpp:114
+#: ../src/ui/widget/font-variations.cpp:156
 msgid "Controls the font file’s width parameter"
 msgstr "Ελέγχει την παράμετρο πλάτους του αρχείου της γραμματοσειράς"
 
-#: ../src/ui/widget/font-variations.cpp:116
+#: ../src/ui/widget/font-variations.cpp:158
 msgctxt "Variable font axis"
 msgid "Tabular width"
 msgstr "Πινακοειδές πλάτος"
 
-#: ../src/ui/widget/font-variations.cpp:116
+#: ../src/ui/widget/font-variations.cpp:158
 msgid "Controls the tabular width"
 msgstr "Ελέγχει το πινακοειδές πλάτος"
 
-#: ../src/ui/widget/font-variations.cpp:117
+#: ../src/ui/widget/font-variations.cpp:159
 msgctxt "Variable font axis"
 msgid "Underline"
 msgstr "Υπογράμμιση"
 
-#: ../src/ui/widget/font-variations.cpp:117
+#: ../src/ui/widget/font-variations.cpp:159
 msgid "Controls the weight of an underline"
 msgstr "Ελέγχει το πάχος μιας υπογράμμισης"
 
-#: ../src/ui/widget/font-variations.cpp:118
+#: ../src/ui/widget/font-variations.cpp:160
 msgctxt "Variable font axis"
 msgid "Shadow"
 msgstr "Σκιά"
 
-#: ../src/ui/widget/font-variations.cpp:118
+#: ../src/ui/widget/font-variations.cpp:160
 msgid "Controls the depth of a shadow"
 msgstr "Ελέγχει το βάθος μιας σκιάς"
 
-#: ../src/ui/widget/font-variations.cpp:119
+#: ../src/ui/widget/font-variations.cpp:161
 msgctxt "Variable font axis"
 msgid "Reflection"
 msgstr "Αντανάκλαση"
 
-#: ../src/ui/widget/font-variations.cpp:119
+#: ../src/ui/widget/font-variations.cpp:161
 msgid "Controls the Y reflection"
 msgstr "Ελέγχει την αντανάκλαση Y"
 
-#: ../src/ui/widget/font-variations.cpp:120
+#: ../src/ui/widget/font-variations.cpp:162
 msgctxt "Variable font axis"
 msgid "Outline"
 msgstr "Περίγραμμα"
 
-#: ../src/ui/widget/font-variations.cpp:120
+#: ../src/ui/widget/font-variations.cpp:162
 msgid "Controls the weight of a font’s outline"
 msgstr "Ελέγχει το πάχος του περιγράμματος μιας γραμματοσειράς"
 
-#: ../src/ui/widget/font-variations.cpp:121
+#: ../src/ui/widget/font-variations.cpp:163
 msgctxt "Variable font axis"
 msgid "Engrave"
 msgstr "Σκάλισμα"
 
-#: ../src/ui/widget/font-variations.cpp:121
+#: ../src/ui/widget/font-variations.cpp:163
 msgid "Controls the width of an engraving"
 msgstr "Ελέγχει το πλάτος μιας χάραξης"
 
-#: ../src/ui/widget/font-variations.cpp:122
+#: ../src/ui/widget/font-variations.cpp:164
 msgctxt "Variable font axis"
 msgid "Emboss"
 msgstr "Ανάγλυφο"
 
-#: ../src/ui/widget/font-variations.cpp:122
+#: ../src/ui/widget/font-variations.cpp:164
 msgid "Controls the depth of an emboss"
 msgstr "Ελέγχει το βάθος μιας ανάγλυφης εκτύπωσης"
 
-#: ../src/ui/widget/font-variations.cpp:123
+#: ../src/ui/widget/font-variations.cpp:165
 msgctxt "Variable font axis"
 msgid "Relative X advance"
 msgstr "Σχετική προώθηση Χ"
 
-#: ../src/ui/widget/font-variations.cpp:123
+#: ../src/ui/widget/font-variations.cpp:165
 msgid "Controls the relative X advance - horizontal motion of the glyph"
 msgstr "Ελέγχει τη σχετική προώθηση X - οριζόντια κίνηση της γλυφής"
 
-#: ../src/ui/widget/font-variations.cpp:124
+#: ../src/ui/widget/font-variations.cpp:166
 msgctxt "Variable font axis"
 msgid "Relative Y advance"
 msgstr "Σχετική προώθηση Υ"
 
-#: ../src/ui/widget/font-variations.cpp:124
+#: ../src/ui/widget/font-variations.cpp:166
 msgid "Controls the relative Y advance - vertical motion of the glyph"
 msgstr "Ελέγχει τη σχετική προώθηση Y - κατακόρυφη κίνηση της γλυφής"
 
-#: ../src/ui/widget/font-variations.cpp:125
+#: ../src/ui/widget/font-variations.cpp:167
 msgctxt "Variable font axis"
 msgid "Relative second"
 msgstr "Σχετικό δευτερόλεπτο"
 
-#: ../src/ui/widget/font-variations.cpp:125
+#: ../src/ui/widget/font-variations.cpp:167
 msgid "Controls the relative second value - as in one second of animation time"
 msgstr ""
 "Ελέγχει τη σχετική τιμή του δευτερολέπτου - όπως σε ένα δευτερόλεπτο χρόνου "
 "κίνησης"
 
-#: ../src/ui/widget/font-variations.cpp:126
+#: ../src/ui/widget/font-variations.cpp:168
 msgctxt "Variable font axis"
 msgid "Rotation"
 msgstr "Περιστροφή"
 
-#: ../src/ui/widget/font-variations.cpp:126
+#: ../src/ui/widget/font-variations.cpp:168
 msgid "Controls the rotation of the glyph in degrees"
 msgstr "Ελέγχει την περιστροφή της γλυφής σε μοίρες"
 
-#: ../src/ui/widget/font-variations.cpp:127
+#: ../src/ui/widget/font-variations.cpp:169
 msgctxt "Variable font axis"
 msgid "Unicode variation"
 msgstr "Παραλλαγή Unicode"
 
-#: ../src/ui/widget/font-variations.cpp:127
+#: ../src/ui/widget/font-variations.cpp:169
 msgid "Controls the glyph’s unicode ID"
 msgstr "Ορισμός unicode γλυφής"
 
-#: ../src/ui/widget/font-variations.cpp:128
+#: ../src/ui/widget/font-variations.cpp:170
 msgctxt "Variable font axis"
 msgid "Feature variation"
 msgstr "Παραλλαγή χαρακτηριστικού"
 
-#: ../src/ui/widget/font-variations.cpp:128
+#: ../src/ui/widget/font-variations.cpp:170
 msgid "Controls the glyph’s feature variation"
 msgstr "Ελέγχει την παραλλαγή των χαρακτηριστικών της γλυφής"
 
@@ -42802,8 +43060,8 @@ msgstr "Μέγεθος εικόνας"
 
 # #-#-#-#-#  galeon.master.el.po (galeon 1.0)  #-#-#-#-#
 #
-#: ../share/ui/dialog-export.glade:287 ../share/extensions/restack.inx:32
-#: ../share/extensions/text_extract.inx:19
+#: ../share/ui/dialog-export.glade:287 ../share/ui/font-list.glade:638
+#: ../share/extensions/restack.inx:32 ../share/extensions/text_extract.inx:19
 #: ../share/extensions/text_merge.inx:19
 msgid "Bottom"
 msgstr "Πυθμένας"
@@ -42812,8 +43070,8 @@ msgstr "Πυθμένας"
 #
 # #-#-#-#-#  anjuta.master.el.po (anjuta.HEAD)  #-#-#-#-#
 #
-#: ../share/ui/dialog-export.glade:299 ../share/extensions/restack.inx:30
-#: ../share/extensions/text_extract.inx:17
+#: ../share/ui/dialog-export.glade:299 ../share/ui/font-list.glade:632
+#: ../share/extensions/restack.inx:30 ../share/extensions/text_extract.inx:17
 #: ../share/extensions/text_merge.inx:17
 msgid "Top"
 msgstr "Κορυφή"
@@ -43204,7 +43462,7 @@ msgstr "Επαναφορά των φίλτρων και εμφάνιση όλω�
 
 # #-#-#-#-#  gnome-system-tools.master.el.po (el)  #-#-#-#-#
 #
-#: ../share/ui/dialog-text-edit.glade:106 ../share/ui/font-list.glade:124
+#: ../share/ui/dialog-text-edit.glade:106 ../share/ui/font-list.glade:134
 msgid "Collections"
 msgstr "Συλλογές"
 
@@ -43752,69 +44010,81 @@ msgid "<b>Cairo import</b>"
 msgstr "<b>Εισαγωγή Cairo</b>"
 
 #. A few alphanumeric characters to see what font glyphs look like
-#: ../share/ui/font-list.glade:18
+#: ../share/ui/font-list.glade:24
 msgctxt "font-sample-text"
 msgid "AbcdEfgh1234"
 msgstr "AbcdEfgh1234"
 
 #. Sample text consisting of Arabic numerals
-#: ../share/ui/font-list.glade:19
+#: ../share/ui/font-list.glade:25
 msgctxt "font-sample-text"
 msgid "1234567890"
 msgstr "1234567890"
 
 #. Sample text of lowercase Latin letters. Feel free to add diacritics if your language uses Latin script.
-#: ../share/ui/font-list.glade:20
+#: ../share/ui/font-list.glade:26
 msgctxt "font-sample-text"
 msgid "abcdefghijklmnopqrstuvwxyz"
 msgstr "abcdefghijklmnopqrstuvwxyz"
 
 #. Sample text of uppercase Latin letters. Feel free to add diacritics if your language uses Latin script.
-#: ../share/ui/font-list.glade:21
+#: ../share/ui/font-list.glade:27
 msgctxt "font-sample-text"
 msgid "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 msgstr "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 
 #. Provide a sentence in your language that uses every letter in your alphabet. If your language uses logographs, you may want to include a few to give a glimpse of what selected font looks like.  https://en.wikipedia.org/wiki/The_quick_brown_fox_jumps_over_the_lazy_dog
-#: ../share/ui/font-list.glade:22
+#: ../share/ui/font-list.glade:28
 msgctxt "font-sample-text"
 msgid "The quick brown fox jumps over the lazy dog."
 msgstr "Η γρήγορη καφέ αλεπού πηδάει πάνω από το τεμπέλικο σκυλί."
 
 #. Sample text using diacritical marks and special characters. Add diacritics if your alphabet supports them, or other character variants that may be of interest to speakers of your language, like currency sign, etc. The idea is to test if selected font defines those variants.
-#: ../share/ui/font-list.glade:23
+#: ../share/ui/font-list.glade:29
 msgctxt "font-sample-text"
 msgid "Yélløw ťüřtle fröm Áłphårettä íś čōmińġ fôr ďïññęr tòđây."
 msgstr "Yélløw ťüřtle fröm Áłphårettä íś čōmińġ fôr ďïññęr tòđây."
 
 #. This is an option to select to show font name as a font preview in font browser
-#: ../share/ui/font-list.glade:29
+#: ../share/ui/font-list.glade:35
 msgid "Font name"
 msgstr "Όνομα γραμματοσειράς"
 
-#: ../share/ui/font-list.glade:49 ../org.inkscape.Inkscape.appdata.xml.in:71
+#: ../share/ui/font-list.glade:57 ../org.inkscape.Inkscape.appdata.xml.in:71
 msgid "Font collections"
 msgstr "Συλλογές γραμματοσειρών"
 
-#: ../share/ui/font-list.glade:61
+#: ../share/ui/font-list.glade:69
 msgid "Show all fonts"
 msgstr "Εμφάνιση όλων των γραμματοσειρών"
 
-#: ../share/ui/font-list.glade:73
+#: ../share/ui/font-list.glade:81
 msgid "All fonts"
 msgstr "Όλες οι γραμματοσειρές"
 
-#: ../share/ui/font-list.glade:110
+#: ../share/ui/font-list.glade:120
 msgid "Edit font collections"
 msgstr "Επεξεργασία συλλογών γραμματοσειρών"
 
-#: ../share/ui/font-list.glade:192
+#: ../share/ui/font-list.glade:169
+#, fuzzy
+#| msgid "Show font name"
+msgid "Show fonts in a list"
+msgstr "Εμφάνιση ονόματος γραμματοσειράς"
+
+#: ../share/ui/font-list.glade:176
+#, fuzzy
+#| msgid "Show colors in a grid"
+msgid "Show fonts in a grid"
+msgstr "Εμφάνιση χρωμάτων σε πλέγμα"
+
+#: ../share/ui/font-list.glade:186
 #, fuzzy
 #| msgid "Point light options"
-msgid "Font list sorting"
+msgid "Font sorting"
 msgstr "Επιλογές σημειακού φωτός"
 
-#: ../share/ui/font-list.glade:204
+#: ../share/ui/font-list.glade:201
 #, fuzzy
 #| msgid "no filters"
 msgid "Font filtering"
@@ -43822,69 +44092,46 @@ msgstr "χωρίς φίλτρα"
 
 #
 # File: ../share/extensions/nicechart.inx, line: 54
-#: ../share/ui/font-list.glade:219
+#: ../share/ui/font-list.glade:221
 #, fuzzy
 #| msgid "Characters"
-msgid "Character viewer"
+msgid "Open character viewer"
 msgstr "Χαρακτήρες"
 
-#: ../share/ui/font-list.glade:235
+#: ../share/ui/font-list.glade:238
 #, fuzzy
 #| msgid "Display options"
 msgid "Dialog options"
 msgstr "Εμφάνιση επιλογών"
 
-#: ../share/ui/font-list.glade:266
-msgid "Sample"
-msgstr "Δείγμα"
-
-#: ../share/ui/font-list.glade:276
-msgid "Preview size"
-msgstr "Μέγεθος προεπισκόπησης"
-
-#: ../share/ui/font-list.glade:285
-msgid "Show font name"
-msgstr "Εμφάνιση ονόματος γραμματοσειράς"
-
-# #-#-#-#-#  gnome-terminal.master.el.po (gnome-terminal.HEAD)  #-#-#-#-#
-# #-#-#-#-#  memory.el.po (abiword 1.0)  #-#-#-#-#
-# #-#-#-#-#  anjuta-el.po (anjuta 0.1.9)  #-#-#-#-#
-#
-# #-#-#-#-#  gnome-db-el.po (gnome-db 0.0.91)  #-#-#-#-#
-#
-# #-#-#-#-#  gnome-libs-el.po (gnome-libs 1.2.12)  #-#-#-#-#
-#
-# #-#-#-#-#  libgda-el.po (gnome-db 0.0.91)  #-#-#-#-#
-#
-# #-#-#-#-#  toutdoux-el.po (toutdoux 1.0)  #-#-#-#-#
-#
-# #-#-#-#-#  screem-el.po (screem 1.0)  #-#-#-#-#
-#
-# #-#-#-#-#  anjuta.master.el.po (anjuta.HEAD)  #-#-#-#-#
-#
-# #-#-#-#-#  anjuta-extras.master.el.po (anjuta.HEAD)  #-#-#-#-#
-#
-#: ../share/ui/font-list.glade:321 ../share/extensions/jessyink_view.inx:3
-#: ../share/extensions/polyhedron_3d.inx:32
-msgid "View"
-msgstr "Προβολή"
-
-#. A short text sample for when fonts are arranged in grid
-#: ../share/ui/font-list.glade:374
-msgctxt "font-sample-text"
-msgid "Aa"
-msgstr "Aa"
-
-#: ../share/ui/font-list.glade:471
+#: ../share/ui/font-list.glade:269
 msgctxt "loading-fonts"
 msgid "Initializing"
 msgstr "Αρχικοποίηση"
 
-#: ../share/ui/font-list.glade:525
+#: ../share/ui/font-list.glade:323
 #, fuzzy
 #| msgid "<small>Per row:</small>"
 msgid "<small>256 fonts</small>"
 msgstr "<small>Ανά γραμμή:</small>"
+
+#: ../share/ui/font-list.glade:503
+msgid "Sample"
+msgstr "Δείγμα"
+
+#: ../share/ui/font-list.glade:513
+msgid "Preview size"
+msgstr "Μέγεθος προεπισκόπησης"
+
+#: ../share/ui/font-list.glade:522
+msgid "Show font name"
+msgstr "Εμφάνιση ονόματος γραμματοσειράς"
+
+#. A short text sample for when fonts are arranged in grid
+#: ../share/ui/font-list.glade:608
+msgctxt "font-sample-text"
+msgid "Aa"
+msgstr "Aa"
 
 #: ../share/ui/gradient-edit.glade:35
 msgid "Gradient library"
@@ -52565,6 +52812,29 @@ msgstr ""
 "βίντεο στην παρουσίαση σας του JessyInk. Παρακαλώ, δείτε code.google.com/p/"
 "jessyink για περισσότερες λεπτομέρειες."
 
+# #-#-#-#-#  gnome-terminal.master.el.po (gnome-terminal.HEAD)  #-#-#-#-#
+# #-#-#-#-#  memory.el.po (abiword 1.0)  #-#-#-#-#
+# #-#-#-#-#  anjuta-el.po (anjuta 0.1.9)  #-#-#-#-#
+#
+# #-#-#-#-#  gnome-db-el.po (gnome-db 0.0.91)  #-#-#-#-#
+#
+# #-#-#-#-#  gnome-libs-el.po (gnome-libs 1.2.12)  #-#-#-#-#
+#
+# #-#-#-#-#  libgda-el.po (gnome-db 0.0.91)  #-#-#-#-#
+#
+# #-#-#-#-#  toutdoux-el.po (toutdoux 1.0)  #-#-#-#-#
+#
+# #-#-#-#-#  screem-el.po (screem 1.0)  #-#-#-#-#
+#
+# #-#-#-#-#  anjuta.master.el.po (anjuta.HEAD)  #-#-#-#-#
+#
+# #-#-#-#-#  anjuta-extras.master.el.po (anjuta.HEAD)  #-#-#-#-#
+#
+#: ../share/extensions/jessyink_view.inx:3
+#: ../share/extensions/polyhedron_3d.inx:32
+msgid "View"
+msgstr "Προβολή"
+
 #: ../share/extensions/jessyink_view.inx:9
 msgid "Remove view"
 msgstr "Αφαίρεση προβολής"
@@ -59992,9 +60262,6 @@ msgstr "Ποσοστό"
 #~ msgid "_Major grid line every:"
 #~ msgstr "Πρωτεύουσα γρα_μμή πλέγματος κάθε:"
 
-#~ msgid "lines"
-#~ msgstr "γραμμές"
-
 #~ msgid "<b>Creation</b>"
 #~ msgstr "<b>Δημιουργία</b>"
 
@@ -60506,9 +60773,6 @@ msgstr "Ποσοστό"
 
 #~ msgid "Kerning, word spacing, character positioning"
 #~ msgstr "Πύκνωση, διάστιχο λέξεων, τοποθέτηση χαρακτήρων"
-
-#~ msgid "Negative spacing"
-#~ msgstr "Αρνητικό διάκενο"
 
 #~ msgid "Positive spacing"
 #~ msgstr "Θετικό διάκενο"
@@ -61789,9 +62053,6 @@ msgstr "Ποσοστό"
 
 #~ msgid "Edge 3D"
 #~ msgstr "Τρισδιάστατη ακμή"
-
-#~ msgid "Extrude"
-#~ msgstr "Εξώθηση"
 
 #~ msgid ""
 #~ "Please note that you can only open HPGL files written by Inkscape, to "
@@ -63168,9 +63429,6 @@ msgstr "Ποσοστό"
 #~ msgstr ""
 #~ "Χρώμα βάσης για εικονίδια. Μερικές αλλαγές εικονιδίων χρειάζονται "
 #~ "επαναφόρτωση"
-
-#~ msgid "Highlights"
-#~ msgstr "Τονισμοί"
 
 #~ msgctxt "Icon size"
 #~ msgid "Larger"

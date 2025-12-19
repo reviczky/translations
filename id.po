@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape master\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2025-12-18 03:08+0000\n"
+"POT-Creation-Date: 2025-12-19 03:08+0000\n"
 "PO-Revision-Date: 2024-10-14 18:02+0700\n"
 "Last-Translator: Andika Triwidada <andika@gmail.com>\n"
 "Language-Team: Indonesian <was.uthm@gmail.com>\n"
@@ -24538,7 +24538,7 @@ msgstr "Simbol Khmer"
 #. TRANSLATORS: Used for statusbar description for long <use> chains:
 #. * "Clone of: Clone of: ... in Layer 1".
 #: ../src/object/sp-use.cpp:280 ../src/ui/widget/preferences-widget.cpp:884
-#: ../share/ui/font-list.glade:483
+#: ../share/ui/font-list.glade:281
 msgid "..."
 msgstr "..."
 
@@ -31394,12 +31394,12 @@ msgstr "Mengubah cahaya dan bayangan secara terpisah"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2136
 #, fuzzy
-msgid "Unified font browser (experimental)"
+msgid "Unified font browser"
 msgstr "Browser font terpadu (eksperimental)"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2136
 #, fuzzy
-msgid "Show all font styles in a single list"
+msgid "Show all font styles in a single list or tree view"
 msgstr "Tampilkan contoh huruf di daftar pilihan"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2138
@@ -38001,7 +38001,8 @@ msgstr "Gaya huruf"
 #: ../src/ui/toolbar/text-toolbar.cpp:303
 #: ../src/ui/toolbar/text-toolbar.cpp:1575
 #: ../src/ui/widget/font-selector.cpp:38 ../src/ui/widget/font-selector.cpp:232
-#: ../share/ui/font-list.glade:405 ../share/ui/object-attributes.glade:768
+#: ../share/ui/font-list.glade:418 ../share/ui/font-list.glade:620
+#: ../share/ui/object-attributes.glade:768
 msgid "Font size"
 msgstr "Ukuran huruf"
 
@@ -39993,38 +39994,52 @@ msgstr "Mode Campuran:"
 msgid "Are you sure want to delete the \"%1\" font collection?\n"
 msgstr "Apakah Anda yakin ingin menghapus koleksi font \"%1\"?\n"
 
-#: ../src/ui/widget/font-list.cpp:90
+#: ../src/ui/widget/font-list.cpp:50
 msgid "Sans Serif"
 msgstr "Sans Serif"
 
-#: ../src/ui/widget/font-list.cpp:272
+#: ../src/ui/widget/font-list.cpp:109
+msgid "This font is missing"
+msgstr ""
+
+#: ../src/ui/widget/font-list.cpp:113
+msgid "This is an alias or synthetic font"
+msgstr ""
+
+#: ../src/ui/widget/font-list.cpp:554
+#, fuzzy
+#| msgid "Group 3"
+msgid "Group by family"
+msgstr "Grup 3"
+
+#: ../src/ui/widget/font-list.cpp:555
 #, fuzzy
 msgid "Sort alphabetically"
 msgstr "Urutkan menurut abjad"
 
-#: ../src/ui/widget/font-list.cpp:273
+#: ../src/ui/widget/font-list.cpp:556
 #, fuzzy
 msgid "Light to heavy"
 msgstr "Kanan ke kiri"
 
-#: ../src/ui/widget/font-list.cpp:274
+#: ../src/ui/widget/font-list.cpp:557
 #, fuzzy
 msgid "Condensed to expanded"
 msgstr "Yunani Tambahan"
 
-#: ../src/ui/widget/font-list.cpp:818
+#: ../src/ui/widget/font-list.cpp:1141
 #, fuzzy
 msgctxt "N-of-fonts"
 msgid "All fonts"
 msgstr "Huruf"
 
-#: ../src/ui/widget/font-list.cpp:818
+#: ../src/ui/widget/font-list.cpp:1141
 #, fuzzy
 msgctxt "N-of-fonts"
 msgid "of"
 msgstr "NKo"
 
-#: ../src/ui/widget/font-list.cpp:818
+#: ../src/ui/widget/font-list.cpp:1141
 #, fuzzy
 msgctxt "N-of-fonts"
 msgid "fonts"
@@ -40447,13 +40462,13 @@ msgstr "Pengaturan fitur dalam bentuk CSS (misalnya \"wxyz\" atau \"wxyz\" 3)."
 
 #. TRANSLATORS: “Grade” (GRAD in CSS) is an axis that can be used to alter stroke thicknesses (or other forms)
 #. without affecting the type's overall width, inter-letter spacing, or kerning — unlike altering weight.
-#: ../src/ui/widget/font-variations.cpp:54
+#: ../src/ui/widget/font-variations.cpp:58
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Grade"
 msgstr "Gradiasi"
 
-#: ../src/ui/widget/font-variations.cpp:54
+#: ../src/ui/widget/font-variations.cpp:58
 #, fuzzy
 msgid ""
 "Alter stroke thicknesses (or other forms) without affecting the type’s "
@@ -40464,26 +40479,26 @@ msgstr ""
 
 #. TRANSLATORS: “Parametric Thick Stroke”, XOPQ, is a reference to its logical name, “X Opaque”,
 #. which describes how it alters the opaque stroke forms of glyphs typically in the X dimension
-#: ../src/ui/widget/font-variations.cpp:57
+#: ../src/ui/widget/font-variations.cpp:61
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "X opaque"
 msgstr "100% (buram)"
 
-#: ../src/ui/widget/font-variations.cpp:57
+#: ../src/ui/widget/font-variations.cpp:61
 #, fuzzy
 msgid "Alter the opaque stroke forms of glyphs in the X dimension"
 msgstr "Ubah bentuk goresan buram dari mesin terbang dalam dimensi X"
 
 #. TRANSLATORS: “Parametric Thin Stroke”, YOPQ, is a reference to its logical name, “Y Opaque”,
 #. which describes how it alters the opaque stroke forms of glyphs typically in the Y dimension
-#: ../src/ui/widget/font-variations.cpp:60
+#: ../src/ui/widget/font-variations.cpp:64
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Y opaque"
 msgstr "100% (buram)"
 
-#: ../src/ui/widget/font-variations.cpp:60
+#: ../src/ui/widget/font-variations.cpp:64
 #, fuzzy
 msgid "Alter the opaque stroke forms of glyphs in the Y dimension"
 msgstr "Mengubah bentuk goresan buram dari mesin terbang dalam dimensi Y"
@@ -40491,13 +40506,13 @@ msgstr "Mengubah bentuk goresan buram dari mesin terbang dalam dimensi Y"
 #. TRANSLATORS: “Parametric Counter Width”, XTRA, is a reference to its logical name, “X-Transparent,”
 #. which describes how it alters a font’s transparent spaces (also known as negative shapes)
 #. inside and around all glyphs along the X dimension
-#: ../src/ui/widget/font-variations.cpp:64
+#: ../src/ui/widget/font-variations.cpp:68
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "X transparent"
 msgstr "0 (transparan)"
 
-#: ../src/ui/widget/font-variations.cpp:64
+#: ../src/ui/widget/font-variations.cpp:68
 #, fuzzy
 msgid ""
 "Alter the transparent spaces inside and around all glyphs along the X "
@@ -40506,13 +40521,13 @@ msgstr ""
 "Ubah ruang transparan di dalam dan di sekitar semua glyph di sepanjang "
 "dimensi X"
 
-#: ../src/ui/widget/font-variations.cpp:65
+#: ../src/ui/widget/font-variations.cpp:69
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Y transparent"
 msgstr "0 (transparan)"
 
-#: ../src/ui/widget/font-variations.cpp:65
+#: ../src/ui/widget/font-variations.cpp:69
 #, fuzzy
 msgid ""
 "Alter the transparent spaces inside and around all glyphs along the Y "
@@ -40522,36 +40537,36 @@ msgstr ""
 "dimensi Y"
 
 #. TRANSLATORS: Width/height of Chinese glyphs
-#: ../src/ui/widget/font-variations.cpp:67
+#: ../src/ui/widget/font-variations.cpp:71
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "X transparent Chinese"
 msgstr "0 (transparan)"
 
-#: ../src/ui/widget/font-variations.cpp:67
+#: ../src/ui/widget/font-variations.cpp:71
 #, fuzzy
 msgid "Alter the width of Chinese glyphs"
 msgstr "Ubah lebar tapak jadi 1:"
 
-#: ../src/ui/widget/font-variations.cpp:68
+#: ../src/ui/widget/font-variations.cpp:72
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Y transparent Chinese"
 msgstr "0 (transparan)"
 
-#: ../src/ui/widget/font-variations.cpp:68
+#: ../src/ui/widget/font-variations.cpp:72
 #, fuzzy
 msgid "Alter the height of Chinese glyphs"
 msgstr "Mengubah ketinggian mesin terbang Cina"
 
 #. TRANSLATORS: “Parametric Lowercase Height”
-#: ../src/ui/widget/font-variations.cpp:70
+#: ../src/ui/widget/font-variations.cpp:74
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Lowercase height"
 msgstr "Cahaya lokal"
 
-#: ../src/ui/widget/font-variations.cpp:70
+#: ../src/ui/widget/font-variations.cpp:74
 #, fuzzy
 msgid ""
 "Vary the height of counters and other spaces between the baseline and x-"
@@ -40561,380 +40576,582 @@ msgstr ""
 "tinggi-x"
 
 #. TRANSLATORS: “Parametric Uppercase Counter Height”
-#: ../src/ui/widget/font-variations.cpp:72
+#: ../src/ui/widget/font-variations.cpp:76
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Uppercase height"
 msgstr "Tinggi Batang"
 
-#: ../src/ui/widget/font-variations.cpp:72
+#: ../src/ui/widget/font-variations.cpp:76
 #, fuzzy
 msgid "Vary the height of uppercase letterforms"
 msgstr "Memvariasikan tinggi bentuk huruf besar"
 
 #. TRANSLATORS: “Parametric Ascender Height”
-#: ../src/ui/widget/font-variations.cpp:74
+#: ../src/ui/widget/font-variations.cpp:78
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Ascender height"
 msgstr "Teks rata kanan"
 
-#: ../src/ui/widget/font-variations.cpp:74
+#: ../src/ui/widget/font-variations.cpp:78
 #, fuzzy
 msgid "Vary the height of lowercase ascenders"
 msgstr "Memvariasikan ketinggian ascender huruf kecil"
 
 #. TRANSLATORS: “Parametric Descender Depth”
-#: ../src/ui/widget/font-variations.cpp:76
+#: ../src/ui/widget/font-variations.cpp:80
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Descender depth"
 msgstr "Pencitraan"
 
-#: ../src/ui/widget/font-variations.cpp:76
+#: ../src/ui/widget/font-variations.cpp:80
 #, fuzzy
 msgid "Vary the depth of lowercase descenders"
 msgstr "Memvariasikan kedalaman descender huruf kecil"
 
 #. TRANSLATORS: “Parametric Figure Height”
-#: ../src/ui/widget/font-variations.cpp:78
+#: ../src/ui/widget/font-variations.cpp:82
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Figure height"
 msgstr "Tinggi Pengaburan:"
 
-#: ../src/ui/widget/font-variations.cpp:78
+#: ../src/ui/widget/font-variations.cpp:82
 #, fuzzy
 msgid "Vary the height of figures"
 msgstr "Variasikan ketinggian angka"
 
 #. TRANSLATORS: "Serif rise" - found in the wild (https://github.com/googlefonts/amstelvar)
-#: ../src/ui/widget/font-variations.cpp:80
+#: ../src/ui/widget/font-variations.cpp:84
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Serif rise"
 msgstr "Serial"
 
-#: ../src/ui/widget/font-variations.cpp:80
+#: ../src/ui/widget/font-variations.cpp:84
 #, fuzzy
 msgid "Vary the shape of the serifs"
 msgstr "Menentukan jumlah langkah dari awal sampai akhir"
 
 #. TRANSLATORS: Flare - flaring of the stems
-#: ../src/ui/widget/font-variations.cpp:82
+#: ../src/ui/widget/font-variations.cpp:86
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Flare"
 msgstr "Suar"
 
-#: ../src/ui/widget/font-variations.cpp:82
+#: ../src/ui/widget/font-variations.cpp:86
 #, fuzzy
 msgid "Controls the flaring of the stems"
 msgstr "Mengurangi detail cabang navigasi tampilan isi"
 
 #. TRANSLATORS: Volume - The volume axis works only in combination with the Flare axis. It transforms the serifs
 #. and adds a little more edge to details.
-#: ../src/ui/widget/font-variations.cpp:85
+#: ../src/ui/widget/font-variations.cpp:89
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Volume"
 msgstr "_Kolom:"
 
-#: ../src/ui/widget/font-variations.cpp:85
+#: ../src/ui/widget/font-variations.cpp:89
 #, fuzzy
 msgid "Volume works in combination with flare to transform serifs"
 msgstr "Volume bekerja dalam kombinasi dengan suar untuk mengubah serif"
 
-#: ../src/ui/widget/font-variations.cpp:87
+#: ../src/ui/widget/font-variations.cpp:91
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Softness"
 msgstr "Kehalusan"
 
-#: ../src/ui/widget/font-variations.cpp:87
+#: ../src/ui/widget/font-variations.cpp:91
 #, fuzzy
 msgid "Softness makes letterforms more soft and rounded"
 msgstr "Kelembutan membuat bentuk huruf lebih lembut dan bulat"
 
-#: ../src/ui/widget/font-variations.cpp:89
+#: ../src/ui/widget/font-variations.cpp:93
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Casual"
 msgstr "Visual"
 
-#: ../src/ui/widget/font-variations.cpp:89
+#: ../src/ui/widget/font-variations.cpp:93
 #, fuzzy
 msgid "Adjust the letterforms from a more serious style to a more casual style"
 msgstr ""
 "Sesuaikan bentuk huruf dari gaya yang lebih serius ke gaya yang lebih kasual"
 
-#: ../src/ui/widget/font-variations.cpp:91
+#: ../src/ui/widget/font-variations.cpp:95
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Cursive"
 msgstr "Kurva Parametrik"
 
-#: ../src/ui/widget/font-variations.cpp:91
+#: ../src/ui/widget/font-variations.cpp:95
 #, fuzzy
 msgid "Control the substitution of cursive forms"
 msgstr "Mengontrol substitusi bentuk kursif"
 
-#: ../src/ui/widget/font-variations.cpp:93
+#: ../src/ui/widget/font-variations.cpp:97
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Fill"
 msgstr "Isi"
 
-#: ../src/ui/widget/font-variations.cpp:93
+#: ../src/ui/widget/font-variations.cpp:97
 #, fuzzy
 msgid "Fill can turn transparent forms opaque"
 msgstr "Fill dapat mengubah bentuk transparan menjadi buram"
 
-#: ../src/ui/widget/font-variations.cpp:95
+#: ../src/ui/widget/font-variations.cpp:99
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Monospace"
 msgstr "Huruf bulan:"
 
-#: ../src/ui/widget/font-variations.cpp:95
+#: ../src/ui/widget/font-variations.cpp:99
 #, fuzzy
 msgid "Adjust the glyphs from a proportional width to a fixed width"
 msgstr "Sesuaikan mesin terbang dari lebar proporsional ke lebar tetap"
 
-#: ../src/ui/widget/font-variations.cpp:97
+#: ../src/ui/widget/font-variations.cpp:101
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Wonky"
 msgstr "Miring"
 
-#: ../src/ui/widget/font-variations.cpp:97
+#: ../src/ui/widget/font-variations.cpp:101
 #, fuzzy
 msgid "Binary switch used to control substitution of “wonky” forms"
 msgstr "Sakelar biner digunakan untuk mengontrol substitusi bentuk \"aneh\""
 
-#: ../src/ui/widget/font-variations.cpp:99
+#: ../src/ui/widget/font-variations.cpp:103
+#: ../src/ui/widget/font-variations.cpp:105
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Element shape"
 msgstr "Tingkatan"
 
-#: ../src/ui/widget/font-variations.cpp:99
+#: ../src/ui/widget/font-variations.cpp:103
 #, fuzzy
 msgid "Selection of the base element glyphs are composed of"
 msgstr "Pemilihan mesin terbang elemen dasar terdiri dari"
 
-#: ../src/ui/widget/font-variations.cpp:101
+#: ../src/ui/widget/font-variations.cpp:105
+msgid "Controls element shape characteristics"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:107
+#: ../src/ui/widget/font-variations.cpp:109
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Element grid"
 msgstr "Atur ulang kisi"
 
-#: ../src/ui/widget/font-variations.cpp:101
+#: ../src/ui/widget/font-variations.cpp:107
+#: ../src/ui/widget/font-variations.cpp:109
 #, fuzzy
 msgid "Controls how many elements are used per one grid unit"
 msgstr "Mengontrol berapa banyak elemen yang digunakan per satu unit kisi"
+
+#: ../src/ui/widget/font-variations.cpp:111
+#, fuzzy
+#| msgid "Height"
+msgctxt "Variable font axis"
+msgid "Height"
+msgstr "Tinggi"
+
+#: ../src/ui/widget/font-variations.cpp:111
+#, fuzzy
+msgid "Controls the font file’s height parameter"
+msgstr "Mengontrol parameter bobot file font"
+
+#: ../src/ui/widget/font-variations.cpp:113
+#, fuzzy
+#| msgid "Y-Axis"
+msgctxt "Variable font axis"
+msgid "Y-Axis"
+msgstr "Sumbu-Y"
+
+#: ../src/ui/widget/font-variations.cpp:113
+#, fuzzy
+msgid "Controls stem thickness in vertical direction"
+msgstr "Membalik pilihan:"
+
+#: ../src/ui/widget/font-variations.cpp:115
+#, fuzzy
+msgctxt "Variable font axis"
+msgid "Vertical align"
+msgstr "Garis tegak"
+
+#: ../src/ui/widget/font-variations.cpp:115
+msgid "Controls vertical element alignment"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:117
+#, fuzzy
+#| msgid "Rounded"
+msgctxt "Variable font axis"
+msgid "Roundness"
+msgstr "Bulatkan"
+
+#: ../src/ui/widget/font-variations.cpp:117
+#, fuzzy
+msgid "Controls corner roundness"
+msgstr "Garis luar berwarna"
+
+#: ../src/ui/widget/font-variations.cpp:119
+#, fuzzy
+msgctxt "Variable font axis"
+msgid "Bleed"
+msgstr "Tinta Tumpah"
+
+#: ../src/ui/widget/font-variations.cpp:119
+#, fuzzy
+msgid "Controls ink bleed effect"
+msgstr "Membalik pilihan:"
+
+#: ../src/ui/widget/font-variations.cpp:121
+#, fuzzy
+msgctxt "Variable font axis"
+msgid "Scanlines"
+msgstr "Izinkan pengendalian pemindaian Wi-Fi"
+
+#: ../src/ui/widget/font-variations.cpp:121
+#, fuzzy
+msgid "Controls scanline effect"
+msgstr "Membalik pilihan:"
+
+#: ../src/ui/widget/font-variations.cpp:123
+#, fuzzy
+#| msgid "Morphology"
+msgctxt "Variable font axis"
+msgid "Morph"
+msgstr "Morfologi"
+
+#: ../src/ui/widget/font-variations.cpp:123
+msgid "Controls morphing characteristics"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:125
+#, fuzzy
+msgctxt "Variable font axis"
+msgid "Extrusion depth"
+msgstr "Ekstrut"
+
+#: ../src/ui/widget/font-variations.cpp:125
+#, fuzzy
+msgid "Controls depth of extrusion"
+msgstr "Mengontrol kedalaman bayangan"
+
+#: ../src/ui/widget/font-variations.cpp:127
+msgctxt "Variable font axis"
+msgid "Edge highlight"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:127
+#, fuzzy
+msgid "Controls edge highlighting"
+msgstr "Pencahayaan gabungan"
+
+#: ../src/ui/widget/font-variations.cpp:129
+#, fuzzy
+#| msgid "Expansion"
+msgctxt "Variable font axis"
+msgid "Hyper expansion"
+msgstr "Ekspansi"
+
+#: ../src/ui/widget/font-variations.cpp:129
+msgid "Controls hyper expansion characteristics"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:131
+msgctxt "Variable font axis"
+msgid "Bounce"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:131
+#, fuzzy
+msgid "Controls bounce/spring effect"
+msgstr "Efek warna cat air seperti awan"
+
+#: ../src/ui/widget/font-variations.cpp:133
+#, fuzzy
+#| msgctxt "Symbol"
+#| msgid "Information"
+msgctxt "Variable font axis"
+msgid "Informality"
+msgstr "Informasi"
+
+#: ../src/ui/widget/font-variations.cpp:133
+#, fuzzy
+msgid "Controls informality characteristics"
+msgstr "Sisipkan karakter Unicode"
+
+#: ../src/ui/widget/font-variations.cpp:135
+#, fuzzy
+#| msgid "Spacing:"
+msgctxt "Variable font axis"
+msgid "Spacing"
+msgstr "Jarak:"
+
+#: ../src/ui/widget/font-variations.cpp:135
+#, fuzzy
+msgid "Controls character spacing"
+msgstr "Teks: Mengubah jarak antar huruf"
+
+#: ../src/ui/widget/font-variations.cpp:137
+#, fuzzy
+#| msgid "Negative"
+msgctxt "Variable font axis"
+msgid "Negative space"
+msgstr "Negatif"
+
+#: ../src/ui/widget/font-variations.cpp:137
+#, fuzzy
+msgid "Controls negative spacing"
+msgstr "Huruf Spacing Modifier"
+
+#: ../src/ui/widget/font-variations.cpp:139
+#, fuzzy
+#| msgid "X location"
+msgctxt "Variable font axis"
+msgid "X rotation"
+msgstr "Lokasi X"
+
+#: ../src/ui/widget/font-variations.cpp:139
+#, fuzzy
+#| msgid "Character rotation (degrees)"
+msgid "Controls character 3D horizontal rotation"
+msgstr "Rotasi huruf (derajat)"
+
+#: ../src/ui/widget/font-variations.cpp:141
+#, fuzzy
+#| msgid "Y location"
+msgctxt "Variable font axis"
+msgid "Y rotation"
+msgstr "Lokasi Y"
+
+#: ../src/ui/widget/font-variations.cpp:141
+#, fuzzy
+#| msgid "Character rotation (degrees)"
+msgid "Controls character 3D vertical rotation"
+msgstr "Rotasi huruf (derajat)"
+
+#: ../src/ui/widget/font-variations.cpp:143
+#, fuzzy
+#| msgid "Sharpen"
+msgctxt "Variable font axis"
+msgid "Sharpness"
+msgstr "Tajam"
+
+#: ../src/ui/widget/font-variations.cpp:143
+msgid "Controls sharpness characteristics"
+msgstr ""
 
 #. TRANSLATORS: “Optical Size”
 #. Optical sizes in a variable font are different versions of a typeface optimized for use at singular specific sizes,
 #. such as 14 pt or 144 pt. Small (or body) optical sizes tend to have less stroke contrast, more open and wider spacing,
 #. and a taller x-height than those of their large (or display) counterparts.
-#: ../src/ui/widget/font-variations.cpp:106
+#: ../src/ui/widget/font-variations.cpp:148
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Optical size"
 msgstr "Ukuran asal:"
 
-#: ../src/ui/widget/font-variations.cpp:106
+#: ../src/ui/widget/font-variations.cpp:148
 #, fuzzy
 msgid "Optimize the typeface for use at specific size"
 msgstr "Optimalkan Hasil SVG"
 
 #. TRANSLATORS: Slant controls the font file’s slant parameter for oblique styles.
-#: ../src/ui/widget/font-variations.cpp:108
+#: ../src/ui/widget/font-variations.cpp:150
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Slant"
 msgstr "Slant"
 
-#: ../src/ui/widget/font-variations.cpp:108
+#: ../src/ui/widget/font-variations.cpp:150
 #, fuzzy
 msgid "Controls the font file’s slant parameter for oblique styles"
 msgstr "Mengontrol parameter miring file font untuk gaya miring"
 
-#: ../src/ui/widget/font-variations.cpp:110
+#: ../src/ui/widget/font-variations.cpp:152
 msgctxt "Variable font axis"
 msgid "Italic"
 msgstr "Miring"
 
-#: ../src/ui/widget/font-variations.cpp:110
+#: ../src/ui/widget/font-variations.cpp:152
 #, fuzzy
 msgid "Turns on the font’s italic forms"
 msgstr "Mengaktifkan bentuk miring font"
 
 #. TRANSLATORS: Weight controls the font file’s weight parameter.
-#: ../src/ui/widget/font-variations.cpp:112
+#: ../src/ui/widget/font-variations.cpp:154
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Weight"
 msgstr "Tinggi"
 
-#: ../src/ui/widget/font-variations.cpp:112
+#: ../src/ui/widget/font-variations.cpp:154
 #, fuzzy
 msgid "Controls the font file’s weight parameter"
 msgstr "Mengontrol parameter bobot file font"
 
 #. TRANSLATORS: Width controls the font file’s width parameter.
-#: ../src/ui/widget/font-variations.cpp:114
+#: ../src/ui/widget/font-variations.cpp:156
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Width"
 msgstr "Lebar"
 
-#: ../src/ui/widget/font-variations.cpp:114
+#: ../src/ui/widget/font-variations.cpp:156
 #, fuzzy
 msgid "Controls the font file’s width parameter"
 msgstr "Mengontrol parameter lebar file font"
 
-#: ../src/ui/widget/font-variations.cpp:116
+#: ../src/ui/widget/font-variations.cpp:158
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Tabular width"
 msgstr "Lebar batang:"
 
-#: ../src/ui/widget/font-variations.cpp:116
+#: ../src/ui/widget/font-variations.cpp:158
 #, fuzzy
 msgid "Controls the tabular width"
 msgstr "Lebar sapuan tapak menyebrang"
 
-#: ../src/ui/widget/font-variations.cpp:117
+#: ../src/ui/widget/font-variations.cpp:159
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Underline"
 msgstr "Garis panduan"
 
-#: ../src/ui/widget/font-variations.cpp:117
+#: ../src/ui/widget/font-variations.cpp:159
 #, fuzzy
 msgid "Controls the weight of an underline"
 msgstr "Mengontrol berat garis bawah"
 
-#: ../src/ui/widget/font-variations.cpp:118
+#: ../src/ui/widget/font-variations.cpp:160
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Shadow"
 msgstr "Bayangan"
 
-#: ../src/ui/widget/font-variations.cpp:118
+#: ../src/ui/widget/font-variations.cpp:160
 #, fuzzy
 msgid "Controls the depth of a shadow"
 msgstr "Mengontrol kedalaman bayangan"
 
-#: ../src/ui/widget/font-variations.cpp:119
+#: ../src/ui/widget/font-variations.cpp:161
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Reflection"
 msgstr "Pilihan"
 
-#: ../src/ui/widget/font-variations.cpp:119
+#: ../src/ui/widget/font-variations.cpp:161
 #, fuzzy
 msgid "Controls the Y reflection"
 msgstr "Membalik pilihan:"
 
-#: ../src/ui/widget/font-variations.cpp:120
+#: ../src/ui/widget/font-variations.cpp:162
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Outline"
 msgstr "Garis luar"
 
-#: ../src/ui/widget/font-variations.cpp:120
+#: ../src/ui/widget/font-variations.cpp:162
 #, fuzzy
 msgid "Controls the weight of a font’s outline"
 msgstr "Mengontrol bobot garis besar font"
 
-#: ../src/ui/widget/font-variations.cpp:121
+#: ../src/ui/widget/font-variations.cpp:163
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Engrave"
 msgstr "Mengukir"
 
-#: ../src/ui/widget/font-variations.cpp:121
+#: ../src/ui/widget/font-variations.cpp:163
 #, fuzzy
 msgid "Controls the width of an engraving"
 msgstr "Mengontrol lebar ukiran"
 
-#: ../src/ui/widget/font-variations.cpp:122
+#: ../src/ui/widget/font-variations.cpp:164
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Emboss"
 msgstr "Timbul"
 
-#: ../src/ui/widget/font-variations.cpp:122
+#: ../src/ui/widget/font-variations.cpp:164
 #, fuzzy
 msgid "Controls the depth of an emboss"
 msgstr "Mengontrol kedalaman emboss"
 
-#: ../src/ui/widget/font-variations.cpp:123
+#: ../src/ui/widget/font-variations.cpp:165
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Relative X advance"
 msgstr "Perubahan relatif"
 
-#: ../src/ui/widget/font-variations.cpp:123
+#: ../src/ui/widget/font-variations.cpp:165
 #, fuzzy
 msgid "Controls the relative X advance - horizontal motion of the glyph"
 msgstr "Mengontrol gerakan X relatif maju - gerakan horizontal mesin terbang"
 
-#: ../src/ui/widget/font-variations.cpp:124
+#: ../src/ui/widget/font-variations.cpp:166
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Relative Y advance"
 msgstr "Perubahan relatif"
 
-#: ../src/ui/widget/font-variations.cpp:124
+#: ../src/ui/widget/font-variations.cpp:166
 #, fuzzy
 msgid "Controls the relative Y advance - vertical motion of the glyph"
 msgstr "Mengontrol gerakan Y advance relatif - gerakan vertikal glyph"
 
-#: ../src/ui/widget/font-variations.cpp:125
+#: ../src/ui/widget/font-variations.cpp:167
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Relative second"
 msgstr "Relatif terhadap: "
 
-#: ../src/ui/widget/font-variations.cpp:125
+#: ../src/ui/widget/font-variations.cpp:167
 #, fuzzy
 msgid "Controls the relative second value - as in one second of animation time"
 msgstr ""
 "Mengontrol nilai kedua relatif - seperti dalam satu detik waktu animasi"
 
-#: ../src/ui/widget/font-variations.cpp:126
+#: ../src/ui/widget/font-variations.cpp:168
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Rotation"
 msgstr "_Rotasi"
 
-#: ../src/ui/widget/font-variations.cpp:126
+#: ../src/ui/widget/font-variations.cpp:168
 #, fuzzy
 msgid "Controls the rotation of the glyph in degrees"
 msgstr "Mengontrol rotasi mesin terbang dalam derajat"
 
-#: ../src/ui/widget/font-variations.cpp:127
+#: ../src/ui/widget/font-variations.cpp:169
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Unicode variation"
 msgstr "Sisipkan karakter Unicode"
 
-#: ../src/ui/widget/font-variations.cpp:127
+#: ../src/ui/widget/font-variations.cpp:169
 #, fuzzy
 msgid "Controls the glyph’s unicode ID"
 msgstr "Unicode (CJK) (utf8)"
 
-#: ../src/ui/widget/font-variations.cpp:128
+#: ../src/ui/widget/font-variations.cpp:170
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Feature variation"
 msgstr "Variasi panjang:"
 
-#: ../src/ui/widget/font-variations.cpp:128
+#: ../src/ui/widget/font-variations.cpp:170
 #, fuzzy
 msgid "Controls the glyph’s feature variation"
 msgstr "Mengontrol variasi fitur mesin terbang"
@@ -43312,14 +43529,14 @@ msgstr "Ekspor area kustom dengan menentukan koordinat"
 msgid "Image Size"
 msgstr "Berkas gambar"
 
-#: ../share/ui/dialog-export.glade:287 ../share/extensions/restack.inx:32
-#: ../share/extensions/text_extract.inx:19
+#: ../share/ui/dialog-export.glade:287 ../share/ui/font-list.glade:638
+#: ../share/extensions/restack.inx:32 ../share/extensions/text_extract.inx:19
 #: ../share/extensions/text_merge.inx:19
 msgid "Bottom"
 msgstr "Bawah/dasar"
 
-#: ../share/ui/dialog-export.glade:299 ../share/extensions/restack.inx:30
-#: ../share/extensions/text_extract.inx:17
+#: ../share/ui/dialog-export.glade:299 ../share/ui/font-list.glade:632
+#: ../share/extensions/restack.inx:30 ../share/extensions/text_extract.inx:17
 #: ../share/extensions/text_merge.inx:17
 msgid "Top"
 msgstr "Atas"
@@ -43722,7 +43939,7 @@ msgstr "Pilih berkas untuk di impor"
 msgid "Reset filters and show all available fonts"
 msgstr "Atur ulang filter dan tampilkan semua font yang tersedia"
 
-#: ../share/ui/dialog-text-edit.glade:106 ../share/ui/font-list.glade:124
+#: ../share/ui/dialog-text-edit.glade:106 ../share/ui/font-list.glade:134
 #, fuzzy
 msgid "Collections"
 msgstr "Koneksi"
@@ -44325,126 +44542,131 @@ msgid "<b>Cairo import</b>"
 msgstr "<b>Poligon</b>"
 
 #. A few alphanumeric characters to see what font glyphs look like
-#: ../share/ui/font-list.glade:18
+#: ../share/ui/font-list.glade:24
 msgctxt "font-sample-text"
 msgid "AbcdEfgh1234"
 msgstr "AbcdEfgh1234"
 
 #. Sample text consisting of Arabic numerals
-#: ../share/ui/font-list.glade:19
+#: ../share/ui/font-list.glade:25
 msgctxt "font-sample-text"
 msgid "1234567890"
 msgstr "1234567890"
 
 #. Sample text of lowercase Latin letters. Feel free to add diacritics if your language uses Latin script.
-#: ../share/ui/font-list.glade:20
+#: ../share/ui/font-list.glade:26
 msgctxt "font-sample-text"
 msgid "abcdefghijklmnopqrstuvwxyz"
 msgstr "abcdefghijklmnopqrstuvwxyz"
 
 #. Sample text of uppercase Latin letters. Feel free to add diacritics if your language uses Latin script.
-#: ../share/ui/font-list.glade:21
+#: ../share/ui/font-list.glade:27
 msgctxt "font-sample-text"
 msgid "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 msgstr "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 
 #. Provide a sentence in your language that uses every letter in your alphabet. If your language uses logographs, you may want to include a few to give a glimpse of what selected font looks like.  https://en.wikipedia.org/wiki/The_quick_brown_fox_jumps_over_the_lazy_dog
-#: ../share/ui/font-list.glade:22
+#: ../share/ui/font-list.glade:28
 msgctxt "font-sample-text"
 msgid "The quick brown fox jumps over the lazy dog."
 msgstr "The quick brown fox jumps over the lazy dog."
 
 #. Sample text using diacritical marks and special characters. Add diacritics if your alphabet supports them, or other character variants that may be of interest to speakers of your language, like currency sign, etc. The idea is to test if selected font defines those variants.
-#: ../share/ui/font-list.glade:23
+#: ../share/ui/font-list.glade:29
 #, fuzzy
 msgctxt "font-sample-text"
 msgid "Yélløw ťüřtle fröm Áłphårettä íś čōmińġ fôr ďïññęr tòđây."
 msgstr "Yélløw ťüřtle fröm Áłphårettä íś čōmińġ fôr ďïññęr tòđây."
 
 #. This is an option to select to show font name as a font preview in font browser
-#: ../share/ui/font-list.glade:29
+#: ../share/ui/font-list.glade:35
 #, fuzzy
 msgid "Font name"
 msgstr "Gaya huruf"
 
-#: ../share/ui/font-list.glade:49 ../org.inkscape.Inkscape.appdata.xml.in:71
+#: ../share/ui/font-list.glade:57 ../org.inkscape.Inkscape.appdata.xml.in:71
 #, fuzzy
 msgid "Font collections"
 msgstr "Pemilih"
 
-#: ../share/ui/font-list.glade:61
+#: ../share/ui/font-list.glade:69
 #, fuzzy
 msgid "Show all fonts"
 msgstr "Daftar semua tindakan yang tersedia"
 
-#: ../share/ui/font-list.glade:73
+#: ../share/ui/font-list.glade:81
 #, fuzzy
 msgid "All fonts"
 msgstr "Huruf"
 
-#: ../share/ui/font-list.glade:110
+#: ../share/ui/font-list.glade:120
 #, fuzzy
 msgid "Edit font collections"
 msgstr "Pemilih"
 
-#: ../share/ui/font-list.glade:192
+#: ../share/ui/font-list.glade:169
 #, fuzzy
-msgid "Font list sorting"
+msgid "Show fonts in a list"
+msgstr "Tampilkan Handel"
+
+#: ../share/ui/font-list.glade:176
+#, fuzzy
+msgid "Show fonts in a grid"
+msgstr "Tampilkan atau sembunyikan grid"
+
+#: ../share/ui/font-list.glade:186
+#, fuzzy
+msgid "Font sorting"
 msgstr "Cahaya Titik"
 
-#: ../share/ui/font-list.glade:204
+#: ../share/ui/font-list.glade:201
 #, fuzzy
 msgid "Font filtering"
 msgstr "Tanpa _Penapis"
 
 #
 # File: ../share/extensions/nicechart.inx, line: 54
-#: ../share/ui/font-list.glade:219
+#: ../share/ui/font-list.glade:221
 #, fuzzy
-msgid "Character viewer"
+msgid "Open character viewer"
 msgstr "Grafik"
 
-#: ../share/ui/font-list.glade:235
+#: ../share/ui/font-list.glade:238
 #, fuzzy
 msgid "Dialog options"
 msgstr "Satuan _kisi:"
 
-#: ../share/ui/font-list.glade:266
-#, fuzzy
-msgid "Sample"
-msgstr "Sampel:"
-
-#: ../share/ui/font-list.glade:276
-#, fuzzy
-msgid "Preview size"
-msgstr "Ukuran kotak (px):"
-
-#: ../share/ui/font-list.glade:285
-#, fuzzy
-msgid "Show font name"
-msgstr "Tampilkan Handel"
-
-#: ../share/ui/font-list.glade:321 ../share/extensions/jessyink_view.inx:3
-#: ../share/extensions/polyhedron_3d.inx:32
-msgid "View"
-msgstr "Tampilkan"
-
-#. A short text sample for when fonts are arranged in grid
-#: ../share/ui/font-list.glade:374
-msgctxt "font-sample-text"
-msgid "Aa"
-msgstr "Aa"
-
-#: ../share/ui/font-list.glade:471
+#: ../share/ui/font-list.glade:269
 #, fuzzy
 msgctxt "loading-fonts"
 msgid "Initializing"
 msgstr "Antialias"
 
-#: ../share/ui/font-list.glade:525
+#: ../share/ui/font-list.glade:323
 #, fuzzy
 msgid "<small>256 fonts</small>"
 msgstr "<small>Per baris:</small>"
+
+#: ../share/ui/font-list.glade:503
+#, fuzzy
+msgid "Sample"
+msgstr "Sampel:"
+
+#: ../share/ui/font-list.glade:513
+#, fuzzy
+msgid "Preview size"
+msgstr "Ukuran kotak (px):"
+
+#: ../share/ui/font-list.glade:522
+#, fuzzy
+msgid "Show font name"
+msgstr "Tampilkan Handel"
+
+#. A short text sample for when fonts are arranged in grid
+#: ../share/ui/font-list.glade:608
+msgctxt "font-sample-text"
+msgid "Aa"
+msgstr "Aa"
 
 #: ../share/ui/gradient-edit.glade:35
 #, fuzzy
@@ -53063,6 +53285,11 @@ msgstr ""
 "Ekstensi ini untuk menempatkan elemen video JessyInk pada slide (lapis) yang "
 "sekarang. Anda bisa menggabungkan video dalam presentasi JessyInk. Silahkan "
 "baca di code.google.com/p/jessyink untuk penjelasan lanjut."
+
+#: ../share/extensions/jessyink_view.inx:3
+#: ../share/extensions/polyhedron_3d.inx:32
+msgid "View"
+msgstr "Tampilkan"
 
 #: ../share/extensions/jessyink_view.inx:9
 msgid "Remove view"

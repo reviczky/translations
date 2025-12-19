@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2025-12-18 03:08+0000\n"
+"POT-Creation-Date: 2025-12-19 03:08+0000\n"
 "PO-Revision-Date: 2006-11-05 18:09+0100\n"
 "Last-Translator: Steve Murphy <murf@e-tools.com>\n"
 "Language-Team: Kinyarwanda <translation-team-rw@lists.sourceforge.net>\n"
@@ -27406,7 +27406,7 @@ msgstr "Izina:"
 #. TRANSLATORS: Used for statusbar description for long <use> chains:
 #. * "Clone of: Clone of: ... in Layer 1".
 #: ../src/object/sp-use.cpp:280 ../src/ui/widget/preferences-widget.cpp:884
-#: ../share/ui/font-list.glade:483
+#: ../share/ui/font-list.glade:281
 #, fuzzy
 msgid "..."
 msgstr "Gufungura..."
@@ -34904,11 +34904,11 @@ msgid "List fonts and styles separately"
 msgstr ""
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2136
-msgid "Unified font browser (experimental)"
+msgid "Unified font browser"
 msgstr ""
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2136
-msgid "Show all font styles in a single list"
+msgid "Show all font styles in a single list or tree view"
 msgstr ""
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2138
@@ -41862,7 +41862,8 @@ msgstr "Ingano y'Imyandikire"
 #: ../src/ui/toolbar/text-toolbar.cpp:303
 #: ../src/ui/toolbar/text-toolbar.cpp:1575
 #: ../src/ui/widget/font-selector.cpp:38 ../src/ui/widget/font-selector.cpp:232
-#: ../share/ui/font-list.glade:405 ../share/ui/object-attributes.glade:768
+#: ../share/ui/font-list.glade:418 ../share/ui/font-list.glade:620
+#: ../share/ui/object-attributes.glade:768
 #, fuzzy
 msgid "Font size"
 msgstr "Ingano y'Imyandikire"
@@ -43863,20 +43864,37 @@ msgstr "Ihuza"
 msgid "Are you sure want to delete the \"%1\" font collection?\n"
 msgstr ""
 
-#: ../src/ui/widget/font-list.cpp:90
+#: ../src/ui/widget/font-list.cpp:50
 msgid "Sans Serif"
 msgstr ""
 
-#: ../src/ui/widget/font-list.cpp:272
+#: ../src/ui/widget/font-list.cpp:109
+msgid "This font is missing"
+msgstr ""
+
+#: ../src/ui/widget/font-list.cpp:113
+msgid "This is an alias or synthetic font"
+msgstr ""
+
+# #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
+# sc/source\ui\src\globstr.src:RID_GLOBSTR.STR_UNDO_MAKEOUTLINE.text
+# #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
+# sc/source\ui\src\miscdlgs.src:RID_SCDLG_GROUP.text
+#: ../src/ui/widget/font-list.cpp:554
+#, fuzzy
+msgid "Group by family"
+msgstr "Itsinda"
+
+#: ../src/ui/widget/font-list.cpp:555
 msgid "Sort alphabetically"
 msgstr ""
 
-#: ../src/ui/widget/font-list.cpp:273
+#: ../src/ui/widget/font-list.cpp:556
 #, fuzzy
 msgid "Light to heavy"
 msgstr "Urukiramende"
 
-#: ../src/ui/widget/font-list.cpp:274
+#: ../src/ui/widget/font-list.cpp:557
 msgid "Condensed to expanded"
 msgstr ""
 
@@ -43904,14 +43922,14 @@ msgstr ""
 # officecfg/registry\schema\org\openoffice\Office\Writer.xcs:....Layout.Window.VerticalRulerUnit..6.text
 # #-#-#-#-#  officecfg.pot (PACKAGE VERSION)  #-#-#-#-#
 # officecfg/registry\schema\org\openoffice\Office\Writer.xcs:....Layout.Other.MeasureUnit..6.text
-#: ../src/ui/widget/font-list.cpp:818
+#: ../src/ui/widget/font-list.cpp:1141
 #, fuzzy
 msgctxt "N-of-fonts"
 msgid "All fonts"
 msgstr "Akadomo"
 
 # goodies/source\filter.vcl\eps\dlgeps.src:DLG_EXPORT_EPS.RB_COMPRESSION_NONE.text
-#: ../src/ui/widget/font-list.cpp:818
+#: ../src/ui/widget/font-list.cpp:1141
 #, fuzzy
 msgctxt "N-of-fonts"
 msgid "of"
@@ -43941,7 +43959,7 @@ msgstr "Nta na kimwe"
 # officecfg/registry\schema\org\openoffice\Office\Writer.xcs:....Layout.Window.VerticalRulerUnit..6.text
 # #-#-#-#-#  officecfg.pot (PACKAGE VERSION)  #-#-#-#-#
 # officecfg/registry\schema\org\openoffice\Office\Writer.xcs:....Layout.Other.MeasureUnit..6.text
-#: ../src/ui/widget/font-list.cpp:818
+#: ../src/ui/widget/font-list.cpp:1141
 #, fuzzy
 msgctxt "N-of-fonts"
 msgid "fonts"
@@ -44468,13 +44486,13 @@ msgstr ""
 
 #. TRANSLATORS: “Grade” (GRAD in CSS) is an axis that can be used to alter stroke thicknesses (or other forms)
 #. without affecting the type's overall width, inter-letter spacing, or kerning — unlike altering weight.
-#: ../src/ui/widget/font-variations.cpp:54
+#: ../src/ui/widget/font-variations.cpp:58
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Grade"
 msgstr "Ikizamuko"
 
-#: ../src/ui/widget/font-variations.cpp:54
+#: ../src/ui/widget/font-variations.cpp:58
 msgid ""
 "Alter stroke thicknesses (or other forms) without affecting the type’s "
 "overall width"
@@ -44483,26 +44501,26 @@ msgstr ""
 # officecfg/registry\schema\org\openoffice\Office\Math.xcs:....FontFormat.Weight..10.text
 #. TRANSLATORS: “Parametric Thick Stroke”, XOPQ, is a reference to its logical name, “X Opaque”,
 #. which describes how it alters the opaque stroke forms of glyphs typically in the X dimension
-#: ../src/ui/widget/font-variations.cpp:57
+#: ../src/ui/widget/font-variations.cpp:61
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "X opaque"
 msgstr "umukara"
 
-#: ../src/ui/widget/font-variations.cpp:57
+#: ../src/ui/widget/font-variations.cpp:61
 msgid "Alter the opaque stroke forms of glyphs in the X dimension"
 msgstr ""
 
 # officecfg/registry\schema\org\openoffice\Office\Math.xcs:....FontFormat.Weight..10.text
 #. TRANSLATORS: “Parametric Thin Stroke”, YOPQ, is a reference to its logical name, “Y Opaque”,
 #. which describes how it alters the opaque stroke forms of glyphs typically in the Y dimension
-#: ../src/ui/widget/font-variations.cpp:60
+#: ../src/ui/widget/font-variations.cpp:64
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Y opaque"
 msgstr "umukara"
 
-#: ../src/ui/widget/font-variations.cpp:60
+#: ../src/ui/widget/font-variations.cpp:64
 msgid "Alter the opaque stroke forms of glyphs in the Y dimension"
 msgstr ""
 
@@ -44510,26 +44528,26 @@ msgstr ""
 #. TRANSLATORS: “Parametric Counter Width”, XTRA, is a reference to its logical name, “X-Transparent,”
 #. which describes how it alters a font’s transparent spaces (also known as negative shapes)
 #. inside and around all glyphs along the X dimension
-#: ../src/ui/widget/font-variations.cpp:64
+#: ../src/ui/widget/font-variations.cpp:68
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "X transparent"
 msgstr "Imfuruka"
 
-#: ../src/ui/widget/font-variations.cpp:64
+#: ../src/ui/widget/font-variations.cpp:68
 msgid ""
 "Alter the transparent spaces inside and around all glyphs along the X "
 "dimension"
 msgstr ""
 
 # officecfg/registry\schema\org\openoffice\Office\Common.xcs:....Image.Color.RotationAngle.text
-#: ../src/ui/widget/font-variations.cpp:65
+#: ../src/ui/widget/font-variations.cpp:69
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Y transparent"
 msgstr "Imfuruka"
 
-#: ../src/ui/widget/font-variations.cpp:65
+#: ../src/ui/widget/font-variations.cpp:69
 msgid ""
 "Alter the transparent spaces inside and around all glyphs along the Y "
 "dimension"
@@ -44537,36 +44555,36 @@ msgstr ""
 
 # officecfg/registry\schema\org\openoffice\Office\Common.xcs:....Image.Color.RotationAngle.text
 #. TRANSLATORS: Width/height of Chinese glyphs
-#: ../src/ui/widget/font-variations.cpp:67
+#: ../src/ui/widget/font-variations.cpp:71
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "X transparent Chinese"
 msgstr "Imfuruka"
 
-#: ../src/ui/widget/font-variations.cpp:67
+#: ../src/ui/widget/font-variations.cpp:71
 #, fuzzy
 msgid "Alter the width of Chinese glyphs"
 msgstr "Umubarendanga Bya i KIGEZWEHO Ipaji"
 
 # officecfg/registry\schema\org\openoffice\Office\Common.xcs:....Image.Color.RotationAngle.text
-#: ../src/ui/widget/font-variations.cpp:68
+#: ../src/ui/widget/font-variations.cpp:72
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Y transparent Chinese"
 msgstr "Imfuruka"
 
-#: ../src/ui/widget/font-variations.cpp:68
+#: ../src/ui/widget/font-variations.cpp:72
 msgid "Alter the height of Chinese glyphs"
 msgstr ""
 
 #. TRANSLATORS: “Parametric Lowercase Height”
-#: ../src/ui/widget/font-variations.cpp:70
+#: ../src/ui/widget/font-variations.cpp:74
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Lowercase height"
 msgstr "Gutangira Ibara"
 
-#: ../src/ui/widget/font-variations.cpp:70
+#: ../src/ui/widget/font-variations.cpp:74
 msgid ""
 "Vary the height of counters and other spaces between the baseline and x-"
 "height"
@@ -44574,112 +44592,112 @@ msgstr ""
 
 # sc/source\ui\src\globstr.src:RID_GLOBSTR.STR_TIP_HEIGHT.text
 #. TRANSLATORS: “Parametric Uppercase Counter Height”
-#: ../src/ui/widget/font-variations.cpp:72
+#: ../src/ui/widget/font-variations.cpp:76
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Uppercase height"
 msgstr "Ubuhagarike:"
 
-#: ../src/ui/widget/font-variations.cpp:72
+#: ../src/ui/widget/font-variations.cpp:76
 msgid "Vary the height of uppercase letterforms"
 msgstr ""
 
 # sc/source\ui\src\globstr.src:RID_GLOBSTR.STR_TIP_HEIGHT.text
 #. TRANSLATORS: “Parametric Ascender Height”
-#: ../src/ui/widget/font-variations.cpp:74
+#: ../src/ui/widget/font-variations.cpp:78
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Ascender height"
 msgstr "Ubuhagarike:"
 
-#: ../src/ui/widget/font-variations.cpp:74
+#: ../src/ui/widget/font-variations.cpp:78
 msgid "Vary the height of lowercase ascenders"
 msgstr ""
 
 # Debug: Turn on gfx-rendered widgets
 #. TRANSLATORS: “Parametric Descender Depth”
-#: ../src/ui/widget/font-variations.cpp:76
+#: ../src/ui/widget/font-variations.cpp:80
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Descender depth"
 msgstr "Isubizwa"
 
-#: ../src/ui/widget/font-variations.cpp:76
+#: ../src/ui/widget/font-variations.cpp:80
 msgid "Vary the depth of lowercase descenders"
 msgstr ""
 
 # sc/source\ui\src\globstr.src:RID_GLOBSTR.STR_TIP_HEIGHT.text
 #. TRANSLATORS: “Parametric Figure Height”
-#: ../src/ui/widget/font-variations.cpp:78
+#: ../src/ui/widget/font-variations.cpp:82
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Figure height"
 msgstr "Ubuhagarike:"
 
-#: ../src/ui/widget/font-variations.cpp:78
+#: ../src/ui/widget/font-variations.cpp:82
 msgid "Vary the height of figures"
 msgstr ""
 
 #. TRANSLATORS: "Serif rise" - found in the wild (https://github.com/googlefonts/amstelvar)
-#: ../src/ui/widget/font-variations.cpp:80
+#: ../src/ui/widget/font-variations.cpp:84
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Serif rise"
 msgstr "Imirongo Ihagaze"
 
-#: ../src/ui/widget/font-variations.cpp:80
+#: ../src/ui/widget/font-variations.cpp:84
 #, fuzzy
 msgid "Vary the shape of the serifs"
 msgstr "Igikoresho"
 
 #. TRANSLATORS: Flare - flaring of the stems
-#: ../src/ui/widget/font-variations.cpp:82
+#: ../src/ui/widget/font-variations.cpp:86
 msgctxt "Variable font axis"
 msgid "Flare"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:82
+#: ../src/ui/widget/font-variations.cpp:86
 msgid "Controls the flaring of the stems"
 msgstr ""
 
 #. TRANSLATORS: Volume - The volume axis works only in combination with the Flare axis. It transforms the serifs
 #. and adds a little more edge to details.
-#: ../src/ui/widget/font-variations.cpp:85
+#: ../src/ui/widget/font-variations.cpp:89
 msgctxt "Variable font axis"
 msgid "Volume"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:85
+#: ../src/ui/widget/font-variations.cpp:89
 msgid "Volume works in combination with flare to transform serifs"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:87
+#: ../src/ui/widget/font-variations.cpp:91
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Softness"
 msgstr "Ibintu"
 
-#: ../src/ui/widget/font-variations.cpp:87
+#: ../src/ui/widget/font-variations.cpp:91
 msgid "Softness makes letterforms more soft and rounded"
 msgstr ""
 
 # offmgr/source\offapp\dialog\hyprlink.src:RID_SVXDLG_HYPERLINK.BTN_INSERT_BOOKMARK.text
-#: ../src/ui/widget/font-variations.cpp:89
+#: ../src/ui/widget/font-variations.cpp:93
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Casual"
 msgstr "Ihuza"
 
-#: ../src/ui/widget/font-variations.cpp:89
+#: ../src/ui/widget/font-variations.cpp:93
 msgid "Adjust the letterforms from a more serious style to a more casual style"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:91
+#: ../src/ui/widget/font-variations.cpp:95
 msgctxt "Variable font axis"
 msgid "Cursive"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:91
+#: ../src/ui/widget/font-variations.cpp:95
 msgid "Control the substitution of cursive forms"
 msgstr ""
 
@@ -44689,146 +44707,406 @@ msgstr ""
 # sc/source\ui\src\menue.src:SCCFG_PLUGINMENU.SUBMENU_EDIT.SUBMENU_FILL.text
 # #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
 # sc/source\ui\src\menue.src:SCCFG_MENUBAR.SUBMENU_EDIT.SUBMENU_FILL.text
-#: ../src/ui/widget/font-variations.cpp:93
+#: ../src/ui/widget/font-variations.cpp:97
 #, fuzzy
 #| msgid "Fill"
 msgctxt "Variable font axis"
 msgid "Fill"
 msgstr "Kuzuza"
 
-#: ../src/ui/widget/font-variations.cpp:93
+#: ../src/ui/widget/font-variations.cpp:97
 msgid "Fill can turn transparent forms opaque"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:95
+#: ../src/ui/widget/font-variations.cpp:99
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Monospace"
 msgstr "Ubugari"
 
-#: ../src/ui/widget/font-variations.cpp:95
+#: ../src/ui/widget/font-variations.cpp:99
 msgid "Adjust the glyphs from a proportional width to a fixed width"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:97
+#: ../src/ui/widget/font-variations.cpp:101
 msgctxt "Variable font axis"
 msgid "Wonky"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:97
+#: ../src/ui/widget/font-variations.cpp:101
 msgid "Binary switch used to control substitution of “wonky” forms"
 msgstr ""
 
 # sw/source\ui\utlui\attrdesc.src:STR_CHANNELG.text
-#: ../src/ui/widget/font-variations.cpp:99
+#: ../src/ui/widget/font-variations.cpp:103
+#: ../src/ui/widget/font-variations.cpp:105
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Element shape"
 msgstr "Icyatsi kibisi:"
 
-#: ../src/ui/widget/font-variations.cpp:99
+#: ../src/ui/widget/font-variations.cpp:103
 msgid "Selection of the base element glyphs are composed of"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:101
+#: ../src/ui/widget/font-variations.cpp:105
+msgid "Controls element shape characteristics"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:107
+#: ../src/ui/widget/font-variations.cpp:109
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Element grid"
 msgstr "Ihuza"
 
-#: ../src/ui/widget/font-variations.cpp:101
+#: ../src/ui/widget/font-variations.cpp:107
+#: ../src/ui/widget/font-variations.cpp:109
 msgid "Controls how many elements are used per one grid unit"
+msgstr ""
+
+# sc/source\ui\src\globstr.src:RID_GLOBSTR.STR_TIP_HEIGHT.text
+#: ../src/ui/widget/font-variations.cpp:111
+#, fuzzy
+msgctxt "Variable font axis"
+msgid "Height"
+msgstr "Ubuhagarike:"
+
+#: ../src/ui/widget/font-variations.cpp:111
+msgid "Controls the font file’s height parameter"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:113
+msgctxt "Variable font axis"
+msgid "Y-Axis"
+msgstr ""
+
+# #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
+# sc/source\ui\dbgui\dapitype.src:RID_SCDLG_DAPITYPE.FL_FRAME.text
+# #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
+# sc/source\ui\dbgui\dapitype.src:RID_SCDLG_DAPISERVICE.FL_FRAME.text
+# #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
+# sc/source\ui\dbgui\dapitype.src:RID_SCDLG_DAPIDATA.FL_FRAME.text
+# #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
+# sc/source\ui\src\chartdlg.src:RID_SCDLG_CHARTRANGE.FL_1.text
+# #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
+# sc/source\ui\src\miscdlgs.src:RID_SCDLG_DELCELL.FL_FRAME.text
+# #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
+# sc/source\ui\src\miscdlgs.src:RID_SCDLG_INSCELL.FL_FRAME.text
+# #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
+# sc/source\ui\src\miscdlgs.src:RID_SCDLG_DELCONT.FL_FRAME.text
+# #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
+# sc/source\ui\src\miscdlgs.src:RID_SCDLG_INSCONT.FL_FRAME.text
+#: ../src/ui/widget/font-variations.cpp:113
+#, fuzzy
+msgid "Controls stem thickness in vertical direction"
+msgstr "Ihitamo"
+
+#: ../src/ui/widget/font-variations.cpp:115
+#, fuzzy
+msgctxt "Variable font axis"
+msgid "Vertical align"
+msgstr "Imirongo Ihagaze"
+
+#: ../src/ui/widget/font-variations.cpp:115
+msgid "Controls vertical element alignment"
+msgstr ""
+
+# sw/source\ui\utlui\attrdesc.src:STR_CHANNELR.text
+#: ../src/ui/widget/font-variations.cpp:117
+#, fuzzy
+msgctxt "Variable font axis"
+msgid "Roundness"
+msgstr "Umutuku:"
+
+#: ../src/ui/widget/font-variations.cpp:117
+#, fuzzy
+msgid "Controls corner roundness"
+msgstr "Imbata"
+
+# sw/source\ui\utlui\attrdesc.src:STR_CHANNELB.text
+#: ../src/ui/widget/font-variations.cpp:119
+#, fuzzy
+msgctxt "Variable font axis"
+msgid "Bleed"
+msgstr "Ubururu"
+
+# #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
+# sc/source\ui\dbgui\dapitype.src:RID_SCDLG_DAPITYPE.FL_FRAME.text
+# #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
+# sc/source\ui\dbgui\dapitype.src:RID_SCDLG_DAPISERVICE.FL_FRAME.text
+# #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
+# sc/source\ui\dbgui\dapitype.src:RID_SCDLG_DAPIDATA.FL_FRAME.text
+# #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
+# sc/source\ui\src\chartdlg.src:RID_SCDLG_CHARTRANGE.FL_1.text
+# #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
+# sc/source\ui\src\miscdlgs.src:RID_SCDLG_DELCELL.FL_FRAME.text
+# #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
+# sc/source\ui\src\miscdlgs.src:RID_SCDLG_INSCELL.FL_FRAME.text
+# #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
+# sc/source\ui\src\miscdlgs.src:RID_SCDLG_DELCONT.FL_FRAME.text
+# #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
+# sc/source\ui\src\miscdlgs.src:RID_SCDLG_INSCONT.FL_FRAME.text
+#: ../src/ui/widget/font-variations.cpp:119
+#, fuzzy
+msgid "Controls ink bleed effect"
+msgstr "Ihitamo"
+
+# Align menu items
+#: ../src/ui/widget/font-variations.cpp:121
+#, fuzzy
+msgctxt "Variable font axis"
+msgid "Scanlines"
+msgstr "Itunganya"
+
+# #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
+# sc/source\ui\dbgui\dapitype.src:RID_SCDLG_DAPITYPE.FL_FRAME.text
+# #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
+# sc/source\ui\dbgui\dapitype.src:RID_SCDLG_DAPISERVICE.FL_FRAME.text
+# #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
+# sc/source\ui\dbgui\dapitype.src:RID_SCDLG_DAPIDATA.FL_FRAME.text
+# #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
+# sc/source\ui\src\chartdlg.src:RID_SCDLG_CHARTRANGE.FL_1.text
+# #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
+# sc/source\ui\src\miscdlgs.src:RID_SCDLG_DELCELL.FL_FRAME.text
+# #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
+# sc/source\ui\src\miscdlgs.src:RID_SCDLG_INSCELL.FL_FRAME.text
+# #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
+# sc/source\ui\src\miscdlgs.src:RID_SCDLG_DELCONT.FL_FRAME.text
+# #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
+# sc/source\ui\src\miscdlgs.src:RID_SCDLG_INSCONT.FL_FRAME.text
+#: ../src/ui/widget/font-variations.cpp:121
+#, fuzzy
+msgid "Controls scanline effect"
+msgstr "Ihitamo"
+
+#: ../src/ui/widget/font-variations.cpp:123
+msgctxt "Variable font axis"
+msgid "Morph"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:123
+msgid "Controls morphing characteristics"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:125
+#, fuzzy
+msgctxt "Variable font axis"
+msgid "Extrusion depth"
+msgstr "Amagenamiterere"
+
+# #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
+# sc/source\ui\dbgui\dapitype.src:RID_SCDLG_DAPITYPE.FL_FRAME.text
+# #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
+# sc/source\ui\dbgui\dapitype.src:RID_SCDLG_DAPISERVICE.FL_FRAME.text
+# #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
+# sc/source\ui\dbgui\dapitype.src:RID_SCDLG_DAPIDATA.FL_FRAME.text
+# #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
+# sc/source\ui\src\chartdlg.src:RID_SCDLG_CHARTRANGE.FL_1.text
+# #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
+# sc/source\ui\src\miscdlgs.src:RID_SCDLG_DELCELL.FL_FRAME.text
+# #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
+# sc/source\ui\src\miscdlgs.src:RID_SCDLG_INSCELL.FL_FRAME.text
+# #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
+# sc/source\ui\src\miscdlgs.src:RID_SCDLG_DELCONT.FL_FRAME.text
+# #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
+# sc/source\ui\src\miscdlgs.src:RID_SCDLG_INSCONT.FL_FRAME.text
+#: ../src/ui/widget/font-variations.cpp:125
+#, fuzzy
+msgid "Controls depth of extrusion"
+msgstr "Ihitamo"
+
+#: ../src/ui/widget/font-variations.cpp:127
+#, fuzzy
+msgctxt "Variable font axis"
+msgid "Edge highlight"
+msgstr "Garagaza ibara"
+
+# offmgr/source\offapp\dialog\autocdlg.src:RID_OFADLG_PRCNT_SET.text
+#: ../src/ui/widget/font-variations.cpp:127
+#, fuzzy
+msgid "Controls edge highlighting"
+msgstr "Kuvanga"
+
+#: ../src/ui/widget/font-variations.cpp:129
+#, fuzzy
+msgctxt "Variable font axis"
+msgid "Hyper expansion"
+msgstr "Umugereka"
+
+#: ../src/ui/widget/font-variations.cpp:129
+msgid "Controls hyper expansion characteristics"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:131
+msgctxt "Variable font axis"
+msgid "Bounce"
+msgstr ""
+
+#: ../src/ui/widget/font-variations.cpp:131
+#, fuzzy
+msgid "Controls bounce/spring effect"
+msgstr "Ihuza"
+
+#: ../src/ui/widget/font-variations.cpp:133
+#, fuzzy
+msgctxt "Variable font axis"
+msgid "Informality"
+msgstr "Ihindurwa"
+
+#: ../src/ui/widget/font-variations.cpp:133
+#, fuzzy
+msgid "Controls informality characteristics"
+msgstr "Byahiswemo Igikoresho Kuri Inzira"
+
+#: ../src/ui/widget/font-variations.cpp:135
+#, fuzzy
+msgctxt "Variable font axis"
+msgid "Spacing"
+msgstr "itandukanya:"
+
+# sc/source\ui\drawfunc\objdraw.src:MN_TEXT_ATTR.RID_MN_FORMAT_LINESPACE.text
+#: ../src/ui/widget/font-variations.cpp:135
+#, fuzzy
+msgid "Controls character spacing"
+msgstr "Itandukanyamirongo"
+
+# sc/source\ui\drawfunc\objdraw.src:MN_TEXT_ATTR.RID_MN_FORMAT_LINESPACE.text
+#: ../src/ui/widget/font-variations.cpp:137
+#, fuzzy
+msgctxt "Variable font axis"
+msgid "Negative space"
+msgstr "Itandukanyamirongo"
+
+# sc/source\ui\drawfunc\objdraw.src:MN_TEXT_ATTR.RID_MN_FORMAT_LINESPACE.text
+#: ../src/ui/widget/font-variations.cpp:137
+#, fuzzy
+msgid "Controls negative spacing"
+msgstr "Itandukanyamirongo"
+
+# vcl/source\src\helptext.src:SV_HELPTEXT_SPLITFLOATING.text
+#: ../src/ui/widget/font-variations.cpp:139
+#, fuzzy
+msgctxt "Variable font axis"
+msgid "X rotation"
+msgstr "Bihindagurika"
+
+#: ../src/ui/widget/font-variations.cpp:139
+#, fuzzy
+msgid "Controls character 3D horizontal rotation"
+msgstr "Kuzengurutsa"
+
+# vcl/source\src\helptext.src:SV_HELPTEXT_SPLITFLOATING.text
+#: ../src/ui/widget/font-variations.cpp:141
+#, fuzzy
+msgctxt "Variable font axis"
+msgid "Y rotation"
+msgstr "Bihindagurika"
+
+#: ../src/ui/widget/font-variations.cpp:141
+#, fuzzy
+msgid "Controls character 3D vertical rotation"
+msgstr "Kuzengurutsa"
+
+#: ../src/ui/widget/font-variations.cpp:143
+#, fuzzy
+msgctxt "Variable font axis"
+msgid "Sharpness"
+msgstr "Imisusire"
+
+#: ../src/ui/widget/font-variations.cpp:143
+msgid "Controls sharpness characteristics"
 msgstr ""
 
 #. TRANSLATORS: “Optical Size”
 #. Optical sizes in a variable font are different versions of a typeface optimized for use at singular specific sizes,
 #. such as 14 pt or 144 pt. Small (or body) optical sizes tend to have less stroke contrast, more open and wider spacing,
 #. and a taller x-height than those of their large (or display) counterparts.
-#: ../src/ui/widget/font-variations.cpp:106
+#: ../src/ui/widget/font-variations.cpp:148
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Optical size"
 msgstr "Ingano"
 
 # sc/source\ui\src\globstr.src:RID_GLOBSTR.STR_UNDO_ENTERDATA.text
-#: ../src/ui/widget/font-variations.cpp:106
+#: ../src/ui/widget/font-variations.cpp:148
 #, fuzzy
 msgid "Optimize the typeface for use at specific size"
 msgstr "Iyinjiza"
 
 #. TRANSLATORS: Slant controls the font file’s slant parameter for oblique styles.
-#: ../src/ui/widget/font-variations.cpp:108
+#: ../src/ui/widget/font-variations.cpp:150
 msgctxt "Variable font axis"
 msgid "Slant"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:108
+#: ../src/ui/widget/font-variations.cpp:150
 msgid "Controls the font file’s slant parameter for oblique styles"
 msgstr ""
 
 # officecfg/registry\schema\org\openoffice\Office\Math.xcs:....FontFormat.Weight..10.text
-#: ../src/ui/widget/font-variations.cpp:110
+#: ../src/ui/widget/font-variations.cpp:152
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Italic"
 msgstr "umukara"
 
-#: ../src/ui/widget/font-variations.cpp:110
+#: ../src/ui/widget/font-variations.cpp:152
 msgid "Turns on the font’s italic forms"
 msgstr ""
 
 # sc/source\ui\src\globstr.src:RID_GLOBSTR.STR_TIP_HEIGHT.text
 #. TRANSLATORS: Weight controls the font file’s weight parameter.
-#: ../src/ui/widget/font-variations.cpp:112
+#: ../src/ui/widget/font-variations.cpp:154
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Weight"
 msgstr "Ubuhagarike:"
 
-#: ../src/ui/widget/font-variations.cpp:112
+#: ../src/ui/widget/font-variations.cpp:154
 msgid "Controls the font file’s weight parameter"
 msgstr ""
 
 # sc/source\ui\src\globstr.src:RID_GLOBSTR.STR_TIP_WIDTH.text
 #. TRANSLATORS: Width controls the font file’s width parameter.
-#: ../src/ui/widget/font-variations.cpp:114
+#: ../src/ui/widget/font-variations.cpp:156
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Width"
 msgstr "Ubugari:"
 
-#: ../src/ui/widget/font-variations.cpp:114
+#: ../src/ui/widget/font-variations.cpp:156
 msgid "Controls the font file’s width parameter"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:116
+#: ../src/ui/widget/font-variations.cpp:158
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Tabular width"
 msgstr "IMISUSIRE"
 
-#: ../src/ui/widget/font-variations.cpp:116
+#: ../src/ui/widget/font-variations.cpp:158
 #, fuzzy
 msgid "Controls the tabular width"
 msgstr "IMISUSIRE"
 
-#: ../src/ui/widget/font-variations.cpp:117
+#: ../src/ui/widget/font-variations.cpp:159
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Underline"
 msgstr "Ibara"
 
-#: ../src/ui/widget/font-variations.cpp:117
+#: ../src/ui/widget/font-variations.cpp:159
 msgid "Controls the weight of an underline"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:118
+#: ../src/ui/widget/font-variations.cpp:160
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Shadow"
 msgstr "Imisusire"
 
-#: ../src/ui/widget/font-variations.cpp:118
+#: ../src/ui/widget/font-variations.cpp:160
 msgid "Controls the depth of a shadow"
 msgstr ""
 
@@ -44848,7 +45126,7 @@ msgstr ""
 # sc/source\ui\src\miscdlgs.src:RID_SCDLG_DELCONT.FL_FRAME.text
 # #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
 # sc/source\ui\src\miscdlgs.src:RID_SCDLG_INSCONT.FL_FRAME.text
-#: ../src/ui/widget/font-variations.cpp:119
+#: ../src/ui/widget/font-variations.cpp:161
 #, fuzzy
 #| msgid "Selection"
 msgctxt "Variable font axis"
@@ -44871,18 +45149,18 @@ msgstr "Ihitamo"
 # sc/source\ui\src\miscdlgs.src:RID_SCDLG_DELCONT.FL_FRAME.text
 # #-#-#-#-#  sc.pot (PACKAGE VERSION)  #-#-#-#-#
 # sc/source\ui\src\miscdlgs.src:RID_SCDLG_INSCONT.FL_FRAME.text
-#: ../src/ui/widget/font-variations.cpp:119
+#: ../src/ui/widget/font-variations.cpp:161
 #, fuzzy
 msgid "Controls the Y reflection"
 msgstr "Ihitamo"
 
-#: ../src/ui/widget/font-variations.cpp:120
+#: ../src/ui/widget/font-variations.cpp:162
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Outline"
 msgstr "Imbata"
 
-#: ../src/ui/widget/font-variations.cpp:120
+#: ../src/ui/widget/font-variations.cpp:162
 msgid "Controls the weight of a font’s outline"
 msgstr ""
 
@@ -44890,13 +45168,13 @@ msgstr ""
 # officecfg/registry\schema\org\openoffice\Office\Draw.xcs:....Print.Content.Drawing.text
 # #-#-#-#-#  officecfg.pot (PACKAGE VERSION)  #-#-#-#-#
 # officecfg/registry\schema\org\openoffice\Office\Writer.xcs:....Insert.Caption.OfficeObject.Draw.Enable.text
-#: ../src/ui/widget/font-variations.cpp:121
+#: ../src/ui/widget/font-variations.cpp:163
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Engrave"
 msgstr "Igishushanyo"
 
-#: ../src/ui/widget/font-variations.cpp:121
+#: ../src/ui/widget/font-variations.cpp:163
 msgid "Controls the width of an engraving"
 msgstr ""
 
@@ -44904,75 +45182,75 @@ msgstr ""
 # officecfg/registry\schema\org\openoffice\Office\Draw.xcs:....Print.Content.Drawing.text
 # #-#-#-#-#  officecfg.pot (PACKAGE VERSION)  #-#-#-#-#
 # officecfg/registry\schema\org\openoffice\Office\Writer.xcs:....Insert.Caption.OfficeObject.Draw.Enable.text
-#: ../src/ui/widget/font-variations.cpp:122
+#: ../src/ui/widget/font-variations.cpp:164
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Emboss"
 msgstr "Igishushanyo"
 
-#: ../src/ui/widget/font-variations.cpp:122
+#: ../src/ui/widget/font-variations.cpp:164
 msgid "Controls the depth of an emboss"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:123
+#: ../src/ui/widget/font-variations.cpp:165
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Relative X advance"
 msgstr "Urukiramende"
 
-#: ../src/ui/widget/font-variations.cpp:123
+#: ../src/ui/widget/font-variations.cpp:165
 msgid "Controls the relative X advance - horizontal motion of the glyph"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:124
+#: ../src/ui/widget/font-variations.cpp:166
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Relative Y advance"
 msgstr "Urukiramende"
 
-#: ../src/ui/widget/font-variations.cpp:124
+#: ../src/ui/widget/font-variations.cpp:166
 msgid "Controls the relative Y advance - vertical motion of the glyph"
 msgstr ""
 
 # officecfg/registry\schema\org\openoffice\Office\Common.xcs:....Filter.Graphic.Export.BMP.Resolution.text
-#: ../src/ui/widget/font-variations.cpp:125
+#: ../src/ui/widget/font-variations.cpp:167
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Relative second"
 msgstr "Imikemurire"
 
-#: ../src/ui/widget/font-variations.cpp:125
+#: ../src/ui/widget/font-variations.cpp:167
 msgid "Controls the relative second value - as in one second of animation time"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:126
+#: ../src/ui/widget/font-variations.cpp:168
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Rotation"
 msgstr "Kuzengurutsa"
 
-#: ../src/ui/widget/font-variations.cpp:126
+#: ../src/ui/widget/font-variations.cpp:168
 msgid "Controls the rotation of the glyph in degrees"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:127
+#: ../src/ui/widget/font-variations.cpp:169
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Unicode variation"
 msgstr "Byahiswemo Igikoresho Kuri Inzira"
 
-#: ../src/ui/widget/font-variations.cpp:127
+#: ../src/ui/widget/font-variations.cpp:169
 msgid "Controls the glyph’s unicode ID"
 msgstr ""
 
 # svtools/source\dialogs\colrdlg.src:DLG_COLOR.FT_SATURATION.text
-#: ../src/ui/widget/font-variations.cpp:128
+#: ../src/ui/widget/font-variations.cpp:170
 #, fuzzy
 msgctxt "Variable font axis"
 msgid "Feature variation"
 msgstr "Ubwuzurane"
 
-#: ../src/ui/widget/font-variations.cpp:128
+#: ../src/ui/widget/font-variations.cpp:170
 msgid "Controls the glyph’s feature variation"
 msgstr ""
 
@@ -47702,15 +47980,15 @@ msgstr ""
 msgid "Image Size"
 msgstr "Ishusho"
 
-#: ../share/ui/dialog-export.glade:287 ../share/extensions/restack.inx:32
-#: ../share/extensions/text_extract.inx:19
+#: ../share/ui/dialog-export.glade:287 ../share/ui/font-list.glade:638
+#: ../share/extensions/restack.inx:32 ../share/extensions/text_extract.inx:19
 #: ../share/extensions/text_merge.inx:19
 #, fuzzy
 msgid "Bottom"
 msgstr "Ihindurangano"
 
-#: ../share/ui/dialog-export.glade:299 ../share/extensions/restack.inx:30
-#: ../share/extensions/text_extract.inx:17
+#: ../share/ui/dialog-export.glade:299 ../share/ui/font-list.glade:632
+#: ../share/extensions/restack.inx:30 ../share/extensions/text_extract.inx:17
 #: ../share/extensions/text_merge.inx:17
 msgid "Top"
 msgstr ""
@@ -48126,7 +48404,7 @@ msgid "Reset filters and show all available fonts"
 msgstr ""
 
 # starmath/source\smres.src:RID_TOOLBOXWINDOW.1.RID_XMINUSY.text
-#: ../share/ui/dialog-text-edit.glade:106 ../share/ui/font-list.glade:124
+#: ../share/ui/dialog-text-edit.glade:106 ../share/ui/font-list.glade:134
 #, fuzzy
 msgid "Collections"
 msgstr "Gukuramo"
@@ -48740,37 +49018,37 @@ msgid "<b>Cairo import</b>"
 msgstr "Gutangira Ibara"
 
 #. A few alphanumeric characters to see what font glyphs look like
-#: ../share/ui/font-list.glade:18
+#: ../share/ui/font-list.glade:24
 msgctxt "font-sample-text"
 msgid "AbcdEfgh1234"
 msgstr ""
 
 #. Sample text consisting of Arabic numerals
-#: ../share/ui/font-list.glade:19
+#: ../share/ui/font-list.glade:25
 msgctxt "font-sample-text"
 msgid "1234567890"
 msgstr ""
 
 #. Sample text of lowercase Latin letters. Feel free to add diacritics if your language uses Latin script.
-#: ../share/ui/font-list.glade:20
+#: ../share/ui/font-list.glade:26
 msgctxt "font-sample-text"
 msgid "abcdefghijklmnopqrstuvwxyz"
 msgstr ""
 
 #. Sample text of uppercase Latin letters. Feel free to add diacritics if your language uses Latin script.
-#: ../share/ui/font-list.glade:21
+#: ../share/ui/font-list.glade:27
 msgctxt "font-sample-text"
 msgid "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 msgstr ""
 
 #. Provide a sentence in your language that uses every letter in your alphabet. If your language uses logographs, you may want to include a few to give a glimpse of what selected font looks like.  https://en.wikipedia.org/wiki/The_quick_brown_fox_jumps_over_the_lazy_dog
-#: ../share/ui/font-list.glade:22
+#: ../share/ui/font-list.glade:28
 msgctxt "font-sample-text"
 msgid "The quick brown fox jumps over the lazy dog."
 msgstr ""
 
 #. Sample text using diacritical marks and special characters. Add diacritics if your alphabet supports them, or other character variants that may be of interest to speakers of your language, like currency sign, etc. The idea is to test if selected font defines those variants.
-#: ../share/ui/font-list.glade:23
+#: ../share/ui/font-list.glade:29
 msgctxt "font-sample-text"
 msgid "Yélløw ťüřtle fröm Áłphårettä íś čōmińġ fôr ďïññęr tòđây."
 msgstr ""
@@ -48780,18 +49058,18 @@ msgstr ""
 # #-#-#-#-#  starmath.pot (PACKAGE VERSION)  #-#-#-#-#
 # starmath/source\menu.src:RID_SMPLUGINMENU.~Format.SID_FONTSIZE.text
 #. This is an option to select to show font name as a font preview in font browser
-#: ../share/ui/font-list.glade:29
+#: ../share/ui/font-list.glade:35
 #, fuzzy
 msgid "Font name"
 msgstr "Ingano y'Imyandikire"
 
 # basctl/source\basicide\tbxctl.src:RID_TOOLBOX.SID_INSERT_SELECT.text
-#: ../share/ui/font-list.glade:49 ../org.inkscape.Inkscape.appdata.xml.in:71
+#: ../share/ui/font-list.glade:57 ../org.inkscape.Inkscape.appdata.xml.in:71
 #, fuzzy
 msgid "Font collections"
 msgstr "Guhitamo"
 
-#: ../share/ui/font-list.glade:61
+#: ../share/ui/font-list.glade:69
 #, fuzzy
 msgid "Show all fonts"
 msgstr "Nka Akugara"
@@ -48820,39 +49098,60 @@ msgstr "Nka Akugara"
 # officecfg/registry\schema\org\openoffice\Office\Writer.xcs:....Layout.Window.VerticalRulerUnit..6.text
 # #-#-#-#-#  officecfg.pot (PACKAGE VERSION)  #-#-#-#-#
 # officecfg/registry\schema\org\openoffice\Office\Writer.xcs:....Layout.Other.MeasureUnit..6.text
-#: ../share/ui/font-list.glade:73
+#: ../share/ui/font-list.glade:81
 #, fuzzy
 msgid "All fonts"
 msgstr "Akadomo"
 
 # basctl/source\basicide\tbxctl.src:RID_TOOLBOX.SID_INSERT_SELECT.text
-#: ../share/ui/font-list.glade:110
+#: ../share/ui/font-list.glade:120
 #, fuzzy
 msgid "Edit font collections"
 msgstr "Guhitamo"
 
-#: ../share/ui/font-list.glade:192
+#: ../share/ui/font-list.glade:169
 #, fuzzy
-msgid "Font list sorting"
+msgid "Show fonts in a list"
+msgstr "Ibiyobora"
+
+#: ../share/ui/font-list.glade:176
+#, fuzzy
+msgid "Show fonts in a grid"
+msgstr "Imbibi"
+
+#: ../share/ui/font-list.glade:186
+#, fuzzy
+msgid "Font sorting"
 msgstr "Ubuhagarike"
 
 # vcl/source\src\helptext.src:SV_HELPTEXT_SPLITFLOATING.text
-#: ../share/ui/font-list.glade:204
+#: ../share/ui/font-list.glade:201
 #, fuzzy
 msgid "Font filtering"
 msgstr "Bihindagurika"
 
-#: ../share/ui/font-list.glade:219
+#: ../share/ui/font-list.glade:221
 #, fuzzy
-msgid "Character viewer"
+msgid "Open character viewer"
 msgstr "itandukanya:"
 
-#: ../share/ui/font-list.glade:235
+#: ../share/ui/font-list.glade:238
 #, fuzzy
 msgid "Dialog options"
 msgstr "Umutwe"
 
-#: ../share/ui/font-list.glade:266
+#: ../share/ui/font-list.glade:269
+#, fuzzy
+msgctxt "loading-fonts"
+msgid "Initializing"
+msgstr "Ingano"
+
+#: ../share/ui/font-list.glade:323
+#, fuzzy
+msgid "<small>256 fonts</small>"
+msgstr "Ikizamuko Byahiswemo"
+
+#: ../share/ui/font-list.glade:503
 #, fuzzy
 msgid "Sample"
 msgstr "Imisusire"
@@ -48861,52 +49160,23 @@ msgstr "Imisusire"
 # starmath/source\menu.src:RID_SMMENU.~Format.SID_FONTSIZE.text
 # #-#-#-#-#  starmath.pot (PACKAGE VERSION)  #-#-#-#-#
 # starmath/source\menu.src:RID_SMPLUGINMENU.~Format.SID_FONTSIZE.text
-#: ../share/ui/font-list.glade:276
+#: ../share/ui/font-list.glade:513
 #, fuzzy
 msgid "Preview size"
 msgstr "Ingano y'Imyandikire"
 
-#: ../share/ui/font-list.glade:285
+#: ../share/ui/font-list.glade:522
 #, fuzzy
 msgid "Show font name"
 msgstr "Ibiyobora"
 
-# #-#-#-#-#  offmgr.pot (PACKAGE VERSION)  #-#-#-#-#
-# offmgr/source\offapp\dialog\treeopt.src:RID_OFADLG_OPTIONS_TREE_PAGES.SID_GENERAL_OPTIONS.5.text
-# #-#-#-#-#  offmgr.pot (PACKAGE VERSION)  #-#-#-#-#
-# offmgr/source\offapp\dialog\treeopt.src:RID_OFADLG_OPTIONS_TREE_PAGES.SID_SW_EDITOPTIONS.3.text
-# #-#-#-#-#  offmgr.pot (PACKAGE VERSION)  #-#-#-#-#
-# offmgr/source\offapp\dialog\treeopt.src:RID_OFADLG_OPTIONS_TREE_PAGES.SID_SW_ONLINEOPTIONS.2.text
-# #-#-#-#-#  offmgr.pot (PACKAGE VERSION)  #-#-#-#-#
-# offmgr/source\offapp\dialog\treeopt.src:RID_OFADLG_OPTIONS_TREE_PAGES.SID_SC_EDITOPTIONS.3.text
-# #-#-#-#-#  offmgr.pot (PACKAGE VERSION)  #-#-#-#-#
-# offmgr/source\offapp\dialog\treeopt.src:RID_OFADLG_OPTIONS_TREE_PAGES.SID_SD_EDITOPTIONS.3.text
-# #-#-#-#-#  offmgr.pot (PACKAGE VERSION)  #-#-#-#-#
-# offmgr/source\offapp\dialog\treeopt.src:RID_OFADLG_OPTIONS_TREE_PAGES.SID_SD_GRAPHIC_OPTIONS.3.text
-#: ../share/ui/font-list.glade:321 ../share/extensions/jessyink_view.inx:3
-#: ../share/extensions/polyhedron_3d.inx:32
-#, fuzzy
-msgid "View"
-msgstr "Igaragaza"
-
 # 1246
 #. A short text sample for when fonts are arranged in grid
-#: ../share/ui/font-list.glade:374
+#: ../share/ui/font-list.glade:608
 #, fuzzy
 msgctxt "font-sample-text"
 msgid "Aa"
 msgstr "kurema ibihuza"
-
-#: ../share/ui/font-list.glade:471
-#, fuzzy
-msgctxt "loading-fonts"
-msgid "Initializing"
-msgstr "Ingano"
-
-#: ../share/ui/font-list.glade:525
-#, fuzzy
-msgid "<small>256 fonts</small>"
-msgstr "Ikizamuko Byahiswemo"
 
 #: ../share/ui/gradient-edit.glade:35
 #, fuzzy
@@ -58216,6 +58486,24 @@ msgid ""
 "presentation. Please see code.google.com/p/jessyink for more details."
 msgstr ""
 
+# #-#-#-#-#  offmgr.pot (PACKAGE VERSION)  #-#-#-#-#
+# offmgr/source\offapp\dialog\treeopt.src:RID_OFADLG_OPTIONS_TREE_PAGES.SID_GENERAL_OPTIONS.5.text
+# #-#-#-#-#  offmgr.pot (PACKAGE VERSION)  #-#-#-#-#
+# offmgr/source\offapp\dialog\treeopt.src:RID_OFADLG_OPTIONS_TREE_PAGES.SID_SW_EDITOPTIONS.3.text
+# #-#-#-#-#  offmgr.pot (PACKAGE VERSION)  #-#-#-#-#
+# offmgr/source\offapp\dialog\treeopt.src:RID_OFADLG_OPTIONS_TREE_PAGES.SID_SW_ONLINEOPTIONS.2.text
+# #-#-#-#-#  offmgr.pot (PACKAGE VERSION)  #-#-#-#-#
+# offmgr/source\offapp\dialog\treeopt.src:RID_OFADLG_OPTIONS_TREE_PAGES.SID_SC_EDITOPTIONS.3.text
+# #-#-#-#-#  offmgr.pot (PACKAGE VERSION)  #-#-#-#-#
+# offmgr/source\offapp\dialog\treeopt.src:RID_OFADLG_OPTIONS_TREE_PAGES.SID_SD_EDITOPTIONS.3.text
+# #-#-#-#-#  offmgr.pot (PACKAGE VERSION)  #-#-#-#-#
+# offmgr/source\offapp\dialog\treeopt.src:RID_OFADLG_OPTIONS_TREE_PAGES.SID_SD_GRAPHIC_OPTIONS.3.text
+#: ../share/extensions/jessyink_view.inx:3
+#: ../share/extensions/polyhedron_3d.inx:32
+#, fuzzy
+msgid "View"
+msgstr "Igaragaza"
+
 #: ../share/extensions/jessyink_view.inx:9
 #, fuzzy
 msgid "Remove view"
@@ -66633,11 +66921,6 @@ msgstr "Ku ijana"
 #~ msgid "Ma_jor grid line color:"
 #~ msgstr "Ibara"
 
-# Align menu items
-#, fuzzy
-#~ msgid "lines"
-#~ msgstr "Itunganya"
-
 # officecfg/registry\schema\org\openoffice\Office\Common.xcs:....Image.Color.RotationAngle.text
 #, fuzzy
 #~ msgid "<b>Creation</b>"
@@ -67047,11 +67330,6 @@ msgstr "Ku ijana"
 #, fuzzy
 #~ msgid "Text alignment"
 #~ msgstr "Iyinjiza"
-
-# sc/source\ui\drawfunc\objdraw.src:MN_TEXT_ATTR.RID_MN_FORMAT_LINESPACE.text
-#, fuzzy
-#~ msgid "Negative spacing"
-#~ msgstr "Itandukanyamirongo"
 
 # sc/source\ui\drawfunc\objdraw.src:MN_TEXT_ATTR.RID_MN_FORMAT_LINESPACE.text
 #, fuzzy
@@ -67812,10 +68090,6 @@ msgstr "Ku ijana"
 #, fuzzy
 #~ msgid "Switcher style (requires restart):"
 #~ msgstr "Kubika inyandiko"
-
-#, fuzzy
-#~ msgid "Highlights"
-#~ msgstr "Garagaza ibara"
 
 #, fuzzy
 #~ msgctxt "Icon size"
