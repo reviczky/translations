@@ -16,16 +16,16 @@ msgstr ""
 "Project-Id-Version: Inkscape 1.5\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
 "POT-Creation-Date: 2025-12-23 03:08+0000\n"
-"PO-Revision-Date: 2025-12-23 02:55+0000\n"
-"Last-Translator: Grzegorz Szymaszek <gszymaszek@short.pl>\n"
+"PO-Revision-Date: 2025-12-28 02:55+0000\n"
+"Last-Translator: Marcin Floryan <marcin.floryan+gitlab@gmail.com>\n"
 "Language-Team: Polish <https://translate.inkscape.org/projects/inkscape/"
 "master/inkscape/pl/>\n"
 "Language: pl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
-"|| n%100>=20) ? 1 : 2;\n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && "
+"(n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Generator: Weblate 5.14.3\n"
 
 #: ../build/share/filters/filters.svg.h:2
@@ -9551,7 +9551,7 @@ msgstr "Rozdziel"
 
 #: ../src/actions/actions-paths.cpp:256
 msgid "Break selected paths into subpaths"
-msgstr "Rozdziela zaznaczone ścieżki na ścieżki podrzędne"
+msgstr "Rozdziela zaznaczone ścieżki na poszczególne podścieżki"
 
 #: ../src/actions/actions-paths.cpp:257
 msgid "Split Apart"
@@ -16969,8 +16969,8 @@ msgstr "Zszywanie podścieżek"
 msgid ""
 "Draw perpendicular lines between subpaths of a path, like rungs of a ladder"
 msgstr ""
-"Rysowanie linii prostopadłych pomiędzy ścieżkami podrzędnymi ścieżki, takich "
-"jak szczeble drabiny"
+"Rysowanie linii prostopadłych między ścieżkami podrzędna ścieżki, takich jak "
+"szczeble drabiny"
 
 #: ../src/live_effects/effect.cpp:171
 msgctxt "path effect"
@@ -45893,7 +45893,7 @@ msgstr "Importuj plik zapisany w formacie Computer Graphics Metafile (CGM)"
 
 #: ../share/extensions/clean_up_path.inx:3
 msgid "Clean up path"
-msgstr "Wyczyść ścieżkę"
+msgstr "Czyszczenie ścieżki"
 
 #: ../share/extensions/clean_up_path.inx:8
 msgid ""
@@ -45912,16 +45912,15 @@ msgstr ""
 #: ../share/extensions/clean_up_path.inx:12
 msgid ""
 "Interpolate nodes of segments with total length less than specified length"
-msgstr ""
+msgstr "Uprość węzły na odcinkach o łącznej długości mniejszej niż podana"
 
 #: ../share/extensions/clean_up_path.inx:13
 msgid "Minimum segment length"
-msgstr "Minimalna długość segmentu"
+msgstr "Minimalna długość odcinka"
 
 #: ../share/extensions/clean_up_path.inx:14
 msgid "Remove subpaths with total length less than specified length"
-msgstr ""
-"Usuwa ścieżki podrzędne o całkowitej długości mniejszej niż określona długość"
+msgstr "Usuń ścieżki podrzędne o łącznej długości mniejszej niż podana"
 
 #: ../share/extensions/clean_up_path.inx:15
 msgid "Minimum subpath length"
@@ -45930,8 +45929,8 @@ msgstr "Minimalna długość ścieżki podrzędnej"
 #: ../share/extensions/clean_up_path.inx:16
 msgid "Close subpaths where start and end node have a distance of less than"
 msgstr ""
-"Zamyka ścieżki podrzędne mające węzły początku i końca w odległości "
-"mniejszej niż"
+"Zamknij ścieżki podrzędne, jeśli odległość między początkiem a końcem jest "
+"mniejsza niż"
 
 #: ../share/extensions/clean_up_path.inx:17
 #: ../share/extensions/clean_up_path.inx:19
@@ -45941,30 +45940,24 @@ msgstr "Limit"
 #: ../share/extensions/clean_up_path.inx:18
 msgid "Join end nodes of separate subpaths where distance less than"
 msgstr ""
-"Łączy końcowe węzły osobnych ścieżek podrzędnych gdy odległość jest mniejsza "
-"niż"
+"Połącz węzły końcowe oddzielnych ścieżek podrzędnych, jeśli odległość jest "
+"mniejsza niż"
 
 #: ../share/extensions/clean_up_path.inx:20
 msgid "Allow reversing direction of subpaths"
-msgstr ""
+msgstr "Zezwalaj na odwracanie kierunku ścieżek podrzędnych"
 
 #: ../share/extensions/clean_up_path.inx:21
-#, fuzzy
-#| msgid "Join subpaths"
 msgid "Join subpaths by"
-msgstr "Dołączanie ścieżek podrzędnych"
+msgstr "Łącz ścieżki podrzędne poprzez"
 
 #: ../share/extensions/clean_up_path.inx:22
-#, fuzzy
-#| msgid "Interpolation steps:"
 msgid "interpolating nodes"
-msgstr "Kroki interpolacji:"
+msgstr "uśrednianie węzłów"
 
 #: ../share/extensions/clean_up_path.inx:23
-#, fuzzy
-#| msgid "Straighten segments"
 msgid "adding straight line segment"
-msgstr "Wyprostuj odcinki"
+msgstr "dodawanie odcinka prostego"
 
 #: ../share/extensions/clean_up_path.inx:25
 msgid ""
@@ -45993,6 +45986,17 @@ msgid ""
 "To combine paths, select them and press Ctrl+K. \n"
 "            "
 msgstr ""
+"\n"
+"Rozszerzenie zostało pierwotnie stworzone aby czyścić ścieżki na użytek "
+"ploterów/wycinarek poprzez usuwanie nadmiarowych węzłów oraz drobnych przerw."
+"\n"
+"\n"
+"Powielone węzły (o dokładnie tych samych współrzędnych) oraz ścieżki "
+"podrzędne o zerowej długości są zawsze usuwane.\n"
+"Aby połączyć ścieżki, upewnij się, że rozważane ścieżki są już scalone "
+"(są ścieżkami podrzędnymi tej samej ścieżki).\n"
+"Aby scalić ścieżki, wybierz je na następnie naciśnij Ctrl+K. \n"
+"            "
 
 #: ../share/extensions/color_blackandwhite.inx:3
 msgid "Black and White"
@@ -49882,7 +49886,7 @@ msgstr "Zapis w XAML"
 
 #: ../share/extensions/other/extension-xaml/inkxaml/svg2xaml.inx:5
 msgid "Export framework:"
-msgstr "Struktura eksportu:"
+msgstr "Narzędzie eksportu:"
 
 #: ../share/extensions/other/extension-xaml/inkxaml/svg2xaml.inx:9
 msgid "Export mode:"
