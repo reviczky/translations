@@ -32,7 +32,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2025-12-23 03:08+0000\n"
+"POT-Creation-Date: 2025-12-29 01:26+0000\n"
 "PO-Revision-Date: 2025-02-22 16:14+0200\n"
 "Last-Translator: \n"
 "Language-Team: Catalan <gnome@llistes.softcatala.org>\n"
@@ -11393,7 +11393,7 @@ msgstr "Tradueix els objectes seleccionats (dx,dy)"
 
 #: ../src/actions/actions-transform.cpp:144
 #: ../src/actions/actions-transform.cpp:149 ../src/selection.cpp:269
-#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:812
+#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
 msgid "Rotate"
 msgstr "Gira"
 
@@ -11404,7 +11404,7 @@ msgstr "Gira els objectes seleccionats per graus"
 #: ../src/actions/actions-transform.cpp:145
 #: ../src/live_effects/lpe-measure-segments.cpp:84
 #: ../src/live_effects/lpe-sketch.cpp:55 ../src/seltrans.cpp:488
-#: ../src/ui/dialog/transformation.cpp:788
+#: ../src/ui/dialog/transformation.cpp:816
 #: ../share/ui/page-properties.glade:404 ../share/ui/pattern-edit.glade:272
 #: ../share/ui/toolbar-pencil.ui:232 ../share/ui/toolbar-spray.ui:203
 #: ../share/extensions/interp_att_g.inx:10
@@ -24110,7 +24110,7 @@ msgid "Move horizontally"
 msgstr "Mou horitzontalment"
 
 #: ../src/selection-chemistry.cpp:2237 ../src/selection-chemistry.cpp:2282
-#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:727
+#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:755
 msgid "Move"
 msgstr "Mou"
 
@@ -24424,7 +24424,7 @@ msgstr "Gira 90° sentit horari"
 msgid "Rotate 90° CCW"
 msgstr "Gira 90° sentit antihorari"
 
-#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:906
+#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:934
 msgid "Skew"
 msgstr "Inclinació"
 
@@ -27207,7 +27207,7 @@ msgstr "Font de llum nova"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1283
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1402
-#: ../src/ui/dialog/guides.cpp:298
+#: ../src/ui/dialog/guides.cpp:298 ../src/ui/dialog/transformation.cpp:80
 msgid "_Duplicate"
 msgstr "_Duplica"
 
@@ -32728,7 +32728,7 @@ msgstr "Modifica la posició del nus"
 #: ../src/ui/dialog/knot-properties.cpp:97
 #: ../src/ui/dialog/layer-properties.cpp:213
 #: ../src/ui/dialog/lpe-powerstroke-properties.cpp:93
-#: ../src/ui/dialog/transformation.cpp:104
+#: ../src/ui/dialog/transformation.cpp:106
 msgid "_Move"
 msgstr "_Mou"
 
@@ -33988,7 +33988,7 @@ msgid "A_ngle:"
 msgstr "A_ngle:"
 
 #: ../src/ui/dialog/transformation.cpp:57
-#: ../src/ui/dialog/transformation.cpp:1021
+#: ../src/ui/dialog/transformation.cpp:1030
 msgid "Rotation angle (positive = counterclockwise)"
 msgstr "Angle de gir (positiu = sentit antihorari)"
 
@@ -34048,7 +34048,7 @@ msgstr "Aplica per separat a cada _objecte"
 msgid "Edit c_urrent matrix"
 msgstr "Edita la matri_u actual"
 
-#: ../src/ui/dialog/transformation.cpp:89
+#: ../src/ui/dialog/transformation.cpp:91
 msgid ""
 "Add the specified relative displacement to the current position; otherwise, "
 "edit the current absolute position directly"
@@ -34056,11 +34056,11 @@ msgstr ""
 "Afegeix el desplaçament relatiu especificat a la posició actual; en cas "
 "contrari edita directament la posició absoluta actual"
 
-#: ../src/ui/dialog/transformation.cpp:92
+#: ../src/ui/dialog/transformation.cpp:94
 msgid "Preserve the width/height ratio of the scaled objects"
 msgstr "Conserva la relació d'amplada/alçada dels objectes escalats"
 
-#: ../src/ui/dialog/transformation.cpp:95
+#: ../src/ui/dialog/transformation.cpp:97
 msgid ""
 "Apply the scale/rotate/skew to each selected object separately; otherwise, "
 "transform the selection as a whole"
@@ -34068,7 +34068,7 @@ msgstr ""
 "Aplica escala/gira/torça a cada objecte seleccionat per separat; en cas "
 "contrari, transforma la selecció en conjunt"
 
-#: ../src/ui/dialog/transformation.cpp:98
+#: ../src/ui/dialog/transformation.cpp:100
 msgid ""
 "Edit the current transform= matrix; otherwise, post-multiply transform= by "
 "this matrix"
@@ -34076,43 +34076,49 @@ msgstr ""
 "Edita la matriu actual de transformació; en cas contrari, multiplica després "
 "la transformació per aquesta matriu"
 
-#: ../src/ui/dialog/transformation.cpp:108
+#: ../src/ui/dialog/transformation.cpp:110
 msgid "_Scale"
 msgstr "E_scala"
 
-#: ../src/ui/dialog/transformation.cpp:112
+#: ../src/ui/dialog/transformation.cpp:114
 msgid "_Rotate"
 msgstr "Gi_ra"
 
-#: ../src/ui/dialog/transformation.cpp:116
+#: ../src/ui/dialog/transformation.cpp:118
 msgid "Ske_w"
 msgstr "_Torç"
 
-#: ../src/ui/dialog/transformation.cpp:120
+#: ../src/ui/dialog/transformation.cpp:122
 msgid "Matri_x"
 msgstr "Matr_iu"
 
-#: ../src/ui/dialog/transformation.cpp:149
+#: ../src/ui/dialog/transformation.cpp:152
 msgid "Reset the values on the current tab to defaults"
 msgstr "Reinicia els valors en la pestanya actual als valors per defecte"
 
-#: ../src/ui/dialog/transformation.cpp:155
+#: ../src/ui/dialog/transformation.cpp:158
+#, fuzzy
+msgid "Duplicate selection and apply transformation to the copy"
+msgstr ""
+"Duplica els objectes seleccionats i torna a aplicar la darrera transformació"
+
+#: ../src/ui/dialog/transformation.cpp:164
 msgid "Apply transformation to selection"
 msgstr "Aplica la transformació a la selecció"
 
-#: ../src/ui/dialog/transformation.cpp:284
+#: ../src/ui/dialog/transformation.cpp:312
 msgid "Rotate in a counterclockwise direction"
 msgstr "Gira en sentit antihorari"
 
-#: ../src/ui/dialog/transformation.cpp:288
+#: ../src/ui/dialog/transformation.cpp:316
 msgid "Rotate in a clockwise direction"
 msgstr "Gira en sentit horari"
 
-#: ../src/ui/dialog/transformation.cpp:343
+#: ../src/ui/dialog/transformation.cpp:363
 msgid "E and F units"
 msgstr "Unitats E i F"
 
-#: ../src/ui/dialog/transformation.cpp:450
+#: ../src/ui/dialog/transformation.cpp:470
 msgid ""
 "<small><a href=\"https://www.w3.org/TR/SVG11/"
 "coords.html#TransformMatrixDefined\">2D transformation matrix</a> that "
@@ -34124,21 +34130,21 @@ msgstr ""
 "combina la traducció (E,F), escala (A,D), rotació (A-D) i inclinació (B,C).</"
 "small>"
 
-#: ../src/ui/dialog/transformation.cpp:826
-#: ../src/ui/dialog/transformation.cpp:837
 #: ../src/ui/dialog/transformation.cpp:854
-#: ../src/ui/dialog/transformation.cpp:874
-#: ../src/ui/dialog/transformation.cpp:885
-#: ../src/ui/dialog/transformation.cpp:898
-#: ../src/ui/dialog/transformation.cpp:920
+#: ../src/ui/dialog/transformation.cpp:865
+#: ../src/ui/dialog/transformation.cpp:882
+#: ../src/ui/dialog/transformation.cpp:902
+#: ../src/ui/dialog/transformation.cpp:913
+#: ../src/ui/dialog/transformation.cpp:926
+#: ../src/ui/dialog/transformation.cpp:941
 msgid "Transform matrix is singular, <b>not used</b>."
 msgstr "La transformació de la matriu és singular, <b>no s'utilitza</b>."
 
-#: ../src/ui/dialog/transformation.cpp:934
+#: ../src/ui/dialog/transformation.cpp:959
 msgid "Edit transformation matrix"
 msgstr "Edita la matriu de transformació"
 
-#: ../src/ui/dialog/transformation.cpp:1028
+#: ../src/ui/dialog/transformation.cpp:1037
 msgid "Rotation angle (positive = clockwise)"
 msgstr "Angle de gir (positiu = sentit horari)"
 
@@ -42665,7 +42671,7 @@ msgstr ""
 msgid "Font name"
 msgstr "Exemple de tipus de lletra"
 
-#: ../share/ui/font-list.glade:57 ../org.inkscape.Inkscape.appdata.xml.in:71
+#: ../share/ui/font-list.glade:57 ../org.inkscape.Inkscape.appdata.xml.in:73
 msgid "Font collections"
 msgstr "Col·leccions de tipus de lletra"
 
@@ -56067,185 +56073,185 @@ msgstr ""
 "camins, o dibuixar mapes de bits. Mantenim també una comunitat d'usuaris i "
 "desenvolupadors activa al voltant del seu desenvolupament comunitari."
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:46
+#: ../org.inkscape.Inkscape.appdata.xml.in:48
 msgid "Editing a Flatpak Logo"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:50
+#: ../org.inkscape.Inkscape.appdata.xml.in:52
 #, fuzzy
 #| msgid "Multiple gradients"
 msgid "Multipage editing"
 msgstr "Múltiples degradats"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:54
+#: ../org.inkscape.Inkscape.appdata.xml.in:56
 #, fuzzy
 #| msgid "Getting started with Inkscape"
 msgid "Editing with Inkscape"
 msgstr "Començar amb Inkscape"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:58
+#: ../org.inkscape.Inkscape.appdata.xml.in:60
 #, fuzzy
 #| msgid "Enable gradient editing"
 msgid "Gradient editing"
 msgstr "Habilita l'edició de degradats"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:64
+#: ../org.inkscape.Inkscape.appdata.xml.in:66
 msgid "Inkscape 1.3"
 msgstr "Inkscape 1.3"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:66
+#: ../org.inkscape.Inkscape.appdata.xml.in:68
 msgid "Shape builder tool"
 msgstr "Eina de construcció de formes"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:67
+#: ../org.inkscape.Inkscape.appdata.xml.in:69
 msgid "On-canvas pattern editing"
 msgstr "Edició de patrons en el llenç"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:68
+#: ../org.inkscape.Inkscape.appdata.xml.in:70
 msgid "Pattern editor"
 msgstr "Editor de patrons"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:69
+#: ../org.inkscape.Inkscape.appdata.xml.in:71
 msgid "Pages margins and bleed"
 msgstr "Marges de pàgines i sagnat"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:70
+#: ../org.inkscape.Inkscape.appdata.xml.in:72
 msgid "Document resources dialog"
 msgstr "Diàleg de recursos del document"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:72
+#: ../org.inkscape.Inkscape.appdata.xml.in:74
 msgid "Syntax highlighting in XML Editor"
 msgstr "Ressaltat de la sintaxi a l'editor XML"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:73
+#: ../org.inkscape.Inkscape.appdata.xml.in:75
 msgid "LPE dialog user interface redesign"
 msgstr "Redisseny de la interfície d'usuari del diàleg LPE"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:74
+#: ../org.inkscape.Inkscape.appdata.xml.in:76
 msgid "Lots of performance improvements and bugfixes"
 msgstr "Moltes millores de rendiment i correccions d'errors"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:81
+#: ../org.inkscape.Inkscape.appdata.xml.in:83
 msgid "Inkscape 1.2"
 msgstr "Inkscape 1.2"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:83
+#: ../org.inkscape.Inkscape.appdata.xml.in:85
 msgid "Multiple pages support"
 msgstr "Suport per a múltiples pàgines"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:84
+#: ../org.inkscape.Inkscape.appdata.xml.in:86
 msgid "Editable markers and dash patterns"
 msgstr "Marcadors i patrons de ratlles editables"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:85
+#: ../org.inkscape.Inkscape.appdata.xml.in:87
 msgid "On-canvas alignment and snapping"
 msgstr "Alineació i ajustament al llenç"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:86
+#: ../org.inkscape.Inkscape.appdata.xml.in:88
 msgid "Selectable origin for numerical transforms"
 msgstr "Origen seleccionable per a les transformacions numèriques"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:87
+#: ../org.inkscape.Inkscape.appdata.xml.in:89
 msgid "Single dialog for alignment options"
 msgstr "Un únic diàleg per a les opcions d'alineació"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:88
+#: ../org.inkscape.Inkscape.appdata.xml.in:90
 msgid "Gradient editing in Fill and Stroke dialog"
 msgstr "Edició del degradat en el diàleg Emplena i traça"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:89
+#: ../org.inkscape.Inkscape.appdata.xml.in:91
 msgid "Layers and Objects dialog merged"
 msgstr "Diàleg de capes i objectes fusionats"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:90
+#: ../org.inkscape.Inkscape.appdata.xml.in:92
 msgid "New UI for Snap settings"
 msgstr "IU nova per a la configuració Snap"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:91
+#: ../org.inkscape.Inkscape.appdata.xml.in:93
 msgid "More customization options"
 msgstr "Més opcions de personalització"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:92
+#: ../org.inkscape.Inkscape.appdata.xml.in:94
 msgid "Various performance improvements and bugfixes"
 msgstr "Diverses millores de rendiment i correccions d'errors"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:99
+#: ../org.inkscape.Inkscape.appdata.xml.in:101
 msgid "Inkscape 1.1"
 msgstr "Inkscape 1.1"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:101
+#: ../org.inkscape.Inkscape.appdata.xml.in:103
 msgid "Welcome dialog"
 msgstr "Diàleg de benvinguda"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:102
+#: ../org.inkscape.Inkscape.appdata.xml.in:104
 msgid "Command palette to search for functions"
 msgstr "Paleta d'ordres per a cercar funcions"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:103
+#: ../org.inkscape.Inkscape.appdata.xml.in:105
 msgid "Copypaste parts of paths"
 msgstr "Copia i enganxa les parts dels camins"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:104
+#: ../org.inkscape.Inkscape.appdata.xml.in:106
 msgid "Complete rework of the dialog docking system"
 msgstr "Reelaboració completa del sistema d'acoblament de diàlegs"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:105
+#: ../org.inkscape.Inkscape.appdata.xml.in:107
 msgid "New outline overlay mode"
 msgstr "Nou mode de superposició del contorn"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:106
+#: ../org.inkscape.Inkscape.appdata.xml.in:108
 msgid "Search field in Preferences dialog"
 msgstr "Camp de cerca al diàleg de preferències"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:107
+#: ../org.inkscape.Inkscape.appdata.xml.in:109
 msgid "Improved Export PNG dialog"
 msgstr "Diàleg millorat d'exportació PNG"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:108
+#: ../org.inkscape.Inkscape.appdata.xml.in:110
 msgid "Ability to directly export JPG, TIFF, optimized PNG, and WebP"
 msgstr "Capacitat per a exportar directament JPG, TIFF, PNG optimitzat i WebP"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:109
+#: ../org.inkscape.Inkscape.appdata.xml.in:111
 msgid "Paste now pastes directly above selected object"
 msgstr "Enganxa ara enganxa directament sobre l'objecte seleccionat"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:110
+#: ../org.inkscape.Inkscape.appdata.xml.in:112
 msgid "Beta Extension Manager"
 msgstr "Gestor d'extensions beta"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:117
+#: ../org.inkscape.Inkscape.appdata.xml.in:119
 msgid "Inkscape 1.0"
 msgstr "Inkscape 1.0"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:119
+#: ../org.inkscape.Inkscape.appdata.xml.in:121
 msgid "Theming support and more new customization options"
 msgstr "Suport de temes i més opcions noves de personalització"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:120
+#: ../org.inkscape.Inkscape.appdata.xml.in:122
 msgid "Better HiDPI (high resolution) screen support"
 msgstr "Millor suport de pantalla HiDPI (alta resolució)"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:121
+#: ../org.inkscape.Inkscape.appdata.xml.in:123
 msgid "Native support for macOS with a signed and notarized .dmg file"
 msgstr "Suport natiu per al macOS amb un fitxer .dmg signat i anotat"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:122
+#: ../org.inkscape.Inkscape.appdata.xml.in:124
 msgid "Coordinate origin in top left corner by default"
 msgstr "Origen de les coordenades a la cantonada superior esquerra per defecte"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:123
+#: ../org.inkscape.Inkscape.appdata.xml.in:125
 msgid "Canvas rotation and mirroring"
 msgstr "Rotació i mirall del llenç"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:124
+#: ../org.inkscape.Inkscape.appdata.xml.in:126
 msgid "On-Canvas alignment of objects"
 msgstr "Alineació dels objectes al llenç"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:125
+#: ../org.inkscape.Inkscape.appdata.xml.in:127
 msgid "Split view and X-Ray modes"
 msgstr "Divideix la vista i modes raigs X"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:126
+#: ../org.inkscape.Inkscape.appdata.xml.in:128
 msgid ""
 "PowerPencil for drawing editable, variable width strokes with a pressure "
 "sensitive graphics tablet"
@@ -56253,24 +56259,24 @@ msgstr ""
 "PowerPencil per a dibuixar traços d'amplada variable editables amb una "
 "tauleta gràfica sensible a la pressió"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:127
+#: ../org.inkscape.Inkscape.appdata.xml.in:129
 msgid "New PNG export options"
 msgstr "Noves opcions d'exportació PNG"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:128
+#: ../org.inkscape.Inkscape.appdata.xml.in:130
 msgid "Integrated centerline tracing for vectorizing line drawings"
 msgstr ""
 "Traçat integrat de la línia central per als dibuixos de línies vectorials"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:129
+#: ../org.inkscape.Inkscape.appdata.xml.in:131
 msgid "Searchable Symbols dialog"
 msgstr "Diàleg de símbols cercables"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:130
+#: ../org.inkscape.Inkscape.appdata.xml.in:132
 msgid "New Live Path Effect (LPE) selection dialog"
 msgstr "Diàleg de selecció Efecte nou del camí viu (LPE)"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:131
+#: ../org.inkscape.Inkscape.appdata.xml.in:133
 msgid ""
 "New Corners (Fillet/chamfer) LPE, (lossless) Boolean Operation LPE "
 "(experimental), Offset LPE and Measure Segments LPE (and more!)"
@@ -56278,7 +56284,7 @@ msgstr ""
 "Cantonades noves (Fillet/chamfer) LPE, (sense pèrdua) Operació booleana LPE "
 "(experimental), Desplaçament LPE i Mesura els segments LPE (i més!)"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:132
+#: ../org.inkscape.Inkscape.appdata.xml.in:134
 msgid ""
 "Path operations, deselection of a large number of paths as well as grouping/"
 "ungrouping are much faster now"
@@ -56286,11 +56292,11 @@ msgstr ""
 "Les operacions de camins, la selecció d'un gran nombre de camins, així com "
 "l'agrupació i desagrupament són molt més ràpides ara"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:133
+#: ../org.inkscape.Inkscape.appdata.xml.in:135
 msgid "Much improved text line-height settings"
 msgstr "Configuració de l'alçada de línia de text molt millorada"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:134
+#: ../org.inkscape.Inkscape.appdata.xml.in:136
 #, fuzzy
 #| msgid ""
 #| "Variable fonts support (only if compiled with pango library version &gt;= "
@@ -56302,11 +56308,11 @@ msgstr ""
 "Permet tipus de lletra variables (només si es compila amb la versió de la "
 "biblioteca de pango &gt;= 1.41.1)"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:135
+#: ../org.inkscape.Inkscape.appdata.xml.in:137
 msgid "Browser-compatible flowed text"
 msgstr "Text flotant compatible amb el navegador"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:136
+#: ../org.inkscape.Inkscape.appdata.xml.in:138
 msgid ""
 "Extensions programming interface updated, with many new options - Note: this "
 "introduces breaking changes, some third-party extensions will have to be "
@@ -56317,96 +56323,96 @@ msgstr ""
 "algunes extensions de tercers s'hauran d'actualitzar per treballar amb "
 "l'Inkscape 1.0"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:137
+#: ../org.inkscape.Inkscape.appdata.xml.in:139
 msgid "Python 3 support for extensions"
 msgstr "Implementació del Python 3 per a les extensions"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:145
+#: ../org.inkscape.Inkscape.appdata.xml.in:147
 msgid "Bugfix release"
 msgstr "Versió de correcció d'errors"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:146
+#: ../org.inkscape.Inkscape.appdata.xml.in:148
 msgid "More python3 compatibility for extensions"
 msgstr "Més compatibilitat amb python3 per a extensions"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:153
-#: ../org.inkscape.Inkscape.appdata.xml.in:166
-#: ../org.inkscape.Inkscape.appdata.xml.in:179
+#: ../org.inkscape.Inkscape.appdata.xml.in:155
+#: ../org.inkscape.Inkscape.appdata.xml.in:168
+#: ../org.inkscape.Inkscape.appdata.xml.in:181
 msgid "New 0.92.x bugfix release."
 msgstr "Nova versió de correcció d'errors 0.92.x."
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:155
+#: ../org.inkscape.Inkscape.appdata.xml.in:157
 msgid "Improvements to the align and distribute tool"
 msgstr "Millores a l'eina d'alineació i distribució"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:156
+#: ../org.inkscape.Inkscape.appdata.xml.in:158
 msgid "Support for piping standard input and output"
 msgstr "Compatibilitat per a l'entrada i la sortida estàndard amb canonades"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:157
+#: ../org.inkscape.Inkscape.appdata.xml.in:159
 msgid "The color slider can be constrained to stepped values"
 msgstr "El control lliscant de color es pot restringir als valors esglaonats"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:158
+#: ../org.inkscape.Inkscape.appdata.xml.in:160
 msgid "Performance improvements"
 msgstr "Millores de rendiment"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:159
-#: ../org.inkscape.Inkscape.appdata.xml.in:172
+#: ../org.inkscape.Inkscape.appdata.xml.in:161
+#: ../org.inkscape.Inkscape.appdata.xml.in:174
 msgid "And many more bugfixes"
 msgstr "I moltes més esmenes d'errors"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:168
+#: ../org.inkscape.Inkscape.appdata.xml.in:170
 msgid "New command-line options to control page size when exporting to SVG"
 msgstr ""
 "Noves opcions de la línia d'ordres per a controlar la mida de la pàgina en "
 "exportar a SVG"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:169
+#: ../org.inkscape.Inkscape.appdata.xml.in:171
 msgid "Support for left-to-right languages in the text tool"
 msgstr "Suport per a les llengües d'esquerra a dreta a l'eina de text"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:170
+#: ../org.inkscape.Inkscape.appdata.xml.in:172
 msgid "Improvements to the circle/ellipse/arc tool"
 msgstr "Millores a l'eina cercle/el·lipse/arc"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:171
+#: ../org.inkscape.Inkscape.appdata.xml.in:173
 msgid "Support for multi-line text when exporting to PDF+LaTeX"
 msgstr "Suport per a text multilínia en exportar a PDF+LaTeX"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:181
+#: ../org.inkscape.Inkscape.appdata.xml.in:183
 msgid "Better importing and exporting"
 msgstr "Millor importació i exportació"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:182
+#: ../org.inkscape.Inkscape.appdata.xml.in:184
 msgid "Greater stability when printing on Windows"
 msgstr "Una major estabilitat en imprimir en Windows"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:183
+#: ../org.inkscape.Inkscape.appdata.xml.in:185
 msgid "Improved fill and stroke HSL color selection"
 msgstr "Millora de la selecció de color HSL per a emplenat i traç"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:184
+#: ../org.inkscape.Inkscape.appdata.xml.in:186
 msgid "Greater stability when reverting and saving files"
 msgstr "Una major estabilitat en revertir i desar fitxers"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:185
+#: ../org.inkscape.Inkscape.appdata.xml.in:187
 msgid "An additional handle at the center of shapes"
 msgstr "Una nansa addicional al centre de les formes"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:186
+#: ../org.inkscape.Inkscape.appdata.xml.in:188
 msgid "A command line option for updating the file's DPI"
 msgstr "Una opció de la línia d'ordres per a actualitzar els DPI del fitxer"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:187
+#: ../org.inkscape.Inkscape.appdata.xml.in:189
 msgid "Improvements to user-defined shortcuts"
 msgstr "Millores a les dreceres definides per l'usuari"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:188
+#: ../org.inkscape.Inkscape.appdata.xml.in:190
 msgid "Migration to Gitlab to make contribution easier"
 msgstr "Migració al Gitlab per a facilitar les contribucions"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:189
+#: ../org.inkscape.Inkscape.appdata.xml.in:191
 msgid "And many more bugfixes!"
 msgstr "I moltes més correccions d'errors!"
 

@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2025-12-23 03:08+0000\n"
+"POT-Creation-Date: 2025-12-29 01:26+0000\n"
 "PO-Revision-Date: 2025-05-11 15:07+0000\n"
 "Last-Translator: Adam Belis <adam.belis@gmail.com>\n"
 "Language-Team: Slovak <https://translate.inkscape.org/projects/inkscape/"
@@ -10764,7 +10764,7 @@ msgstr "Rozmiestniť zvolené objekty"
 
 #: ../src/actions/actions-transform.cpp:144
 #: ../src/actions/actions-transform.cpp:149 ../src/selection.cpp:269
-#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:812
+#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
 msgid "Rotate"
 msgstr "Otočiť"
 
@@ -10775,7 +10775,7 @@ msgstr "Otoč označené objekty o stupne"
 #: ../src/actions/actions-transform.cpp:145
 #: ../src/live_effects/lpe-measure-segments.cpp:84
 #: ../src/live_effects/lpe-sketch.cpp:55 ../src/seltrans.cpp:488
-#: ../src/ui/dialog/transformation.cpp:788
+#: ../src/ui/dialog/transformation.cpp:816
 #: ../share/ui/page-properties.glade:404 ../share/ui/pattern-edit.glade:272
 #: ../share/ui/toolbar-pencil.ui:232 ../share/ui/toolbar-spray.ui:203
 #: ../share/extensions/interp_att_g.inx:10
@@ -23299,7 +23299,7 @@ msgid "Move horizontally"
 msgstr "Presunúť vodorovne"
 
 #: ../src/selection-chemistry.cpp:2237 ../src/selection-chemistry.cpp:2282
-#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:727
+#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:755
 msgid "Move"
 msgstr "Presunúť"
 
@@ -23618,7 +23618,7 @@ msgstr "Otočiť o +90°"
 msgid "Rotate 90° CCW"
 msgstr "Otočiť o -90°"
 
-#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:906
+#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:934
 msgid "Skew"
 msgstr "Skosenie"
 
@@ -26416,7 +26416,7 @@ msgstr "Nový zdroj svetla"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1283
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1402
-#: ../src/ui/dialog/guides.cpp:298
+#: ../src/ui/dialog/guides.cpp:298 ../src/ui/dialog/transformation.cpp:80
 msgid "_Duplicate"
 msgstr "_Duplikovať"
 
@@ -31807,7 +31807,7 @@ msgstr "Zmeniť pozíciu uzla"
 #: ../src/ui/dialog/knot-properties.cpp:97
 #: ../src/ui/dialog/layer-properties.cpp:213
 #: ../src/ui/dialog/lpe-powerstroke-properties.cpp:93
-#: ../src/ui/dialog/transformation.cpp:104
+#: ../src/ui/dialog/transformation.cpp:106
 msgid "_Move"
 msgstr "_Presunúť"
 
@@ -33020,7 +33020,7 @@ msgid "A_ngle:"
 msgstr "_Uhol:"
 
 #: ../src/ui/dialog/transformation.cpp:57
-#: ../src/ui/dialog/transformation.cpp:1021
+#: ../src/ui/dialog/transformation.cpp:1030
 msgid "Rotation angle (positive = counterclockwise)"
 msgstr "Uhol otáčania (kladný = proti smeru hodinových ručičiek)"
 
@@ -33081,7 +33081,7 @@ msgstr "Použiť na každý _objekt zvlášť"
 msgid "Edit c_urrent matrix"
 msgstr "Upravovať _aktuálnu maticu"
 
-#: ../src/ui/dialog/transformation.cpp:89
+#: ../src/ui/dialog/transformation.cpp:91
 msgid ""
 "Add the specified relative displacement to the current position; otherwise, "
 "edit the current absolute position directly"
@@ -33089,11 +33089,11 @@ msgstr ""
 "Pridať určený relatívny posun k súčasnej polohe; inak priamo upravovať "
 "súčasnú absolútnu polohu"
 
-#: ../src/ui/dialog/transformation.cpp:92
+#: ../src/ui/dialog/transformation.cpp:94
 msgid "Preserve the width/height ratio of the scaled objects"
 msgstr "Zachovať pomer šírky a výšky objektov, ktorým sa mení mierka"
 
-#: ../src/ui/dialog/transformation.cpp:95
+#: ../src/ui/dialog/transformation.cpp:97
 msgid ""
 "Apply the scale/rotate/skew to each selected object separately; otherwise, "
 "transform the selection as a whole"
@@ -33101,7 +33101,7 @@ msgstr ""
 "Použiť zmenu mierky/otočenie/skosenie na každý vybraný objekt zvlášť; inak "
 "transformovať výber ako celok"
 
-#: ../src/ui/dialog/transformation.cpp:98
+#: ../src/ui/dialog/transformation.cpp:100
 msgid ""
 "Edit the current transform= matrix; otherwise, post-multiply transform= by "
 "this matrix"
@@ -33109,43 +33109,49 @@ msgstr ""
 "Upravovať súčasnú maticu transform=; inak vynásobí súčasnú transform= maticu "
 "touto maticou"
 
-#: ../src/ui/dialog/transformation.cpp:108
+#: ../src/ui/dialog/transformation.cpp:110
 msgid "_Scale"
 msgstr "_Zmeniť mierku"
 
-#: ../src/ui/dialog/transformation.cpp:112
+#: ../src/ui/dialog/transformation.cpp:114
 msgid "_Rotate"
 msgstr "_Otočiť"
 
-#: ../src/ui/dialog/transformation.cpp:116
+#: ../src/ui/dialog/transformation.cpp:118
 msgid "Ske_w"
 msgstr "_Skosiť"
 
-#: ../src/ui/dialog/transformation.cpp:120
+#: ../src/ui/dialog/transformation.cpp:122
 msgid "Matri_x"
 msgstr "_Matica"
 
-#: ../src/ui/dialog/transformation.cpp:149
+#: ../src/ui/dialog/transformation.cpp:152
 msgid "Reset the values on the current tab to defaults"
 msgstr "Nastaviť hodnoty v súčasnej záložke na štandardné"
 
-#: ../src/ui/dialog/transformation.cpp:155
+#: ../src/ui/dialog/transformation.cpp:158
+#, fuzzy
+#| msgid "Duplicate selected objects and reapply last transformation"
+msgid "Duplicate selection and apply transformation to the copy"
+msgstr "Zduplikuj Objekty a zopakuj poslednú transformáciu"
+
+#: ../src/ui/dialog/transformation.cpp:164
 msgid "Apply transformation to selection"
 msgstr "Použiť transformáciu na výber"
 
-#: ../src/ui/dialog/transformation.cpp:284
+#: ../src/ui/dialog/transformation.cpp:312
 msgid "Rotate in a counterclockwise direction"
 msgstr "Otočenie proti smeru hodinových ručičiek"
 
-#: ../src/ui/dialog/transformation.cpp:288
+#: ../src/ui/dialog/transformation.cpp:316
 msgid "Rotate in a clockwise direction"
 msgstr "Otočenie v smere hodinových ručičiek"
 
-#: ../src/ui/dialog/transformation.cpp:343
+#: ../src/ui/dialog/transformation.cpp:363
 msgid "E and F units"
 msgstr "E a F jedotky"
 
-#: ../src/ui/dialog/transformation.cpp:450
+#: ../src/ui/dialog/transformation.cpp:470
 msgid ""
 "<small><a href=\"https://www.w3.org/TR/SVG11/"
 "coords.html#TransformMatrixDefined\">2D transformation matrix</a> that "
@@ -33153,21 +33159,21 @@ msgid ""
 "</small>"
 msgstr ""
 
-#: ../src/ui/dialog/transformation.cpp:826
-#: ../src/ui/dialog/transformation.cpp:837
 #: ../src/ui/dialog/transformation.cpp:854
-#: ../src/ui/dialog/transformation.cpp:874
-#: ../src/ui/dialog/transformation.cpp:885
-#: ../src/ui/dialog/transformation.cpp:898
-#: ../src/ui/dialog/transformation.cpp:920
+#: ../src/ui/dialog/transformation.cpp:865
+#: ../src/ui/dialog/transformation.cpp:882
+#: ../src/ui/dialog/transformation.cpp:902
+#: ../src/ui/dialog/transformation.cpp:913
+#: ../src/ui/dialog/transformation.cpp:926
+#: ../src/ui/dialog/transformation.cpp:941
 msgid "Transform matrix is singular, <b>not used</b>."
 msgstr "Transformačná matica je singulárna, <b>nepoužitá</b>."
 
-#: ../src/ui/dialog/transformation.cpp:934
+#: ../src/ui/dialog/transformation.cpp:959
 msgid "Edit transformation matrix"
 msgstr "Upraviť transformačnú maticu"
 
-#: ../src/ui/dialog/transformation.cpp:1028
+#: ../src/ui/dialog/transformation.cpp:1037
 msgid "Rotation angle (positive = clockwise)"
 msgstr "Uhol otáčania (kladný = proti smeru hodinových ručičiek)"
 
@@ -41603,7 +41609,7 @@ msgstr ""
 msgid "Font name"
 msgstr "Meno písma"
 
-#: ../share/ui/font-list.glade:57 ../org.inkscape.Inkscape.appdata.xml.in:71
+#: ../share/ui/font-list.glade:57 ../org.inkscape.Inkscape.appdata.xml.in:73
 #, fuzzy
 msgid "Font collections"
 msgstr "Výber písma"
@@ -54874,365 +54880,365 @@ msgstr ""
 "snažíme udržiavať prosperujúcu komunitu používateľov a vývojárov pomocou "
 "otvoreného, komunitne orientovaného vývoja."
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:46
+#: ../org.inkscape.Inkscape.appdata.xml.in:48
 msgid "Editing a Flatpak Logo"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:50
+#: ../org.inkscape.Inkscape.appdata.xml.in:52
 #, fuzzy
 #| msgid "Multiple gradients"
 msgid "Multipage editing"
 msgstr "Viaceré farebné prechody"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:54
+#: ../org.inkscape.Inkscape.appdata.xml.in:56
 #, fuzzy
 #| msgid "Getting started with Inkscape"
 msgid "Editing with Inkscape"
 msgstr "Úvod do Inkscape"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:58
+#: ../org.inkscape.Inkscape.appdata.xml.in:60
 msgid "Gradient editing"
 msgstr "Úprava Gradeintu"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:64
+#: ../org.inkscape.Inkscape.appdata.xml.in:66
 #, fuzzy
 msgid "Inkscape 1.3"
 msgstr "Inkscape"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:66
+#: ../org.inkscape.Inkscape.appdata.xml.in:68
 #, fuzzy
 #| msgid "Shape Builder Tool"
 msgid "Shape builder tool"
 msgstr "Nástroj Vytváranie Tvarov"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:67
+#: ../org.inkscape.Inkscape.appdata.xml.in:69
 #, fuzzy
 msgid "On-canvas pattern editing"
 msgstr "Rozsah a vzorkovanie"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:68
+#: ../org.inkscape.Inkscape.appdata.xml.in:70
 #, fuzzy
 msgid "Pattern editor"
 msgstr "Posun vzorky"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:69
+#: ../org.inkscape.Inkscape.appdata.xml.in:71
 #, fuzzy
 msgid "Pages margins and bleed"
 msgstr "Okraje strán"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:70
+#: ../org.inkscape.Inkscape.appdata.xml.in:72
 #, fuzzy
 msgid "Document resources dialog"
 msgstr "Dokument bol obnovený z uloženej verzie."
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:72
+#: ../org.inkscape.Inkscape.appdata.xml.in:74
 msgid "Syntax highlighting in XML Editor"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:73
+#: ../org.inkscape.Inkscape.appdata.xml.in:75
 #, fuzzy
 msgid "LPE dialog user interface redesign"
 msgstr "Otvoriť súbor s reláciou"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:74
+#: ../org.inkscape.Inkscape.appdata.xml.in:76
 msgid "Lots of performance improvements and bugfixes"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:81
+#: ../org.inkscape.Inkscape.appdata.xml.in:83
 #, fuzzy
 msgid "Inkscape 1.2"
 msgstr "Inkscape"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:83
+#: ../org.inkscape.Inkscape.appdata.xml.in:85
 #, fuzzy
 msgid "Multiple pages support"
 msgstr "Viaceré priehradky"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:84
+#: ../org.inkscape.Inkscape.appdata.xml.in:86
 #, fuzzy
 msgid "Editable markers and dash patterns"
 msgstr "Upravovať na plátne"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:85
+#: ../org.inkscape.Inkscape.appdata.xml.in:87
 #, fuzzy
 msgid "On-canvas alignment and snapping"
 msgstr "Rozsah a vzorkovanie"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:86
+#: ../org.inkscape.Inkscape.appdata.xml.in:88
 msgid "Selectable origin for numerical transforms"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:87
+#: ../org.inkscape.Inkscape.appdata.xml.in:89
 msgid "Single dialog for alignment options"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:88
+#: ../org.inkscape.Inkscape.appdata.xml.in:90
 #, fuzzy
 msgid "Gradient editing in Fill and Stroke dialog"
 msgstr ""
 "Jednoduché gaussovské rozostrenie. Rovnaké ako posuvník Rozostrenie v "
 "dialógu Výplň a ťah"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:89
+#: ../org.inkscape.Inkscape.appdata.xml.in:91
 #, fuzzy
 #| msgid "Layers and Objects dialog settings"
 msgid "Layers and Objects dialog merged"
 msgstr "Možnosti správania Vrstiev a Objektov"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:90
+#: ../org.inkscape.Inkscape.appdata.xml.in:92
 #, fuzzy
 msgid "New UI for Snap settings"
 msgstr "Nastavenia importu"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:91
+#: ../org.inkscape.Inkscape.appdata.xml.in:93
 #, fuzzy
 msgid "More customization options"
 msgstr "Vlastné možnosti ťahu"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:92
+#: ../org.inkscape.Inkscape.appdata.xml.in:94
 msgid "Various performance improvements and bugfixes"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:99
+#: ../org.inkscape.Inkscape.appdata.xml.in:101
 #, fuzzy
 msgid "Inkscape 1.1"
 msgstr "Inkscape"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:101
+#: ../org.inkscape.Inkscape.appdata.xml.in:103
 #, fuzzy
 msgid "Welcome dialog"
 msgstr "Zobrazí alebo skryje všetky aktívne dialógy"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:102
-msgid "Command palette to search for functions"
-msgstr ""
-
-#: ../org.inkscape.Inkscape.appdata.xml.in:103
-#, fuzzy
-msgid "Copypaste parts of paths"
-msgstr "Zdrsňovať časti ciest"
-
 #: ../org.inkscape.Inkscape.appdata.xml.in:104
-msgid "Complete rework of the dialog docking system"
+msgid "Command palette to search for functions"
 msgstr ""
 
 #: ../org.inkscape.Inkscape.appdata.xml.in:105
 #, fuzzy
+msgid "Copypaste parts of paths"
+msgstr "Zdrsňovať časti ciest"
+
+#: ../org.inkscape.Inkscape.appdata.xml.in:106
+msgid "Complete rework of the dialog docking system"
+msgstr ""
+
+#: ../org.inkscape.Inkscape.appdata.xml.in:107
+#, fuzzy
 msgid "New outline overlay mode"
 msgstr "Prepne do režimu zobrazovania obrysov (drôtený model)"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:106
+#: ../org.inkscape.Inkscape.appdata.xml.in:108
 #, fuzzy
 msgid "Search field in Preferences dialog"
 msgstr "Nastavenia ceruzky"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:107
+#: ../org.inkscape.Inkscape.appdata.xml.in:109
 #, fuzzy
 msgid "Improved Export PNG dialog"
 msgstr "Exportovaná oblasť je kresba"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:108
+#: ../org.inkscape.Inkscape.appdata.xml.in:110
 msgid "Ability to directly export JPG, TIFF, optimized PNG, and WebP"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:109
+#: ../org.inkscape.Inkscape.appdata.xml.in:111
 #, fuzzy
 msgid "Paste now pastes directly above selected object"
 msgstr "Ťah sa spriemeruje na vybraných objektoch"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:110
+#: ../org.inkscape.Inkscape.appdata.xml.in:112
 #, fuzzy
 msgid "Beta Extension Manager"
 msgstr "Uhol otočenia"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:117
+#: ../org.inkscape.Inkscape.appdata.xml.in:119
 #, fuzzy
 msgid "Inkscape 1.0"
 msgstr "Inkscape"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:119
+#: ../org.inkscape.Inkscape.appdata.xml.in:121
 #, fuzzy
 msgid "Theming support and more new customization options"
 msgstr "Vlastné možnosti ťahu"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:120
+#: ../org.inkscape.Inkscape.appdata.xml.in:122
 msgid "Better HiDPI (high resolution) screen support"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:121
+#: ../org.inkscape.Inkscape.appdata.xml.in:123
 msgid "Native support for macOS with a signed and notarized .dmg file"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:122
+#: ../org.inkscape.Inkscape.appdata.xml.in:124
 msgid "Coordinate origin in top left corner by default"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:123
+#: ../org.inkscape.Inkscape.appdata.xml.in:125
 #, fuzzy
 msgid "Canvas rotation and mirroring"
 msgstr "Obnov rotáciu strany na nula stupňov"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:124
+#: ../org.inkscape.Inkscape.appdata.xml.in:126
 #, fuzzy
 msgid "On-Canvas alignment of objects"
 msgstr "Prichytávať k stredom objektov"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:125
+#: ../org.inkscape.Inkscape.appdata.xml.in:127
 #, fuzzy
 msgid "Split view and X-Ray modes"
 msgstr "Prepnúť režim _zamerania"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:126
+#: ../org.inkscape.Inkscape.appdata.xml.in:128
 msgid ""
 "PowerPencil for drawing editable, variable width strokes with a pressure "
 "sensitive graphics tablet"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:127
+#: ../org.inkscape.Inkscape.appdata.xml.in:129
 #, fuzzy
 msgid "New PNG export options"
 msgstr "Exportovať prezentáciu:"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:128
+#: ../org.inkscape.Inkscape.appdata.xml.in:130
 msgid "Integrated centerline tracing for vectorizing line drawings"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:129
+#: ../org.inkscape.Inkscape.appdata.xml.in:131
 msgid "Searchable Symbols dialog"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:130
+#: ../org.inkscape.Inkscape.appdata.xml.in:132
 #, fuzzy
 msgid "New Live Path Effect (LPE) selection dialog"
 msgstr "Parameter efektu ďalšej cesty"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:131
+#: ../org.inkscape.Inkscape.appdata.xml.in:133
 msgid ""
 "New Corners (Fillet/chamfer) LPE, (lossless) Boolean Operation LPE "
 "(experimental), Offset LPE and Measure Segments LPE (and more!)"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:132
+#: ../org.inkscape.Inkscape.appdata.xml.in:134
 msgid ""
 "Path operations, deselection of a large number of paths as well as grouping/"
 "ungrouping are much faster now"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:133
+#: ../org.inkscape.Inkscape.appdata.xml.in:135
 msgid "Much improved text line-height settings"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:134
+#: ../org.inkscape.Inkscape.appdata.xml.in:136
 msgid ""
 "Variable fonts support (only if compiled with pango library version &gt;= "
 "1.41.1)"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:135
+#: ../org.inkscape.Inkscape.appdata.xml.in:137
 #, fuzzy
 msgid "Browser-compatible flowed text"
 msgstr "Vytvoriť textový tok"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:136
+#: ../org.inkscape.Inkscape.appdata.xml.in:138
 msgid ""
 "Extensions programming interface updated, with many new options - Note: this "
 "introduces breaking changes, some third-party extensions will have to be "
 "updated to work with Inkscape 1.0"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:137
+#: ../org.inkscape.Inkscape.appdata.xml.in:139
 msgid "Python 3 support for extensions"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:145
+#: ../org.inkscape.Inkscape.appdata.xml.in:147
 msgid "Bugfix release"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:146
+#: ../org.inkscape.Inkscape.appdata.xml.in:148
 msgid "More python3 compatibility for extensions"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:153
-#: ../org.inkscape.Inkscape.appdata.xml.in:166
-#: ../org.inkscape.Inkscape.appdata.xml.in:179
+#: ../org.inkscape.Inkscape.appdata.xml.in:155
+#: ../org.inkscape.Inkscape.appdata.xml.in:168
+#: ../org.inkscape.Inkscape.appdata.xml.in:181
 msgid "New 0.92.x bugfix release."
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:155
+#: ../org.inkscape.Inkscape.appdata.xml.in:157
 #, fuzzy
 msgid "Improvements to the align and distribute tool"
 msgstr "Prvá zvolená kružnica/elipsa/oblúk"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:156
+#: ../org.inkscape.Inkscape.appdata.xml.in:158
 msgid "Support for piping standard input and output"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:157
+#: ../org.inkscape.Inkscape.appdata.xml.in:159
 msgid "The color slider can be constrained to stepped values"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:158
+#: ../org.inkscape.Inkscape.appdata.xml.in:160
 #, fuzzy
 #| msgid "Transform in increments"
 msgid "Performance improvements"
 msgstr "Transformácia v inkrementoch"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:159
-#: ../org.inkscape.Inkscape.appdata.xml.in:172
+#: ../org.inkscape.Inkscape.appdata.xml.in:161
+#: ../org.inkscape.Inkscape.appdata.xml.in:174
 msgid "And many more bugfixes"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:168
+#: ../org.inkscape.Inkscape.appdata.xml.in:170
 msgid "New command-line options to control page size when exporting to SVG"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:169
+#: ../org.inkscape.Inkscape.appdata.xml.in:171
 msgid "Support for left-to-right languages in the text tool"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:170
+#: ../org.inkscape.Inkscape.appdata.xml.in:172
 #, fuzzy
 msgid "Improvements to the circle/ellipse/arc tool"
 msgstr "Prvá zvolená kružnica/elipsa/oblúk"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:171
+#: ../org.inkscape.Inkscape.appdata.xml.in:173
 msgid "Support for multi-line text when exporting to PDF+LaTeX"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:181
+#: ../org.inkscape.Inkscape.appdata.xml.in:183
 msgid "Better importing and exporting"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:182
+#: ../org.inkscape.Inkscape.appdata.xml.in:184
 msgid "Greater stability when printing on Windows"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:183
+#: ../org.inkscape.Inkscape.appdata.xml.in:185
 #, fuzzy
 msgid "Improved fill and stroke HSL color selection"
 msgstr "Invertovať farby výplne a ťahu"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:184
+#: ../org.inkscape.Inkscape.appdata.xml.in:186
 msgid "Greater stability when reverting and saving files"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:185
+#: ../org.inkscape.Inkscape.appdata.xml.in:187
 msgid "An additional handle at the center of shapes"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:186
+#: ../org.inkscape.Inkscape.appdata.xml.in:188
 msgid "A command line option for updating the file's DPI"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:187
+#: ../org.inkscape.Inkscape.appdata.xml.in:189
 msgid "Improvements to user-defined shortcuts"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:188
+#: ../org.inkscape.Inkscape.appdata.xml.in:190
 msgid "Migration to Gitlab to make contribution easier"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:189
+#: ../org.inkscape.Inkscape.appdata.xml.in:191
 msgid "And many more bugfixes!"
 msgstr ""
 

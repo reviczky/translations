@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pt_BR\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2025-12-23 03:08+0000\n"
+"POT-Creation-Date: 2025-12-29 01:26+0000\n"
 "PO-Revision-Date: 2025-12-22 03:10+0000\n"
 "Last-Translator: João Lima Neto <joao.sign@gmail.com>\n"
 "Language-Team: Portuguese (Brazil) <https://translate.inkscape.org/projects/"
@@ -10415,7 +10415,7 @@ msgstr "Traduzir objetos selecionados (dx, dy)"
 
 #: ../src/actions/actions-transform.cpp:144
 #: ../src/actions/actions-transform.cpp:149 ../src/selection.cpp:269
-#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:812
+#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
 msgid "Rotate"
 msgstr "Rotacionar"
 
@@ -10426,7 +10426,7 @@ msgstr "Rotacionar objetos selecionados em graus"
 #: ../src/actions/actions-transform.cpp:145
 #: ../src/live_effects/lpe-measure-segments.cpp:84
 #: ../src/live_effects/lpe-sketch.cpp:55 ../src/seltrans.cpp:488
-#: ../src/ui/dialog/transformation.cpp:788
+#: ../src/ui/dialog/transformation.cpp:816
 #: ../share/ui/page-properties.glade:404 ../share/ui/pattern-edit.glade:272
 #: ../share/ui/toolbar-pencil.ui:232 ../share/ui/toolbar-spray.ui:203
 #: ../share/extensions/interp_att_g.inx:10
@@ -22690,7 +22690,7 @@ msgid "Move horizontally"
 msgstr "Mover horizontalmente"
 
 #: ../src/selection-chemistry.cpp:2237 ../src/selection-chemistry.cpp:2282
-#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:727
+#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:755
 msgid "Move"
 msgstr "Mover"
 
@@ -22999,7 +22999,7 @@ msgstr "Rotacionar 90° (sentido horário)"
 msgid "Rotate 90° CCW"
 msgstr "Rotacionar 90° (sentido anti-horário)"
 
-#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:906
+#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:934
 msgid "Skew"
 msgstr "Inclinar"
 
@@ -25618,7 +25618,7 @@ msgstr "Nova fonte de luz"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1283
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1402
-#: ../src/ui/dialog/guides.cpp:298
+#: ../src/ui/dialog/guides.cpp:298 ../src/ui/dialog/transformation.cpp:80
 msgid "_Duplicate"
 msgstr "_Duplicar"
 
@@ -30987,7 +30987,7 @@ msgstr "Modificar Posição do Nó"
 #: ../src/ui/dialog/knot-properties.cpp:97
 #: ../src/ui/dialog/layer-properties.cpp:213
 #: ../src/ui/dialog/lpe-powerstroke-properties.cpp:93
-#: ../src/ui/dialog/transformation.cpp:104
+#: ../src/ui/dialog/transformation.cpp:106
 msgid "_Move"
 msgstr "_Mover"
 
@@ -32147,7 +32147,7 @@ msgid "A_ngle:"
 msgstr "Ân_gulo:"
 
 #: ../src/ui/dialog/transformation.cpp:57
-#: ../src/ui/dialog/transformation.cpp:1021
+#: ../src/ui/dialog/transformation.cpp:1030
 msgid "Rotation angle (positive = counterclockwise)"
 msgstr "Ângulo de giro (sentido positivo anti-horário)"
 
@@ -32207,7 +32207,7 @@ msgstr "Aplicar a cada _objeto separadamente"
 msgid "Edit c_urrent matrix"
 msgstr "Editar matriz _atual"
 
-#: ../src/ui/dialog/transformation.cpp:89
+#: ../src/ui/dialog/transformation.cpp:91
 msgid ""
 "Add the specified relative displacement to the current position; otherwise, "
 "edit the current absolute position directly"
@@ -32215,11 +32215,11 @@ msgstr ""
 "Adicionar a especificação relativa do deslocamento à posição atual; se não, "
 "editar a posição absoluta atual diretamente"
 
-#: ../src/ui/dialog/transformation.cpp:92
+#: ../src/ui/dialog/transformation.cpp:94
 msgid "Preserve the width/height ratio of the scaled objects"
 msgstr "Preserve o relação largura/altura da escala dos objetos"
 
-#: ../src/ui/dialog/transformation.cpp:95
+#: ../src/ui/dialog/transformation.cpp:97
 msgid ""
 "Apply the scale/rotate/skew to each selected object separately; otherwise, "
 "transform the selection as a whole"
@@ -32227,7 +32227,7 @@ msgstr ""
 "Aplicar escala/rotação/inclinação a cada objeto selecionado separado; se "
 "desmarcado, transformar a seleção ao todo"
 
-#: ../src/ui/dialog/transformation.cpp:98
+#: ../src/ui/dialog/transformation.cpp:100
 msgid ""
 "Edit the current transform= matrix; otherwise, post-multiply transform= by "
 "this matrix"
@@ -32235,43 +32235,49 @@ msgstr ""
 "Editar a transformação atual= matriz; senão, transformação pós-"
 "multiplicação= por esta matriz"
 
-#: ../src/ui/dialog/transformation.cpp:108
+#: ../src/ui/dialog/transformation.cpp:110
 msgid "_Scale"
 msgstr "_Escalar"
 
-#: ../src/ui/dialog/transformation.cpp:112
+#: ../src/ui/dialog/transformation.cpp:114
 msgid "_Rotate"
 msgstr "_Rotacionar"
 
-#: ../src/ui/dialog/transformation.cpp:116
+#: ../src/ui/dialog/transformation.cpp:118
 msgid "Ske_w"
 msgstr "_Inclinar"
 
-#: ../src/ui/dialog/transformation.cpp:120
+#: ../src/ui/dialog/transformation.cpp:122
 msgid "Matri_x"
 msgstr "_Matriz"
 
-#: ../src/ui/dialog/transformation.cpp:149
+#: ../src/ui/dialog/transformation.cpp:152
 msgid "Reset the values on the current tab to defaults"
 msgstr "Restaurar os valores da tabela atual para os valores padrão"
 
-#: ../src/ui/dialog/transformation.cpp:155
+#: ../src/ui/dialog/transformation.cpp:158
+#, fuzzy
+#| msgid "Duplicate selected objects and reapply last transformation"
+msgid "Duplicate selection and apply transformation to the copy"
+msgstr "Duplicar objetos selecionados e reaplicar a última transformação"
+
+#: ../src/ui/dialog/transformation.cpp:164
 msgid "Apply transformation to selection"
 msgstr "Aplicar transformação à seleção"
 
-#: ../src/ui/dialog/transformation.cpp:284
+#: ../src/ui/dialog/transformation.cpp:312
 msgid "Rotate in a counterclockwise direction"
 msgstr "Rotacionar no sentido anti-horário"
 
-#: ../src/ui/dialog/transformation.cpp:288
+#: ../src/ui/dialog/transformation.cpp:316
 msgid "Rotate in a clockwise direction"
 msgstr "Rotacionar no sentido horário"
 
-#: ../src/ui/dialog/transformation.cpp:343
+#: ../src/ui/dialog/transformation.cpp:363
 msgid "E and F units"
 msgstr "Unidades E e F"
 
-#: ../src/ui/dialog/transformation.cpp:450
+#: ../src/ui/dialog/transformation.cpp:470
 msgid ""
 "<small><a href=\"https://www.w3.org/TR/SVG11/"
 "coords.html#TransformMatrixDefined\">2D transformation matrix</a> that "
@@ -32283,21 +32289,21 @@ msgstr ""
 "combina translação (E,F), dimensionamento (A,D ), rotação (A-D) e "
 "cisalhamento (B,C).</small>"
 
-#: ../src/ui/dialog/transformation.cpp:826
-#: ../src/ui/dialog/transformation.cpp:837
 #: ../src/ui/dialog/transformation.cpp:854
-#: ../src/ui/dialog/transformation.cpp:874
-#: ../src/ui/dialog/transformation.cpp:885
-#: ../src/ui/dialog/transformation.cpp:898
-#: ../src/ui/dialog/transformation.cpp:920
+#: ../src/ui/dialog/transformation.cpp:865
+#: ../src/ui/dialog/transformation.cpp:882
+#: ../src/ui/dialog/transformation.cpp:902
+#: ../src/ui/dialog/transformation.cpp:913
+#: ../src/ui/dialog/transformation.cpp:926
+#: ../src/ui/dialog/transformation.cpp:941
 msgid "Transform matrix is singular, <b>not used</b>."
 msgstr "A matriz de transformação é singular, <b>não usada</b>."
 
-#: ../src/ui/dialog/transformation.cpp:934
+#: ../src/ui/dialog/transformation.cpp:959
 msgid "Edit transformation matrix"
 msgstr "Editar matriz de transformação"
 
-#: ../src/ui/dialog/transformation.cpp:1028
+#: ../src/ui/dialog/transformation.cpp:1037
 msgid "Rotation angle (positive = clockwise)"
 msgstr "Ângulo de rotação (positivo = sentido horário)"
 
@@ -40273,7 +40279,7 @@ msgstr "À ťäřťäřüga ämåréla de Áłfåretä éstá ṽìñđō para j
 msgid "Font name"
 msgstr "Nome da fonte"
 
-#: ../share/ui/font-list.glade:57 ../org.inkscape.Inkscape.appdata.xml.in:71
+#: ../share/ui/font-list.glade:57 ../org.inkscape.Inkscape.appdata.xml.in:73
 msgid "Font collections"
 msgstr "Coleções de fontes"
 
@@ -53585,183 +53591,183 @@ msgstr ""
 "como objetivo manter uma comunidade próspera de usuários e desenvolvedores "
 "usando desenvolvimento aberto, voltado para a comunidade."
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:46
+#: ../org.inkscape.Inkscape.appdata.xml.in:48
 msgid "Editing a Flatpak Logo"
 msgstr "Editando um logotipo Flatpak"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:50
+#: ../org.inkscape.Inkscape.appdata.xml.in:52
 msgid "Multipage editing"
 msgstr "Edição de múltiplas páginas"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:54
+#: ../org.inkscape.Inkscape.appdata.xml.in:56
 msgid "Editing with Inkscape"
 msgstr "Edição com o Inkscape"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:58
+#: ../org.inkscape.Inkscape.appdata.xml.in:60
 msgid "Gradient editing"
 msgstr "Edição de gradiente"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:64
+#: ../org.inkscape.Inkscape.appdata.xml.in:66
 msgid "Inkscape 1.3"
 msgstr "Inkscape 1.3"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:66
+#: ../org.inkscape.Inkscape.appdata.xml.in:68
 msgid "Shape builder tool"
 msgstr "Construtor"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:67
+#: ../org.inkscape.Inkscape.appdata.xml.in:69
 msgid "On-canvas pattern editing"
 msgstr "Edição de padrões na tela"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:68
+#: ../org.inkscape.Inkscape.appdata.xml.in:70
 msgid "Pattern editor"
 msgstr "Editor de padrão"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:69
+#: ../org.inkscape.Inkscape.appdata.xml.in:71
 msgid "Pages margins and bleed"
 msgstr "Margens e sangrias de páginas"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:70
+#: ../org.inkscape.Inkscape.appdata.xml.in:72
 msgid "Document resources dialog"
 msgstr "Janela de recursos do documento"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:72
+#: ../org.inkscape.Inkscape.appdata.xml.in:74
 msgid "Syntax highlighting in XML Editor"
 msgstr "Destaque de sintaxe no Editor XML"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:73
+#: ../org.inkscape.Inkscape.appdata.xml.in:75
 msgid "LPE dialog user interface redesign"
 msgstr "Redesenho da interface do usuário da janela Modificadores"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:74
+#: ../org.inkscape.Inkscape.appdata.xml.in:76
 msgid "Lots of performance improvements and bugfixes"
 msgstr "Muitas melhorias de desempenho e correções de bugs"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:81
+#: ../org.inkscape.Inkscape.appdata.xml.in:83
 msgid "Inkscape 1.2"
 msgstr "Inkscape 1.2"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:83
+#: ../org.inkscape.Inkscape.appdata.xml.in:85
 msgid "Multiple pages support"
 msgstr "Suporte para múltiplas páginas"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:84
+#: ../org.inkscape.Inkscape.appdata.xml.in:86
 msgid "Editable markers and dash patterns"
 msgstr "Marcadores editáveis e padrões de traço"
 
 #
 # File: ../src/ui/dialog/align-and-distribute.cpp, line: 1107
-#: ../org.inkscape.Inkscape.appdata.xml.in:85
+#: ../org.inkscape.Inkscape.appdata.xml.in:87
 msgid "On-canvas alignment and snapping"
 msgstr "Alinhamento e encaixe na tela"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:86
+#: ../org.inkscape.Inkscape.appdata.xml.in:88
 msgid "Selectable origin for numerical transforms"
 msgstr "Origem selecionável para transformações numéricas"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:87
+#: ../org.inkscape.Inkscape.appdata.xml.in:89
 msgid "Single dialog for alignment options"
 msgstr "Janela única para opções de alinhamento"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:88
+#: ../org.inkscape.Inkscape.appdata.xml.in:90
 msgid "Gradient editing in Fill and Stroke dialog"
 msgstr "Edição de gradiente na janela Preenchimento e Traço"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:89
+#: ../org.inkscape.Inkscape.appdata.xml.in:91
 msgid "Layers and Objects dialog merged"
 msgstr "Janela Camadas e Objetos mesclada"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:90
+#: ../org.inkscape.Inkscape.appdata.xml.in:92
 msgid "New UI for Snap settings"
 msgstr "Nova UI para configurações da Atração"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:91
+#: ../org.inkscape.Inkscape.appdata.xml.in:93
 msgid "More customization options"
 msgstr "Mais opções de personalização"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:92
+#: ../org.inkscape.Inkscape.appdata.xml.in:94
 msgid "Various performance improvements and bugfixes"
 msgstr "Várias melhorias de desempenho e correções de bugs"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:99
+#: ../org.inkscape.Inkscape.appdata.xml.in:101
 msgid "Inkscape 1.1"
 msgstr "Inkscape 1.1"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:101
+#: ../org.inkscape.Inkscape.appdata.xml.in:103
 msgid "Welcome dialog"
 msgstr "Tela de Boas-vindas"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:102
+#: ../org.inkscape.Inkscape.appdata.xml.in:104
 msgid "Command palette to search for functions"
 msgstr "Paleta de comandos para procurar funções"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:103
+#: ../org.inkscape.Inkscape.appdata.xml.in:105
 msgid "Copypaste parts of paths"
 msgstr "Copiar e colar partes de caminhos"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:104
+#: ../org.inkscape.Inkscape.appdata.xml.in:106
 msgid "Complete rework of the dialog docking system"
 msgstr "Retrabalho completo do sistema de encaixe de janela"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:105
+#: ../org.inkscape.Inkscape.appdata.xml.in:107
 msgid "New outline overlay mode"
 msgstr "Novo modo de sobreposição de contorno"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:106
+#: ../org.inkscape.Inkscape.appdata.xml.in:108
 msgid "Search field in Preferences dialog"
 msgstr "Campo de pesquisa na janela Preferências"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:107
+#: ../org.inkscape.Inkscape.appdata.xml.in:109
 msgid "Improved Export PNG dialog"
 msgstr "Janela Exportar PNG aprimorada"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:108
+#: ../org.inkscape.Inkscape.appdata.xml.in:110
 msgid "Ability to directly export JPG, TIFF, optimized PNG, and WebP"
 msgstr "Capacidade de exportar diretamente JPG, TIFF, PNG otimizado e WebP"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:109
+#: ../org.inkscape.Inkscape.appdata.xml.in:111
 msgid "Paste now pastes directly above selected object"
 msgstr "Colar agora cola diretamente acima do objeto selecionado"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:110
+#: ../org.inkscape.Inkscape.appdata.xml.in:112
 msgid "Beta Extension Manager"
 msgstr "Gerenciador de Extensões Beta"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:117
+#: ../org.inkscape.Inkscape.appdata.xml.in:119
 msgid "Inkscape 1.0"
 msgstr "Inkscape 1.0"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:119
+#: ../org.inkscape.Inkscape.appdata.xml.in:121
 msgid "Theming support and more new customization options"
 msgstr "Suporte a temas e mais novas opções de personalização"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:120
+#: ../org.inkscape.Inkscape.appdata.xml.in:122
 msgid "Better HiDPI (high resolution) screen support"
 msgstr "Melhor suporte de tela HiDPI (alta resolução)"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:121
+#: ../org.inkscape.Inkscape.appdata.xml.in:123
 msgid "Native support for macOS with a signed and notarized .dmg file"
 msgstr "Suporte nativo para macOS com um arquivo .dmg assinado e autenticado"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:122
+#: ../org.inkscape.Inkscape.appdata.xml.in:124
 msgid "Coordinate origin in top left corner by default"
 msgstr "Coordenar a origem no canto superior esquerdo por padrão"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:123
+#: ../org.inkscape.Inkscape.appdata.xml.in:125
 msgid "Canvas rotation and mirroring"
 msgstr "Rotação e espelhamento de tela"
 
 #
 # File: ../src/ui/dialog/align-and-distribute.cpp, line: 1107
-#: ../org.inkscape.Inkscape.appdata.xml.in:124
+#: ../org.inkscape.Inkscape.appdata.xml.in:126
 msgid "On-Canvas alignment of objects"
 msgstr "Alinhamento de objetos na tela"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:125
+#: ../org.inkscape.Inkscape.appdata.xml.in:127
 msgid "Split view and X-Ray modes"
 msgstr "Modos de visualização dividida e raio-X"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:126
+#: ../org.inkscape.Inkscape.appdata.xml.in:128
 msgid ""
 "PowerPencil for drawing editable, variable width strokes with a pressure "
 "sensitive graphics tablet"
@@ -53769,24 +53775,24 @@ msgstr ""
 "PowerPencil para desenhar traços editáveis e de largura variável com uma "
 "mesa digitalizadora sensível à pressão"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:127
+#: ../org.inkscape.Inkscape.appdata.xml.in:129
 msgid "New PNG export options"
 msgstr "Novas opções de exportação PNG"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:128
+#: ../org.inkscape.Inkscape.appdata.xml.in:130
 msgid "Integrated centerline tracing for vectorizing line drawings"
 msgstr ""
 "Rastreamento de linha central integrado para vetorização de desenhos de linha"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:129
+#: ../org.inkscape.Inkscape.appdata.xml.in:131
 msgid "Searchable Symbols dialog"
 msgstr "Janela Símbolos pesquisáveis"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:130
+#: ../org.inkscape.Inkscape.appdata.xml.in:132
 msgid "New Live Path Effect (LPE) selection dialog"
 msgstr "Nova janela de seleção de Modificadores"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:131
+#: ../org.inkscape.Inkscape.appdata.xml.in:133
 msgid ""
 "New Corners (Fillet/chamfer) LPE, (lossless) Boolean Operation LPE "
 "(experimental), Offset LPE and Measure Segments LPE (and more!)"
@@ -53795,7 +53801,7 @@ msgstr ""
 "(sem perdas) (experimental), Modificador de deslocamento e Modificador de "
 "segmentos de medição (e muito mais!)"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:132
+#: ../org.inkscape.Inkscape.appdata.xml.in:134
 msgid ""
 "Path operations, deselection of a large number of paths as well as grouping/"
 "ungrouping are much faster now"
@@ -53803,11 +53809,11 @@ msgstr ""
 "As operações de caminho, a desmarcação de um grande número de caminhos, bem "
 "como o agrupamento/desagrupamento são muito mais rápidos agora"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:133
+#: ../org.inkscape.Inkscape.appdata.xml.in:135
 msgid "Much improved text line-height settings"
 msgstr "Configurações de altura da linha de texto muito melhoradas"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:134
+#: ../org.inkscape.Inkscape.appdata.xml.in:136
 msgid ""
 "Variable fonts support (only if compiled with pango library version &gt;= "
 "1.41.1)"
@@ -53815,11 +53821,11 @@ msgstr ""
 "Suporte a fontes variáveis (somente se compilado com a versão da biblioteca "
 "pango &gt;= 1.41.1)"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:135
+#: ../org.inkscape.Inkscape.appdata.xml.in:137
 msgid "Browser-compatible flowed text"
 msgstr "Texto fluido compatível com navegador"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:136
+#: ../org.inkscape.Inkscape.appdata.xml.in:138
 msgid ""
 "Extensions programming interface updated, with many new options - Note: this "
 "introduces breaking changes, some third-party extensions will have to be "
@@ -53829,96 +53835,96 @@ msgstr ""
 "Nota: isso introduz alterações importantes, algumas extensões de terceiros "
 "terão que ser atualizadas para funcionar com o Inkscape 1.0"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:137
+#: ../org.inkscape.Inkscape.appdata.xml.in:139
 msgid "Python 3 support for extensions"
 msgstr "Suporte Python 3 para extensões"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:145
+#: ../org.inkscape.Inkscape.appdata.xml.in:147
 msgid "Bugfix release"
 msgstr "Lançamento de correção de bug"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:146
+#: ../org.inkscape.Inkscape.appdata.xml.in:148
 msgid "More python3 compatibility for extensions"
 msgstr "Mais compatibilidade com python3 para extensões"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:153
-#: ../org.inkscape.Inkscape.appdata.xml.in:166
-#: ../org.inkscape.Inkscape.appdata.xml.in:179
+#: ../org.inkscape.Inkscape.appdata.xml.in:155
+#: ../org.inkscape.Inkscape.appdata.xml.in:168
+#: ../org.inkscape.Inkscape.appdata.xml.in:181
 msgid "New 0.92.x bugfix release."
 msgstr "Nova versão de correção de bug 0.92.x."
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:155
+#: ../org.inkscape.Inkscape.appdata.xml.in:157
 msgid "Improvements to the align and distribute tool"
 msgstr "Melhorias na ferramenta de alinhamento e distribuição"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:156
+#: ../org.inkscape.Inkscape.appdata.xml.in:158
 msgid "Support for piping standard input and output"
 msgstr "Suporte para entrada e saída padrão de tubulação"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:157
+#: ../org.inkscape.Inkscape.appdata.xml.in:159
 msgid "The color slider can be constrained to stepped values"
 msgstr "O controle deslizante de cores pode ser restrito a valores escalonados"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:158
+#: ../org.inkscape.Inkscape.appdata.xml.in:160
 msgid "Performance improvements"
 msgstr "Melhorias de performance"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:159
-#: ../org.inkscape.Inkscape.appdata.xml.in:172
+#: ../org.inkscape.Inkscape.appdata.xml.in:161
+#: ../org.inkscape.Inkscape.appdata.xml.in:174
 msgid "And many more bugfixes"
 msgstr "E muitas mais correções de bugs"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:168
+#: ../org.inkscape.Inkscape.appdata.xml.in:170
 msgid "New command-line options to control page size when exporting to SVG"
 msgstr ""
 "Novas opções de linha de comando para controlar o tamanho da página ao "
 "exportar para SVG"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:169
+#: ../org.inkscape.Inkscape.appdata.xml.in:171
 msgid "Support for left-to-right languages in the text tool"
 msgstr "Suporte para idiomas da esquerda para a direita na ferramenta de texto"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:170
+#: ../org.inkscape.Inkscape.appdata.xml.in:172
 msgid "Improvements to the circle/ellipse/arc tool"
 msgstr "Melhorias na ferramenta Círculo/Elipse/Arco"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:171
+#: ../org.inkscape.Inkscape.appdata.xml.in:173
 msgid "Support for multi-line text when exporting to PDF+LaTeX"
 msgstr "Suporte para texto multilinha ao exportar para PDF+LaTeX"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:181
+#: ../org.inkscape.Inkscape.appdata.xml.in:183
 msgid "Better importing and exporting"
 msgstr "Melhor importação e exportação"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:182
+#: ../org.inkscape.Inkscape.appdata.xml.in:184
 msgid "Greater stability when printing on Windows"
 msgstr "Maior estabilidade ao imprimir no Windows"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:183
+#: ../org.inkscape.Inkscape.appdata.xml.in:185
 msgid "Improved fill and stroke HSL color selection"
 msgstr "Seleção aprimorada de cores HSL de preenchimento e traçado"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:184
+#: ../org.inkscape.Inkscape.appdata.xml.in:186
 msgid "Greater stability when reverting and saving files"
 msgstr "Maior estabilidade ao reverter e salvar arquivos"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:185
+#: ../org.inkscape.Inkscape.appdata.xml.in:187
 msgid "An additional handle at the center of shapes"
 msgstr "Uma alça adicional no centro das formas"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:186
+#: ../org.inkscape.Inkscape.appdata.xml.in:188
 msgid "A command line option for updating the file's DPI"
 msgstr "Uma opção de linha de comando para atualizar o DPI do arquivo"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:187
+#: ../org.inkscape.Inkscape.appdata.xml.in:189
 msgid "Improvements to user-defined shortcuts"
 msgstr "Melhorias nos atalhos definidos pelo usuário"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:188
+#: ../org.inkscape.Inkscape.appdata.xml.in:190
 msgid "Migration to Gitlab to make contribution easier"
 msgstr "Migração para Gitlab para facilitar a contribuição"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:189
+#: ../org.inkscape.Inkscape.appdata.xml.in:191
 msgid "And many more bugfixes!"
 msgstr "E muitas mais correções de bugs!"
 

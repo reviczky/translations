@@ -22,7 +22,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2025-12-23 03:08+0000\n"
+"POT-Creation-Date: 2025-12-29 01:26+0000\n"
 "PO-Revision-Date: 2025-12-15 02:55+0000\n"
 "Last-Translator: WimPum <n1v0x.5127e@gmail.com>\n"
 "Language-Team: Japanese <https://translate.inkscape.org/projects/inkscape/"
@@ -10379,7 +10379,7 @@ msgstr "選択オブジェクト (dx,dy) を平行移動"
 
 #: ../src/actions/actions-transform.cpp:144
 #: ../src/actions/actions-transform.cpp:149 ../src/selection.cpp:269
-#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:812
+#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
 msgid "Rotate"
 msgstr "回転"
 
@@ -10390,7 +10390,7 @@ msgstr "選択オブジェクトを角度指定して回転"
 #: ../src/actions/actions-transform.cpp:145
 #: ../src/live_effects/lpe-measure-segments.cpp:84
 #: ../src/live_effects/lpe-sketch.cpp:55 ../src/seltrans.cpp:488
-#: ../src/ui/dialog/transformation.cpp:788
+#: ../src/ui/dialog/transformation.cpp:816
 #: ../share/ui/page-properties.glade:404 ../share/ui/pattern-edit.glade:272
 #: ../share/ui/toolbar-pencil.ui:232 ../share/ui/toolbar-spray.ui:203
 #: ../share/extensions/interp_att_g.inx:10
@@ -22531,7 +22531,7 @@ msgid "Move horizontally"
 msgstr "水平方向に移動"
 
 #: ../src/selection-chemistry.cpp:2237 ../src/selection-chemistry.cpp:2282
-#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:727
+#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:755
 msgid "Move"
 msgstr "移動"
 
@@ -22838,7 +22838,7 @@ msgstr "90°回転、時計回り"
 msgid "Rotate 90° CCW"
 msgstr "90°回転、反時計回り"
 
-#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:906
+#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:934
 msgid "Skew"
 msgstr "傾斜"
 
@@ -25451,7 +25451,7 @@ msgstr "新規光源"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1283
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1402
-#: ../src/ui/dialog/guides.cpp:298
+#: ../src/ui/dialog/guides.cpp:298 ../src/ui/dialog/transformation.cpp:80
 msgid "_Duplicate"
 msgstr "複製(_D)"
 
@@ -30749,7 +30749,7 @@ msgstr "結節点の位置を変更"
 #: ../src/ui/dialog/knot-properties.cpp:97
 #: ../src/ui/dialog/layer-properties.cpp:213
 #: ../src/ui/dialog/lpe-powerstroke-properties.cpp:93
-#: ../src/ui/dialog/transformation.cpp:104
+#: ../src/ui/dialog/transformation.cpp:106
 msgid "_Move"
 msgstr "移動(_M)"
 
@@ -31959,7 +31959,7 @@ msgid "A_ngle:"
 msgstr "角度(_N):"
 
 #: ../src/ui/dialog/transformation.cpp:57
-#: ../src/ui/dialog/transformation.cpp:1021
+#: ../src/ui/dialog/transformation.cpp:1030
 msgid "Rotation angle (positive = counterclockwise)"
 msgstr "回転角度 (正の値=反時計回り)"
 
@@ -32015,7 +32015,7 @@ msgstr "各オブジェクトに個別に適用(_O)"
 msgid "Edit c_urrent matrix"
 msgstr "現在の変形行列を編集(_U)"
 
-#: ../src/ui/dialog/transformation.cpp:89
+#: ../src/ui/dialog/transformation.cpp:91
 msgid ""
 "Add the specified relative displacement to the current position; otherwise, "
 "edit the current absolute position directly"
@@ -32023,11 +32023,11 @@ msgstr ""
 "指定すると、現在位置に対する相対変位を記録します。指定しない場合、現在の絶対"
 "位置を直接編集します"
 
-#: ../src/ui/dialog/transformation.cpp:92
+#: ../src/ui/dialog/transformation.cpp:94
 msgid "Preserve the width/height ratio of the scaled objects"
 msgstr "拡大縮小されるオブジェクトの幅/高さの比を維持します"
 
-#: ../src/ui/dialog/transformation.cpp:95
+#: ../src/ui/dialog/transformation.cpp:97
 msgid ""
 "Apply the scale/rotate/skew to each selected object separately; otherwise, "
 "transform the selection as a whole"
@@ -32035,7 +32035,7 @@ msgstr ""
 "拡大縮小/回転/傾斜を選択オブジェクトの1つ1つに適用します。指定しないと、選択"
 "オブジェクト全体が変形されます"
 
-#: ../src/ui/dialog/transformation.cpp:98
+#: ../src/ui/dialog/transformation.cpp:100
 msgid ""
 "Edit the current transform= matrix; otherwise, post-multiply transform= by "
 "this matrix"
@@ -32043,43 +32043,49 @@ msgstr ""
 "指定した場合、現在の transform= 行列を編集します。指定しない場合、この行列を "
 "transform= に重ねて記録します"
 
-#: ../src/ui/dialog/transformation.cpp:108
+#: ../src/ui/dialog/transformation.cpp:110
 msgid "_Scale"
 msgstr "拡大縮小(_S)"
 
-#: ../src/ui/dialog/transformation.cpp:112
+#: ../src/ui/dialog/transformation.cpp:114
 msgid "_Rotate"
 msgstr "回転(_R)"
 
-#: ../src/ui/dialog/transformation.cpp:116
+#: ../src/ui/dialog/transformation.cpp:118
 msgid "Ske_w"
 msgstr "傾斜(_W)"
 
-#: ../src/ui/dialog/transformation.cpp:120
+#: ../src/ui/dialog/transformation.cpp:122
 msgid "Matri_x"
 msgstr "変形行列(_X)"
 
-#: ../src/ui/dialog/transformation.cpp:149
+#: ../src/ui/dialog/transformation.cpp:152
 msgid "Reset the values on the current tab to defaults"
 msgstr "現在のタブの値をデフォルトにリセット"
 
-#: ../src/ui/dialog/transformation.cpp:155
+#: ../src/ui/dialog/transformation.cpp:158
+#, fuzzy
+#| msgid "Duplicate selected objects and reapply last transformation"
+msgid "Duplicate selection and apply transformation to the copy"
+msgstr "選択オブジェクトを複製して、最後の変形を再適用"
+
+#: ../src/ui/dialog/transformation.cpp:164
 msgid "Apply transformation to selection"
 msgstr "変形を選択オブジェクトに適用"
 
-#: ../src/ui/dialog/transformation.cpp:284
+#: ../src/ui/dialog/transformation.cpp:312
 msgid "Rotate in a counterclockwise direction"
 msgstr "反時計回りに回転"
 
-#: ../src/ui/dialog/transformation.cpp:288
+#: ../src/ui/dialog/transformation.cpp:316
 msgid "Rotate in a clockwise direction"
 msgstr "時計回りに回転"
 
-#: ../src/ui/dialog/transformation.cpp:343
+#: ../src/ui/dialog/transformation.cpp:363
 msgid "E and F units"
 msgstr "E とF 単位"
 
-#: ../src/ui/dialog/transformation.cpp:450
+#: ../src/ui/dialog/transformation.cpp:470
 msgid ""
 "<small><a href=\"https://www.w3.org/TR/SVG11/"
 "coords.html#TransformMatrixDefined\">2D transformation matrix</a> that "
@@ -32090,21 +32096,21 @@ msgstr ""
 "coords.html#TransformMatrixDefined\">2D 変換行列</a>で翻訳 (E,F), 拡大縮小 "
 "(A,D), 回転 (A-D), および 剪断変形 (B,C) を統合。</small>"
 
-#: ../src/ui/dialog/transformation.cpp:826
-#: ../src/ui/dialog/transformation.cpp:837
 #: ../src/ui/dialog/transformation.cpp:854
-#: ../src/ui/dialog/transformation.cpp:874
-#: ../src/ui/dialog/transformation.cpp:885
-#: ../src/ui/dialog/transformation.cpp:898
-#: ../src/ui/dialog/transformation.cpp:920
+#: ../src/ui/dialog/transformation.cpp:865
+#: ../src/ui/dialog/transformation.cpp:882
+#: ../src/ui/dialog/transformation.cpp:902
+#: ../src/ui/dialog/transformation.cpp:913
+#: ../src/ui/dialog/transformation.cpp:926
+#: ../src/ui/dialog/transformation.cpp:941
 msgid "Transform matrix is singular, <b>not used</b>."
 msgstr "変形行列は一つだけで、<b>使用されていません</b>。"
 
-#: ../src/ui/dialog/transformation.cpp:934
+#: ../src/ui/dialog/transformation.cpp:959
 msgid "Edit transformation matrix"
 msgstr "変形行列を編集"
 
-#: ../src/ui/dialog/transformation.cpp:1028
+#: ../src/ui/dialog/transformation.cpp:1037
 msgid "Rotation angle (positive = clockwise)"
 msgstr "回転角度 (正の値=反時計回り)"
 
@@ -40208,7 +40214,7 @@ msgstr "Yélløw ťüřtle fröm Áłphårettä íś čōmińġ fôr ďïññęr
 msgid "Font name"
 msgstr "フォント名"
 
-#: ../share/ui/font-list.glade:57 ../org.inkscape.Inkscape.appdata.xml.in:71
+#: ../share/ui/font-list.glade:57 ../org.inkscape.Inkscape.appdata.xml.in:73
 msgid "Font collections"
 msgstr "フォントコレクション"
 
@@ -53352,183 +53358,183 @@ msgstr ""
 "コミュニティ志向な開発環境を使うことによって、ユーザーおよび開発者のコミュニ"
 "ティの活気を維持していこうと努めています。"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:46
+#: ../org.inkscape.Inkscape.appdata.xml.in:48
 msgid "Editing a Flatpak Logo"
 msgstr "Flatpak ロゴの編集"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:50
+#: ../org.inkscape.Inkscape.appdata.xml.in:52
 msgid "Multipage editing"
 msgstr "複数ページの編集"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:54
+#: ../org.inkscape.Inkscape.appdata.xml.in:56
 msgid "Editing with Inkscape"
 msgstr "Inkscape での編集"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:58
+#: ../org.inkscape.Inkscape.appdata.xml.in:60
 msgid "Gradient editing"
 msgstr "グラデーションの編集"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:64
+#: ../org.inkscape.Inkscape.appdata.xml.in:66
 msgid "Inkscape 1.3"
 msgstr "Inkscape 1.3"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:66
+#: ../org.inkscape.Inkscape.appdata.xml.in:68
 msgid "Shape builder tool"
 msgstr "シェイプビルダーツール"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:67
+#: ../org.inkscape.Inkscape.appdata.xml.in:69
 msgid "On-canvas pattern editing"
 msgstr "キャンバス上でのパターン編集"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:68
+#: ../org.inkscape.Inkscape.appdata.xml.in:70
 msgid "Pattern editor"
 msgstr "パターンエディタ"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:69
+#: ../org.inkscape.Inkscape.appdata.xml.in:71
 msgid "Pages margins and bleed"
 msgstr "ページマージンと裁ち落とし"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:70
+#: ../org.inkscape.Inkscape.appdata.xml.in:72
 msgid "Document resources dialog"
 msgstr "ドキュメントリソースダイアログ"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:72
+#: ../org.inkscape.Inkscape.appdata.xml.in:74
 msgid "Syntax highlighting in XML Editor"
 msgstr "XML エディタの構文ハイライト"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:73
+#: ../org.inkscape.Inkscape.appdata.xml.in:75
 msgid "LPE dialog user interface redesign"
 msgstr "LPE ダイアログのユーザインタフェースを再デザイン"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:74
+#: ../org.inkscape.Inkscape.appdata.xml.in:76
 msgid "Lots of performance improvements and bugfixes"
 msgstr "多くの性能改善とバグ修正"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:81
+#: ../org.inkscape.Inkscape.appdata.xml.in:83
 msgid "Inkscape 1.2"
 msgstr "Inkscape 1.2"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:83
+#: ../org.inkscape.Inkscape.appdata.xml.in:85
 msgid "Multiple pages support"
 msgstr "複数ページのサポート"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:84
+#: ../org.inkscape.Inkscape.appdata.xml.in:86
 msgid "Editable markers and dash patterns"
 msgstr "編集可能なマーカーやダッシュパターン"
 
 #
 # File: ../src/ui/dialog/align-and-distribute.cpp, line: 1107
-#: ../org.inkscape.Inkscape.appdata.xml.in:85
+#: ../org.inkscape.Inkscape.appdata.xml.in:87
 msgid "On-canvas alignment and snapping"
 msgstr "キャンバス上での整列とスナップ"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:86
+#: ../org.inkscape.Inkscape.appdata.xml.in:88
 msgid "Selectable origin for numerical transforms"
 msgstr "数値変換のための選択可能な原点"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:87
+#: ../org.inkscape.Inkscape.appdata.xml.in:89
 msgid "Single dialog for alignment options"
 msgstr "整列オプション用にひとつのダイアログ"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:88
+#: ../org.inkscape.Inkscape.appdata.xml.in:90
 msgid "Gradient editing in Fill and Stroke dialog"
 msgstr "フィル/ストロークダイアログでのグラデーション編集"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:89
+#: ../org.inkscape.Inkscape.appdata.xml.in:91
 msgid "Layers and Objects dialog merged"
 msgstr "レイヤーとオブジェクトダイアログの結合"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:90
+#: ../org.inkscape.Inkscape.appdata.xml.in:92
 msgid "New UI for Snap settings"
 msgstr "スナップ設定用の新しい UI"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:91
+#: ../org.inkscape.Inkscape.appdata.xml.in:93
 msgid "More customization options"
 msgstr "カスタマイズオプションの追加"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:92
+#: ../org.inkscape.Inkscape.appdata.xml.in:94
 msgid "Various performance improvements and bugfixes"
 msgstr "さまざまな性能改善とバグ修正"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:99
+#: ../org.inkscape.Inkscape.appdata.xml.in:101
 msgid "Inkscape 1.1"
 msgstr "Inkscape 1.1"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:101
+#: ../org.inkscape.Inkscape.appdata.xml.in:103
 msgid "Welcome dialog"
 msgstr "ようこそ画面"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:102
+#: ../org.inkscape.Inkscape.appdata.xml.in:104
 msgid "Command palette to search for functions"
 msgstr "コマンドパレットを使った関数検索"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:103
+#: ../org.inkscape.Inkscape.appdata.xml.in:105
 msgid "Copypaste parts of paths"
 msgstr "パスのパーツをコピーペースト"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:104
+#: ../org.inkscape.Inkscape.appdata.xml.in:106
 msgid "Complete rework of the dialog docking system"
 msgstr "ダイアログのドックシステムを完全に作り直し"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:105
+#: ../org.inkscape.Inkscape.appdata.xml.in:107
 msgid "New outline overlay mode"
 msgstr "新しいアウトラインオーバーレイモード"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:106
+#: ../org.inkscape.Inkscape.appdata.xml.in:108
 msgid "Search field in Preferences dialog"
 msgstr "設定ダイアログに検索フィールド"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:107
+#: ../org.inkscape.Inkscape.appdata.xml.in:109
 msgid "Improved Export PNG dialog"
 msgstr "PNG エクスポートダイアログを改善"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:108
+#: ../org.inkscape.Inkscape.appdata.xml.in:110
 msgid "Ability to directly export JPG, TIFF, optimized PNG, and WebP"
 msgstr "JPG, TIFF, 圧縮 PNG, および WebP に直接エクスポートする機能"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:109
+#: ../org.inkscape.Inkscape.appdata.xml.in:111
 msgid "Paste now pastes directly above selected object"
 msgstr "「貼り付け」で選択したオブジェクトの上に直接貼り付け"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:110
+#: ../org.inkscape.Inkscape.appdata.xml.in:112
 msgid "Beta Extension Manager"
 msgstr "ベータエクステンションマネージャ"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:117
+#: ../org.inkscape.Inkscape.appdata.xml.in:119
 msgid "Inkscape 1.0"
 msgstr "Inkscape 1.0"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:119
+#: ../org.inkscape.Inkscape.appdata.xml.in:121
 msgid "Theming support and more new customization options"
 msgstr "テーマのサポートおよび新しいカスタマイズオプション"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:120
+#: ../org.inkscape.Inkscape.appdata.xml.in:122
 msgid "Better HiDPI (high resolution) screen support"
 msgstr "より高 DPI (高解像度) なスクリーンのサポート"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:121
+#: ../org.inkscape.Inkscape.appdata.xml.in:123
 msgid "Native support for macOS with a signed and notarized .dmg file"
 msgstr "サインおよび認証済みの .dmg ファイルでの macOS ネイティブサポート"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:122
+#: ../org.inkscape.Inkscape.appdata.xml.in:124
 msgid "Coordinate origin in top left corner by default"
 msgstr "デフォルトで座標原点を左上隅に"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:123
+#: ../org.inkscape.Inkscape.appdata.xml.in:125
 msgid "Canvas rotation and mirroring"
 msgstr "キャンバスの回転と反転"
 
 #
 # File: ../src/ui/dialog/align-and-distribute.cpp, line: 1107
-#: ../org.inkscape.Inkscape.appdata.xml.in:124
+#: ../org.inkscape.Inkscape.appdata.xml.in:126
 msgid "On-Canvas alignment of objects"
 msgstr "キャンバス上でのオブジェクト整列"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:125
+#: ../org.inkscape.Inkscape.appdata.xml.in:127
 msgid "Split view and X-Ray modes"
 msgstr "スプリットビューと X 線モード"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:126
+#: ../org.inkscape.Inkscape.appdata.xml.in:128
 msgid ""
 "PowerPencil for drawing editable, variable width strokes with a pressure "
 "sensitive graphics tablet"
@@ -53536,23 +53542,23 @@ msgstr ""
 "感圧グラフィックタブレットで編集可能な可変幅のストロークを描画するための "
 "PowerPencil"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:127
+#: ../org.inkscape.Inkscape.appdata.xml.in:129
 msgid "New PNG export options"
 msgstr "新しい PNG エクスポートオプション"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:128
+#: ../org.inkscape.Inkscape.appdata.xml.in:130
 msgid "Integrated centerline tracing for vectorizing line drawings"
 msgstr "線画をベクター化するための統合された中心線トレース"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:129
+#: ../org.inkscape.Inkscape.appdata.xml.in:131
 msgid "Searchable Symbols dialog"
 msgstr "検索可能なシンボルダイアログ"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:130
+#: ../org.inkscape.Inkscape.appdata.xml.in:132
 msgid "New Live Path Effect (LPE) selection dialog"
 msgstr "新しいライブパスエフェクト (LPE) 選択ダイアログ"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:131
+#: ../org.inkscape.Inkscape.appdata.xml.in:133
 msgid ""
 "New Corners (Fillet/chamfer) LPE, (lossless) Boolean Operation LPE "
 "(experimental), Offset LPE and Measure Segments LPE (and more!)"
@@ -53560,18 +53566,18 @@ msgstr ""
 "新しいコーナー (フィレット/面取り) LPE、(ロスレス) ブール演算 LPE (実験的)、"
 "オフセット LPE、セグメント測定 LPE (およびその他)"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:132
+#: ../org.inkscape.Inkscape.appdata.xml.in:134
 msgid ""
 "Path operations, deselection of a large number of paths as well as grouping/"
 "ungrouping are much faster now"
 msgstr ""
 "パス操作、多数のパスの選択解除、およびグループ化/グループ解除の大幅な性能改善"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:133
+#: ../org.inkscape.Inkscape.appdata.xml.in:135
 msgid "Much improved text line-height settings"
 msgstr "テキストの line-height 設定を改善"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:134
+#: ../org.inkscape.Inkscape.appdata.xml.in:136
 msgid ""
 "Variable fonts support (only if compiled with pango library version &gt;= "
 "1.41.1)"
@@ -53579,11 +53585,11 @@ msgstr ""
 "バリアブルフォントのサポート (pango ライブラリ &gt;= 1.41.1 でコンパイルされ"
 "た場合のみ)"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:135
+#: ../org.inkscape.Inkscape.appdata.xml.in:137
 msgid "Browser-compatible flowed text"
 msgstr "ブラウザ互換な流し込みテキスト"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:136
+#: ../org.inkscape.Inkscape.appdata.xml.in:138
 msgid ""
 "Extensions programming interface updated, with many new options - Note: this "
 "introduces breaking changes, some third-party extensions will have to be "
@@ -53593,95 +53599,95 @@ msgstr ""
 "オプションを導入 - 注意: この重大な変更により、サードパーティ製のエクステン"
 "ションを Inkscape 1.0 で動かすにはアップデートを必要とする場合があります"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:137
+#: ../org.inkscape.Inkscape.appdata.xml.in:139
 msgid "Python 3 support for extensions"
 msgstr "エクステンションで Python 3 をサポート"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:145
+#: ../org.inkscape.Inkscape.appdata.xml.in:147
 msgid "Bugfix release"
 msgstr "バグ修正リリース"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:146
+#: ../org.inkscape.Inkscape.appdata.xml.in:148
 msgid "More python3 compatibility for extensions"
 msgstr "エクステンションの Python 3 互換性向上"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:153
-#: ../org.inkscape.Inkscape.appdata.xml.in:166
-#: ../org.inkscape.Inkscape.appdata.xml.in:179
+#: ../org.inkscape.Inkscape.appdata.xml.in:155
+#: ../org.inkscape.Inkscape.appdata.xml.in:168
+#: ../org.inkscape.Inkscape.appdata.xml.in:181
 msgid "New 0.92.x bugfix release."
 msgstr "新しい 0.92.x バグ修正リリース"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:155
+#: ../org.inkscape.Inkscape.appdata.xml.in:157
 msgid "Improvements to the align and distribute tool"
 msgstr "整列と配置ツールを改善"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:156
+#: ../org.inkscape.Inkscape.appdata.xml.in:158
 msgid "Support for piping standard input and output"
 msgstr "標準入力と標準出力のパイプをサポート"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:157
+#: ../org.inkscape.Inkscape.appdata.xml.in:159
 msgid "The color slider can be constrained to stepped values"
 msgstr "カラースライダーを段階的な値に制限可能"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:158
+#: ../org.inkscape.Inkscape.appdata.xml.in:160
 msgid "Performance improvements"
 msgstr "性能改善"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:159
-#: ../org.inkscape.Inkscape.appdata.xml.in:172
+#: ../org.inkscape.Inkscape.appdata.xml.in:161
+#: ../org.inkscape.Inkscape.appdata.xml.in:174
 msgid "And many more bugfixes"
 msgstr "およびバグ修正多数"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:168
+#: ../org.inkscape.Inkscape.appdata.xml.in:170
 msgid "New command-line options to control page size when exporting to SVG"
 msgstr ""
 "SVG へのエクスポート時にページサイズを制御するための新しいコマンドオプション"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:169
+#: ../org.inkscape.Inkscape.appdata.xml.in:171
 msgid "Support for left-to-right languages in the text tool"
 msgstr "テキストツールで左から右へ記述する言語をサポート"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:170
+#: ../org.inkscape.Inkscape.appdata.xml.in:172
 msgid "Improvements to the circle/ellipse/arc tool"
 msgstr "円/弧ツールを改善"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:171
+#: ../org.inkscape.Inkscape.appdata.xml.in:173
 msgid "Support for multi-line text when exporting to PDF+LaTeX"
 msgstr "PDF+LaTeX へのエクスポート時に複数行テキストをサポート"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:181
+#: ../org.inkscape.Inkscape.appdata.xml.in:183
 msgid "Better importing and exporting"
 msgstr "インポートとエクスポートの改善"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:182
+#: ../org.inkscape.Inkscape.appdata.xml.in:184
 msgid "Greater stability when printing on Windows"
 msgstr "Windows 上での印刷時の安定性向上"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:183
+#: ../org.inkscape.Inkscape.appdata.xml.in:185
 msgid "Improved fill and stroke HSL color selection"
 msgstr "フィル/ストロークの HSL 色選択を改善"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:184
+#: ../org.inkscape.Inkscape.appdata.xml.in:186
 msgid "Greater stability when reverting and saving files"
 msgstr "ファイルの復元や保存時の安定性向上"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:185
+#: ../org.inkscape.Inkscape.appdata.xml.in:187
 msgid "An additional handle at the center of shapes"
 msgstr "シェイプ中央の追加ハンドル"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:186
+#: ../org.inkscape.Inkscape.appdata.xml.in:188
 msgid "A command line option for updating the file's DPI"
 msgstr "ファイル DPI 更新用のコマンドラインオプション"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:187
+#: ../org.inkscape.Inkscape.appdata.xml.in:189
 msgid "Improvements to user-defined shortcuts"
 msgstr "ユーザ定義ショートカットの改善"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:188
+#: ../org.inkscape.Inkscape.appdata.xml.in:190
 msgid "Migration to Gitlab to make contribution easier"
 msgstr "コントリビュートを簡易化するため Gitlab に移住"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:189
+#: ../org.inkscape.Inkscape.appdata.xml.in:191
 msgid "And many more bugfixes!"
 msgstr "およびバグ修正多数"
 

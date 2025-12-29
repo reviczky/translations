@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape master\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2025-12-23 03:08+0000\n"
+"POT-Creation-Date: 2025-12-29 01:26+0000\n"
 "PO-Revision-Date: 2024-10-14 18:02+0700\n"
 "Last-Translator: Andika Triwidada <andika@gmail.com>\n"
 "Language-Team: Indonesian <was.uthm@gmail.com>\n"
@@ -11631,7 +11631,7 @@ msgstr "Atur obyek yang dipilih"
 
 #: ../src/actions/actions-transform.cpp:144
 #: ../src/actions/actions-transform.cpp:149 ../src/selection.cpp:269
-#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:812
+#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
 msgid "Rotate"
 msgstr "Putar"
 
@@ -11643,7 +11643,7 @@ msgstr "Membuat nodal sudut"
 #: ../src/actions/actions-transform.cpp:145
 #: ../src/live_effects/lpe-measure-segments.cpp:84
 #: ../src/live_effects/lpe-sketch.cpp:55 ../src/seltrans.cpp:488
-#: ../src/ui/dialog/transformation.cpp:788
+#: ../src/ui/dialog/transformation.cpp:816
 #: ../share/ui/page-properties.glade:404 ../share/ui/pattern-edit.glade:272
 #: ../share/ui/toolbar-pencil.ui:232 ../share/ui/toolbar-spray.ui:203
 #: ../share/extensions/interp_att_g.inx:10
@@ -25165,7 +25165,7 @@ msgid "Move horizontally"
 msgstr "Pindah secara horisontal"
 
 #: ../src/selection-chemistry.cpp:2237 ../src/selection-chemistry.cpp:2282
-#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:727
+#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:755
 msgid "Move"
 msgstr "Geser"
 
@@ -25486,7 +25486,7 @@ msgstr "Putar 90° CW"
 msgid "Rotate 90° CCW"
 msgstr "Putar 90° CCW"
 
-#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:906
+#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:934
 msgid "Skew"
 msgstr "Condong"
 
@@ -28391,7 +28391,7 @@ msgstr "Sumber cahaya baru"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1283
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1402
-#: ../src/ui/dialog/guides.cpp:298
+#: ../src/ui/dialog/guides.cpp:298 ../src/ui/dialog/transformation.cpp:80
 msgid "_Duplicate"
 msgstr "Salin"
 
@@ -34270,7 +34270,7 @@ msgstr "_Rotasi"
 #: ../src/ui/dialog/knot-properties.cpp:97
 #: ../src/ui/dialog/layer-properties.cpp:213
 #: ../src/ui/dialog/lpe-powerstroke-properties.cpp:93
-#: ../src/ui/dialog/transformation.cpp:104
+#: ../src/ui/dialog/transformation.cpp:106
 msgid "_Move"
 msgstr "_Geser"
 
@@ -35603,7 +35603,7 @@ msgid "A_ngle:"
 msgstr "Sudut:"
 
 #: ../src/ui/dialog/transformation.cpp:57
-#: ../src/ui/dialog/transformation.cpp:1021
+#: ../src/ui/dialog/transformation.cpp:1030
 msgid "Rotation angle (positive = counterclockwise)"
 msgstr "Sudut putaran (positif=berlawanan dengan jarum jam)"
 
@@ -35664,7 +35664,7 @@ msgstr "Terapkan ke tiap obyek secara terpisah"
 msgid "Edit c_urrent matrix"
 msgstr "Sunting matriks yang digunakan"
 
-#: ../src/ui/dialog/transformation.cpp:89
+#: ../src/ui/dialog/transformation.cpp:91
 #, fuzzy
 msgid ""
 "Add the specified relative displacement to the current position; otherwise, "
@@ -35673,11 +35673,11 @@ msgstr ""
 "Tambahkan perpindahan relatif yang ditentukan ke posisi saat ini; jika "
 "tidak, edit posisi absolut saat ini secara langsung"
 
-#: ../src/ui/dialog/transformation.cpp:92
+#: ../src/ui/dialog/transformation.cpp:94
 msgid "Preserve the width/height ratio of the scaled objects"
 msgstr "Mempertahankan perbandingan lebar/tinggi dari obyek yang akan di skala"
 
-#: ../src/ui/dialog/transformation.cpp:95
+#: ../src/ui/dialog/transformation.cpp:97
 msgid ""
 "Apply the scale/rotate/skew to each selected object separately; otherwise, "
 "transform the selection as a whole"
@@ -35686,7 +35686,7 @@ msgstr ""
 "jika tidak diaktifkan akan melakukan transformasi yang dipilih secara "
 "keseluruhan"
 
-#: ../src/ui/dialog/transformation.cpp:98
+#: ../src/ui/dialog/transformation.cpp:100
 msgid ""
 "Edit the current transform= matrix; otherwise, post-multiply transform= by "
 "this matrix"
@@ -35694,46 +35694,51 @@ msgstr ""
 "Sunting transformasi yang sekarang=matrix; jika tidak aktif, setelah "
 "dikalikan dengan transformasi matriks= dengan matriks ini"
 
-#: ../src/ui/dialog/transformation.cpp:108
+#: ../src/ui/dialog/transformation.cpp:110
 msgid "_Scale"
 msgstr "_Skala"
 
-#: ../src/ui/dialog/transformation.cpp:112
+#: ../src/ui/dialog/transformation.cpp:114
 msgid "_Rotate"
 msgstr "_Putar"
 
-#: ../src/ui/dialog/transformation.cpp:116
+#: ../src/ui/dialog/transformation.cpp:118
 msgid "Ske_w"
 msgstr "_Condong"
 
-#: ../src/ui/dialog/transformation.cpp:120
+#: ../src/ui/dialog/transformation.cpp:122
 msgid "Matri_x"
 msgstr "Matr_iks"
 
-#: ../src/ui/dialog/transformation.cpp:149
+#: ../src/ui/dialog/transformation.cpp:152
 msgid "Reset the values on the current tab to defaults"
 msgstr "Kembalikan semua angka yang ada ke angka bawaan"
 
-#: ../src/ui/dialog/transformation.cpp:155
+#: ../src/ui/dialog/transformation.cpp:158
+#, fuzzy
+msgid "Duplicate selection and apply transformation to the copy"
+msgstr "Atur obyek yang dipilih dalam tabel"
+
+#: ../src/ui/dialog/transformation.cpp:164
 msgid "Apply transformation to selection"
 msgstr "Terapkan transformasi ke obyek pilihan"
 
-#: ../src/ui/dialog/transformation.cpp:284
+#: ../src/ui/dialog/transformation.cpp:312
 #, fuzzy
 msgid "Rotate in a counterclockwise direction"
 msgstr "Putar berlawanan jarum jam"
 
-#: ../src/ui/dialog/transformation.cpp:288
+#: ../src/ui/dialog/transformation.cpp:316
 #, fuzzy
 msgid "Rotate in a clockwise direction"
 msgstr "Putaran searah jaum jam"
 
-#: ../src/ui/dialog/transformation.cpp:343
+#: ../src/ui/dialog/transformation.cpp:363
 #, fuzzy
 msgid "E and F units"
 msgstr "Unit grid"
 
-#: ../src/ui/dialog/transformation.cpp:450
+#: ../src/ui/dialog/transformation.cpp:470
 #, fuzzy
 msgid ""
 "<small><a href=\"https://www.w3.org/TR/SVG11/"
@@ -35746,22 +35751,22 @@ msgstr ""
 "menggabungkan translasi (E,F), penskalaan (A,D), rotasi (A-D) dan geser "
 "(B,C).</small>"
 
-#: ../src/ui/dialog/transformation.cpp:826
-#: ../src/ui/dialog/transformation.cpp:837
 #: ../src/ui/dialog/transformation.cpp:854
-#: ../src/ui/dialog/transformation.cpp:874
-#: ../src/ui/dialog/transformation.cpp:885
-#: ../src/ui/dialog/transformation.cpp:898
-#: ../src/ui/dialog/transformation.cpp:920
+#: ../src/ui/dialog/transformation.cpp:865
+#: ../src/ui/dialog/transformation.cpp:882
+#: ../src/ui/dialog/transformation.cpp:902
+#: ../src/ui/dialog/transformation.cpp:913
+#: ../src/ui/dialog/transformation.cpp:926
+#: ../src/ui/dialog/transformation.cpp:941
 #, fuzzy
 msgid "Transform matrix is singular, <b>not used</b>."
 msgstr "Matriks transformasi bersifat tunggal, <b>tidak digunakan</b>."
 
-#: ../src/ui/dialog/transformation.cpp:934
+#: ../src/ui/dialog/transformation.cpp:959
 msgid "Edit transformation matrix"
 msgstr "Sunting matriks transformasi"
 
-#: ../src/ui/dialog/transformation.cpp:1028
+#: ../src/ui/dialog/transformation.cpp:1037
 #, fuzzy
 msgid "Rotation angle (positive = clockwise)"
 msgstr "Sudut putaran (positif=berlawanan dengan jarum jam)"
@@ -44584,7 +44589,7 @@ msgstr "Yélløw ťüřtle fröm Áłphårettä íś čōmińġ fôr ďïññęr
 msgid "Font name"
 msgstr "Gaya huruf"
 
-#: ../share/ui/font-list.glade:57 ../org.inkscape.Inkscape.appdata.xml.in:71
+#: ../share/ui/font-list.glade:57 ../org.inkscape.Inkscape.appdata.xml.in:73
 #, fuzzy
 msgid "Font collections"
 msgstr "Pemilih"
@@ -59068,222 +59073,222 @@ msgstr ""
 "pengguna dan pengembang yang berkembang dengan menggunakan pengembangan "
 "terbuka yang berorientasi pada komunitas."
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:46
+#: ../org.inkscape.Inkscape.appdata.xml.in:48
 msgid "Editing a Flatpak Logo"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:50
+#: ../org.inkscape.Inkscape.appdata.xml.in:52
 #, fuzzy
 msgid "Multipage editing"
 msgstr "Pindah gradiasi"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:54
+#: ../org.inkscape.Inkscape.appdata.xml.in:56
 #, fuzzy
 #| msgid "Getting started with Inkscape"
 msgid "Editing with Inkscape"
 msgstr "Mulai belajar menggunakan Inkscape"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:58
+#: ../org.inkscape.Inkscape.appdata.xml.in:60
 #, fuzzy
 #| msgid "Enable gradient editing"
 msgid "Gradient editing"
 msgstr "Boleh menyunting gradiasi"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:64
+#: ../org.inkscape.Inkscape.appdata.xml.in:66
 msgid "Inkscape 1.3"
 msgstr "Inkscape 1.3"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:66
+#: ../org.inkscape.Inkscape.appdata.xml.in:68
 #, fuzzy
 msgid "Shape builder tool"
 msgstr "Alat pembuat bentuk"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:67
+#: ../org.inkscape.Inkscape.appdata.xml.in:69
 #, fuzzy
 msgid "On-canvas pattern editing"
 msgstr "Pengeditan pola di kanvas"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:68
+#: ../org.inkscape.Inkscape.appdata.xml.in:70
 msgid "Pattern editor"
 msgstr "Penyunting pola"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:69
+#: ../org.inkscape.Inkscape.appdata.xml.in:71
 #, fuzzy
 msgid "Pages margins and bleed"
 msgstr "Batas halaman"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:70
+#: ../org.inkscape.Inkscape.appdata.xml.in:72
 #, fuzzy
 msgid "Document resources dialog"
 msgstr "Dokumen dikembalikan."
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:72
+#: ../org.inkscape.Inkscape.appdata.xml.in:74
 #, fuzzy
 msgid "Syntax highlighting in XML Editor"
 msgstr "Penyorotan sintaks di Editor XML"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:73
+#: ../org.inkscape.Inkscape.appdata.xml.in:75
 #, fuzzy
 msgid "LPE dialog user interface redesign"
 msgstr "Buka folder antarmuka"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:74
+#: ../org.inkscape.Inkscape.appdata.xml.in:76
 #, fuzzy
 msgid "Lots of performance improvements and bugfixes"
 msgstr "Banyak peningkatan kinerja dan perbaikan bug"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:81
+#: ../org.inkscape.Inkscape.appdata.xml.in:83
 msgid "Inkscape 1.2"
 msgstr "Inkscape 1.2"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:83
+#: ../org.inkscape.Inkscape.appdata.xml.in:85
 #, fuzzy
 msgid "Multiple pages support"
 msgstr "Gaya ganda"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:84
+#: ../org.inkscape.Inkscape.appdata.xml.in:86
 #, fuzzy
 msgid "Editable markers and dash patterns"
 msgstr "Penanda dan pola tanda hubung yang dapat diedit"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:85
+#: ../org.inkscape.Inkscape.appdata.xml.in:87
 #, fuzzy
 msgid "On-canvas alignment and snapping"
 msgstr "Jangkauan dan sampling"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:86
+#: ../org.inkscape.Inkscape.appdata.xml.in:88
 #, fuzzy
 msgid "Selectable origin for numerical transforms"
 msgstr "Asal yang dapat dipilih untuk transformasi numerik"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:87
+#: ../org.inkscape.Inkscape.appdata.xml.in:89
 #, fuzzy
 msgid "Single dialog for alignment options"
 msgstr "Dialog tunggal untuk opsi perataan"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:88
+#: ../org.inkscape.Inkscape.appdata.xml.in:90
 #, fuzzy
 msgid "Gradient editing in Fill and Stroke dialog"
 msgstr ""
 "Kekaburan Gauss sederhana, seperti pengaturan melalui dialog Isi dan Sapuan"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:89
+#: ../org.inkscape.Inkscape.appdata.xml.in:91
 #, fuzzy
 msgid "Layers and Objects dialog merged"
 msgstr "Dialog Lapisan dan Objek digabungkan"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:90
+#: ../org.inkscape.Inkscape.appdata.xml.in:92
 #, fuzzy
 msgid "New UI for Snap settings"
 msgstr "Pengaturan impor"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:91
+#: ../org.inkscape.Inkscape.appdata.xml.in:93
 #, fuzzy
 msgid "More customization options"
 msgstr "Titik Suaian dan Pilihan"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:92
+#: ../org.inkscape.Inkscape.appdata.xml.in:94
 #, fuzzy
 msgid "Various performance improvements and bugfixes"
 msgstr "Berbagai peningkatan kinerja dan perbaikan bug"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:99
+#: ../org.inkscape.Inkscape.appdata.xml.in:101
 msgid "Inkscape 1.1"
 msgstr "Inkscape 1.1"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:101
+#: ../org.inkscape.Inkscape.appdata.xml.in:103
 #, fuzzy
 msgid "Welcome dialog"
 msgstr "Dialog selamat datang"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:102
+#: ../org.inkscape.Inkscape.appdata.xml.in:104
 #, fuzzy
 msgid "Command palette to search for functions"
 msgstr "Palet perintah untuk mencari fungsi"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:103
+#: ../org.inkscape.Inkscape.appdata.xml.in:105
 #, fuzzy
 msgid "Copypaste parts of paths"
 msgstr "Mengkasarkan bagian dari tapak"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:104
+#: ../org.inkscape.Inkscape.appdata.xml.in:106
 #, fuzzy
 msgid "Complete rework of the dialog docking system"
 msgstr "Pengerjaan ulang lengkap sistem docking dialog"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:105
+#: ../org.inkscape.Inkscape.appdata.xml.in:107
 #, fuzzy
 msgid "New outline overlay mode"
 msgstr "Pindah ke mode tampilan kerangka (rangkagaris)"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:106
+#: ../org.inkscape.Inkscape.appdata.xml.in:108
 #, fuzzy
 msgid "Search field in Preferences dialog"
 msgstr "Preferensi Pensil"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:107
+#: ../org.inkscape.Inkscape.appdata.xml.in:109
 #, fuzzy
 msgid "Improved Export PNG dialog"
 msgstr "Dialog Ekspor PNG yang Ditingkatkan"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:108
+#: ../org.inkscape.Inkscape.appdata.xml.in:110
 #, fuzzy
 msgid "Ability to directly export JPG, TIFF, optimized PNG, and WebP"
 msgstr ""
 "Kemampuan untuk langsung mengekspor JPG, TIFF, PNG yang dioptimalkan, dan "
 "WebP"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:109
+#: ../org.inkscape.Inkscape.appdata.xml.in:111
 #, fuzzy
 msgid "Paste now pastes directly above selected object"
 msgstr "Sapuan rata-rata di obyek pilihan"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:110
+#: ../org.inkscape.Inkscape.appdata.xml.in:112
 #, fuzzy
 msgid "Beta Extension Manager"
 msgstr "_Rotasi"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:117
+#: ../org.inkscape.Inkscape.appdata.xml.in:119
 msgid "Inkscape 1.0"
 msgstr "Inkscape 1.0"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:119
+#: ../org.inkscape.Inkscape.appdata.xml.in:121
 #, fuzzy
 msgid "Theming support and more new customization options"
 msgstr "Dukungan tema dan lebih banyak opsi penyesuaian baru"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:120
+#: ../org.inkscape.Inkscape.appdata.xml.in:122
 #, fuzzy
 msgid "Better HiDPI (high resolution) screen support"
 msgstr "Dukungan layar HiDPI (resolusi tinggi) yang lebih baik"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:121
+#: ../org.inkscape.Inkscape.appdata.xml.in:123
 #, fuzzy
 msgid "Native support for macOS with a signed and notarized .dmg file"
 msgstr ""
 "Dukungan asli untuk macOS dengan file .dmg yang ditandatangani dan disahkan"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:122
+#: ../org.inkscape.Inkscape.appdata.xml.in:124
 #, fuzzy
 msgid "Coordinate origin in top left corner by default"
 msgstr "Koordinatkan asal di sudut kiri atas secara default"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:123
+#: ../org.inkscape.Inkscape.appdata.xml.in:125
 #, fuzzy
 msgid "Canvas rotation and mirroring"
 msgstr "Rotasi dan pencerminan kanvas"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:124
+#: ../org.inkscape.Inkscape.appdata.xml.in:126
 #, fuzzy
 msgid "On-Canvas alignment of objects"
 msgstr "Kaitkan dari dan ke tengah obyek"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:125
+#: ../org.inkscape.Inkscape.appdata.xml.in:127
 #, fuzzy
 msgid "Split view and X-Ray modes"
 msgstr "Ganti Mode Fokus"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:126
+#: ../org.inkscape.Inkscape.appdata.xml.in:128
 #, fuzzy
 msgid ""
 "PowerPencil for drawing editable, variable width strokes with a pressure "
@@ -59292,27 +59297,27 @@ msgstr ""
 "PowerPencil untuk menggambar goresan lebar variabel yang dapat diedit dengan "
 "tablet grafis yang peka terhadap tekanan"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:127
+#: ../org.inkscape.Inkscape.appdata.xml.in:129
 #, fuzzy
 msgid "New PNG export options"
 msgstr "Pilihan ekspor"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:128
+#: ../org.inkscape.Inkscape.appdata.xml.in:130
 #, fuzzy
 msgid "Integrated centerline tracing for vectorizing line drawings"
 msgstr "Pelacakan garis tengah terintegrasi untuk vektorisasi gambar garis"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:129
+#: ../org.inkscape.Inkscape.appdata.xml.in:131
 #, fuzzy
 msgid "Searchable Symbols dialog"
 msgstr "Dialog Simbol yang Dapat Dicari"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:130
+#: ../org.inkscape.Inkscape.appdata.xml.in:132
 #, fuzzy
 msgid "New Live Path Effect (LPE) selection dialog"
 msgstr "Atur parameter Efek Tapak"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:131
+#: ../org.inkscape.Inkscape.appdata.xml.in:133
 #, fuzzy
 msgid ""
 "New Corners (Fillet/chamfer) LPE, (lossless) Boolean Operation LPE "
@@ -59321,7 +59326,7 @@ msgstr ""
 "Sudut Baru (Fillet/chamfer) LPE, (lossless) Operasi Boolean LPE "
 "(eksperimental), Offset LPE dan Segmen Ukuran LPE (dan banyak lagi!)"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:132
+#: ../org.inkscape.Inkscape.appdata.xml.in:134
 #, fuzzy
 msgid ""
 "Path operations, deselection of a large number of paths as well as grouping/"
@@ -59330,12 +59335,12 @@ msgstr ""
 "Operasi jalur, deseleksi sejumlah besar jalur serta pengelompokan/"
 "pembongkaran jauh lebih cepat sekarang"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:133
+#: ../org.inkscape.Inkscape.appdata.xml.in:135
 #, fuzzy
 msgid "Much improved text line-height settings"
 msgstr "Pengaturan tinggi baris teks yang jauh lebih baik"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:134
+#: ../org.inkscape.Inkscape.appdata.xml.in:136
 #, fuzzy
 msgid ""
 "Variable fonts support (only if compiled with pango library version &gt;= "
@@ -59344,12 +59349,12 @@ msgstr ""
 "Dukungan font variabel (hanya jika dikompilasi dengan pustaka pango versi "
 "&gt;= 1.41.1)"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:135
+#: ../org.inkscape.Inkscape.appdata.xml.in:137
 #, fuzzy
 msgid "Browser-compatible flowed text"
 msgstr "Rata penuh (hanya teks berterusan)"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:136
+#: ../org.inkscape.Inkscape.appdata.xml.in:138
 #, fuzzy
 msgid ""
 "Extensions programming interface updated, with many new options - Note: this "
@@ -59360,117 +59365,117 @@ msgstr ""
 "Catatan: ini memperkenalkan perubahan yang merusak, beberapa ekstensi pihak "
 "ketiga harus diperbarui untuk bekerja dengan Inkscape 1.0"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:137
+#: ../org.inkscape.Inkscape.appdata.xml.in:139
 #, fuzzy
 msgid "Python 3 support for extensions"
 msgstr "Ekstensi Fonetik"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:145
+#: ../org.inkscape.Inkscape.appdata.xml.in:147
 #, fuzzy
 msgid "Bugfix release"
 msgstr "Rilis perbaikan bug"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:146
+#: ../org.inkscape.Inkscape.appdata.xml.in:148
 #, fuzzy
 msgid "More python3 compatibility for extensions"
 msgstr "Lebih banyak kompatibilitas python3 untuk ekstensi"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:153
-#: ../org.inkscape.Inkscape.appdata.xml.in:166
-#: ../org.inkscape.Inkscape.appdata.xml.in:179
+#: ../org.inkscape.Inkscape.appdata.xml.in:155
+#: ../org.inkscape.Inkscape.appdata.xml.in:168
+#: ../org.inkscape.Inkscape.appdata.xml.in:181
 #, fuzzy
 msgid "New 0.92.x bugfix release."
 msgstr "Rilis perbaikan bug 0.92.x baru."
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:155
+#: ../org.inkscape.Inkscape.appdata.xml.in:157
 #, fuzzy
 msgid "Improvements to the align and distribute tool"
 msgstr "Penyempurnaan pada alat sejajarkan dan distribusikan"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:156
+#: ../org.inkscape.Inkscape.appdata.xml.in:158
 #, fuzzy
 msgid "Support for piping standard input and output"
 msgstr "Dukungan untuk input dan output standar perpipaan"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:157
+#: ../org.inkscape.Inkscape.appdata.xml.in:159
 #, fuzzy
 msgid "The color slider can be constrained to stepped values"
 msgstr "Penggeser warna dapat dibatasi pada nilai bertahap"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:158
+#: ../org.inkscape.Inkscape.appdata.xml.in:160
 #, fuzzy
 msgid "Performance improvements"
 msgstr "Peningkatan kinerja"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:159
-#: ../org.inkscape.Inkscape.appdata.xml.in:172
+#: ../org.inkscape.Inkscape.appdata.xml.in:161
+#: ../org.inkscape.Inkscape.appdata.xml.in:174
 #, fuzzy
 msgid "And many more bugfixes"
 msgstr "Dan masih banyak lagi perbaikan bug"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:168
+#: ../org.inkscape.Inkscape.appdata.xml.in:170
 #, fuzzy
 msgid "New command-line options to control page size when exporting to SVG"
 msgstr ""
 "Opsi baris perintah baru untuk mengontrol ukuran halaman saat mengekspor ke "
 "SVG"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:169
+#: ../org.inkscape.Inkscape.appdata.xml.in:171
 #, fuzzy
 msgid "Support for left-to-right languages in the text tool"
 msgstr "Dukungan untuk bahasa kiri-ke-kanan di alat teks"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:170
+#: ../org.inkscape.Inkscape.appdata.xml.in:172
 #, fuzzy
 msgid "Improvements to the circle/ellipse/arc tool"
 msgstr "Membuat bentuk lingkaran, elips dan busur"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:171
+#: ../org.inkscape.Inkscape.appdata.xml.in:173
 #, fuzzy
 msgid "Support for multi-line text when exporting to PDF+LaTeX"
 msgstr "Dukungan untuk teks multi-baris saat mengekspor ke PDF+LaTeX"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:181
+#: ../org.inkscape.Inkscape.appdata.xml.in:183
 #, fuzzy
 msgid "Better importing and exporting"
 msgstr "Mengimpor dan mengekspor lebih baik"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:182
+#: ../org.inkscape.Inkscape.appdata.xml.in:184
 #, fuzzy
 msgid "Greater stability when printing on Windows"
 msgstr "Stabilitas yang lebih besar saat mencetak di Windows"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:183
+#: ../org.inkscape.Inkscape.appdata.xml.in:185
 #, fuzzy
 msgid "Improved fill and stroke HSL color selection"
 msgstr "Tukar warna sapuan dan isian"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:184
+#: ../org.inkscape.Inkscape.appdata.xml.in:186
 #, fuzzy
 msgid "Greater stability when reverting and saving files"
 msgstr "Stabilitas yang lebih besar saat mengembalikan dan menyimpan file"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:185
+#: ../org.inkscape.Inkscape.appdata.xml.in:187
 #, fuzzy
 msgid "An additional handle at the center of shapes"
 msgstr "Pegangan tambahan di tengah bentuk"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:186
+#: ../org.inkscape.Inkscape.appdata.xml.in:188
 #, fuzzy
 msgid "A command line option for updating the file's DPI"
 msgstr "Opsi baris perintah untuk memperbarui DPI file"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:187
+#: ../org.inkscape.Inkscape.appdata.xml.in:189
 #, fuzzy
 msgid "Improvements to user-defined shortcuts"
 msgstr "Peningkatan pada pintasan yang ditentukan pengguna"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:188
+#: ../org.inkscape.Inkscape.appdata.xml.in:190
 #, fuzzy
 msgid "Migration to Gitlab to make contribution easier"
 msgstr "Migrasi ke Gitlab untuk mempermudah kontribusi"
 
-#: ../org.inkscape.Inkscape.appdata.xml.in:189
+#: ../org.inkscape.Inkscape.appdata.xml.in:191
 #, fuzzy
 msgid "And many more bugfixes!"
 msgstr "Dan masih banyak lagi perbaikan bug!"
