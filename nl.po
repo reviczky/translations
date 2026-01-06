@@ -1,7 +1,7 @@
 # Dutch translations for Inkscape.
 # This file is distributed under the same license as the Inkscape package.
 #
-# Stephan Paternotte <stephan@paternottes.net>, 2024, 2025.
+# Stephan Paternotte <stephan@paternottes.net>, 2024, 2025, 2026.
 # Lars Acou <lars.acou@gmail.com>, 2020-2021.
 # Kris De Gussem <Kris.DeGussem@gmail.com>, 2008-2021.
 # Benno Schulenberg <benno@vertaalt.nl>, 2008.
@@ -58,7 +58,7 @@ msgstr ""
 "Project-Id-Version: inkscape 1.0\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
 "POT-Creation-Date: 2026-01-05 01:26+0000\n"
-"PO-Revision-Date: 2025-12-20 20:50+0000\n"
+"PO-Revision-Date: 2026-01-06 20:22+0000\n"
 "Last-Translator: Stephan Paternotte <stephan@paternottes.net>\n"
 "Language-Team: Dutch <https://translate.inkscape.org/projects/inkscape/"
 "master/inkscape/nl/>\n"
@@ -18653,7 +18653,7 @@ msgstr "_Lengte opening:"
 
 #: ../src/live_effects/lpe-knot.cpp:349
 msgid "Size of hidden region of lower string"
-msgstr "Grootte verborgen deel van onderliggend pad"
+msgstr "Grootte verborgen regio van onderliggend tekenreeks"
 
 #: ../src/live_effects/lpe-knot.cpp:352
 msgid "_In units of stroke width"
@@ -21767,7 +21767,7 @@ msgstr "Ellips"
 #. TRANSLATORS: "Flow region" is an area where text is allowed to flow
 #: ../src/object/sp-flowregion.cpp:168
 msgid "Flow Region"
-msgstr "Tekstgebied"
+msgstr "Tekstvloeigebied"
 
 #. TRANSLATORS: A region "cut out of" a flow region; text is not allowed to flow inside the
 #. * flow excluded region.  flowRegionExclude in SVG 1.2: see
@@ -25447,10 +25447,8 @@ msgid "bitmap"
 msgstr "bitmap"
 
 #: ../src/ui/dialog/extensions-gallery.cpp:246
-#, fuzzy
-#| msgid "IPA Extensions"
 msgid "All Extensions"
-msgstr "IPA-extensies"
+msgstr "Alle extensies"
 
 #: ../src/ui/dialog/extensions-gallery.cpp:246
 msgid "All Filters"
@@ -25470,10 +25468,8 @@ msgid "Select filter to apply:"
 msgstr "Selecteer een filter om toe te passen:"
 
 #: ../src/ui/dialog/extensions-gallery.cpp:303
-#, fuzzy
-#| msgid "Toggle list of effect categories"
 msgid "Toggle list of extension categories"
-msgstr "Lijst met effectcategorieën in-/uitschakelen"
+msgstr "Lijst met categorieën extensies in-/uitschakelen"
 
 #: ../src/ui/dialog/extensions-gallery.cpp:304
 msgid "Toggle list of filter categories"
@@ -25502,7 +25498,7 @@ msgstr "Selecteer kleur"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:465
 msgid "Define subregion"
-msgstr ""
+msgstr "Subregio definiëren"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:474
 msgid "Position X"
@@ -25519,6 +25515,11 @@ msgid ""
 "region)</i>.\n"
 "• Checked: Restricts the effect to the specified X, Y, Width, and Height."
 msgstr ""
+"<b>Defineert de subregio voor deze filterprimitief.</b>\n"
+"• Niet geselecteerd: standaardwaarden 0%, 0%, 100%, 100% <i>"
+"(bedekt het gehele filtergebied)</i>.\n"
+"• Geselecteerd: beperkt het effect tot de gespecificeerde X, Y, breedte en "
+"hoogte."
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:519
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1320
@@ -25536,14 +25537,11 @@ msgstr "Grootte:"
 #: ../src/ui/dialog/filter-effects-dialog.cpp:520
 #: ../share/ui/toolbar-rect.ui:39
 msgid "W"
-msgstr "W"
+msgstr "B"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:520
-#, fuzzy
-#| msgctxt "Clonetiler color hue"
-#| msgid "H"
 msgid "H"
-msgstr "T"
+msgstr "H"
 
 #. TRANSLATORS: this dialog is accessible via menu Filters - Filter editor
 #: ../src/ui/dialog/filter-effects-dialog.cpp:696
@@ -25812,8 +25810,8 @@ msgid ""
 "Tiles a region with an input graphic. The source tile is defined by the "
 "filter primitive subregion of the input."
 msgstr ""
-"Tegels een gebied met een invoerafbeelding. De brontegel wordt gedefinieerd "
-"door het primitieve filtersubgebied van de invoer."
+"Betegelt een gebied met een invoerafbeelding. De brontegel wordt "
+"gedefinieerd door het primitieve filtersubgebied van de invoer."
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2814
 msgid ""
@@ -25908,7 +25906,7 @@ msgstr "Effect toevoegen"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3138
 msgid "Automatic Region"
-msgstr "Automatische dimensies"
+msgstr "Automatisch gebied"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3138
 msgid ""
@@ -30335,7 +30333,7 @@ msgstr "Voorweergave-marge"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:3088
 msgid "Pre-render a margin around the visible region."
-msgstr "Een marge rond het zichtbare gebied voorbereiden voor weergave."
+msgstr "Geef vooraf een marge rond de zichtbare gebied."
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:3090
 msgid "Preempt size"
@@ -32294,11 +32292,8 @@ msgid "Reset the values on the current tab to defaults"
 msgstr "Op het huidige tabblad de standaarwaarden terugzetten"
 
 #: ../src/ui/dialog/transformation.cpp:158
-#, fuzzy
-#| msgid "Duplicate selected objects and reapply last transformation"
 msgid "Duplicate selection and apply transformation to the copy"
-msgstr ""
-"Geselecteerde objecten dupliceren en laatste transformatie opnieuw toepassen"
+msgstr "Selectie dupliceren en transformatie toepassen op de kopie"
 
 #: ../src/ui/dialog/transformation.cpp:164
 msgid "Apply transformation to selection"
@@ -37216,15 +37211,11 @@ msgid "None"
 msgstr "Geen"
 
 #: ../src/ui/widget/gradient-editor.cpp:42
-#, fuzzy
-#| msgid "Direct"
 msgctxt "Gradient repeat type"
 msgid "Direct"
 msgstr "Direct"
 
 #: ../src/ui/widget/gradient-editor.cpp:43
-#, fuzzy
-#| msgid "Reflected"
 msgctxt "Gradient repeat type"
 msgid "Reflected"
 msgstr "Gespiegeld"
@@ -42931,11 +42922,9 @@ msgid "Y - Vertical position of selected node(s)"
 msgstr "Y - Verticale positie van geselecteerd knooppunt"
 
 #: ../share/ui/toolbar-node.ui:396
-#, fuzzy
-#| msgid "D"
 msgctxt "Abbreviation of Distance"
 msgid "D"
-msgstr "D"
+msgstr "A"
 
 #: ../share/ui/toolbar-node.ui:398
 msgid "Distance between two selected nodes."
@@ -43159,11 +43148,9 @@ msgid "Vertical coordinate of selection"
 msgstr "Verticale coördinaat van selectie"
 
 #: ../share/ui/toolbar-select.ui:388
-#, fuzzy
-#| msgid "W"
 msgctxt "Abbreviation of Width"
 msgid "W"
-msgstr "W"
+msgstr "B"
 
 #: ../share/ui/toolbar-select.ui:407
 msgid "Height of selection"
@@ -43255,14 +43242,10 @@ msgid "Clips"
 msgstr "Knipsels"
 
 #: ../share/ui/toolbar-snap.ui:716
-#, fuzzy
-#| msgid "grid intersection"
 msgid "Grid intersections"
-msgstr "kruising met rasterlijn"
+msgstr "Rasterkruisingen"
 
 #: ../share/ui/toolbar-snap.ui:747
-#, fuzzy
-#| msgid "Grid Lines"
 msgid "Grid lines"
 msgstr "Rasterlijnen"
 
@@ -43275,10 +43258,8 @@ msgid "Page margins"
 msgstr "Pagina-marges"
 
 #: ../share/ui/toolbar-snap.ui:877
-#, fuzzy
-#| msgid "Scale mode"
 msgid "Simple mode"
-msgstr "Modus schalen"
+msgstr "Eenvoudige modus"
 
 #: ../share/ui/toolbar-snap.ui:1031
 msgid "Advanced mode"
@@ -44832,8 +44813,8 @@ msgstr ""
 msgid ""
 "Element {} uses a flow region that is not a rectangle. First unflow text."
 msgstr ""
-"Element {} gebruikt een tekststroomgebied dat geen rechthoek is. Tekst eerst "
-"uitrollen."
+"Element {} gebruikt een tekstvloeigebied dat geen rechthoek is. Tekst eerst "
+"ontkoppelen."
 
 #: ../share/extensions/triangle.py:126
 msgid "Invalid Triangle Specifications."
