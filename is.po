@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-01-05 01:26+0000\n"
+"POT-Creation-Date: 2026-01-12 01:26+0000\n"
 "PO-Revision-Date: 2025-12-17 02:12+0000\n"
 "Last-Translator: Sveinn í Felli <sv1@fellsnet.is>\n"
 "Language-Team: Icelandic <https://translate.inkscape.org/projects/inkscape/"
@@ -7157,17 +7157,24 @@ msgid "Show or hide all dialogs"
 msgstr "Birta eða fela alla glugga"
 
 #: ../src/actions/actions-edit-document.cpp:59
-#: ../src/actions/actions-edit-document.cpp:96
 #: ../src/selection-chemistry.cpp:4230
+#, fuzzy
+#| msgid "Fit Page to Drawing"
+msgctxt "Undo"
 msgid "Fit Page to Drawing"
 msgstr "Laga síðu að teikningu"
 
 #: ../src/actions/actions-edit-document.cpp:70
+#, fuzzy
+#| msgid "Changed default display unit"
+msgctxt "Undo"
 msgid "Changed default display unit"
 msgstr "Breytti sjálfgefinni birtingareiningu"
 
 #: ../src/actions/actions-edit-document.cpp:79
-#: ../share/ui/page-properties.glade:876
+#, fuzzy
+#| msgid "Clip to page"
+msgctxt "Undo"
 msgid "Clip to page"
 msgstr "Afmarka við síðu"
 
@@ -7177,7 +7184,7 @@ msgctxt "Action Section"
 msgid "Edit Document"
 msgstr "Breyta skjali"
 
-#: ../src/actions/actions-edit-document.cpp:92 ../src/object/sp-guide.cpp:289
+#: ../src/actions/actions-edit-document.cpp:92
 msgid "Create Guides Around the Current Page"
 msgstr "Búa til stoðlínur í kringum núverandi síðu"
 
@@ -7203,14 +7210,17 @@ msgstr "Sýna allar stoðlínur"
 msgid "Toggle visibility of all guides in the document"
 msgstr "Víxla sýnileika á öllum stoðlínum í skjalinu"
 
-#: ../src/actions/actions-edit-document.cpp:95 ../src/object/sp-guide.cpp:301
-#: ../share/ui/menus.ui:345
+#: ../src/actions/actions-edit-document.cpp:95 ../share/ui/menus.ui:345
 msgid "Delete All Guides"
 msgstr "Eyða öllum stoðlínum"
 
 #: ../src/actions/actions-edit-document.cpp:95
 msgid "Delete all the guides in the document"
 msgstr "Eyða öllum stoðlínum í skjalinu"
+
+#: ../src/actions/actions-edit-document.cpp:96
+msgid "Fit Page to Drawing"
+msgstr "Laga síðu að teikningu"
 
 #: ../src/actions/actions-edit-document.cpp:96
 msgid "Fit the page to the drawing"
@@ -7239,7 +7249,7 @@ msgid "Edit"
 msgstr "Breyta"
 
 #: ../src/actions/actions-edit-window.cpp:65
-#: ../src/selection-chemistry.cpp:1297 ../share/ui/toolbar-commands.ui:223
+#: ../share/ui/toolbar-commands.ui:223
 msgid "Paste"
 msgstr "Líma"
 
@@ -7265,7 +7275,10 @@ msgstr "Næsta viðfang ferilbrellu"
 msgid "Show next editable path effect parameter"
 msgstr "Birta næsta breytanlega viðfang ferilbrellu"
 
-#: ../src/actions/actions-edit.cpp:164 ../src/actions/actions-edit.cpp:313
+#: ../src/actions/actions-edit.cpp:164
+#, fuzzy
+#| msgid "Duplicate and Transform"
+msgctxt "Undo"
 msgid "Duplicate and Transform"
 msgstr "Tvítaka og ummynda"
 
@@ -7385,7 +7398,6 @@ msgstr ""
 "hlutarins"
 
 #: ../src/actions/actions-edit.cpp:312 ../src/filter-enums.cpp:96
-#: ../src/selection-chemistry.cpp:597 ../src/selection-chemistry.cpp:601
 #: ../share/ui/dialog-livepatheffect-item.glade:7
 #: ../share/ui/toolbar-commands.ui:327
 msgid "Duplicate"
@@ -7394,6 +7406,10 @@ msgstr "Tvöfalda"
 #: ../src/actions/actions-edit.cpp:312
 msgid "Duplicate Selected Objects"
 msgstr "Tvítaka valda hluti"
+
+#: ../src/actions/actions-edit.cpp:313
+msgid "Duplicate and Transform"
+msgstr "Tvítaka og ummynda"
 
 #: ../src/actions/actions-edit.cpp:313
 msgid "Duplicate selected objects and reapply last transformation"
@@ -7455,8 +7471,7 @@ msgstr ""
 "Býr til nýjan feril, beitir upprunalegu LPE klónsins, og vísar því yfir í "
 "valinn feril"
 
-#: ../src/actions/actions-edit.cpp:320 ../src/selection-chemistry.cpp:379
-#: ../src/ui/dialog/color-item.cpp:369 ../src/ui/tools/text-tool.cpp:912
+#: ../src/actions/actions-edit.cpp:320 ../src/ui/dialog/color-item.cpp:369
 msgid "Delete"
 msgstr "Eyða"
 
@@ -7492,11 +7507,11 @@ msgstr "Fjarlægir allar ferilbrellur af völdum hlutum"
 msgid "Swap fill and stroke"
 msgstr "Víxla fyllingu og útlínu"
 
-#: ../src/actions/actions-edit.cpp:324 ../src/selection-chemistry.cpp:4076
+#: ../src/actions/actions-edit.cpp:324
 msgid "Swap fill and stroke of an object"
 msgstr "Víxla fyllingu og útlínu hlutar"
 
-#: ../src/actions/actions-edit.cpp:325 ../src/selection-chemistry.cpp:4005
+#: ../src/actions/actions-edit.cpp:325
 msgid "Fit Page to Selection"
 msgstr "Laga síðu að vali"
 
@@ -7504,8 +7519,7 @@ msgstr "Laga síðu að vali"
 msgid "Fit the page to the current selection"
 msgstr "Aðlaga síðuna að því sem nú er valið"
 
-#: ../src/actions/actions-edit.cpp:326 ../src/selection-chemistry.cpp:3695
-#: ../src/ui/widget/color-notebook.cpp:175
+#: ../src/actions/actions-edit.cpp:326 ../src/ui/widget/color-notebook.cpp:175
 msgid "Chameleon Fill"
 msgstr "Kamelljóns-fylling"
 
@@ -7606,6 +7620,13 @@ msgid_plural "%s bytes added!"
 msgstr[0] "%s bæti bætt við!"
 msgstr[1] "%s bætum bætt við!"
 
+#: ../src/actions/actions-element-image.cpp:193
+#, fuzzy
+#| msgid "Images"
+msgctxt "Undo"
+msgid "Crop Images"
+msgstr "Myndir"
+
 #: ../src/actions/actions-element-image.cpp:195
 msgid "No images cropped!"
 msgstr "Engar myndir utanskornar!"
@@ -7650,13 +7671,16 @@ msgid "Select file(s) to import"
 msgstr "Veldu skrá(r) til að flytja inn"
 
 #: ../src/actions/actions-file-window.cpp:97
-#: ../src/actions/actions-file-window.cpp:154 ../src/file.cpp:705
+#: ../src/actions/actions-file-window.cpp:154
 #: ../src/ui/dialog/command-palette.cpp:215
 #: ../src/ui/dialog/inkscape-preferences.cpp:3146
 msgid "Import"
 msgstr "Flytja inn"
 
 #: ../src/actions/actions-file-window.cpp:120
+#, fuzzy
+#| msgid "Clean up document"
+msgctxt "Undo"
 msgid "Clean up document"
 msgstr "Hreinsa skjalið"
 
@@ -7784,6 +7808,9 @@ msgid "Close document (unless last document)"
 msgstr "Loka glugga (nema hann sé sá síðasti)"
 
 #: ../src/actions/actions-file.cpp:90
+#, fuzzy
+#| msgid "Replace file contents"
+msgctxt "Undo"
 msgid "Replace file contents"
 msgstr "Skipta út efni skrár"
 
@@ -7906,34 +7933,58 @@ msgid "en"
 msgstr "is"
 
 #: ../src/actions/actions-hide-lock.cpp:82
+#, fuzzy
+#| msgid "Unhid all objects in the current layer"
+msgctxt "Undo"
 msgid "Unhid all objects in the current layer"
 msgstr "Birti alla hluti í núverandi lagi"
 
 #: ../src/actions/actions-hide-lock.cpp:96
+#, fuzzy
+#| msgid "Unlocked all objects in the current layer"
+msgctxt "Undo"
 msgid "Unlocked all objects in the current layer"
 msgstr "Aflæsti öllum hlutum í núverandi lagi"
 
 #: ../src/actions/actions-hide-lock.cpp:119
+#, fuzzy
+#| msgid "Unhid selected items and their descendents."
+msgctxt "Undo"
 msgid "Unhid selected items and their descendents."
 msgstr "Birti valin atriði og afleiður þeirra."
 
 #: ../src/actions/actions-hide-lock.cpp:142
+#, fuzzy
+#| msgid "Unlocked selected items and their descendents."
+msgctxt "Undo"
 msgid "Unlocked selected items and their descendents."
 msgstr "Aflæsti völdum atriðum og afleiðum þeirra."
 
 #: ../src/actions/actions-hide-lock.cpp:165
+#, fuzzy
+#| msgid "Hid selected items."
+msgctxt "Undo"
 msgid "Hid selected items."
 msgstr "Fela valin atriði."
 
 #: ../src/actions/actions-hide-lock.cpp:165
+#, fuzzy
+#| msgid "Unhid selected items."
+msgctxt "Undo"
 msgid "Unhid selected items."
 msgstr "Birti valin atriði."
 
 #: ../src/actions/actions-hide-lock.cpp:189
+#, fuzzy
+#| msgid "Locked selected items."
+msgctxt "Undo"
 msgid "Locked selected items."
 msgstr "Læsti völdum atriðum."
 
 #: ../src/actions/actions-hide-lock.cpp:189
+#, fuzzy
+#| msgid "Unlocked selected items."
+msgctxt "Undo"
 msgid "Unlocked selected items."
 msgstr "Aflæsti völdum atriðum."
 
@@ -8008,7 +8059,10 @@ msgstr "Aflæsa öllum atriðum inni í völdum hlutum"
 
 #: ../src/actions/actions-layer.cpp:64
 #: ../src/ui/dialog/layer-properties.cpp:160
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:500
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:502
+#, fuzzy
+#| msgid "Add layer"
+msgctxt "Undo"
 msgid "Add layer"
 msgstr "Bæta við lagi"
 
@@ -8018,6 +8072,9 @@ msgid "New layer created."
 msgstr "Nýtt lag búið til."
 
 #: ../src/actions/actions-layer.cpp:76
+#, fuzzy
+#| msgid "Duplicate layer"
+msgctxt "Undo"
 msgid "Duplicate layer"
 msgstr "Tvöfalda lag"
 
@@ -8035,6 +8092,9 @@ msgid "No current layer."
 msgstr "Ekkert virkt lag."
 
 #: ../src/actions/actions-layer.cpp:128
+#, fuzzy
+#| msgid "Delete layer"
+msgctxt "Undo"
 msgid "Delete layer"
 msgstr "Eyða lagi"
 
@@ -8043,30 +8103,51 @@ msgid "Deleted layer."
 msgstr "Eyddi lagi."
 
 #: ../src/actions/actions-layer.cpp:150
+#, fuzzy
+#| msgid "Hide all layers"
+msgctxt "Undo"
 msgid "Hide all layers"
 msgstr "Fela öll lög"
 
 #: ../src/actions/actions-layer.cpp:158
+#, fuzzy
+#| msgid "Show all layers"
+msgctxt "Undo"
 msgid "Show all layers"
 msgstr "Birta öll lög"
 
 #: ../src/actions/actions-layer.cpp:184 ../src/ui/dialog/objects.cpp:1274
+#, fuzzy
+#| msgid "Hide other layers"
+msgctxt "Undo"
 msgid "Hide other layers"
 msgstr "Fela önnur lög"
 
 #: ../src/actions/actions-layer.cpp:193
+#, fuzzy
+#| msgid "Lock all layers"
+msgctxt "Undo"
 msgid "Lock all layers"
 msgstr "Læsa öllum lögum"
 
 #: ../src/actions/actions-layer.cpp:201
+#, fuzzy
+#| msgid "Unlock all layers"
+msgctxt "Undo"
 msgid "Unlock all layers"
 msgstr "Aflæsa öllum lögum"
 
 #: ../src/actions/actions-layer.cpp:227 ../src/ui/dialog/objects.cpp:1368
+#, fuzzy
+#| msgid "Lock other layers"
+msgctxt "Undo"
 msgid "Lock other layers"
 msgstr "Læsa hinum lögunum"
 
 #: ../src/actions/actions-layer.cpp:239
+#, fuzzy
+#| msgid "Switch to next layer"
+msgctxt "Undo"
 msgid "Switch to next layer"
 msgstr "Skipta yfir á næsta lag"
 
@@ -8079,6 +8160,9 @@ msgid "Cannot go past last layer."
 msgstr "Get ekki farið aftar en síðasta lag."
 
 #: ../src/actions/actions-layer.cpp:254
+#, fuzzy
+#| msgid "Switch to previous layer"
+msgctxt "Undo"
 msgid "Switch to previous layer"
 msgstr "Skipta yfir á fyrra lag"
 
@@ -8096,6 +8180,9 @@ msgid "Raised layer <b>%s</b>."
 msgstr "Hækkaði lagið <b>%s</b>."
 
 #: ../src/actions/actions-layer.cpp:306
+#, fuzzy
+#| msgid "Layer to top"
+msgctxt "Undo"
 msgid "Layer to top"
 msgstr "Færa lag efst"
 
@@ -8105,6 +8192,9 @@ msgid "Cannot move layer any further."
 msgstr "Get ekki fært lagið neitt lengra."
 
 #: ../src/actions/actions-layer.cpp:337
+#, fuzzy
+#| msgid "Raise layer"
+msgctxt "Undo"
 msgid "Raise layer"
 msgstr "Hækka lag"
 
@@ -8114,18 +8204,30 @@ msgid "Lowered layer <b>%s</b>."
 msgstr "Lækkaði lagið <b>%s</b>."
 
 #: ../src/actions/actions-layer.cpp:364
+#, fuzzy
+#| msgid "Lower layer"
+msgctxt "Undo"
 msgid "Lower layer"
 msgstr "Lækka lag"
 
 #: ../src/actions/actions-layer.cpp:391
+#, fuzzy
+#| msgid "Layer to bottom"
+msgctxt "Undo"
 msgid "Layer to bottom"
 msgstr "Færa lag neðst"
 
 #: ../src/actions/actions-layer.cpp:414
+#, fuzzy
+#| msgid "Layer to group"
+msgctxt "Undo"
 msgid "Layer to group"
 msgstr "Lag sem hóp"
 
 #: ../src/actions/actions-layer.cpp:433
+#, fuzzy
+#| msgid "Group to layer"
+msgctxt "Undo"
 msgid "Group to layer"
 msgstr "Hóp sem lag"
 
@@ -8246,7 +8348,6 @@ msgid "Move Selection to Layer..."
 msgstr "Flytja val á lagið..."
 
 #: ../src/actions/actions-layer.cpp:494
-#: ../src/ui/dialog/layer-properties.cpp:169
 msgid "Move selection to layer"
 msgstr "Flytja val á lagið"
 
@@ -8358,24 +8459,31 @@ msgstr "Dreifa völdum hnútum lóðrétt"
 
 #: ../src/actions/actions-object-align.cpp:267
 #: ../src/actions/actions-object-align.cpp:569
-#: ../share/ui/align-and-distribute.ui:413
+#, fuzzy
+#| msgid "Align"
+msgctxt "Undo"
 msgid "Align"
 msgstr "Jafna"
 
 #: ../src/actions/actions-object-align.cpp:386
 #: ../src/actions/actions-object-align.cpp:462
-#: ../share/ui/align-and-distribute.ui:635
+#, fuzzy
+#| msgid "Distribute"
+msgctxt "Undo"
 msgid "Distribute"
 msgstr "Dreifa"
 
 #: ../src/actions/actions-object-align.cpp:730
-#: ../share/ui/align-and-distribute.ui:777
+#, fuzzy
+#| msgid "Rearrange"
+msgctxt "Undo"
 msgid "Rearrange"
 msgstr "Endurraða"
 
 #: ../src/actions/actions-object-align.cpp:765
-#: ../src/actions/actions-object-align.cpp:808
-#: ../share/ui/align-and-distribute.ui:845
+#, fuzzy
+#| msgid "Remove overlaps"
+msgctxt "Undo"
 msgid "Remove overlaps"
 msgstr "Fjarlægja skaranir"
 
@@ -8646,6 +8754,11 @@ msgid "Unclump objects: try to equalize edge-to-edge distances"
 msgstr "Afklumpa hluti: reyna að jafna út fjarlægðir jaðar-í-jaðar"
 
 #: ../src/actions/actions-object-align.cpp:808
+#: ../share/ui/align-and-distribute.ui:845
+msgid "Remove overlaps"
+msgstr "Fjarlægja skaranir"
+
+#: ../src/actions/actions-object-align.cpp:808
 msgid ""
 "Remove overlaps between objects: requires two comma separated numbers "
 "(horizontal and vertical gaps)"
@@ -8681,48 +8794,77 @@ msgstr "Settu inn tvær tölur aðgreindar með kommu: lárétt,lóðrétt"
 #: ../src/actions/actions-object.cpp:156
 #, fuzzy
 #| msgid "Align and distribute objects"
+msgctxt "Undo"
 msgid "Action remove attribute from objects"
 msgstr "Jafna og dreifa hlutum"
 
 #: ../src/actions/actions-object.cpp:176
 #, fuzzy
 #| msgid "Remove transformations from object"
+msgctxt "Undo"
 msgid "Action remove property from objects"
 msgstr "Fjarlægja umbreytingar af hlut"
 
 #: ../src/actions/actions-object.cpp:266
+#, fuzzy
+#| msgid "Set clipping path"
+msgctxt "Undo"
 msgid "Set clipping path"
 msgstr "Setja afmörkunarferil"
 
 #: ../src/actions/actions-object.cpp:277
+#, fuzzy
+#| msgid "Set Inverse Clip(LPE)"
+msgctxt "Undo"
 msgid "Set Inverse Clip(LPE)"
 msgstr "Setja umnúna afmörkun (LPE)"
 
 #: ../src/actions/actions-object.cpp:288
+#, fuzzy
+#| msgid "Release clipping path"
+msgctxt "Undo"
 msgid "Release clipping path"
 msgstr "Sleppa afmörkunarferli"
 
 #: ../src/actions/actions-object.cpp:306
+#, fuzzy
+#| msgid "Set mask"
+msgctxt "Undo"
 msgid "Set mask"
 msgstr "Setja hulu"
 
 #: ../src/actions/actions-object.cpp:317
+#, fuzzy
+#| msgid "Set Inverse Mask (LPE)"
+msgctxt "Undo"
 msgid "Set Inverse Mask (LPE)"
 msgstr "Setja umnúna hulu (LPE)"
 
 #: ../src/actions/actions-object.cpp:328
+#, fuzzy
+#| msgid "Release mask"
+msgctxt "Undo"
 msgid "Release mask"
 msgstr "Sleppa hulu"
 
 #: ../src/actions/actions-object.cpp:371
+#, fuzzy
+#| msgid "Flip horizontally"
+msgctxt "Undo"
 msgid "Flip horizontally"
 msgstr "Spegla lárétt"
 
 #: ../src/actions/actions-object.cpp:394
+#, fuzzy
+#| msgid "Flip vertically"
+msgctxt "Undo"
 msgid "Flip vertically"
 msgstr "Spegla lóðrétt"
 
 #: ../src/actions/actions-object.cpp:422
+#, fuzzy
+#| msgid "Remove Live Path Effect"
+msgctxt "Undo"
 msgid "Remove Live Path Effect"
 msgstr "Fjarlægja gagnvirka LPE-ferilbrellu"
 
@@ -8730,6 +8872,9 @@ msgstr "Fjarlægja gagnvirka LPE-ferilbrellu"
 #: ../src/ui/dialog/livepatheffect-editor.cpp:490
 #: ../src/ui/dialog/livepatheffect-editor.cpp:498
 #: ../src/ui/dialog/object-attributes.cpp:135
+#, fuzzy
+#| msgid "Create and apply path effect"
+msgctxt "Undo"
 msgid "Create and apply path effect"
 msgstr "Búa til og beita ferilbrellu"
 
@@ -9270,6 +9415,34 @@ msgid "Enter integer for PNG antialiasing level (0 (none) to 3 (best))"
 msgstr ""
 "Settu inn heiltölugildi fyrir stig PNG-afstöllunar (0 (ekkert) til 3 (best))"
 
+#: ../src/actions/actions-pages.cpp:30
+#, fuzzy
+#| msgid "Automatic"
+msgctxt "Undo"
+msgid "New Automatic Page"
+msgstr "Sjálfvirkt"
+
+#: ../src/actions/actions-pages.cpp:47 ../src/ui/tools/pages-tool.cpp:433
+#, fuzzy
+#| msgid "Delete Page"
+msgctxt "Undo"
+msgid "Delete Page"
+msgstr "Eyða síðu"
+
+#: ../src/actions/actions-pages.cpp:65
+#, fuzzy
+#| msgid "Move Page _Backward"
+msgctxt "Undo"
+msgid "Shift Page Backwards"
+msgstr "Færa síðu afturá_bak"
+
+#: ../src/actions/actions-pages.cpp:75
+#, fuzzy
+#| msgid "Move Page _Forward"
+msgctxt "Undo"
+msgid "Shift Page Forwards"
+msgstr "Færa síðu _framar"
+
 #: ../src/actions/actions-pages.cpp:95
 #: ../src/actions/actions-selection-object.cpp:145
 msgctxt "Action Section"
@@ -9324,12 +9497,26 @@ msgstr "Búa til nýja síðu og miðja sýnina á hana"
 msgid "Delete the selected page and center view on next page"
 msgstr "Eyða valinni síðu og miðja sýnina á næstu síðu"
 
+#: ../src/actions/actions-paths.cpp:112
+#, fuzzy
+#| msgid "Fracture"
+msgctxt "Undo"
+msgid "Fracture"
+msgstr "Brjóta upp"
+
+#: ../src/actions/actions-paths.cpp:121
+#, fuzzy
+#| msgid "Flatten"
+msgctxt "Undo"
+msgid "Flatten"
+msgstr "Fletja"
+
 #: ../src/actions/actions-paths.cpp:244
 msgctxt "Action Section"
 msgid "Path"
 msgstr "Ferill"
 
-#: ../src/actions/actions-paths.cpp:249 ../src/path/path-boolop.cpp:48
+#: ../src/actions/actions-paths.cpp:249
 msgid "Union"
 msgstr "Bræða saman"
 
@@ -9338,7 +9525,7 @@ msgid "Create union of selected paths"
 msgstr "Sameina valda ferla í eitt form"
 
 #: ../src/actions/actions-paths.cpp:250
-#: ../src/extension/internal/filter/color.h:1592 ../src/path/path-boolop.cpp:58
+#: ../src/extension/internal/filter/color.h:1592
 msgid "Difference"
 msgstr "Mismunur"
 
@@ -9346,7 +9533,7 @@ msgstr "Mismunur"
 msgid "Create difference of selected paths (bottom minus top)"
 msgstr "Búa til mismun valinna ferla (neðst mínus efst)"
 
-#: ../src/actions/actions-paths.cpp:251 ../src/path/path-boolop.cpp:53
+#: ../src/actions/actions-paths.cpp:251
 msgid "Intersection"
 msgstr "Skörun"
 
@@ -9355,7 +9542,7 @@ msgid "Create intersection of selected paths"
 msgstr "Búa til skörun valinna ferla"
 
 #: ../src/actions/actions-paths.cpp:252
-#: ../src/extension/internal/filter/color.h:1601 ../src/path/path-boolop.cpp:63
+#: ../src/extension/internal/filter/color.h:1601
 msgid "Exclusion"
 msgstr "Útilokun"
 
@@ -9367,7 +9554,7 @@ msgstr ""
 "Búa til sértækt EÐA (exclusive OR) úr völdum ferlum (þá búta sem tilheyra "
 "aðeins einum ferli)"
 
-#: ../src/actions/actions-paths.cpp:253 ../src/path/path-boolop.cpp:68
+#: ../src/actions/actions-paths.cpp:253
 msgid "Division"
 msgstr "Uppskipting"
 
@@ -9383,7 +9570,7 @@ msgstr "Klippa feril"
 msgid "Cut the bottom path's stroke into pieces, removing fill"
 msgstr "Klippa stroku botnferils í parta, fjarlægja fyllingu"
 
-#: ../src/actions/actions-paths.cpp:255 ../src/path-chemistry.cpp:189
+#: ../src/actions/actions-paths.cpp:255
 msgid "Combine"
 msgstr "Sameina"
 
@@ -9437,7 +9624,6 @@ msgstr "Búa til fyllihlut milli valinna ferla"
 #: ../src/extension/internal/filter/paint.h:494
 #: ../src/extension/internal/filter/paint.h:592
 #: ../src/extension/internal/filter/paint.h:973
-#: ../src/path/path-object-set.cpp:129
 msgid "Simplify"
 msgstr "Einfalda"
 
@@ -9533,31 +9719,49 @@ msgid "Remove selected objects when shape building is completed"
 msgstr "Fjarlægja valda hluti þegar byggingu lögunar er lokið"
 
 #: ../src/actions/actions-selection-object.cpp:37
+#, fuzzy
+#| msgid "Group"
+msgctxt "Undo"
+msgid "Group"
+msgstr "Hópur"
+
+#: ../src/actions/actions-selection-object.cpp:46
+#: ../src/selection-chemistry.cpp:942
+#, fuzzy
+#| msgid "Ungroup"
+msgctxt "Undo"
+msgid "Ungroup"
+msgstr "Skipta upp hóp"
+
+#: ../src/actions/actions-selection-object.cpp:69
+#, fuzzy
+#| msgid "Anchor"
+msgctxt "Undo"
+msgid "Anchor"
+msgstr "Akkeri"
+
+#: ../src/actions/actions-selection-object.cpp:141
+#: ../src/ui/dialog/document-properties.cpp:563
+#, fuzzy
+#| msgid "Resize page to fit"
+msgctxt "Undo"
+msgid "Resize page to fit"
+msgstr "Aðlaga stærð síðu svo passi"
+
 #: ../src/actions/actions-selection-object.cpp:150
 #: ../share/ui/toolbar-commands.ui:388
 msgctxt "Verb"
 msgid "Group"
 msgstr "Hópur"
 
-#: ../src/actions/actions-selection-object.cpp:46
-#: ../src/actions/actions-selection-object.cpp:151
-#: ../src/selection-chemistry.cpp:942 ../share/ui/toolbar-commands.ui:406
-msgid "Ungroup"
-msgstr "Skipta upp hóp"
-
-#: ../src/actions/actions-selection-object.cpp:69
-#: ../src/ui/dialog/object-attributes.cpp:1091
-msgid "Anchor"
-msgstr "Akkeri"
-
-#: ../src/actions/actions-selection-object.cpp:141
-#: ../src/ui/dialog/document-properties.cpp:563
-msgid "Resize page to fit"
-msgstr "Aðlaga stærð síðu svo passi"
-
 #: ../src/actions/actions-selection-object.cpp:150
 msgid "Group selected objects"
 msgstr "Hópa valda hluti saman"
+
+#: ../src/actions/actions-selection-object.cpp:151
+#: ../share/ui/toolbar-commands.ui:406
+msgid "Ungroup"
+msgstr "Skipta upp hóp"
 
 #: ../src/actions/actions-selection-object.cpp:151
 msgid "Ungroup selected objects"
@@ -9979,7 +10183,7 @@ msgstr "Texti"
 msgid "Put on Path"
 msgstr "Setja á feril"
 
-#: ../src/actions/actions-text.cpp:75 ../src/text-chemistry.cpp:170
+#: ../src/actions/actions-text.cpp:75
 msgid "Put text on path"
 msgstr "Setja texta á feril"
 
@@ -9987,7 +10191,7 @@ msgstr "Setja texta á feril"
 msgid "Remove from Path"
 msgstr "Taka af ferli"
 
-#: ../src/actions/actions-text.cpp:76 ../src/text-chemistry.cpp:200
+#: ../src/actions/actions-text.cpp:76
 msgid "Remove text from path"
 msgstr "Fjarlægja texta af ferli"
 
@@ -10270,9 +10474,18 @@ msgid "Toggle between Dropper tool and last used tool"
 msgstr "Víxla milli litaplokkara og síðast notaða verkfæris"
 
 #: ../src/actions/actions-transform.cpp:126
-#: ../src/actions/actions-transform.cpp:156
+#, fuzzy
+#| msgid "Reapply Transforms"
+msgctxt "Undo"
 msgid "Reapply Transforms"
 msgstr "Endurgera ummyndanir"
+
+#: ../src/actions/actions-transform.cpp:135
+#, fuzzy
+#| msgid "Rotate Page 90°"
+msgctxt "Undo"
+msgid "Rotate Page"
+msgstr "Snúa síðu 90°"
 
 #: ../src/actions/actions-transform.cpp:138
 msgctxt "Action Section"
@@ -10288,8 +10501,7 @@ msgid "Translate selected objects (dx,dy)"
 msgstr "Færa til valda hluti (dx,dy)"
 
 #: ../src/actions/actions-transform.cpp:144
-#: ../src/actions/actions-transform.cpp:149 ../src/selection.cpp:269
-#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
+#: ../src/actions/actions-transform.cpp:149
 msgid "Rotate"
 msgstr "Snúa"
 
@@ -10299,11 +10511,10 @@ msgstr "Snúa völdum hlutum í gráðum"
 
 #: ../src/actions/actions-transform.cpp:145
 #: ../src/live_effects/lpe-measure-segments.cpp:84
-#: ../src/live_effects/lpe-sketch.cpp:55 ../src/seltrans.cpp:488
-#: ../src/ui/dialog/transformation.cpp:816
-#: ../share/ui/page-properties.glade:404 ../share/ui/pattern-edit.glade:272
-#: ../share/ui/toolbar-measure.ui:82 ../share/ui/toolbar-pencil.ui:244
-#: ../share/ui/toolbar-spray.ui:197 ../share/extensions/interp_att_g.inx:10
+#: ../src/live_effects/lpe-sketch.cpp:55 ../share/ui/page-properties.glade:404
+#: ../share/ui/pattern-edit.glade:272 ../share/ui/toolbar-measure.ui:82
+#: ../share/ui/toolbar-pencil.ui:244 ../share/ui/toolbar-spray.ui:197
+#: ../share/extensions/interp_att_g.inx:10
 msgid "Scale"
 msgstr "Kvarði"
 
@@ -10378,6 +10589,10 @@ msgstr "Fjarlægja ummyndanir"
 #: ../src/actions/actions-transform.cpp:155
 msgid "Remove any transforms from selected objects"
 msgstr "Fjarlægir allar ummyndanir af völdum hlutum"
+
+#: ../src/actions/actions-transform.cpp:156
+msgid "Reapply Transforms"
+msgstr "Endurgera ummyndanir"
 
 #: ../src/actions/actions-transform.cpp:156
 msgid "Reapply the last transformation to the selection"
@@ -11090,11 +11305,17 @@ msgid "<b>Current layer is locked</b>. Unlock it to be able to draw on it."
 msgstr "<b>Núverandi lag er læst</b>. Opnaðu það til að teikna á það."
 
 #: ../src/desktop-events.cpp:244
+#, fuzzy
+#| msgid "Move guide"
+msgctxt "Undo"
 msgid "Move guide"
 msgstr "Færa stoðlínu"
 
 #: ../src/desktop-events.cpp:253 ../src/desktop-events.cpp:310
 #: ../src/ui/dialog/guides.cpp:147
+#, fuzzy
+#| msgid "Delete guide"
+msgctxt "Undo"
 msgid "Delete guide"
 msgstr "Eyða stoðlínu"
 
@@ -11521,12 +11742,16 @@ msgid "OK"
 msgstr "Í lagi"
 
 #: ../src/document-update.cpp:633
+#, fuzzy
+#| msgid "Update Document"
+msgctxt "Undo"
 msgid "Update Document"
 msgstr "Uppfæra skjal"
 
 #: ../src/document-update.cpp:761
 #, fuzzy
 #| msgid "Convert Dashes to Path"
+msgctxt "Undo"
 msgid "Convert Pages to SVG2"
 msgstr "Umbreyta strikum í feril"
 
@@ -12807,7 +13032,6 @@ msgstr "Veðrun"
 #: ../src/extension/internal/filter/blurs.h:354
 #: ../src/extension/internal/filter/color.h:1303
 #: ../src/extension/internal/filter/color.h:1410
-#: ../src/ui/dialog/document-properties.cpp:467
 #: ../src/ui/dialog/export-batch.cpp:361 ../src/ui/dialog/export-single.cpp:72
 #: ../src/ui/widget/page-properties.cpp:149
 msgid "Background color"
@@ -13566,7 +13790,7 @@ msgid "Narrow"
 msgstr "Þröngt"
 
 #: ../src/extension/internal/filter/distort.h:83
-#: ../src/ui/widget/paint-attribute.cpp:281
+#: ../src/ui/widget/paint-attribute.cpp:286
 msgid "No fill"
 msgstr "Engin fylling"
 
@@ -14526,18 +14750,18 @@ msgstr "OpenDocument teikning (*.odg)"
 msgid "OpenDocument drawing file"
 msgstr "OpenDocument teikningarskrá"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:166
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:167
 #: ../src/extension/internal/rvng-import-dialog.cpp:68
 #: ../src/extension/prefdialog/prefdialog.cpp:66
 #: ../src/ui/dialog/guides.cpp:297
 msgid "_OK"
 msgstr "Í _lagi"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:172
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:173
 msgid "PDF Import Settings"
 msgstr "PDF innflutningsstillingar"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:178
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:179
 #: ../src/extension/internal/rvng-import-dialog.cpp:67
 #: ../src/extension/prefdialog/prefdialog.cpp:65
 #: ../src/ui/desktop/document-check.cpp:49
@@ -14549,64 +14773,63 @@ msgstr "PDF innflutningsstillingar"
 msgid "_Cancel"
 msgstr "_Hætta við"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:235
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
 msgctxt "PDF input precision"
 msgid "rough"
 msgstr "gróft"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:235
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
 msgctxt "PDF input precision"
 msgid "medium"
 msgstr "miðlungs"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:237
 msgctxt "PDF input precision"
 msgid "fine"
 msgstr "fínt"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:237
 msgctxt "PDF input precision"
 msgid "very fine"
 msgstr "mjög fínt"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:392
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:393
 msgid "Convert to paths"
 msgstr "Umbreyta í ferla"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:395
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:396
 msgid "Keep original font name"
 msgstr "Halda upprunalegu nafni leturs"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:398
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:399
 msgid "Replace by closest-named installed font"
 msgstr "Skipta út með því uppsetta letri sem heitir líkasta nafninu"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:401
-#: ../src/ui/tools/text-tool.cpp:165
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:402
 msgid "Delete text"
 msgstr "Eyða texta"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:869
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:870
 msgid "PDF Input"
 msgstr "PDF ílag"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:875
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:876
 msgid "Portable Document Format (*.pdf)"
 msgstr "Portable Document Format (*.pdf)"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:876
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:877
 msgid "Portable Document Format"
 msgstr "Adobe Portable Document snið"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:885
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:886
 msgid "AI Input"
 msgstr "AI ílag"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:891
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:892
 msgid "Adobe Illustrator 9.0 and above (*.ai)"
 msgstr "Adobe Illustrator 9.0 og hærra (*.ai)"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:892
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:893
 msgid "Open files saved in Adobe Illustrator 9.0 and newer versions"
 msgstr "Opna skrár vistaðar með Adobe Illustrator 9.0 eða nýrri"
 
@@ -14621,7 +14844,7 @@ msgstr "Ívefja myndir"
 msgid "Convert Colors to sRGB"
 msgstr "Umbreyta litum í sRGB"
 
-#: ../src/extension/internal/pdfinput/pdf-input.h:31 ../src/file.cpp:666
+#: ../src/extension/internal/pdfinput/pdf-input.h:31
 #: ../share/ui/extension-pdfinput.glade:323
 msgid "Import Pages"
 msgstr "Flytja inn síður"
@@ -15729,6 +15952,20 @@ msgstr "Vista skjal..."
 msgid "Failed to load the requested file %s"
 msgstr "Gat ekki lesið umbeðnu skrána '%s"
 
+#: ../src/file.cpp:666
+#, fuzzy
+#| msgid "Import Pages"
+msgctxt "Undo"
+msgid "Import Pages"
+msgstr "Flytja inn síður"
+
+#: ../src/file.cpp:705
+#, fuzzy
+#| msgid "Import"
+msgctxt "Undo"
+msgid "Import"
+msgstr "Flytja inn"
+
 #: ../src/filter-enums.cpp:24
 msgid "Color Matrix"
 msgstr "Litafylki"
@@ -15863,36 +16100,6 @@ msgstr "Blettljós"
 msgid "Spot Light"
 msgstr "Kastljós"
 
-#: ../src/gradient-chemistry.cpp:771 ../src/gradient-drag.cpp:1217
-msgid "Delete gradient stop"
-msgstr "Eyða stoppmerki í litstigli"
-
-#: ../src/gradient-chemistry.cpp:856 ../src/gradient-chemistry.cpp:873
-#: ../src/gradient-drag.cpp:1265 ../src/ui/dialog/color-item.cpp:484
-#: ../src/ui/tools/gradient-tool.cpp:272 ../src/ui/tools/gradient-tool.cpp:325
-#: ../src/ui/tools/gradient-tool.cpp:399
-msgid "Add gradient stop"
-msgstr "Bæta við stoppmerki í litstigul"
-
-#: ../src/gradient-chemistry.cpp:885
-msgid "Change gradient stop color"
-msgstr "Breyta stopplit litstiguls"
-
-#: ../src/gradient-chemistry.cpp:1804
-msgid "Invert gradient colors"
-msgstr "Umhverfa litum í litstigli"
-
-#: ../src/gradient-chemistry.cpp:1830 ../src/ui/widget/gradient-editor.cpp:310
-msgid "Reverse gradient"
-msgstr "Snúa við litstigli"
-
-#: ../src/gradient-chemistry.cpp:1843 ../src/ui/dialog/color-item.cpp:429
-#: ../src/ui/widget/gradient-selector.cpp:152
-#: ../src/ui/widget/paint-attribute.cpp:233
-#: ../share/ui/dialog-swatches.glade:129
-msgid "Delete swatch"
-msgstr "Eyða litsýni"
-
 #: ../src/gradient-drag.cpp:78 ../src/ui/tools/gradient-tool.cpp:78
 #: ../src/ui/tools/mesh-tool.cpp:94
 msgid "Linear gradient <b>start</b>"
@@ -15946,16 +16153,41 @@ msgid "Mesh gradient <b>tensor</b>"
 msgstr "<b>Strekkjari</b> litstigulsmöskva"
 
 #: ../src/gradient-drag.cpp:542
+#, fuzzy
+#| msgid "Added patch row or column"
+msgctxt "Undo"
 msgid "Added patch row or column"
 msgstr "Bætti við röð eða dálki í möskvanet"
 
 #: ../src/gradient-drag.cpp:848
+#, fuzzy
+#| msgid "Merge gradient handles"
+msgctxt "Undo"
 msgid "Merge gradient handles"
 msgstr "Sameina litstigulshaldföng"
 
 #: ../src/gradient-drag.cpp:1159
+#, fuzzy
+#| msgid "Move gradient handle"
+msgctxt "Undo"
 msgid "Move gradient handle"
 msgstr "Færa litstigulshaldfang"
+
+#: ../src/gradient-drag.cpp:1217
+#, fuzzy
+#| msgid "Delete gradient stop"
+msgctxt "Undo"
+msgid "Delete gradient stop"
+msgstr "Eyða stoppmerki í litstigli"
+
+#: ../src/gradient-drag.cpp:1265 ../src/ui/dialog/color-item.cpp:484
+#: ../src/ui/tools/gradient-tool.cpp:272 ../src/ui/tools/gradient-tool.cpp:325
+#: ../src/ui/tools/gradient-tool.cpp:399
+#, fuzzy
+#| msgid "Add gradient stop"
+msgctxt "Undo"
+msgid "Add gradient stop"
+msgstr "Bæta við stoppmerki í litstigul"
 
 #: ../src/gradient-drag.cpp:1497
 #, c-format
@@ -16009,14 +16241,23 @@ msgstr[1] ""
 "b> til að aðskilja"
 
 #: ../src/gradient-drag.cpp:2807
+#, fuzzy
+#| msgid "Move gradient handle(s)"
+msgctxt "Undo"
 msgid "Move gradient handle(s)"
 msgstr "Færa litstigulshaldföng"
 
 #: ../src/gradient-drag.cpp:2839
+#, fuzzy
+#| msgid "Move gradient mid stop(s)"
+msgctxt "Undo"
 msgid "Move gradient mid stop(s)"
 msgstr "Færa miðjumerki litstiguls"
 
 #: ../src/gradient-drag.cpp:3192
+#, fuzzy
+#| msgid "Delete gradient stop(s)"
+msgctxt "Undo"
 msgid "Delete gradient stop(s)"
 msgstr "Eyða stoppmerkjum í litstigli"
 
@@ -16545,10 +16786,6 @@ msgstr "Villa"
 #: ../src/inkview-application.cpp:136
 msgid "No (valid) files to open."
 msgstr "Engar (gildar) skrár til að opna."
-
-#: ../src/io/fix-broken-links.cpp:356
-msgid "Fixup broken links"
-msgstr "Laga rofna tengla"
 
 #: ../src/libnrtype/font-factory.cpp:669
 msgid "Ignoring font without family that will crash Pango"
@@ -17474,16 +17711,23 @@ msgid "Make cusp"
 msgstr "Gera frjálst"
 
 #: ../src/live_effects/lpe-bspline.cpp:140
+#, fuzzy
+#| msgid "Change to default weight"
+msgctxt "Undo"
 msgid "Change to default weight"
 msgstr "Breyta í sjálfgefna breidd"
 
 #: ../src/live_effects/lpe-bspline.cpp:147
+#, fuzzy
+#| msgid "Change to 0 weight"
+msgctxt "Undo"
 msgid "Change to 0 weight"
 msgstr "Breyta í 0 breidd"
 
 #: ../src/live_effects/lpe-bspline.cpp:154
-#: ../src/live_effects/parameter/parameter.cpp:343
-#: ../src/live_effects/parameter/scalararray.cpp:68
+#, fuzzy
+#| msgid "Change scalar parameter"
+msgctxt "Undo"
 msgid "Change scalar parameter"
 msgstr "Skipta um stigbreytu"
 
@@ -18398,6 +18642,9 @@ msgstr ""
 "þverunum"
 
 #: ../src/live_effects/lpe-knot.cpp:699
+#, fuzzy
+#| msgid "Change knot crossing"
+msgctxt "Undo"
 msgid "Change knot crossing"
 msgstr "Breyta þverun hnúts"
 
@@ -19220,11 +19467,17 @@ msgstr "Lárétt miðja"
 
 #: ../src/live_effects/lpe-mirror_symmetry.cpp:197
 #: ../src/live_effects/lpe-slice.cpp:156
+#, fuzzy
+#| msgid "Center Vertical"
+msgctxt "Undo"
 msgid "Center Vertical"
 msgstr "Miðja lóðrétt"
 
 #: ../src/live_effects/lpe-mirror_symmetry.cpp:204
 #: ../src/live_effects/lpe-slice.cpp:163
+#, fuzzy
+#| msgid "Center Horizontal"
+msgctxt "Undo"
 msgid "Center Horizontal"
 msgstr "Miðja lárétt"
 
@@ -19242,12 +19495,11 @@ msgstr "Hliðrunarpunktur"
 
 #: ../src/live_effects/lpe-offset.cpp:352
 #: ../src/live_effects/parameter/nodesatellitesarray.cpp:362
-#: ../src/live_effects/parameter/point.cpp:226
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:292
-#: ../src/live_effects/parameter/transformedpoint.cpp:167
-#: ../src/live_effects/parameter/vector.cpp:170
-#: ../src/live_effects/parameter/vector.cpp:197
-#: ../src/ui/knot/knot-holder-entity.h:91 ../src/ui/knot/knot-holder.cpp:318
+#: ../src/ui/knot/knot-holder.cpp:318
+#, fuzzy
+#| msgid "Move handle"
+msgctxt "Undo"
 msgid "Move handle"
 msgstr "Færa haldfang"
 
@@ -20911,7 +21163,7 @@ msgstr "Stærð snúningshjálpar"
 #: ../src/live_effects/lpe-transform_2pts.cpp:336
 #: ../src/ui/dialog/inkscape-preferences.cpp:3336
 #: ../src/ui/dialog/inkscape-preferences.cpp:3791
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1325
 #: ../src/ui/widget/preferences-widget.cpp:693
 #: ../share/ui/dialog-trace.glade:1173
 msgid "Reset"
@@ -20966,23 +21218,6 @@ msgstr "Hámarks_flækjustig:"
 #: ../src/live_effects/lpe-vonkoch.cpp:57
 msgid "Disable effect if the output is too complex"
 msgstr ""
-
-#: ../src/live_effects/parameter/bool.cpp:81
-msgid "Change bool parameter"
-msgstr "Skipta um bool-breytu"
-
-#: ../src/live_effects/parameter/colorpicker.cpp:87
-msgid "Change color button parameter"
-msgstr "Skipta um færibreytu llitahnapps"
-
-#: ../src/live_effects/parameter/enum.h:49
-#: ../src/live_effects/parameter/enumarray.h:53
-msgid "Change enumeration parameter"
-msgstr ""
-
-#: ../src/live_effects/parameter/fontbutton.cpp:77
-msgid "Change font button parameter"
-msgstr "Skipta um færibreytu leturhnapps"
 
 #: ../src/live_effects/parameter/nodesatellitesarray.cpp:211
 msgid ""
@@ -21060,7 +21295,7 @@ msgid "Select original"
 msgstr "Velja upprunalegt"
 
 #: ../src/live_effects/parameter/originalsatellite.cpp:54
-#: ../src/live_effects/parameter/satellitearray.cpp:355
+#: ../src/live_effects/parameter/satellitearray.cpp:352
 msgid "Link to item"
 msgstr "Tengja við atriði"
 
@@ -21077,11 +21312,17 @@ msgid "Paste path"
 msgstr "Líma feril"
 
 #: ../src/live_effects/parameter/path.cpp:563
+#, fuzzy
+#| msgid "Paste path parameter"
+msgctxt "Undo"
 msgid "Paste path parameter"
 msgstr "Líma viðfang ferils"
 
 #: ../src/live_effects/parameter/path.cpp:590
 #: ../src/live_effects/parameter/patharray.cpp:135
+#, fuzzy
+#| msgid "Link path parameter to path"
+msgctxt "Undo"
 msgid "Link path parameter to path"
 msgstr "Tengja færibreytu ferils við feril"
 
@@ -21094,13 +21335,16 @@ msgstr "Sýnilegt"
 #: ../src/ui/dialog/attrdialog.cpp:162
 #: ../src/ui/dialog/inkscape-preferences.cpp:3235
 #: ../src/ui/dialog/inkscape-preferences.cpp:3284
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1360
 #: ../src/ui/widget/gradient-selector.cpp:69
 #: ../share/ui/dialog-save-template.glade:18
 msgid "Name"
 msgstr "Heiti"
 
 #: ../src/live_effects/parameter/patharray.cpp:146
+#, fuzzy
+#| msgid "Toggle path parameter visibility"
+msgctxt "Undo"
 msgid "Toggle path parameter visibility"
 msgstr "Víxla sýnileika færibreytu ferils af/á"
 
@@ -21109,36 +21353,44 @@ msgid "Remove Path"
 msgstr "Fjarlægja slóð"
 
 #: ../src/live_effects/parameter/patharray.cpp:193
-#: ../src/live_effects/parameter/satellitearray.cpp:375
+#: ../src/live_effects/parameter/satellitearray.cpp:372
 #: ../share/ui/dialog-livepatheffect-item.glade:16
 msgid "Move Down"
 msgstr "Færa niður"
 
 #: ../src/live_effects/parameter/patharray.cpp:203
-#: ../src/live_effects/parameter/satellitearray.cpp:385
+#: ../src/live_effects/parameter/satellitearray.cpp:382
 #: ../share/ui/dialog-livepatheffect-item.glade:11
 msgid "Move Up"
 msgstr "Færa upp"
 
 #: ../src/live_effects/parameter/patharray.cpp:250
+#, fuzzy
+#| msgid "Move path up"
+msgctxt "Undo"
 msgid "Move path up"
 msgstr "Færa feril upp"
 
 #: ../src/live_effects/parameter/patharray.cpp:274
+#, fuzzy
+#| msgid "Move path down"
+msgctxt "Undo"
 msgid "Move path down"
 msgstr "Færa feril niður"
 
 #: ../src/live_effects/parameter/patharray.cpp:286
+#, fuzzy
+#| msgid "Remove path"
+msgctxt "Undo"
 msgid "Remove path"
 msgstr "Fjarlægja feril"
 
 #: ../src/live_effects/parameter/patharray.cpp:326
+#, fuzzy
+#| msgid "Link patharray parameter to path"
+msgctxt "Undo"
 msgid "Link patharray parameter to path"
 msgstr "Tengja færibreytu ferlafylkis (patharray) við feril"
-
-#: ../src/live_effects/parameter/point.cpp:165
-msgid "Change point parameter"
-msgstr "Skipta um breytu punkts"
 
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:342
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:358
@@ -21148,11 +21400,10 @@ msgid ""
 "<b>Shift+click</b> launches width dialog."
 msgstr ""
 
-#: ../src/live_effects/parameter/random.cpp:177
-msgid "Change random parameter"
-msgstr "Skipta um slembna breytu"
-
 #: ../src/live_effects/parameter/satellite.cpp:161
+#, fuzzy
+#| msgid "Link item parameter to path"
+msgctxt "Undo"
 msgid "Link item parameter to path"
 msgstr "Tengja færibreytu atriðis við feril"
 
@@ -21166,64 +21417,47 @@ msgid "Active"
 msgstr "Virkt"
 
 #: ../src/live_effects/parameter/satellitearray.cpp:176
+#, fuzzy
+#| msgid "Active switched"
+msgctxt "Undo"
 msgid "Active switched"
 msgstr "Virku víxlað"
 
-#. TRANSLATORS: %1 is the translated version of "up" or "down".
-#: ../src/live_effects/parameter/satellitearray.cpp:255
-msgid "Move item %1"
+#: ../src/live_effects/parameter/satellitearray.cpp:254
+#, fuzzy
+#| msgid "Move item %1"
+msgctxt "Undo"
+msgid "Move item up"
 msgstr "Færa atriði %1"
 
-#. TRANSLATORS: This belongs into the sentence 'Move item up'
-#: ../src/live_effects/parameter/satellitearray.cpp:262
-msgid "up"
-msgstr "upp"
+#: ../src/live_effects/parameter/satellitearray.cpp:254
+#, fuzzy
+#| msgid "Move item down"
+msgctxt "Undo"
+msgid "Move item down"
+msgstr "Færa atriði niður"
 
-#. TRANSLATORS: This belongs into the sentence 'Move item down'
-#: ../src/live_effects/parameter/satellitearray.cpp:268
-msgid "down"
-msgstr "niður"
-
-#: ../src/live_effects/parameter/satellitearray.cpp:277
+#: ../src/live_effects/parameter/satellitearray.cpp:274
+#, fuzzy
+#| msgid "Remove item"
+msgctxt "Undo"
 msgid "Remove item"
 msgstr "Fjarlægja atriði"
 
-#: ../src/live_effects/parameter/satellitearray.cpp:328
+#: ../src/live_effects/parameter/satellitearray.cpp:325
+#, fuzzy
+#| msgid "Link itemarray parameter to item"
+msgctxt "Undo"
 msgid "Link itemarray parameter to item"
 msgstr "Tengja færibreytu atriðafylkis (itemarray) við feril"
 
-#: ../src/live_effects/parameter/satellitearray.cpp:365
+#: ../src/live_effects/parameter/satellitearray.cpp:362
 msgid "Remove Item"
 msgstr "Fjarlægja atriði"
-
-#: ../src/live_effects/parameter/text.cpp:133
-msgid "Change text parameter"
-msgstr "Skipta um textabreytu"
-
-#: ../src/live_effects/parameter/togglebutton.cpp:136
-msgid "Change togglebutton parameter"
-msgstr "Skipta um breytu víxlhnapps"
-
-#: ../src/live_effects/parameter/transformedpoint.cpp:119
-#: ../src/live_effects/parameter/vector.cpp:116
-msgid "Change vector parameter"
-msgstr "Skipta um færibreytu vigurs"
-
-#: ../src/live_effects/parameter/unit.cpp:92
-msgid "Change unit parameter"
-msgstr "Skipta um einingarbreytu"
 
 #: ../src/object/box3d.cpp:238 ../src/object/box3d.cpp:1304
 msgid "3D Box"
 msgstr "Þrívíddarkassi"
-
-#: ../src/object/persp3d.cpp:360
-msgid "Toggle vanishing point"
-msgstr "Víxla hvarfpunkti"
-
-#: ../src/object/persp3d.cpp:370
-msgid "Toggle multiple vanishing points"
-msgstr "Víxla mörgum hvarfpunktum"
 
 #: ../src/object/sp-anchor.cpp:142
 msgctxt "Hyperlink|Noun"
@@ -21300,6 +21534,20 @@ msgstr "Jafnhliða hnitanet"
 #: ../src/object/sp-grid.cpp:610 ../src/ui/dialog/inkscape-preferences.cpp:2213
 msgid "Modular Grid"
 msgstr "Eininganet"
+
+#: ../src/object/sp-guide.cpp:289
+#, fuzzy
+#| msgid "Create Guides Around the Current Page"
+msgctxt "Undo"
+msgid "Create Guides Around the Current Page"
+msgstr "Búa til stoðlínur í kringum núverandi síðu"
+
+#: ../src/object/sp-guide.cpp:301
+#, fuzzy
+#| msgid "Delete All Guides"
+msgctxt "Undo"
+msgid "Delete All Guides"
+msgstr "Eyða öllum stoðlínum"
 
 #: ../src/object/sp-guide.cpp:492
 msgid "Deleted"
@@ -21400,34 +21648,6 @@ msgstr "Lína"
 #: ../src/object/sp-lpe-item.cpp:285 ../src/object/sp-lpe-item.cpp:1261
 msgid "An exception occurred during execution of the Path Effect."
 msgstr "Villa kom upp við keyrslu á ferilbrellu."
-
-#: ../src/object/sp-marker.cpp:580
-msgid "Set marker orientation"
-msgstr "Setja stefnu línumerkis"
-
-#: ../src/object/sp-marker.cpp:591
-msgid "Set marker size"
-msgstr "Setja stærð línumerkis"
-
-#: ../src/object/sp-marker.cpp:601
-msgid "Set marker scale with stroke"
-msgstr "Kvarða línumerki með stroku"
-
-#: ../src/object/sp-marker.cpp:612
-msgid "Set marker offset"
-msgstr "Setja hliðrun línumerkis"
-
-#: ../src/object/sp-marker.cpp:622
-msgid "Set marker uniform scaling"
-msgstr "Setja óreglulega kvörðun línumerkis"
-
-#: ../src/object/sp-marker.cpp:635 ../share/ui/marker-popup.glade:290
-msgid "Flip marker horizontally"
-msgstr "Spegla línumerki lárétt"
-
-#: ../src/object/sp-marker.cpp:651
-msgid "Set marker opacity"
-msgstr "Setja ógegnsæi merkis"
 
 #. TRANSLATORS COMMENT: %s is either "outset" or "inset" depending on sign
 #: ../src/object/sp-offset.cpp:335
@@ -21600,6 +21820,13 @@ msgstr "Veldu <b>hluti</b> sem á að sameina."
 msgid "Combining paths..."
 msgstr "Sameina ferla..."
 
+#: ../src/path-chemistry.cpp:189
+#, fuzzy
+#| msgid "Combine"
+msgctxt "Undo"
+msgid "Combine"
+msgstr "Sameina"
+
 #: ../src/path-chemistry.cpp:196
 msgid "<b>No path(s)</b> to combine in the selection."
 msgstr "<b>Engir ferlar</b> í valinu til að sameina."
@@ -21613,6 +21840,9 @@ msgid "Breaking apart paths..."
 msgstr "Sundra ferlum..."
 
 #: ../src/path-chemistry.cpp:295
+#, fuzzy
+#| msgid "Break apart"
+msgctxt "Undo"
 msgid "Break apart"
 msgstr "Sundra"
 
@@ -21629,6 +21859,9 @@ msgid "Converting objects to paths..."
 msgstr "Umbreyti hlutum í ferla..."
 
 #: ../src/path-chemistry.cpp:336
+#, fuzzy
+#| msgid "Object to path"
+msgctxt "Undo"
 msgid "Object to path"
 msgstr "Hlutur sem ferill"
 
@@ -21645,6 +21878,9 @@ msgid "Reversing paths..."
 msgstr "Sný við ferlum..."
 
 #: ../src/path-chemistry.cpp:721
+#, fuzzy
+#| msgid "Reverse path"
+msgctxt "Undo"
 msgid "Reverse path"
 msgstr "Snúa við ferlum"
 
@@ -21652,7 +21888,45 @@ msgstr "Snúa við ferlum"
 msgid "<b>No paths</b> to reverse in the selection."
 msgstr "<b>Engir ferlar</b> í valinu til að snúa við."
 
+#: ../src/path/path-boolop.cpp:48
+#, fuzzy
+#| msgid "Union"
+msgctxt "Undo"
+msgid "Union"
+msgstr "Bræða saman"
+
+#: ../src/path/path-boolop.cpp:53
+#, fuzzy
+#| msgid "Intersection"
+msgctxt "Undo"
+msgid "Intersection"
+msgstr "Skörun"
+
+#: ../src/path/path-boolop.cpp:58
+#, fuzzy
+#| msgid "Difference"
+msgctxt "Undo"
+msgid "Difference"
+msgstr "Mismunur"
+
+#: ../src/path/path-boolop.cpp:63
+#, fuzzy
+#| msgid "Exclusion"
+msgctxt "Undo"
+msgid "Exclusion"
+msgstr "Útilokun"
+
+#: ../src/path/path-boolop.cpp:68
+#, fuzzy
+#| msgid "Division"
+msgctxt "Undo"
+msgid "Division"
+msgstr "Uppskipting"
+
 #: ../src/path/path-boolop.cpp:73
+#, fuzzy
+#| msgid "Cut path"
+msgctxt "Undo"
 msgid "Cut path"
 msgstr "Klippa feril"
 
@@ -21685,12 +21959,22 @@ msgid "<b>No stroked paths</b> in the selection."
 msgstr "<b>Engir strokuferlar</b> í valinu."
 
 #: ../src/path/path-object-set.cpp:69
+#, fuzzy
+#| msgid "Convert stroke to path"
+msgctxt "Undo"
 msgid "Convert stroke to path"
 msgstr "Umbreyta útlínu í feril"
 
 #: ../src/path/path-object-set.cpp:81
 msgid "Select <b>path(s)</b> to simplify."
 msgstr "Veldu <b>feril/ferla</b> til að einfalda."
+
+#: ../src/path/path-object-set.cpp:129
+#, fuzzy
+#| msgid "Simplify"
+msgctxt "Undo"
+msgid "Simplify"
+msgstr "Einfalda"
 
 #: ../src/path/path-object-set.cpp:135
 #, c-format
@@ -21706,10 +21990,16 @@ msgid "Selected object is <b>not a path</b>, cannot inset/outset."
 msgstr "Valinn hlutur er <b>ekki ferill</b>, er ekki hægt að innfella/útfella."
 
 #: ../src/path/path-offset.cpp:188 ../src/path/path-offset.cpp:253
+#, fuzzy
+#| msgid "Create linked offset"
+msgctxt "Undo"
 msgid "Create linked offset"
 msgstr "Búa til tengt hliðrað afrit"
 
 #: ../src/path/path-offset.cpp:189 ../src/path/path-offset.cpp:254
+#, fuzzy
+#| msgid "Create dynamic offset"
+msgctxt "Undo"
 msgid "Create dynamic offset"
 msgstr "Búa til breytilega hliðrun"
 
@@ -21718,10 +22008,16 @@ msgid "Select <b>path(s)</b> to inset/outset."
 msgstr "Veldu <b>feril/ferla</b> til að innfella/útfella."
 
 #: ../src/path/path-offset.cpp:443
+#, fuzzy
+#| msgid "Outset path"
+msgctxt "Undo"
 msgid "Outset path"
 msgstr "Útfella feril"
 
 #: ../src/path/path-offset.cpp:443
+#, fuzzy
+#| msgid "Inset path"
+msgctxt "Undo"
 msgid "Inset path"
 msgstr "Innfella feril"
 
@@ -21989,9 +22285,23 @@ msgstr ""
 msgid "<b>Nothing</b> was deleted."
 msgstr "<b>Engu</b>var eytt."
 
+#: ../src/selection-chemistry.cpp:379 ../src/ui/tools/text-tool.cpp:912
+#, fuzzy
+#| msgid "Delete"
+msgctxt "Undo"
+msgid "Delete"
+msgstr "Eyða"
+
 #: ../src/selection-chemistry.cpp:414
 msgid "Select <b>object(s)</b> to duplicate."
 msgstr "Veldu <b>hlut</b> sem á að tvöfalda."
+
+#: ../src/selection-chemistry.cpp:597 ../src/selection-chemistry.cpp:601
+#, fuzzy
+#| msgid "Duplicate"
+msgctxt "Undo"
+msgid "Duplicate"
+msgstr "Tvöfalda"
 
 #: ../src/selection-chemistry.cpp:607
 #, c-format
@@ -21999,6 +22309,9 @@ msgid "%s copy"
 msgstr "%s afrit"
 
 #: ../src/selection-chemistry.cpp:633
+#, fuzzy
+#| msgid "Delete all"
+msgctxt "Undo"
 msgid "Delete all"
 msgstr "Eyða öllu"
 
@@ -22019,6 +22332,9 @@ msgid "Objects in selection must have the same grandparents."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:863
+#, fuzzy
+#| msgid "Pop selection from group"
+msgctxt "Undo"
 msgid "Pop selection from group"
 msgstr "Henda völdu út úr hóp"
 
@@ -22043,11 +22359,16 @@ msgstr ""
 "b>."
 
 #: ../src/selection-chemistry.cpp:1051
-msgctxt "Undo action"
+#, fuzzy
+#| msgid "Raise"
+msgctxt "Undo"
 msgid "Raise"
-msgstr "Hækka"
+msgstr "Fleyta upp"
 
 #: ../src/selection-chemistry.cpp:1075
+#, fuzzy
+#| msgid "Raise to top"
+msgctxt "Undo"
 msgid "Raise to top"
 msgstr "Setja efst"
 
@@ -22056,7 +22377,9 @@ msgid "Select <b>object(s)</b> to lower."
 msgstr "Veldu <b>hluti</b> sem á að lækka."
 
 #: ../src/selection-chemistry.cpp:1127
-msgctxt "Undo action"
+#, fuzzy
+#| msgid "Lower"
+msgctxt "Undo"
 msgid "Lower"
 msgstr "Lækka"
 
@@ -22065,6 +22388,9 @@ msgid "Select <b>object(s)</b> to lower to bottom."
 msgstr "Veldu <b>hluti</b> sem á að lækka neðst."
 
 #: ../src/selection-chemistry.cpp:1162
+#, fuzzy
+#| msgid "Lower to bottom"
+msgctxt "Undo"
 msgid "Lower to bottom"
 msgstr "Setja neðst"
 
@@ -22077,7 +22403,10 @@ msgid "We hit top."
 msgstr "Komið efst upp."
 
 #: ../src/selection-chemistry.cpp:1186
-msgctxt "Undo action"
+#, fuzzy
+#| msgctxt "Undo action"
+#| msgid "stack up"
+msgctxt "Undo"
 msgid "stack up"
 msgstr "stafla upp"
 
@@ -22090,19 +22419,38 @@ msgid "We hit bottom."
 msgstr "Komið neðst."
 
 #: ../src/selection-chemistry.cpp:1210
-msgctxt "Undo action"
+#, fuzzy
+#| msgctxt "Undo action"
+#| msgid "stack down"
+msgctxt "Undo"
 msgid "stack down"
 msgstr "stafla niður"
 
 #: ../src/selection-chemistry.cpp:1221
+#, fuzzy
+#| msgid "Cut text"
+msgctxt "Undo"
 msgid "Cut text"
 msgstr "Klippa texta"
 
+#: ../src/selection-chemistry.cpp:1297
+#, fuzzy
+#| msgid "Paste"
+msgctxt "Undo"
+msgid "Paste"
+msgstr "Líma"
+
 #: ../src/selection-chemistry.cpp:1305
+#, fuzzy
+#| msgid "Paste style"
+msgctxt "Undo"
 msgid "Paste style"
 msgstr "Líma stíl"
 
 #: ../src/selection-chemistry.cpp:1313
+#, fuzzy
+#| msgid "Paste live path effect"
+msgctxt "Undo"
 msgid "Paste live path effect"
 msgstr "Líma gagnvirka LPE-ferilbrellu"
 
@@ -22112,6 +22460,9 @@ msgstr "Veldu <b>hluti</b> sem á að fjarlægja gagnvirkar LPE-ferilbrellur af.
 
 #: ../src/selection-chemistry.cpp:1343
 #: ../src/ui/dialog/object-attributes.cpp:313
+#, fuzzy
+#| msgid "Remove live path effect"
+msgctxt "Undo"
 msgid "Remove live path effect"
 msgstr "Fjarlægja gagnvirka LPE-ferilbrellu"
 
@@ -22122,15 +22473,23 @@ msgstr "Veldu <b>hluti</b> sem á að fjarlægja síur af."
 #: ../src/selection-chemistry.cpp:1372
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1802
 #: ../src/ui/dialog/object-attributes.cpp:702
-#: ../share/ui/object-properties.ui:333 ../share/ui/paint-attribute.ui:164
+#, fuzzy
+#| msgid "Remove filter"
+msgctxt "Undo"
 msgid "Remove filter"
 msgstr "Fjarlægja síu"
 
 #: ../src/selection-chemistry.cpp:1381
+#, fuzzy
+#| msgid "Paste size"
+msgctxt "Undo"
 msgid "Paste size"
 msgstr "Líma stærð"
 
 #: ../src/selection-chemistry.cpp:1389
+#, fuzzy
+#| msgid "Paste size separately"
+msgctxt "Undo"
 msgid "Paste size separately"
 msgstr "Líma stærð sér"
 
@@ -22139,6 +22498,9 @@ msgid "Select <b>object(s)</b> to move to the layer above."
 msgstr "Veldu <b>hluti</b> sem á að færa á lagið fyrir ofan."
 
 #: ../src/selection-chemistry.cpp:1444
+#, fuzzy
+#| msgid "Raise to next layer"
+msgctxt "Undo"
 msgid "Raise to next layer"
 msgstr "Hækka í næsta lag"
 
@@ -22151,6 +22513,9 @@ msgid "Select <b>object(s)</b> to move to the layer below."
 msgstr "Veldu <b>hluti</b> sem á að færa á lagið fyrir neðan."
 
 #: ../src/selection-chemistry.cpp:1490
+#, fuzzy
+#| msgid "Lower to previous layer"
+msgctxt "Undo"
 msgid "Lower to previous layer"
 msgstr "Lækka í fyrra lag"
 
@@ -22167,27 +22532,45 @@ msgid "Cannot transform an embedded SVG."
 msgstr "Get ekki ummyndað ígrætt SVG."
 
 #: ../src/selection-chemistry.cpp:1829
+#, fuzzy
+#| msgid "Remove transform"
+msgctxt "Undo"
 msgid "Remove transform"
 msgstr "Fjarlægja ummyndun"
 
 #: ../src/selection-chemistry.cpp:2233
+#, fuzzy
+#| msgid "Move vertically"
+msgctxt "Undo"
 msgid "Move vertically"
 msgstr "Færa lóðrétt"
 
 #: ../src/selection-chemistry.cpp:2235
+#, fuzzy
+#| msgid "Move horizontally"
+msgctxt "Undo"
 msgid "Move horizontally"
 msgstr "Færa lárétt"
 
 #: ../src/selection-chemistry.cpp:2237 ../src/selection-chemistry.cpp:2282
 #: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:755
+#, fuzzy
+#| msgid "Move"
+msgctxt "Undo"
 msgid "Move"
 msgstr "Færa"
 
 #: ../src/selection-chemistry.cpp:2278
+#, fuzzy
+#| msgid "Move vertically by pixels"
+msgctxt "Undo"
 msgid "Move vertically by pixels"
 msgstr "Færa lóðrétt um mynddíla"
 
 #: ../src/selection-chemistry.cpp:2280
+#, fuzzy
+#| msgid "Move horizontally by pixels"
+msgctxt "Undo"
 msgid "Move horizontally by pixels"
 msgstr "Færa lárétt um mynddíla"
 
@@ -22200,9 +22583,11 @@ msgid "Select an <b>object</b> to clone."
 msgstr "Veldu <b>hlut</b> sem á að klóna."
 
 #: ../src/selection-chemistry.cpp:2577
-msgctxt "Action"
+#, fuzzy
+#| msgid "Clone"
+msgctxt "Undo"
 msgid "Clone"
-msgstr "Klóna"
+msgstr "Klón"
 
 #: ../src/selection-chemistry.cpp:2587
 msgid "Select <b>clones</b> to relink."
@@ -22217,6 +22602,9 @@ msgid "<b>No clones to relink</b> in the selection."
 msgstr "<b>Engir klónar</b> í valinu til að endurtengja."
 
 #: ../src/selection-chemistry.cpp:2654
+#, fuzzy
+#| msgid "Relink clone"
+msgctxt "Undo"
 msgid "Relink clone"
 msgstr "Endurtengja klóna"
 
@@ -22229,6 +22617,9 @@ msgid "<b>No clones to unlink</b> in the selection."
 msgstr "<b>Engir klónar</b> í valinu til að aftengja."
 
 #: ../src/selection-chemistry.cpp:2744
+#, fuzzy
+#| msgid "Unlink clone"
+msgctxt "Undo"
 msgid "Unlink clone"
 msgstr "Aftengja klóna"
 
@@ -22239,6 +22630,9 @@ msgid ""
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:2781
+#, fuzzy
+#| msgid "Unlink clone recursively"
+msgctxt "Undo"
 msgid "Unlink clone recursively"
 msgstr "Aftengja alla klóna"
 
@@ -22262,10 +22656,16 @@ msgid ""
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:2975
+#, fuzzy
+#| msgid "Fill between many"
+msgctxt "Undo"
 msgid "Fill between many"
 msgstr "Fylling milli margra"
 
 #: ../src/selection-chemistry.cpp:2977
+#, fuzzy
+#| msgid "Clone original"
+msgctxt "Undo"
 msgid "Clone original"
 msgstr "Klóna upprunalegt"
 
@@ -22278,6 +22678,9 @@ msgid "Select <b>object(s)</b> to convert to marker."
 msgstr "Veldu <b>hluti</b> sem á að umbreyta í línumerki."
 
 #: ../src/selection-chemistry.cpp:3059
+#, fuzzy
+#| msgid "Objects to marker"
+msgctxt "Undo"
 msgid "Objects to marker"
 msgstr "Hluti sem merkipunkt"
 
@@ -22286,6 +22689,9 @@ msgid "Select <b>object(s)</b> to convert to guides."
 msgstr "Veldu <b>hluti</b> sem á að umbreyta í stoðlínur."
 
 #: ../src/selection-chemistry.cpp:3103
+#, fuzzy
+#| msgid "Objects to guides"
+msgctxt "Undo"
 msgid "Objects to guides"
 msgstr "Hlutir sem stoðlínur"
 
@@ -22294,18 +22700,27 @@ msgid "Select <b>objects</b> to convert to symbol."
 msgstr "Veldu <b>hlut</b> sem á að umbreyta í tákn."
 
 #: ../src/selection-chemistry.cpp:3251
+#, fuzzy
+#| msgid "Group to symbol"
+msgctxt "Undo"
 msgid "Group to symbol"
 msgstr "Hóp sem tákn"
 
 #: ../src/selection-chemistry.cpp:3268
+#, fuzzy
+#| msgid "Unlock all selected objects"
+msgctxt "Undo"
 msgid "unSymbol all selected symbols"
-msgstr ""
+msgstr "Aflæsa öllum völdum hlutum"
 
 #: ../src/selection-chemistry.cpp:3282
 msgid "Select <b>object(s)</b> to convert to pattern."
 msgstr "Veldu <b>hluti</b> sem á að umbreyta í mynstur."
 
 #: ../src/selection-chemistry.cpp:3364
+#, fuzzy
+#| msgid "Objects to pattern"
+msgctxt "Undo"
 msgid "Objects to pattern"
 msgstr "Hlutir sem mynstur"
 
@@ -22318,6 +22733,9 @@ msgid "<b>No pattern fills</b> in the selection."
 msgstr "<b>Engar mynsturfyllingar</b> í myndvalinu."
 
 #: ../src/selection-chemistry.cpp:3436
+#, fuzzy
+#| msgid "Pattern to objects"
+msgctxt "Undo"
 msgid "Pattern to objects"
 msgstr "Mynstur sem hlut"
 
@@ -22330,6 +22748,9 @@ msgid "Rendering bitmap..."
 msgstr "Myndgeri bitamynd..."
 
 #: ../src/selection-chemistry.cpp:3552
+#, fuzzy
+#| msgid "Create bitmap"
+msgctxt "Undo"
 msgid "Create bitmap"
 msgstr "Búa til bitamynd"
 
@@ -22339,8 +22760,18 @@ msgstr ""
 "Veldu <b>hluti</b> þar sem á að búa til afmörkunarferlil eða laghulu úr."
 
 #: ../src/selection-chemistry.cpp:3656
+#, fuzzy
+#| msgid "Create Clip Group"
+msgctxt "Undo"
 msgid "Create Clip Group"
 msgstr "Búa til afmarkandi hóp"
+
+#: ../src/selection-chemistry.cpp:3695
+#, fuzzy
+#| msgid "Chameleon Fill"
+msgctxt "Undo"
+msgid "Chameleon Fill"
+msgstr "Kamelljóns-fylling"
 
 #: ../src/selection-chemistry.cpp:3723
 msgid "Select mask object and <b>object(s)</b> to apply clippath or mask to."
@@ -22354,15 +22785,35 @@ msgstr "Veldu <b>hluti</b> sem á að fjarlægja afmörkunarferla eða laghulur 
 msgid "Select <b>object(s)</b> to fit canvas to."
 msgstr "Veldu <b>hluti</b> sem á að aðlaga myndflöt að."
 
+#: ../src/selection-chemistry.cpp:4005
+#, fuzzy
+#| msgid "Fit Page to Selection"
+msgctxt "Undo"
+msgid "Fit Page to Selection"
+msgstr "Laga síðu að vali"
+
+#: ../src/selection-chemistry.cpp:4076
+#, fuzzy
+#| msgid "Swap fill and stroke of an object"
+msgctxt "Undo"
+msgid "Swap fill and stroke of an object"
+msgstr "Víxla fyllingu og útlínu hlutar"
+
 #: ../src/selection-chemistry.cpp:4095
 msgid "Select <b>path(s)</b> to create fill between."
 msgstr "Veldu <b>feril/ferla</b> til að útbúa fyllingu á milli."
 
 #: ../src/selection-chemistry.cpp:4149
+#, fuzzy
+#| msgid "Create linked fill object between paths"
+msgctxt "Undo"
 msgid "Create linked fill object between paths"
 msgstr "Búa til tengdan fyllihlut milli ferla"
 
 #: ../src/selection-chemistry.cpp:4418
+#, fuzzy
+#| msgid "Transform selected items"
+msgctxt "Undo"
 msgid "Transform selected items"
 msgstr "Ummynda valin atriði"
 
@@ -22456,31 +22907,38 @@ msgid_plural "; <i>%d filtered objects</i> "
 msgstr[0] "; <i>%d síað atriði</i> "
 msgstr[1] "; <i>%d síuð atriði</i> "
 
-#: ../src/selection.cpp:222
-msgid "Grow"
-msgstr "Vaxa"
+#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:816
+#, fuzzy
+#| msgid "Scale"
+msgctxt "Undo"
+msgid "Scale"
+msgstr "Kvarði"
 
-#: ../src/selection.cpp:222
-msgid "Shrink"
-msgstr "Minnka"
-
-#: ../src/selection.cpp:263 ../share/ui/menus.ui:904
-msgid "Rotate 90° CW"
-msgstr "Snúa 90° réttsælis"
-
-#: ../src/selection.cpp:265 ../share/ui/menus.ui:910
-msgid "Rotate 90° CCW"
-msgstr "Snúa 90° rangsælis"
+#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
+#, fuzzy
+#| msgid "Rotate"
+msgctxt "Undo"
+msgid "Rotate"
+msgstr "Snúa"
 
 #: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:934
+#, fuzzy
+#| msgid "Skew"
+msgctxt "Undo"
 msgid "Skew"
 msgstr "Skekkja"
 
 #: ../src/seltrans.cpp:509
+#, fuzzy
+#| msgid "Set center"
+msgctxt "Undo"
 msgid "Set center"
 msgstr "Setja miðju"
 
 #: ../src/seltrans.cpp:661
+#, fuzzy
+#| msgid "Stamp"
+msgctxt "Undo"
 msgid "Stamp"
 msgstr "Stimpill"
 
@@ -22541,6 +22999,9 @@ msgstr ""
 "lárétt."
 
 #: ../src/seltrans.cpp:878
+#, fuzzy
+#| msgid "Reset center"
+msgctxt "Undo"
 msgid "Reset center"
 msgstr "Frumstilla miðju"
 
@@ -22596,6 +23057,13 @@ msgstr ""
 "Flæðitextinn verður að vera <b>sýnilegur</b> svo hægt sé að setja hann á "
 "feril."
 
+#: ../src/text-chemistry.cpp:170
+#, fuzzy
+#| msgid "Put text on path"
+msgctxt "Undo"
+msgid "Put text on path"
+msgstr "Setja texta á feril"
+
 #: ../src/text-chemistry.cpp:181
 msgid "Select <b>a text on path</b> to remove it from path."
 msgstr "Veldu <b>texta á ferli</b> til að fjarlægja hann af ferlinum."
@@ -22604,15 +23072,28 @@ msgstr "Veldu <b>texta á ferli</b> til að fjarlægja hann af ferlinum."
 msgid "<b>No texts-on-paths</b> in the selection."
 msgstr "<b>Engir textar-á-ferli</b> í valinu."
 
+#: ../src/text-chemistry.cpp:200
+#, fuzzy
+#| msgid "Remove text from path"
+msgctxt "Undo"
+msgid "Remove text from path"
+msgstr "Fjarlægja texta af ferli"
+
 #: ../src/text-chemistry.cpp:240 ../src/text-chemistry.cpp:258
 msgid "Select <b>text(s)</b> to remove kerns from."
 msgstr "Veldu <b>texta</b> til að fjarlægja stafhnikun af."
 
 #: ../src/text-chemistry.cpp:260
+#, fuzzy
+#| msgid "Remove manual kerns"
+msgctxt "Undo"
 msgid "Remove manual kerns"
 msgstr "Fjarlægja handvirka stafhnikun"
 
 #: ../src/text-chemistry.cpp:290
+#, fuzzy
+#| msgid "Flow text subtract shape"
+msgctxt "Undo"
 msgid "Flow text subtract shape"
 msgstr "Flæðitexti dregst frá lögun"
 
@@ -22628,6 +23109,9 @@ msgstr ""
 "texta."
 
 #: ../src/text-chemistry.cpp:347 ../src/text-chemistry.cpp:414
+#, fuzzy
+#| msgid "Flow text into shape"
+msgctxt "Undo"
 msgid "Flow text into shape"
 msgstr "Flæða texta inn í lögun"
 
@@ -22636,6 +23120,9 @@ msgid "Select <b>a flowed text</b> to unflow it."
 msgstr "Veldu <b>flæðitexta</b> til að taka hann úr flæði."
 
 #: ../src/text-chemistry.cpp:555
+#, fuzzy
+#| msgid "Unflow flowed text"
+msgctxt "Undo"
 msgid "Unflow flowed text"
 msgstr "Afflæða flæðitexta"
 
@@ -22644,6 +23131,9 @@ msgid "Select <b>text(s)</b> to convert to glyphs."
 msgstr "Veldu <b>texta</b> til að umbreyta í staftákn."
 
 #: ../src/text-chemistry.cpp:678
+#, fuzzy
+#| msgid "Convert text to glyphs"
+msgctxt "Undo"
 msgid "Convert text to glyphs"
 msgstr "Umbreyta texta í staftákn (glyphs)"
 
@@ -22652,6 +23142,9 @@ msgid "Select <b>flowed text(s)</b> to convert."
 msgstr "Veldu <b>flæðitexta</b> til að umbreyta."
 
 #: ../src/text-chemistry.cpp:731
+#, fuzzy
+#| msgid "Convert flowed text to text"
+msgctxt "Undo"
 msgid "Convert flowed text to text"
 msgstr "Umbreyta flæðitexta í venjulegan texta"
 
@@ -22705,6 +23198,9 @@ msgid "Trace: Starting trace..."
 msgstr "Línuteiknun: Hef rakningu..."
 
 #: ../src/trace/trace.cpp:535
+#, fuzzy
+#| msgid "Trace bitmap"
+msgctxt "Undo"
 msgid "Trace bitmap"
 msgstr "Línuteikna bitamynd"
 
@@ -23030,10 +23526,16 @@ msgid "_Unlock All Layers"
 msgstr "A_flæsa öllum lögum"
 
 #: ../src/ui/contextmenu.cpp:415
+#, fuzzy
+#| msgid "Unhid objects"
+msgctxt "Undo"
 msgid "Unhid objects"
 msgstr "Birta hluti"
 
 #: ../src/ui/contextmenu.cpp:415
+#, fuzzy
+#| msgid "Unlocked objects"
+msgctxt "Undo"
 msgid "Unlocked objects"
 msgstr "Aflæstir hlutir"
 
@@ -23085,6 +23587,9 @@ msgid "No items found"
 msgstr "Engin atriði fundust"
 
 #: ../src/ui/dialog/attrdialog.cpp:130 ../src/ui/tools/text-tool.cpp:1807
+#, fuzzy
+#| msgid "Type text"
+msgctxt "Undo"
 msgid "Type text"
 msgstr "Settu inn texta"
 
@@ -23101,6 +23606,9 @@ msgid "Attribute Value"
 msgstr "Gildi eigindis"
 
 #: ../src/ui/dialog/attrdialog.cpp:508
+#, fuzzy
+#| msgid "Delete attribute"
+msgctxt "Undo"
 msgid "Delete attribute"
 msgstr "Eyða eigindi"
 
@@ -23118,10 +23626,16 @@ msgstr ""
 "til að staðfesta breytingar."
 
 #: ../src/ui/dialog/attrdialog.cpp:726
+#, fuzzy
+#| msgid "Rename attribute"
+msgctxt "Undo"
 msgid "Rename attribute"
 msgstr "Endurnefna eigindi"
 
 #: ../src/ui/dialog/attrdialog.cpp:764
+#, fuzzy
+#| msgid "Change attribute value"
+msgctxt "Undo"
 msgid "Change attribute value"
 msgstr "Breyta gildi eigindis"
 
@@ -23838,6 +24352,9 @@ msgid "Select <b>one object</b> whose tiled clones to unclump."
 msgstr "Veldu <b>einn hlut</b> hvers klóna á að afklumpa."
 
 #: ../src/ui/dialog/clonetiler.cpp:1970
+#, fuzzy
+#| msgid "Unclump tiled clones"
+msgctxt "Undo"
 msgid "Unclump tiled clones"
 msgstr "Afklumpa tiglaða klóna"
 
@@ -23846,6 +24363,9 @@ msgid "Select <b>one object</b> whose tiled clones to remove."
 msgstr "Veldu <b>einn hlut</b> hvers tiglaða klóna á að fjarlægja."
 
 #: ../src/ui/dialog/clonetiler.cpp:2016
+#, fuzzy
+#| msgid "Delete tiled clones"
+msgctxt "Undo"
 msgid "Delete tiled clones"
 msgstr "Eyða tigluðum klónum"
 
@@ -23862,6 +24382,9 @@ msgid "<small>Creating tiled clones...</small>"
 msgstr "<small>Bý til tigluð klón...</small>"
 
 #: ../src/ui/dialog/clonetiler.cpp:2458
+#, fuzzy
+#| msgid "Create tiled clones"
+msgctxt "Undo"
 msgid "Create tiled clones"
 msgstr "Búa til tiglaða klóna"
 
@@ -23890,18 +24413,30 @@ msgstr ""
 "til að setja lit útlínu"
 
 #: ../src/ui/dialog/color-item.cpp:330
+#, fuzzy
+#| msgid "Set stroke color to none"
+msgctxt "Undo"
 msgid "Set stroke color to none"
 msgstr "Setja útlínulit sem engan"
 
 #: ../src/ui/dialog/color-item.cpp:330
+#, fuzzy
+#| msgid "Set fill color to none"
+msgctxt "Undo"
 msgid "Set fill color to none"
 msgstr "Setja fyllilit sem engan"
 
 #: ../src/ui/dialog/color-item.cpp:333 ../src/ui/dialog/color-item.cpp:339
+#, fuzzy
+#| msgid "Set stroke color from swatch"
+msgctxt "Undo"
 msgid "Set stroke color from swatch"
 msgstr "Setja útlínulit af litasýnaspjaldi"
 
 #: ../src/ui/dialog/color-item.cpp:333 ../src/ui/dialog/color-item.cpp:339
+#, fuzzy
+#| msgid "Set fill color from swatch"
+msgctxt "Undo"
 msgid "Set fill color from swatch"
 msgstr "Setja fyllilit af litasýnaspjaldi"
 
@@ -23931,11 +24466,24 @@ msgstr "Festa lit"
 msgid "Convert"
 msgstr "Umbreyta"
 
+#: ../src/ui/dialog/color-item.cpp:429 ../src/ui/widget/paint-attribute.cpp:238
+#, fuzzy
+#| msgid "Delete swatch"
+msgctxt "Undo"
+msgid "Delete swatch"
+msgstr "Eyða litsýni"
+
 #: ../src/ui/dialog/color-item.cpp:465
+#, fuzzy
+#| msgid "Pin swatch"
+msgctxt "Undo"
 msgid "Pin swatch"
 msgstr "Festa litsýni"
 
 #: ../src/ui/dialog/color-item.cpp:465
+#, fuzzy
+#| msgid "Unpin swatch"
+msgctxt "Undo"
 msgid "Unpin swatch"
 msgstr "Losa litsýni"
 
@@ -24233,63 +24781,110 @@ msgstr "Notkunarleyfi"
 
 #: ../src/ui/dialog/document-properties.cpp:309
 #: ../src/ui/toolbar/page-toolbar.cpp:389
+#, fuzzy
+#| msgid "Set page size"
+msgctxt "Undo"
 msgid "Set page size"
 msgstr "Stilla síðustærð"
 
 #: ../src/ui/dialog/document-properties.cpp:320
+#, fuzzy
+#| msgid "Set viewbox position"
+msgctxt "Undo"
 msgid "Set viewbox position"
 msgstr "Setja staðsetningu 'viewbox' sýnireits"
 
 #: ../src/ui/dialog/document-properties.cpp:332
+#, fuzzy
+#| msgid "Set viewbox size"
+msgctxt "Undo"
 msgid "Set viewbox size"
 msgstr "Setja stærð 'viewbox' sýnireits"
 
 #: ../src/ui/dialog/document-properties.cpp:384
+#, fuzzy
+#| msgid "Set page scale"
+msgctxt "Undo"
 msgid "Set page scale"
 msgstr "Stilla kvarða síðu"
 
 #: ../src/ui/dialog/document-properties.cpp:464
-#: ../src/ui/widget/page-properties.cpp:151
+#, fuzzy
+#| msgid "Desk color"
+msgctxt "Undo"
 msgid "Desk color"
 msgstr "Litur borðs"
 
+#: ../src/ui/dialog/document-properties.cpp:467
+#, fuzzy
+#| msgid "Background color"
+msgctxt "Undo"
+msgid "Background color"
+msgstr "Bakgrunnslitur"
+
 #: ../src/ui/dialog/document-properties.cpp:470
+#, fuzzy
+#| msgid "Border color"
+msgctxt "Undo"
 msgid "Border color"
 msgstr "Litur jaðars"
 
 #: ../src/ui/dialog/document-properties.cpp:513
+#, fuzzy
+#| msgid "Toggle checkerboard"
+msgctxt "Undo"
 msgid "Toggle checkerboard"
 msgstr "Víxla köflóttu af/á"
 
 #: ../src/ui/dialog/document-properties.cpp:516
+#, fuzzy
+#| msgid "Toggle page border"
+msgctxt "Undo"
 msgid "Toggle page border"
 msgstr "Víxla síðujöðrum af/á"
 
 #: ../src/ui/dialog/document-properties.cpp:519
+#, fuzzy
+#| msgid "Toggle border on top"
+msgctxt "Undo"
 msgid "Toggle border on top"
 msgstr "Víxla jaðri efst af/á"
 
 #: ../src/ui/dialog/document-properties.cpp:522
+#, fuzzy
+#| msgid "Toggle page shadow"
+msgctxt "Undo"
 msgid "Toggle page shadow"
 msgstr "Víxla skugga síðu af/á"
 
 #: ../src/ui/dialog/document-properties.cpp:525
+#, fuzzy
+#| msgid "Toggle anti-aliasing"
+msgctxt "Undo"
 msgid "Toggle anti-aliasing"
 msgstr "Víxla afstöllun af/á"
 
 #: ../src/ui/dialog/document-properties.cpp:528
+#, fuzzy
+#| msgid "Toggle clip to page mode"
+msgctxt "Undo"
 msgid "Toggle clip to page mode"
 msgstr "Víxla afmörkun við síðu af/á"
 
 #: ../src/ui/dialog/document-properties.cpp:531
+#, fuzzy
+#| msgid "Toggle page label style"
+msgctxt "Undo"
 msgid "Toggle page label style"
 msgstr "Víxla stílum blaðsíðumerkinga"
 
 #: ../src/ui/dialog/document-properties.cpp:534
+msgctxt "Undo"
 msgid "Toggle system coordinate Y axis orientation"
 msgstr ""
 
 #: ../src/ui/dialog/document-properties.cpp:537
+msgctxt "Undo"
 msgid "Toggle system coordinate origin correction"
 msgstr ""
 
@@ -24298,10 +24893,16 @@ msgid "<b>Guides</b>"
 msgstr "<b>Stoðlínur</b>"
 
 #: ../src/ui/dialog/document-properties.cpp:685
+#, fuzzy
+#| msgid "Link Color Profile"
+msgctxt "Undo"
 msgid "Link Color Profile"
 msgstr "Tengja litasnið"
 
 #: ../src/ui/dialog/document-properties.cpp:735
+#, fuzzy
+#| msgid "Remove linked color profile"
+msgctxt "Undo"
 msgid "Remove linked color profile"
 msgstr "Fjarlægja tengt litasnið"
 
@@ -24379,6 +24980,9 @@ msgid "<b>License</b>"
 msgstr "<b>Notkunarleyfi</b>"
 
 #: ../src/ui/dialog/document-properties.cpp:1087
+#, fuzzy
+#| msgid "Add external script..."
+msgctxt "Undo"
 msgid "Add external script..."
 msgstr "Bæta við ytri skriftuskrá..."
 
@@ -24391,18 +24995,30 @@ msgid "Select a script to load"
 msgstr "Veldu skriftu til að hlaða inn"
 
 #: ../src/ui/dialog/document-properties.cpp:1128
+#, fuzzy
+#| msgid "Add embedded script..."
+msgctxt "Undo"
 msgid "Add embedded script..."
 msgstr "Bæta við ívafinni skriftu..."
 
 #: ../src/ui/dialog/document-properties.cpp:1160
+#, fuzzy
+#| msgid "Remove external script"
+msgctxt "Undo"
 msgid "Remove external script"
 msgstr "Fjarlægja ytri skriftu"
 
 #: ../src/ui/dialog/document-properties.cpp:1188
+#, fuzzy
+#| msgid "Remove embedded script"
+msgctxt "Undo"
 msgid "Remove embedded script"
 msgstr "Fjarlægja ívafða skriftu"
 
 #: ../src/ui/dialog/document-properties.cpp:1285
+#, fuzzy
+#| msgid "Edit embedded script"
+msgctxt "Undo"
 msgid "Edit embedded script"
 msgstr "Breyta ívafinni skriftu"
 
@@ -24415,6 +25031,9 @@ msgid "There are no grids defined."
 msgstr "Það eru engin hnitanet skilgreind."
 
 #: ../src/ui/dialog/document-properties.cpp:1622
+#, fuzzy
+#| msgid "Create new grid"
+msgctxt "Undo"
 msgid "Create new grid"
 msgstr "Búa til nýtt hnitanet"
 
@@ -24594,20 +25213,32 @@ msgid "Number of lines"
 msgstr "Fjöldi lína"
 
 #: ../src/ui/dialog/document-properties.cpp:1827
+#, fuzzy
+#| msgid "Change grid units"
+msgctxt "Undo"
 msgid "Change grid units"
 msgstr "Breyta einingum hnitanets"
 
 #: ../src/ui/dialog/document-properties.cpp:1828
 #: ../src/ui/dialog/document-properties.cpp:1829
 #: ../src/ui/dialog/document-properties.cpp:1833
+#, fuzzy
+#| msgid "Change grid dimensions"
+msgctxt "Undo"
 msgid "Change grid dimensions"
 msgstr "Breyta stærðum hnitanets"
 
 #: ../src/ui/dialog/document-properties.cpp:1830
+#, fuzzy
+#| msgid "Change grid color"
+msgctxt "Undo"
 msgid "Change grid color"
 msgstr "Breyta lit hnitanets"
 
 #: ../src/ui/dialog/document-properties.cpp:1831
+#, fuzzy
+#| msgid "Change grid number of lines"
+msgctxt "Undo"
 msgid "Change grid number of lines"
 msgstr "Breyta fjölda lína í hnitaneti"
 
@@ -24616,6 +25247,9 @@ msgid "Delete this grid"
 msgstr "Eyða þessu hnitaneti"
 
 #: ../src/ui/dialog/document-properties.cpp:1864
+#, fuzzy
+#| msgid "Remove grid"
+msgctxt "Undo"
 msgid "Remove grid"
 msgstr "Fjarlægja hnitanet"
 
@@ -24654,10 +25288,16 @@ msgid "Export Color Palette"
 msgstr "Flytja út litaspjald"
 
 #: ../src/ui/dialog/document-resources.cpp:190
+#, fuzzy
+#| msgid "Delete pattern"
+msgctxt "Undo"
 msgid "Delete pattern"
 msgstr "Eyða mynstri"
 
 #: ../src/ui/dialog/document-resources.cpp:195
+#, fuzzy
+#| msgid "Delete gradient"
+msgctxt "Undo"
 msgid "Delete gradient"
 msgstr "Eyða litstigli"
 
@@ -24750,6 +25390,9 @@ msgid "Style "
 msgstr "Stíll "
 
 #: ../src/ui/dialog/document-resources.cpp:1204
+#, fuzzy
+#| msgid "Edit object title"
+msgctxt "Undo"
 msgid "Edit object title"
 msgstr "Breyta titli hlutar"
 
@@ -24804,6 +25447,9 @@ msgid "Format %1, Selection %2"
 msgstr "Snið %1, valið %2"
 
 #: ../src/ui/dialog/export-batch.cpp:875
+#, fuzzy
+#| msgid "Set Batch Export Options"
+msgctxt "Undo"
 msgid "Set Batch Export Options"
 msgstr "Stilla valkosti magnútflutnings"
 
@@ -24816,6 +25462,9 @@ msgid "Exporting %1 (%2 x %3)"
 msgstr "Flyt út %1 (%2 x %3)"
 
 #: ../src/ui/dialog/export-single.cpp:781
+#, fuzzy
+#| msgid "Set Export Options"
+msgctxt "Undo"
 msgid "Set Export Options"
 msgstr "Stilla útflutningsvalkosti"
 
@@ -25050,8 +25699,11 @@ msgid "List of discrete values for a step function"
 msgstr ""
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1259
+#, fuzzy
+#| msgid "Referencing type:"
+msgctxt "Undo"
 msgid "New transfer function type"
-msgstr ""
+msgstr "Gerð tilvísunar:"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1300
 msgid "Light Source:"
@@ -25107,6 +25759,9 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1391
+#, fuzzy
+#| msgid "New light source"
+msgctxt "Undo"
 msgid "New light source"
 msgstr "Nýr ljósgjafi"
 
@@ -25133,10 +25788,16 @@ msgid "Select Filter Elements"
 msgstr "Veldu síueiningar"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1584
+#, fuzzy
+#| msgid "Rename filter"
+msgctxt "Undo"
 msgid "Rename filter"
 msgstr "Endurnefna síu"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1642
+#, fuzzy
+#| msgid "Apply filter"
+msgctxt "Undo"
 msgid "Apply filter"
 msgstr "Beita síu"
 
@@ -25146,10 +25807,16 @@ msgid "filter"
 msgstr "sía"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1769
+#, fuzzy
+#| msgid "Add filter"
+msgctxt "Undo"
 msgid "Add filter"
 msgstr "Bæta við síu"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1824
+#, fuzzy
+#| msgid "Duplicate filter"
+msgctxt "Undo"
 msgid "Duplicate filter"
 msgstr "Tvítaka síu"
 
@@ -25162,16 +25829,25 @@ msgid "Connections"
 msgstr "Tengingar"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2087
+#, fuzzy
+#| msgid "Add filter primitive"
+msgctxt "Undo"
 msgid "Remove filter primitive"
-msgstr ""
+msgstr "Bæta við viðfangi á síu"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2609
+#, fuzzy
+#| msgid "Remove segment"
+msgctxt "Undo"
 msgid "Remove merge node"
-msgstr ""
+msgstr "Fjarlægja bút"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2728
+#, fuzzy
+#| msgid "Add filter primitive"
+msgctxt "Undo"
 msgid "Reorder filter primitive"
-msgstr ""
+msgstr "Bæta við viðfangi á síu"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2783
 msgid "Effect"
@@ -25636,14 +26312,23 @@ msgid "The starting number for the pseudo random number generator."
 msgstr ""
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3241
+#, fuzzy
+#| msgid "Add filter primitive"
+msgctxt "Undo"
 msgid "Add filter primitive"
 msgstr "Bæta við viðfangi á síu"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3263
+#, fuzzy
+#| msgid "Duplicate filter primitive"
+msgctxt "Undo"
 msgid "Duplicate filter primitive"
 msgstr "Tvítaka viðfang síu"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3316
+#, fuzzy
+#| msgid "Set filter primitive attribute"
+msgctxt "Undo"
 msgid "Set filter primitive attribute"
 msgstr "Setja viðfang síu"
 
@@ -25945,6 +26630,9 @@ msgstr[0] "%1 hlutur fannst"
 msgstr[1] "%1 hlutir fundust"
 
 #: ../src/ui/dialog/find.cpp:1013
+#, fuzzy
+#| msgid "Replace text or property"
+msgctxt "Undo"
 msgid "Replace text or property"
 msgstr "Skipta út texta eða eiginleika"
 
@@ -26047,6 +26735,9 @@ msgid "Load color palette"
 msgstr "Hlaða inn litaspjaldi"
 
 #: ../src/ui/dialog/grid-arrange-tab.cpp:254
+#, fuzzy
+#| msgid "Arrange in a grid"
+msgctxt "Undo"
 msgid "Arrange in a grid"
 msgstr "Raða á hnitanet"
 
@@ -26147,10 +26838,16 @@ msgid "Move and/or rotate the guide relative to current settings"
 msgstr "Færa og/eða snúa stoðlínu afstætt við núverandi stillingar"
 
 #: ../src/ui/dialog/guides.cpp:96
+#, fuzzy
+#| msgid "Set guide properties"
+msgctxt "Undo"
 msgid "Set guide properties"
 msgstr "Stilla eiginleika stoðlínu"
 
 #: ../src/ui/dialog/guides.cpp:154
+#, fuzzy
+#| msgid "Duplicate guide"
+msgctxt "Undo"
 msgid "Duplicate guide"
 msgstr "Tvöfalda stoðlínu"
 
@@ -29712,7 +30409,7 @@ msgid "Rendering"
 msgstr "Myndgerð"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:3128
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1376
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1380
 msgid "Edit"
 msgstr "Breyta"
 
@@ -30239,7 +30936,17 @@ msgstr "Staðsetning Y (%s):"
 msgid "Layer name:"
 msgstr "Heiti lags:"
 
+#: ../src/ui/dialog/layer-properties.cpp:169
+#, fuzzy
+#| msgid "Move selection to layer"
+msgctxt "Undo"
+msgid "Move selection to layer"
+msgstr "Flytja val á lagið"
+
 #: ../src/ui/dialog/layer-properties.cpp:189
+#, fuzzy
+#| msgid "Rename layer"
+msgctxt "Undo"
 msgid "Rename layer"
 msgstr "Endurnefna lag"
 
@@ -30277,10 +30984,16 @@ msgid "Add Live Path Effect"
 msgstr "Bæta við gagnvirkri ferilbrellu"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:326
+#, fuzzy
+#| msgid "Deactivate path effect"
+msgctxt "Undo"
 msgid "Deactivate path effect"
 msgstr "Gera ferilbrellu óvirka"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:326
+#, fuzzy
+#| msgid "Activate path effect"
+msgctxt "Undo"
 msgid "Activate path effect"
 msgstr "Virkja ferilbrellu"
 
@@ -30376,22 +31089,37 @@ msgid "Drag to change position in path effects stack"
 msgstr "Dragðu til að breyta staðsetningu í staflanum af ferilbrellum"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1008
+#, fuzzy
+#| msgid "Flatten path effect(s)"
+msgctxt "Undo"
 msgid "Flatten path effect(s)"
 msgstr "Fletja ferilbrellu(r)"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1030
+#, fuzzy
+#| msgid "Remove path effect"
+msgctxt "Undo"
 msgid "Remove path effect"
 msgstr "Fjarlægja ferilbrellu"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1130
+#, fuzzy
+#| msgid "Duplicate path effect"
+msgctxt "Undo"
 msgid "Duplicate path effect"
 msgstr "Tvítaka ferilbrellu"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1132
+#, fuzzy
+#| msgid "Move path effect up"
+msgctxt "Undo"
 msgid "Move path effect up"
 msgstr "Færa ferilbrellu upp"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1134
+#, fuzzy
+#| msgid "Move path effect down"
+msgctxt "Undo"
 msgid "Move path effect down"
 msgstr "Færa ferilbrellu niður"
 
@@ -30452,6 +31180,9 @@ msgid "Cancel"
 msgstr "Hætta við"
 
 #: ../src/ui/dialog/object-attributes.cpp:148
+#, fuzzy
+#| msgid "Removed live path effect"
+msgctxt "Undo"
 msgid "Removed live path effect"
 msgstr "Fjarlægði gagnvirka LPE-ferilbrellu"
 
@@ -30482,14 +31213,23 @@ msgid "Actuate:"
 msgstr "Gangsetning (actuate):"
 
 #: ../src/ui/dialog/object-attributes.cpp:488
+#, fuzzy
+#| msgid "Set object ID"
+msgctxt "Undo"
 msgid "Set object ID"
 msgstr "Setja auðkenni hlutar"
 
 #: ../src/ui/dialog/object-attributes.cpp:503
+#, fuzzy
+#| msgid "Set object title"
+msgctxt "Undo"
 msgid "Set object title"
 msgstr "Setja titil hlutar"
 
 #: ../src/ui/dialog/object-attributes.cpp:512
+#, fuzzy
+#| msgid "Set object description"
+msgctxt "Undo"
 msgid "Set object description"
 msgstr "Setja lýsingu hlutar"
 
@@ -30506,15 +31246,16 @@ msgstr ""
 "small>"
 
 #: ../src/ui/dialog/object-attributes.cpp:710
-#: ../share/ui/object-properties.ui:341 ../share/ui/paint-attribute.ui:172
 #, fuzzy
 #| msgid "Add filter"
+msgctxt "Undo"
 msgid "Add blur filter"
 msgstr "Bæta við síu"
 
 #: ../src/ui/dialog/object-attributes.cpp:719
 #, fuzzy
 #| msgid "Change blur/blend filter"
+msgctxt "Undo"
 msgid "Change blur filter"
 msgstr "Breyta móðunar-/blöndunarsíu"
 
@@ -30532,20 +31273,36 @@ msgstr ""
 #: ../src/ui/dialog/object-attributes.cpp:980
 #: ../src/ui/dialog/object-attributes.cpp:991
 #: ../src/ui/dialog/object-attributes.cpp:1002
+#, fuzzy
+#| msgid "Change object attribute"
+msgctxt "Undo"
 msgid "Change object attribute"
 msgstr "Breyta eigindum hlutar"
 
 #: ../src/ui/dialog/object-attributes.cpp:1019
+#, fuzzy
+#| msgid "Set object label"
+msgctxt "Undo"
 msgid "Set object label"
 msgstr "Setja merkingu hlutar"
 
 #: ../src/ui/dialog/object-attributes.cpp:1029
+#, fuzzy
+#| msgid "Lock object"
+msgctxt "Undo"
 msgid "Lock object"
 msgstr "Læsa hlut"
 
 #: ../src/ui/dialog/object-attributes.cpp:1029
+#, fuzzy
+#| msgid "Unlock object"
+msgctxt "Undo"
 msgid "Unlock object"
 msgstr "Aflæsa hlut"
+
+#: ../src/ui/dialog/object-attributes.cpp:1091
+msgid "Anchor"
+msgstr "Akkeri"
 
 #: ../src/ui/dialog/object-attributes.cpp:1128
 msgid ""
@@ -30556,16 +31313,23 @@ msgstr ""
 "Veldu hluti á myndfletinum"
 
 #: ../src/ui/dialog/object-attributes.cpp:1227
+#, fuzzy
+#| msgid "Add fillet/chamfer effect"
+msgctxt "Undo"
 msgid "Add fillet/chamfer effect"
 msgstr "Bæta við kverkrúnnun/hornskurðaráhrifum"
 
 #: ../src/ui/dialog/object-attributes.cpp:1323
 #, fuzzy
 #| msgid "Change node type"
+msgctxt "Undo"
 msgid "Change ellipse type"
 msgstr "Breyta tegund hnúts"
 
 #: ../src/ui/dialog/object-attributes.cpp:1413
+#, fuzzy
+#| msgid "Change arc type"
+msgctxt "Undo"
 msgid "Change arc type"
 msgstr "Skipta um gerð boga"
 
@@ -30590,6 +31354,9 @@ msgid "Nodes: "
 msgstr "Hnútar: "
 
 #: ../src/ui/dialog/object-attributes.cpp:1920
+#, fuzzy
+#| msgid "Change path"
+msgctxt "Undo"
 msgid "Change path"
 msgstr "Breyta ferli"
 
@@ -30623,6 +31390,9 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/dialog/object-attributes.cpp:1987
+#, fuzzy
+#| msgid "Removed style"
+msgctxt "Undo"
 msgid "Removed style"
 msgstr "Fjarlægði stíl"
 
@@ -30663,6 +31433,9 @@ msgid "Link to"
 msgstr "Tengja við"
 
 #: ../src/ui/dialog/object-attributes.cpp:2093
+#, fuzzy
+#| msgid "Transferred style"
+msgctxt "Undo"
 msgid "Transferred style"
 msgstr "Yfirfærður stíll"
 
@@ -30678,6 +31451,13 @@ msgstr "Fyllingar"
 msgid "Stroke widths"
 msgstr "Breidd útlína"
 
+#: ../src/ui/dialog/object-attributes.cpp:2214
+#, fuzzy
+#| msgid "Stroke width"
+msgctxt "Undo"
+msgid "stroke width"
+msgstr "Breidd útlínu"
+
 #: ../src/ui/dialog/object-attributes.cpp:2225
 msgid "%1 Object"
 msgid_plural "%1 Objects"
@@ -30688,18 +31468,25 @@ msgstr[1] "%1 hlutir"
 msgid "Defaults"
 msgstr "Sjálfgefin gildi"
 
-#: ../src/ui/dialog/objects.cpp:853
-#: ../src/ui/widget/object-composite-settings.cpp:155
-#: ../src/ui/widget/selected-style.cpp:571
+#: ../src/ui/dialog/objects.cpp:853 ../src/ui/widget/selected-style.cpp:571
 #: ../src/ui/widget/selected-style.cpp:978
+#, fuzzy
+#| msgid "Change opacity"
+msgctxt "Undo"
 msgid "Change opacity"
 msgstr "Breyta ógegnsæi"
 
 #: ../src/ui/dialog/objects.cpp:890
+#, fuzzy
+#| msgid "Change blend mode"
+msgctxt "Undo"
 msgid "Change blend mode"
 msgstr "Skipta um blöndunarham"
 
 #: ../src/ui/dialog/objects.cpp:1289 ../src/ui/dialog/objects.cpp:1666
+#, fuzzy
+#| msgid "Toggle item visibility"
+msgctxt "Undo"
 msgid "Toggle item visibility"
 msgstr "Víxla sýnileika atriða af/á"
 
@@ -30708,10 +31495,16 @@ msgid "Highlight Color"
 msgstr "Áherslulitur"
 
 #: ../src/ui/dialog/objects.cpp:1344
+#, fuzzy
+#| msgid "Set item highlight color"
+msgctxt "Undo"
 msgid "Set item highlight color"
 msgstr "Setja áherslulit atriðis"
 
 #: ../src/ui/dialog/objects.cpp:1383 ../src/ui/dialog/objects.cpp:1670
+#, fuzzy
+#| msgid "Toggle item locking"
+msgctxt "Undo"
 msgid "Toggle item locking"
 msgstr "Víxla læsingu atriða af/á"
 
@@ -30724,10 +31517,16 @@ msgstr ""
 "áherslulita, <b>haltu niðri SHIFT</b> og smelltu til að fela/læsa öllu."
 
 #: ../src/ui/dialog/objects.cpp:1878
+#, fuzzy
+#| msgid "Rename object"
+msgctxt "Undo"
 msgid "Rename object"
 msgstr "Endurnefna hlut"
 
 #: ../src/ui/dialog/objects.cpp:2066
+#, fuzzy
+#| msgid "Move items"
+msgctxt "Undo"
 msgid "Move items"
 msgstr "Færa atriði"
 
@@ -30825,6 +31624,9 @@ msgid "No objects to arrange"
 msgstr "Engir hlutir fundust"
 
 #: ../src/ui/dialog/polar-arrange-tab.cpp:373
+#, fuzzy
+#| msgid "Arrange on ellipse"
+msgctxt "Undo"
 msgid "Arrange on ellipse"
 msgstr "Raða upp á sporbaug"
 
@@ -30868,6 +31670,9 @@ msgstr "_Lýsing"
 
 #: ../src/ui/dialog/selectorsdialog.cpp:584
 #: ../src/ui/dialog/styledialog.cpp:1029
+#, fuzzy
+#| msgid "Edited style element."
+msgctxt "Undo"
 msgid "Edited style element."
 msgstr "Breytt stíleinindi."
 
@@ -30904,6 +31709,9 @@ msgid "<i>Checking...</i>"
 msgstr "<i>Skoða...</i>"
 
 #: ../src/ui/dialog/spellcheck.cpp:536
+#, fuzzy
+#| msgid "Fix spelling"
+msgctxt "Undo"
 msgid "Fix spelling"
 msgstr "Laga stafsetningu"
 
@@ -30953,78 +31761,87 @@ msgstr "Notað í eigindi innan línu"
 
 #: ../src/ui/dialog/svg-fonts-dialog.cpp:174
 #: ../src/ui/dialog/svg-fonts-dialog.cpp:244
+#, fuzzy
+#| msgid "Set SVG Font attribute"
+msgctxt "Undo"
 msgid "Set SVG Font attribute"
 msgstr "Setja eigindi SVG leturs"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:324
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:327
+#, fuzzy
+#| msgid "Adjust kerning value"
+msgctxt "Undo"
 msgid "Adjust kerning value"
 msgstr "Breyta gildi stafhnikunar"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:774
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:778
 #: ../share/extensions/setup_typography_canvas.py:69
 msgid "ascender"
 msgstr "háleggur"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:775
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:779
 #: ../share/extensions/setup_typography_canvas.py:70
 msgid "caps"
 msgstr "endar"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:776 ../share/ui/units.xml:162
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:780 ../share/ui/units.xml:162
 msgid "x-height"
 msgstr "x-hæð"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:777
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:781
 #: ../share/extensions/setup_typography_canvas.py:68
 msgid "baseline"
 msgstr "grunnlína"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:778
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:782
 #: ../share/extensions/setup_typography_canvas.py:72
 msgid "descender"
 msgstr "lágleggur"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:799
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:803
+#, fuzzy
+#| msgid "Set up typography canvas"
+msgctxt "Undo"
 msgid "Set up typography canvas"
 msgstr "Setja upp myndflöt fyrir stafaframsetningu"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:831
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:835
 msgid "Font Attributes"
 msgstr "Eigindi leturs"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:832
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
 msgid "Horizontal advance X:"
 msgstr "Lárétt X-framskrið:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:832
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
 msgid "Default glyph width for horizontal text"
 msgstr "Sjálfgefin breidd staftákna fyrir láréttan texta"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:833
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
 msgid "Horizontal origin X:"
 msgstr "Láréttur X-upphafspunktur:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:833
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
 msgid "Default X-coordinate of the origin of a glyph (for horizontal text)"
 msgstr "Sjálfgefin X-hnit upphafspunkts staftákns (fyrir láréttan texta)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:834
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
 msgid "Horizontal origin Y:"
 msgstr "Láréttur Y-upphafspunktur:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:834
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
 msgid "Default Y-coordinate of the origin of a glyph (for horizontal text)"
 msgstr "Sjálfgefin Y-hnit upphafspunkts staftákns (fyrir láréttan texta)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:835
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
 msgid "Font face attributes"
 msgstr "Eigindi leturgerðar"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
 msgid "Family name:"
 msgstr "Heiti leturgerðar:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
 msgid ""
 "Name of the font as it appears in font selectors and css font-family "
 "properties"
@@ -31032,241 +31849,283 @@ msgstr ""
 "Nafn letursins eins og það birtist í leturveljurum og í CSS font-family "
 "eigindum"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
 #: ../share/extensions/setup_typography_canvas.inx:5
 msgid "Em-size:"
 msgstr "Em-stærð:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
 msgid ""
 "Display units per <italic>em</italic> (nominally width of 'M' character)"
 msgstr ""
 "Skjáeiningar á hvert <italic>em</italic> (skilgreindri breidd 'M'-"
 "bókstafsins)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
 #: ../share/extensions/setup_typography_canvas.inx:6
 msgid "Ascender:"
 msgstr "Háleggur:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
 msgid ""
 "Amount of space taken up by ascenders like the tall line on the letter 'h'"
 msgstr "Pláss sem þarf fyrir háleggi eins og uppréttu línuna í stafnum 'h'"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
 msgid "Caps height:"
 msgstr "Hástafalína:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
 msgid ""
 "The height of a capital letter above the baseline like the letter 'H' or 'I'"
 msgstr "Hæð hástafs upp fyrir grunnlínu eins og í stöfunum 'H' eða 'I'"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
 msgid "x-height:"
 msgstr "x-hæð:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
 msgid ""
 "The height of a lower-case letter above the baseline like the letter 'x'"
 msgstr "Hæð lágstafs upp fyrir grunnlínu eins og í stafnum 'x'"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
 #: ../share/extensions/setup_typography_canvas.inx:9
 msgid "Descender:"
 msgstr "Lágleggur:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
 msgid "Amount of space taken up by descenders like the tail on the letter 'g'"
 msgstr ""
 "Pláss sem þarf fyrir lágleggi eins og niðurteygða skottið í stafnum 'g'"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:875
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:879
 msgid "Set up canvas"
 msgstr "Setja upp myndflöt"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1029
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1033
+#, fuzzy
+#| msgid "Add glyph"
+msgctxt "Undo"
 msgid "Add glyph"
 msgstr "Bæta við staftákni"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1072
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1112
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1076
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1116
 msgid "Select a <b>path</b> to define the curves of a glyph"
 msgstr "Veldu <b>feril</b> sem skilgreinir útlínur staftákns"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1080
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1120
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1084
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1124
 msgid "The selected object does not have a <b>path</b> description."
 msgstr "Valinn hlutur er ekki með neina lýsingu fyrir <b>feril</b>."
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1087
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1091
 msgid "No glyph selected in the SVGFonts dialog."
 msgstr "Ekkert staftákn valið í SVGFonts-glugganum."
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1097
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1132
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1101
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1136
+#, fuzzy
+#| msgid "Set glyph curves"
+msgctxt "Undo"
 msgid "Set glyph curves"
 msgstr "Setja ferla staftákns"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1144
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1148
+#, fuzzy
+#| msgid "Reset missing-glyph"
+msgctxt "Undo"
 msgid "Reset missing-glyph"
 msgstr "Endurstilla staftákn sem vantar"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1176
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1180
+#, fuzzy
+#| msgid "Edit glyph name"
+msgctxt "Undo"
 msgid "Edit glyph name"
 msgstr "Breyta heiti staftákns"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1191
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1195
+#, fuzzy
+#| msgid "Set glyph unicode"
+msgctxt "Undo"
 msgid "Set glyph unicode"
 msgstr "Setja Unicode-staftákn"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1210
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1214
+#, fuzzy
+#| msgid "Set glyph advance"
+msgctxt "Undo"
 msgid "Set glyph advance"
 msgstr "Setja framskrið staftákns"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1224
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1228
+#, fuzzy
+#| msgid "Remove font"
+msgctxt "Undo"
 msgid "Remove font"
 msgstr "Fjarlægja letur"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1235
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1239
+#, fuzzy
+#| msgid "Remove glyph"
+msgctxt "Undo"
 msgid "Remove glyph"
 msgstr "Fjarlægja staftákn"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1246
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1250
+#, fuzzy
+#| msgid "Remove kerning pair"
+msgctxt "Undo"
 msgid "Remove kerning pair"
 msgstr "Fjarlægja stafhnikunarpar"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1296
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1300
+#, fuzzy
+#| msgid "Toggle layer solo"
+msgctxt "Undo"
 msgid "Toggle layer solo"
 msgstr "Víxla stöku lagi af/á"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1317
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
 msgid "From selection"
 msgstr "Val"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1331
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1335
 msgid "Missing glyph"
 msgstr "Vantar staftákn"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1352
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
 msgid "Glyph"
 msgstr "Staftákn"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1357
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1361
 msgid "Characters"
 msgstr "Stafir"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1358
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1362
 msgid "Unicode"
 msgstr "Unicode"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1359
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1363
 msgid "Advance"
 msgstr "Framskrið"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1368
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1372
 msgid "Get curves"
 msgstr "Fá sveiglínur"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1370
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1374
 msgid "Get curves from selection to replace current glyph"
 msgstr "Fá sveiglínur úr vali til að koma í stað fyrirliggjandi staftákns"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1378
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
 msgid "Switch to a layer with the same name as current glyph"
 msgstr "Skipta yfir á lag með sama heiti og fyrirliggjandi staftákn"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1381
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1385
 msgid "Sort glyphs"
 msgstr "Raða staftáknum"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1386
 msgid "Sort glyphs in Unicode order"
 msgstr "Raða staftáknum í Unicode-röð"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1387
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1391
 msgid "Add new glyph"
 msgstr "Bæta við nýju staftákni"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1392
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1396
 msgid "Delete current glyph"
 msgstr "Eyða núverandi staftákni"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1452
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1456
 msgid "Glyph list view"
 msgstr "Listasýn staftákna"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1458
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1462
 msgid "Glyph grid view"
 msgstr "Reitasýn staftákna"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1537
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1541
+#, fuzzy
+#| msgid "Add kerning pair"
+msgctxt "Undo"
 msgid "Add kerning pair"
 msgstr "Bæta við stafhnikunarpari"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1541
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1545
 msgid "Add pair"
 msgstr "Bæta við pari"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1544
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1548
 msgid "Remove pair"
 msgstr "Fjarlægja par"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1548
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1552
 msgid "Select glyphs:"
 msgstr "Veldu staftákn:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1555
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1559
 msgid "First glyph"
 msgstr "Fyrsta staftákn"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1556
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1560
 msgid "Second glyph"
 msgstr "Annað staftákn"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1566
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1570
 msgid "Kerning value:"
 msgstr "Gildi stafhnikunar:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1633
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1637
+#, fuzzy
+#| msgid "Set font family"
+msgctxt "Undo"
 msgid "Set font family"
 msgstr "Stilla leturgerð"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1642
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1646
 msgid "font"
 msgstr "letur"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1656
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1660
+#, fuzzy
+#| msgid "Add font"
+msgctxt "Undo"
 msgid "Add font"
 msgstr "Bæta við letri"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1677
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1681
 msgid "_Fonts"
 msgstr "_Letur"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1687
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1691
+#, fuzzy
+#| msgid "Set SVG font name"
+msgctxt "Undo"
 msgid "Set SVG font name"
 msgstr "Settu heiti SVG-leturs"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1695
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1699
 msgid "_Global settings"
 msgstr "Víðværar stillin_gar"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1696
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1700
 msgid "_Glyphs"
 msgstr "Sta_ftákn"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1697
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1701
 msgid "_Kerning"
 msgstr "Stafhni_kun"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1713
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1714
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1717
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1718
 msgid "Sample text"
 msgstr "Textadæmi"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1718
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1722
 msgid "Preview text:"
 msgstr "Forskoða texta:"
 
@@ -31306,6 +32165,9 @@ msgstr ""
 "eða bættu við nýju tákni."
 
 #: ../src/ui/dialog/symbols.cpp:696
+#, fuzzy
+#| msgid "Group from symbol"
+msgctxt "Undo"
 msgid "Group from symbol"
 msgstr "Hóp úr tákni"
 
@@ -31323,6 +32185,9 @@ msgstr "AaBbÞþÆæÐðÁáÝýÉé@12369$€¢?.;/()"
 
 #: ../src/ui/dialog/text-edit.cpp:522 ../src/ui/dialog/text-edit.cpp:525
 #: ../src/ui/tools/text-tool.cpp:1431
+#, fuzzy
+#| msgid "Set text style"
+msgctxt "Undo"
 msgid "Set text style"
 msgstr "Setja textastíl"
 
@@ -31537,6 +32402,9 @@ msgid "Transform matrix is singular, <b>not used</b>."
 msgstr "Ummyndunarfylki er einstætt, <b>ekki notað</b>."
 
 #: ../src/ui/dialog/transformation.cpp:959
+#, fuzzy
+#| msgid "Edit transformation matrix"
+msgctxt "Undo"
 msgid "Edit transformation matrix"
 msgstr "Breyta ummyndunarfylki"
 
@@ -31565,50 +32433,74 @@ msgid "Vertical panel layout"
 msgstr "Lóðrétt framsetning spjalds"
 
 #: ../src/ui/dialog/xml-tree.cpp:592
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgctxt "Undo History / XML Editor"
+#| msgid "Create new element node"
+msgctxt "Undo/XML Editor"
 msgid "Create new element node"
 msgstr "Búa til nýjan staklið"
 
 #: ../src/ui/dialog/xml-tree.cpp:607
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgctxt "Undo History / XML Editor"
+#| msgid "Create new text node"
+msgctxt "Undo/XML Editor"
 msgid "Create new text node"
 msgstr "Búa til nýjan textalið"
 
 #: ../src/ui/dialog/xml-tree.cpp:625
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Duplicate node"
+msgctxt "Undo/XML Editor"
 msgid "Duplicate node"
 msgstr "Tvöfalda hnút"
 
 #: ../src/ui/dialog/xml-tree.cpp:652
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Delete node"
+msgctxt "Undo/XML Editor"
 msgid "Delete node"
 msgstr "Eyða hnút"
 
 #: ../src/ui/dialog/xml-tree.cpp:676
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Raise node"
+msgctxt "Undo/XML Editor"
 msgid "Raise node"
 msgstr "Lyfta hnút"
 
 #: ../src/ui/dialog/xml-tree.cpp:697
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Lower node"
+msgctxt "Undo/XML Editor"
 msgid "Lower node"
 msgstr "Lækka hnút"
 
 #: ../src/ui/dialog/xml-tree.cpp:731
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Indent node"
+msgctxt "Undo/XML Editor"
 msgid "Indent node"
 msgstr "Draga inn hnút"
 
 #: ../src/ui/dialog/xml-tree.cpp:758
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Unindent node"
+msgctxt "Undo/XML Editor"
 msgid "Unindent node"
 msgstr "Fjarlægja inndrátt hnútar"
 
 #: ../src/ui/drag-and-drop.cpp:238
+#, fuzzy
+#| msgid "Drop color on gradient"
+msgctxt "Undo"
 msgid "Drop color on gradient"
 msgstr "Sleppa lit á litstigul"
 
 #: ../src/ui/drag-and-drop.cpp:278 ../src/ui/widget/selected-style.cpp:182
+#, fuzzy
+#| msgid "Drop color"
+msgctxt "Undo"
 msgid "Drop color"
 msgstr "Sleppa lit"
 
@@ -31617,14 +32509,23 @@ msgid "Could not parse SVG data"
 msgstr "Gat ekki þáttað SVG-gögn"
 
 #: ../src/ui/drag-and-drop.cpp:319
+#, fuzzy
+#| msgid "Drop SVG"
+msgctxt "Undo"
 msgid "Drop SVG"
 msgstr "Sleppa SVG"
 
 #: ../src/ui/drag-and-drop.cpp:334
+#, fuzzy
+#| msgid "Drop Symbol"
+msgctxt "Undo"
 msgid "Drop Symbol"
 msgstr "Sleppa tákni"
 
 #: ../src/ui/drag-and-drop.cpp:351
+#, fuzzy
+#| msgid "Drop bitmap image"
+msgctxt "Undo"
 msgid "Drop bitmap image"
 msgstr "Sleppa bitamynd"
 
@@ -31647,6 +32548,9 @@ msgid "Replace"
 msgstr "Skipta út"
 
 #: ../src/ui/knot/knot-holder.cpp:197
+#, fuzzy
+#| msgid "Change handle"
+msgctxt "Undo"
 msgid "Change handle"
 msgstr "Skipta um haldfang"
 
@@ -32140,13 +33044,14 @@ msgid "Adjust the <b>offset distance</b>"
 msgstr "Laga <b>vegalengd hliðrunar</b>"
 
 #: ../src/ui/shape-editor-knotholders.cpp:2440
+msgctxt "Undo"
 msgid "Modify textpath startOffset"
 msgstr ""
 
 #: ../src/ui/shape-editor-knotholders.cpp:2461
-#: ../src/ui/widget/textpath-popover.cpp:78
 #, fuzzy
 #| msgid "Change text parameter"
+msgctxt "Undo"
 msgid "Change textpath side"
 msgstr "Skipta um textabreytu"
 
@@ -32195,15 +33100,23 @@ msgid "Select a filename for export"
 msgstr "Veldu skráarheiti til útflutnings"
 
 #: ../src/ui/tool/curve-drag-point.cpp:133
+#, fuzzy
+#| msgid "Drag curve"
+msgctxt "Undo"
 msgid "Drag curve"
 msgstr "Draga sveiglínu"
 
 #: ../src/ui/tool/curve-drag-point.cpp:177
+#, fuzzy
+#| msgid "Remove segment"
+msgctxt "Undo"
 msgid "Remove segment"
 msgstr "Fjarlægja bút"
 
 #: ../src/ui/tool/curve-drag-point.cpp:181
-#: ../src/ui/tool/multi-path-manipulator.cpp:318
+#, fuzzy
+#| msgid "Straighten segments"
+msgctxt "Undo"
 msgid "Straighten segments"
 msgstr "Rétta af búta"
 
@@ -32254,98 +33167,6 @@ msgstr ""
 "<b>Bezier bútur</b>: draga til að forma bútinn, tvísmella til að setja inn "
 "hnút, smella til að velja (meira: Alt, Shift, Ctrl+Alt)"
 
-#: ../src/ui/tool/multi-path-manipulator.cpp:310
-msgid "Retract handles"
-msgstr "Draga inn haldföng"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:310 ../src/ui/tool/node.cpp:374
-#: ../src/ui/tool/node.cpp:397
-msgid "Change node type"
-msgstr "Breyta tegund hnúts"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:320
-msgid "Make segments curves"
-msgstr "Gera búta sveigða"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:328
-#: ../src/ui/tool/multi-path-manipulator.cpp:342
-msgid "Add nodes"
-msgstr "Bæta við hnútum"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:334
-msgid "Add extremum nodes"
-msgstr "Bæta við hnútum á enda"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:349
-msgid "Duplicate nodes"
-msgstr "Tvöfalda hnúta"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:357
-msgid "Copy nodes"
-msgstr "Afrita hnúta"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:420
-msgid "Join nodes"
-msgstr "Setja saman hnúta"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:427
-msgid "Break nodes"
-msgstr "Rjúfa hnúta"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:442
-msgid "Delete nodes"
-msgstr "Eyða hnútum"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:807
-msgid "Move nodes"
-msgstr "Flytja hnúta"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:810
-msgid "Move nodes horizontally"
-msgstr "Færa hnúta lárétt"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:814
-msgid "Move nodes vertically"
-msgstr "Færa hnúta lóðrétt"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:818
-#: ../src/ui/tool/multi-path-manipulator.cpp:821
-msgid "Rotate nodes"
-msgstr "Snúa hnútum"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:825
-#: ../src/ui/tool/multi-path-manipulator.cpp:831
-msgid "Scale nodes uniformly"
-msgstr "Kvarða hnúta jafnt"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:828
-msgid "Scale nodes"
-msgstr "Kvarða hnúta"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:835
-msgid "Scale nodes horizontally"
-msgstr "Kvarða hnúta lárétt"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:839
-msgid "Scale nodes vertically"
-msgstr "Kvarða hnúta lóðrétt"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:843
-msgid "Skew nodes horizontally"
-msgstr "Skekkja hnúta lárétt"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:847
-msgid "Skew nodes vertically"
-msgstr "Skekkja hnúta lóðrétt"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:851
-msgid "Flip nodes horizontally"
-msgstr "Spegla hnútum lárétt"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:854
-msgid "Flip nodes vertically"
-msgstr "Spegla hnútum lóðrétt"
-
 #: ../src/ui/tool/node.cpp:336
 msgid "Corner node handle"
 msgstr "Haldfang á hornlið"
@@ -32361,6 +33182,13 @@ msgstr "Haldfang á samhverfum hnút"
 #: ../src/ui/tool/node.cpp:342
 msgid "Auto-smooth node handle"
 msgstr "Haldfang á sjálfvirkt mýktum hnút"
+
+#: ../src/ui/tool/node.cpp:374 ../src/ui/tool/node.cpp:397
+#, fuzzy
+#| msgid "Change node type"
+msgctxt "Undo"
+msgid "Change node type"
+msgstr "Breyta tegund hnúts"
 
 #: ../src/ui/tool/node.cpp:623
 msgctxt "Status line hint"
@@ -32596,34 +33424,6 @@ msgstr "Samhverfur hnútur"
 msgid "Auto-smooth node"
 msgstr "Sjálfvirkt mýktur hnútur"
 
-#: ../src/ui/tool/path-manipulator.cpp:277
-msgid "Add node"
-msgstr "Bæta við hnút"
-
-#: ../src/ui/tool/path-manipulator.cpp:951
-msgid "Scale handle"
-msgstr "Kvarða haldfang"
-
-#: ../src/ui/tool/path-manipulator.cpp:975
-msgid "Rotate handle"
-msgstr "Snúa haldfangi"
-
-#: ../src/ui/tool/path-manipulator.cpp:1657 ../share/ui/dialog-xml.glade:61
-msgid "Delete node"
-msgstr "Eyða hnút"
-
-#: ../src/ui/tool/path-manipulator.cpp:1665
-msgid "Cycle node type"
-msgstr "Fletta í gegnum tegundir hnúta"
-
-#: ../src/ui/tool/path-manipulator.cpp:1680
-msgid "Drag handle"
-msgstr "Draga haldfang"
-
-#: ../src/ui/tool/path-manipulator.cpp:1689
-msgid "Retract handle"
-msgstr "Draga haldfang inn"
-
 #: ../src/ui/tool/transform-handle-set.cpp:188
 msgctxt "Transform handle tip"
 msgid "<b>Shift+Ctrl</b>: scale uniformly about the rotation center"
@@ -32741,20 +33541,29 @@ msgid "<b>Rotation center</b>: drag to change the origin of transforms"
 msgstr "<b>Snúningsmiðja</b>: draga til að breyta upphafspunkti ummyndana"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:233
+#, fuzzy
+#| msgid "Ellipse: Change radius"
+msgctxt "Undo"
 msgid "Ellipse: Change radius"
 msgstr "Sporbaugur: Breyta radíus"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:270
+#, fuzzy
+#| msgid "Arc: Change start/end"
+msgctxt "Undo"
 msgid "Arc: Change start/end"
 msgstr "Bogi: Breyta upphafi/enda"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:318
+#, fuzzy
+#| msgid "Arc: Change arc type"
+msgctxt "Undo"
 msgid "Arc: Change arc type"
 msgstr "Bogi: Skipta um gerð boga"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:365 ../src/ui/toolbar/rect-toolbar.cpp:275
 #: ../src/ui/toolbar/spiral-toolbar.cpp:204
-#: ../src/ui/toolbar/star-toolbar.cpp:438 ../share/ui/toolbar-arc.ui:32
+#: ../src/ui/toolbar/star-toolbar.cpp:441 ../share/ui/toolbar-arc.ui:32
 #: ../share/ui/toolbar-gradient.ui:16 ../share/ui/toolbar-mesh.ui:22
 #: ../share/ui/toolbar-rect.ui:30 ../share/ui/toolbar-spiral.ui:26
 #: ../share/ui/toolbar-star.ui:44
@@ -32763,13 +33572,9 @@ msgstr "<b>Nýtt:</b>"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:365 ../src/ui/toolbar/rect-toolbar.cpp:275
 #: ../src/ui/toolbar/spiral-toolbar.cpp:204
-#: ../src/ui/toolbar/star-toolbar.cpp:438
+#: ../src/ui/toolbar/star-toolbar.cpp:441
 msgid "<b>Change:</b>"
 msgstr "<b>Breyta:</b>"
-
-#: ../src/ui/toolbar/box3d-toolbar.cpp:181
-msgid "3D Box: Change perspective (angle of infinite axis)"
-msgstr "3D kassi: Breyta fjarvídd (horn óendanlegs áss um hvarfpunkt)"
 
 #: ../src/ui/toolbar/calligraphy-toolbar.cpp:93
 #: ../src/ui/toolbar/eraser-toolbar.cpp:73
@@ -32924,26 +33729,6 @@ msgstr "(villtar bylgjur og krullur)"
 msgid "No preset"
 msgstr "Engin forstilling"
 
-#: ../src/ui/toolbar/connector-toolbar.cpp:177
-msgid "Set connector type: orthogonal"
-msgstr "Stilltu tegund tengilínu: hornrétt"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:177
-msgid "Set connector type: polyline"
-msgstr "Stilltu tegund tengilínu: fjöllína"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:213
-msgid "Change connector curvature"
-msgstr "Breyta sveigju á tengilínu"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:254
-msgid "Change connector spacing"
-msgstr "Breyta millibili tengilína"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:272
-msgid "Arrange connector network"
-msgstr "Laga til tengilínunet"
-
 #: ../src/ui/toolbar/eraser-toolbar.cpp:72
 msgid "(no width)"
 msgstr "(engin breidd)"
@@ -32973,16 +33758,25 @@ msgid "No stops in gradient"
 msgstr "Engin stoppmerki í litstigli"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:481
+#, fuzzy
+#| msgid "Assign gradient to object"
+msgctxt "Undo"
 msgid "Assign gradient to object"
 msgstr "Úthluta litstigli á hlut"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:519
 #: ../src/ui/widget/gradient-editor.cpp:325
+#, fuzzy
+#| msgid "Set gradient repeat"
+msgctxt "Undo"
 msgid "Set gradient repeat"
 msgstr "Setja endurtekningu litstiguls"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:616
 #: ../src/ui/widget/gradient-editor.cpp:448
+#, fuzzy
+#| msgid "Change gradient stop offset"
+msgctxt "Undo"
 msgid "Change gradient stop offset"
 msgstr "Breyta hliðrun á stoppmerki litstiguls"
 
@@ -33056,6 +33850,9 @@ msgstr ""
 "Fyrir prentun: flytja út í PDF."
 
 #: ../src/ui/toolbar/mesh-toolbar.cpp:381
+#, fuzzy
+#| msgid "Set mesh type"
+msgctxt "Undo"
 msgid "Set mesh type"
 msgstr "Settu gerð möskva"
 
@@ -33073,6 +33870,9 @@ msgstr ""
 
 #: ../src/ui/toolbar/page-toolbar.cpp:160
 #: ../src/ui/toolbar/page-toolbar.cpp:319
+#, fuzzy
+#| msgid "Resize Page"
+msgctxt "Undo"
 msgid "Resize Page"
 msgstr "Breyta stærð síðu"
 
@@ -33083,15 +33883,24 @@ msgid "Change page orientation"
 msgstr "Texti: Breyta stefnu"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:249
+#, fuzzy
+#| msgid "Relabel Page"
+msgctxt "Undo"
 msgid "Relabel Page"
 msgstr "Endurmerkja síðu"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:263
+#, fuzzy
+#| msgid "Edit page bleed"
+msgctxt "Undo"
 msgid "Edit page bleed"
 msgstr "Breyta blæðingu síðu"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:278
 #: ../src/ui/toolbar/page-toolbar.cpp:296
+#, fuzzy
+#| msgid "Edit page margin"
+msgctxt "Undo"
 msgid "Edit page margin"
 msgstr "Breyta spássíu á síðu"
 
@@ -33156,10 +33965,16 @@ msgid "not rounded"
 msgstr "ekki rúnnað"
 
 #: ../src/ui/toolbar/rect-toolbar.cpp:231
+#, fuzzy
+#| msgid "Change rectangle"
+msgctxt "Undo"
 msgid "Change rectangle"
 msgstr "Breyta rétthyrning"
 
 #: ../src/ui/toolbar/select-toolbar.cpp:279
+#, fuzzy
+#| msgid "Transform by toolbar"
+msgctxt "Undo"
 msgid "Transform by toolbar"
 msgstr "Ummynda með verkfærastiku"
 
@@ -33266,6 +34081,9 @@ msgid "starts near edge"
 msgstr "byrjar við jaðar"
 
 #: ../src/ui/toolbar/spiral-toolbar.cpp:174
+#, fuzzy
+#| msgid "Change spiral"
+msgctxt "Undo"
 msgid "Change spiral"
 msgstr "Breyta spíral"
 
@@ -33406,31 +34224,52 @@ msgstr "sýnilega slembigert"
 msgid "strongly randomized"
 msgstr "sterklega slembigert"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:237
+#: ../src/ui/toolbar/star-toolbar.cpp:239
+#, fuzzy
+#| msgid "Make polygon"
+msgctxt "Undo"
 msgid "Make polygon"
 msgstr "Búa til marghyrning"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:237
+#: ../src/ui/toolbar/star-toolbar.cpp:239
+#, fuzzy
+#| msgid "Make star"
+msgctxt "Undo"
 msgid "Make star"
 msgstr "Búa til stjörnu"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:270
+#: ../src/ui/toolbar/star-toolbar.cpp:273
+#, fuzzy
+#| msgid "Star: Change number of corners"
+msgctxt "Undo"
 msgid "Star: Change number of corners"
 msgstr "Stjarna: Breyta fjölda horna"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:310
+#: ../src/ui/toolbar/star-toolbar.cpp:313
+#, fuzzy
+#| msgid "Star: Change spoke ratio"
+msgctxt "Undo"
 msgid "Star: Change spoke ratio"
 msgstr "Stjarna: Breyta hlutfalli arma"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:339
+#: ../src/ui/toolbar/star-toolbar.cpp:342
+#, fuzzy
+#| msgid "Star: Change rounding"
+msgctxt "Undo"
 msgid "Star: Change rounding"
 msgstr "Stjarna: Breyta rúnnun"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:368
+#: ../src/ui/toolbar/star-toolbar.cpp:371
+#, fuzzy
+#| msgid "Star: Change randomization"
+msgctxt "Undo"
 msgid "Star: Change randomization"
 msgstr "Stjarna: Breyta slembigerð"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:416
+#: ../src/ui/toolbar/star-toolbar.cpp:419
+#, fuzzy
+#| msgid "Star: Reset to defaults"
+msgctxt "Undo"
 msgid "Star: Reset to defaults"
 msgstr "Stjarna: Frumstilla á sjálfgefin gildi"
 
@@ -33474,7 +34313,7 @@ msgid "Font style"
 msgstr "Leturstíll"
 
 #: ../src/ui/toolbar/text-toolbar.cpp:303
-#: ../src/ui/toolbar/text-toolbar.cpp:1575
+#: ../src/ui/toolbar/text-toolbar.cpp:1569
 #: ../src/ui/widget/font-selector.cpp:38 ../src/ui/widget/font-selector.cpp:232
 #: ../share/ui/font-list.glade:418 ../share/ui/font-list.glade:620
 #: ../share/ui/object-attributes.glade:768
@@ -33485,63 +34324,108 @@ msgstr "Leturstærð"
 msgid "Font Size"
 msgstr "Leturstærð"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:507
+#: ../src/ui/toolbar/text-toolbar.cpp:503
+#, fuzzy
+#| msgid "Text: Change font family"
+msgctxt "Undo"
 msgid "Text: Change font family"
 msgstr "Texti: Breyta leturgerð"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:571
+#: ../src/ui/toolbar/text-toolbar.cpp:567
+#, fuzzy
+#| msgid "Text: Change font size"
+msgctxt "Undo"
 msgid "Text: Change font size"
 msgstr "Texti: Breyta leturstærð"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:602
+#: ../src/ui/toolbar/text-toolbar.cpp:596
+#, fuzzy
+#| msgid "Text: Change font style"
+msgctxt "Undo"
 msgid "Text: Change font style"
 msgstr "Texti: Breyta leturstíl"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:680
+#: ../src/ui/toolbar/text-toolbar.cpp:674
+#, fuzzy
+#| msgid "Text: Change superscript or subscript"
+msgctxt "Undo"
 msgid "Text: Change superscript or subscript"
 msgstr "Texti: Breyta í háletur/lágletur"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:842
+#: ../src/ui/toolbar/text-toolbar.cpp:836
+#, fuzzy
+#| msgid "Text: Change alignment"
+msgctxt "Undo"
 msgid "Text: Change alignment"
 msgstr "Texti: Breyta jöfnun"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:876
+#: ../src/ui/toolbar/text-toolbar.cpp:870
+#, fuzzy
+#| msgid "Text: Change writing mode"
+msgctxt "Undo"
 msgid "Text: Change writing mode"
 msgstr "Texti: Breyta skrifstefnu"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:911
+#: ../src/ui/toolbar/text-toolbar.cpp:905
+#, fuzzy
+#| msgid "Text: Change orientation"
+msgctxt "Undo"
 msgid "Text: Change orientation"
 msgstr "Texti: Breyta stefnu"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:942
+#: ../src/ui/toolbar/text-toolbar.cpp:936
+#, fuzzy
+#| msgid "Text: Change direction"
+msgctxt "Undo"
 msgid "Text: Change direction"
 msgstr "Texti: Breyta stefnu"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1036
+#: ../src/ui/toolbar/text-toolbar.cpp:1030
+#, fuzzy
+#| msgid "Text: Change line-height"
+msgctxt "Undo"
 msgid "Text: Change line-height"
 msgstr "Texti: Breyta hæð línu"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1254
+#: ../src/ui/toolbar/text-toolbar.cpp:1248
+#, fuzzy
+#| msgid "Text: Change line-height unit"
+msgctxt "Undo"
 msgid "Text: Change line-height unit"
 msgstr "Texti: Breyta einingum línuhæðar"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1294
+#: ../src/ui/toolbar/text-toolbar.cpp:1288
+#, fuzzy
+#| msgid "Text: Change word-spacing"
+msgctxt "Undo"
 msgid "Text: Change word-spacing"
 msgstr "Texti: Breyta orðabili"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1319
+#: ../src/ui/toolbar/text-toolbar.cpp:1313
+#, fuzzy
+#| msgid "Text: Change letter-spacing"
+msgctxt "Undo"
 msgid "Text: Change letter-spacing"
 msgstr "Texti: Breyta stafabili"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1349
+#: ../src/ui/toolbar/text-toolbar.cpp:1343
+#, fuzzy
+#| msgid "Text: Change dx (kern)"
+msgctxt "Undo"
 msgid "Text: Change dx (kern)"
 msgstr "Texti: Breyta dx (stafhnikun)"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1377
+#: ../src/ui/toolbar/text-toolbar.cpp:1371
+#, fuzzy
+#| msgid "Text: Change dy"
+msgctxt "Undo"
 msgid "Text: Change dy"
 msgstr "Texti: Breyta dy (hnikun)"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1405
+#: ../src/ui/toolbar/text-toolbar.cpp:1399
+#, fuzzy
+#| msgid "Text: Change rotate"
+msgctxt "Undo"
 msgid "Text: Change rotate"
 msgstr "Texti: Breyta snúningi"
 
@@ -33627,8 +34511,18 @@ msgstr ""
 "upphafspunkt"
 
 #: ../src/ui/tools/arc-tool.cpp:391
+#, fuzzy
+#| msgid "Create ellipse"
+msgctxt "Undo"
 msgid "Create ellipse"
 msgstr "Útbúa sporbaug"
+
+#: ../src/ui/tools/booleans-tool.cpp:107
+#, fuzzy
+#| msgid "Shapes"
+msgctxt "Undo"
+msgid "Built Shapes"
+msgstr "Form"
 
 #: ../src/ui/tools/booleans-tool.cpp:116
 msgid "You must select some objects to use the Shape Builder tool."
@@ -33642,6 +34536,9 @@ msgstr "Lögunarmíðaverkfærið krefst þess að venjulegar laganir séu valda
 #: ../src/ui/tools/box3d-tool.cpp:296 ../src/ui/tools/box3d-tool.cpp:302
 #: ../src/ui/tools/box3d-tool.cpp:308 ../src/ui/tools/box3d-tool.cpp:314
 #: ../src/ui/tools/box3d-tool.cpp:320 ../src/ui/tools/box3d-tool.cpp:326
+#, fuzzy
+#| msgid "Change perspective (angle of PLs)"
+msgctxt "Undo"
 msgid "Change perspective (angle of PLs)"
 msgstr "Breyta fjarvídd (horn hjálparlína)"
 
@@ -33650,6 +34547,9 @@ msgid "<b>3D Box</b>; with <b>Shift</b> to extrude along the Z axis"
 msgstr "<b>3D kassi</b>; með <b>Shift</b> til að stækka eftir Z ás"
 
 #: ../src/ui/tools/box3d-tool.cpp:506
+#, fuzzy
+#| msgid "Create 3D box"
+msgctxt "Undo"
 msgid "Create 3D box"
 msgstr "Búa til 3D kassa"
 
@@ -33677,6 +34577,9 @@ msgid "<b>Drawing</b> a calligraphic stroke"
 msgstr "<b>Teikna</b> skrautskriftardrátt"
 
 #: ../src/ui/tools/calligraphic-tool.cpp:883
+#, fuzzy
+#| msgid "Draw calligraphic stroke"
+msgctxt "Undo"
 msgid "Draw calligraphic stroke"
 msgstr "Teikna skrautskriftardrætti"
 
@@ -33689,10 +34592,16 @@ msgid "Connector endpoint drag cancelled."
 msgstr "Hætt við drátt endapunkts tengilínu."
 
 #: ../src/ui/tools/connector-tool.cpp:712
+#, fuzzy
+#| msgid "Reroute connector"
+msgctxt "Undo"
 msgid "Reroute connector"
 msgstr "Endurtengja tengilínu"
 
 #: ../src/ui/tools/connector-tool.cpp:856
+#, fuzzy
+#| msgid "Create connector"
+msgctxt "Undo"
 msgid "Create connector"
 msgstr "Búa til tengilínu"
 
@@ -33713,15 +34622,24 @@ msgstr ""
 msgid "Select <b>at least one non-connector object</b>."
 msgstr "Veldu <b>að minnsta kosti einn hlut sem er ekki tengilína</b>."
 
-#: ../src/ui/tools/connector-tool.cpp:1232 ../share/ui/toolbar-connector.ui:30
+#: ../src/ui/tools/connector-tool.cpp:1232
+#, fuzzy
+#| msgid "Make connectors avoid selected objects"
+msgctxt "Undo"
 msgid "Make connectors avoid selected objects"
 msgstr "Láta tengilínur forðast valda hluti"
 
-#: ../src/ui/tools/connector-tool.cpp:1233 ../share/ui/toolbar-connector.ui:45
+#: ../src/ui/tools/connector-tool.cpp:1233
+#, fuzzy
+#| msgid "Make connectors ignore selected objects"
+msgctxt "Undo"
 msgid "Make connectors ignore selected objects"
 msgstr "Láta tengilínur hundsa valda hluti"
 
 #: ../src/ui/tools/dropper-tool.cpp:271
+#, fuzzy
+#| msgid "Set picked color"
+msgctxt "Undo"
 msgid "Set picked color"
 msgstr "Stilla plokkaðan lit"
 
@@ -33759,6 +34677,9 @@ msgid "<b>Drawing</b> an eraser stroke"
 msgstr "<b>Teikna</b> útstrokunardrátt"
 
 #: ../src/ui/tools/eraser-tool.cpp:426
+#, fuzzy
+#| msgid "Draw eraser stroke"
+msgctxt "Undo"
 msgid "Draw eraser stroke"
 msgstr "Teikna útstrokunardrætti"
 
@@ -33835,10 +34756,16 @@ msgstr ""
 "fylla allt svæðið, ættirðu að afturkalla, renna frá og fylla aftur."
 
 #: ../src/ui/tools/flood-tool.cpp:1004 ../src/ui/tools/flood-tool.cpp:1131
+#, fuzzy
+#| msgid "Fill bounded area"
+msgctxt "Undo"
 msgid "Fill bounded area"
 msgstr "Fylla afmarkað svæði"
 
 #: ../src/ui/tools/flood-tool.cpp:1021
+#, fuzzy
+#| msgid "Set style on object"
+msgctxt "Undo"
 msgid "Set style on object"
 msgstr "Setja stíl á hlut"
 
@@ -33857,6 +34784,9 @@ msgid "Closing path."
 msgstr "Loka ferli."
 
 #: ../src/ui/tools/freehand-base.cpp:797
+#, fuzzy
+#| msgid "Draw path"
+msgctxt "Undo"
 msgid "Draw path"
 msgstr "Teikna feril"
 
@@ -33865,6 +34795,9 @@ msgid "Creating single dot"
 msgstr "Bý til einn punkt"
 
 #: ../src/ui/tools/freehand-base.cpp:930
+#, fuzzy
+#| msgid "Create single dot"
+msgctxt "Undo"
 msgid "Create single dot"
 msgstr "Búa til stakan punkt"
 
@@ -33919,10 +34852,16 @@ msgstr[0] "<b>Engin</b> litstigulshaldföng valin af %d á %d völdum hlut"
 msgstr[1] "<b>Engin</b> litstigulshaldföng valin af %d á %d völdum hlutum"
 
 #: ../src/ui/tools/gradient-tool.cpp:387
+#, fuzzy
+#| msgid "Simplify gradient"
+msgctxt "Undo"
 msgid "Simplify gradient"
 msgstr "Einfalda litstigul"
 
 #: ../src/ui/tools/gradient-tool.cpp:437
+#, fuzzy
+#| msgid "Create default gradient"
+msgctxt "Undo"
 msgid "Create default gradient"
 msgstr "Búa til sjálfgefinn litstigul"
 
@@ -33970,18 +34909,30 @@ msgid "Base"
 msgstr "Grunnur"
 
 #: ../src/ui/tools/measure-tool.cpp:675
+#, fuzzy
+#| msgid "Add guides from measure tool"
+msgctxt "Undo"
 msgid "Add guides from measure tool"
 msgstr "Setja inn stoðlínur út frá málbandi"
 
 #: ../src/ui/tools/measure-tool.cpp:690
+#, fuzzy
+#| msgid "Keep last measure on the canvas, for reference"
+msgctxt "Undo"
 msgid "Keep last measure on the canvas, for reference"
 msgstr "Halda síðustu mælingu á myndfleti til viðmiðunar"
 
 #: ../src/ui/tools/measure-tool.cpp:709
+#, fuzzy
+#| msgid "Convert measure to items"
+msgctxt "Undo"
 msgid "Convert measure to items"
 msgstr "Umbreyta mælingum í hluti"
 
 #: ../src/ui/tools/measure-tool.cpp:752
+#, fuzzy
+#| msgid "Add global measure line"
+msgctxt "Undo"
 msgid "Add global measure line"
 msgstr "Bæta við grunnmælingalínu"
 
@@ -34088,38 +35039,65 @@ msgstr[0] "<b>Engin</b> möskvahaldföng valin af %d á %d völdum hlut"
 msgstr[1] "<b>Engin</b> möskvahaldföng valin af %d á %d völdum hlutum"
 
 #: ../src/ui/tools/mesh-tool.cpp:225
+#, fuzzy
+#| msgid "Split mesh row/column"
+msgctxt "Undo"
 msgid "Split mesh row/column"
 msgstr "Kljúfa röð/dálk möskva"
 
 #: ../src/ui/tools/mesh-tool.cpp:312
+#, fuzzy
+#| msgid "Toggled mesh path type."
+msgctxt "Undo"
 msgid "Toggled mesh path type."
 msgstr "Víxlaði tegund möskvaferils."
 
 #: ../src/ui/tools/mesh-tool.cpp:317
+#, fuzzy
+#| msgid "Approximated arc for mesh side."
+msgctxt "Undo"
 msgid "Approximated arc for mesh side."
 msgstr "Nálgaður bogi fyrir hlið möskva."
 
 #: ../src/ui/tools/mesh-tool.cpp:322
+#, fuzzy
+#| msgid "Toggled mesh tensors."
+msgctxt "Undo"
 msgid "Toggled mesh tensors."
 msgstr "Víxlaði möskvastrekkjurum."
 
 #: ../src/ui/tools/mesh-tool.cpp:327
+#, fuzzy
+#| msgid "Smoothed mesh corner color."
+msgctxt "Undo"
 msgid "Smoothed mesh corner color."
 msgstr "Litur horns á mýktum möskva."
 
 #: ../src/ui/tools/mesh-tool.cpp:332
+#, fuzzy
+#| msgid "Picked mesh corner color."
+msgctxt "Undo"
 msgid "Picked mesh corner color."
 msgstr "Plokkaði lit úr möskvahorni."
 
 #: ../src/ui/tools/mesh-tool.cpp:337
+#, fuzzy
+#| msgid "Inserted new row or column."
+msgctxt "Undo"
 msgid "Inserted new row or column."
 msgstr "Bætti við nýrri röð eða dálki."
 
 #: ../src/ui/tools/mesh-tool.cpp:399
+#, fuzzy
+#| msgid "Fit mesh inside bounding box"
+msgctxt "Undo"
 msgid "Fit mesh inside bounding box"
 msgstr "Láta möskva passa inn í umgjörð"
 
 #: ../src/ui/tools/mesh-tool.cpp:879
+#, fuzzy
+#| msgid "Create mesh"
+msgctxt "Undo"
 msgid "Create mesh"
 msgstr "Búa til möskvanet"
 
@@ -34199,7 +35177,7 @@ msgctxt "Node tool tip"
 msgid "Drag to select objects to edit"
 msgstr "Dragðu til að velja hluti sem á að breyta"
 
-#: ../src/ui/tools/pages-tool.cpp:54 ../src/ui/tools/pages-tool.cpp:260
+#: ../src/ui/tools/pages-tool.cpp:54
 msgid "Resize page"
 msgstr "Breyta stærð síðu"
 
@@ -34214,8 +35192,39 @@ msgid "Root Canvas Offset"
 msgstr "Hliðrun grænblás (cyan)"
 
 #: ../src/ui/tools/pages-tool.cpp:234
+#, fuzzy
+#| msgid "Move page offset"
+msgctxt "Undo"
 msgid "Move page offset"
 msgstr "Færa hliðrun síðu"
+
+#: ../src/ui/tools/pages-tool.cpp:260
+#, fuzzy
+#| msgid "Resize page"
+msgctxt "Undo"
+msgid "Resize page"
+msgstr "Breyta stærð síðu"
+
+#: ../src/ui/tools/pages-tool.cpp:295
+#, fuzzy
+#| msgid "Edit page margin"
+msgctxt "Undo"
+msgid "Adjust page margin"
+msgstr "Breyta spássíu á síðu"
+
+#: ../src/ui/tools/pages-tool.cpp:412
+#, fuzzy
+#| msgid "Move page offset"
+msgctxt "Undo"
+msgid "Move page position"
+msgstr "Færa hliðrun síðu"
+
+#: ../src/ui/tools/pages-tool.cpp:416
+#, fuzzy
+#| msgid "Create a new page"
+msgctxt "Undo"
+msgid "Create new drawn page"
+msgstr "Búa til nýja síðu"
 
 #: ../src/ui/tools/pen-tool.cpp:146 ../src/ui/tools/pencil-tool.cpp:482
 msgid "Drawing cancelled"
@@ -34410,6 +35419,9 @@ msgstr ""
 "teikna umhverfis upphafspunkt"
 
 #: ../src/ui/tools/rect-tool.cpp:391
+#, fuzzy
+#| msgid "Create rectangle"
+msgctxt "Undo"
 msgid "Create rectangle"
 msgstr "Búa til rétthyrning"
 
@@ -34538,6 +35550,9 @@ msgstr ""
 "<b>Spírall</b>: radíus %s, horn %.2f&#176;; með <b>Ctrl</b> til að þrepa horn"
 
 #: ../src/ui/tools/spiral-tool.cpp:344
+#, fuzzy
+#| msgid "Create spiral"
+msgctxt "Undo"
 msgid "Create spiral"
 msgstr "Búa til spíral"
 
@@ -34587,14 +35602,23 @@ msgid "<b>Nothing selected!</b> Select objects to spray."
 msgstr "<b>Ekkert valið!</b> Veldu hluti til að sprauta."
 
 #: ../src/ui/tools/spray-tool.cpp:1300
+#, fuzzy
+#| msgid "Spray with copies"
+msgctxt "Undo"
 msgid "Spray with copies"
 msgstr "Sprauta með afritum"
 
 #: ../src/ui/tools/spray-tool.cpp:1303
+#, fuzzy
+#| msgid "Spray with clones"
+msgctxt "Undo"
 msgid "Spray with clones"
 msgstr "Sprauta með klónum"
 
 #: ../src/ui/tools/spray-tool.cpp:1306
+#, fuzzy
+#| msgid "Spray in single path"
+msgctxt "Undo"
 msgid "Spray in single path"
 msgstr "Sprauta á einum ferli"
 
@@ -34618,10 +35642,23 @@ msgstr ""
 "<b>Stjarna</b>: radíus %s, horn %.2f&#176;; með <b>Ctrl</b> til að þrepa horn"
 
 #: ../src/ui/tools/star-tool.cpp:357
+#, fuzzy
+#| msgid "Create star"
+msgctxt "Undo"
 msgid "Create star"
 msgstr "Búa til stjörnu"
 
+#: ../src/ui/tools/text-tool.cpp:165
+#, fuzzy
+#| msgid "Delete text"
+msgctxt "Undo"
+msgid "Delete text"
+msgstr "Eyða texta"
+
 #: ../src/ui/tools/text-tool.cpp:277
+#, fuzzy
+#| msgid "Create text"
+msgctxt "Undo"
 msgid "Create text"
 msgstr "Búa til texta"
 
@@ -34630,6 +35667,9 @@ msgid "Non-printable character"
 msgstr "Óprentanlegt tákn"
 
 #: ../src/ui/tools/text-tool.cpp:317
+#, fuzzy
+#| msgid "Insert Unicode character"
+msgctxt "Undo"
 msgid "Insert Unicode character"
 msgstr "Setja inn Unicode-tákn"
 
@@ -34664,6 +35704,9 @@ msgid "Flowed text is created."
 msgstr "Bjó til flæðitexta."
 
 #: ../src/ui/tools/text-tool.cpp:571
+#, fuzzy
+#| msgid "Create flowed text"
+msgctxt "Undo"
 msgid "Create flowed text"
 msgstr "Búa til flæðitexta"
 
@@ -34684,66 +35727,114 @@ msgid "No-break space"
 msgstr "Órjúfanlegt bil"
 
 #: ../src/ui/tools/text-tool.cpp:710
+#, fuzzy
+#| msgid "Insert no-break space"
+msgctxt "Undo"
 msgid "Insert no-break space"
 msgstr "Setja inn órjúfanlegt bil"
 
 #: ../src/ui/tools/text-tool.cpp:759
+#, fuzzy
+#| msgid "Make bold"
+msgctxt "Undo"
 msgid "Make bold"
 msgstr "Gera feitletrað"
 
 #: ../src/ui/tools/text-tool.cpp:789
+#, fuzzy
+#| msgid "Make italic"
+msgctxt "Undo"
 msgid "Make italic"
 msgstr "Gera skáletrað"
 
 #: ../src/ui/tools/text-tool.cpp:832
+#, fuzzy
+#| msgid "New line"
+msgctxt "Undo"
 msgid "New line"
 msgstr "Ný lína"
 
 #: ../src/ui/tools/text-tool.cpp:874
+#, fuzzy
+#| msgid "Backspace"
+msgctxt "Undo"
 msgid "Backspace"
 msgstr "Baklykill (backspace)"
 
 #: ../src/ui/tools/text-tool.cpp:927
+#, fuzzy
+#| msgid "Kern to the left"
+msgctxt "Undo"
 msgid "Kern to the left"
 msgstr "Stafhnikun til vinstri"
 
 #: ../src/ui/tools/text-tool.cpp:954
+#, fuzzy
+#| msgid "Kern to the right"
+msgctxt "Undo"
 msgid "Kern to the right"
 msgstr "Stafhnikun til hægri"
 
 #: ../src/ui/tools/text-tool.cpp:981
+#, fuzzy
+#| msgid "Kern up"
+msgctxt "Undo"
 msgid "Kern up"
 msgstr "Stafhnikun upp"
 
 #: ../src/ui/tools/text-tool.cpp:1008
+#, fuzzy
+#| msgid "Kern down"
+msgctxt "Undo"
 msgid "Kern down"
 msgstr "Stafhnikun niður"
 
 #: ../src/ui/tools/text-tool.cpp:1092
-msgid "Rotate counterclockwise"
+#, fuzzy
+#| msgid "Rotate counterclockwise"
+msgctxt "Undo"
+msgid "Rotate counter-clockwise"
 msgstr "Snúa rangsælis"
 
 #: ../src/ui/tools/text-tool.cpp:1113
+#, fuzzy
+#| msgid "Rotate clockwise"
+msgctxt "Undo"
 msgid "Rotate clockwise"
 msgstr "Snúa réttsælis"
 
 #: ../src/ui/tools/text-tool.cpp:1131
+#, fuzzy
+#| msgid "Contract line spacing"
+msgctxt "Undo"
 msgid "Contract line spacing"
 msgstr "Minnka línubil"
 
 #: ../src/ui/tools/text-tool.cpp:1138
+#, fuzzy
+#| msgid "Contract letter spacing"
+msgctxt "Undo"
 msgid "Contract letter spacing"
 msgstr "Minnka stafabil"
 
 #: ../src/ui/tools/text-tool.cpp:1157
+#, fuzzy
+#| msgid "Expand line spacing"
+msgctxt "Undo"
 msgid "Expand line spacing"
 msgstr "Auka línubil"
 
 #: ../src/ui/tools/text-tool.cpp:1164
+#, fuzzy
+#| msgid "Expand letter spacing"
+msgctxt "Undo"
 msgid "Expand letter spacing"
 msgstr "Auka stafabil"
 
 #: ../src/ui/tools/text-tool.cpp:1299
+#, fuzzy
+#| msgid "Paste text"
+msgctxt "Undo"
 msgid "Paste text"
 msgstr "Líma texta"
 
@@ -35039,54 +36130,93 @@ msgid "<b>Nothing selected!</b> Select objects to tweak."
 msgstr "<b>Ekkert valið!</b> Veldu hluti til að aflaga."
 
 #: ../src/ui/tools/tweak-tool.cpp:1102
+#, fuzzy
+#| msgid "Move tweak"
+msgctxt "Undo"
 msgid "Move tweak"
 msgstr "Aflögun færslu"
 
 #: ../src/ui/tools/tweak-tool.cpp:1105
+#, fuzzy
+#| msgid "Move in/out tweak"
+msgctxt "Undo"
 msgid "Move in/out tweak"
 msgstr "Aflögun færslu inn/út"
 
 #: ../src/ui/tools/tweak-tool.cpp:1108
+#, fuzzy
+#| msgid "Move jitter tweak"
+msgctxt "Undo"
 msgid "Move jitter tweak"
 msgstr "Aflögun flökts á færslu"
 
 #: ../src/ui/tools/tweak-tool.cpp:1111
+#, fuzzy
+#| msgid "Scale tweak"
+msgctxt "Undo"
 msgid "Scale tweak"
 msgstr "Aflögun kvarða"
 
 #: ../src/ui/tools/tweak-tool.cpp:1114
+#, fuzzy
+#| msgid "Rotate tweak"
+msgctxt "Undo"
 msgid "Rotate tweak"
 msgstr "Aflögun snúnings"
 
 #: ../src/ui/tools/tweak-tool.cpp:1117
+#, fuzzy
+#| msgid "Duplicate/delete tweak"
+msgctxt "Undo"
 msgid "Duplicate/delete tweak"
 msgstr "Aflögun við tvöföldun/eyðingu"
 
 #: ../src/ui/tools/tweak-tool.cpp:1120
+#, fuzzy
+#| msgid "Push path tweak"
+msgctxt "Undo"
 msgid "Push path tweak"
 msgstr "Aflögun ýtingar á ferli"
 
 #: ../src/ui/tools/tweak-tool.cpp:1123
+#, fuzzy
+#| msgid "Shrink/grow path tweak"
+msgctxt "Undo"
 msgid "Shrink/grow path tweak"
 msgstr "Aflögun vaxtar/minnkunar á ferli"
 
 #: ../src/ui/tools/tweak-tool.cpp:1126
+#, fuzzy
+#| msgid "Attract/repel path tweak"
+msgctxt "Undo"
 msgid "Attract/repel path tweak"
 msgstr "Aflögun aðdráttar/fráhrindingar á ferli"
 
 #: ../src/ui/tools/tweak-tool.cpp:1129
+#, fuzzy
+#| msgid "Roughen path tweak"
+msgctxt "Undo"
 msgid "Roughen path tweak"
 msgstr "Aflögun ýfingar á ferli"
 
 #: ../src/ui/tools/tweak-tool.cpp:1132
+#, fuzzy
+#| msgid "Color paint tweak"
+msgctxt "Undo"
 msgid "Color paint tweak"
 msgstr "Aflögun litmálunar"
 
 #: ../src/ui/tools/tweak-tool.cpp:1135
+#, fuzzy
+#| msgid "Color jitter tweak"
+msgctxt "Undo"
 msgid "Color jitter tweak"
 msgstr "Aflögun flökts á litum"
 
 #: ../src/ui/tools/tweak-tool.cpp:1138
+#, fuzzy
+#| msgid "Blur tweak"
+msgctxt "Undo"
 msgid "Blur tweak"
 msgstr "Aflögun afskerpingar"
 
@@ -35108,6 +36238,9 @@ msgid "Display options"
 msgstr "Valkostir birtingar"
 
 #: ../src/ui/widget/canvas-grid.cpp:657
+#, fuzzy
+#| msgid "Create guide"
+msgctxt "Undo"
 msgid "Create guide"
 msgstr "Búa til stoðlínu"
 
@@ -35197,6 +36330,13 @@ msgstr "Athugið:"
 msgid "Select a template"
 msgstr "Veldu sniðmát"
 
+#: ../src/ui/widget/entity-entry.cpp:129 ../src/ui/widget/entity-entry.cpp:203
+#, fuzzy
+#| msgid "Document license updated"
+msgctxt "Undo"
+msgid "Document metadata updated"
+msgstr "Notkunarleyfi skjals uppfært"
+
 #: ../src/ui/widget/export-lists.cpp:156
 msgid "Add Export"
 msgstr "Bæta við útflutningi"
@@ -35208,82 +36348,6 @@ msgstr "Viðskeyti"
 #: ../src/ui/widget/export-lists.cpp:166 ../share/ui/page-properties.glade:78
 msgid "Format"
 msgstr "Snið"
-
-#: ../src/ui/widget/fill-style.cpp:306 ../src/ui/widget/paint-attribute.cpp:316
-msgid "Change fill rule"
-msgstr "Breyta fyllireglu"
-
-#: ../src/ui/widget/fill-style.cpp:379 ../src/ui/widget/fill-style.cpp:458
-#: ../src/ui/widget/paint-attribute.cpp:352
-msgid "Set fill color"
-msgstr "Setja fyllingu"
-
-#: ../src/ui/widget/fill-style.cpp:379 ../src/ui/widget/fill-style.cpp:458
-#: ../src/ui/widget/paint-attribute.cpp:352
-msgid "Set stroke color"
-msgstr "Setja útlínulit"
-
-#: ../src/ui/widget/fill-style.cpp:449 ../src/ui/widget/paint-attribute.cpp:304
-#: ../src/ui/widget/selected-style.cpp:282
-msgid "Remove fill"
-msgstr "Fjarlægja fyllingu"
-
-#: ../src/ui/widget/fill-style.cpp:449 ../src/ui/widget/paint-attribute.cpp:304
-#: ../src/ui/widget/selected-style.cpp:290
-msgid "Remove stroke"
-msgstr "Fjarlægja útlínu"
-
-#: ../src/ui/widget/fill-style.cpp:532 ../src/ui/widget/paint-attribute.cpp:394
-msgid "Set gradient on fill"
-msgstr "Setja litstigul í fyllingu"
-
-#: ../src/ui/widget/fill-style.cpp:532 ../src/ui/widget/paint-attribute.cpp:394
-msgid "Set gradient on stroke"
-msgstr "Setja litstigul í útlínu"
-
-#: ../src/ui/widget/fill-style.cpp:628 ../src/ui/widget/paint-attribute.cpp:406
-msgid "Set mesh on fill"
-msgstr "Setja möskva í fyllingu"
-
-#: ../src/ui/widget/fill-style.cpp:628 ../src/ui/widget/paint-attribute.cpp:406
-msgid "Set mesh on stroke"
-msgstr "Setja möskva á útlínu"
-
-#: ../src/ui/widget/fill-style.cpp:748 ../src/ui/widget/paint-attribute.cpp:370
-#: ../src/ui/widget/paint-attribute.cpp:382
-msgid "Set pattern on fill"
-msgstr "Setja mynstur í fyllingu"
-
-#: ../src/ui/widget/fill-style.cpp:748 ../src/ui/widget/paint-attribute.cpp:370
-#: ../src/ui/widget/paint-attribute.cpp:382
-msgid "Set pattern on stroke"
-msgstr "Setja mynstur á útlínu"
-
-#: ../src/ui/widget/fill-style.cpp:781 ../src/ui/widget/paint-attribute.cpp:467
-#: ../src/ui/widget/selected-style.cpp:67
-#: ../src/ui/widget/selected-style.cpp:298
-#: ../src/ui/widget/style-swatch.cpp:250
-msgid "Unset fill"
-msgstr "Afstilla fyllingu"
-
-#: ../src/ui/widget/fill-style.cpp:781 ../src/ui/widget/paint-attribute.cpp:467
-#: ../src/ui/widget/selected-style.cpp:68
-#: ../src/ui/widget/selected-style.cpp:314
-#: ../src/ui/widget/style-swatch.cpp:250
-msgid "Unset stroke"
-msgstr "Afstilla útlínu"
-
-#: ../src/ui/widget/fill-style.cpp:790
-#, fuzzy
-#| msgid "Set Fill"
-msgid "Set fill"
-msgstr "Setja fyllingu"
-
-#: ../src/ui/widget/fill-style.cpp:790
-#, fuzzy
-#| msgid "Set Stroke"
-msgid "Set stroke"
-msgstr "Setja útlínu"
 
 #: ../src/ui/widget/filter-effect-chooser.cpp:26
 msgctxt "BlendMode"
@@ -36438,8 +37502,18 @@ msgid "Reflected"
 msgstr "Endurkastað"
 
 #: ../src/ui/widget/gradient-editor.cpp:301
+#, fuzzy
+#| msgid "Rotate gradient"
+msgctxt "Undo"
 msgid "Rotate gradient"
 msgstr "Snúa litstigli"
+
+#: ../src/ui/widget/gradient-editor.cpp:310
+#, fuzzy
+#| msgid "Reverse gradient"
+msgctxt "Undo"
+msgid "Reverse gradient"
+msgstr "Snúa við litstigli"
 
 #: ../src/ui/widget/gradient-selector.cpp:63
 #: ../src/ui/widget/gradient-selector.cpp:187
@@ -36458,12 +37532,20 @@ msgstr "Eyða ónotuðum litstigli"
 msgid "Edit gradient"
 msgstr "Breyta litstigli"
 
+#: ../src/ui/widget/gradient-selector.cpp:152
+#: ../share/ui/dialog-swatches.glade:129
+msgid "Delete swatch"
+msgstr "Eyða litsýni"
+
 #: ../src/ui/widget/gradient-selector.cpp:176
 #: ../src/ui/widget/paint-selector.cpp:154
 msgid "Swatch"
 msgstr "Litsýni"
 
 #: ../src/ui/widget/gradient-selector.cpp:210
+#, fuzzy
+#| msgid "Rename gradient"
+msgctxt "Undo"
 msgid "Rename gradient"
 msgstr "Endurnefna litstigul"
 
@@ -36485,22 +37567,37 @@ msgid "Change Image"
 msgstr "Skipta um mynd"
 
 #: ../src/ui/widget/image-properties.cpp:74
+#, fuzzy
+#| msgid "Change image"
+msgctxt "Undo"
 msgid "Change image"
 msgstr "Skipta um mynd"
 
 #: ../src/ui/widget/image-properties.cpp:88
+#, fuzzy
+#| msgid "Set image rendering option"
+msgctxt "Undo"
 msgid "Set image rendering option"
 msgstr "Setja valkost myndgerðarmarkmiðs"
 
 #: ../src/ui/widget/image-properties.cpp:96
+#, fuzzy
+#| msgid "Preserve image aspect ratio"
+msgctxt "Undo"
 msgid "Preserve image aspect ratio"
 msgstr "Halda stærðarhlutföllum myndar"
 
 #: ../src/ui/widget/image-properties.cpp:145
+#, fuzzy
+#| msgid "Embed image"
+msgctxt "Undo"
 msgid "Embed image"
 msgstr "Ívefja mynd"
 
 #: ../src/ui/widget/image-properties.cpp:159
+#, fuzzy
+#| msgid "Set image DPI"
+msgctxt "Undo"
 msgid "Set image DPI"
 msgstr "Setja PÁT myndar"
 
@@ -36533,18 +37630,30 @@ msgid "Lock or unlock current layer"
 msgstr "Aflæsa eða læsa núverandi lagi"
 
 #: ../src/ui/widget/layer-selector.cpp:208
+#, fuzzy
+#| msgid "Lock layer"
+msgctxt "Undo"
 msgid "Lock layer"
 msgstr "Læsa lagi"
 
 #: ../src/ui/widget/layer-selector.cpp:208
+#, fuzzy
+#| msgid "Unlock layer"
+msgctxt "Undo"
 msgid "Unlock layer"
 msgstr "Aflæsa lagi"
 
 #: ../src/ui/widget/layer-selector.cpp:217
+#, fuzzy
+#| msgid "Hide layer"
+msgctxt "Undo"
 msgid "Hide layer"
 msgstr "Fela lag"
 
 #: ../src/ui/widget/layer-selector.cpp:217
+#, fuzzy
+#| msgid "Unhide layer"
+msgctxt "Undo"
 msgid "Unhide layer"
 msgstr "Birta lag"
 
@@ -36558,6 +37667,9 @@ msgid "Other"
 msgstr "Annað"
 
 #: ../src/ui/widget/licensor.cpp:71
+#, fuzzy
+#| msgid "Document license updated"
+msgctxt "Undo"
 msgid "Document license updated"
 msgstr "Notkunarleyfi skjals uppfært"
 
@@ -36633,14 +37745,6 @@ msgstr "Veldu mettun (saturation) litarins"
 msgid "lock hue angles for colors set"
 msgstr ""
 
-#: ../src/ui/widget/object-composite-settings.cpp:124
-msgid "Change blur/blend filter"
-msgstr "Breyta móðunar-/blöndunarsíu"
-
-#: ../src/ui/widget/object-composite-settings.cpp:185
-msgid "Change isolation"
-msgstr "Breyta einangrun"
-
 #. TRANSLATORS: "US" is an abbreviation for United States.
 #: ../src/ui/widget/page-properties.cpp:55
 msgid "US"
@@ -36659,6 +37763,10 @@ msgstr "Annað"
 #: ../src/ui/widget/page-properties.cpp:150
 msgid "Border and shadow color"
 msgstr "Litur jaðars og skugga"
+
+#: ../src/ui/widget/page-properties.cpp:151
+msgid "Desk color"
+msgstr "Litur borðs"
 
 #: ../src/ui/widget/page-selector.cpp:32
 msgid "Move to previous page"
@@ -36687,131 +37795,272 @@ msgid "Stroke"
 msgstr "Útlína"
 
 #: ../src/ui/widget/paint-attribute.cpp:98
+#, fuzzy
+#| msgid "Hide object"
+msgctxt "Undo"
 msgid "Hide object"
 msgstr "Fela hlut"
 
 #: ../src/ui/widget/paint-attribute.cpp:98
+#, fuzzy
+#| msgid "Unhide object"
+msgctxt "Undo"
 msgid "Unhide object"
 msgstr "Birta hlut"
 
 #: ../src/ui/widget/paint-attribute.cpp:219
-#: ../src/ui/widget/paint-attribute.cpp:228
+#: ../src/ui/widget/paint-attribute.cpp:231
+#, fuzzy
+#| msgid "Set swatch on fill"
+msgctxt "Undo"
 msgid "Set swatch on fill"
 msgstr "Setja litsýni í fyllingu"
 
 #: ../src/ui/widget/paint-attribute.cpp:219
-#: ../src/ui/widget/paint-attribute.cpp:228
+#: ../src/ui/widget/paint-attribute.cpp:231
+#, fuzzy
+#| msgid "Set swatch on stroke"
+msgctxt "Undo"
 msgid "Set swatch on stroke"
 msgstr "Setja litsýni á útlínu"
 
 #: ../src/ui/widget/paint-attribute.cpp:224
 #: ../src/ui/widget/swatch-selector.cpp:64
+#, fuzzy
+#| msgid "Change swatch color"
+msgctxt "Undo"
 msgid "Change swatch color"
 msgstr "Skipta um litsýni"
 
-#: ../src/ui/widget/paint-attribute.cpp:237
+#: ../src/ui/widget/paint-attribute.cpp:242
+#, fuzzy
+#| msgid "Rename swatch"
+msgctxt "Undo"
 msgid "Rename swatch"
 msgstr "Endurnefna litsýni"
 
-#: ../src/ui/widget/paint-attribute.cpp:269 ../share/ui/paint-inherit.ui:57
+#: ../src/ui/widget/paint-attribute.cpp:274 ../share/ui/paint-inherit.ui:57
 msgid "Fill paint"
 msgstr "Fyllilitur"
 
-#: ../src/ui/widget/paint-attribute.cpp:269 ../share/ui/paint-inherit.ui:66
+#: ../src/ui/widget/paint-attribute.cpp:274 ../share/ui/paint-inherit.ui:66
 msgid "Stroke paint"
 msgstr "Litur útlínu"
 
-#: ../src/ui/widget/paint-attribute.cpp:280
+#: ../src/ui/widget/paint-attribute.cpp:285
 msgid "Add fill"
 msgstr "Bæta við fyllingu"
 
-#: ../src/ui/widget/paint-attribute.cpp:280
+#: ../src/ui/widget/paint-attribute.cpp:285
 msgid "Add stroke"
 msgstr "Bæta við stroku"
 
-#: ../src/ui/widget/paint-attribute.cpp:281
+#: ../src/ui/widget/paint-attribute.cpp:286
 msgid "No stroke"
 msgstr "Engin útlína"
 
-#: ../src/ui/widget/paint-attribute.cpp:456
+#: ../src/ui/widget/paint-attribute.cpp:309
+#: ../src/ui/widget/selected-style.cpp:282
+#, fuzzy
+#| msgid "Remove fill"
+msgctxt "Undo"
+msgid "Remove fill"
+msgstr "Fjarlægja fyllingu"
+
+#: ../src/ui/widget/paint-attribute.cpp:309
+#: ../src/ui/widget/selected-style.cpp:290
+#, fuzzy
+#| msgid "Remove stroke"
+msgctxt "Undo"
+msgid "Remove stroke"
+msgstr "Fjarlægja útlínu"
+
+#: ../src/ui/widget/paint-attribute.cpp:321
+#, fuzzy
+#| msgid "Change fill rule"
+msgctxt "Undo"
+msgid "Change fill rule"
+msgstr "Breyta fyllireglu"
+
+#: ../src/ui/widget/paint-attribute.cpp:357
+#, fuzzy
+#| msgid "Set fill color"
+msgctxt "Undo"
+msgid "Set fill color"
+msgstr "Setja fyllingu"
+
+#: ../src/ui/widget/paint-attribute.cpp:357
+#, fuzzy
+#| msgid "Set stroke color"
+msgctxt "Undo"
+msgid "Set stroke color"
+msgstr "Setja útlínulit"
+
+#: ../src/ui/widget/paint-attribute.cpp:375
+#: ../src/ui/widget/paint-attribute.cpp:387
+#, fuzzy
+#| msgid "Set pattern on fill"
+msgctxt "Undo"
+msgid "Set pattern on fill"
+msgstr "Setja mynstur í fyllingu"
+
+#: ../src/ui/widget/paint-attribute.cpp:375
+#: ../src/ui/widget/paint-attribute.cpp:387
+#, fuzzy
+#| msgid "Set pattern on stroke"
+msgctxt "Undo"
+msgid "Set pattern on stroke"
+msgstr "Setja mynstur á útlínu"
+
+#: ../src/ui/widget/paint-attribute.cpp:399
+#, fuzzy
+#| msgid "Set gradient on fill"
+msgctxt "Undo"
+msgid "Set gradient on fill"
+msgstr "Setja litstigul í fyllingu"
+
+#: ../src/ui/widget/paint-attribute.cpp:399
+#, fuzzy
+#| msgid "Set gradient on stroke"
+msgctxt "Undo"
+msgid "Set gradient on stroke"
+msgstr "Setja litstigul í útlínu"
+
+#: ../src/ui/widget/paint-attribute.cpp:411
+#, fuzzy
+#| msgid "Set mesh on fill"
+msgctxt "Undo"
+msgid "Set mesh on fill"
+msgstr "Setja möskva í fyllingu"
+
+#: ../src/ui/widget/paint-attribute.cpp:411
+#, fuzzy
+#| msgid "Set mesh on stroke"
+msgctxt "Undo"
+msgid "Set mesh on stroke"
+msgstr "Setja möskva á útlínu"
+
+#: ../src/ui/widget/paint-attribute.cpp:461
 #, fuzzy
 #| msgid "Invert fill"
+msgctxt "Undo"
 msgid "Inherit fill"
 msgstr "Umhverfa fyllingu"
 
-#: ../src/ui/widget/paint-attribute.cpp:456
+#: ../src/ui/widget/paint-attribute.cpp:461
 #, fuzzy
 #| msgid "Invert stroke"
+msgctxt "Undo"
 msgid "Inherit stroke"
 msgstr "Umhverfa útlínu"
 
-#: ../src/ui/widget/paint-attribute.cpp:492
+#: ../src/ui/widget/paint-attribute.cpp:472
+#: ../src/ui/widget/selected-style.cpp:298
+#, fuzzy
+#| msgid "Unset fill"
+msgctxt "Undo"
+msgid "Unset fill"
+msgstr "Afstilla fyllingu"
+
+#: ../src/ui/widget/paint-attribute.cpp:472
+#: ../src/ui/widget/selected-style.cpp:314
+#, fuzzy
+#| msgid "Unset stroke"
+msgctxt "Undo"
+msgid "Unset stroke"
+msgstr "Afstilla útlínu"
+
+#: ../src/ui/widget/paint-attribute.cpp:497
+#, fuzzy
+#| msgid "Set fill opacity"
+msgctxt "Undo"
 msgid "Set fill opacity"
 msgstr "Setja ógegnsæi fyllingar"
 
-#: ../src/ui/widget/paint-attribute.cpp:492
+#: ../src/ui/widget/paint-attribute.cpp:497
+#, fuzzy
+#| msgid "Set stroke opacity"
+msgctxt "Undo"
 msgid "Set stroke opacity"
 msgstr "Setja ógegnsæi útlínu"
 
-#: ../src/ui/widget/paint-attribute.cpp:628
+#: ../src/ui/widget/paint-attribute.cpp:633
 #, fuzzy
 #| msgid "Set markers"
+msgctxt "Undo"
 msgid "Set marker"
 msgstr "Setja línumerki"
 
-#: ../src/ui/widget/paint-attribute.cpp:660
+#: ../src/ui/widget/paint-attribute.cpp:665
 #: ../src/ui/widget/stroke-style.cpp:985
+#, fuzzy
+#| msgid "Set stroke width"
+msgctxt "Undo"
 msgid "Set stroke width"
 msgstr "Stilla breidd útlínu"
 
-#: ../src/ui/widget/paint-attribute.cpp:674
+#: ../src/ui/widget/paint-attribute.cpp:679
 #, fuzzy
 #| msgid "Set stroke width"
+msgctxt "Undo"
 msgid "Set stroke unit"
 msgstr "Stilla breidd útlínu"
 
-#: ../src/ui/widget/paint-attribute.cpp:696
+#: ../src/ui/widget/paint-attribute.cpp:701
 #: ../src/ui/widget/stroke-style.cpp:1098
+#, fuzzy
+#| msgid "Set stroke style"
+msgctxt "Undo"
 msgid "Set stroke style"
 msgstr "Setja stíl útlínu"
 
-#: ../src/ui/widget/paint-attribute.cpp:704
+#: ../src/ui/widget/paint-attribute.cpp:709
 #: ../src/ui/widget/stroke-style.cpp:1049
+#, fuzzy
+#| msgid "Set stroke miter"
+msgctxt "Undo"
 msgid "Set stroke miter"
 msgstr "Setja hornskeytingu útlínu"
 
-#: ../src/ui/widget/paint-attribute.cpp:710
+#: ../src/ui/widget/paint-attribute.cpp:715
 #: ../src/ui/widget/selected-style.cpp:903
 #: ../src/ui/widget/stroke-style.cpp:257 ../src/ui/widget/style-swatch.cpp:259
 #: ../src/ui/widget/style-swatch.cpp:262
 msgid "Hairline"
 msgstr "Hárlína"
 
-#: ../src/ui/widget/paint-attribute.cpp:758
+#: ../src/ui/widget/paint-attribute.cpp:763
 #, fuzzy
 #| msgid "Set stroke dash"
+msgctxt "Undo"
 msgid "Set stroke dash pattern"
 msgstr "Setja strikun útlínu"
 
-#: ../src/ui/widget/paint-attribute.cpp:787
+#: ../src/ui/widget/paint-attribute.cpp:792
 #, fuzzy
 #| msgid "Global opacity"
+msgctxt "Undo"
 msgid "Clear opacity"
 msgstr "Víðvært ógegnsæi"
 
-#: ../src/ui/widget/paint-attribute.cpp:787
+#: ../src/ui/widget/paint-attribute.cpp:792
+#, fuzzy
+#| msgid "Set opacity"
+msgctxt "Undo"
 msgid "Set opacity"
 msgstr "Setja ógegnsæi"
 
-#: ../src/ui/widget/paint-attribute.cpp:804
+#: ../src/ui/widget/paint-attribute.cpp:809
 #, fuzzy
 #| msgid "Change blend mode"
+msgctxt "Undo"
 msgid "Clear blending mode"
 msgstr "Skipta um blöndunarham"
 
-#: ../src/ui/widget/paint-attribute.cpp:804
+#: ../src/ui/widget/paint-attribute.cpp:809
 #, fuzzy
 #| msgid "Change blend mode"
+msgctxt "Undo"
 msgid "Set blending mode"
 msgstr "Skipta um blöndunarham"
 
@@ -37039,6 +38288,9 @@ msgid ""
 msgstr "Endursá í slembitölugjafann; þetta býr til öðruvísi runu slembitalna."
 
 #: ../src/ui/widget/recolor-art.cpp:247
+#, fuzzy
+#| msgid "Change item color"
+msgctxt "Undo"
 msgid "Change item color"
 msgstr "Breyta lit atriðis"
 
@@ -37047,12 +38299,19 @@ msgid "<b>Selected Color</b>"
 msgstr "<b>Valinn litur</b>"
 
 #: ../src/ui/widget/recolor-art.cpp:429
-msgid "changed Item color"
-msgstr "skipt um lit atriðis"
-
-#: ../src/ui/widget/recolor-art.cpp:429
+#, fuzzy
+#| msgid "Recolor items"
+msgctxt "Undo"
 msgid "Recolor items"
 msgstr "Endurlita atriði"
+
+#: ../src/ui/widget/registered-widget.cpp:452
+#: ../src/ui/widget/registered-widget.cpp:463
+#, fuzzy
+#| msgid "Document cleanup"
+msgctxt "Undo"
+msgid "Document color changed"
+msgstr "Hreinsun á skjali"
 
 #: ../src/ui/widget/registered-widget.cpp:615
 msgid "Distance:"
@@ -37120,6 +38379,14 @@ msgstr "Engin útlína, miðjusmella fyrir svarta stroku"
 #: ../src/ui/widget/selected-style.cpp:68 ../src/ui/widget/style-swatch.cpp:248
 msgid "<b>Unset</b>"
 msgstr "<b>Óstillt</b>"
+
+#: ../src/ui/widget/selected-style.cpp:67 ../src/ui/widget/style-swatch.cpp:250
+msgid "Unset fill"
+msgstr "Afstilla fyllingu"
+
+#: ../src/ui/widget/selected-style.cpp:68 ../src/ui/widget/style-swatch.cpp:250
+msgid "Unset stroke"
+msgstr "Afstilla útlínu"
 
 #: ../src/ui/widget/selected-style.cpp:69
 #: ../src/ui/widget/selected-style.cpp:70
@@ -37207,54 +38474,93 @@ msgstr "Fylling:"
 
 #: ../src/ui/widget/selected-style.cpp:322
 #: ../src/ui/widget/selected-style.cpp:330
+#, fuzzy
+#| msgid "Make fill opaque"
+msgctxt "Undo"
 msgid "Make fill opaque"
 msgstr "Gera lit ógegnsæjan"
 
 #: ../src/ui/widget/selected-style.cpp:339
+#, fuzzy
+#| msgid "Apply last set color to fill"
+msgctxt "Undo"
 msgid "Apply last set color to fill"
 msgstr "Beita síðasta stillta lit á fyllingu"
 
 #: ../src/ui/widget/selected-style.cpp:348
+#, fuzzy
+#| msgid "Apply last set color to stroke"
+msgctxt "Undo"
 msgid "Apply last set color to stroke"
 msgstr "Beita síðasta stillta lit á útlínu"
 
 #: ../src/ui/widget/selected-style.cpp:356
+#, fuzzy
+#| msgid "Apply last selected color to fill"
+msgctxt "Undo"
 msgid "Apply last selected color to fill"
 msgstr "Beita síðasta valda lit á fyllingu"
 
 #: ../src/ui/widget/selected-style.cpp:364
+#, fuzzy
+#| msgid "Apply last selected color to stroke"
+msgctxt "Undo"
 msgid "Apply last selected color to stroke"
 msgstr "Beita síðasta valda lit á útlínu"
 
 #: ../src/ui/widget/selected-style.cpp:381
+#, fuzzy
+#| msgid "Invert fill"
+msgctxt "Undo"
 msgid "Invert fill"
 msgstr "Umhverfa fyllingu"
 
 #: ../src/ui/widget/selected-style.cpp:396
+#, fuzzy
+#| msgid "Invert stroke"
+msgctxt "Undo"
 msgid "Invert stroke"
 msgstr "Umhverfa útlínu"
 
 #: ../src/ui/widget/selected-style.cpp:405
+#, fuzzy
+#| msgid "White fill"
+msgctxt "Undo"
 msgid "White fill"
 msgstr "Hvít fylling"
 
 #: ../src/ui/widget/selected-style.cpp:414
+#, fuzzy
+#| msgid "White stroke"
+msgctxt "Undo"
 msgid "White stroke"
 msgstr "Hvít útlína"
 
 #: ../src/ui/widget/selected-style.cpp:423
+#, fuzzy
+#| msgid "Black fill"
+msgctxt "Undo"
 msgid "Black fill"
 msgstr "Svört fylling"
 
 #: ../src/ui/widget/selected-style.cpp:432
+#, fuzzy
+#| msgid "Black stroke"
+msgctxt "Undo"
 msgid "Black stroke"
 msgstr "Svört útlína"
 
 #: ../src/ui/widget/selected-style.cpp:472
+#, fuzzy
+#| msgid "Paste fill"
+msgctxt "Undo"
 msgid "Paste fill"
 msgstr "Líma fyllingu"
 
 #: ../src/ui/widget/selected-style.cpp:472
+#, fuzzy
+#| msgid "Paste stroke"
+msgctxt "Undo"
 msgid "Paste stroke"
 msgstr "Líma útlínu"
 
@@ -37317,6 +38623,9 @@ msgid "<b>Stroke Width</b>"
 msgstr "<b>Breidd útlínu</b>"
 
 #: ../src/ui/widget/selected-style.cpp:706
+#, fuzzy
+#| msgid "Change stroke width"
+msgctxt "Undo"
 msgid "Change stroke width"
 msgstr "Breyta breidd útlínu"
 
@@ -37370,6 +38679,10 @@ msgid "100% (Opaque)"
 msgstr "100% (ógegnsætt)"
 
 #: ../src/ui/widget/selected-style.cpp:1043
+#: ../src/ui/widget/selected-style.cpp:1093
+#, fuzzy
+#| msgid "Adjust alpha"
+msgctxt "Undo"
 msgid "Adjust alpha"
 msgstr "Aðlaga alfa-gegnsæi"
 
@@ -37385,6 +38698,10 @@ msgstr ""
 "litmettun, án breytilykla til að aðlaga litblæ"
 
 #: ../src/ui/widget/selected-style.cpp:1050
+#: ../src/ui/widget/selected-style.cpp:1096
+#, fuzzy
+#| msgid "Adjust saturation"
+msgctxt "Undo"
 msgid "Adjust saturation"
 msgstr "Aðlaga litmettun"
 
@@ -37400,6 +38717,10 @@ msgstr ""
 "án breytilykla til að aðlaga litblæ"
 
 #: ../src/ui/widget/selected-style.cpp:1057
+#: ../src/ui/widget/selected-style.cpp:1099
+#, fuzzy
+#| msgid "Adjust lightness"
+msgctxt "Undo"
 msgid "Adjust lightness"
 msgstr "Aðlaga ljósleika"
 
@@ -37415,6 +38736,10 @@ msgstr ""
 "án breytilykla til að aðlaga litblæ"
 
 #: ../src/ui/widget/selected-style.cpp:1064
+#: ../src/ui/widget/selected-style.cpp:1102
+#, fuzzy
+#| msgid "Adjust hue"
+msgctxt "Undo"
 msgid "Adjust hue"
 msgstr "Aðlaga litblæ"
 
@@ -37431,6 +38756,9 @@ msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:1167
 #: ../src/ui/widget/selected-style.cpp:1179
+#, fuzzy
+#| msgid "Adjust stroke width"
+msgctxt "Undo"
 msgid "Adjust stroke width"
 msgstr "Aðlaga breidd útlínu"
 
@@ -37523,14 +38851,23 @@ msgid "End Markers are drawn on the last node of a path or shape"
 msgstr "Endamerki eru teiknuð á síðasta hnút ferils eða forms"
 
 #: ../src/ui/widget/stroke-style.cpp:589
+#, fuzzy
+#| msgid "Set markers"
+msgctxt "Undo"
 msgid "Set markers"
 msgstr "Setja línumerki"
 
 #: ../src/ui/widget/stroke-style.cpp:637
+#, fuzzy
+#| msgid "Remove hairline stroke"
+msgctxt "Undo"
 msgid "Remove hairline stroke"
 msgstr "Fjarlægja stroku hárlínu"
 
 #: ../src/ui/widget/stroke-style.cpp:1027
+#, fuzzy
+#| msgid "Set stroke dash"
+msgctxt "Undo"
 msgid "Set stroke dash"
 msgstr "Setja strikun útlínu"
 
@@ -37641,10 +38978,16 @@ msgid "The content of the shape"
 msgstr "Endastaðsetning mjókkunarinnar"
 
 #: ../src/ui/widget/swatch-editor.cpp:53
+#, fuzzy
+#| msgid "Removed unused swatches"
+msgctxt "Undo"
 msgid "Removed unused swatches"
 msgstr "Fjarlægja ónotuð litasýni"
 
-#: ../src/ui/widget/swatch-editor.cpp:417 ../share/ui/dialog-swatches.glade:138
+#: ../src/ui/widget/swatch-editor.cpp:417
+#, fuzzy
+#| msgid "Import swatches"
+msgctxt "Undo"
 msgid "Import swatches"
 msgstr "Flytja inn litasýni"
 
@@ -37671,10 +39014,6 @@ msgstr "Opna skjal..."
 #: ../src/ui/widget/template-list.cpp:115
 msgid "<new template>"
 msgstr "<nýtt sniðmát>"
-
-#: ../src/ui/widget/textpath-popover.cpp:61
-msgid "Update textpath startOffset"
-msgstr ""
 
 #: ../src/util/font-collections.h:35
 msgid "Recently Used Fonts"
@@ -38364,14 +39703,23 @@ msgid "Symbols and Pictographs Extended-A"
 msgstr "Tákn og myndmerki viðauki-A"
 
 #: ../src/vanishing-point.cpp:113
+#, fuzzy
+#| msgid "Split vanishing points"
+msgctxt "Undo"
 msgid "Split vanishing points"
 msgstr "Kljúfa hvarfpunkta"
 
 #: ../src/vanishing-point.cpp:159
+#, fuzzy
+#| msgid "Merge vanishing points"
+msgctxt "Undo"
 msgid "Merge vanishing points"
 msgstr "Sameina hvarfpunkta"
 
 #: ../src/vanishing-point.cpp:226
+#, fuzzy
+#| msgid "3D box: Move vanishing point"
+msgctxt "Undo"
 msgid "3D box: Move vanishing point"
 msgstr "Þrívíddarkassi: Færa hvarfpunkt"
 
@@ -38413,6 +39761,9 @@ msgstr[1] ""
 "<b>Shift</b> til að aðskilja"
 
 #: ../src/widgets/sp-attribute-widget.cpp:222
+#, fuzzy
+#| msgid "Set attribute"
+msgctxt "Undo"
 msgid "Set attribute"
 msgstr "Setja eigindi"
 
@@ -38867,6 +40218,10 @@ msgstr "Hlaða inn litaspjaldi eða litasýnum"
 msgid "New swatch"
 msgstr "Nýtt litsýni"
 
+#: ../share/ui/dialog-swatches.glade:138
+msgid "Import swatches"
+msgstr "Flytja inn litasýni"
+
 #: ../share/ui/dialog-swatches.glade:151
 msgid "Show colors with names"
 msgstr "Sýna liti með nöfnum"
@@ -39249,6 +40604,10 @@ msgstr "Nýr textaliður"
 #: ../share/ui/dialog-xml.glade:52
 msgid "Duplicate node"
 msgstr "Tvöfalda hnút"
+
+#: ../share/ui/dialog-xml.glade:61
+msgid "Delete node"
+msgstr "Eyða hnút"
 
 #: ../share/ui/dialog-xml.glade:70
 msgid "Unindent node"
@@ -39883,6 +41242,10 @@ msgstr "Stefna eftir ferlinum"
 msgid "Fixed specified angle"
 msgstr "Tiltekið fast horn"
 
+#: ../share/ui/marker-popup.glade:290
+msgid "Flip marker horizontally"
+msgstr "Spegla línumerki lárétt"
+
 #: ../share/ui/marker-popup.glade:300
 msgid "Fixed angle"
 msgstr "Fast horn"
@@ -40292,6 +41655,10 @@ msgstr "Sýna stórar blaðsíðumerkingar"
 msgid "Show the big page labels below the page border."
 msgstr "Sýna stórar blaðsíðumerkingar neðan við jaðar síðunnar."
 
+#: ../share/ui/page-properties.glade:876
+msgid "Clip to page"
+msgstr "Afmarka við síðu"
+
 #: ../share/ui/page-properties.glade:878
 msgid "Anything that is not on a page will not be displayed"
 msgstr "Allt sem ekki er inni á síðu verður ekki birt"
@@ -40444,6 +41811,18 @@ msgstr "Jafna efri jaðra hluta við neðri jaðar festipunktsins"
 #: ../share/ui/align-and-distribute.ui:392
 msgid "Align text anchors vertically"
 msgstr "Jafna festingum texta lóðrétt"
+
+#: ../share/ui/align-and-distribute.ui:413
+msgid "Align"
+msgstr "Jafna"
+
+#: ../share/ui/align-and-distribute.ui:635
+msgid "Distribute"
+msgstr "Dreifa"
+
+#: ../share/ui/align-and-distribute.ui:777
+msgid "Rearrange"
+msgstr "Endurraða"
 
 #: ../share/ui/align-and-distribute.ui:801
 msgctxt "Abbreviation of Horizontal"
@@ -41087,6 +42466,14 @@ msgstr "_Lækka"
 msgid "Lower to _Bottom"
 msgstr "Setja _neðst"
 
+#: ../share/ui/menus.ui:904
+msgid "Rotate 90° CW"
+msgstr "Snúa 90° réttsælis"
+
+#: ../share/ui/menus.ui:910
+msgid "Rotate 90° CCW"
+msgstr "Snúa 90° rangsælis"
+
 #: ../share/ui/menus.ui:916
 msgid "Flip _Horizontal"
 msgstr "Spegla _lárétt"
@@ -41387,6 +42774,16 @@ msgstr "sía"
 #| msgid "Edit profile"
 msgid "Edit filter"
 msgstr "Breyta sniði"
+
+#: ../share/ui/object-properties.ui:333 ../share/ui/paint-attribute.ui:164
+msgid "Remove filter"
+msgstr "Fjarlægja síu"
+
+#: ../share/ui/object-properties.ui:341 ../share/ui/paint-attribute.ui:172
+#, fuzzy
+#| msgid "Add filter"
+msgid "Add blur filter"
+msgstr "Bæta við síu"
 
 #. Title for "Live path effects". It should be kept short or else it will push content.
 #: ../share/ui/object-properties.ui:355
@@ -41785,6 +43182,14 @@ msgstr "Jafna og dreifa..."
 #: ../share/ui/toolbar-commands.ui:571
 msgid "Preferences..."
 msgstr "Kjörstillingar..."
+
+#: ../share/ui/toolbar-connector.ui:30
+msgid "Make connectors avoid selected objects"
+msgstr "Láta tengilínur forðast valda hluti"
+
+#: ../share/ui/toolbar-connector.ui:45
+msgid "Make connectors ignore selected objects"
+msgstr "Láta tengilínur hundsa valda hluti"
 
 #: ../share/ui/toolbar-connector.ui:60
 msgid "Make connector orthogonal or polyline"
@@ -52323,6 +53728,232 @@ msgstr "Helmingur leturhæðar"
 msgid "Percentage"
 msgstr "Prósentuhlutfall"
 
+#~ msgid "Change gradient stop color"
+#~ msgstr "Breyta stopplit litstiguls"
+
+#~ msgid "Invert gradient colors"
+#~ msgstr "Umhverfa litum í litstigli"
+
+#~ msgid "Fixup broken links"
+#~ msgstr "Laga rofna tengla"
+
+#~ msgid "Change bool parameter"
+#~ msgstr "Skipta um bool-breytu"
+
+#~ msgid "Change color button parameter"
+#~ msgstr "Skipta um færibreytu llitahnapps"
+
+#~ msgid "Change font button parameter"
+#~ msgstr "Skipta um færibreytu leturhnapps"
+
+#~ msgid "Change point parameter"
+#~ msgstr "Skipta um breytu punkts"
+
+#~ msgid "Change random parameter"
+#~ msgstr "Skipta um slembna breytu"
+
+#~ msgid "up"
+#~ msgstr "upp"
+
+#~ msgid "down"
+#~ msgstr "niður"
+
+#~ msgid "Change text parameter"
+#~ msgstr "Skipta um textabreytu"
+
+#~ msgid "Change togglebutton parameter"
+#~ msgstr "Skipta um breytu víxlhnapps"
+
+#~ msgid "Change vector parameter"
+#~ msgstr "Skipta um færibreytu vigurs"
+
+#~ msgid "Change unit parameter"
+#~ msgstr "Skipta um einingarbreytu"
+
+#~ msgid "Toggle vanishing point"
+#~ msgstr "Víxla hvarfpunkti"
+
+#~ msgid "Toggle multiple vanishing points"
+#~ msgstr "Víxla mörgum hvarfpunktum"
+
+#~ msgid "Set marker orientation"
+#~ msgstr "Setja stefnu línumerkis"
+
+#~ msgid "Set marker size"
+#~ msgstr "Setja stærð línumerkis"
+
+#~ msgid "Set marker scale with stroke"
+#~ msgstr "Kvarða línumerki með stroku"
+
+#~ msgid "Set marker offset"
+#~ msgstr "Setja hliðrun línumerkis"
+
+#~ msgid "Set marker uniform scaling"
+#~ msgstr "Setja óreglulega kvörðun línumerkis"
+
+#~ msgid "Set marker opacity"
+#~ msgstr "Setja ógegnsæi merkis"
+
+#~ msgctxt "Undo action"
+#~ msgid "Raise"
+#~ msgstr "Hækka"
+
+#~ msgctxt "Undo action"
+#~ msgid "Lower"
+#~ msgstr "Lækka"
+
+#~ msgctxt "Action"
+#~ msgid "Clone"
+#~ msgstr "Klóna"
+
+#~ msgid "Grow"
+#~ msgstr "Vaxa"
+
+#~ msgid "Shrink"
+#~ msgstr "Minnka"
+
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Duplicate node"
+#~ msgstr "Tvöfalda hnút"
+
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Delete node"
+#~ msgstr "Eyða hnút"
+
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Raise node"
+#~ msgstr "Lyfta hnút"
+
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Lower node"
+#~ msgstr "Lækka hnút"
+
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Indent node"
+#~ msgstr "Draga inn hnút"
+
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Unindent node"
+#~ msgstr "Fjarlægja inndrátt hnútar"
+
+#~ msgid "Retract handles"
+#~ msgstr "Draga inn haldföng"
+
+#~ msgid "Make segments curves"
+#~ msgstr "Gera búta sveigða"
+
+#~ msgid "Add nodes"
+#~ msgstr "Bæta við hnútum"
+
+#~ msgid "Add extremum nodes"
+#~ msgstr "Bæta við hnútum á enda"
+
+#~ msgid "Duplicate nodes"
+#~ msgstr "Tvöfalda hnúta"
+
+#~ msgid "Copy nodes"
+#~ msgstr "Afrita hnúta"
+
+#~ msgid "Join nodes"
+#~ msgstr "Setja saman hnúta"
+
+#~ msgid "Break nodes"
+#~ msgstr "Rjúfa hnúta"
+
+#~ msgid "Delete nodes"
+#~ msgstr "Eyða hnútum"
+
+#~ msgid "Move nodes"
+#~ msgstr "Flytja hnúta"
+
+#~ msgid "Move nodes horizontally"
+#~ msgstr "Færa hnúta lárétt"
+
+#~ msgid "Move nodes vertically"
+#~ msgstr "Færa hnúta lóðrétt"
+
+#~ msgid "Rotate nodes"
+#~ msgstr "Snúa hnútum"
+
+#~ msgid "Scale nodes uniformly"
+#~ msgstr "Kvarða hnúta jafnt"
+
+#~ msgid "Scale nodes"
+#~ msgstr "Kvarða hnúta"
+
+#~ msgid "Scale nodes horizontally"
+#~ msgstr "Kvarða hnúta lárétt"
+
+#~ msgid "Scale nodes vertically"
+#~ msgstr "Kvarða hnúta lóðrétt"
+
+#~ msgid "Skew nodes horizontally"
+#~ msgstr "Skekkja hnúta lárétt"
+
+#~ msgid "Skew nodes vertically"
+#~ msgstr "Skekkja hnúta lóðrétt"
+
+#~ msgid "Flip nodes horizontally"
+#~ msgstr "Spegla hnútum lárétt"
+
+#~ msgid "Flip nodes vertically"
+#~ msgstr "Spegla hnútum lóðrétt"
+
+#~ msgid "Add node"
+#~ msgstr "Bæta við hnút"
+
+#~ msgid "Scale handle"
+#~ msgstr "Kvarða haldfang"
+
+#~ msgid "Rotate handle"
+#~ msgstr "Snúa haldfangi"
+
+#~ msgid "Cycle node type"
+#~ msgstr "Fletta í gegnum tegundir hnúta"
+
+#~ msgid "Drag handle"
+#~ msgstr "Draga haldfang"
+
+#~ msgid "Retract handle"
+#~ msgstr "Draga haldfang inn"
+
+#~ msgid "3D Box: Change perspective (angle of infinite axis)"
+#~ msgstr "3D kassi: Breyta fjarvídd (horn óendanlegs áss um hvarfpunkt)"
+
+#~ msgid "Set connector type: orthogonal"
+#~ msgstr "Stilltu tegund tengilínu: hornrétt"
+
+#~ msgid "Set connector type: polyline"
+#~ msgstr "Stilltu tegund tengilínu: fjöllína"
+
+#~ msgid "Change connector curvature"
+#~ msgstr "Breyta sveigju á tengilínu"
+
+#~ msgid "Change connector spacing"
+#~ msgstr "Breyta millibili tengilína"
+
+#~ msgid "Arrange connector network"
+#~ msgstr "Laga til tengilínunet"
+
+#, fuzzy
+#~| msgid "Set Fill"
+#~ msgid "Set fill"
+#~ msgstr "Setja fyllingu"
+
+#, fuzzy
+#~| msgid "Set Stroke"
+#~ msgid "Set stroke"
+#~ msgstr "Setja útlínu"
+
+#~ msgid "Change blur/blend filter"
+#~ msgstr "Breyta móðunar-/blöndunarsíu"
+
+#~ msgid "Change isolation"
+#~ msgstr "Breyta einangrun"
+
+#~ msgid "changed Item color"
+#~ msgstr "skipt um lit atriðis"
+
 #~ msgid "All Effects"
 #~ msgstr "Allar sjónbrellur"
 
@@ -53329,9 +54960,6 @@ msgstr "Prósentuhlutfall"
 
 #~ msgid "Portable Network Graphic (*.png)"
 #~ msgstr "Portable Network Graphic (*.png)"
-
-#~ msgid "Move item down"
-#~ msgstr "Færa atriði niður"
 
 #~ msgid "(invalid UTF-8 string)"
 #~ msgstr "(ógildur UTF-8-strengur)"

@@ -32,7 +32,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-01-05 01:26+0000\n"
+"POT-Creation-Date: 2026-01-12 01:26+0000\n"
 "PO-Revision-Date: 2025-02-22 16:14+0200\n"
 "Last-Translator: \n"
 "Language-Team: Catalan <gnome@llistes.softcatala.org>\n"
@@ -7864,18 +7864,23 @@ msgid "Show or hide all dialogs"
 msgstr "Mostra o oculta tots els diàlegs"
 
 #: ../src/actions/actions-edit-document.cpp:59
-#: ../src/actions/actions-edit-document.cpp:96
 #: ../src/selection-chemistry.cpp:4230
+#, fuzzy
+#| msgid "Fit Page to Drawing"
+msgctxt "Undo"
 msgid "Fit Page to Drawing"
 msgstr "Ajusta la pàgina al dibuix"
 
 #: ../src/actions/actions-edit-document.cpp:70
+#, fuzzy
+#| msgid "Changed default display unit"
+msgctxt "Undo"
 msgid "Changed default display unit"
 msgstr "S'ha canviat la unitat de visualització per defecte"
 
 #: ../src/actions/actions-edit-document.cpp:79
-#: ../share/ui/page-properties.glade:876
 #, fuzzy
+msgctxt "Undo"
 msgid "Clip to page"
 msgstr "Retalla a la pàgina"
 
@@ -7887,7 +7892,7 @@ msgctxt "Action Section"
 msgid "Edit Document"
 msgstr "Actualitza el document"
 
-#: ../src/actions/actions-edit-document.cpp:92 ../src/object/sp-guide.cpp:289
+#: ../src/actions/actions-edit-document.cpp:92
 #, fuzzy
 msgid "Create Guides Around the Current Page"
 msgstr "Crea guies al voltant de la pàgina actual"
@@ -7918,14 +7923,17 @@ msgstr "Mostra totes les guies"
 msgid "Toggle visibility of all guides in the document"
 msgstr "Commuta la visibilitat de totes les guies en el document"
 
-#: ../src/actions/actions-edit-document.cpp:95 ../src/object/sp-guide.cpp:301
-#: ../share/ui/menus.ui:345
+#: ../src/actions/actions-edit-document.cpp:95 ../share/ui/menus.ui:345
 msgid "Delete All Guides"
 msgstr "Suprimeix totes les guies"
 
 #: ../src/actions/actions-edit-document.cpp:95
 msgid "Delete all the guides in the document"
 msgstr "Suprimeix totes les guies del document"
+
+#: ../src/actions/actions-edit-document.cpp:96
+msgid "Fit Page to Drawing"
+msgstr "Ajusta la pàgina al dibuix"
 
 #: ../src/actions/actions-edit-document.cpp:96
 msgid "Fit the page to the drawing"
@@ -7960,7 +7968,7 @@ msgid "Edit"
 msgstr "Edita"
 
 #: ../src/actions/actions-edit-window.cpp:65
-#: ../src/selection-chemistry.cpp:1297 ../share/ui/toolbar-commands.ui:223
+#: ../share/ui/toolbar-commands.ui:223
 msgid "Paste"
 msgstr "Enganxa"
 
@@ -7991,8 +7999,9 @@ msgstr "Paràmetre següent de l'efecte de camí"
 msgid "Show next editable path effect parameter"
 msgstr "Mostra el paràmetre d'edició de camí següent"
 
-#: ../src/actions/actions-edit.cpp:164 ../src/actions/actions-edit.cpp:313
+#: ../src/actions/actions-edit.cpp:164
 #, fuzzy
+msgctxt "Undo"
 msgid "Duplicate and Transform"
 msgstr "Duplica i transforma"
 
@@ -8126,7 +8135,6 @@ msgstr ""
 "l'objecte copiat"
 
 #: ../src/actions/actions-edit.cpp:312 ../src/filter-enums.cpp:96
-#: ../src/selection-chemistry.cpp:597 ../src/selection-chemistry.cpp:601
 #: ../share/ui/dialog-livepatheffect-item.glade:7
 #: ../share/ui/toolbar-commands.ui:327
 msgid "Duplicate"
@@ -8135,6 +8143,11 @@ msgstr "Duplica"
 #: ../src/actions/actions-edit.cpp:312
 msgid "Duplicate Selected Objects"
 msgstr "Duplica els objectes seleccionats"
+
+#: ../src/actions/actions-edit.cpp:313
+#, fuzzy
+msgid "Duplicate and Transform"
+msgstr "Duplica i transforma"
 
 #: ../src/actions/actions-edit.cpp:313
 #, fuzzy
@@ -8205,8 +8218,7 @@ msgstr ""
 "Crea un nou camí, aplica «clona el camí original (LPE)», i referencia'l al "
 "camí seleccionat"
 
-#: ../src/actions/actions-edit.cpp:320 ../src/selection-chemistry.cpp:379
-#: ../src/ui/dialog/color-item.cpp:369 ../src/ui/tools/text-tool.cpp:912
+#: ../src/actions/actions-edit.cpp:320 ../src/ui/dialog/color-item.cpp:369
 msgid "Delete"
 msgstr "Suprimeix"
 
@@ -8247,11 +8259,11 @@ msgstr "Suprimeix els efectes de camí de la selecció"
 msgid "Swap fill and stroke"
 msgstr "Intercanvia emplenat i traç"
 
-#: ../src/actions/actions-edit.cpp:324 ../src/selection-chemistry.cpp:4076
+#: ../src/actions/actions-edit.cpp:324
 msgid "Swap fill and stroke of an object"
 msgstr "Intercanvia l'emplenat i el traç d'un objecte"
 
-#: ../src/actions/actions-edit.cpp:325 ../src/selection-chemistry.cpp:4005
+#: ../src/actions/actions-edit.cpp:325
 msgid "Fit Page to Selection"
 msgstr "Ajusta la pàgina a la selecció"
 
@@ -8259,8 +8271,7 @@ msgstr "Ajusta la pàgina a la selecció"
 msgid "Fit the page to the current selection"
 msgstr "Ajusta la pàgina a la selecció actual"
 
-#: ../src/actions/actions-edit.cpp:326 ../src/selection-chemistry.cpp:3695
-#: ../src/ui/widget/color-notebook.cpp:175
+#: ../src/actions/actions-edit.cpp:326 ../src/ui/widget/color-notebook.cpp:175
 #, fuzzy
 #| msgctxt "Palette"
 #| msgid "Chameleon 1"
@@ -8381,6 +8392,13 @@ msgid_plural "%s bytes added!"
 msgstr[0] "%s byte afegit!"
 msgstr[1] "%s bytes afegits!"
 
+#: ../src/actions/actions-element-image.cpp:193
+#, fuzzy
+#| msgid "Images"
+msgctxt "Undo"
+msgid "Crop Images"
+msgstr "Imatges"
+
 #: ../src/actions/actions-element-image.cpp:195
 #, fuzzy
 msgid "No images cropped!"
@@ -8436,13 +8454,16 @@ msgid "Select file(s) to import"
 msgstr "Seleccioneu el fitxer per a importar"
 
 #: ../src/actions/actions-file-window.cpp:97
-#: ../src/actions/actions-file-window.cpp:154 ../src/file.cpp:705
+#: ../src/actions/actions-file-window.cpp:154
 #: ../src/ui/dialog/command-palette.cpp:215
 #: ../src/ui/dialog/inkscape-preferences.cpp:3146
 msgid "Import"
 msgstr "Importa"
 
 #: ../src/actions/actions-file-window.cpp:120
+#, fuzzy
+#| msgid "Clean up document"
+msgctxt "Undo"
 msgid "Clean up document"
 msgstr "Neteja el document"
 
@@ -8579,6 +8600,7 @@ msgstr "Tanca la finestra (excepte l'última finestra)"
 
 #: ../src/actions/actions-file.cpp:90
 #, fuzzy
+msgctxt "Undo"
 msgid "Replace file contents"
 msgstr "Substitueix el contingut del fitxer"
 
@@ -8721,41 +8743,49 @@ msgstr "ca"
 
 #: ../src/actions/actions-hide-lock.cpp:82
 #, fuzzy
+msgctxt "Undo"
 msgid "Unhid all objects in the current layer"
 msgstr "Mostra tots els objectes de la capa actual"
 
 #: ../src/actions/actions-hide-lock.cpp:96
 #, fuzzy
+msgctxt "Undo"
 msgid "Unlocked all objects in the current layer"
 msgstr "Desbloca tots els objectes de la capa actual"
 
 #: ../src/actions/actions-hide-lock.cpp:119
 #, fuzzy
+msgctxt "Undo"
 msgid "Unhid selected items and their descendents."
 msgstr "No mostris els elements seleccionats ni els seus descendents."
 
 #: ../src/actions/actions-hide-lock.cpp:142
 #, fuzzy
+msgctxt "Undo"
 msgid "Unlocked selected items and their descendents."
 msgstr "Elements seleccionats desbloquejats i els seus descendents."
 
 #: ../src/actions/actions-hide-lock.cpp:165
 #, fuzzy
+msgctxt "Undo"
 msgid "Hid selected items."
 msgstr "Amaga els elements seleccionats."
 
 #: ../src/actions/actions-hide-lock.cpp:165
 #, fuzzy
+msgctxt "Undo"
 msgid "Unhid selected items."
 msgstr "No mostris els elements seleccionats."
 
 #: ../src/actions/actions-hide-lock.cpp:189
 #, fuzzy
+msgctxt "Undo"
 msgid "Locked selected items."
 msgstr "Elements seleccionats bloquejats."
 
 #: ../src/actions/actions-hide-lock.cpp:189
 #, fuzzy
+msgctxt "Undo"
 msgid "Unlocked selected items."
 msgstr "Elements seleccionats desbloquejats."
 
@@ -8846,7 +8876,10 @@ msgstr "Desbloqueja tots els elements dins dels objectes seleccionats"
 
 #: ../src/actions/actions-layer.cpp:64
 #: ../src/ui/dialog/layer-properties.cpp:160
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:500
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:502
+#, fuzzy
+#| msgid "Add layer"
+msgctxt "Undo"
 msgid "Add layer"
 msgstr "Afegeix capa"
 
@@ -8856,6 +8889,9 @@ msgid "New layer created."
 msgstr "S'ha creat una capa nova."
 
 #: ../src/actions/actions-layer.cpp:76
+#, fuzzy
+#| msgid "Duplicate layer"
+msgctxt "Undo"
 msgid "Duplicate layer"
 msgstr "Duplica la capa"
 
@@ -8873,6 +8909,9 @@ msgid "No current layer."
 msgstr "Cap capa."
 
 #: ../src/actions/actions-layer.cpp:128
+#, fuzzy
+#| msgid "Delete layer"
+msgctxt "Undo"
 msgid "Delete layer"
 msgstr "Suprimeix la capa"
 
@@ -8881,31 +8920,50 @@ msgid "Deleted layer."
 msgstr "S'ha suprimit la capa."
 
 #: ../src/actions/actions-layer.cpp:150
+#, fuzzy
+#| msgid "Hide all layers"
+msgctxt "Undo"
 msgid "Hide all layers"
 msgstr "Amaga totes les capes"
 
 #: ../src/actions/actions-layer.cpp:158
+#, fuzzy
+#| msgid "Show all layers"
+msgctxt "Undo"
 msgid "Show all layers"
 msgstr "Mostra totes les capes"
 
 #: ../src/actions/actions-layer.cpp:184 ../src/ui/dialog/objects.cpp:1274
 #, fuzzy
+msgctxt "Undo"
 msgid "Hide other layers"
 msgstr "Amaga altres capes"
 
 #: ../src/actions/actions-layer.cpp:193
+#, fuzzy
+#| msgid "Lock all layers"
+msgctxt "Undo"
 msgid "Lock all layers"
 msgstr "Bloqueja totes les capes"
 
 #: ../src/actions/actions-layer.cpp:201
+#, fuzzy
+#| msgid "Unlock all layers"
+msgctxt "Undo"
 msgid "Unlock all layers"
 msgstr "Desbloca totes les capes"
 
 #: ../src/actions/actions-layer.cpp:227 ../src/ui/dialog/objects.cpp:1368
+#, fuzzy
+#| msgid "Lock other layers"
+msgctxt "Undo"
 msgid "Lock other layers"
 msgstr "Bloca altres capes"
 
 #: ../src/actions/actions-layer.cpp:239
+#, fuzzy
+#| msgid "Switch to next layer"
+msgctxt "Undo"
 msgid "Switch to next layer"
 msgstr "Ves a la capa següent"
 
@@ -8918,6 +8976,9 @@ msgid "Cannot go past last layer."
 msgstr "No es pot anar més enllà de la darrera capa."
 
 #: ../src/actions/actions-layer.cpp:254
+#, fuzzy
+#| msgid "Switch to previous layer"
+msgctxt "Undo"
 msgid "Switch to previous layer"
 msgstr "Ves a la capa anterior"
 
@@ -8935,6 +8996,9 @@ msgid "Raised layer <b>%s</b>."
 msgstr "S'ha pujat la capa <b>%s</b>."
 
 #: ../src/actions/actions-layer.cpp:306
+#, fuzzy
+#| msgid "Layer to top"
+msgctxt "Undo"
 msgid "Layer to top"
 msgstr "Capa al capdamunt"
 
@@ -8944,6 +9008,9 @@ msgid "Cannot move layer any further."
 msgstr "No es pot moure més la capa en aquesta direcció."
 
 #: ../src/actions/actions-layer.cpp:337
+#, fuzzy
+#| msgid "Raise layer"
+msgctxt "Undo"
 msgid "Raise layer"
 msgstr "Puja la capa"
 
@@ -8953,18 +9020,30 @@ msgid "Lowered layer <b>%s</b>."
 msgstr "S'ha baixat la capa <b>%s</b>."
 
 #: ../src/actions/actions-layer.cpp:364
+#, fuzzy
+#| msgid "Lower layer"
+msgctxt "Undo"
 msgid "Lower layer"
 msgstr "Baixa la capa"
 
 #: ../src/actions/actions-layer.cpp:391
+#, fuzzy
+#| msgid "Layer to bottom"
+msgctxt "Undo"
 msgid "Layer to bottom"
 msgstr "Capa al capdavall"
 
 #: ../src/actions/actions-layer.cpp:414
+#, fuzzy
+#| msgid "Layer to group"
+msgctxt "Undo"
 msgid "Layer to group"
 msgstr "Capa a agrupar"
 
 #: ../src/actions/actions-layer.cpp:433
+#, fuzzy
+#| msgid "Group to layer"
+msgctxt "Undo"
 msgid "Group to layer"
 msgstr "Agrupa a la capa"
 
@@ -9103,7 +9182,6 @@ msgid "Move Selection to Layer..."
 msgstr "Mou la selecció a la capa..."
 
 #: ../src/actions/actions-layer.cpp:494
-#: ../src/ui/dialog/layer-properties.cpp:169
 msgid "Move selection to layer"
 msgstr "Mou la selecció a la capa"
 
@@ -9239,24 +9317,31 @@ msgstr "Distribueix verticalment els nodes seleccionats"
 
 #: ../src/actions/actions-object-align.cpp:267
 #: ../src/actions/actions-object-align.cpp:569
-#: ../share/ui/align-and-distribute.ui:413
+#, fuzzy
+#| msgid "Align"
+msgctxt "Undo"
 msgid "Align"
 msgstr "Alinea"
 
 #: ../src/actions/actions-object-align.cpp:386
 #: ../src/actions/actions-object-align.cpp:462
-#: ../share/ui/align-and-distribute.ui:635
+#, fuzzy
+#| msgid "Distribute"
+msgctxt "Undo"
 msgid "Distribute"
 msgstr "Distribueix"
 
 #: ../src/actions/actions-object-align.cpp:730
-#: ../share/ui/align-and-distribute.ui:777
+#, fuzzy
+#| msgid "Rearrange"
+msgctxt "Undo"
 msgid "Rearrange"
 msgstr "Reorganitza"
 
 #: ../src/actions/actions-object-align.cpp:765
-#: ../src/actions/actions-object-align.cpp:808
-#: ../share/ui/align-and-distribute.ui:845
+#, fuzzy
+#| msgid "Remove overlaps"
+msgctxt "Undo"
 msgid "Remove overlaps"
 msgstr "Suprimeix les superposicions"
 
@@ -9588,6 +9673,11 @@ msgid "Unclump objects: try to equalize edge-to-edge distances"
 msgstr "Separa els objectes: intenta igualar les distàncies de punta a punta"
 
 #: ../src/actions/actions-object-align.cpp:808
+#: ../share/ui/align-and-distribute.ui:845
+msgid "Remove overlaps"
+msgstr "Suprimeix les superposicions"
+
+#: ../src/actions/actions-object-align.cpp:808
 #, fuzzy
 msgid ""
 "Remove overlaps between objects: requires two comma separated numbers "
@@ -9634,51 +9724,74 @@ msgstr "Introduïu dos números separats per comes: horitzontal, vertical"
 #: ../src/actions/actions-object.cpp:156
 #, fuzzy
 #| msgid "Align and distribute objects"
+msgctxt "Undo"
 msgid "Action remove attribute from objects"
 msgstr "Alinea i distribueix els objectes"
 
 #: ../src/actions/actions-object.cpp:176
 #, fuzzy
 #| msgid "move cursor out of object"
+msgctxt "Undo"
 msgid "Action remove property from objects"
 msgstr "mou el cursor fora de l'objecte"
 
 #: ../src/actions/actions-object.cpp:266
+#, fuzzy
+#| msgid "Set clipping path"
+msgctxt "Undo"
 msgid "Set clipping path"
 msgstr "Estableix el camí de retall"
 
 #: ../src/actions/actions-object.cpp:277
 #, fuzzy
+msgctxt "Undo"
 msgid "Set Inverse Clip(LPE)"
 msgstr "Estableix el clip invers (LPE)"
 
 #: ../src/actions/actions-object.cpp:288
+#, fuzzy
+#| msgid "Release clipping path"
+msgctxt "Undo"
 msgid "Release clipping path"
 msgstr "Allibera el camí de retall"
 
 #: ../src/actions/actions-object.cpp:306
+#, fuzzy
+#| msgid "Set mask"
+msgctxt "Undo"
 msgid "Set mask"
 msgstr "Estableix la màscara"
 
 #: ../src/actions/actions-object.cpp:317
 #, fuzzy
+msgctxt "Undo"
 msgid "Set Inverse Mask (LPE)"
 msgstr "Estableix la màscara inversa (LPE)"
 
 #: ../src/actions/actions-object.cpp:328
+#, fuzzy
+#| msgid "Release mask"
+msgctxt "Undo"
 msgid "Release mask"
 msgstr "Treu la màscara"
 
 #: ../src/actions/actions-object.cpp:371
+#, fuzzy
+#| msgid "Flip horizontally"
+msgctxt "Undo"
 msgid "Flip horizontally"
 msgstr "Volteja horitzontalment"
 
 #: ../src/actions/actions-object.cpp:394
+#, fuzzy
+#| msgid "Flip vertically"
+msgctxt "Undo"
 msgid "Flip vertically"
 msgstr "Volteja verticalment"
 
 #: ../src/actions/actions-object.cpp:422
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove Live Path Effect"
 msgstr "Elimina l'efecte de camí viu"
 
@@ -9686,6 +9799,9 @@ msgstr "Elimina l'efecte de camí viu"
 #: ../src/ui/dialog/livepatheffect-editor.cpp:490
 #: ../src/ui/dialog/livepatheffect-editor.cpp:498
 #: ../src/ui/dialog/object-attributes.cpp:135
+#, fuzzy
+#| msgid "Create and apply path effect"
+msgctxt "Undo"
 msgid "Create and apply path effect"
 msgstr "Crea un efecte de camí i aplica'l"
 
@@ -10304,6 +10420,32 @@ msgstr ""
 msgid "Enter integer for PNG antialiasing level (0 (none) to 3 (best))"
 msgstr ""
 
+#: ../src/actions/actions-pages.cpp:30
+#, fuzzy
+#| msgid "Automatic"
+msgctxt "Undo"
+msgid "New Automatic Page"
+msgstr "Automàtic"
+
+#: ../src/actions/actions-pages.cpp:47 ../src/ui/tools/pages-tool.cpp:433
+#, fuzzy
+#| msgid "Delete Page"
+msgctxt "Undo"
+msgid "Delete Page"
+msgstr "Suprimeix la pàgina"
+
+#: ../src/actions/actions-pages.cpp:65
+#, fuzzy
+msgctxt "Undo"
+msgid "Shift Page Backwards"
+msgstr "Mou la pàgina cap enrere"
+
+#: ../src/actions/actions-pages.cpp:75
+#, fuzzy
+msgctxt "Undo"
+msgid "Shift Page Forwards"
+msgstr "Mou la pàgina endavant"
+
 #: ../src/actions/actions-pages.cpp:95
 #: ../src/actions/actions-selection-object.cpp:145
 #, fuzzy
@@ -10360,6 +10502,20 @@ msgstr "Crea una pàgina i centra la vista sobre ella"
 msgid "Delete the selected page and center view on next page"
 msgstr "Suprimeix la pàgina seleccionada i centra la vista a la pàgina següent"
 
+#: ../src/actions/actions-paths.cpp:112
+#, fuzzy
+#| msgid "Fracture"
+msgctxt "Undo"
+msgid "Fracture"
+msgstr "Fractura"
+
+#: ../src/actions/actions-paths.cpp:121
+#, fuzzy
+#| msgid "Flatten"
+msgctxt "Undo"
+msgid "Flatten"
+msgstr "Aplana"
+
 #: ../src/actions/actions-paths.cpp:244
 #, fuzzy
 #| msgid "Path"
@@ -10367,7 +10523,7 @@ msgctxt "Action Section"
 msgid "Path"
 msgstr "Camí"
 
-#: ../src/actions/actions-paths.cpp:249 ../src/path/path-boolop.cpp:48
+#: ../src/actions/actions-paths.cpp:249
 msgid "Union"
 msgstr "Unió"
 
@@ -10376,7 +10532,7 @@ msgid "Create union of selected paths"
 msgstr "Crea una unió de camins seleccionats"
 
 #: ../src/actions/actions-paths.cpp:250
-#: ../src/extension/internal/filter/color.h:1592 ../src/path/path-boolop.cpp:58
+#: ../src/extension/internal/filter/color.h:1592
 msgid "Difference"
 msgstr "Resta"
 
@@ -10384,7 +10540,7 @@ msgstr "Resta"
 msgid "Create difference of selected paths (bottom minus top)"
 msgstr "Crea la resta dels camins seleccionats (inferior menys superior)"
 
-#: ../src/actions/actions-paths.cpp:251 ../src/path/path-boolop.cpp:53
+#: ../src/actions/actions-paths.cpp:251
 msgid "Intersection"
 msgstr "Intersecció"
 
@@ -10393,7 +10549,7 @@ msgid "Create intersection of selected paths"
 msgstr "Crea una intersecció dels camins seleccionats"
 
 #: ../src/actions/actions-paths.cpp:252
-#: ../src/extension/internal/filter/color.h:1601 ../src/path/path-boolop.cpp:63
+#: ../src/extension/internal/filter/color.h:1601
 msgid "Exclusion"
 msgstr "Exclusió"
 
@@ -10405,7 +10561,7 @@ msgstr ""
 "Crea una exclusió dels camins seleccionats (les parts que pertanyen només a "
 "un camí)"
 
-#: ../src/actions/actions-paths.cpp:253 ../src/path/path-boolop.cpp:68
+#: ../src/actions/actions-paths.cpp:253
 msgid "Division"
 msgstr "Divisió"
 
@@ -10421,7 +10577,7 @@ msgstr "Retalla el camí"
 msgid "Cut the bottom path's stroke into pieces, removing fill"
 msgstr "Retalla el traç del camí inferior en trossos i en suprimeix l'emplenat"
 
-#: ../src/actions/actions-paths.cpp:255 ../src/path-chemistry.cpp:189
+#: ../src/actions/actions-paths.cpp:255
 msgid "Combine"
 msgstr "Combina"
 
@@ -10476,7 +10632,6 @@ msgstr "Crea un objecte d'emplenat utilitzat els camins seleccionats"
 #: ../src/extension/internal/filter/paint.h:494
 #: ../src/extension/internal/filter/paint.h:592
 #: ../src/extension/internal/filter/paint.h:973
-#: ../src/path/path-object-set.cpp:129
 msgid "Simplify"
 msgstr "Simplifica"
 
@@ -10575,31 +10730,50 @@ msgid "Remove selected objects when shape building is completed"
 msgstr ""
 
 #: ../src/actions/actions-selection-object.cpp:37
+#, fuzzy
+#| msgctxt "Verb"
+#| msgid "Group"
+msgctxt "Undo"
+msgid "Group"
+msgstr "Agrupa"
+
+#: ../src/actions/actions-selection-object.cpp:46
+#: ../src/selection-chemistry.cpp:942
+#, fuzzy
+#| msgid "Ungroup"
+msgctxt "Undo"
+msgid "Ungroup"
+msgstr "Desagrupa"
+
+#: ../src/actions/actions-selection-object.cpp:69
+#, fuzzy
+#| msgid "Anchor"
+msgctxt "Undo"
+msgid "Anchor"
+msgstr "Àncora"
+
+#: ../src/actions/actions-selection-object.cpp:141
+#: ../src/ui/dialog/document-properties.cpp:563
+#, fuzzy
+#| msgid "Resize page to fit"
+msgctxt "Undo"
+msgid "Resize page to fit"
+msgstr "Redimensiona la pàgina per a ajustar-la"
+
 #: ../src/actions/actions-selection-object.cpp:150
 #: ../share/ui/toolbar-commands.ui:388
 msgctxt "Verb"
 msgid "Group"
 msgstr "Agrupa"
 
-#: ../src/actions/actions-selection-object.cpp:46
-#: ../src/actions/actions-selection-object.cpp:151
-#: ../src/selection-chemistry.cpp:942 ../share/ui/toolbar-commands.ui:406
-msgid "Ungroup"
-msgstr "Desagrupa"
-
-#: ../src/actions/actions-selection-object.cpp:69
-#: ../src/ui/dialog/object-attributes.cpp:1091
-msgid "Anchor"
-msgstr "Àncora"
-
-#: ../src/actions/actions-selection-object.cpp:141
-#: ../src/ui/dialog/document-properties.cpp:563
-msgid "Resize page to fit"
-msgstr "Redimensiona la pàgina per a ajustar-la"
-
 #: ../src/actions/actions-selection-object.cpp:150
 msgid "Group selected objects"
 msgstr "Agrupa els objectes seleccionats"
+
+#: ../src/actions/actions-selection-object.cpp:151
+#: ../share/ui/toolbar-commands.ui:406
+msgid "Ungroup"
+msgstr "Desagrupa"
 
 #: ../src/actions/actions-selection-object.cpp:151
 msgid "Ungroup selected objects"
@@ -11077,7 +11251,7 @@ msgstr "Text"
 msgid "Put on Path"
 msgstr "Posa al camí"
 
-#: ../src/actions/actions-text.cpp:75 ../src/text-chemistry.cpp:170
+#: ../src/actions/actions-text.cpp:75
 msgid "Put text on path"
 msgstr "Posa el text en el camí"
 
@@ -11085,7 +11259,7 @@ msgstr "Posa el text en el camí"
 msgid "Remove from Path"
 msgstr "Elimina del camí"
 
-#: ../src/actions/actions-text.cpp:76 ../src/text-chemistry.cpp:200
+#: ../src/actions/actions-text.cpp:76
 msgid "Remove text from path"
 msgstr "Suprimeix el text del camí"
 
@@ -11373,9 +11547,18 @@ msgid "Toggle between Dropper tool and last used tool"
 msgstr "Commuta entre l'eina comptagotes i l'última eina usada"
 
 #: ../src/actions/actions-transform.cpp:126
-#: ../src/actions/actions-transform.cpp:156
+#, fuzzy
+#| msgid "Reapply Transforms"
+msgctxt "Undo"
 msgid "Reapply Transforms"
 msgstr "Torna a aplicar les transformacions"
+
+#: ../src/actions/actions-transform.cpp:135
+#, fuzzy
+#| msgid "Rotate 90° CW"
+msgctxt "Undo"
+msgid "Rotate Page"
+msgstr "Gira 90° sentit horari"
 
 #: ../src/actions/actions-transform.cpp:138
 #, fuzzy
@@ -11393,8 +11576,7 @@ msgid "Translate selected objects (dx,dy)"
 msgstr "Tradueix els objectes seleccionats (dx,dy)"
 
 #: ../src/actions/actions-transform.cpp:144
-#: ../src/actions/actions-transform.cpp:149 ../src/selection.cpp:269
-#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
+#: ../src/actions/actions-transform.cpp:149
 msgid "Rotate"
 msgstr "Gira"
 
@@ -11404,11 +11586,10 @@ msgstr "Gira els objectes seleccionats per graus"
 
 #: ../src/actions/actions-transform.cpp:145
 #: ../src/live_effects/lpe-measure-segments.cpp:84
-#: ../src/live_effects/lpe-sketch.cpp:55 ../src/seltrans.cpp:488
-#: ../src/ui/dialog/transformation.cpp:816
-#: ../share/ui/page-properties.glade:404 ../share/ui/pattern-edit.glade:272
-#: ../share/ui/toolbar-measure.ui:82 ../share/ui/toolbar-pencil.ui:244
-#: ../share/ui/toolbar-spray.ui:197 ../share/extensions/interp_att_g.inx:10
+#: ../src/live_effects/lpe-sketch.cpp:55 ../share/ui/page-properties.glade:404
+#: ../share/ui/pattern-edit.glade:272 ../share/ui/toolbar-measure.ui:82
+#: ../share/ui/toolbar-pencil.ui:244 ../share/ui/toolbar-spray.ui:197
+#: ../share/extensions/interp_att_g.inx:10
 msgid "Scale"
 msgstr "Escala"
 
@@ -11505,6 +11686,10 @@ msgstr "Suprimeix les transformacions"
 #: ../src/actions/actions-transform.cpp:155
 msgid "Remove any transforms from selected objects"
 msgstr "Suprimeix qualsevol transformació dels objectes seleccionats"
+
+#: ../src/actions/actions-transform.cpp:156
+msgid "Reapply Transforms"
+msgstr "Torna a aplicar les transformacions"
 
 #: ../src/actions/actions-transform.cpp:156
 msgid "Reapply the last transformation to the selection"
@@ -12320,11 +12505,17 @@ msgid "<b>Current layer is locked</b>. Unlock it to be able to draw on it."
 msgstr "<b>La capa actual està blocada</b>. Desbloqueu-la per a dibuixar-hi."
 
 #: ../src/desktop-events.cpp:244
+#, fuzzy
+#| msgid "Move guide"
+msgctxt "Undo"
 msgid "Move guide"
 msgstr "Mou la guia"
 
 #: ../src/desktop-events.cpp:253 ../src/desktop-events.cpp:310
 #: ../src/ui/dialog/guides.cpp:147
+#, fuzzy
+#| msgid "Delete guide"
+msgctxt "Undo"
 msgid "Delete guide"
 msgstr "Suprimeix la guia"
 
@@ -12760,12 +12951,16 @@ msgid "OK"
 msgstr "D'acord"
 
 #: ../src/document-update.cpp:633
+#, fuzzy
+#| msgid "Update Document"
+msgctxt "Undo"
 msgid "Update Document"
 msgstr "Actualitza el document"
 
 #: ../src/document-update.cpp:761
 #, fuzzy
 #| msgid "Convert Dashes to Path"
+msgctxt "Undo"
 msgid "Convert Pages to SVG2"
 msgstr "Converteix els guions a camí"
 
@@ -14073,7 +14268,6 @@ msgstr "Erosió"
 #: ../src/extension/internal/filter/blurs.h:354
 #: ../src/extension/internal/filter/color.h:1303
 #: ../src/extension/internal/filter/color.h:1410
-#: ../src/ui/dialog/document-properties.cpp:467
 #: ../src/ui/dialog/export-batch.cpp:361 ../src/ui/dialog/export-single.cpp:72
 #: ../src/ui/widget/page-properties.cpp:149
 msgid "Background color"
@@ -14831,7 +15025,7 @@ msgid "Narrow"
 msgstr "Estret"
 
 #: ../src/extension/internal/filter/distort.h:83
-#: ../src/ui/widget/paint-attribute.cpp:281
+#: ../src/ui/widget/paint-attribute.cpp:286
 msgid "No fill"
 msgstr "Sense omplir"
 
@@ -15802,18 +15996,18 @@ msgstr "Dibuix d'OpenDocument (*.odg)"
 msgid "OpenDocument drawing file"
 msgstr "Fitxer de dibuix d'OpenDocument"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:166
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:167
 #: ../src/extension/internal/rvng-import-dialog.cpp:68
 #: ../src/extension/prefdialog/prefdialog.cpp:66
 #: ../src/ui/dialog/guides.cpp:297
 msgid "_OK"
 msgstr "_D'acord"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:172
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:173
 msgid "PDF Import Settings"
 msgstr "Configuració de la importació de PDF"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:178
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:179
 #: ../src/extension/internal/rvng-import-dialog.cpp:67
 #: ../src/extension/prefdialog/prefdialog.cpp:65
 #: ../src/ui/desktop/document-check.cpp:49
@@ -15825,67 +16019,66 @@ msgstr "Configuració de la importació de PDF"
 msgid "_Cancel"
 msgstr "_Cancel·la"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:235
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
 msgctxt "PDF input precision"
 msgid "rough"
 msgstr "aspre"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:235
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
 msgctxt "PDF input precision"
 msgid "medium"
 msgstr "mitjà"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:237
 msgctxt "PDF input precision"
 msgid "fine"
 msgstr "bo"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:237
 msgctxt "PDF input precision"
 msgid "very fine"
 msgstr "molt bo"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:392
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:393
 #, fuzzy
 msgid "Convert to paths"
 msgstr "Converteix en camins"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:395
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:396
 #, fuzzy
 msgid "Keep original font name"
 msgstr "Mantén el nom del tipus de lletra original"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:398
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:399
 #, fuzzy
 msgid "Replace by closest-named installed font"
 msgstr "Substitueix pel tipus de lletra instal·lat més proper"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:401
-#: ../src/ui/tools/text-tool.cpp:165
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:402
 msgid "Delete text"
 msgstr "Suprimeix el text"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:869
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:870
 msgid "PDF Input"
 msgstr "Entrada PDF"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:875
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:876
 msgid "Portable Document Format (*.pdf)"
 msgstr "Format de document portable (*.pdf)"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:876
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:877
 msgid "Portable Document Format"
 msgstr "Format de document portable"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:885
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:886
 msgid "AI Input"
 msgstr "Entrada d'AI"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:891
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:892
 msgid "Adobe Illustrator 9.0 and above (*.ai)"
 msgstr "Adobe Illustrator 9.0 i superior (*.ai)"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:892
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:893
 msgid "Open files saved in Adobe Illustrator 9.0 and newer versions"
 msgstr "Obre fitxers desats amb l'Adobe Illustrator 9.0 i versions superiors"
 
@@ -15901,7 +16094,7 @@ msgstr "Incrusta les imatges"
 msgid "Convert Colors to sRGB"
 msgstr "Converteix els traços en camins"
 
-#: ../src/extension/internal/pdfinput/pdf-input.h:31 ../src/file.cpp:666
+#: ../src/extension/internal/pdfinput/pdf-input.h:31
 #: ../share/ui/extension-pdfinput.glade:323
 #, fuzzy
 msgid "Import Pages"
@@ -17197,6 +17390,19 @@ msgstr "S'està desant el document..."
 msgid "Failed to load the requested file %s"
 msgstr "No s'ha pogut carregar el fitxer demanat %s"
 
+#: ../src/file.cpp:666
+#, fuzzy
+msgctxt "Undo"
+msgid "Import Pages"
+msgstr "Importa pàgines"
+
+#: ../src/file.cpp:705
+#, fuzzy
+#| msgid "Import"
+msgctxt "Undo"
+msgid "Import"
+msgstr "Importa"
+
 #: ../src/filter-enums.cpp:24
 msgid "Color Matrix"
 msgstr "Matriu de colors"
@@ -17333,36 +17539,6 @@ msgstr "Llum omnidireccional"
 msgid "Spot Light"
 msgstr "Focus"
 
-#: ../src/gradient-chemistry.cpp:771 ../src/gradient-drag.cpp:1217
-msgid "Delete gradient stop"
-msgstr "Suprimeix una fase del degradat"
-
-#: ../src/gradient-chemistry.cpp:856 ../src/gradient-chemistry.cpp:873
-#: ../src/gradient-drag.cpp:1265 ../src/ui/dialog/color-item.cpp:484
-#: ../src/ui/tools/gradient-tool.cpp:272 ../src/ui/tools/gradient-tool.cpp:325
-#: ../src/ui/tools/gradient-tool.cpp:399
-msgid "Add gradient stop"
-msgstr "Afegeix una fase al degradat"
-
-#: ../src/gradient-chemistry.cpp:885
-msgid "Change gradient stop color"
-msgstr "Canvia el color de la fase del degradat"
-
-#: ../src/gradient-chemistry.cpp:1804
-msgid "Invert gradient colors"
-msgstr "Inverteix el degradat de colors"
-
-#: ../src/gradient-chemistry.cpp:1830 ../src/ui/widget/gradient-editor.cpp:310
-msgid "Reverse gradient"
-msgstr "Inverteix el degradat"
-
-#: ../src/gradient-chemistry.cpp:1843 ../src/ui/dialog/color-item.cpp:429
-#: ../src/ui/widget/gradient-selector.cpp:152
-#: ../src/ui/widget/paint-attribute.cpp:233
-#: ../share/ui/dialog-swatches.glade:129
-msgid "Delete swatch"
-msgstr "Elimina la mostra"
-
 #: ../src/gradient-drag.cpp:78 ../src/ui/tools/gradient-tool.cpp:78
 #: ../src/ui/tools/mesh-tool.cpp:94
 msgid "Linear gradient <b>start</b>"
@@ -17416,16 +17592,41 @@ msgid "Mesh gradient <b>tensor</b>"
 msgstr "<b>Tensor</b> del degradat de la malla"
 
 #: ../src/gradient-drag.cpp:542
+#, fuzzy
+#| msgid "Added patch row or column"
+msgctxt "Undo"
 msgid "Added patch row or column"
 msgstr "Tros de fila o columna afegida"
 
 #: ../src/gradient-drag.cpp:848
+#, fuzzy
+#| msgid "Merge gradient handles"
+msgctxt "Undo"
 msgid "Merge gradient handles"
 msgstr "Mescla els punts de control del degradat"
 
 #: ../src/gradient-drag.cpp:1159
+#, fuzzy
+#| msgid "Move gradient handle"
+msgctxt "Undo"
 msgid "Move gradient handle"
 msgstr "Mou els punts de control del degradat"
+
+#: ../src/gradient-drag.cpp:1217
+#, fuzzy
+#| msgid "Delete gradient stop"
+msgctxt "Undo"
+msgid "Delete gradient stop"
+msgstr "Suprimeix una fase del degradat"
+
+#: ../src/gradient-drag.cpp:1265 ../src/ui/dialog/color-item.cpp:484
+#: ../src/ui/tools/gradient-tool.cpp:272 ../src/ui/tools/gradient-tool.cpp:325
+#: ../src/ui/tools/gradient-tool.cpp:399
+#, fuzzy
+#| msgid "Add gradient stop"
+msgctxt "Undo"
+msgid "Add gradient stop"
+msgstr "Afegeix una fase al degradat"
 
 #: ../src/gradient-drag.cpp:1497
 #, c-format
@@ -17480,14 +17681,23 @@ msgstr[1] ""
 "b> per a separar"
 
 #: ../src/gradient-drag.cpp:2807
+#, fuzzy
+#| msgid "Move gradient handle(s)"
+msgctxt "Undo"
 msgid "Move gradient handle(s)"
 msgstr "Mou les nanses del degradat"
 
 #: ../src/gradient-drag.cpp:2839
+#, fuzzy
+#| msgid "Move gradient mid stop(s)"
+msgctxt "Undo"
 msgid "Move gradient mid stop(s)"
 msgstr "Mou les fases mitges del degradat"
 
 #: ../src/gradient-drag.cpp:3192
+#, fuzzy
+#| msgid "Delete gradient stop(s)"
+msgctxt "Undo"
 msgid "Delete gradient stop(s)"
 msgstr "Suprimeix les fases del degradat"
 
@@ -18080,10 +18290,6 @@ msgstr "Error"
 #: ../src/inkview-application.cpp:136
 msgid "No (valid) files to open."
 msgstr "No hi ha fitxers vàlids per a obrir."
-
-#: ../src/io/fix-broken-links.cpp:356
-msgid "Fixup broken links"
-msgstr "Repara els enllaços trencats"
 
 #: ../src/libnrtype/font-factory.cpp:669
 msgid "Ignoring font without family that will crash Pango"
@@ -19141,16 +19347,23 @@ msgid "Make cusp"
 msgstr "Fes una cúspide"
 
 #: ../src/live_effects/lpe-bspline.cpp:140
+#, fuzzy
+#| msgid "Change to default weight"
+msgctxt "Undo"
 msgid "Change to default weight"
 msgstr "Canvia al pes per defecte"
 
 #: ../src/live_effects/lpe-bspline.cpp:147
+#, fuzzy
+#| msgid "Change to 0 weight"
+msgctxt "Undo"
 msgid "Change to 0 weight"
 msgstr "Canvieu el pes a 0"
 
 #: ../src/live_effects/lpe-bspline.cpp:154
-#: ../src/live_effects/parameter/parameter.cpp:343
-#: ../src/live_effects/parameter/scalararray.cpp:68
+#, fuzzy
+#| msgid "Change scalar parameter"
+msgctxt "Undo"
 msgid "Change scalar parameter"
 msgstr "Canvia el paràmetre escalar"
 
@@ -20106,6 +20319,9 @@ msgstr ""
 "i canviar tots els encreuaments"
 
 #: ../src/live_effects/lpe-knot.cpp:699
+#, fuzzy
+#| msgid "Change knot crossing"
+msgctxt "Undo"
 msgid "Change knot crossing"
 msgstr "Canvia l'encreuament del nus"
 
@@ -20989,12 +21205,14 @@ msgstr "Centre horitzontal"
 #: ../src/live_effects/lpe-mirror_symmetry.cpp:197
 #: ../src/live_effects/lpe-slice.cpp:156
 #, fuzzy
+msgctxt "Undo"
 msgid "Center Vertical"
 msgstr "Centre vertical"
 
 #: ../src/live_effects/lpe-mirror_symmetry.cpp:204
 #: ../src/live_effects/lpe-slice.cpp:163
 #, fuzzy
+msgctxt "Undo"
 msgid "Center Horizontal"
 msgstr "Centre horitzontal"
 
@@ -21012,12 +21230,11 @@ msgstr "Punt de desplaçament"
 
 #: ../src/live_effects/lpe-offset.cpp:352
 #: ../src/live_effects/parameter/nodesatellitesarray.cpp:362
-#: ../src/live_effects/parameter/point.cpp:226
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:292
-#: ../src/live_effects/parameter/transformedpoint.cpp:167
-#: ../src/live_effects/parameter/vector.cpp:170
-#: ../src/live_effects/parameter/vector.cpp:197
-#: ../src/ui/knot/knot-holder-entity.h:91 ../src/ui/knot/knot-holder.cpp:318
+#: ../src/ui/knot/knot-holder.cpp:318
+#, fuzzy
+#| msgid "Move handle"
+msgctxt "Undo"
 msgid "Move handle"
 msgstr "Mou la nansa"
 
@@ -22814,7 +23031,7 @@ msgstr "Mida d'ajuda de la rotació"
 #: ../src/live_effects/lpe-transform_2pts.cpp:336
 #: ../src/ui/dialog/inkscape-preferences.cpp:3336
 #: ../src/ui/dialog/inkscape-preferences.cpp:3791
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1325
 #: ../src/ui/widget/preferences-widget.cpp:693
 #: ../share/ui/dialog-trace.glade:1173
 msgid "Reset"
@@ -22873,23 +23090,6 @@ msgstr "Complexitat _màxima:"
 #: ../src/live_effects/lpe-vonkoch.cpp:57
 msgid "Disable effect if the output is too complex"
 msgstr "Inhabilita l'efecte si la sortida és massa complexa"
-
-#: ../src/live_effects/parameter/bool.cpp:81
-msgid "Change bool parameter"
-msgstr "Canvia el paràmetre booleà"
-
-#: ../src/live_effects/parameter/colorpicker.cpp:87
-msgid "Change color button parameter"
-msgstr "Canvia el paràmetre color del botó"
-
-#: ../src/live_effects/parameter/enum.h:49
-#: ../src/live_effects/parameter/enumarray.h:53
-msgid "Change enumeration parameter"
-msgstr "Canvia el paràmetre d'enumeració"
-
-#: ../src/live_effects/parameter/fontbutton.cpp:77
-msgid "Change font button parameter"
-msgstr "Canvia el paràmetre tipus de lletra del botó"
 
 #: ../src/live_effects/parameter/nodesatellitesarray.cpp:211
 msgid ""
@@ -22967,7 +23167,7 @@ msgid "Select original"
 msgstr "Seleccioneu l'original"
 
 #: ../src/live_effects/parameter/originalsatellite.cpp:54
-#: ../src/live_effects/parameter/satellitearray.cpp:355
+#: ../src/live_effects/parameter/satellitearray.cpp:352
 msgid "Link to item"
 msgstr "Associa a l'element"
 
@@ -22984,11 +23184,17 @@ msgid "Paste path"
 msgstr "Enganxa al camí"
 
 #: ../src/live_effects/parameter/path.cpp:563
+#, fuzzy
+#| msgid "Paste path parameter"
+msgctxt "Undo"
 msgid "Paste path parameter"
 msgstr "Enganxa el paràmetre del camí"
 
 #: ../src/live_effects/parameter/path.cpp:590
 #: ../src/live_effects/parameter/patharray.cpp:135
+#, fuzzy
+#| msgid "Link path parameter to path"
+msgctxt "Undo"
 msgid "Link path parameter to path"
 msgstr "Associa el paràmetre del camí al camí"
 
@@ -23001,13 +23207,16 @@ msgstr "Visible"
 #: ../src/ui/dialog/attrdialog.cpp:162
 #: ../src/ui/dialog/inkscape-preferences.cpp:3235
 #: ../src/ui/dialog/inkscape-preferences.cpp:3284
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1360
 #: ../src/ui/widget/gradient-selector.cpp:69
 #: ../share/ui/dialog-save-template.glade:18
 msgid "Name"
 msgstr "Nom"
 
 #: ../src/live_effects/parameter/patharray.cpp:146
+#, fuzzy
+#| msgid "Toggle path parameter visibility"
+msgctxt "Undo"
 msgid "Toggle path parameter visibility"
 msgstr "Commuta la visibilitat del paràmetre del camí"
 
@@ -23016,36 +23225,44 @@ msgid "Remove Path"
 msgstr "Treu el camí"
 
 #: ../src/live_effects/parameter/patharray.cpp:193
-#: ../src/live_effects/parameter/satellitearray.cpp:375
+#: ../src/live_effects/parameter/satellitearray.cpp:372
 #: ../share/ui/dialog-livepatheffect-item.glade:16
 msgid "Move Down"
 msgstr "Mou cap avall"
 
 #: ../src/live_effects/parameter/patharray.cpp:203
-#: ../src/live_effects/parameter/satellitearray.cpp:385
+#: ../src/live_effects/parameter/satellitearray.cpp:382
 #: ../share/ui/dialog-livepatheffect-item.glade:11
 msgid "Move Up"
 msgstr "Mou cap amunt"
 
 #: ../src/live_effects/parameter/patharray.cpp:250
+#, fuzzy
+#| msgid "Move path up"
+msgctxt "Undo"
 msgid "Move path up"
 msgstr "Mou el camí cap amunt"
 
 #: ../src/live_effects/parameter/patharray.cpp:274
+#, fuzzy
+#| msgid "Move path down"
+msgctxt "Undo"
 msgid "Move path down"
 msgstr "Mou el camí avall"
 
 #: ../src/live_effects/parameter/patharray.cpp:286
+#, fuzzy
+#| msgid "Remove path"
+msgctxt "Undo"
 msgid "Remove path"
 msgstr "Treu el camí"
 
 #: ../src/live_effects/parameter/patharray.cpp:326
+#, fuzzy
+#| msgid "Link patharray parameter to path"
+msgctxt "Undo"
 msgid "Link patharray parameter to path"
 msgstr "Associa el paràmetre de la matriu del camí al camí"
-
-#: ../src/live_effects/parameter/point.cpp:165
-msgid "Change point parameter"
-msgstr "Canvia el paràmetre del punt"
 
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:342
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:358
@@ -23058,11 +23275,10 @@ msgstr ""
 "gruix del traç <b>Ctrl+clic</b> afegeix un punt, <b>Ctrl+Alt+clic</b> "
 "esborra-ho, <b>Maj+clic</b> diàleg de l'amplitud de llançament."
 
-#: ../src/live_effects/parameter/random.cpp:177
-msgid "Change random parameter"
-msgstr "Canvia el paràmetre aleatori"
-
 #: ../src/live_effects/parameter/satellite.cpp:161
+#, fuzzy
+#| msgid "Link item parameter to path"
+msgctxt "Undo"
 msgid "Link item parameter to path"
 msgstr "Associa el paràmetre de l'element al camí"
 
@@ -23076,70 +23292,47 @@ msgid "Active"
 msgstr "Actiu"
 
 #: ../src/live_effects/parameter/satellitearray.cpp:176
+#, fuzzy
+#| msgid "Active switched"
+msgctxt "Undo"
 msgid "Active switched"
 msgstr "Activa commutada"
 
-#. TRANSLATORS: %1 is the translated version of "up" or "down".
-#: ../src/live_effects/parameter/satellitearray.cpp:255
+#: ../src/live_effects/parameter/satellitearray.cpp:254
 #, fuzzy
 #| msgid "Move item up"
-msgid "Move item %1"
+msgctxt "Undo"
+msgid "Move item up"
 msgstr "Mou l'element amunt"
 
-#. TRANSLATORS: This belongs into the sentence 'Move item up'
-#: ../src/live_effects/parameter/satellitearray.cpp:262
+#: ../src/live_effects/parameter/satellitearray.cpp:254
 #, fuzzy
-#| msgid "Bump"
-msgid "up"
-msgstr "Eleva"
+#| msgid "Move item down"
+msgctxt "Undo"
+msgid "Move item down"
+msgstr "Mou l'element cap avall"
 
-#. TRANSLATORS: This belongs into the sentence 'Move item down'
-#: ../src/live_effects/parameter/satellitearray.cpp:268
+#: ../src/live_effects/parameter/satellitearray.cpp:274
 #, fuzzy
-#| msgid "Kern down"
-msgid "down"
-msgstr "Espai cap a baix"
-
-#: ../src/live_effects/parameter/satellitearray.cpp:277
+#| msgid "Remove item"
+msgctxt "Undo"
 msgid "Remove item"
 msgstr "Suprimeix l'element"
 
-#: ../src/live_effects/parameter/satellitearray.cpp:328
+#: ../src/live_effects/parameter/satellitearray.cpp:325
+#, fuzzy
+#| msgid "Link itemarray parameter to item"
+msgctxt "Undo"
 msgid "Link itemarray parameter to item"
 msgstr "Associa el paràmetre de la matriu de l'element a l'element"
 
-#: ../src/live_effects/parameter/satellitearray.cpp:365
+#: ../src/live_effects/parameter/satellitearray.cpp:362
 msgid "Remove Item"
 msgstr "Suprimeix l'element"
-
-#: ../src/live_effects/parameter/text.cpp:133
-msgid "Change text parameter"
-msgstr "Canvia el paràmetre del text"
-
-#: ../src/live_effects/parameter/togglebutton.cpp:136
-msgid "Change togglebutton parameter"
-msgstr "Canvia els paràmetres del commutador"
-
-#: ../src/live_effects/parameter/transformedpoint.cpp:119
-#: ../src/live_effects/parameter/vector.cpp:116
-msgid "Change vector parameter"
-msgstr "Canvia el paràmetre del vector"
-
-#: ../src/live_effects/parameter/unit.cpp:92
-msgid "Change unit parameter"
-msgstr "Canvia el paràmetre de la unitat"
 
 #: ../src/object/box3d.cpp:238 ../src/object/box3d.cpp:1304
 msgid "3D Box"
 msgstr "Capsa 3D"
-
-#: ../src/object/persp3d.cpp:360
-msgid "Toggle vanishing point"
-msgstr "Commuta el punt que desapareix"
-
-#: ../src/object/persp3d.cpp:370
-msgid "Toggle multiple vanishing points"
-msgstr "Commuta els punts que desapareixen"
 
 #: ../src/object/sp-anchor.cpp:142
 msgctxt "Hyperlink|Noun"
@@ -23218,6 +23411,19 @@ msgstr "Graella axonomètrica"
 #| msgid "Polar Grid"
 msgid "Modular Grid"
 msgstr "Graella polar"
+
+#: ../src/object/sp-guide.cpp:289
+#, fuzzy
+msgctxt "Undo"
+msgid "Create Guides Around the Current Page"
+msgstr "Crea guies al voltant de la pàgina actual"
+
+#: ../src/object/sp-guide.cpp:301
+#, fuzzy
+#| msgid "Delete All Guides"
+msgctxt "Undo"
+msgid "Delete All Guides"
+msgstr "Suprimeix totes les guies"
 
 #: ../src/object/sp-guide.cpp:492
 msgid "Deleted"
@@ -23321,36 +23527,6 @@ msgstr "Línia"
 #: ../src/object/sp-lpe-item.cpp:285 ../src/object/sp-lpe-item.cpp:1261
 msgid "An exception occurred during execution of the Path Effect."
 msgstr "S'ha produït una excepció en l'execució de l'efecte del camí."
-
-#: ../src/object/sp-marker.cpp:580
-msgid "Set marker orientation"
-msgstr "Estableix l'orientació del marcador"
-
-#: ../src/object/sp-marker.cpp:591
-msgid "Set marker size"
-msgstr "Estableix la mida del marcador"
-
-#: ../src/object/sp-marker.cpp:601
-msgid "Set marker scale with stroke"
-msgstr "Estableix l'escala del marcador amb el traç"
-
-#: ../src/object/sp-marker.cpp:612
-msgid "Set marker offset"
-msgstr "Estableix el desplaçament del marcador"
-
-#: ../src/object/sp-marker.cpp:622
-msgid "Set marker uniform scaling"
-msgstr "Estableix l'escalat uniforme del marcador"
-
-#: ../src/object/sp-marker.cpp:635 ../share/ui/marker-popup.glade:290
-msgid "Flip marker horizontally"
-msgstr "Capgira el marcador horitzontalment"
-
-#: ../src/object/sp-marker.cpp:651
-#, fuzzy
-#| msgid "Stroke opacity:"
-msgid "Set marker opacity"
-msgstr "Opacitat del traç:"
 
 #. TRANSLATORS COMMENT: %s is either "outset" or "inset" depending on sign
 #: ../src/object/sp-offset.cpp:335
@@ -23523,6 +23699,13 @@ msgstr "Seleccioneu els <b>objectes</b> per a combinar-los."
 msgid "Combining paths..."
 msgstr "Combinació dels camins..."
 
+#: ../src/path-chemistry.cpp:189
+#, fuzzy
+#| msgid "Combine"
+msgctxt "Undo"
+msgid "Combine"
+msgstr "Combina"
+
 #: ../src/path-chemistry.cpp:196
 msgid "<b>No path(s)</b> to combine in the selection."
 msgstr "<b>No hi ha camins</b> per a combinar a la selecció."
@@ -23536,6 +23719,9 @@ msgid "Breaking apart paths..."
 msgstr "S'estan trencant els camins..."
 
 #: ../src/path-chemistry.cpp:295
+#, fuzzy
+#| msgid "Break apart"
+msgctxt "Undo"
 msgid "Break apart"
 msgstr "Separa"
 
@@ -23552,6 +23738,9 @@ msgid "Converting objects to paths..."
 msgstr "S'estan convertint els objectes en camins..."
 
 #: ../src/path-chemistry.cpp:336
+#, fuzzy
+#| msgid "Object to path"
+msgctxt "Undo"
 msgid "Object to path"
 msgstr "Objecte al camí"
 
@@ -23568,6 +23757,9 @@ msgid "Reversing paths..."
 msgstr "S'estan invertint els camins..."
 
 #: ../src/path-chemistry.cpp:721
+#, fuzzy
+#| msgid "Reverse path"
+msgctxt "Undo"
 msgid "Reverse path"
 msgstr "Camí invertit"
 
@@ -23575,7 +23767,45 @@ msgstr "Camí invertit"
 msgid "<b>No paths</b> to reverse in the selection."
 msgstr "<b>No hi ha cap camí</b> per a invertir en la selecció."
 
+#: ../src/path/path-boolop.cpp:48
+#, fuzzy
+#| msgid "Union"
+msgctxt "Undo"
+msgid "Union"
+msgstr "Unió"
+
+#: ../src/path/path-boolop.cpp:53
+#, fuzzy
+#| msgid "Intersection"
+msgctxt "Undo"
+msgid "Intersection"
+msgstr "Intersecció"
+
+#: ../src/path/path-boolop.cpp:58
+#, fuzzy
+#| msgid "Difference"
+msgctxt "Undo"
+msgid "Difference"
+msgstr "Resta"
+
+#: ../src/path/path-boolop.cpp:63
+#, fuzzy
+#| msgid "Exclusion"
+msgctxt "Undo"
+msgid "Exclusion"
+msgstr "Exclusió"
+
+#: ../src/path/path-boolop.cpp:68
+#, fuzzy
+#| msgid "Division"
+msgctxt "Undo"
+msgid "Division"
+msgstr "Divisió"
+
 #: ../src/path/path-boolop.cpp:73
+#, fuzzy
+#| msgid "Cut path"
+msgctxt "Undo"
 msgid "Cut path"
 msgstr "Retalla el camí"
 
@@ -23609,12 +23839,22 @@ msgid "<b>No stroked paths</b> in the selection."
 msgstr "<b>No hi ha cap camí en traç</b> a la selecció."
 
 #: ../src/path/path-object-set.cpp:69
+#, fuzzy
+#| msgid "Convert stroke to path"
+msgctxt "Undo"
 msgid "Convert stroke to path"
 msgstr "Converteix un traç en camí"
 
 #: ../src/path/path-object-set.cpp:81
 msgid "Select <b>path(s)</b> to simplify."
 msgstr "Seleccioneu <b>uns camins</b> per a simplificar-los."
+
+#: ../src/path/path-object-set.cpp:129
+#, fuzzy
+#| msgid "Simplify"
+msgctxt "Undo"
+msgid "Simplify"
+msgstr "Simplifica"
 
 #: ../src/path/path-object-set.cpp:135
 #, c-format
@@ -23631,10 +23871,16 @@ msgstr ""
 "L'objecte seleccionat <b>no és un camí</b>, no es pot contraure/expandir."
 
 #: ../src/path/path-offset.cpp:188 ../src/path/path-offset.cpp:253
+#, fuzzy
+#| msgid "Create linked offset"
+msgctxt "Undo"
 msgid "Create linked offset"
 msgstr "Crea un desplaçament enllaçat"
 
 #: ../src/path/path-offset.cpp:189 ../src/path/path-offset.cpp:254
+#, fuzzy
+#| msgid "Create dynamic offset"
+msgctxt "Undo"
 msgid "Create dynamic offset"
 msgstr "Crea un desplaçament dinàmic"
 
@@ -23643,10 +23889,16 @@ msgid "Select <b>path(s)</b> to inset/outset."
 msgstr "Seleccioneu <b>uns camins</b> per contraure/expandir."
 
 #: ../src/path/path-offset.cpp:443
+#, fuzzy
+#| msgid "Outset path"
+msgctxt "Undo"
 msgid "Outset path"
 msgstr "Expandeix el camí"
 
 #: ../src/path/path-offset.cpp:443
+#, fuzzy
+#| msgid "Inset path"
+msgctxt "Undo"
 msgid "Inset path"
 msgstr "Contrau el camí"
 
@@ -23914,9 +24166,23 @@ msgstr "Fragment XML per a la secció «Llicència» d'RDF"
 msgid "<b>Nothing</b> was deleted."
 msgstr "No s'ha suprimit <b>res</b>."
 
+#: ../src/selection-chemistry.cpp:379 ../src/ui/tools/text-tool.cpp:912
+#, fuzzy
+#| msgid "Delete"
+msgctxt "Undo"
+msgid "Delete"
+msgstr "Suprimeix"
+
 #: ../src/selection-chemistry.cpp:414
 msgid "Select <b>object(s)</b> to duplicate."
 msgstr "Seleccioneu els <b>objectes</b> per duplicar-los."
+
+#: ../src/selection-chemistry.cpp:597 ../src/selection-chemistry.cpp:601
+#, fuzzy
+#| msgid "Duplicate"
+msgctxt "Undo"
+msgid "Duplicate"
+msgstr "Duplica"
 
 #: ../src/selection-chemistry.cpp:607
 #, c-format
@@ -23924,6 +24190,9 @@ msgid "%s copy"
 msgstr "copia %s"
 
 #: ../src/selection-chemistry.cpp:633
+#, fuzzy
+#| msgid "Delete all"
+msgctxt "Undo"
 msgid "Delete all"
 msgstr "Suprimeix-ho tot"
 
@@ -23944,6 +24213,9 @@ msgid "Objects in selection must have the same grandparents."
 msgstr "Els objectes seleccionats han de tenir els mateixos avis."
 
 #: ../src/selection-chemistry.cpp:863
+#, fuzzy
+#| msgid "Pop selection from group"
+msgctxt "Undo"
 msgid "Pop selection from group"
 msgstr "Treu la selecció del grup"
 
@@ -23967,11 +24239,16 @@ msgstr ""
 "No podeu pujar/baixar objectes de <b>grups diferents</b> o <b>capes</b>."
 
 #: ../src/selection-chemistry.cpp:1051
-msgctxt "Undo action"
+#, fuzzy
+#| msgid "Raise"
+msgctxt "Undo"
 msgid "Raise"
 msgstr "Puja"
 
 #: ../src/selection-chemistry.cpp:1075
+#, fuzzy
+#| msgid "Raise to top"
+msgctxt "Undo"
 msgid "Raise to top"
 msgstr "Puja al capdamunt"
 
@@ -23980,15 +24257,20 @@ msgid "Select <b>object(s)</b> to lower."
 msgstr "Seleccioneu els <b>objectes</b> per a baixar-los."
 
 #: ../src/selection-chemistry.cpp:1127
-msgctxt "Undo action"
+#, fuzzy
+#| msgid "Lower"
+msgctxt "Undo"
 msgid "Lower"
-msgstr "Més baixa"
+msgstr "Baixa"
 
 #: ../src/selection-chemistry.cpp:1136
 msgid "Select <b>object(s)</b> to lower to bottom."
 msgstr "Seleccioneu els <b>objectes</b> per a baixar-los al capdavall."
 
 #: ../src/selection-chemistry.cpp:1162
+#, fuzzy
+#| msgid "Lower to bottom"
+msgctxt "Undo"
 msgid "Lower to bottom"
 msgstr "Baixa al capdavall"
 
@@ -24001,7 +24283,10 @@ msgid "We hit top."
 msgstr "Hem arribat a la part superior."
 
 #: ../src/selection-chemistry.cpp:1186
-msgctxt "Undo action"
+#, fuzzy
+#| msgctxt "Undo action"
+#| msgid "stack up"
+msgctxt "Undo"
 msgid "stack up"
 msgstr "apila cap amunt"
 
@@ -24014,19 +24299,38 @@ msgid "We hit bottom."
 msgstr "Hem arribat a la part inferior."
 
 #: ../src/selection-chemistry.cpp:1210
-msgctxt "Undo action"
+#, fuzzy
+#| msgctxt "Undo action"
+#| msgid "stack down"
+msgctxt "Undo"
 msgid "stack down"
 msgstr "apila cap avall"
 
 #: ../src/selection-chemistry.cpp:1221
+#, fuzzy
+#| msgid "Cut text"
+msgctxt "Undo"
 msgid "Cut text"
 msgstr "Retalla el text"
 
+#: ../src/selection-chemistry.cpp:1297
+#, fuzzy
+#| msgid "Paste"
+msgctxt "Undo"
+msgid "Paste"
+msgstr "Enganxa"
+
 #: ../src/selection-chemistry.cpp:1305
+#, fuzzy
+#| msgid "Paste style"
+msgctxt "Undo"
 msgid "Paste style"
 msgstr "Enganxa l'estil"
 
 #: ../src/selection-chemistry.cpp:1313
+#, fuzzy
+#| msgid "Paste live path effect"
+msgctxt "Undo"
 msgid "Paste live path effect"
 msgstr "Enganxa l'efecte del camí viu"
 
@@ -24037,6 +24341,9 @@ msgstr ""
 
 #: ../src/selection-chemistry.cpp:1343
 #: ../src/ui/dialog/object-attributes.cpp:313
+#, fuzzy
+#| msgid "Remove live path effect"
+msgctxt "Undo"
 msgid "Remove live path effect"
 msgstr "Suprimeix l'efecte del camí viu"
 
@@ -24047,15 +24354,23 @@ msgstr "Seleccioneu els <b>objectes</b> d'on voleu suprimir els filtres."
 #: ../src/selection-chemistry.cpp:1372
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1802
 #: ../src/ui/dialog/object-attributes.cpp:702
-#: ../share/ui/object-properties.ui:333 ../share/ui/paint-attribute.ui:164
+#, fuzzy
+#| msgid "Remove filter"
+msgctxt "Undo"
 msgid "Remove filter"
 msgstr "Suprimeix un filtre"
 
 #: ../src/selection-chemistry.cpp:1381
+#, fuzzy
+#| msgid "Paste size"
+msgctxt "Undo"
 msgid "Paste size"
 msgstr "Enganxa la mida"
 
 #: ../src/selection-chemistry.cpp:1389
+#, fuzzy
+#| msgid "Paste size separately"
+msgctxt "Undo"
 msgid "Paste size separately"
 msgstr "Enganxa la mida per separat"
 
@@ -24064,6 +24379,9 @@ msgid "Select <b>object(s)</b> to move to the layer above."
 msgstr "Seleccioneu els <b>objectes</b> per a moure a la capa de sobre."
 
 #: ../src/selection-chemistry.cpp:1444
+#, fuzzy
+#| msgid "Raise to next layer"
+msgctxt "Undo"
 msgid "Raise to next layer"
 msgstr "Puja-ho a la capa següent"
 
@@ -24076,6 +24394,9 @@ msgid "Select <b>object(s)</b> to move to the layer below."
 msgstr "Seleccioneu els <b>objectes</b> per a moure a la capa de sota."
 
 #: ../src/selection-chemistry.cpp:1490
+#, fuzzy
+#| msgid "Lower to previous layer"
+msgctxt "Undo"
 msgid "Lower to previous layer"
 msgstr "Baixa-ho a la capa anterior"
 
@@ -24092,27 +24413,45 @@ msgid "Cannot transform an embedded SVG."
 msgstr "No es pot transformar un SVG incrustat."
 
 #: ../src/selection-chemistry.cpp:1829
+#, fuzzy
+#| msgid "Remove transform"
+msgctxt "Undo"
 msgid "Remove transform"
 msgstr "Suprimeix la transformació"
 
 #: ../src/selection-chemistry.cpp:2233
+#, fuzzy
+#| msgid "Move vertically"
+msgctxt "Undo"
 msgid "Move vertically"
 msgstr "Mou verticalment"
 
 #: ../src/selection-chemistry.cpp:2235
+#, fuzzy
+#| msgid "Move horizontally"
+msgctxt "Undo"
 msgid "Move horizontally"
 msgstr "Mou horitzontalment"
 
 #: ../src/selection-chemistry.cpp:2237 ../src/selection-chemistry.cpp:2282
 #: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:755
+#, fuzzy
+#| msgid "Move"
+msgctxt "Undo"
 msgid "Move"
 msgstr "Mou"
 
 #: ../src/selection-chemistry.cpp:2278
+#, fuzzy
+#| msgid "Move vertically by pixels"
+msgctxt "Undo"
 msgid "Move vertically by pixels"
 msgstr "Mou verticalment per píxels"
 
 #: ../src/selection-chemistry.cpp:2280
+#, fuzzy
+#| msgid "Move horizontally by pixels"
+msgctxt "Undo"
 msgid "Move horizontally by pixels"
 msgstr "Mou horitzontalment per píxels"
 
@@ -24125,7 +24464,9 @@ msgid "Select an <b>object</b> to clone."
 msgstr "Seleccioneu <b>un objecte</b> per a clonar-lo."
 
 #: ../src/selection-chemistry.cpp:2577
-msgctxt "Action"
+#, fuzzy
+#| msgid "Clone"
+msgctxt "Undo"
 msgid "Clone"
 msgstr "Clona"
 
@@ -24144,6 +24485,9 @@ msgid "<b>No clones to relink</b> in the selection."
 msgstr "<b>No hi ha clons per a tornar a enllaçar</b> a la selecció."
 
 #: ../src/selection-chemistry.cpp:2654
+#, fuzzy
+#| msgid "Relink clone"
+msgctxt "Undo"
 msgid "Relink clone"
 msgstr "Enllaça el clon de nou"
 
@@ -24156,6 +24500,9 @@ msgid "<b>No clones to unlink</b> in the selection."
 msgstr "<b>No hi ha clons per a desenllaçar</b> a la selecció."
 
 #: ../src/selection-chemistry.cpp:2744
+#, fuzzy
+#| msgid "Unlink clone"
+msgctxt "Undo"
 msgid "Unlink clone"
 msgstr "Desenllaça el clon"
 
@@ -24169,6 +24516,9 @@ msgstr ""
 "a les vostres preferències."
 
 #: ../src/selection-chemistry.cpp:2781
+#, fuzzy
+#| msgid "Unlink clone recursively"
+msgctxt "Undo"
 msgid "Unlink clone recursively"
 msgstr "Desenllaça el clon recursivament"
 
@@ -24200,10 +24550,16 @@ msgstr ""
 "&lt;defs&gt;)"
 
 #: ../src/selection-chemistry.cpp:2975
+#, fuzzy
+#| msgid "Fill between many"
+msgctxt "Undo"
 msgid "Fill between many"
 msgstr "Farciment entremig"
 
 #: ../src/selection-chemistry.cpp:2977
+#, fuzzy
+#| msgid "Clone original"
+msgctxt "Undo"
 msgid "Clone original"
 msgstr "Clona l'original"
 
@@ -24216,6 +24572,9 @@ msgid "Select <b>object(s)</b> to convert to marker."
 msgstr "Seleccioneu <b>objectes</b> per a convertir en marcador."
 
 #: ../src/selection-chemistry.cpp:3059
+#, fuzzy
+#| msgid "Objects to marker"
+msgctxt "Undo"
 msgid "Objects to marker"
 msgstr "Objectes per retolar"
 
@@ -24224,6 +24583,9 @@ msgid "Select <b>object(s)</b> to convert to guides."
 msgstr "Seleccioneu <b>objectes</b> per a convertir en guies."
 
 #: ../src/selection-chemistry.cpp:3103
+#, fuzzy
+#| msgid "Objects to guides"
+msgctxt "Undo"
 msgid "Objects to guides"
 msgstr "Objectes a guies"
 
@@ -24232,11 +24594,15 @@ msgid "Select <b>objects</b> to convert to symbol."
 msgstr "Seleccioneu <b>objectes</b> per a convertir en símbol."
 
 #: ../src/selection-chemistry.cpp:3251
+#, fuzzy
+#| msgid "Group to symbol"
+msgctxt "Undo"
 msgid "Group to symbol"
 msgstr "Grup a símbol"
 
 #: ../src/selection-chemistry.cpp:3268
 #, fuzzy
+msgctxt "Undo"
 msgid "unSymbol all selected symbols"
 msgstr "desSimbolitza tots els símbols seleccionats"
 
@@ -24245,6 +24611,9 @@ msgid "Select <b>object(s)</b> to convert to pattern."
 msgstr "Seleccioneu <b>objectes</b> per a convertir en patró."
 
 #: ../src/selection-chemistry.cpp:3364
+#, fuzzy
+#| msgid "Objects to pattern"
+msgctxt "Undo"
 msgid "Objects to pattern"
 msgstr "Objectes a patró"
 
@@ -24259,6 +24628,9 @@ msgid "<b>No pattern fills</b> in the selection."
 msgstr "<b>No hi ha patrons de farciment</b> a la selecció."
 
 #: ../src/selection-chemistry.cpp:3436
+#, fuzzy
+#| msgid "Pattern to objects"
+msgctxt "Undo"
 msgid "Pattern to objects"
 msgstr "Patró a objectes"
 
@@ -24272,6 +24644,9 @@ msgid "Rendering bitmap..."
 msgstr "S'està generant el mapa de bits..."
 
 #: ../src/selection-chemistry.cpp:3552
+#, fuzzy
+#| msgid "Create bitmap"
+msgctxt "Undo"
 msgid "Create bitmap"
 msgstr "Crea un mapa de bits"
 
@@ -24281,8 +24656,19 @@ msgstr ""
 "Seleccioneu <b>objectes</b> per a fer-ne un camí de retall o una màscara."
 
 #: ../src/selection-chemistry.cpp:3656
+#, fuzzy
+#| msgid "Create Clip Group"
+msgctxt "Undo"
 msgid "Create Clip Group"
 msgstr "Crea un grup del clip"
+
+#: ../src/selection-chemistry.cpp:3695
+#, fuzzy
+#| msgctxt "Palette"
+#| msgid "Chameleon 1"
+msgctxt "Undo"
+msgid "Chameleon Fill"
+msgstr "Camaleó 1"
 
 #: ../src/selection-chemistry.cpp:3723
 msgid "Select mask object and <b>object(s)</b> to apply clippath or mask to."
@@ -24299,16 +24685,34 @@ msgstr ""
 msgid "Select <b>object(s)</b> to fit canvas to."
 msgstr "Seleccioneu <b>objectes</b> per a ajustar-hi el llenç."
 
+#: ../src/selection-chemistry.cpp:4005
+#, fuzzy
+#| msgid "Fit Page to Selection"
+msgctxt "Undo"
+msgid "Fit Page to Selection"
+msgstr "Ajusta la pàgina a la selecció"
+
+#: ../src/selection-chemistry.cpp:4076
+#, fuzzy
+#| msgid "Swap fill and stroke of an object"
+msgctxt "Undo"
+msgid "Swap fill and stroke of an object"
+msgstr "Intercanvia l'emplenat i el traç d'un objecte"
+
 #: ../src/selection-chemistry.cpp:4095
 msgid "Select <b>path(s)</b> to create fill between."
 msgstr "Seleccioneu <b>camins</b> per a crear emplenat entremig."
 
 #: ../src/selection-chemistry.cpp:4149
+#, fuzzy
+#| msgid "Create linked fill object between paths"
+msgctxt "Undo"
 msgid "Create linked fill object between paths"
 msgstr "Crea un objecte d'emplenament enllaçat entre camins"
 
 #: ../src/selection-chemistry.cpp:4418
 #, fuzzy
+msgctxt "Undo"
 msgid "Transform selected items"
 msgstr "No mostris els elements seleccionats."
 
@@ -24402,31 +24806,38 @@ msgid_plural "; <i>%d filtered objects</i> "
 msgstr[0] "; <i>%d objecte filtrat</i> "
 msgstr[1] "; <i>%d objectes filtrats</i> "
 
-#: ../src/selection.cpp:222
-msgid "Grow"
-msgstr "Creix"
+#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:816
+#, fuzzy
+#| msgid "Scale"
+msgctxt "Undo"
+msgid "Scale"
+msgstr "Escala"
 
-#: ../src/selection.cpp:222
-msgid "Shrink"
-msgstr "Encongeix"
-
-#: ../src/selection.cpp:263 ../share/ui/menus.ui:904
-msgid "Rotate 90° CW"
-msgstr "Gira 90° sentit horari"
-
-#: ../src/selection.cpp:265 ../share/ui/menus.ui:910
-msgid "Rotate 90° CCW"
-msgstr "Gira 90° sentit antihorari"
+#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
+#, fuzzy
+#| msgid "Rotate"
+msgctxt "Undo"
+msgid "Rotate"
+msgstr "Gira"
 
 #: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:934
+#, fuzzy
+#| msgid "Skew"
+msgctxt "Undo"
 msgid "Skew"
 msgstr "Inclinació"
 
 #: ../src/seltrans.cpp:509
+#, fuzzy
+#| msgid "Set center"
+msgctxt "Undo"
 msgid "Set center"
 msgstr "Estableix el centre"
 
 #: ../src/seltrans.cpp:661
+#, fuzzy
+#| msgid "Stamp"
+msgctxt "Undo"
 msgid "Stamp"
 msgstr "Estampa"
 
@@ -24487,6 +24898,9 @@ msgstr ""
 "fer-ho verticalment, en lloc d'horitzontalment."
 
 #: ../src/seltrans.cpp:878
+#, fuzzy
+#| msgid "Reset center"
+msgctxt "Undo"
 msgid "Reset center"
 msgstr "Reinicia el centre"
 
@@ -24540,6 +24954,13 @@ msgid "The flowed text(s) must be <b>visible</b> in order to be put on a path."
 msgstr ""
 "El text flotant ha de ser <b>visible</b> per a poder-lo posar en un camí."
 
+#: ../src/text-chemistry.cpp:170
+#, fuzzy
+#| msgid "Put text on path"
+msgctxt "Undo"
+msgid "Put text on path"
+msgstr "Posa el text en el camí"
+
 #: ../src/text-chemistry.cpp:181
 msgid "Select <b>a text on path</b> to remove it from path."
 msgstr "Seleccioneu <b>un text en el camí</b> per a suprimir-lo del camí."
@@ -24548,16 +24969,27 @@ msgstr "Seleccioneu <b>un text en el camí</b> per a suprimir-lo del camí."
 msgid "<b>No texts-on-paths</b> in the selection."
 msgstr "<b>No hi ha texts en camí</b> a la selecció."
 
+#: ../src/text-chemistry.cpp:200
+#, fuzzy
+#| msgid "Remove text from path"
+msgctxt "Undo"
+msgid "Remove text from path"
+msgstr "Suprimeix el text del camí"
+
 #: ../src/text-chemistry.cpp:240 ../src/text-chemistry.cpp:258
 msgid "Select <b>text(s)</b> to remove kerns from."
 msgstr "Seleccioneu els <b>textos</b> per a suprimir-ne l'Interlletratge."
 
 #: ../src/text-chemistry.cpp:260
+#, fuzzy
+#| msgid "Remove manual kerns"
+msgctxt "Undo"
 msgid "Remove manual kerns"
 msgstr "Suprimeix l'Interlletratge manual"
 
 #: ../src/text-chemistry.cpp:290
 #, fuzzy
+msgctxt "Undo"
 msgid "Flow text subtract shape"
 msgstr "Flux del text resta la forma"
 
@@ -24574,6 +25006,9 @@ msgstr ""
 "text."
 
 #: ../src/text-chemistry.cpp:347 ../src/text-chemistry.cpp:414
+#, fuzzy
+#| msgid "Flow text into shape"
+msgctxt "Undo"
 msgid "Flow text into shape"
 msgstr "Flota el text dins una forma"
 
@@ -24582,6 +25017,9 @@ msgid "Select <b>a flowed text</b> to unflow it."
 msgstr "Seleccioneu <b>un text flotant</b> per a desfer-ho."
 
 #: ../src/text-chemistry.cpp:555
+#, fuzzy
+#| msgid "Unflow flowed text"
+msgctxt "Undo"
 msgid "Unflow flowed text"
 msgstr "Desfés un text flotant"
 
@@ -24594,6 +25032,7 @@ msgstr "Seleccioneu els <b>objecte(s)</b> per a convertir en camí."
 #: ../src/text-chemistry.cpp:678
 #, fuzzy
 #| msgid "Convert text to paths"
+msgctxt "Undo"
 msgid "Convert text to glyphs"
 msgstr "Converteix el text en camins"
 
@@ -24602,6 +25041,9 @@ msgid "Select <b>flowed text(s)</b> to convert."
 msgstr "Seleccioneu <b>texts flotants</b> per a convertir."
 
 #: ../src/text-chemistry.cpp:731
+#, fuzzy
+#| msgid "Convert flowed text to text"
+msgctxt "Undo"
 msgid "Convert flowed text to text"
 msgstr "Converteix el text flotant en text"
 
@@ -24654,6 +25096,9 @@ msgid "Trace: Starting trace..."
 msgstr "Vectoritza: s'està iniciant la vectorització..."
 
 #: ../src/trace/trace.cpp:535
+#, fuzzy
+#| msgid "Trace bitmap"
+msgctxt "Undo"
 msgid "Trace bitmap"
 msgstr "Vectoritza un mapa de bits"
 
@@ -25008,10 +25453,14 @@ msgstr "_Desbloca totes les capes"
 
 #: ../src/ui/contextmenu.cpp:415
 #, fuzzy
+msgctxt "Undo"
 msgid "Unhid objects"
 msgstr "Objectes ocults"
 
 #: ../src/ui/contextmenu.cpp:415
+#, fuzzy
+#| msgid "Unlocked objects"
+msgctxt "Undo"
 msgid "Unlocked objects"
 msgstr "Objectes desbloquejats"
 
@@ -25065,6 +25514,9 @@ msgid "No items found"
 msgstr "No s'ha trobat cap element"
 
 #: ../src/ui/dialog/attrdialog.cpp:130 ../src/ui/tools/text-tool.cpp:1807
+#, fuzzy
+#| msgid "Type text"
+msgctxt "Undo"
 msgid "Type text"
 msgstr "Escriviu un text"
 
@@ -25081,6 +25533,9 @@ msgid "Attribute Value"
 msgstr "Valor de l'atribut"
 
 #: ../src/ui/dialog/attrdialog.cpp:508
+#, fuzzy
+#| msgid "Delete attribute"
+msgctxt "Undo"
 msgid "Delete attribute"
 msgstr "Suprimeix l'atribut"
 
@@ -25098,10 +25553,16 @@ msgstr ""
 "d'editar per a confirmar els canvis."
 
 #: ../src/ui/dialog/attrdialog.cpp:726
+#, fuzzy
+#| msgid "Rename attribute"
+msgctxt "Undo"
 msgid "Rename attribute"
 msgstr "Canvia el nom de l'atribut"
 
 #: ../src/ui/dialog/attrdialog.cpp:764
+#, fuzzy
+#| msgid "Change attribute value"
+msgctxt "Undo"
 msgid "Change attribute value"
 msgstr "Canvia el valor de l'atribut"
 
@@ -25841,6 +26302,9 @@ msgstr ""
 "Seleccioneu <b>un objecte</b> per a desagrupar els seus clons del mosaic."
 
 #: ../src/ui/dialog/clonetiler.cpp:1970
+#, fuzzy
+#| msgid "Unclump tiled clones"
+msgctxt "Undo"
 msgid "Unclump tiled clones"
 msgstr "Desagrupa els clons en mosaic"
 
@@ -25850,6 +26314,9 @@ msgstr ""
 "Seleccioneu <b>un objecte</b> per a esborrar els seus clons del mosaic."
 
 #: ../src/ui/dialog/clonetiler.cpp:2016
+#, fuzzy
+#| msgid "Delete tiled clones"
+msgctxt "Undo"
 msgid "Delete tiled clones"
 msgstr "Suprimeix els clons del mosaic"
 
@@ -25865,6 +26332,9 @@ msgid "<small>Creating tiled clones...</small>"
 msgstr "<small>S'estan creant clons en mosaic...</small>"
 
 #: ../src/ui/dialog/clonetiler.cpp:2458
+#, fuzzy
+#| msgid "Create tiled clones"
+msgctxt "Undo"
 msgid "Create tiled clones"
 msgstr "Crea clons en mosaic"
 
@@ -25895,18 +26365,30 @@ msgstr ""
 "a establir el traç"
 
 #: ../src/ui/dialog/color-item.cpp:330
+#, fuzzy
+#| msgid "Set stroke color to none"
+msgctxt "Undo"
 msgid "Set stroke color to none"
 msgstr "Deixa indefinit el color del traç"
 
 #: ../src/ui/dialog/color-item.cpp:330
+#, fuzzy
+#| msgid "Set fill color to none"
+msgctxt "Undo"
 msgid "Set fill color to none"
 msgstr "Deixa indefinit el color d'emplenat"
 
 #: ../src/ui/dialog/color-item.cpp:333 ../src/ui/dialog/color-item.cpp:339
+#, fuzzy
+#| msgid "Set stroke color from swatch"
+msgctxt "Undo"
 msgid "Set stroke color from swatch"
 msgstr "Estableix el color del traç de les mostres"
 
 #: ../src/ui/dialog/color-item.cpp:333 ../src/ui/dialog/color-item.cpp:339
+#, fuzzy
+#| msgid "Set fill color from swatch"
+msgctxt "Undo"
 msgid "Set fill color from swatch"
 msgstr "Estableix el color d'emplenat de les mostres"
 
@@ -25942,13 +26424,22 @@ msgstr "Color del pin"
 msgid "Convert"
 msgstr "Converteix"
 
+#: ../src/ui/dialog/color-item.cpp:429 ../src/ui/widget/paint-attribute.cpp:238
+#, fuzzy
+#| msgid "Delete swatch"
+msgctxt "Undo"
+msgid "Delete swatch"
+msgstr "Elimina la mostra"
+
 #: ../src/ui/dialog/color-item.cpp:465
 #, fuzzy
+msgctxt "Undo"
 msgid "Pin swatch"
 msgstr "Mostra de pins"
 
 #: ../src/ui/dialog/color-item.cpp:465
 #, fuzzy
+msgctxt "Undo"
 msgid "Unpin swatch"
 msgstr "Deixa de fixar la mostra"
 
@@ -26272,67 +26763,106 @@ msgstr "Llicència"
 
 #: ../src/ui/dialog/document-properties.cpp:309
 #: ../src/ui/toolbar/page-toolbar.cpp:389
+#, fuzzy
+#| msgid "Set page size"
+msgctxt "Undo"
 msgid "Set page size"
 msgstr "Defineix la mida de la pàgina"
 
 #: ../src/ui/dialog/document-properties.cpp:320
 #, fuzzy
+msgctxt "Undo"
 msgid "Set viewbox position"
 msgstr "Estableix la posició de la casella de visualització"
 
 #: ../src/ui/dialog/document-properties.cpp:332
 #, fuzzy
+msgctxt "Undo"
 msgid "Set viewbox size"
 msgstr "Estableix la mida del quadre de visualització"
 
 #: ../src/ui/dialog/document-properties.cpp:384
+#, fuzzy
+#| msgid "Set page scale"
+msgctxt "Undo"
 msgid "Set page scale"
 msgstr "Defineix l'escala de la pàgina"
 
 #: ../src/ui/dialog/document-properties.cpp:464
-#: ../src/ui/widget/page-properties.cpp:151
 #, fuzzy
+msgctxt "Undo"
 msgid "Desk color"
 msgstr "Color de la tinta"
 
+#: ../src/ui/dialog/document-properties.cpp:467
+#, fuzzy
+#| msgid "Background color"
+msgctxt "Undo"
+msgid "Background color"
+msgstr "Color de fons"
+
 #: ../src/ui/dialog/document-properties.cpp:470
+#, fuzzy
+#| msgid "Border color"
+msgctxt "Undo"
 msgid "Border color"
 msgstr "Color de la vora"
 
 #: ../src/ui/dialog/document-properties.cpp:513
+#, fuzzy
+#| msgid "Toggle checkerboard"
+msgctxt "Undo"
 msgid "Toggle checkerboard"
 msgstr "Commuta el tauler d'escacs"
 
 #: ../src/ui/dialog/document-properties.cpp:516
+#, fuzzy
+#| msgid "Toggle page border"
+msgctxt "Undo"
 msgid "Toggle page border"
 msgstr "Commuta la vora de la pàgina"
 
 #: ../src/ui/dialog/document-properties.cpp:519
+#, fuzzy
+#| msgid "Toggle border on top"
+msgctxt "Undo"
 msgid "Toggle border on top"
 msgstr "Commuta la vora a dalt"
 
 #: ../src/ui/dialog/document-properties.cpp:522
+#, fuzzy
+#| msgid "Toggle page shadow"
+msgctxt "Undo"
 msgid "Toggle page shadow"
 msgstr "Commuta l'ombra de la pàgina"
 
 #: ../src/ui/dialog/document-properties.cpp:525
+#, fuzzy
+#| msgid "Toggle anti-aliasing"
+msgctxt "Undo"
 msgid "Toggle anti-aliasing"
 msgstr "Commuta l'antialiàsing"
 
 #: ../src/ui/dialog/document-properties.cpp:528
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle clip to page mode"
 msgstr "Commuta el clip al mode de pàgina"
 
 #: ../src/ui/dialog/document-properties.cpp:531
+#, fuzzy
+#| msgid "Toggle page label style"
+msgctxt "Undo"
 msgid "Toggle page label style"
 msgstr "Commuta l'estil de l'etiqueta de la pàgina"
 
 #: ../src/ui/dialog/document-properties.cpp:534
+msgctxt "Undo"
 msgid "Toggle system coordinate Y axis orientation"
 msgstr ""
 
 #: ../src/ui/dialog/document-properties.cpp:537
+msgctxt "Undo"
 msgid "Toggle system coordinate origin correction"
 msgstr ""
 
@@ -26341,10 +26871,16 @@ msgid "<b>Guides</b>"
 msgstr "<b>Guies</b>"
 
 #: ../src/ui/dialog/document-properties.cpp:685
+#, fuzzy
+#| msgid "Link Color Profile"
+msgctxt "Undo"
 msgid "Link Color Profile"
 msgstr "Associa el perfil de color"
 
 #: ../src/ui/dialog/document-properties.cpp:735
+#, fuzzy
+#| msgid "Remove linked color profile"
+msgctxt "Undo"
 msgid "Remove linked color profile"
 msgstr "Suprimeix el perfil de color associat"
 
@@ -26422,6 +26958,9 @@ msgid "<b>License</b>"
 msgstr "<b>Llicència</b>"
 
 #: ../src/ui/dialog/document-properties.cpp:1087
+#, fuzzy
+#| msgid "Add external script..."
+msgctxt "Undo"
 msgid "Add external script..."
 msgstr "Afegeix un script extern..."
 
@@ -26436,18 +26975,30 @@ msgid "Select a script to load"
 msgstr "Selecciona un script per a carregar"
 
 #: ../src/ui/dialog/document-properties.cpp:1128
+#, fuzzy
+#| msgid "Add embedded script..."
+msgctxt "Undo"
 msgid "Add embedded script..."
 msgstr "Afegeix un script incrustat..."
 
 #: ../src/ui/dialog/document-properties.cpp:1160
+#, fuzzy
+#| msgid "Remove external script"
+msgctxt "Undo"
 msgid "Remove external script"
 msgstr "Suprimeix l'script extern"
 
 #: ../src/ui/dialog/document-properties.cpp:1188
+#, fuzzy
+#| msgid "Remove embedded script"
+msgctxt "Undo"
 msgid "Remove embedded script"
 msgstr "Suprimeix l'script incrustat"
 
 #: ../src/ui/dialog/document-properties.cpp:1285
+#, fuzzy
+#| msgid "Edit embedded script"
+msgctxt "Undo"
 msgid "Edit embedded script"
 msgstr "Edita l'script incrustat"
 
@@ -26462,6 +27013,9 @@ msgid "There are no grids defined."
 msgstr ""
 
 #: ../src/ui/dialog/document-properties.cpp:1622
+#, fuzzy
+#| msgid "Create new grid"
+msgctxt "Undo"
 msgid "Create new grid"
 msgstr "Crea una graella nova"
 
@@ -26680,6 +27234,7 @@ msgstr "Nombre de diapositives"
 #: ../src/ui/dialog/document-properties.cpp:1827
 #, fuzzy
 #| msgid "Grid units:"
+msgctxt "Undo"
 msgid "Change grid units"
 msgstr "Unitats de la graella:"
 
@@ -26688,18 +27243,21 @@ msgstr "Unitats de la graella:"
 #: ../src/ui/dialog/document-properties.cpp:1833
 #, fuzzy
 #| msgid "Page dimensions"
+msgctxt "Undo"
 msgid "Change grid dimensions"
 msgstr "Mides de la pàgina"
 
 #: ../src/ui/dialog/document-properties.cpp:1830
 #, fuzzy
 #| msgid "Change gradient stop color"
+msgctxt "Undo"
 msgid "Change grid color"
 msgstr "Canvia el color de la fase del degradat"
 
 #: ../src/ui/dialog/document-properties.cpp:1831
 #, fuzzy
 #| msgid "Star: Change number of corners"
+msgctxt "Undo"
 msgid "Change grid number of lines"
 msgstr "Estel: canvia el nombre de cantonades"
 
@@ -26710,6 +27268,9 @@ msgid "Delete this grid"
 msgstr "Suprimeix la guia"
 
 #: ../src/ui/dialog/document-properties.cpp:1864
+#, fuzzy
+#| msgid "Remove grid"
+msgctxt "Undo"
 msgid "Remove grid"
 msgstr "Suprimeix la graella"
 
@@ -26756,10 +27317,16 @@ msgid "Export Color Palette"
 msgstr "Exporta la paleta de colors"
 
 #: ../src/ui/dialog/document-resources.cpp:190
+#, fuzzy
+#| msgid "Delete pattern"
+msgctxt "Undo"
 msgid "Delete pattern"
 msgstr "Suprimeix el patró"
 
 #: ../src/ui/dialog/document-resources.cpp:195
+#, fuzzy
+#| msgid "Delete gradient"
+msgctxt "Undo"
 msgid "Delete gradient"
 msgstr "Suprimeix el degradat"
 
@@ -26854,6 +27421,9 @@ msgid "Style "
 msgstr "Estil"
 
 #: ../src/ui/dialog/document-resources.cpp:1204
+#, fuzzy
+#| msgid "Edit object title"
+msgctxt "Undo"
 msgid "Edit object title"
 msgstr "Edita el títol de l'objecte"
 
@@ -26910,6 +27480,7 @@ msgstr "Formata %1, selecció %2"
 #: ../src/ui/dialog/export-batch.cpp:875
 #, fuzzy
 #| msgid "Set Export Options"
+msgctxt "Undo"
 msgid "Set Batch Export Options"
 msgstr "Estableix les opcions d'exportació"
 
@@ -26922,6 +27493,9 @@ msgid "Exporting %1 (%2 x %3)"
 msgstr "S'està exportant %1 (%2 x %3)"
 
 #: ../src/ui/dialog/export-single.cpp:781
+#, fuzzy
+#| msgid "Set Export Options"
+msgctxt "Undo"
 msgid "Set Export Options"
 msgstr "Estableix les opcions d'exportació"
 
@@ -27179,6 +27753,9 @@ msgid "List of discrete values for a step function"
 msgstr "Llista de valors discrets per a una funció de pas"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1259
+#, fuzzy
+#| msgid "New transfer function type"
+msgctxt "Undo"
 msgid "New transfer function type"
 msgstr "Nou tipus de funció de transferència"
 
@@ -27238,6 +27815,9 @@ msgstr ""
 "el punt on apunta) i el con del focus. No es projecta llum fora del con."
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1391
+#, fuzzy
+#| msgid "New light source"
+msgctxt "Undo"
 msgid "New light source"
 msgstr "Font de llum nova"
 
@@ -27266,10 +27846,16 @@ msgid "Select Filter Elements"
 msgstr "Selecciona els elements del filtre"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1584
+#, fuzzy
+#| msgid "Rename filter"
+msgctxt "Undo"
 msgid "Rename filter"
 msgstr "Reanomena el filtre"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1642
+#, fuzzy
+#| msgid "Apply filter"
+msgctxt "Undo"
 msgid "Apply filter"
 msgstr "Aplica el filtre"
 
@@ -27279,10 +27865,16 @@ msgid "filter"
 msgstr "filtre"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1769
+#, fuzzy
+#| msgid "Add filter"
+msgctxt "Undo"
 msgid "Add filter"
 msgstr "Afegeix un filtre"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1824
+#, fuzzy
+#| msgid "Duplicate filter"
+msgctxt "Undo"
 msgid "Duplicate filter"
 msgstr "Duplica el filtre"
 
@@ -27295,14 +27887,23 @@ msgid "Connections"
 msgstr "Connexions"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2087
+#, fuzzy
+#| msgid "Remove filter primitive"
+msgctxt "Undo"
 msgid "Remove filter primitive"
 msgstr "Suprimeix la primitiva del filtre"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2609
+#, fuzzy
+#| msgid "Remove merge node"
+msgctxt "Undo"
 msgid "Remove merge node"
 msgstr "Suprimeix el node d'unió"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2728
+#, fuzzy
+#| msgid "Reorder filter primitive"
+msgctxt "Undo"
 msgid "Reorder filter primitive"
 msgstr "Reordena la primitiva del filtre"
 
@@ -27826,14 +28427,23 @@ msgid "The starting number for the pseudo random number generator."
 msgstr "El valor inicial del generador de números pseudoaleatoris."
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3241
+#, fuzzy
+#| msgid "Add filter primitive"
+msgctxt "Undo"
 msgid "Add filter primitive"
 msgstr "Afegeix una primitiva del filtre"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3263
+#, fuzzy
+#| msgid "Duplicate filter primitive"
+msgctxt "Undo"
 msgid "Duplicate filter primitive"
 msgstr "Duplica la primitiva del filtre"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3316
+#, fuzzy
+#| msgid "Set filter primitive attribute"
+msgctxt "Undo"
 msgid "Set filter primitive attribute"
 msgstr "Estableix l'atribut de la primitiva del filtre"
 
@@ -28143,6 +28753,9 @@ msgstr[0] "S'ha trobat %1 objecte"
 msgstr[1] "S'han trobat %1 objectes"
 
 #: ../src/ui/dialog/find.cpp:1013
+#, fuzzy
+#| msgid "Replace text or property"
+msgctxt "Undo"
 msgid "Replace text or property"
 msgstr "Reemplaça el text o propietat"
 
@@ -28259,6 +28872,9 @@ msgid "Load color palette"
 msgstr "Exporta la paleta de colors"
 
 #: ../src/ui/dialog/grid-arrange-tab.cpp:254
+#, fuzzy
+#| msgid "Arrange in a grid"
+msgctxt "Undo"
 msgid "Arrange in a grid"
 msgstr "Organitza en una graella"
 
@@ -28364,10 +28980,16 @@ msgid "Move and/or rotate the guide relative to current settings"
 msgstr "Mou i/o gira la guia en relació a la configuració actual"
 
 #: ../src/ui/dialog/guides.cpp:96
+#, fuzzy
+#| msgid "Set guide properties"
+msgctxt "Undo"
 msgid "Set guide properties"
 msgstr "Estableix les propietats de la guia"
 
 #: ../src/ui/dialog/guides.cpp:154
+#, fuzzy
+#| msgid "Duplicate guide"
+msgctxt "Undo"
 msgid "Duplicate guide"
 msgstr "Duplica la guia"
 
@@ -32204,7 +32826,7 @@ msgid "Rendering"
 msgstr "Renderització"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:3128
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1376
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1380
 msgid "Edit"
 msgstr "Edita"
 
@@ -32762,7 +33384,17 @@ msgstr "Posició Y (%s):"
 msgid "Layer name:"
 msgstr "Nom de la capa:"
 
+#: ../src/ui/dialog/layer-properties.cpp:169
+#, fuzzy
+#| msgid "Move selection to layer"
+msgctxt "Undo"
+msgid "Move selection to layer"
+msgstr "Mou la selecció a la capa"
+
 #: ../src/ui/dialog/layer-properties.cpp:189
+#, fuzzy
+#| msgid "Rename layer"
+msgctxt "Undo"
 msgid "Rename layer"
 msgstr "Reanomena la capa"
 
@@ -32800,10 +33432,16 @@ msgid "Add Live Path Effect"
 msgstr "Afegeix un efecte de camí viu"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:326
+#, fuzzy
+#| msgid "Deactivate path effect"
+msgctxt "Undo"
 msgid "Deactivate path effect"
 msgstr "Desactiva l'efecte de camí"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:326
+#, fuzzy
+#| msgid "Activate path effect"
+msgctxt "Undo"
 msgid "Activate path effect"
 msgstr "Activa l'efecte de camí"
 
@@ -32918,22 +33556,37 @@ msgid "Drag to change position in path effects stack"
 msgstr "Arrossegueu per a canviar la posició a la pila d'efectes del camí"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1008
+#, fuzzy
+#| msgid "Flatten path effect(s)"
+msgctxt "Undo"
 msgid "Flatten path effect(s)"
 msgstr "Aplana els efectes del camí"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1030
+#, fuzzy
+#| msgid "Remove path effect"
+msgctxt "Undo"
 msgid "Remove path effect"
 msgstr "Suprimeix l'efecte del camí"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1130
+#, fuzzy
+#| msgid "Duplicate path effect"
+msgctxt "Undo"
 msgid "Duplicate path effect"
 msgstr "Efecte de camí duplicat"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1132
+#, fuzzy
+#| msgid "Move path effect up"
+msgctxt "Undo"
 msgid "Move path effect up"
 msgstr "Mou l'efecte de camí cap amunt"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1134
+#, fuzzy
+#| msgid "Move path effect down"
+msgctxt "Undo"
 msgid "Move path effect down"
 msgstr "Mou l'efecte de camí cap avall"
 
@@ -32994,6 +33647,9 @@ msgid "Cancel"
 msgstr "Cancel·la"
 
 #: ../src/ui/dialog/object-attributes.cpp:148
+#, fuzzy
+#| msgid "Removed live path effect"
+msgctxt "Undo"
 msgid "Removed live path effect"
 msgstr "S'ha eliminat l'efecte del camí viu"
 
@@ -33024,14 +33680,23 @@ msgid "Actuate:"
 msgstr "Actua:"
 
 #: ../src/ui/dialog/object-attributes.cpp:488
+#, fuzzy
+#| msgid "Set object ID"
+msgctxt "Undo"
 msgid "Set object ID"
 msgstr "Estableix l'ID de l'objecte"
 
 #: ../src/ui/dialog/object-attributes.cpp:503
+#, fuzzy
+#| msgid "Set object title"
+msgctxt "Undo"
 msgid "Set object title"
 msgstr "Estableix el títol de l'objecte"
 
 #: ../src/ui/dialog/object-attributes.cpp:512
+#, fuzzy
+#| msgid "Set object description"
+msgctxt "Undo"
 msgid "Set object description"
 msgstr "Estableix la descripció de l'objecte"
 
@@ -33048,15 +33713,16 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/dialog/object-attributes.cpp:710
-#: ../share/ui/object-properties.ui:341 ../share/ui/paint-attribute.ui:172
 #, fuzzy
 #| msgid "Add filter"
+msgctxt "Undo"
 msgid "Add blur filter"
 msgstr "Afegeix un filtre"
 
 #: ../src/ui/dialog/object-attributes.cpp:719
 #, fuzzy
 #| msgid "Change blur/blend filter"
+msgctxt "Undo"
 msgid "Change blur filter"
 msgstr "Canvieu el filtre a difuminar / barrejar"
 
@@ -33072,20 +33738,36 @@ msgstr ""
 #: ../src/ui/dialog/object-attributes.cpp:980
 #: ../src/ui/dialog/object-attributes.cpp:991
 #: ../src/ui/dialog/object-attributes.cpp:1002
+#, fuzzy
+#| msgid "Change object attribute"
+msgctxt "Undo"
 msgid "Change object attribute"
 msgstr "Canvia l'atribut de l'objecte"
 
 #: ../src/ui/dialog/object-attributes.cpp:1019
+#, fuzzy
+#| msgid "Set object label"
+msgctxt "Undo"
 msgid "Set object label"
 msgstr "Estableix l'etiqueta de l'objecte"
 
 #: ../src/ui/dialog/object-attributes.cpp:1029
+#, fuzzy
+#| msgid "Lock object"
+msgctxt "Undo"
 msgid "Lock object"
 msgstr "Bloca l'objecte"
 
 #: ../src/ui/dialog/object-attributes.cpp:1029
+#, fuzzy
+#| msgid "Unlock object"
+msgctxt "Undo"
 msgid "Unlock object"
 msgstr "Desbloca l'objecte"
+
+#: ../src/ui/dialog/object-attributes.cpp:1091
+msgid "Anchor"
+msgstr "Àncora"
 
 #: ../src/ui/dialog/object-attributes.cpp:1128
 #, fuzzy
@@ -33100,16 +33782,21 @@ msgstr ""
 #: ../src/ui/dialog/object-attributes.cpp:1227
 #, fuzzy
 #| msgid "Add Live Path Effect"
+msgctxt "Undo"
 msgid "Add fillet/chamfer effect"
 msgstr "Afegeix un efecte de camí viu"
 
 #: ../src/ui/dialog/object-attributes.cpp:1323
 #, fuzzy
 #| msgid "Change node type"
+msgctxt "Undo"
 msgid "Change ellipse type"
 msgstr "Canvia el tipus de node"
 
 #: ../src/ui/dialog/object-attributes.cpp:1413
+#, fuzzy
+#| msgid "Change arc type"
+msgctxt "Undo"
 msgid "Change arc type"
 msgstr "Canvia el tipus d'arc"
 
@@ -33140,6 +33827,7 @@ msgstr "Nodes"
 #: ../src/ui/dialog/object-attributes.cpp:1920
 #, fuzzy
 #| msgid "Change opacity"
+msgctxt "Undo"
 msgid "Change path"
 msgstr "Canvia l'opacitat"
 
@@ -33179,6 +33867,7 @@ msgstr ""
 #: ../src/ui/dialog/object-attributes.cpp:1987
 #, fuzzy
 #| msgid "Remove stroke"
+msgctxt "Undo"
 msgid "Removed style"
 msgstr "Suprimeix el traç"
 
@@ -33227,6 +33916,7 @@ msgstr "Associa a l'element"
 #: ../src/ui/dialog/object-attributes.cpp:2093
 #, fuzzy
 #| msgid "Transfer type:"
+msgctxt "Undo"
 msgid "Transferred style"
 msgstr "Tipus de transferència:"
 
@@ -33248,6 +33938,13 @@ msgstr "Emplenat"
 msgid "Stroke widths"
 msgstr "Amplada del traç"
 
+#: ../src/ui/dialog/object-attributes.cpp:2214
+#, fuzzy
+#| msgid "Stroke width"
+msgctxt "Undo"
+msgid "stroke width"
+msgstr "Amplada del traç"
+
 #: ../src/ui/dialog/object-attributes.cpp:2225
 #, fuzzy
 #| msgid "Object"
@@ -33260,18 +33957,25 @@ msgstr[1] "Objecte"
 msgid "Defaults"
 msgstr "Per defecte"
 
-#: ../src/ui/dialog/objects.cpp:853
-#: ../src/ui/widget/object-composite-settings.cpp:155
-#: ../src/ui/widget/selected-style.cpp:571
+#: ../src/ui/dialog/objects.cpp:853 ../src/ui/widget/selected-style.cpp:571
 #: ../src/ui/widget/selected-style.cpp:978
+#, fuzzy
+#| msgid "Change opacity"
+msgctxt "Undo"
 msgid "Change opacity"
 msgstr "Canvia l'opacitat"
 
 #: ../src/ui/dialog/objects.cpp:890
+#, fuzzy
+#| msgid "Change blend mode"
+msgctxt "Undo"
 msgid "Change blend mode"
 msgstr "Canvia el mode de barreja"
 
 #: ../src/ui/dialog/objects.cpp:1289 ../src/ui/dialog/objects.cpp:1666
+#, fuzzy
+#| msgid "Toggle item visibility"
+msgctxt "Undo"
 msgid "Toggle item visibility"
 msgstr "Commuta la visibilitat de l'element"
 
@@ -33280,10 +33984,16 @@ msgid "Highlight Color"
 msgstr "Color de ressaltat"
 
 #: ../src/ui/dialog/objects.cpp:1344
+#, fuzzy
+#| msgid "Set item highlight color"
+msgctxt "Undo"
 msgid "Set item highlight color"
 msgstr "Estableix el color de ressaltat de l'element"
 
 #: ../src/ui/dialog/objects.cpp:1383 ../src/ui/dialog/objects.cpp:1670
+#, fuzzy
+#| msgid "Toggle item locking"
+msgctxt "Undo"
 msgid "Toggle item locking"
 msgstr "Commuta el bloqueig d'elements"
 
@@ -33297,10 +34007,16 @@ msgstr ""
 "per amagar/bloquejar-ho tot."
 
 #: ../src/ui/dialog/objects.cpp:1878
+#, fuzzy
+#| msgid "Rename object"
+msgctxt "Undo"
 msgid "Rename object"
 msgstr "Reanomena l'objecte"
 
 #: ../src/ui/dialog/objects.cpp:2066
+#, fuzzy
+#| msgid "Move items"
+msgctxt "Undo"
 msgid "Move items"
 msgstr "Mou els elements"
 
@@ -33405,6 +34121,9 @@ msgid "No objects to arrange"
 msgstr "No s'han trobat objectes"
 
 #: ../src/ui/dialog/polar-arrange-tab.cpp:373
+#, fuzzy
+#| msgid "Arrange on ellipse"
+msgctxt "Undo"
 msgid "Arrange on ellipse"
 msgstr "Organitza en el·lipse"
 
@@ -33458,6 +34177,9 @@ msgstr "_Descripció:"
 
 #: ../src/ui/dialog/selectorsdialog.cpp:584
 #: ../src/ui/dialog/styledialog.cpp:1029
+#, fuzzy
+#| msgid "Edited style element."
+msgctxt "Undo"
 msgid "Edited style element."
 msgstr "Element d'estil editat."
 
@@ -33498,6 +34220,9 @@ msgid "<i>Checking...</i>"
 msgstr "<i>S'està comprovant...</i>"
 
 #: ../src/ui/dialog/spellcheck.cpp:536
+#, fuzzy
+#| msgid "Fix spelling"
+msgctxt "Undo"
 msgid "Fix spelling"
 msgstr "Corregeix l'ortografia"
 
@@ -33554,80 +34279,89 @@ msgstr "Atributs a la mateixa línia"
 
 #: ../src/ui/dialog/svg-fonts-dialog.cpp:174
 #: ../src/ui/dialog/svg-fonts-dialog.cpp:244
+#, fuzzy
+#| msgid "Set SVG Font attribute"
+msgctxt "Undo"
 msgid "Set SVG Font attribute"
 msgstr "Defineix l'atribut del tipus de lletra SVG"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:324
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:327
+#, fuzzy
+#| msgid "Adjust kerning value"
+msgctxt "Undo"
 msgid "Adjust kerning value"
 msgstr "Ajusta el valor de l'interlletratge"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:774
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:778
 #: ../share/extensions/setup_typography_canvas.py:69
 msgid "ascender"
 msgstr "ascendent"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:775
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:779
 #: ../share/extensions/setup_typography_canvas.py:70
 msgid "caps"
 msgstr "majúscules"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:776 ../share/ui/units.xml:162
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:780 ../share/ui/units.xml:162
 msgid "x-height"
 msgstr "alçada x"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:777
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:781
 #: ../share/extensions/setup_typography_canvas.py:68
 msgid "baseline"
 msgstr "línia base"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:778
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:782
 #: ../share/extensions/setup_typography_canvas.py:72
 msgid "descender"
 msgstr "descendent"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:799
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:803
+#, fuzzy
+#| msgid "Set up typography canvas"
+msgctxt "Undo"
 msgid "Set up typography canvas"
 msgstr "Configura la tipografia del llenç"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:831
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:835
 msgid "Font Attributes"
 msgstr "Atributs del tipus de lletra"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:832
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
 msgid "Horizontal advance X:"
 msgstr "Avançament horitzontal X:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:832
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
 msgid "Default glyph width for horizontal text"
 msgstr "Amplada predefinida del glif per al text horitzontal normal"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:833
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
 msgid "Horizontal origin X:"
 msgstr "Origen horitzontal X:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:833
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
 msgid "Default X-coordinate of the origin of a glyph (for horizontal text)"
 msgstr ""
 "Coordenada X predefinida de l'origen d'un glif (per a text horitzontal)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:834
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
 msgid "Horizontal origin Y:"
 msgstr "Origen horitzontal Y:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:834
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
 msgid "Default Y-coordinate of the origin of a glyph (for horizontal text)"
 msgstr ""
 "Coordenada Y predefinida de l'origen d'un glif (per a text horitzontal)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:835
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
 msgid "Font face attributes"
 msgstr "Atributs del tipus de lletra"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
 msgid "Family name:"
 msgstr "Nom de la família:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
 msgid ""
 "Name of the font as it appears in font selectors and css font-family "
 "properties"
@@ -33635,253 +34369,295 @@ msgstr ""
 "Nom del tipus de lletra tal com apareix als selectors de tipus de lletra i "
 "en les propietats css font-family"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
 #: ../share/extensions/setup_typography_canvas.inx:5
 msgid "Em-size:"
 msgstr "Mida EM:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
 msgid ""
 "Display units per <italic>em</italic> (nominally width of 'M' character)"
 msgstr ""
 "Unitats de mostra per <italic>em</italic> (nominalment, amplada del caràcter "
 "«M»)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
 #: ../share/extensions/setup_typography_canvas.inx:6
 msgid "Ascender:"
 msgstr "Ascendent:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
 msgid ""
 "Amount of space taken up by ascenders like the tall line on the letter 'h'"
 msgstr ""
 "Quantitat d'espai que ocupen els ascendents com ara la línia d'alçada de la "
 "lletra «h»"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
 msgid "Caps height:"
 msgstr "Alçada de les majúscules:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
 msgid ""
 "The height of a capital letter above the baseline like the letter 'H' or 'I'"
 msgstr ""
 "L'alçada d'una lletra majúscula per sobre de la línia de base, com la lletra "
 "«H» o «I»"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
 msgid "x-height:"
 msgstr "Alçada X:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
 msgid ""
 "The height of a lower-case letter above the baseline like the letter 'x'"
 msgstr ""
 "L'alçada d'una lletra minúscula per sobre de la línia de base, com la lletra "
 "«x»"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
 #: ../share/extensions/setup_typography_canvas.inx:9
 msgid "Descender:"
 msgstr "Descendent:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
 msgid "Amount of space taken up by descenders like the tail on the letter 'g'"
 msgstr ""
 "Quantitat d'espai que ocupen els descendents com ara la cua de la lletra «g»"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:875
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:879
 msgid "Set up canvas"
 msgstr "Configura el llenç"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1029
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1033
+#, fuzzy
+#| msgid "Add glyph"
+msgctxt "Undo"
 msgid "Add glyph"
 msgstr "Afegeix un glif"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1072
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1112
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1076
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1116
 msgid "Select a <b>path</b> to define the curves of a glyph"
 msgstr "Seleccioneu un <b>camí</b> per a definir les corbes del glif"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1080
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1120
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1084
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1124
 msgid "The selected object does not have a <b>path</b> description."
 msgstr "L'objecte seleccionat no té una descripció de <b>camí</b>."
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1087
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1091
 msgid "No glyph selected in the SVGFonts dialog."
 msgstr "No s'ha seleccionat cap glif al diàleg de tipus de lletres SVG."
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1097
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1132
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1101
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1136
+#, fuzzy
+#| msgid "Set glyph curves"
+msgctxt "Undo"
 msgid "Set glyph curves"
 msgstr "Defineix les corbes del glif"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1144
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1148
+#, fuzzy
+#| msgid "Reset missing-glyph"
+msgctxt "Undo"
 msgid "Reset missing-glyph"
 msgstr "Restaura el glif que falta"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1176
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1180
+#, fuzzy
+#| msgid "Edit glyph name"
+msgctxt "Undo"
 msgid "Edit glyph name"
 msgstr "Edita el nom del glif"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1191
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1195
+#, fuzzy
+#| msgid "Set glyph unicode"
+msgctxt "Undo"
 msgid "Set glyph unicode"
 msgstr "Defineix l'unicode del glif"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1210
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1214
+#, fuzzy
+#| msgid "Set glyph advance"
+msgctxt "Undo"
 msgid "Set glyph advance"
 msgstr "Defineix el glif per avançat"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1224
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1228
+#, fuzzy
+#| msgid "Remove font"
+msgctxt "Undo"
 msgid "Remove font"
 msgstr "Suprimeix el tipus de lletra"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1235
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1239
+#, fuzzy
+#| msgid "Remove glyph"
+msgctxt "Undo"
 msgid "Remove glyph"
 msgstr "Suprimeix el glif"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1246
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1250
+#, fuzzy
+#| msgid "Remove kerning pair"
+msgctxt "Undo"
 msgid "Remove kerning pair"
 msgstr "Suprimeix la parella d'interlletratge"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1296
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1300
+#, fuzzy
+#| msgid "Toggle layer solo"
+msgctxt "Undo"
 msgid "Toggle layer solo"
 msgstr "Només aquesta capa"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1317
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
 msgid "From selection"
 msgstr "De la selecció"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1331
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1335
 msgid "Missing glyph"
 msgstr "Falta el glif"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1352
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
 msgid "Glyph"
 msgstr "Glif"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1357
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1361
 msgid "Characters"
 msgstr "Caràcters"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1358
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1362
 msgid "Unicode"
 msgstr "Unicode"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1359
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1363
 msgid "Advance"
 msgstr "Avança"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1368
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1372
 msgid "Get curves"
 msgstr "Obtén corbes"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1370
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1374
 msgid "Get curves from selection to replace current glyph"
 msgstr "Obtén les corbes de la selecció per a substituir el glif actual"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1378
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
 msgid "Switch to a layer with the same name as current glyph"
 msgstr "Canvia a una capa amb el mateix nom que el glif actual"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1381
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1385
 #, fuzzy
 #| msgid "_Sort glyphs"
 msgid "Sort glyphs"
 msgstr "Ordena els glif_s"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1386
 #, fuzzy
 #| msgid "Set glyph unicode"
 msgid "Sort glyphs in Unicode order"
 msgstr "Defineix l'unicode del glif"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1387
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1391
 msgid "Add new glyph"
 msgstr "Afegeix un glif nou"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1392
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1396
 msgid "Delete current glyph"
 msgstr "Suprimeix el glif actual"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1452
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1456
 msgid "Glyph list view"
 msgstr "Visualització de llista de glifs"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1458
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1462
 msgid "Glyph grid view"
 msgstr "Visualització de la quadrícula dels glifs"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1537
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1541
+#, fuzzy
+#| msgid "Add kerning pair"
+msgctxt "Undo"
 msgid "Add kerning pair"
 msgstr "Afegeix una parella d'interlletratge"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1541
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1545
 msgid "Add pair"
 msgstr "Afegeix la parella"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1544
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1548
 #, fuzzy
 #| msgid "Remove path"
 msgid "Remove pair"
 msgstr "Treu el camí"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1548
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1552
 msgid "Select glyphs:"
 msgstr "Seleccioneu els glifs:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1555
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1559
 msgid "First glyph"
 msgstr "Primer glif"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1556
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1560
 msgid "Second glyph"
 msgstr "Segon glif"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1566
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1570
 msgid "Kerning value:"
 msgstr "Valor d'interlletratge:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1633
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1637
+#, fuzzy
+#| msgid "Set font family"
+msgctxt "Undo"
 msgid "Set font family"
 msgstr "Defineix la família del tipus de lletra"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1642
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1646
 msgid "font"
 msgstr "tipus de lletra"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1656
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1660
+#, fuzzy
+#| msgid "Add font"
+msgctxt "Undo"
 msgid "Add font"
 msgstr "Afegeix un tipus de lletra"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1677
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1681
 msgid "_Fonts"
 msgstr "_Tipus de lletra"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1687
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1691
+#, fuzzy
+#| msgid "Set SVG font name"
+msgctxt "Undo"
 msgid "Set SVG font name"
 msgstr "Estableix el nom del tipus de lletra SVG"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1695
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1699
 msgid "_Global settings"
 msgstr "Configuració _global"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1696
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1700
 msgid "_Glyphs"
 msgstr "_Glifs"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1697
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1701
 msgid "_Kerning"
 msgstr "_Interlletratge"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1713
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1714
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1717
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1718
 msgid "Sample text"
 msgstr "Text d'exemple"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1718
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1722
 msgid "Preview text:"
 msgstr "Previsualitza el text:"
 
@@ -33923,6 +34699,9 @@ msgstr ""
 "o afegiu un nou símbol."
 
 #: ../src/ui/dialog/symbols.cpp:696
+#, fuzzy
+#| msgid "Group from symbol"
+msgctxt "Undo"
 msgid "Group from symbol"
 msgstr "Grup des del símbol"
 
@@ -33940,6 +34719,9 @@ msgstr "AaBbCcIiPpQqcÇ12369$€¢?.;/()"
 
 #: ../src/ui/dialog/text-edit.cpp:522 ../src/ui/dialog/text-edit.cpp:525
 #: ../src/ui/tools/text-tool.cpp:1431
+#, fuzzy
+#| msgid "Set text style"
+msgctxt "Undo"
 msgid "Set text style"
 msgstr "Estableix l'estil del text"
 
@@ -34157,6 +34939,9 @@ msgid "Transform matrix is singular, <b>not used</b>."
 msgstr "La transformació de la matriu és singular, <b>no s'utilitza</b>."
 
 #: ../src/ui/dialog/transformation.cpp:959
+#, fuzzy
+#| msgid "Edit transformation matrix"
+msgctxt "Undo"
 msgid "Edit transformation matrix"
 msgstr "Edita la matriu de transformació"
 
@@ -34185,50 +34970,74 @@ msgid "Vertical panel layout"
 msgstr "Disposició vertical del plafó"
 
 #: ../src/ui/dialog/xml-tree.cpp:592
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgctxt "Undo History / XML Editor"
+#| msgid "Create new element node"
+msgctxt "Undo/XML Editor"
 msgid "Create new element node"
 msgstr "Crea un node d'element nou"
 
 #: ../src/ui/dialog/xml-tree.cpp:607
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgctxt "Undo History / XML Editor"
+#| msgid "Create new text node"
+msgctxt "Undo/XML Editor"
 msgid "Create new text node"
 msgstr "Crea un node de text nou"
 
 #: ../src/ui/dialog/xml-tree.cpp:625
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Duplicate node"
+msgctxt "Undo/XML Editor"
 msgid "Duplicate node"
 msgstr "Duplica el node"
 
 #: ../src/ui/dialog/xml-tree.cpp:652
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Delete node"
+msgctxt "Undo/XML Editor"
 msgid "Delete node"
 msgstr "Suprimeix el node"
 
 #: ../src/ui/dialog/xml-tree.cpp:676
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Raise node"
+msgctxt "Undo/XML Editor"
 msgid "Raise node"
-msgstr "Eleva el node"
+msgstr "Puja el node"
 
 #: ../src/ui/dialog/xml-tree.cpp:697
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Lower node"
+msgctxt "Undo/XML Editor"
 msgid "Lower node"
 msgstr "Baixa el node"
 
 #: ../src/ui/dialog/xml-tree.cpp:731
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Indent node"
+msgctxt "Undo/XML Editor"
 msgid "Indent node"
-msgstr "Sagna el node"
+msgstr "Fes sagnat de node"
 
 #: ../src/ui/dialog/xml-tree.cpp:758
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Unindent node"
+msgctxt "Undo/XML Editor"
 msgid "Unindent node"
-msgstr "Dessagna el node"
+msgstr "Desfés sagnat de node"
 
 #: ../src/ui/drag-and-drop.cpp:238
+#, fuzzy
+#| msgid "Drop color on gradient"
+msgctxt "Undo"
 msgid "Drop color on gradient"
 msgstr "Deixa anar un color en el degradat"
 
 #: ../src/ui/drag-and-drop.cpp:278 ../src/ui/widget/selected-style.cpp:182
+#, fuzzy
+#| msgid "Drop color"
+msgctxt "Undo"
 msgid "Drop color"
 msgstr "Deixa anar un color"
 
@@ -34237,14 +35046,23 @@ msgid "Could not parse SVG data"
 msgstr "No s'han pogut analitzar les dades SVG"
 
 #: ../src/ui/drag-and-drop.cpp:319
+#, fuzzy
+#| msgid "Drop SVG"
+msgctxt "Undo"
 msgid "Drop SVG"
 msgstr "Deixa anar un SVG"
 
 #: ../src/ui/drag-and-drop.cpp:334
+#, fuzzy
+#| msgid "Drop Symbol"
+msgctxt "Undo"
 msgid "Drop Symbol"
 msgstr "Deixa anar símbol"
 
 #: ../src/ui/drag-and-drop.cpp:351
+#, fuzzy
+#| msgid "Drop bitmap image"
+msgctxt "Undo"
 msgid "Drop bitmap image"
 msgstr "Deixa anar una imatge de mapa de bits"
 
@@ -34274,6 +35092,9 @@ msgid "Replace"
 msgstr "Reemplaça"
 
 #: ../src/ui/knot/knot-holder.cpp:197
+#, fuzzy
+#| msgid "Change handle"
+msgctxt "Undo"
 msgid "Change handle"
 msgstr "Canvia la nansa"
 
@@ -34780,13 +35601,14 @@ msgid "Adjust the <b>offset distance</b>"
 msgstr "Ajusteu la <b>distància de desplaçament</b>"
 
 #: ../src/ui/shape-editor-knotholders.cpp:2440
+msgctxt "Undo"
 msgid "Modify textpath startOffset"
 msgstr ""
 
 #: ../src/ui/shape-editor-knotholders.cpp:2461
-#: ../src/ui/widget/textpath-popover.cpp:78
 #, fuzzy
 #| msgid "Change text parameter"
+msgctxt "Undo"
 msgid "Change textpath side"
 msgstr "Canvia el paràmetre del text"
 
@@ -34836,15 +35658,23 @@ msgid "Select a filename for export"
 msgstr "Seleccioneu un nom de fitxer per exportar"
 
 #: ../src/ui/tool/curve-drag-point.cpp:133
+#, fuzzy
+#| msgid "Drag curve"
+msgctxt "Undo"
 msgid "Drag curve"
 msgstr "Arrossega la corba"
 
 #: ../src/ui/tool/curve-drag-point.cpp:177
+#, fuzzy
+#| msgid "Remove segment"
+msgctxt "Undo"
 msgid "Remove segment"
 msgstr "Elimina el segment"
 
 #: ../src/ui/tool/curve-drag-point.cpp:181
-#: ../src/ui/tool/multi-path-manipulator.cpp:318
+#, fuzzy
+#| msgid "Straighten segments"
+msgctxt "Undo"
 msgid "Straighten segments"
 msgstr "Fes rectes els segments"
 
@@ -34915,98 +35745,6 @@ msgstr ""
 "<b>Segment Bezier</b>: arrossegueu per a donar forma al segment, feu doble "
 "clic per a inserir un node, cliqueu per a seleccionar-lo (més: Maj, Ctrl+Alt)"
 
-#: ../src/ui/tool/multi-path-manipulator.cpp:310
-msgid "Retract handles"
-msgstr "Retreu les nanses"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:310 ../src/ui/tool/node.cpp:374
-#: ../src/ui/tool/node.cpp:397
-msgid "Change node type"
-msgstr "Canvia el tipus de node"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:320
-msgid "Make segments curves"
-msgstr "Fes segments corbs"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:328
-#: ../src/ui/tool/multi-path-manipulator.cpp:342
-msgid "Add nodes"
-msgstr "Afegeix nodes"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:334
-msgid "Add extremum nodes"
-msgstr "Afegeix nodes extrems"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:349
-msgid "Duplicate nodes"
-msgstr "Duplica els nodes"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:357
-msgid "Copy nodes"
-msgstr "Copia els nodes"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:420
-msgid "Join nodes"
-msgstr "Uneix els nodes"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:427
-msgid "Break nodes"
-msgstr "Trenca els nodes"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:442
-msgid "Delete nodes"
-msgstr "Suprimeix els nodes"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:807
-msgid "Move nodes"
-msgstr "Mou els nodes"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:810
-msgid "Move nodes horizontally"
-msgstr "Mou els nodes horitzontalment"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:814
-msgid "Move nodes vertically"
-msgstr "Mou els nodes verticalment"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:818
-#: ../src/ui/tool/multi-path-manipulator.cpp:821
-msgid "Rotate nodes"
-msgstr "Gira els nodes"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:825
-#: ../src/ui/tool/multi-path-manipulator.cpp:831
-msgid "Scale nodes uniformly"
-msgstr "Escala els nodes uniformement"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:828
-msgid "Scale nodes"
-msgstr "Escala els nodes"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:835
-msgid "Scale nodes horizontally"
-msgstr "Escala els nodes horitzontalment"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:839
-msgid "Scale nodes vertically"
-msgstr "Escala els nodes verticalment"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:843
-msgid "Skew nodes horizontally"
-msgstr "Torça els nodes horitzontalment"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:847
-msgid "Skew nodes vertically"
-msgstr "Torça els nodes verticalment"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:851
-msgid "Flip nodes horizontally"
-msgstr "Capgira els nodes horitzontalment"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:854
-msgid "Flip nodes vertically"
-msgstr "Capgira els nodes verticalment"
-
 #: ../src/ui/tool/node.cpp:336
 msgid "Corner node handle"
 msgstr "Tibador de cantonada suau"
@@ -35022,6 +35760,13 @@ msgstr "Nansa simètrica"
 #: ../src/ui/tool/node.cpp:342
 msgid "Auto-smooth node handle"
 msgstr "Nansa suau automàtica"
+
+#: ../src/ui/tool/node.cpp:374 ../src/ui/tool/node.cpp:397
+#, fuzzy
+#| msgid "Change node type"
+msgctxt "Undo"
+msgid "Change node type"
+msgstr "Canvia el tipus de node"
 
 #: ../src/ui/tool/node.cpp:623
 msgctxt "Status line hint"
@@ -35267,34 +36012,6 @@ msgstr "Node simètric"
 msgid "Auto-smooth node"
 msgstr "Node suau automàtic"
 
-#: ../src/ui/tool/path-manipulator.cpp:277
-msgid "Add node"
-msgstr "Afegeix node"
-
-#: ../src/ui/tool/path-manipulator.cpp:951
-msgid "Scale handle"
-msgstr "Escala la nansa"
-
-#: ../src/ui/tool/path-manipulator.cpp:975
-msgid "Rotate handle"
-msgstr "Gira la nansa"
-
-#: ../src/ui/tool/path-manipulator.cpp:1657 ../share/ui/dialog-xml.glade:61
-msgid "Delete node"
-msgstr "Suprimeix el node"
-
-#: ../src/ui/tool/path-manipulator.cpp:1665
-msgid "Cycle node type"
-msgstr "Commuta el tipus de node"
-
-#: ../src/ui/tool/path-manipulator.cpp:1680
-msgid "Drag handle"
-msgstr "Arrossega la nansa"
-
-#: ../src/ui/tool/path-manipulator.cpp:1689
-msgid "Retract handle"
-msgstr "Estén el punt de control"
-
 #: ../src/ui/tool/transform-handle-set.cpp:188
 msgctxt "Transform handle tip"
 msgid "<b>Shift+Ctrl</b>: scale uniformly about the rotation center"
@@ -35418,20 +36135,29 @@ msgstr ""
 "transformacions"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:233
+#, fuzzy
+#| msgid "Ellipse: Change radius"
+msgctxt "Undo"
 msgid "Ellipse: Change radius"
 msgstr "El·lipse: canvia els radis"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:270
+#, fuzzy
+#| msgid "Arc: Change start/end"
+msgctxt "Undo"
 msgid "Arc: Change start/end"
 msgstr "Arc: canvia inici/final"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:318
+#, fuzzy
+#| msgid "Arc: Change arc type"
+msgctxt "Undo"
 msgid "Arc: Change arc type"
 msgstr "Arc: canvia el tipus d'arc"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:365 ../src/ui/toolbar/rect-toolbar.cpp:275
 #: ../src/ui/toolbar/spiral-toolbar.cpp:204
-#: ../src/ui/toolbar/star-toolbar.cpp:438 ../share/ui/toolbar-arc.ui:32
+#: ../src/ui/toolbar/star-toolbar.cpp:441 ../share/ui/toolbar-arc.ui:32
 #: ../share/ui/toolbar-gradient.ui:16 ../share/ui/toolbar-mesh.ui:22
 #: ../share/ui/toolbar-rect.ui:30 ../share/ui/toolbar-spiral.ui:26
 #: ../share/ui/toolbar-star.ui:44
@@ -35440,13 +36166,9 @@ msgstr "<b>Nou:</b>"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:365 ../src/ui/toolbar/rect-toolbar.cpp:275
 #: ../src/ui/toolbar/spiral-toolbar.cpp:204
-#: ../src/ui/toolbar/star-toolbar.cpp:438
+#: ../src/ui/toolbar/star-toolbar.cpp:441
 msgid "<b>Change:</b>"
 msgstr "<b>Canvi:</b>"
-
-#: ../src/ui/toolbar/box3d-toolbar.cpp:181
-msgid "3D Box: Change perspective (angle of infinite axis)"
-msgstr "Capsa 3D: canvia la perspectiva (angle d'eixos infinits)"
 
 #: ../src/ui/toolbar/calligraphy-toolbar.cpp:93
 #: ../src/ui/toolbar/eraser-toolbar.cpp:73
@@ -35601,26 +36323,6 @@ msgstr "(grans ones)"
 msgid "No preset"
 msgstr "Cap valor predefinit"
 
-#: ../src/ui/toolbar/connector-toolbar.cpp:177
-msgid "Set connector type: orthogonal"
-msgstr "Defineix el tipus de connector: ortogonal"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:177
-msgid "Set connector type: polyline"
-msgstr "Defineix el tipus de connector: polilínia"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:213
-msgid "Change connector curvature"
-msgstr "Canvia la curvatura del connector"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:254
-msgid "Change connector spacing"
-msgstr "Canvia l'espaiat del connector"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:272
-msgid "Arrange connector network"
-msgstr "Organitza la xarxa de connectors"
-
 #: ../src/ui/toolbar/eraser-toolbar.cpp:72
 msgid "(no width)"
 msgstr "(sense amplada)"
@@ -35650,16 +36352,25 @@ msgid "No stops in gradient"
 msgstr "No hi ha aturades en el degradat"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:481
+#, fuzzy
+#| msgid "Assign gradient to object"
+msgctxt "Undo"
 msgid "Assign gradient to object"
 msgstr "Assigna un degradat a un objecte"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:519
 #: ../src/ui/widget/gradient-editor.cpp:325
+#, fuzzy
+#| msgid "Set gradient repeat"
+msgctxt "Undo"
 msgid "Set gradient repeat"
 msgstr "Estableix la repetició del degradat"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:616
 #: ../src/ui/widget/gradient-editor.cpp:448
+#, fuzzy
+#| msgid "Change gradient stop offset"
+msgctxt "Undo"
 msgid "Change gradient stop offset"
 msgstr "Canvia el desplaçament de la fase del degradat"
 
@@ -35733,6 +36444,9 @@ msgstr ""
 "Per a imprimir: exportar a PDF."
 
 #: ../src/ui/toolbar/mesh-toolbar.cpp:381
+#, fuzzy
+#| msgid "Set mesh type"
+msgctxt "Undo"
 msgid "Set mesh type"
 msgstr "Estableix el tipus de malla"
 
@@ -35750,6 +36464,9 @@ msgstr ""
 
 #: ../src/ui/toolbar/page-toolbar.cpp:160
 #: ../src/ui/toolbar/page-toolbar.cpp:319
+#, fuzzy
+#| msgid "Resize Page"
+msgctxt "Undo"
 msgid "Resize Page"
 msgstr "Redimensiona la pàgina"
 
@@ -35760,15 +36477,24 @@ msgid "Change page orientation"
 msgstr "Text: canvia l'orientació"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:249
+#, fuzzy
+#| msgid "Relabel Page"
+msgctxt "Undo"
 msgid "Relabel Page"
 msgstr "Reetiqueta la pàgina"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:263
+#, fuzzy
+#| msgid "Edit page bleed"
+msgctxt "Undo"
 msgid "Edit page bleed"
 msgstr "Edita el sagnat de pàgina"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:278
 #: ../src/ui/toolbar/page-toolbar.cpp:296
+#, fuzzy
+#| msgid "Edit page margin"
+msgctxt "Undo"
 msgid "Edit page margin"
 msgstr "Edita el marge de la pàgina"
 
@@ -35833,10 +36559,16 @@ msgid "not rounded"
 msgstr "sense arrodonir"
 
 #: ../src/ui/toolbar/rect-toolbar.cpp:231
+#, fuzzy
+#| msgid "Change rectangle"
+msgctxt "Undo"
 msgid "Change rectangle"
 msgstr "Canvia el rectangle"
 
 #: ../src/ui/toolbar/select-toolbar.cpp:279
+#, fuzzy
+#| msgid "Transform by toolbar"
+msgctxt "Undo"
 msgid "Transform by toolbar"
 msgstr "Transforma mitjançant la barra d'eines"
 
@@ -35942,6 +36674,9 @@ msgid "starts near edge"
 msgstr "comença a prop de la vora"
 
 #: ../src/ui/toolbar/spiral-toolbar.cpp:174
+#, fuzzy
+#| msgid "Change spiral"
+msgctxt "Undo"
 msgid "Change spiral"
 msgstr "Canvia l'espiral"
 
@@ -36082,33 +36817,52 @@ msgstr "visiblement aleatori"
 msgid "strongly randomized"
 msgstr "molt aleatoritzat"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:237
+#: ../src/ui/toolbar/star-toolbar.cpp:239
+#, fuzzy
+#| msgid "Make polygon"
+msgctxt "Undo"
 msgid "Make polygon"
 msgstr "Fes un polígon"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:237
+#: ../src/ui/toolbar/star-toolbar.cpp:239
+#, fuzzy
+#| msgid "Make star"
+msgctxt "Undo"
 msgid "Make star"
 msgstr "Fes un estel"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:270
+#: ../src/ui/toolbar/star-toolbar.cpp:273
+#, fuzzy
+#| msgid "Star: Change number of corners"
+msgctxt "Undo"
 msgid "Star: Change number of corners"
 msgstr "Estel: canvia el nombre de cantonades"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:310
+#: ../src/ui/toolbar/star-toolbar.cpp:313
+#, fuzzy
+#| msgid "Star: Change spoke ratio"
+msgctxt "Undo"
 msgid "Star: Change spoke ratio"
 msgstr "Estel: canvia la relació de punxes"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:339
+#: ../src/ui/toolbar/star-toolbar.cpp:342
+#, fuzzy
+#| msgid "Star: Change rounding"
+msgctxt "Undo"
 msgid "Star: Change rounding"
 msgstr "Estel: canvia l'arrodoniment"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:368
+#: ../src/ui/toolbar/star-toolbar.cpp:371
+#, fuzzy
+#| msgid "Star: Change randomization"
+msgctxt "Undo"
 msgid "Star: Change randomization"
 msgstr "Estel: canvia l'aleatorització"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:416
+#: ../src/ui/toolbar/star-toolbar.cpp:419
 #, fuzzy
 #| msgid "Set custom defaults"
+msgctxt "Undo"
 msgid "Star: Reset to defaults"
 msgstr "Estableix valors predeterminats personalitzats"
 
@@ -36156,7 +36910,7 @@ msgid "Font style"
 msgstr "Estil de tipografia"
 
 #: ../src/ui/toolbar/text-toolbar.cpp:303
-#: ../src/ui/toolbar/text-toolbar.cpp:1575
+#: ../src/ui/toolbar/text-toolbar.cpp:1569
 #: ../src/ui/widget/font-selector.cpp:38 ../src/ui/widget/font-selector.cpp:232
 #: ../share/ui/font-list.glade:418 ../share/ui/font-list.glade:620
 #: ../share/ui/object-attributes.glade:768
@@ -36167,63 +36921,108 @@ msgstr "Mida de la lletra"
 msgid "Font Size"
 msgstr "Mida de la tipografia"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:507
+#: ../src/ui/toolbar/text-toolbar.cpp:503
+#, fuzzy
+#| msgid "Text: Change font family"
+msgctxt "Undo"
 msgid "Text: Change font family"
 msgstr "Text: canvia la tipografia"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:571
+#: ../src/ui/toolbar/text-toolbar.cpp:567
+#, fuzzy
+#| msgid "Text: Change font size"
+msgctxt "Undo"
 msgid "Text: Change font size"
 msgstr "Text: canvia la mida de la lletra"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:602
+#: ../src/ui/toolbar/text-toolbar.cpp:596
+#, fuzzy
+#| msgid "Text: Change font style"
+msgctxt "Undo"
 msgid "Text: Change font style"
 msgstr "Text: canvia l'estil de la tipografia"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:680
+#: ../src/ui/toolbar/text-toolbar.cpp:674
+#, fuzzy
+#| msgid "Text: Change superscript or subscript"
+msgctxt "Undo"
 msgid "Text: Change superscript or subscript"
 msgstr "Text: canvia el superíndex o el subíndex"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:842
+#: ../src/ui/toolbar/text-toolbar.cpp:836
+#, fuzzy
+#| msgid "Text: Change alignment"
+msgctxt "Undo"
 msgid "Text: Change alignment"
 msgstr "Text: canvia l'alineació"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:876
+#: ../src/ui/toolbar/text-toolbar.cpp:870
+#, fuzzy
+#| msgid "Text: Change writing mode"
+msgctxt "Undo"
 msgid "Text: Change writing mode"
 msgstr "Text: canvia el mode d'escriptura"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:911
+#: ../src/ui/toolbar/text-toolbar.cpp:905
+#, fuzzy
+#| msgid "Text: Change orientation"
+msgctxt "Undo"
 msgid "Text: Change orientation"
 msgstr "Text: canvia l'orientació"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:942
+#: ../src/ui/toolbar/text-toolbar.cpp:936
+#, fuzzy
+#| msgid "Text: Change direction"
+msgctxt "Undo"
 msgid "Text: Change direction"
 msgstr "Text: canvia la direcció"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1036
+#: ../src/ui/toolbar/text-toolbar.cpp:1030
+#, fuzzy
+#| msgid "Text: Change line-height"
+msgctxt "Undo"
 msgid "Text: Change line-height"
 msgstr "Text: canvia l'alçada de la línia"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1254
+#: ../src/ui/toolbar/text-toolbar.cpp:1248
+#, fuzzy
+#| msgid "Text: Change line-height unit"
+msgctxt "Undo"
 msgid "Text: Change line-height unit"
 msgstr "Text: canvia la unitat d'alçada de la línia"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1294
+#: ../src/ui/toolbar/text-toolbar.cpp:1288
+#, fuzzy
+#| msgid "Text: Change word-spacing"
+msgctxt "Undo"
 msgid "Text: Change word-spacing"
 msgstr "Text: canvia l'espai entre paraules"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1319
+#: ../src/ui/toolbar/text-toolbar.cpp:1313
+#, fuzzy
+#| msgid "Text: Change letter-spacing"
+msgctxt "Undo"
 msgid "Text: Change letter-spacing"
 msgstr "Text: canvia l'espai entre lletres"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1349
+#: ../src/ui/toolbar/text-toolbar.cpp:1343
+#, fuzzy
+#| msgid "Text: Change dx (kern)"
+msgctxt "Undo"
 msgid "Text: Change dx (kern)"
 msgstr "Text: canvia el dx (interlletratge)"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1377
+#: ../src/ui/toolbar/text-toolbar.cpp:1371
+#, fuzzy
+#| msgid "Text: Change dy"
+msgctxt "Undo"
 msgid "Text: Change dy"
 msgstr "Text: canvia el dy"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1405
+#: ../src/ui/toolbar/text-toolbar.cpp:1399
+#, fuzzy
+#| msgid "Text: Change rotate"
+msgctxt "Undo"
 msgid "Text: Change rotate"
 msgstr "Text: canvia la rotació"
 
@@ -36312,8 +37111,18 @@ msgstr ""
 "del punt d'inici"
 
 #: ../src/ui/tools/arc-tool.cpp:391
+#, fuzzy
+#| msgid "Create ellipse"
+msgctxt "Undo"
 msgid "Create ellipse"
 msgstr "Crea una el·lipse"
+
+#: ../src/ui/tools/booleans-tool.cpp:107
+#, fuzzy
+#| msgid "Shapes"
+msgctxt "Undo"
+msgid "Built Shapes"
+msgstr "Formes"
 
 #: ../src/ui/tools/booleans-tool.cpp:116
 msgid "You must select some objects to use the Shape Builder tool."
@@ -36328,6 +37137,9 @@ msgstr "El Constructor de formes requereix que se seleccionin formes regulars."
 #: ../src/ui/tools/box3d-tool.cpp:296 ../src/ui/tools/box3d-tool.cpp:302
 #: ../src/ui/tools/box3d-tool.cpp:308 ../src/ui/tools/box3d-tool.cpp:314
 #: ../src/ui/tools/box3d-tool.cpp:320 ../src/ui/tools/box3d-tool.cpp:326
+#, fuzzy
+#| msgid "Change perspective (angle of PLs)"
+msgctxt "Undo"
 msgid "Change perspective (angle of PLs)"
 msgstr "Canvia la perspectiva (angle dels LP)"
 
@@ -36336,6 +37148,9 @@ msgid "<b>3D Box</b>; with <b>Shift</b> to extrude along the Z axis"
 msgstr "<b>Capsa 3D</b>; amb <b>Maj</b> per a generar-la al llarg de l'eix Z"
 
 #: ../src/ui/tools/box3d-tool.cpp:506
+#, fuzzy
+#| msgid "Create 3D box"
+msgctxt "Undo"
 msgid "Create 3D box"
 msgstr "Crea una capsa 3D"
 
@@ -36363,6 +37178,9 @@ msgid "<b>Drawing</b> a calligraphic stroke"
 msgstr "<b>S'està dibuixant</b> un traç de cal·ligrafia"
 
 #: ../src/ui/tools/calligraphic-tool.cpp:883
+#, fuzzy
+#| msgid "Draw calligraphic stroke"
+msgctxt "Undo"
 msgid "Draw calligraphic stroke"
 msgstr "Dibuixa un traç de cal·ligrafia"
 
@@ -36375,10 +37193,16 @@ msgid "Connector endpoint drag cancelled."
 msgstr "S'ha cancel·lat l'arrossegament del punt final del connector."
 
 #: ../src/ui/tools/connector-tool.cpp:712
+#, fuzzy
+#| msgid "Reroute connector"
+msgctxt "Undo"
 msgid "Reroute connector"
 msgstr "Torna a encaminar el connector"
 
 #: ../src/ui/tools/connector-tool.cpp:856
+#, fuzzy
+#| msgid "Create connector"
+msgctxt "Undo"
 msgid "Create connector"
 msgstr "Crea un connector"
 
@@ -36400,15 +37224,24 @@ msgstr ""
 msgid "Select <b>at least one non-connector object</b>."
 msgstr "Seleccioneu <b>almenys un objecte que no sigui un connector</b>."
 
-#: ../src/ui/tools/connector-tool.cpp:1232 ../share/ui/toolbar-connector.ui:30
+#: ../src/ui/tools/connector-tool.cpp:1232
+#, fuzzy
+#| msgid "Make connectors avoid selected objects"
+msgctxt "Undo"
 msgid "Make connectors avoid selected objects"
 msgstr "Els connectors tenen en compte els objectes seleccionats"
 
-#: ../src/ui/tools/connector-tool.cpp:1233 ../share/ui/toolbar-connector.ui:45
+#: ../src/ui/tools/connector-tool.cpp:1233
+#, fuzzy
+#| msgid "Make connectors ignore selected objects"
+msgctxt "Undo"
 msgid "Make connectors ignore selected objects"
 msgstr "Els connectors ignoren els objectes seleccionats"
 
 #: ../src/ui/tools/dropper-tool.cpp:271
+#, fuzzy
+#| msgid "Set picked color"
+msgctxt "Undo"
 msgid "Set picked color"
 msgstr "Color seleccionat"
 
@@ -36447,6 +37280,9 @@ msgid "<b>Drawing</b> an eraser stroke"
 msgstr "<b>S'està dibuixant</b> un traç de goma d'esborrar"
 
 #: ../src/ui/tools/eraser-tool.cpp:426
+#, fuzzy
+#| msgid "Draw eraser stroke"
+msgctxt "Undo"
 msgid "Draw eraser stroke"
 msgstr "Dibuixa un traç de goma d'esborrar"
 
@@ -36528,10 +37364,16 @@ msgstr ""
 "desfer, reduir l'ampliació i emplenar una altra vegada."
 
 #: ../src/ui/tools/flood-tool.cpp:1004 ../src/ui/tools/flood-tool.cpp:1131
+#, fuzzy
+#| msgid "Fill bounded area"
+msgctxt "Undo"
 msgid "Fill bounded area"
 msgstr "Emplena l'àrea vorejada"
 
 #: ../src/ui/tools/flood-tool.cpp:1021
+#, fuzzy
+#| msgid "Set style on object"
+msgctxt "Undo"
 msgid "Set style on object"
 msgstr "Estableix l'estil de l'objecte"
 
@@ -36550,6 +37392,9 @@ msgid "Closing path."
 msgstr "S'està tancant el camí."
 
 #: ../src/ui/tools/freehand-base.cpp:797
+#, fuzzy
+#| msgid "Draw path"
+msgctxt "Undo"
 msgid "Draw path"
 msgstr "Dibuixa el camí"
 
@@ -36558,6 +37403,9 @@ msgid "Creating single dot"
 msgstr "S'està creant un punt"
 
 #: ../src/ui/tools/freehand-base.cpp:930
+#, fuzzy
+#| msgid "Create single dot"
+msgctxt "Undo"
 msgid "Create single dot"
 msgstr "Crea un punt"
 
@@ -36620,10 +37468,16 @@ msgstr[1] ""
 "objectes seleccionats"
 
 #: ../src/ui/tools/gradient-tool.cpp:387
+#, fuzzy
+#| msgid "Simplify gradient"
+msgctxt "Undo"
 msgid "Simplify gradient"
 msgstr "Simplifica el degradat"
 
 #: ../src/ui/tools/gradient-tool.cpp:437
+#, fuzzy
+#| msgid "Create default gradient"
+msgctxt "Undo"
 msgid "Create default gradient"
 msgstr "Crea un degradat per defecte"
 
@@ -36673,18 +37527,30 @@ msgid "Base"
 msgstr "Base"
 
 #: ../src/ui/tools/measure-tool.cpp:675
+#, fuzzy
+#| msgid "Add guides from measure tool"
+msgctxt "Undo"
 msgid "Add guides from measure tool"
 msgstr "Afegeix les guies des de l'eina de mesura"
 
 #: ../src/ui/tools/measure-tool.cpp:690
+#, fuzzy
+#| msgid "Keep last measure on the canvas, for reference"
+msgctxt "Undo"
 msgid "Keep last measure on the canvas, for reference"
 msgstr "Mantén la darrera mesura del llenç, com a referència"
 
 #: ../src/ui/tools/measure-tool.cpp:709
+#, fuzzy
+#| msgid "Convert measure to items"
+msgctxt "Undo"
 msgid "Convert measure to items"
 msgstr "Converteix la mesura en elements"
 
 #: ../src/ui/tools/measure-tool.cpp:752
+#, fuzzy
+#| msgid "Add global measure line"
+msgctxt "Undo"
 msgid "Add global measure line"
 msgstr "Afegeix una línia global de mesura"
 
@@ -36813,38 +37679,65 @@ msgstr[1] ""
 "objectes seleccionats"
 
 #: ../src/ui/tools/mesh-tool.cpp:225
+#, fuzzy
+#| msgid "Split mesh row/column"
+msgctxt "Undo"
 msgid "Split mesh row/column"
 msgstr "Divideix la fila/columna de la malla"
 
 #: ../src/ui/tools/mesh-tool.cpp:312
+#, fuzzy
+#| msgid "Toggled mesh path type."
+msgctxt "Undo"
 msgid "Toggled mesh path type."
 msgstr "Commuta el tipus de camí de la malla."
 
 #: ../src/ui/tools/mesh-tool.cpp:317
+#, fuzzy
+#| msgid "Approximated arc for mesh side."
+msgctxt "Undo"
 msgid "Approximated arc for mesh side."
 msgstr "Arc aproximat pel costat de la malla."
 
 #: ../src/ui/tools/mesh-tool.cpp:322
+#, fuzzy
+#| msgid "Toggled mesh tensors."
+msgctxt "Undo"
 msgid "Toggled mesh tensors."
 msgstr "Commuta els sensors de la malla."
 
 #: ../src/ui/tools/mesh-tool.cpp:327
+#, fuzzy
+#| msgid "Smoothed mesh corner color."
+msgctxt "Undo"
 msgid "Smoothed mesh corner color."
 msgstr "Color suavitzat de la cantonada de la malla."
 
 #: ../src/ui/tools/mesh-tool.cpp:332
+#, fuzzy
+#| msgid "Picked mesh corner color."
+msgctxt "Undo"
 msgid "Picked mesh corner color."
 msgstr "Color de la cantonada de la malla seleccionat."
 
 #: ../src/ui/tools/mesh-tool.cpp:337
+#, fuzzy
+#| msgid "Inserted new row or column."
+msgctxt "Undo"
 msgid "Inserted new row or column."
 msgstr "Fila o columna nova afegida."
 
 #: ../src/ui/tools/mesh-tool.cpp:399
+#, fuzzy
+#| msgid "Fit mesh inside bounding box"
+msgctxt "Undo"
 msgid "Fit mesh inside bounding box"
 msgstr "Encaixa la malla dins de la capsa contenidora"
 
 #: ../src/ui/tools/mesh-tool.cpp:879
+#, fuzzy
+#| msgid "Create mesh"
+msgctxt "Undo"
 msgid "Create mesh"
 msgstr "Crea una malla"
 
@@ -36937,7 +37830,7 @@ msgctxt "Node tool tip"
 msgid "Drag to select objects to edit"
 msgstr "Arrossegueu per a seleccionar els objectes per a editar"
 
-#: ../src/ui/tools/pages-tool.cpp:54 ../src/ui/tools/pages-tool.cpp:260
+#: ../src/ui/tools/pages-tool.cpp:54
 msgid "Resize page"
 msgstr "Redimensiona la pàgina"
 
@@ -36954,8 +37847,37 @@ msgstr "Desplaçament del cian"
 #: ../src/ui/tools/pages-tool.cpp:234
 #, fuzzy
 #| msgid "Magenta offset"
+msgctxt "Undo"
 msgid "Move page offset"
 msgstr "Desplaçament del magenta"
+
+#: ../src/ui/tools/pages-tool.cpp:260
+#, fuzzy
+#| msgid "Resize page"
+msgctxt "Undo"
+msgid "Resize page"
+msgstr "Redimensiona la pàgina"
+
+#: ../src/ui/tools/pages-tool.cpp:295
+#, fuzzy
+#| msgid "Edit page margin"
+msgctxt "Undo"
+msgid "Adjust page margin"
+msgstr "Edita el marge de la pàgina"
+
+#: ../src/ui/tools/pages-tool.cpp:412
+#, fuzzy
+#| msgid "Magenta offset"
+msgctxt "Undo"
+msgid "Move page position"
+msgstr "Desplaçament del magenta"
+
+#: ../src/ui/tools/pages-tool.cpp:416
+#, fuzzy
+#| msgid "Create a new page"
+msgctxt "Undo"
+msgid "Create new drawn page"
+msgstr "Crea una pàgina"
 
 #: ../src/ui/tools/pen-tool.cpp:146 ../src/ui/tools/pencil-tool.cpp:482
 msgid "Drawing cancelled"
@@ -37148,6 +38070,9 @@ msgstr ""
 "del punt d'inici"
 
 #: ../src/ui/tools/rect-tool.cpp:391
+#, fuzzy
+#| msgid "Create rectangle"
+msgctxt "Undo"
 msgid "Create rectangle"
 msgstr "Crea un rectangle"
 
@@ -37304,6 +38229,9 @@ msgstr ""
 "l'angle"
 
 #: ../src/ui/tools/spiral-tool.cpp:344
+#, fuzzy
+#| msgid "Create spiral"
+msgctxt "Undo"
 msgid "Create spiral"
 msgstr "Crea una espiral"
 
@@ -37361,14 +38289,23 @@ msgstr ""
 "utilitzar l'esprai."
 
 #: ../src/ui/tools/spray-tool.cpp:1300
+#, fuzzy
+#| msgid "Spray with copies"
+msgctxt "Undo"
 msgid "Spray with copies"
 msgstr "Esprai de còpies"
 
 #: ../src/ui/tools/spray-tool.cpp:1303
+#, fuzzy
+#| msgid "Spray with clones"
+msgctxt "Undo"
 msgid "Spray with clones"
 msgstr "Esprai de clons"
 
 #: ../src/ui/tools/spray-tool.cpp:1306
+#, fuzzy
+#| msgid "Spray in single path"
+msgctxt "Undo"
 msgid "Spray in single path"
 msgstr "Esprai en un únic camí"
 
@@ -37393,10 +38330,23 @@ msgstr ""
 "l'angle"
 
 #: ../src/ui/tools/star-tool.cpp:357
+#, fuzzy
+#| msgid "Create star"
+msgctxt "Undo"
 msgid "Create star"
 msgstr "Crea un estel"
 
+#: ../src/ui/tools/text-tool.cpp:165
+#, fuzzy
+#| msgid "Delete text"
+msgctxt "Undo"
+msgid "Delete text"
+msgstr "Suprimeix el text"
+
 #: ../src/ui/tools/text-tool.cpp:277
+#, fuzzy
+#| msgid "Create text"
+msgctxt "Undo"
 msgid "Create text"
 msgstr "Crea text"
 
@@ -37405,6 +38355,9 @@ msgid "Non-printable character"
 msgstr "Caràcter no imprimible"
 
 #: ../src/ui/tools/text-tool.cpp:317
+#, fuzzy
+#| msgid "Insert Unicode character"
+msgctxt "Undo"
 msgid "Insert Unicode character"
 msgstr "Insereix un caràcter Unicode"
 
@@ -37441,6 +38394,9 @@ msgid "Flowed text is created."
 msgstr "S'ha creat el text flotat."
 
 #: ../src/ui/tools/text-tool.cpp:571
+#, fuzzy
+#| msgid "Create flowed text"
+msgctxt "Undo"
 msgid "Create flowed text"
 msgstr "Crea text flotat"
 
@@ -37461,66 +38417,114 @@ msgid "No-break space"
 msgstr "Espai sense trencament"
 
 #: ../src/ui/tools/text-tool.cpp:710
+#, fuzzy
+#| msgid "Insert no-break space"
+msgctxt "Undo"
 msgid "Insert no-break space"
 msgstr "Insereix espai sense trencament"
 
 #: ../src/ui/tools/text-tool.cpp:759
+#, fuzzy
+#| msgid "Make bold"
+msgctxt "Undo"
 msgid "Make bold"
 msgstr "Fes negreta"
 
 #: ../src/ui/tools/text-tool.cpp:789
+#, fuzzy
+#| msgid "Make italic"
+msgctxt "Undo"
 msgid "Make italic"
 msgstr "Fes cursiva"
 
 #: ../src/ui/tools/text-tool.cpp:832
+#, fuzzy
+#| msgid "New line"
+msgctxt "Undo"
 msgid "New line"
 msgstr "Línia nova"
 
 #: ../src/ui/tools/text-tool.cpp:874
+#, fuzzy
+#| msgid "Backspace"
+msgctxt "Undo"
 msgid "Backspace"
 msgstr "Retrocés"
 
 #: ../src/ui/tools/text-tool.cpp:927
+#, fuzzy
+#| msgid "Kern to the left"
+msgctxt "Undo"
 msgid "Kern to the left"
 msgstr "Espai a l'esquerra"
 
 #: ../src/ui/tools/text-tool.cpp:954
+#, fuzzy
+#| msgid "Kern to the right"
+msgctxt "Undo"
 msgid "Kern to the right"
 msgstr "Espai a la dreta"
 
 #: ../src/ui/tools/text-tool.cpp:981
+#, fuzzy
+#| msgid "Kern up"
+msgctxt "Undo"
 msgid "Kern up"
 msgstr "Espai cap a dalt"
 
 #: ../src/ui/tools/text-tool.cpp:1008
+#, fuzzy
+#| msgid "Kern down"
+msgctxt "Undo"
 msgid "Kern down"
 msgstr "Espai cap a baix"
 
 #: ../src/ui/tools/text-tool.cpp:1092
-msgid "Rotate counterclockwise"
+#, fuzzy
+#| msgid "Rotate counterclockwise"
+msgctxt "Undo"
+msgid "Rotate counter-clockwise"
 msgstr "Gira en sentit antihorari"
 
 #: ../src/ui/tools/text-tool.cpp:1113
+#, fuzzy
+#| msgid "Rotate clockwise"
+msgctxt "Undo"
 msgid "Rotate clockwise"
 msgstr "Gira en sentit horari"
 
 #: ../src/ui/tools/text-tool.cpp:1131
+#, fuzzy
+#| msgid "Contract line spacing"
+msgctxt "Undo"
 msgid "Contract line spacing"
 msgstr "Contrau l'espaiat entre línies"
 
 #: ../src/ui/tools/text-tool.cpp:1138
+#, fuzzy
+#| msgid "Contract letter spacing"
+msgctxt "Undo"
 msgid "Contract letter spacing"
 msgstr "Contrau l'espaiat entre lletres"
 
 #: ../src/ui/tools/text-tool.cpp:1157
+#, fuzzy
+#| msgid "Expand line spacing"
+msgctxt "Undo"
 msgid "Expand line spacing"
 msgstr "Expandeix l'espaiat entre línies"
 
 #: ../src/ui/tools/text-tool.cpp:1164
+#, fuzzy
+#| msgid "Expand letter spacing"
+msgctxt "Undo"
 msgid "Expand letter spacing"
 msgstr "Expandeix l'espaiat entre lletres"
 
 #: ../src/ui/tools/text-tool.cpp:1299
+#, fuzzy
+#| msgid "Paste text"
+msgctxt "Undo"
 msgid "Paste text"
 msgstr "Enganxa el text"
 
@@ -37822,54 +38826,93 @@ msgstr ""
 "deformar-los."
 
 #: ../src/ui/tools/tweak-tool.cpp:1102
+#, fuzzy
+#| msgid "Move tweak"
+msgctxt "Undo"
 msgid "Move tweak"
 msgstr "Mou una mica"
 
 #: ../src/ui/tools/tweak-tool.cpp:1105
+#, fuzzy
+#| msgid "Move in/out tweak"
+msgctxt "Undo"
 msgid "Move in/out tweak"
 msgstr "Mou endins/enfora una mica"
 
 #: ../src/ui/tools/tweak-tool.cpp:1108
+#, fuzzy
+#| msgid "Move jitter tweak"
+msgctxt "Undo"
 msgid "Move jitter tweak"
 msgstr "Sacseja una mica"
 
 #: ../src/ui/tools/tweak-tool.cpp:1111
+#, fuzzy
+#| msgid "Scale tweak"
+msgctxt "Undo"
 msgid "Scale tweak"
 msgstr "Escalat una mica"
 
 #: ../src/ui/tools/tweak-tool.cpp:1114
+#, fuzzy
+#| msgid "Rotate tweak"
+msgctxt "Undo"
 msgid "Rotate tweak"
 msgstr "Gira una mica"
 
 #: ../src/ui/tools/tweak-tool.cpp:1117
+#, fuzzy
+#| msgid "Duplicate/delete tweak"
+msgctxt "Undo"
 msgid "Duplicate/delete tweak"
 msgstr "Duplica o suprimeix una mica"
 
 #: ../src/ui/tools/tweak-tool.cpp:1120
+#, fuzzy
+#| msgid "Push path tweak"
+msgctxt "Undo"
 msgid "Push path tweak"
 msgstr "Empeny el camí una mica"
 
 #: ../src/ui/tools/tweak-tool.cpp:1123
+#, fuzzy
+#| msgid "Shrink/grow path tweak"
+msgctxt "Undo"
 msgid "Shrink/grow path tweak"
 msgstr "Engrandeix/encongeix el camí"
 
 #: ../src/ui/tools/tweak-tool.cpp:1126
+#, fuzzy
+#| msgid "Attract/repel path tweak"
+msgctxt "Undo"
 msgid "Attract/repel path tweak"
 msgstr "Atreu o repel·leix els camins"
 
 #: ../src/ui/tools/tweak-tool.cpp:1129
+#, fuzzy
+#| msgid "Roughen path tweak"
+msgctxt "Undo"
 msgid "Roughen path tweak"
 msgstr "Arruga una mica"
 
 #: ../src/ui/tools/tweak-tool.cpp:1132
+#, fuzzy
+#| msgid "Color paint tweak"
+msgctxt "Undo"
 msgid "Color paint tweak"
 msgstr "Pinta de color una mica"
 
 #: ../src/ui/tools/tweak-tool.cpp:1135
+#, fuzzy
+#| msgid "Color jitter tweak"
+msgctxt "Undo"
 msgid "Color jitter tweak"
 msgstr "Sacseja els colors una mica"
 
 #: ../src/ui/tools/tweak-tool.cpp:1138
+#, fuzzy
+#| msgid "Blur tweak"
+msgctxt "Undo"
 msgid "Blur tweak"
 msgstr "Difumina una mica"
 
@@ -37891,6 +38934,9 @@ msgid "Display options"
 msgstr "Opcions de visualització"
 
 #: ../src/ui/widget/canvas-grid.cpp:657
+#, fuzzy
+#| msgid "Create guide"
+msgctxt "Undo"
 msgid "Create guide"
 msgstr "Crea una guia"
 
@@ -37988,6 +39034,13 @@ msgstr "Nota:"
 msgid "Select a template"
 msgstr "Seleccioneu un filtre"
 
+#: ../src/ui/widget/entity-entry.cpp:129 ../src/ui/widget/entity-entry.cpp:203
+#, fuzzy
+#| msgid "Document license updated"
+msgctxt "Undo"
+msgid "Document metadata updated"
+msgstr "S'ha actualitzat la llicència del document"
+
 #: ../src/ui/widget/export-lists.cpp:156
 msgid "Add Export"
 msgstr "Afegeix una exportació"
@@ -37999,82 +39052,6 @@ msgstr "Sufix"
 #: ../src/ui/widget/export-lists.cpp:166 ../share/ui/page-properties.glade:78
 msgid "Format"
 msgstr "Format"
-
-#: ../src/ui/widget/fill-style.cpp:306 ../src/ui/widget/paint-attribute.cpp:316
-msgid "Change fill rule"
-msgstr "Canvia la regla d'emplenat"
-
-#: ../src/ui/widget/fill-style.cpp:379 ../src/ui/widget/fill-style.cpp:458
-#: ../src/ui/widget/paint-attribute.cpp:352
-msgid "Set fill color"
-msgstr "Estableix el color d'emplenat"
-
-#: ../src/ui/widget/fill-style.cpp:379 ../src/ui/widget/fill-style.cpp:458
-#: ../src/ui/widget/paint-attribute.cpp:352
-msgid "Set stroke color"
-msgstr "Estableix el color del traç"
-
-#: ../src/ui/widget/fill-style.cpp:449 ../src/ui/widget/paint-attribute.cpp:304
-#: ../src/ui/widget/selected-style.cpp:282
-msgid "Remove fill"
-msgstr "Suprimeix l'emplenat"
-
-#: ../src/ui/widget/fill-style.cpp:449 ../src/ui/widget/paint-attribute.cpp:304
-#: ../src/ui/widget/selected-style.cpp:290
-msgid "Remove stroke"
-msgstr "Suprimeix el traç"
-
-#: ../src/ui/widget/fill-style.cpp:532 ../src/ui/widget/paint-attribute.cpp:394
-msgid "Set gradient on fill"
-msgstr "Estableix el degradat en l'emplenat"
-
-#: ../src/ui/widget/fill-style.cpp:532 ../src/ui/widget/paint-attribute.cpp:394
-msgid "Set gradient on stroke"
-msgstr "Estableix el degradat del traç"
-
-#: ../src/ui/widget/fill-style.cpp:628 ../src/ui/widget/paint-attribute.cpp:406
-msgid "Set mesh on fill"
-msgstr "Estableix la malla en emplenar"
-
-#: ../src/ui/widget/fill-style.cpp:628 ../src/ui/widget/paint-attribute.cpp:406
-msgid "Set mesh on stroke"
-msgstr "Estableix la malla en traçar"
-
-#: ../src/ui/widget/fill-style.cpp:748 ../src/ui/widget/paint-attribute.cpp:370
-#: ../src/ui/widget/paint-attribute.cpp:382
-msgid "Set pattern on fill"
-msgstr "Estableix el patró en emplenar"
-
-#: ../src/ui/widget/fill-style.cpp:748 ../src/ui/widget/paint-attribute.cpp:370
-#: ../src/ui/widget/paint-attribute.cpp:382
-msgid "Set pattern on stroke"
-msgstr "Estableix el patró del traç"
-
-#: ../src/ui/widget/fill-style.cpp:781 ../src/ui/widget/paint-attribute.cpp:467
-#: ../src/ui/widget/selected-style.cpp:67
-#: ../src/ui/widget/selected-style.cpp:298
-#: ../src/ui/widget/style-swatch.cpp:250
-msgid "Unset fill"
-msgstr "Contrau l'emplenat"
-
-#: ../src/ui/widget/fill-style.cpp:781 ../src/ui/widget/paint-attribute.cpp:467
-#: ../src/ui/widget/selected-style.cpp:68
-#: ../src/ui/widget/selected-style.cpp:314
-#: ../src/ui/widget/style-swatch.cpp:250
-msgid "Unset stroke"
-msgstr "Contrau el traç"
-
-#: ../src/ui/widget/fill-style.cpp:790
-#, fuzzy
-#| msgid "Set fill"
-msgid "Set fill"
-msgstr "Defineix l'emplenat"
-
-#: ../src/ui/widget/fill-style.cpp:790
-#, fuzzy
-#| msgid "Set stroke"
-msgid "Set stroke"
-msgstr "Defineix el traç"
 
 #: ../src/ui/widget/filter-effect-chooser.cpp:26
 msgctxt "BlendMode"
@@ -39321,8 +40298,16 @@ msgstr "Reflectit"
 #: ../src/ui/widget/gradient-editor.cpp:301
 #, fuzzy
 #| msgid "Rename gradient"
+msgctxt "Undo"
 msgid "Rotate gradient"
 msgstr "Canvia de nom el degradat"
+
+#: ../src/ui/widget/gradient-editor.cpp:310
+#, fuzzy
+#| msgid "Reverse gradient"
+msgctxt "Undo"
+msgid "Reverse gradient"
+msgstr "Inverteix el degradat"
 
 #: ../src/ui/widget/gradient-selector.cpp:63
 #: ../src/ui/widget/gradient-selector.cpp:187
@@ -39341,12 +40326,20 @@ msgstr "Suprimeix el degradat no utilitzat"
 msgid "Edit gradient"
 msgstr "Edita el degradat"
 
+#: ../src/ui/widget/gradient-selector.cpp:152
+#: ../share/ui/dialog-swatches.glade:129
+msgid "Delete swatch"
+msgstr "Elimina la mostra"
+
 #: ../src/ui/widget/gradient-selector.cpp:176
 #: ../src/ui/widget/paint-selector.cpp:154
 msgid "Swatch"
 msgstr "Mostra"
 
 #: ../src/ui/widget/gradient-selector.cpp:210
+#, fuzzy
+#| msgid "Rename gradient"
+msgctxt "Undo"
 msgid "Rename gradient"
 msgstr "Canvia de nom el degradat"
 
@@ -39368,22 +40361,37 @@ msgid "Change Image"
 msgstr "Canvia la imatge"
 
 #: ../src/ui/widget/image-properties.cpp:74
+#, fuzzy
+#| msgid "Change image"
+msgctxt "Undo"
 msgid "Change image"
 msgstr "Canvia la imatge"
 
 #: ../src/ui/widget/image-properties.cpp:88
+#, fuzzy
+#| msgid "Set image rendering option"
+msgctxt "Undo"
 msgid "Set image rendering option"
 msgstr "Estableix l'opció de renderització de la imatge"
 
 #: ../src/ui/widget/image-properties.cpp:96
+#, fuzzy
+#| msgid "Preserve image aspect ratio"
+msgctxt "Undo"
 msgid "Preserve image aspect ratio"
 msgstr "Conserva la relació d'aspecte de la imatge"
 
 #: ../src/ui/widget/image-properties.cpp:145
+#, fuzzy
+#| msgid "Embed image"
+msgctxt "Undo"
 msgid "Embed image"
 msgstr "Incrusta una imatge"
 
 #: ../src/ui/widget/image-properties.cpp:159
+#, fuzzy
+#| msgid "Set image DPI"
+msgctxt "Undo"
 msgid "Set image DPI"
 msgstr "Estableix els PPP de la imatge"
 
@@ -39416,18 +40424,30 @@ msgid "Lock or unlock current layer"
 msgstr "Bloca o desbloca la capa actual"
 
 #: ../src/ui/widget/layer-selector.cpp:208
+#, fuzzy
+#| msgid "Lock layer"
+msgctxt "Undo"
 msgid "Lock layer"
 msgstr "Bloca la capa"
 
 #: ../src/ui/widget/layer-selector.cpp:208
+#, fuzzy
+#| msgid "Unlock layer"
+msgctxt "Undo"
 msgid "Unlock layer"
 msgstr "Desbloca la capa"
 
 #: ../src/ui/widget/layer-selector.cpp:217
+#, fuzzy
+#| msgid "Hide layer"
+msgctxt "Undo"
 msgid "Hide layer"
 msgstr "Amaga la capa"
 
 #: ../src/ui/widget/layer-selector.cpp:217
+#, fuzzy
+#| msgid "Unhide layer"
+msgctxt "Undo"
 msgid "Unhide layer"
 msgstr "Mostra la capa"
 
@@ -39442,6 +40462,9 @@ msgid "Other"
 msgstr "Altre"
 
 #: ../src/ui/widget/licensor.cpp:71
+#, fuzzy
+#| msgid "Document license updated"
+msgctxt "Undo"
 msgid "Document license updated"
 msgstr "S'ha actualitzat la llicència del document"
 
@@ -39517,14 +40540,6 @@ msgstr "Seleccioneu la saturació del color"
 msgid "lock hue angles for colors set"
 msgstr ""
 
-#: ../src/ui/widget/object-composite-settings.cpp:124
-msgid "Change blur/blend filter"
-msgstr "Canvieu el filtre a difuminar / barrejar"
-
-#: ../src/ui/widget/object-composite-settings.cpp:185
-msgid "Change isolation"
-msgstr "Canvia l'isolament"
-
 #. TRANSLATORS: "US" is an abbreviation for United States.
 #: ../src/ui/widget/page-properties.cpp:55
 #, fuzzy
@@ -39548,6 +40563,11 @@ msgstr "Altre"
 #: ../src/ui/widget/page-properties.cpp:150
 msgid "Border and shadow color"
 msgstr "Color de la vora i l'ombra"
+
+#: ../src/ui/widget/page-properties.cpp:151
+#, fuzzy
+msgid "Desk color"
+msgstr "Color de la tinta"
 
 #: ../src/ui/widget/page-selector.cpp:32
 msgid "Move to previous page"
@@ -39576,153 +40596,282 @@ msgid "Stroke"
 msgstr "Traç"
 
 #: ../src/ui/widget/paint-attribute.cpp:98
+#, fuzzy
+#| msgid "Hide object"
+msgctxt "Undo"
 msgid "Hide object"
 msgstr "Amaga l'objecte"
 
 #: ../src/ui/widget/paint-attribute.cpp:98
+#, fuzzy
+#| msgid "Unhide object"
+msgctxt "Undo"
 msgid "Unhide object"
 msgstr "Mostra l'objecte"
 
 #: ../src/ui/widget/paint-attribute.cpp:219
-#: ../src/ui/widget/paint-attribute.cpp:228
+#: ../src/ui/widget/paint-attribute.cpp:231
 #, fuzzy
 #| msgid "Set mesh on fill"
+msgctxt "Undo"
 msgid "Set swatch on fill"
 msgstr "Estableix la malla en emplenar"
 
 #: ../src/ui/widget/paint-attribute.cpp:219
-#: ../src/ui/widget/paint-attribute.cpp:228
+#: ../src/ui/widget/paint-attribute.cpp:231
 #, fuzzy
 #| msgid "Set mesh on stroke"
+msgctxt "Undo"
 msgid "Set swatch on stroke"
 msgstr "Estableix la malla en traçar"
 
 #: ../src/ui/widget/paint-attribute.cpp:224
 #: ../src/ui/widget/swatch-selector.cpp:64
+#, fuzzy
+#| msgid "Change swatch color"
+msgctxt "Undo"
 msgid "Change swatch color"
 msgstr "Canvia el color de mostra"
 
-#: ../src/ui/widget/paint-attribute.cpp:237
+#: ../src/ui/widget/paint-attribute.cpp:242
 #, fuzzy
+msgctxt "Undo"
 msgid "Rename swatch"
 msgstr "Mostra de pins"
 
-#: ../src/ui/widget/paint-attribute.cpp:269 ../share/ui/paint-inherit.ui:57
+#: ../src/ui/widget/paint-attribute.cpp:274 ../share/ui/paint-inherit.ui:57
 #, fuzzy
 #| msgid "Fill Paint"
 msgid "Fill paint"
 msgstr "Omple el dibuix"
 
-#: ../src/ui/widget/paint-attribute.cpp:269 ../share/ui/paint-inherit.ui:66
+#: ../src/ui/widget/paint-attribute.cpp:274 ../share/ui/paint-inherit.ui:66
 #, fuzzy
 #| msgid "Stroke _paint"
 msgid "Stroke paint"
 msgstr "_Color del traç"
 
-#: ../src/ui/widget/paint-attribute.cpp:280
+#: ../src/ui/widget/paint-attribute.cpp:285
 #, fuzzy
 #| msgid "Add filter"
 msgid "Add fill"
 msgstr "Afegeix un filtre"
 
-#: ../src/ui/widget/paint-attribute.cpp:280
+#: ../src/ui/widget/paint-attribute.cpp:285
 #, fuzzy
 #| msgid "stroke"
 msgid "Add stroke"
 msgstr "traç"
 
-#: ../src/ui/widget/paint-attribute.cpp:281
+#: ../src/ui/widget/paint-attribute.cpp:286
 #, fuzzy
 #| msgctxt "Fill and stroke"
 #| msgid "No stroke"
 msgid "No stroke"
 msgstr "Sense traç"
 
-#: ../src/ui/widget/paint-attribute.cpp:456
+#: ../src/ui/widget/paint-attribute.cpp:309
+#: ../src/ui/widget/selected-style.cpp:282
+#, fuzzy
+#| msgid "Remove fill"
+msgctxt "Undo"
+msgid "Remove fill"
+msgstr "Suprimeix l'emplenat"
+
+#: ../src/ui/widget/paint-attribute.cpp:309
+#: ../src/ui/widget/selected-style.cpp:290
+#, fuzzy
+#| msgid "Remove stroke"
+msgctxt "Undo"
+msgid "Remove stroke"
+msgstr "Suprimeix el traç"
+
+#: ../src/ui/widget/paint-attribute.cpp:321
+#, fuzzy
+#| msgid "Change fill rule"
+msgctxt "Undo"
+msgid "Change fill rule"
+msgstr "Canvia la regla d'emplenat"
+
+#: ../src/ui/widget/paint-attribute.cpp:357
+#, fuzzy
+#| msgid "Set fill color"
+msgctxt "Undo"
+msgid "Set fill color"
+msgstr "Estableix el color d'emplenat"
+
+#: ../src/ui/widget/paint-attribute.cpp:357
+#, fuzzy
+#| msgid "Set stroke color"
+msgctxt "Undo"
+msgid "Set stroke color"
+msgstr "Estableix el color del traç"
+
+#: ../src/ui/widget/paint-attribute.cpp:375
+#: ../src/ui/widget/paint-attribute.cpp:387
+#, fuzzy
+#| msgid "Set pattern on fill"
+msgctxt "Undo"
+msgid "Set pattern on fill"
+msgstr "Estableix el patró en emplenar"
+
+#: ../src/ui/widget/paint-attribute.cpp:375
+#: ../src/ui/widget/paint-attribute.cpp:387
+#, fuzzy
+#| msgid "Set pattern on stroke"
+msgctxt "Undo"
+msgid "Set pattern on stroke"
+msgstr "Estableix el patró del traç"
+
+#: ../src/ui/widget/paint-attribute.cpp:399
+#, fuzzy
+#| msgid "Set gradient on fill"
+msgctxt "Undo"
+msgid "Set gradient on fill"
+msgstr "Estableix el degradat en l'emplenat"
+
+#: ../src/ui/widget/paint-attribute.cpp:399
+#, fuzzy
+#| msgid "Set gradient on stroke"
+msgctxt "Undo"
+msgid "Set gradient on stroke"
+msgstr "Estableix el degradat del traç"
+
+#: ../src/ui/widget/paint-attribute.cpp:411
+#, fuzzy
+#| msgid "Set mesh on fill"
+msgctxt "Undo"
+msgid "Set mesh on fill"
+msgstr "Estableix la malla en emplenar"
+
+#: ../src/ui/widget/paint-attribute.cpp:411
+#, fuzzy
+#| msgid "Set mesh on stroke"
+msgctxt "Undo"
+msgid "Set mesh on stroke"
+msgstr "Estableix la malla en traçar"
+
+#: ../src/ui/widget/paint-attribute.cpp:461
 #, fuzzy
 #| msgid "Invert fill"
+msgctxt "Undo"
 msgid "Inherit fill"
 msgstr "Inverteix l'emplenat"
 
-#: ../src/ui/widget/paint-attribute.cpp:456
+#: ../src/ui/widget/paint-attribute.cpp:461
 #, fuzzy
 #| msgid "Invert stroke"
+msgctxt "Undo"
 msgid "Inherit stroke"
 msgstr "Inverteix el traç"
 
-#: ../src/ui/widget/paint-attribute.cpp:492
+#: ../src/ui/widget/paint-attribute.cpp:472
+#: ../src/ui/widget/selected-style.cpp:298
+#, fuzzy
+#| msgid "Unset fill"
+msgctxt "Undo"
+msgid "Unset fill"
+msgstr "Contrau l'emplenat"
+
+#: ../src/ui/widget/paint-attribute.cpp:472
+#: ../src/ui/widget/selected-style.cpp:314
+#, fuzzy
+#| msgid "Unset stroke"
+msgctxt "Undo"
+msgid "Unset stroke"
+msgstr "Contrau el traç"
+
+#: ../src/ui/widget/paint-attribute.cpp:497
 #, fuzzy
 #| msgid "Fill opacity:"
+msgctxt "Undo"
 msgid "Set fill opacity"
 msgstr "Opacitat d'emplenat:"
 
-#: ../src/ui/widget/paint-attribute.cpp:492
+#: ../src/ui/widget/paint-attribute.cpp:497
 #, fuzzy
 #| msgid "Stroke opacity:"
+msgctxt "Undo"
 msgid "Set stroke opacity"
 msgstr "Opacitat del traç:"
 
-#: ../src/ui/widget/paint-attribute.cpp:628
+#: ../src/ui/widget/paint-attribute.cpp:633
 #, fuzzy
 #| msgid "Set markers"
+msgctxt "Undo"
 msgid "Set marker"
 msgstr "Estableix els marcadors"
 
-#: ../src/ui/widget/paint-attribute.cpp:660
+#: ../src/ui/widget/paint-attribute.cpp:665
 #: ../src/ui/widget/stroke-style.cpp:985
+#, fuzzy
+#| msgid "Set stroke width"
+msgctxt "Undo"
 msgid "Set stroke width"
 msgstr "Estableix l'amplada del traç"
 
-#: ../src/ui/widget/paint-attribute.cpp:674
+#: ../src/ui/widget/paint-attribute.cpp:679
 #, fuzzy
 #| msgid "Set stroke width"
+msgctxt "Undo"
 msgid "Set stroke unit"
 msgstr "Estableix l'amplada del traç"
 
-#: ../src/ui/widget/paint-attribute.cpp:696
+#: ../src/ui/widget/paint-attribute.cpp:701
 #: ../src/ui/widget/stroke-style.cpp:1098
+#, fuzzy
+#| msgid "Set stroke style"
+msgctxt "Undo"
 msgid "Set stroke style"
 msgstr "Estil del traç"
 
-#: ../src/ui/widget/paint-attribute.cpp:704
+#: ../src/ui/widget/paint-attribute.cpp:709
 #: ../src/ui/widget/stroke-style.cpp:1049
+#, fuzzy
+#| msgid "Set stroke miter"
+msgctxt "Undo"
 msgid "Set stroke miter"
 msgstr "Estableix el traç del biaix"
 
-#: ../src/ui/widget/paint-attribute.cpp:710
+#: ../src/ui/widget/paint-attribute.cpp:715
 #: ../src/ui/widget/selected-style.cpp:903
 #: ../src/ui/widget/stroke-style.cpp:257 ../src/ui/widget/style-swatch.cpp:259
 #: ../src/ui/widget/style-swatch.cpp:262
 msgid "Hairline"
 msgstr "Línia fina"
 
-#: ../src/ui/widget/paint-attribute.cpp:758
+#: ../src/ui/widget/paint-attribute.cpp:763
 #, fuzzy
 #| msgid "Set stroke dash"
+msgctxt "Undo"
 msgid "Set stroke dash pattern"
 msgstr "Estableix el traç de la ratlla"
 
-#: ../src/ui/widget/paint-attribute.cpp:787
+#: ../src/ui/widget/paint-attribute.cpp:792
 #, fuzzy
 #| msgid "Global opacity"
+msgctxt "Undo"
 msgid "Clear opacity"
 msgstr "Opacitat global"
 
-#: ../src/ui/widget/paint-attribute.cpp:787
+#: ../src/ui/widget/paint-attribute.cpp:792
 #, fuzzy
 #| msgid "Stroke opacity:"
+msgctxt "Undo"
 msgid "Set opacity"
 msgstr "Opacitat del traç:"
 
-#: ../src/ui/widget/paint-attribute.cpp:804
+#: ../src/ui/widget/paint-attribute.cpp:809
 #, fuzzy
 #| msgid "Change blend mode"
+msgctxt "Undo"
 msgid "Clear blending mode"
 msgstr "Canvia el mode de barreja"
 
-#: ../src/ui/widget/paint-attribute.cpp:804
+#: ../src/ui/widget/paint-attribute.cpp:809
 #, fuzzy
 #| msgid "Change blend mode"
+msgctxt "Undo"
 msgid "Set blending mode"
 msgstr "Canvia el mode de barreja"
 
@@ -40003,6 +41152,7 @@ msgstr ""
 #: ../src/ui/widget/recolor-art.cpp:247
 #, fuzzy
 #| msgid "Change gradient stop color"
+msgctxt "Undo"
 msgid "Change item color"
 msgstr "Canvia el color de la fase del degradat"
 
@@ -40014,15 +41164,18 @@ msgstr "<b>Un únic color</b>"
 
 #: ../src/ui/widget/recolor-art.cpp:429
 #, fuzzy
-#| msgid "Change swatch color"
-msgid "changed Item color"
-msgstr "Canvia el color de mostra"
-
-#: ../src/ui/widget/recolor-art.cpp:429
-#, fuzzy
 #| msgid "Remove item"
+msgctxt "Undo"
 msgid "Recolor items"
 msgstr "Suprimeix l'element"
+
+#: ../src/ui/widget/registered-widget.cpp:452
+#: ../src/ui/widget/registered-widget.cpp:463
+#, fuzzy
+#| msgid "Document cleanup"
+msgctxt "Undo"
+msgid "Document color changed"
+msgstr "Neteja el document"
 
 #: ../src/ui/widget/registered-widget.cpp:615
 msgid "Distance:"
@@ -40096,6 +41249,14 @@ msgstr "Sense traç, fer clic al botó del mig per a fer el traç negre"
 #: ../src/ui/widget/selected-style.cpp:68 ../src/ui/widget/style-swatch.cpp:248
 msgid "<b>Unset</b>"
 msgstr "<b>Sense definir</b>"
+
+#: ../src/ui/widget/selected-style.cpp:67 ../src/ui/widget/style-swatch.cpp:250
+msgid "Unset fill"
+msgstr "Contrau l'emplenat"
+
+#: ../src/ui/widget/selected-style.cpp:68 ../src/ui/widget/style-swatch.cpp:250
+msgid "Unset stroke"
+msgstr "Contrau el traç"
 
 #: ../src/ui/widget/selected-style.cpp:69
 #: ../src/ui/widget/selected-style.cpp:70
@@ -40185,54 +41346,93 @@ msgstr "Emplenat:"
 
 #: ../src/ui/widget/selected-style.cpp:322
 #: ../src/ui/widget/selected-style.cpp:330
+#, fuzzy
+#| msgid "Make fill opaque"
+msgctxt "Undo"
 msgid "Make fill opaque"
 msgstr "Fes opac l'emplenat"
 
 #: ../src/ui/widget/selected-style.cpp:339
+#, fuzzy
+#| msgid "Apply last set color to fill"
+msgctxt "Undo"
 msgid "Apply last set color to fill"
 msgstr "Aplica el darrer color establert a l'emplenat"
 
 #: ../src/ui/widget/selected-style.cpp:348
+#, fuzzy
+#| msgid "Apply last set color to stroke"
+msgctxt "Undo"
 msgid "Apply last set color to stroke"
 msgstr "Aplica el darrer color establert al traç"
 
 #: ../src/ui/widget/selected-style.cpp:356
+#, fuzzy
+#| msgid "Apply last selected color to fill"
+msgctxt "Undo"
 msgid "Apply last selected color to fill"
 msgstr "Aplica el darrer color seleccionat a l'emplenat"
 
 #: ../src/ui/widget/selected-style.cpp:364
+#, fuzzy
+#| msgid "Apply last selected color to stroke"
+msgctxt "Undo"
 msgid "Apply last selected color to stroke"
 msgstr "Aplica el darrer color seleccionat al traç"
 
 #: ../src/ui/widget/selected-style.cpp:381
+#, fuzzy
+#| msgid "Invert fill"
+msgctxt "Undo"
 msgid "Invert fill"
 msgstr "Inverteix l'emplenat"
 
 #: ../src/ui/widget/selected-style.cpp:396
+#, fuzzy
+#| msgid "Invert stroke"
+msgctxt "Undo"
 msgid "Invert stroke"
 msgstr "Inverteix el traç"
 
 #: ../src/ui/widget/selected-style.cpp:405
+#, fuzzy
+#| msgid "White fill"
+msgctxt "Undo"
 msgid "White fill"
 msgstr "Emplenat blanc"
 
 #: ../src/ui/widget/selected-style.cpp:414
+#, fuzzy
+#| msgid "White stroke"
+msgctxt "Undo"
 msgid "White stroke"
 msgstr "Traç blanc"
 
 #: ../src/ui/widget/selected-style.cpp:423
+#, fuzzy
+#| msgid "Black fill"
+msgctxt "Undo"
 msgid "Black fill"
 msgstr "Emplenat negre"
 
 #: ../src/ui/widget/selected-style.cpp:432
+#, fuzzy
+#| msgid "Black stroke"
+msgctxt "Undo"
 msgid "Black stroke"
 msgstr "Traç negre"
 
 #: ../src/ui/widget/selected-style.cpp:472
+#, fuzzy
+#| msgid "Paste fill"
+msgctxt "Undo"
 msgid "Paste fill"
 msgstr "Enganxa emplenat"
 
 #: ../src/ui/widget/selected-style.cpp:472
+#, fuzzy
+#| msgid "Paste stroke"
+msgctxt "Undo"
 msgid "Paste stroke"
 msgstr "Enganxa el traç"
 
@@ -40323,6 +41523,9 @@ msgid "<b>Stroke Width</b>"
 msgstr "Amplada del traç"
 
 #: ../src/ui/widget/selected-style.cpp:706
+#, fuzzy
+#| msgid "Change stroke width"
+msgctxt "Undo"
 msgid "Change stroke width"
 msgstr "Canvia l'amplada del traç"
 
@@ -40384,6 +41587,10 @@ msgid "100% (Opaque)"
 msgstr "100% (opac)"
 
 #: ../src/ui/widget/selected-style.cpp:1043
+#: ../src/ui/widget/selected-style.cpp:1093
+#, fuzzy
+#| msgid "Adjust alpha"
+msgctxt "Undo"
 msgid "Adjust alpha"
 msgstr "Ajusta alfa"
 
@@ -40399,6 +41606,10 @@ msgstr ""
 "saturació, sense modificadors per a ajustar el to"
 
 #: ../src/ui/widget/selected-style.cpp:1050
+#: ../src/ui/widget/selected-style.cpp:1096
+#, fuzzy
+#| msgid "Adjust saturation"
+msgctxt "Undo"
 msgid "Adjust saturation"
 msgstr "Ajusta la saturació"
 
@@ -40414,6 +41625,10 @@ msgstr ""
 "l'alfa, sense modificadors s'ajusta el to"
 
 #: ../src/ui/widget/selected-style.cpp:1057
+#: ../src/ui/widget/selected-style.cpp:1099
+#, fuzzy
+#| msgid "Adjust lightness"
+msgctxt "Undo"
 msgid "Adjust lightness"
 msgstr "Ajusta la lluminositat"
 
@@ -40429,6 +41644,10 @@ msgstr ""
 "l'alfa, sense modificadors per a ajustar el to"
 
 #: ../src/ui/widget/selected-style.cpp:1064
+#: ../src/ui/widget/selected-style.cpp:1102
+#, fuzzy
+#| msgid "Adjust hue"
+msgctxt "Undo"
 msgid "Adjust hue"
 msgstr "Ajusta el to"
 
@@ -40445,6 +41664,9 @@ msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:1167
 #: ../src/ui/widget/selected-style.cpp:1179
+#, fuzzy
+#| msgid "Adjust stroke width"
+msgctxt "Undo"
 msgid "Adjust stroke width"
 msgstr "Ajusta l'amplada del traç"
 
@@ -40550,14 +41772,23 @@ msgstr ""
 "Els marcadors finals es dibuixaran al node final del camí o de la figura"
 
 #: ../src/ui/widget/stroke-style.cpp:589
+#, fuzzy
+#| msgid "Set markers"
+msgctxt "Undo"
 msgid "Set markers"
 msgstr "Estableix els marcadors"
 
 #: ../src/ui/widget/stroke-style.cpp:637
+#, fuzzy
+#| msgid "Remove hairline stroke"
+msgctxt "Undo"
 msgid "Remove hairline stroke"
 msgstr "Elimina el traç de la línia de pèl"
 
 #: ../src/ui/widget/stroke-style.cpp:1027
+#, fuzzy
+#| msgid "Set stroke dash"
+msgctxt "Undo"
 msgid "Set stroke dash"
 msgstr "Estableix el traç de la ratlla"
 
@@ -40678,11 +41909,13 @@ msgstr "La posició final del fus"
 #: ../src/ui/widget/swatch-editor.cpp:53
 #, fuzzy
 #| msgid "Remove unused IDs"
+msgctxt "Undo"
 msgid "Removed unused swatches"
 msgstr "Suprimiu els Identificadors que no s'han emprat"
 
-#: ../src/ui/widget/swatch-editor.cpp:417 ../share/ui/dialog-swatches.glade:138
+#: ../src/ui/widget/swatch-editor.cpp:417
 #, fuzzy
+msgctxt "Undo"
 msgid "Import swatches"
 msgstr "Importa pàgines"
 
@@ -40721,10 +41954,6 @@ msgstr "Document nou"
 #| msgid "User templates:"
 msgid "<new template>"
 msgstr "Plantilles d'usuari:"
-
-#: ../src/ui/widget/textpath-popover.cpp:61
-msgid "Update textpath startOffset"
-msgstr ""
 
 #: ../src/util/font-collections.h:35
 msgid "Recently Used Fonts"
@@ -41423,14 +42652,23 @@ msgid "Symbols and Pictographs Extended-A"
 msgstr "Símbols i pictogrames estesos-A"
 
 #: ../src/vanishing-point.cpp:113
+#, fuzzy
+#| msgid "Split vanishing points"
+msgctxt "Undo"
 msgid "Split vanishing points"
 msgstr "Divideix els punts volàtils"
 
 #: ../src/vanishing-point.cpp:159
+#, fuzzy
+#| msgid "Merge vanishing points"
+msgctxt "Undo"
 msgid "Merge vanishing points"
 msgstr "Ajunta els punts volàtils"
 
 #: ../src/vanishing-point.cpp:226
+#, fuzzy
+#| msgid "3D box: Move vanishing point"
+msgctxt "Undo"
 msgid "3D box: Move vanishing point"
 msgstr "Capsa 3D: mou el punt volàtil"
 
@@ -41468,6 +42706,9 @@ msgstr[1] ""
 "b> per a separar"
 
 #: ../src/widgets/sp-attribute-widget.cpp:222
+#, fuzzy
+#| msgid "Set attribute"
+msgctxt "Undo"
 msgid "Set attribute"
 msgstr "Defineix atribut"
 
@@ -41959,6 +43200,11 @@ msgstr "Estableix el color d'emplenat de les mostres"
 msgid "New swatch"
 msgstr "Mostra de pins"
 
+#: ../share/ui/dialog-swatches.glade:138
+#, fuzzy
+msgid "Import swatches"
+msgstr "Importa pàgines"
+
 #: ../share/ui/dialog-swatches.glade:151
 #, fuzzy
 #| msgid "Show color labels"
@@ -42399,6 +43645,10 @@ msgstr "Nou node de text"
 #: ../share/ui/dialog-xml.glade:52
 msgid "Duplicate node"
 msgstr "Duplica el node"
+
+#: ../share/ui/dialog-xml.glade:61
+msgid "Delete node"
+msgstr "Suprimeix el node"
 
 #: ../share/ui/dialog-xml.glade:70
 msgid "Unindent node"
@@ -43113,6 +44363,10 @@ msgstr "Orienta al llarg del camí"
 msgid "Fixed specified angle"
 msgstr "Angle especificat fix"
 
+#: ../share/ui/marker-popup.glade:290
+msgid "Flip marker horizontally"
+msgstr "Capgira el marcador horitzontalment"
+
 #: ../share/ui/marker-popup.glade:300
 #, fuzzy
 #| msgid "Fixed angle:"
@@ -43586,6 +44840,11 @@ msgid "Show the big page labels below the page border."
 msgstr ""
 "Mostra les etiquetes grans de la pàgina a sota de la vora de la pàgina."
 
+#: ../share/ui/page-properties.glade:876
+#, fuzzy
+msgid "Clip to page"
+msgstr "Retalla a la pàgina"
+
 #: ../share/ui/page-properties.glade:878
 msgid "Anything that is not on a page will not be displayed"
 msgstr "No es mostrarà res que no estigui en una pàgina"
@@ -43752,6 +45011,18 @@ msgstr ""
 #, fuzzy
 msgid "Align text anchors vertically"
 msgstr "Distribueix les àncores de text verticalment"
+
+#: ../share/ui/align-and-distribute.ui:413
+msgid "Align"
+msgstr "Alinea"
+
+#: ../share/ui/align-and-distribute.ui:635
+msgid "Distribute"
+msgstr "Distribueix"
+
+#: ../share/ui/align-and-distribute.ui:777
+msgid "Rearrange"
+msgstr "Reorganitza"
 
 #: ../share/ui/align-and-distribute.ui:801
 #, fuzzy
@@ -44446,6 +45717,14 @@ msgstr "Bai_xa"
 msgid "Lower to _Bottom"
 msgstr "Baixa al capda_vall"
 
+#: ../share/ui/menus.ui:904
+msgid "Rotate 90° CW"
+msgstr "Gira 90° sentit horari"
+
+#: ../share/ui/menus.ui:910
+msgid "Rotate 90° CCW"
+msgstr "Gira 90° sentit antihorari"
+
 #: ../share/ui/menus.ui:916
 msgid "Flip _Horizontal"
 msgstr "Volteja _horitzontalment"
@@ -44769,6 +46048,16 @@ msgstr "filtre"
 #| msgid "Edit profile"
 msgid "Edit filter"
 msgstr "Edita el perfil"
+
+#: ../share/ui/object-properties.ui:333 ../share/ui/paint-attribute.ui:164
+msgid "Remove filter"
+msgstr "Suprimeix un filtre"
+
+#: ../share/ui/object-properties.ui:341 ../share/ui/paint-attribute.ui:172
+#, fuzzy
+#| msgid "Add filter"
+msgid "Add blur filter"
+msgstr "Afegeix un filtre"
 
 #. Title for "Live path effects". It should be kept short or else it will push content.
 #: ../share/ui/object-properties.ui:355
@@ -45250,6 +46539,14 @@ msgstr "_Alinea i distribueix..."
 #| msgid "Preferences"
 msgid "Preferences..."
 msgstr "Preferències"
+
+#: ../share/ui/toolbar-connector.ui:30
+msgid "Make connectors avoid selected objects"
+msgstr "Els connectors tenen en compte els objectes seleccionats"
+
+#: ../share/ui/toolbar-connector.ui:45
+msgid "Make connectors ignore selected objects"
+msgstr "Els connectors ignoren els objectes seleccionats"
 
 #: ../share/ui/toolbar-connector.ui:60
 msgid "Make connector orthogonal or polyline"
@@ -56595,6 +57892,243 @@ msgstr "Meitat de l'alçada del tipus de lletra"
 msgid "Percentage"
 msgstr "Percentatge"
 
+#~ msgid "Change gradient stop color"
+#~ msgstr "Canvia el color de la fase del degradat"
+
+#~ msgid "Invert gradient colors"
+#~ msgstr "Inverteix el degradat de colors"
+
+#~ msgid "Fixup broken links"
+#~ msgstr "Repara els enllaços trencats"
+
+#~ msgid "Change bool parameter"
+#~ msgstr "Canvia el paràmetre booleà"
+
+#~ msgid "Change color button parameter"
+#~ msgstr "Canvia el paràmetre color del botó"
+
+#~ msgid "Change enumeration parameter"
+#~ msgstr "Canvia el paràmetre d'enumeració"
+
+#~ msgid "Change font button parameter"
+#~ msgstr "Canvia el paràmetre tipus de lletra del botó"
+
+#~ msgid "Change point parameter"
+#~ msgstr "Canvia el paràmetre del punt"
+
+#~ msgid "Change random parameter"
+#~ msgstr "Canvia el paràmetre aleatori"
+
+#, fuzzy
+#~| msgid "Bump"
+#~ msgid "up"
+#~ msgstr "Eleva"
+
+#, fuzzy
+#~| msgid "Kern down"
+#~ msgid "down"
+#~ msgstr "Espai cap a baix"
+
+#~ msgid "Change text parameter"
+#~ msgstr "Canvia el paràmetre del text"
+
+#~ msgid "Change togglebutton parameter"
+#~ msgstr "Canvia els paràmetres del commutador"
+
+#~ msgid "Change vector parameter"
+#~ msgstr "Canvia el paràmetre del vector"
+
+#~ msgid "Change unit parameter"
+#~ msgstr "Canvia el paràmetre de la unitat"
+
+#~ msgid "Toggle vanishing point"
+#~ msgstr "Commuta el punt que desapareix"
+
+#~ msgid "Toggle multiple vanishing points"
+#~ msgstr "Commuta els punts que desapareixen"
+
+#~ msgid "Set marker orientation"
+#~ msgstr "Estableix l'orientació del marcador"
+
+#~ msgid "Set marker size"
+#~ msgstr "Estableix la mida del marcador"
+
+#~ msgid "Set marker scale with stroke"
+#~ msgstr "Estableix l'escala del marcador amb el traç"
+
+#~ msgid "Set marker offset"
+#~ msgstr "Estableix el desplaçament del marcador"
+
+#~ msgid "Set marker uniform scaling"
+#~ msgstr "Estableix l'escalat uniforme del marcador"
+
+#, fuzzy
+#~| msgid "Stroke opacity:"
+#~ msgid "Set marker opacity"
+#~ msgstr "Opacitat del traç:"
+
+#~ msgctxt "Undo action"
+#~ msgid "Raise"
+#~ msgstr "Puja"
+
+#~ msgctxt "Undo action"
+#~ msgid "Lower"
+#~ msgstr "Més baixa"
+
+#~ msgctxt "Action"
+#~ msgid "Clone"
+#~ msgstr "Clona"
+
+#~ msgid "Grow"
+#~ msgstr "Creix"
+
+#~ msgid "Shrink"
+#~ msgstr "Encongeix"
+
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Duplicate node"
+#~ msgstr "Duplica el node"
+
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Delete node"
+#~ msgstr "Suprimeix el node"
+
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Raise node"
+#~ msgstr "Eleva el node"
+
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Lower node"
+#~ msgstr "Baixa el node"
+
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Indent node"
+#~ msgstr "Sagna el node"
+
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Unindent node"
+#~ msgstr "Dessagna el node"
+
+#~ msgid "Retract handles"
+#~ msgstr "Retreu les nanses"
+
+#~ msgid "Make segments curves"
+#~ msgstr "Fes segments corbs"
+
+#~ msgid "Add nodes"
+#~ msgstr "Afegeix nodes"
+
+#~ msgid "Add extremum nodes"
+#~ msgstr "Afegeix nodes extrems"
+
+#~ msgid "Duplicate nodes"
+#~ msgstr "Duplica els nodes"
+
+#~ msgid "Copy nodes"
+#~ msgstr "Copia els nodes"
+
+#~ msgid "Join nodes"
+#~ msgstr "Uneix els nodes"
+
+#~ msgid "Break nodes"
+#~ msgstr "Trenca els nodes"
+
+#~ msgid "Delete nodes"
+#~ msgstr "Suprimeix els nodes"
+
+#~ msgid "Move nodes"
+#~ msgstr "Mou els nodes"
+
+#~ msgid "Move nodes horizontally"
+#~ msgstr "Mou els nodes horitzontalment"
+
+#~ msgid "Move nodes vertically"
+#~ msgstr "Mou els nodes verticalment"
+
+#~ msgid "Rotate nodes"
+#~ msgstr "Gira els nodes"
+
+#~ msgid "Scale nodes uniformly"
+#~ msgstr "Escala els nodes uniformement"
+
+#~ msgid "Scale nodes"
+#~ msgstr "Escala els nodes"
+
+#~ msgid "Scale nodes horizontally"
+#~ msgstr "Escala els nodes horitzontalment"
+
+#~ msgid "Scale nodes vertically"
+#~ msgstr "Escala els nodes verticalment"
+
+#~ msgid "Skew nodes horizontally"
+#~ msgstr "Torça els nodes horitzontalment"
+
+#~ msgid "Skew nodes vertically"
+#~ msgstr "Torça els nodes verticalment"
+
+#~ msgid "Flip nodes horizontally"
+#~ msgstr "Capgira els nodes horitzontalment"
+
+#~ msgid "Flip nodes vertically"
+#~ msgstr "Capgira els nodes verticalment"
+
+#~ msgid "Add node"
+#~ msgstr "Afegeix node"
+
+#~ msgid "Scale handle"
+#~ msgstr "Escala la nansa"
+
+#~ msgid "Rotate handle"
+#~ msgstr "Gira la nansa"
+
+#~ msgid "Cycle node type"
+#~ msgstr "Commuta el tipus de node"
+
+#~ msgid "Drag handle"
+#~ msgstr "Arrossega la nansa"
+
+#~ msgid "Retract handle"
+#~ msgstr "Estén el punt de control"
+
+#~ msgid "3D Box: Change perspective (angle of infinite axis)"
+#~ msgstr "Capsa 3D: canvia la perspectiva (angle d'eixos infinits)"
+
+#~ msgid "Set connector type: orthogonal"
+#~ msgstr "Defineix el tipus de connector: ortogonal"
+
+#~ msgid "Set connector type: polyline"
+#~ msgstr "Defineix el tipus de connector: polilínia"
+
+#~ msgid "Change connector curvature"
+#~ msgstr "Canvia la curvatura del connector"
+
+#~ msgid "Change connector spacing"
+#~ msgstr "Canvia l'espaiat del connector"
+
+#~ msgid "Arrange connector network"
+#~ msgstr "Organitza la xarxa de connectors"
+
+#, fuzzy
+#~| msgid "Set fill"
+#~ msgid "Set fill"
+#~ msgstr "Defineix l'emplenat"
+
+#, fuzzy
+#~| msgid "Set stroke"
+#~ msgid "Set stroke"
+#~ msgstr "Defineix el traç"
+
+#~ msgid "Change blur/blend filter"
+#~ msgstr "Canvieu el filtre a difuminar / barrejar"
+
+#~ msgid "Change isolation"
+#~ msgstr "Canvia l'isolament"
+
+#, fuzzy
+#~| msgid "Change swatch color"
+#~ msgid "changed Item color"
+#~ msgstr "Canvia el color de mostra"
+
 #, fuzzy
 #~| msgid "Effects"
 #~ msgid "All Effects"
@@ -57181,9 +58715,6 @@ msgstr "Percentatge"
 #~ msgstr ""
 #~ "Quan hi ha múltiples camins a la selecció, simplifica'ls cadascun per "
 #~ "separat."
-
-#~ msgid "Move item down"
-#~ msgstr "Mou l'element cap avall"
 
 #~ msgid "(invalid UTF-8 string)"
 #~ msgstr "(cadena UTF-8 no vàlida)"

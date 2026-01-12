@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Incscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-01-05 01:26+0000\n"
+"POT-Creation-Date: 2026-01-12 01:26+0000\n"
 "PO-Revision-Date: 2025-12-04 20:42+0000\n"
 "Last-Translator: Milo Ivir <mail@milotype.de>\n"
 "Language-Team: Croatian <https://translate.inkscape.org/projects/inkscape/"
@@ -7291,17 +7291,24 @@ msgid "Show or hide all dialogs"
 msgstr "Prikaži ili sakrij sve dijaloge"
 
 #: ../src/actions/actions-edit-document.cpp:59
-#: ../src/actions/actions-edit-document.cpp:96
 #: ../src/selection-chemistry.cpp:4230
+#, fuzzy
+#| msgid "Fit Page to Drawing"
+msgctxt "Undo"
 msgid "Fit Page to Drawing"
 msgstr "Prilagodi veličinu stranice crtežu"
 
 #: ../src/actions/actions-edit-document.cpp:70
+#, fuzzy
+#| msgid "Changed default display unit"
+msgctxt "Undo"
 msgid "Changed default display unit"
 msgstr "Promijenjena je standardna jedinica ekrana"
 
 #: ../src/actions/actions-edit-document.cpp:79
-#: ../share/ui/page-properties.glade:876
+#, fuzzy
+#| msgid "Clip to page"
+msgctxt "Undo"
 msgid "Clip to page"
 msgstr "Isijeci na stranicu"
 
@@ -7313,7 +7320,7 @@ msgctxt "Action Section"
 msgid "Edit Document"
 msgstr "Aktualiziraj dokument"
 
-#: ../src/actions/actions-edit-document.cpp:92 ../src/object/sp-guide.cpp:289
+#: ../src/actions/actions-edit-document.cpp:92
 msgid "Create Guides Around the Current Page"
 msgstr "Stvori vodilice oko aktualne stranice"
 
@@ -7340,14 +7347,17 @@ msgstr "Prikaži sve vodilice"
 msgid "Toggle visibility of all guides in the document"
 msgstr "Uključi/isključi vidljivost svih vodilica u dokumentu"
 
-#: ../src/actions/actions-edit-document.cpp:95 ../src/object/sp-guide.cpp:301
-#: ../share/ui/menus.ui:345
+#: ../src/actions/actions-edit-document.cpp:95 ../share/ui/menus.ui:345
 msgid "Delete All Guides"
 msgstr "Izbriši sve vodilice"
 
 #: ../src/actions/actions-edit-document.cpp:95
 msgid "Delete all the guides in the document"
 msgstr "Izbriši sve vodilice iz dokumenta"
+
+#: ../src/actions/actions-edit-document.cpp:96
+msgid "Fit Page to Drawing"
+msgstr "Prilagodi veličinu stranice crtežu"
 
 #: ../src/actions/actions-edit-document.cpp:96
 msgid "Fit the page to the drawing"
@@ -7378,7 +7388,7 @@ msgid "Edit"
 msgstr "Uredi"
 
 #: ../src/actions/actions-edit-window.cpp:65
-#: ../src/selection-chemistry.cpp:1297 ../share/ui/toolbar-commands.ui:223
+#: ../share/ui/toolbar-commands.ui:223
 msgid "Paste"
 msgstr "Zalijepi"
 
@@ -7404,7 +7414,10 @@ msgstr "Sljedeći parametar efekta staze"
 msgid "Show next editable path effect parameter"
 msgstr "Prikaži sljedeći uredivi parametar efekta staze"
 
-#: ../src/actions/actions-edit.cpp:164 ../src/actions/actions-edit.cpp:313
+#: ../src/actions/actions-edit.cpp:164
+#, fuzzy
+#| msgid "Duplicate and Transform"
+msgctxt "Undo"
 msgid "Duplicate and Transform"
 msgstr "Dupliciraj i transformiraj"
 
@@ -7519,7 +7532,6 @@ msgid ""
 msgstr "Skaliraj odabrane objekte okomito na visinu kopiranog objekta"
 
 #: ../src/actions/actions-edit.cpp:312 ../src/filter-enums.cpp:96
-#: ../src/selection-chemistry.cpp:597 ../src/selection-chemistry.cpp:601
 #: ../share/ui/dialog-livepatheffect-item.glade:7
 #: ../share/ui/toolbar-commands.ui:327
 msgid "Duplicate"
@@ -7528,6 +7540,10 @@ msgstr "Dupliciraj"
 #: ../src/actions/actions-edit.cpp:312
 msgid "Duplicate Selected Objects"
 msgstr "Dupliciraj odabrane objekte"
+
+#: ../src/actions/actions-edit.cpp:313
+msgid "Duplicate and Transform"
+msgstr "Dupliciraj i transformiraj"
 
 #: ../src/actions/actions-edit.cpp:313
 msgid "Duplicate selected objects and reapply last transformation"
@@ -7591,8 +7607,7 @@ msgstr ""
 "Stvara novu stazu, primijenjuje Kloniraj izvorni LPE, i dodaje referencu na "
 "odabranu stazu"
 
-#: ../src/actions/actions-edit.cpp:320 ../src/selection-chemistry.cpp:379
-#: ../src/ui/dialog/color-item.cpp:369 ../src/ui/tools/text-tool.cpp:912
+#: ../src/actions/actions-edit.cpp:320 ../src/ui/dialog/color-item.cpp:369
 msgid "Delete"
 msgstr "Izbriši"
 
@@ -7628,11 +7643,11 @@ msgstr "Ukloni bilo koje efekte staze iz odabranog objekta"
 msgid "Swap fill and stroke"
 msgstr "Zamijeni ispunu i liniju"
 
-#: ../src/actions/actions-edit.cpp:324 ../src/selection-chemistry.cpp:4076
+#: ../src/actions/actions-edit.cpp:324
 msgid "Swap fill and stroke of an object"
 msgstr "Zamijeni ispunu i liniju objekta"
 
-#: ../src/actions/actions-edit.cpp:325 ../src/selection-chemistry.cpp:4005
+#: ../src/actions/actions-edit.cpp:325
 msgid "Fit Page to Selection"
 msgstr "Prilagodi veličinu stranice odabiru"
 
@@ -7640,8 +7655,7 @@ msgstr "Prilagodi veličinu stranice odabiru"
 msgid "Fit the page to the current selection"
 msgstr "Prilagodi veličinu stranice aktualnom odabiru"
 
-#: ../src/actions/actions-edit.cpp:326 ../src/selection-chemistry.cpp:3695
-#: ../src/ui/widget/color-notebook.cpp:175
+#: ../src/actions/actions-edit.cpp:326 ../src/ui/widget/color-notebook.cpp:175
 #, fuzzy
 #| msgctxt "Palette"
 #| msgid "Chameleon 1"
@@ -7756,6 +7770,13 @@ msgstr[0] "%s bajt dodan!"
 msgstr[1] "%s bajta dodana!"
 msgstr[2] "%s bajtova dodano!"
 
+#: ../src/actions/actions-element-image.cpp:193
+#, fuzzy
+#| msgid "Images"
+msgctxt "Undo"
+msgid "Crop Images"
+msgstr "Slike"
+
 #: ../src/actions/actions-element-image.cpp:195
 msgid "No images cropped!"
 msgstr "Nijedna slika nije obrezana!"
@@ -7806,13 +7827,16 @@ msgid "Select file(s) to import"
 msgstr "Odaberi datoteku za uvoz"
 
 #: ../src/actions/actions-file-window.cpp:97
-#: ../src/actions/actions-file-window.cpp:154 ../src/file.cpp:705
+#: ../src/actions/actions-file-window.cpp:154
 #: ../src/ui/dialog/command-palette.cpp:215
 #: ../src/ui/dialog/inkscape-preferences.cpp:3146
 msgid "Import"
 msgstr "Uvezi"
 
 #: ../src/actions/actions-file-window.cpp:120
+#, fuzzy
+#| msgid "Clean up document"
+msgctxt "Undo"
 msgid "Clean up document"
 msgstr "Očisti dokument"
 
@@ -7941,6 +7965,9 @@ msgid "Close document (unless last document)"
 msgstr "Zatvori prozor (ukoliko nije zadnji prozor)"
 
 #: ../src/actions/actions-file.cpp:90
+#, fuzzy
+#| msgid "Replace file contents"
+msgctxt "Undo"
 msgid "Replace file contents"
 msgstr "Zamijeni sadržaj datoteke"
 
@@ -8067,34 +8094,58 @@ msgid "en"
 msgstr "hr"
 
 #: ../src/actions/actions-hide-lock.cpp:82
+#, fuzzy
+#| msgid "Unhid all objects in the current layer"
+msgctxt "Undo"
 msgid "Unhid all objects in the current layer"
 msgstr "Prikaži sve objekte u aktualnom sloju"
 
 #: ../src/actions/actions-hide-lock.cpp:96
+#, fuzzy
+#| msgid "Unlocked all objects in the current layer"
+msgctxt "Undo"
 msgid "Unlocked all objects in the current layer"
 msgstr "Otključani su svi objekti u aktualnom sloju"
 
 #: ../src/actions/actions-hide-lock.cpp:119
+#, fuzzy
+#| msgid "Unhid selected items and their descendents."
+msgctxt "Undo"
 msgid "Unhid selected items and their descendents."
 msgstr "Prikaži odabrane objekte i njihove podređene elemente."
 
 #: ../src/actions/actions-hide-lock.cpp:142
+#, fuzzy
+#| msgid "Unlocked selected items and their descendents."
+msgctxt "Undo"
 msgid "Unlocked selected items and their descendents."
 msgstr "Otključani su odabrani elementi i njihovi podređeni elementi."
 
 #: ../src/actions/actions-hide-lock.cpp:165
+#, fuzzy
+#| msgid "Hid selected items."
+msgctxt "Undo"
 msgid "Hid selected items."
 msgstr "Sakrij odabrane elemente."
 
 #: ../src/actions/actions-hide-lock.cpp:165
+#, fuzzy
+#| msgid "Unhid selected items."
+msgctxt "Undo"
 msgid "Unhid selected items."
 msgstr "Prikaži odabrane elemente."
 
 #: ../src/actions/actions-hide-lock.cpp:189
+#, fuzzy
+#| msgid "Locked selected items."
+msgctxt "Undo"
 msgid "Locked selected items."
 msgstr "Odabrani elementi su zaključani."
 
 #: ../src/actions/actions-hide-lock.cpp:189
+#, fuzzy
+#| msgid "Unlocked selected items."
+msgctxt "Undo"
 msgid "Unlocked selected items."
 msgstr "Odabrani elementi su otključani."
 
@@ -8171,7 +8222,10 @@ msgstr "Otključaj sve elemente unutar označenih objekata"
 
 #: ../src/actions/actions-layer.cpp:64
 #: ../src/ui/dialog/layer-properties.cpp:160
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:500
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:502
+#, fuzzy
+#| msgid "Add layer"
+msgctxt "Undo"
 msgid "Add layer"
 msgstr "Dodaj sloj"
 
@@ -8181,6 +8235,9 @@ msgid "New layer created."
 msgstr "Stvoren je novi sloj."
 
 #: ../src/actions/actions-layer.cpp:76
+#, fuzzy
+#| msgid "Duplicate layer"
+msgctxt "Undo"
 msgid "Duplicate layer"
 msgstr "Dupliciraj sloj"
 
@@ -8198,6 +8255,9 @@ msgid "No current layer."
 msgstr "Nema aktualnog sloja."
 
 #: ../src/actions/actions-layer.cpp:128
+#, fuzzy
+#| msgid "Delete layer"
+msgctxt "Undo"
 msgid "Delete layer"
 msgstr "Izbriši sloj"
 
@@ -8206,30 +8266,51 @@ msgid "Deleted layer."
 msgstr "Sloj je izbrisan."
 
 #: ../src/actions/actions-layer.cpp:150
+#, fuzzy
+#| msgid "Hide all layers"
+msgctxt "Undo"
 msgid "Hide all layers"
 msgstr "Sakrij sve slojeve"
 
 #: ../src/actions/actions-layer.cpp:158
+#, fuzzy
+#| msgid "Show all layers"
+msgctxt "Undo"
 msgid "Show all layers"
 msgstr "Prikaži sve slojeve"
 
 #: ../src/actions/actions-layer.cpp:184 ../src/ui/dialog/objects.cpp:1274
+#, fuzzy
+#| msgid "Hide other layers"
+msgctxt "Undo"
 msgid "Hide other layers"
 msgstr "Sakrij druge slojeve"
 
 #: ../src/actions/actions-layer.cpp:193
+#, fuzzy
+#| msgid "Lock all layers"
+msgctxt "Undo"
 msgid "Lock all layers"
 msgstr "Zaključaj sve slojeve"
 
 #: ../src/actions/actions-layer.cpp:201
+#, fuzzy
+#| msgid "Unlock all layers"
+msgctxt "Undo"
 msgid "Unlock all layers"
 msgstr "Otključaj sve slojeve"
 
 #: ../src/actions/actions-layer.cpp:227 ../src/ui/dialog/objects.cpp:1368
+#, fuzzy
+#| msgid "Lock other layers"
+msgctxt "Undo"
 msgid "Lock other layers"
 msgstr "Zaključaj druge slojeve"
 
 #: ../src/actions/actions-layer.cpp:239
+#, fuzzy
+#| msgid "Switch to next layer"
+msgctxt "Undo"
 msgid "Switch to next layer"
 msgstr "Prijeđi na sljedeći sloj"
 
@@ -8242,6 +8323,9 @@ msgid "Cannot go past last layer."
 msgstr "Nije moguće prijeći iza zadnjeg sloja."
 
 #: ../src/actions/actions-layer.cpp:254
+#, fuzzy
+#| msgid "Switch to previous layer"
+msgctxt "Undo"
 msgid "Switch to previous layer"
 msgstr "Prijeđi na prethodni sloj"
 
@@ -8259,6 +8343,9 @@ msgid "Raised layer <b>%s</b>."
 msgstr "Sloj <b>%s</b> je dignut."
 
 #: ../src/actions/actions-layer.cpp:306
+#, fuzzy
+#| msgid "Layer to top"
+msgctxt "Undo"
 msgid "Layer to top"
 msgstr "Sloj skroz gore"
 
@@ -8268,6 +8355,9 @@ msgid "Cannot move layer any further."
 msgstr "Daljnje pomicanje sloja nije moguće."
 
 #: ../src/actions/actions-layer.cpp:337
+#, fuzzy
+#| msgid "Raise layer"
+msgctxt "Undo"
 msgid "Raise layer"
 msgstr "Digni sloj"
 
@@ -8277,18 +8367,30 @@ msgid "Lowered layer <b>%s</b>."
 msgstr "Sloj <b>%s</b> je spušten."
 
 #: ../src/actions/actions-layer.cpp:364
+#, fuzzy
+#| msgid "Lower layer"
+msgctxt "Undo"
 msgid "Lower layer"
 msgstr "Spusti sloj"
 
 #: ../src/actions/actions-layer.cpp:391
+#, fuzzy
+#| msgid "Layer to bottom"
+msgctxt "Undo"
 msgid "Layer to bottom"
 msgstr "Sloj skroz dolje"
 
 #: ../src/actions/actions-layer.cpp:414
+#, fuzzy
+#| msgid "Layer to group"
+msgctxt "Undo"
 msgid "Layer to group"
 msgstr "Sloj u grupu"
 
 #: ../src/actions/actions-layer.cpp:433
+#, fuzzy
+#| msgid "Group to layer"
+msgctxt "Undo"
 msgid "Group to layer"
 msgstr "Grupa u sloj"
 
@@ -8416,7 +8518,6 @@ msgid "Move Selection to Layer..."
 msgstr "Pomakni odabir na sloj …"
 
 #: ../src/actions/actions-layer.cpp:494
-#: ../src/ui/dialog/layer-properties.cpp:169
 msgid "Move selection to layer"
 msgstr "Pomakni odabir na sloj"
 
@@ -8530,24 +8631,31 @@ msgstr "Raspodijeli odabrane čvorove okomito"
 
 #: ../src/actions/actions-object-align.cpp:267
 #: ../src/actions/actions-object-align.cpp:569
-#: ../share/ui/align-and-distribute.ui:413
+#, fuzzy
+#| msgid "Align"
+msgctxt "Undo"
 msgid "Align"
 msgstr "Poravnaj"
 
 #: ../src/actions/actions-object-align.cpp:386
 #: ../src/actions/actions-object-align.cpp:462
-#: ../share/ui/align-and-distribute.ui:635
+#, fuzzy
+#| msgid "Distribute"
+msgctxt "Undo"
 msgid "Distribute"
 msgstr "Raspodijeli"
 
 #: ../src/actions/actions-object-align.cpp:730
-#: ../share/ui/align-and-distribute.ui:777
+#, fuzzy
+#| msgid "Rearrange"
+msgctxt "Undo"
 msgid "Rearrange"
 msgstr "Promijeni raspored"
 
 #: ../src/actions/actions-object-align.cpp:765
-#: ../src/actions/actions-object-align.cpp:808
-#: ../share/ui/align-and-distribute.ui:845
+#, fuzzy
+#| msgid "Remove overlaps"
+msgctxt "Undo"
 msgid "Remove overlaps"
 msgstr "Ukloni preklapanja"
 
@@ -8821,6 +8929,11 @@ msgid "Unclump objects: try to equalize edge-to-edge distances"
 msgstr "Razmakni objekte: pokušaj izjednačiti razmake između rubova"
 
 #: ../src/actions/actions-object-align.cpp:808
+#: ../share/ui/align-and-distribute.ui:845
+msgid "Remove overlaps"
+msgstr "Ukloni preklapanja"
+
+#: ../src/actions/actions-object-align.cpp:808
 msgid ""
 "Remove overlaps between objects: requires two comma separated numbers "
 "(horizontal and vertical gaps)"
@@ -8861,48 +8974,77 @@ msgstr "Upiši dva broja odvojena zarezom: vodoravno,okomito"
 #: ../src/actions/actions-object.cpp:156
 #, fuzzy
 #| msgid "Align and distribute objects"
+msgctxt "Undo"
 msgid "Action remove attribute from objects"
 msgstr "Poravnaj i raspodijeli objekte"
 
 #: ../src/actions/actions-object.cpp:176
 #, fuzzy
 #| msgid "move cursor out of object"
+msgctxt "Undo"
 msgid "Action remove property from objects"
 msgstr "pomakni pokazivač iz objekta van"
 
 #: ../src/actions/actions-object.cpp:266
+#, fuzzy
+#| msgid "Set clipping path"
+msgctxt "Undo"
 msgid "Set clipping path"
 msgstr "Postavi isijecajuću stazu"
 
 #: ../src/actions/actions-object.cpp:277
+#, fuzzy
+#| msgid "Set Inverse Clip(LPE)"
+msgctxt "Undo"
 msgid "Set Inverse Clip(LPE)"
 msgstr "Postavi inverzni isječak (LPE)"
 
 #: ../src/actions/actions-object.cpp:288
+#, fuzzy
+#| msgid "Release clipping path"
+msgctxt "Undo"
 msgid "Release clipping path"
 msgstr "Otpusti stazu isječka"
 
 #: ../src/actions/actions-object.cpp:306
+#, fuzzy
+#| msgid "Set mask"
+msgctxt "Undo"
 msgid "Set mask"
 msgstr "Postavi masku"
 
 #: ../src/actions/actions-object.cpp:317
+#, fuzzy
+#| msgid "Set Inverse Mask (LPE)"
+msgctxt "Undo"
 msgid "Set Inverse Mask (LPE)"
 msgstr "Postavi inverznu masku (LPE)"
 
 #: ../src/actions/actions-object.cpp:328
+#, fuzzy
+#| msgid "Release mask"
+msgctxt "Undo"
 msgid "Release mask"
 msgstr "Otpusti masku"
 
 #: ../src/actions/actions-object.cpp:371
+#, fuzzy
+#| msgid "Flip horizontally"
+msgctxt "Undo"
 msgid "Flip horizontally"
 msgstr "Preokreni vodoravno"
 
 #: ../src/actions/actions-object.cpp:394
+#, fuzzy
+#| msgid "Flip vertically"
+msgctxt "Undo"
 msgid "Flip vertically"
 msgstr "Preokreni okomito"
 
 #: ../src/actions/actions-object.cpp:422
+#, fuzzy
+#| msgid "Remove Live Path Effect"
+msgctxt "Undo"
 msgid "Remove Live Path Effect"
 msgstr "Ukloni PLE efekt"
 
@@ -8910,6 +9052,9 @@ msgstr "Ukloni PLE efekt"
 #: ../src/ui/dialog/livepatheffect-editor.cpp:490
 #: ../src/ui/dialog/livepatheffect-editor.cpp:498
 #: ../src/ui/dialog/object-attributes.cpp:135
+#, fuzzy
+#| msgid "Create and apply path effect"
+msgctxt "Undo"
 msgid "Create and apply path effect"
 msgstr "Stvori i primijeni efekt staze"
 
@@ -9480,6 +9625,34 @@ msgid "Enter integer for PNG antialiasing level (0 (none) to 3 (best))"
 msgstr ""
 "Unesi cijeli broj za razinu zaglađivanja PNG-a (0 (bez) do 3 (najbolje))"
 
+#: ../src/actions/actions-pages.cpp:30
+#, fuzzy
+#| msgid "Automatic"
+msgctxt "Undo"
+msgid "New Automatic Page"
+msgstr "Automatski"
+
+#: ../src/actions/actions-pages.cpp:47 ../src/ui/tools/pages-tool.cpp:433
+#, fuzzy
+#| msgid "Delete Page"
+msgctxt "Undo"
+msgid "Delete Page"
+msgstr "Izbriši stranicu"
+
+#: ../src/actions/actions-pages.cpp:65
+#, fuzzy
+#| msgid "Move Page _Backward"
+msgctxt "Undo"
+msgid "Shift Page Backwards"
+msgstr "Pomakni stranicu prema na_trag"
+
+#: ../src/actions/actions-pages.cpp:75
+#, fuzzy
+#| msgid "Move Page _Forward"
+msgctxt "Undo"
+msgid "Shift Page Forwards"
+msgstr "Pomakni stranicu prema _naprijed"
+
 #: ../src/actions/actions-pages.cpp:95
 #: ../src/actions/actions-selection-object.cpp:145
 #, fuzzy
@@ -9536,6 +9709,20 @@ msgstr "Stvori novu stranicu centriraj je"
 msgid "Delete the selected page and center view on next page"
 msgstr "Izbriši odabranu stranicu i centriraj ju na sljedećoj stranici"
 
+#: ../src/actions/actions-paths.cpp:112
+#, fuzzy
+#| msgid "Fracture"
+msgctxt "Undo"
+msgid "Fracture"
+msgstr "Razdvoji"
+
+#: ../src/actions/actions-paths.cpp:121
+#, fuzzy
+#| msgid "Flatten"
+msgctxt "Undo"
+msgid "Flatten"
+msgstr "Reduciraj"
+
 #: ../src/actions/actions-paths.cpp:244
 #, fuzzy
 #| msgid "Path"
@@ -9543,7 +9730,7 @@ msgctxt "Action Section"
 msgid "Path"
 msgstr "Staza"
 
-#: ../src/actions/actions-paths.cpp:249 ../src/path/path-boolop.cpp:48
+#: ../src/actions/actions-paths.cpp:249
 msgid "Union"
 msgstr "Unija"
 
@@ -9552,7 +9739,7 @@ msgid "Create union of selected paths"
 msgstr "Stvori uniju odabranih staza"
 
 #: ../src/actions/actions-paths.cpp:250
-#: ../src/extension/internal/filter/color.h:1592 ../src/path/path-boolop.cpp:58
+#: ../src/extension/internal/filter/color.h:1592
 msgid "Difference"
 msgstr "Razlika"
 
@@ -9560,7 +9747,7 @@ msgstr "Razlika"
 msgid "Create difference of selected paths (bottom minus top)"
 msgstr "Stvori razliku odabranih staza (donji minus gornji)"
 
-#: ../src/actions/actions-paths.cpp:251 ../src/path/path-boolop.cpp:53
+#: ../src/actions/actions-paths.cpp:251
 msgid "Intersection"
 msgstr "Presjek"
 
@@ -9569,7 +9756,7 @@ msgid "Create intersection of selected paths"
 msgstr "Stvori presjek odabranih staza"
 
 #: ../src/actions/actions-paths.cpp:252
-#: ../src/extension/internal/filter/color.h:1601 ../src/path/path-boolop.cpp:63
+#: ../src/extension/internal/filter/color.h:1601
 msgid "Exclusion"
 msgstr "Izuzimanje"
 
@@ -9581,7 +9768,7 @@ msgstr ""
 "Stvori isključivo „ILI” od odabranih staza (oni dijelovi, koji pripadaju "
 "samo jednoj stazi)"
 
-#: ../src/actions/actions-paths.cpp:253 ../src/path/path-boolop.cpp:68
+#: ../src/actions/actions-paths.cpp:253
 msgid "Division"
 msgstr "Podjela"
 
@@ -9597,7 +9784,7 @@ msgstr "Izreži stazu"
 msgid "Cut the bottom path's stroke into pieces, removing fill"
 msgstr "Izreži donji dio staze u dijelove, uklanjajući ispunu"
 
-#: ../src/actions/actions-paths.cpp:255 ../src/path-chemistry.cpp:189
+#: ../src/actions/actions-paths.cpp:255
 msgid "Combine"
 msgstr "Sjedini"
 
@@ -9654,7 +9841,6 @@ msgstr "Stvori objekt ispune koristeči odabrane staze"
 #: ../src/extension/internal/filter/paint.h:494
 #: ../src/extension/internal/filter/paint.h:592
 #: ../src/extension/internal/filter/paint.h:973
-#: ../src/path/path-object-set.cpp:129
 msgid "Simplify"
 msgstr "Pojednostavni"
 
@@ -9752,31 +9938,49 @@ msgid "Remove selected objects when shape building is completed"
 msgstr ""
 
 #: ../src/actions/actions-selection-object.cpp:37
+#, fuzzy
+#| msgid "Group"
+msgctxt "Undo"
+msgid "Group"
+msgstr "Grupiraj"
+
+#: ../src/actions/actions-selection-object.cpp:46
+#: ../src/selection-chemistry.cpp:942
+#, fuzzy
+#| msgid "Ungroup"
+msgctxt "Undo"
+msgid "Ungroup"
+msgstr "Razgrupiraj"
+
+#: ../src/actions/actions-selection-object.cpp:69
+#, fuzzy
+#| msgid "Anchor"
+msgctxt "Undo"
+msgid "Anchor"
+msgstr "Sidro"
+
+#: ../src/actions/actions-selection-object.cpp:141
+#: ../src/ui/dialog/document-properties.cpp:563
+#, fuzzy
+#| msgid "Resize page to fit"
+msgctxt "Undo"
+msgid "Resize page to fit"
+msgstr "Prilagodi veličinu stranice"
+
 #: ../src/actions/actions-selection-object.cpp:150
 #: ../share/ui/toolbar-commands.ui:388
 msgctxt "Verb"
 msgid "Group"
 msgstr "Grupiraj"
 
-#: ../src/actions/actions-selection-object.cpp:46
-#: ../src/actions/actions-selection-object.cpp:151
-#: ../src/selection-chemistry.cpp:942 ../share/ui/toolbar-commands.ui:406
-msgid "Ungroup"
-msgstr "Razgrupiraj"
-
-#: ../src/actions/actions-selection-object.cpp:69
-#: ../src/ui/dialog/object-attributes.cpp:1091
-msgid "Anchor"
-msgstr "Sidro"
-
-#: ../src/actions/actions-selection-object.cpp:141
-#: ../src/ui/dialog/document-properties.cpp:563
-msgid "Resize page to fit"
-msgstr "Prilagodi veličinu stranice"
-
 #: ../src/actions/actions-selection-object.cpp:150
 msgid "Group selected objects"
 msgstr "Grupiraj odabrane objekte"
+
+#: ../src/actions/actions-selection-object.cpp:151
+#: ../share/ui/toolbar-commands.ui:406
+msgid "Ungroup"
+msgstr "Razgrupiraj"
 
 #: ../src/actions/actions-selection-object.cpp:151
 msgid "Ungroup selected objects"
@@ -10252,7 +10456,7 @@ msgstr "Tekst"
 msgid "Put on Path"
 msgstr "Postavi na stazu"
 
-#: ../src/actions/actions-text.cpp:75 ../src/text-chemistry.cpp:170
+#: ../src/actions/actions-text.cpp:75
 msgid "Put text on path"
 msgstr "Postavi tekst na stazu"
 
@@ -10260,7 +10464,7 @@ msgstr "Postavi tekst na stazu"
 msgid "Remove from Path"
 msgstr "Ukloni sa staze"
 
-#: ../src/actions/actions-text.cpp:76 ../src/text-chemistry.cpp:200
+#: ../src/actions/actions-text.cpp:76
 msgid "Remove text from path"
 msgstr "Ukloni tekst sa staze"
 
@@ -10548,9 +10752,18 @@ msgid "Toggle between Dropper tool and last used tool"
 msgstr "Mijenjaj između kapaljke i zadnje korištenog alata"
 
 #: ../src/actions/actions-transform.cpp:126
-#: ../src/actions/actions-transform.cpp:156
+#, fuzzy
+#| msgid "Reapply Transforms"
+msgctxt "Undo"
 msgid "Reapply Transforms"
 msgstr "Ponovo primijeni transformacije"
+
+#: ../src/actions/actions-transform.cpp:135
+#, fuzzy
+#| msgid "Rotate 90° CW"
+msgctxt "Undo"
+msgid "Rotate Page"
+msgstr "Okreni za 90 ° nadesno"
 
 #: ../src/actions/actions-transform.cpp:138
 #, fuzzy
@@ -10568,8 +10781,7 @@ msgid "Translate selected objects (dx,dy)"
 msgstr "Translatiraj odabrane objekte (dx,dy)"
 
 #: ../src/actions/actions-transform.cpp:144
-#: ../src/actions/actions-transform.cpp:149 ../src/selection.cpp:269
-#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
+#: ../src/actions/actions-transform.cpp:149
 msgid "Rotate"
 msgstr "Okreni"
 
@@ -10579,11 +10791,10 @@ msgstr "Okreni odabrane objekte u stupnjevima"
 
 #: ../src/actions/actions-transform.cpp:145
 #: ../src/live_effects/lpe-measure-segments.cpp:84
-#: ../src/live_effects/lpe-sketch.cpp:55 ../src/seltrans.cpp:488
-#: ../src/ui/dialog/transformation.cpp:816
-#: ../share/ui/page-properties.glade:404 ../share/ui/pattern-edit.glade:272
-#: ../share/ui/toolbar-measure.ui:82 ../share/ui/toolbar-pencil.ui:244
-#: ../share/ui/toolbar-spray.ui:197 ../share/extensions/interp_att_g.inx:10
+#: ../src/live_effects/lpe-sketch.cpp:55 ../share/ui/page-properties.glade:404
+#: ../share/ui/pattern-edit.glade:272 ../share/ui/toolbar-measure.ui:82
+#: ../share/ui/toolbar-pencil.ui:244 ../share/ui/toolbar-spray.ui:197
+#: ../share/extensions/interp_att_g.inx:10
 msgid "Scale"
 msgstr "Skaliraj"
 
@@ -10676,6 +10887,10 @@ msgstr "Ukloni transformacije"
 #: ../src/actions/actions-transform.cpp:155
 msgid "Remove any transforms from selected objects"
 msgstr "Ukloni sve transformacije iz odabranih objekata"
+
+#: ../src/actions/actions-transform.cpp:156
+msgid "Reapply Transforms"
+msgstr "Ponovo primijeni transformacije"
 
 #: ../src/actions/actions-transform.cpp:156
 msgid "Reapply the last transformation to the selection"
@@ -11491,11 +11706,17 @@ msgstr ""
 "<b>Trenutačni sloj je zaključan.</b> Otključaj ga, za crtatanje po njemu."
 
 #: ../src/desktop-events.cpp:244
+#, fuzzy
+#| msgid "Move guide"
+msgctxt "Undo"
 msgid "Move guide"
 msgstr "Pomakni vodilicu"
 
 #: ../src/desktop-events.cpp:253 ../src/desktop-events.cpp:310
 #: ../src/ui/dialog/guides.cpp:147
+#, fuzzy
+#| msgid "Delete guide"
+msgctxt "Undo"
 msgid "Delete guide"
 msgstr "Izbriši vodilicu"
 
@@ -11918,12 +12139,16 @@ msgid "OK"
 msgstr "U redu"
 
 #: ../src/document-update.cpp:633
+#, fuzzy
+#| msgid "Update Document"
+msgctxt "Undo"
 msgid "Update Document"
 msgstr "Aktualiziraj dokument"
 
 #: ../src/document-update.cpp:761
 #, fuzzy
 #| msgid "Convert Dashes to Path"
+msgctxt "Undo"
 msgid "Convert Pages to SVG2"
 msgstr "Pretvori crtice u stazu"
 
@@ -13204,7 +13429,6 @@ msgstr "Slabljenje"
 #: ../src/extension/internal/filter/blurs.h:354
 #: ../src/extension/internal/filter/color.h:1303
 #: ../src/extension/internal/filter/color.h:1410
-#: ../src/ui/dialog/document-properties.cpp:467
 #: ../src/ui/dialog/export-batch.cpp:361 ../src/ui/dialog/export-single.cpp:72
 #: ../src/ui/widget/page-properties.cpp:149
 msgid "Background color"
@@ -13961,7 +14185,7 @@ msgid "Narrow"
 msgstr "Usko"
 
 #: ../src/extension/internal/filter/distort.h:83
-#: ../src/ui/widget/paint-attribute.cpp:281
+#: ../src/ui/widget/paint-attribute.cpp:286
 msgid "No fill"
 msgstr "Bez ispune"
 
@@ -14928,18 +15152,18 @@ msgstr "OpenDocument crtež (*.odg)"
 msgid "OpenDocument drawing file"
 msgstr "Datoteka OpenDocument crteža"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:166
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:167
 #: ../src/extension/internal/rvng-import-dialog.cpp:68
 #: ../src/extension/prefdialog/prefdialog.cpp:66
 #: ../src/ui/dialog/guides.cpp:297
 msgid "_OK"
 msgstr "_U redu"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:172
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:173
 msgid "PDF Import Settings"
 msgstr "Postavke uvoza za PDF"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:178
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:179
 #: ../src/extension/internal/rvng-import-dialog.cpp:67
 #: ../src/extension/prefdialog/prefdialog.cpp:65
 #: ../src/ui/desktop/document-check.cpp:49
@@ -14951,64 +15175,63 @@ msgstr "Postavke uvoza za PDF"
 msgid "_Cancel"
 msgstr "_Odustani"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:235
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
 msgctxt "PDF input precision"
 msgid "rough"
 msgstr "grubo"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:235
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
 msgctxt "PDF input precision"
 msgid "medium"
 msgstr "srednje"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:237
 msgctxt "PDF input precision"
 msgid "fine"
 msgstr "precizno"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:237
 msgctxt "PDF input precision"
 msgid "very fine"
 msgstr "jako precizno"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:392
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:393
 msgid "Convert to paths"
 msgstr "Pretvori u staze"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:395
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:396
 msgid "Keep original font name"
 msgstr "Zadrži izvorno ime fonta"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:398
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:399
 msgid "Replace by closest-named installed font"
 msgstr "Zamijeni s po imenu najsličnijim instaliranim fontom"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:401
-#: ../src/ui/tools/text-tool.cpp:165
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:402
 msgid "Delete text"
 msgstr "Izbriši tekst"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:869
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:870
 msgid "PDF Input"
 msgstr "PDF unos"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:875
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:876
 msgid "Portable Document Format (*.pdf)"
 msgstr "Portable Document Format (*.pdf)"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:876
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:877
 msgid "Portable Document Format"
 msgstr "Portable Document Format"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:885
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:886
 msgid "AI Input"
 msgstr "AI unos"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:891
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:892
 msgid "Adobe Illustrator 9.0 and above (*.ai)"
 msgstr "Adobe Illustrator 9.0 i noviji (*.ai)"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:892
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:893
 msgid "Open files saved in Adobe Illustrator 9.0 and newer versions"
 msgstr "Otvori datoteke spremljene s Adobe Illustrator 9.0 ili novije verzije"
 
@@ -15025,7 +15248,7 @@ msgstr "Ugradi slike"
 msgid "Convert Colors to sRGB"
 msgstr "Pretvori linije u staze"
 
-#: ../src/extension/internal/pdfinput/pdf-input.h:31 ../src/file.cpp:666
+#: ../src/extension/internal/pdfinput/pdf-input.h:31
 #: ../share/ui/extension-pdfinput.glade:323
 msgid "Import Pages"
 msgstr "Uvezi stranice"
@@ -16146,6 +16369,20 @@ msgstr "Spremanje dokumenta …"
 msgid "Failed to load the requested file %s"
 msgstr "Neuspjelo učitavanje tražene datoteke %s"
 
+#: ../src/file.cpp:666
+#, fuzzy
+#| msgid "Import Pages"
+msgctxt "Undo"
+msgid "Import Pages"
+msgstr "Uvezi stranice"
+
+#: ../src/file.cpp:705
+#, fuzzy
+#| msgid "Import"
+msgctxt "Undo"
+msgid "Import"
+msgstr "Uvezi"
+
 #: ../src/filter-enums.cpp:24
 msgid "Color Matrix"
 msgstr "Matrica boja"
@@ -16280,36 +16517,6 @@ msgstr "Točkasto svjetlo"
 msgid "Spot Light"
 msgstr "Usmjereno svjetlo"
 
-#: ../src/gradient-chemistry.cpp:771 ../src/gradient-drag.cpp:1217
-msgid "Delete gradient stop"
-msgstr "Izbriši kontrolnu točku gradijenta"
-
-#: ../src/gradient-chemistry.cpp:856 ../src/gradient-chemistry.cpp:873
-#: ../src/gradient-drag.cpp:1265 ../src/ui/dialog/color-item.cpp:484
-#: ../src/ui/tools/gradient-tool.cpp:272 ../src/ui/tools/gradient-tool.cpp:325
-#: ../src/ui/tools/gradient-tool.cpp:399
-msgid "Add gradient stop"
-msgstr "Dodaj kontrolnu točku gradijenta"
-
-#: ../src/gradient-chemistry.cpp:885
-msgid "Change gradient stop color"
-msgstr "Promijeni kontrolnu točku gradijenta"
-
-#: ../src/gradient-chemistry.cpp:1804
-msgid "Invert gradient colors"
-msgstr "Invertiraj boje gradijenta"
-
-#: ../src/gradient-chemistry.cpp:1830 ../src/ui/widget/gradient-editor.cpp:310
-msgid "Reverse gradient"
-msgstr "Preokreni gradijent"
-
-#: ../src/gradient-chemistry.cpp:1843 ../src/ui/dialog/color-item.cpp:429
-#: ../src/ui/widget/gradient-selector.cpp:152
-#: ../src/ui/widget/paint-attribute.cpp:233
-#: ../share/ui/dialog-swatches.glade:129
-msgid "Delete swatch"
-msgstr "Izbriši paletu boja"
-
 #: ../src/gradient-drag.cpp:78 ../src/ui/tools/gradient-tool.cpp:78
 #: ../src/ui/tools/mesh-tool.cpp:94
 msgid "Linear gradient <b>start</b>"
@@ -16363,16 +16570,41 @@ msgid "Mesh gradient <b>tensor</b>"
 msgstr "<b>Tenzor</b> mrežnog gradijenta"
 
 #: ../src/gradient-drag.cpp:542
+#, fuzzy
+#| msgid "Added patch row or column"
+msgctxt "Undo"
 msgid "Added patch row or column"
 msgstr "Dodan je redak ili stupac zakrpe"
 
 #: ../src/gradient-drag.cpp:848
+#, fuzzy
+#| msgid "Merge gradient handles"
+msgctxt "Undo"
 msgid "Merge gradient handles"
 msgstr "Sjedini ručke gradijenta"
 
 #: ../src/gradient-drag.cpp:1159
+#, fuzzy
+#| msgid "Move gradient handle"
+msgctxt "Undo"
 msgid "Move gradient handle"
 msgstr "Pomakni ručku gradijenta"
+
+#: ../src/gradient-drag.cpp:1217
+#, fuzzy
+#| msgid "Delete gradient stop"
+msgctxt "Undo"
+msgid "Delete gradient stop"
+msgstr "Izbriši kontrolnu točku gradijenta"
+
+#: ../src/gradient-drag.cpp:1265 ../src/ui/dialog/color-item.cpp:484
+#: ../src/ui/tools/gradient-tool.cpp:272 ../src/ui/tools/gradient-tool.cpp:325
+#: ../src/ui/tools/gradient-tool.cpp:399
+#, fuzzy
+#| msgid "Add gradient stop"
+msgctxt "Undo"
+msgid "Add gradient stop"
+msgstr "Dodaj kontrolnu točku gradijenta"
 
 #: ../src/gradient-drag.cpp:1497
 #, c-format
@@ -16429,14 +16661,23 @@ msgstr[2] ""
 "za razdvajanje"
 
 #: ../src/gradient-drag.cpp:2807
+#, fuzzy
+#| msgid "Move gradient handle(s)"
+msgctxt "Undo"
 msgid "Move gradient handle(s)"
 msgstr "Pomakni ručke gradijenta"
 
 #: ../src/gradient-drag.cpp:2839
+#, fuzzy
+#| msgid "Move gradient mid stop(s)"
+msgctxt "Undo"
 msgid "Move gradient mid stop(s)"
 msgstr "Pomakni međutočke gradijenta"
 
 #: ../src/gradient-drag.cpp:3192
+#, fuzzy
+#| msgid "Delete gradient stop(s)"
+msgctxt "Undo"
 msgid "Delete gradient stop(s)"
 msgstr "Izbriši kontrolne točke gradijenta"
 
@@ -17010,10 +17251,6 @@ msgstr "Greška"
 #: ../src/inkview-application.cpp:136
 msgid "No (valid) files to open."
 msgstr "Nema (ispravnih) datoteka, koje bi se mogle otvoriti."
-
-#: ../src/io/fix-broken-links.cpp:356
-msgid "Fixup broken links"
-msgstr "Popravi pokidane poveznice"
 
 #: ../src/libnrtype/font-factory.cpp:669
 msgid "Ignoring font without family that will crash Pango"
@@ -17985,16 +18222,23 @@ msgid "Make cusp"
 msgstr "Postavi kupasto"
 
 #: ../src/live_effects/lpe-bspline.cpp:140
+#, fuzzy
+#| msgid "Change to default weight"
+msgctxt "Undo"
 msgid "Change to default weight"
 msgstr "Promijeni na standardno težište"
 
 #: ../src/live_effects/lpe-bspline.cpp:147
+#, fuzzy
+#| msgid "Change to 0 weight"
+msgctxt "Undo"
 msgid "Change to 0 weight"
 msgstr "Promijeni težište na 0"
 
 #: ../src/live_effects/lpe-bspline.cpp:154
-#: ../src/live_effects/parameter/parameter.cpp:343
-#: ../src/live_effects/parameter/scalararray.cpp:68
+#, fuzzy
+#| msgid "Change scalar parameter"
+msgctxt "Undo"
 msgid "Change scalar parameter"
 msgstr "Promijeni skalarni parametar"
 
@@ -18945,6 +19189,9 @@ msgstr ""
 "svih križanja, Ctrl + klik za vraćanje na početno i promjenu svih križanja"
 
 #: ../src/live_effects/lpe-knot.cpp:699
+#, fuzzy
+#| msgid "Change knot crossing"
+msgctxt "Undo"
 msgid "Change knot crossing"
 msgstr "Promijeni križanje čvora"
 
@@ -19786,11 +20033,17 @@ msgstr "Vodoravno središte"
 
 #: ../src/live_effects/lpe-mirror_symmetry.cpp:197
 #: ../src/live_effects/lpe-slice.cpp:156
+#, fuzzy
+#| msgid "Center Vertical"
+msgctxt "Undo"
 msgid "Center Vertical"
 msgstr "Centriraj okomito"
 
 #: ../src/live_effects/lpe-mirror_symmetry.cpp:204
 #: ../src/live_effects/lpe-slice.cpp:163
+#, fuzzy
+#| msgid "Center Horizontal"
+msgctxt "Undo"
 msgid "Center Horizontal"
 msgstr "Centriraj vodoravno"
 
@@ -19808,12 +20061,11 @@ msgstr "Odmakni točku"
 
 #: ../src/live_effects/lpe-offset.cpp:352
 #: ../src/live_effects/parameter/nodesatellitesarray.cpp:362
-#: ../src/live_effects/parameter/point.cpp:226
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:292
-#: ../src/live_effects/parameter/transformedpoint.cpp:167
-#: ../src/live_effects/parameter/vector.cpp:170
-#: ../src/live_effects/parameter/vector.cpp:197
-#: ../src/ui/knot/knot-holder-entity.h:91 ../src/ui/knot/knot-holder.cpp:318
+#: ../src/ui/knot/knot-holder.cpp:318
+#, fuzzy
+#| msgid "Move handle"
+msgctxt "Undo"
 msgid "Move handle"
 msgstr "Pomakni ručku"
 
@@ -21566,7 +21818,7 @@ msgstr "Veličina kružića okretanja"
 #: ../src/live_effects/lpe-transform_2pts.cpp:336
 #: ../src/ui/dialog/inkscape-preferences.cpp:3336
 #: ../src/ui/dialog/inkscape-preferences.cpp:3791
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1325
 #: ../src/ui/widget/preferences-widget.cpp:693
 #: ../share/ui/dialog-trace.glade:1173
 msgid "Reset"
@@ -21624,23 +21876,6 @@ msgstr "_Maks. složenost:"
 #: ../src/live_effects/lpe-vonkoch.cpp:57
 msgid "Disable effect if the output is too complex"
 msgstr "Deaktiviraj efekt, ako je rezultat previše složen"
-
-#: ../src/live_effects/parameter/bool.cpp:81
-msgid "Change bool parameter"
-msgstr "Promijeni logički parametar"
-
-#: ../src/live_effects/parameter/colorpicker.cpp:87
-msgid "Change color button parameter"
-msgstr "Promijeni parametar gumba za boje"
-
-#: ../src/live_effects/parameter/enum.h:49
-#: ../src/live_effects/parameter/enumarray.h:53
-msgid "Change enumeration parameter"
-msgstr "Promijeni parametar nabrajanja"
-
-#: ../src/live_effects/parameter/fontbutton.cpp:77
-msgid "Change font button parameter"
-msgstr "Promijeni parametar gumba za font"
 
 #: ../src/live_effects/parameter/nodesatellitesarray.cpp:211
 msgid ""
@@ -21718,7 +21953,7 @@ msgid "Select original"
 msgstr "Odaberi original"
 
 #: ../src/live_effects/parameter/originalsatellite.cpp:54
-#: ../src/live_effects/parameter/satellitearray.cpp:355
+#: ../src/live_effects/parameter/satellitearray.cpp:352
 msgid "Link to item"
 msgstr "Poveži na element"
 
@@ -21735,11 +21970,17 @@ msgid "Paste path"
 msgstr "Zalijepi stazu"
 
 #: ../src/live_effects/parameter/path.cpp:563
+#, fuzzy
+#| msgid "Paste path parameter"
+msgctxt "Undo"
 msgid "Paste path parameter"
 msgstr "Zalijepi parametar staze"
 
 #: ../src/live_effects/parameter/path.cpp:590
 #: ../src/live_effects/parameter/patharray.cpp:135
+#, fuzzy
+#| msgid "Link path parameter to path"
+msgctxt "Undo"
 msgid "Link path parameter to path"
 msgstr "Poveži parametar staze sa stazom"
 
@@ -21752,13 +21993,16 @@ msgstr "Vidljivo"
 #: ../src/ui/dialog/attrdialog.cpp:162
 #: ../src/ui/dialog/inkscape-preferences.cpp:3235
 #: ../src/ui/dialog/inkscape-preferences.cpp:3284
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1360
 #: ../src/ui/widget/gradient-selector.cpp:69
 #: ../share/ui/dialog-save-template.glade:18
 msgid "Name"
 msgstr "Ime"
 
 #: ../src/live_effects/parameter/patharray.cpp:146
+#, fuzzy
+#| msgid "Toggle path parameter visibility"
+msgctxt "Undo"
 msgid "Toggle path parameter visibility"
 msgstr "Uključi vidljivost parametra staze"
 
@@ -21767,36 +22011,44 @@ msgid "Remove Path"
 msgstr "Ukloni stazu"
 
 #: ../src/live_effects/parameter/patharray.cpp:193
-#: ../src/live_effects/parameter/satellitearray.cpp:375
+#: ../src/live_effects/parameter/satellitearray.cpp:372
 #: ../share/ui/dialog-livepatheffect-item.glade:16
 msgid "Move Down"
 msgstr "Pomakni prema dolje"
 
 #: ../src/live_effects/parameter/patharray.cpp:203
-#: ../src/live_effects/parameter/satellitearray.cpp:385
+#: ../src/live_effects/parameter/satellitearray.cpp:382
 #: ../share/ui/dialog-livepatheffect-item.glade:11
 msgid "Move Up"
 msgstr "Pomakni prema gore"
 
 #: ../src/live_effects/parameter/patharray.cpp:250
+#, fuzzy
+#| msgid "Move path up"
+msgctxt "Undo"
 msgid "Move path up"
 msgstr "Pomakni stazu prema gore"
 
 #: ../src/live_effects/parameter/patharray.cpp:274
+#, fuzzy
+#| msgid "Move path down"
+msgctxt "Undo"
 msgid "Move path down"
 msgstr "Pomakni stazu prema dolje"
 
 #: ../src/live_effects/parameter/patharray.cpp:286
+#, fuzzy
+#| msgid "Remove path"
+msgctxt "Undo"
 msgid "Remove path"
 msgstr "Ukloni stazu"
 
 #: ../src/live_effects/parameter/patharray.cpp:326
+#, fuzzy
+#| msgid "Link patharray parameter to path"
+msgctxt "Undo"
 msgid "Link patharray parameter to path"
 msgstr "Poveži parametar niza staze sa stazom"
-
-#: ../src/live_effects/parameter/point.cpp:165
-msgid "Change point parameter"
-msgstr "Promijeni parametar točke"
 
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:342
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:358
@@ -21809,11 +22061,10 @@ msgstr ""
 "<b>Ctrl+Klik</b> dodaje kontrolnu točku, <b>Ctrl+Alt+Klik</b> briše "
 "kontrolnu točku, <b>Shift+Klik</b>Otvara dijalog za određivanje debljine."
 
-#: ../src/live_effects/parameter/random.cpp:177
-msgid "Change random parameter"
-msgstr "Promijeni parametar slučajnosti"
-
 #: ../src/live_effects/parameter/satellite.cpp:161
+#, fuzzy
+#| msgid "Link item parameter to path"
+msgctxt "Undo"
 msgid "Link item parameter to path"
 msgstr "Poveži parametar elementa sa stazom"
 
@@ -21827,70 +22078,47 @@ msgid "Active"
 msgstr "Aktivni"
 
 #: ../src/live_effects/parameter/satellitearray.cpp:176
+#, fuzzy
+#| msgid "Active switched"
+msgctxt "Undo"
 msgid "Active switched"
 msgstr "Aktivni zamijenjeni"
 
-#. TRANSLATORS: %1 is the translated version of "up" or "down".
-#: ../src/live_effects/parameter/satellitearray.cpp:255
+#: ../src/live_effects/parameter/satellitearray.cpp:254
 #, fuzzy
 #| msgid "Move item up"
-msgid "Move item %1"
+msgctxt "Undo"
+msgid "Move item up"
 msgstr "Pomakni element prema gore"
 
-#. TRANSLATORS: This belongs into the sentence 'Move item up'
-#: ../src/live_effects/parameter/satellitearray.cpp:262
+#: ../src/live_effects/parameter/satellitearray.cpp:254
 #, fuzzy
-#| msgid "Bump"
-msgid "up"
-msgstr "Neravnina"
+#| msgid "Move item down"
+msgctxt "Undo"
+msgid "Move item down"
+msgstr "Pomakni element prema dolje"
 
-#. TRANSLATORS: This belongs into the sentence 'Move item down'
-#: ../src/live_effects/parameter/satellitearray.cpp:268
+#: ../src/live_effects/parameter/satellitearray.cpp:274
 #, fuzzy
-#| msgid "Kern down"
-msgid "down"
-msgstr "Podreži manje"
-
-#: ../src/live_effects/parameter/satellitearray.cpp:277
+#| msgid "Remove item"
+msgctxt "Undo"
 msgid "Remove item"
 msgstr "Ukloni element"
 
-#: ../src/live_effects/parameter/satellitearray.cpp:328
+#: ../src/live_effects/parameter/satellitearray.cpp:325
+#, fuzzy
+#| msgid "Link itemarray parameter to item"
+msgctxt "Undo"
 msgid "Link itemarray parameter to item"
 msgstr "Poveži parametar niza elementa sa stazom"
 
-#: ../src/live_effects/parameter/satellitearray.cpp:365
+#: ../src/live_effects/parameter/satellitearray.cpp:362
 msgid "Remove Item"
 msgstr "Ukloni element"
-
-#: ../src/live_effects/parameter/text.cpp:133
-msgid "Change text parameter"
-msgstr "Promijeni parametar teksta"
-
-#: ../src/live_effects/parameter/togglebutton.cpp:136
-msgid "Change togglebutton parameter"
-msgstr "Promijeni parametar gumba za uključavanje"
-
-#: ../src/live_effects/parameter/transformedpoint.cpp:119
-#: ../src/live_effects/parameter/vector.cpp:116
-msgid "Change vector parameter"
-msgstr "Promijeni parametar vektora"
-
-#: ../src/live_effects/parameter/unit.cpp:92
-msgid "Change unit parameter"
-msgstr "Promijeni parametar jedinice"
 
 #: ../src/object/box3d.cpp:238 ../src/object/box3d.cpp:1304
 msgid "3D Box"
 msgstr "3D kutija"
-
-#: ../src/object/persp3d.cpp:360
-msgid "Toggle vanishing point"
-msgstr "Uključi/Isključi točku nestajanja"
-
-#: ../src/object/persp3d.cpp:370
-msgid "Toggle multiple vanishing points"
-msgstr "Uključi/Isključi višestruke točke nestajanja"
 
 #: ../src/object/sp-anchor.cpp:142
 msgctxt "Hyperlink|Noun"
@@ -21970,6 +22198,20 @@ msgstr "Kosa mreža"
 #| msgid "Polar Grid"
 msgid "Modular Grid"
 msgstr "Kružna mreža"
+
+#: ../src/object/sp-guide.cpp:289
+#, fuzzy
+#| msgid "Create Guides Around the Current Page"
+msgctxt "Undo"
+msgid "Create Guides Around the Current Page"
+msgstr "Stvori vodilice oko aktualne stranice"
+
+#: ../src/object/sp-guide.cpp:301
+#, fuzzy
+#| msgid "Delete All Guides"
+msgctxt "Undo"
+msgid "Delete All Guides"
+msgstr "Izbriši sve vodilice"
 
 #: ../src/object/sp-guide.cpp:492
 msgid "Deleted"
@@ -22074,36 +22316,6 @@ msgstr "Linija"
 #: ../src/object/sp-lpe-item.cpp:285 ../src/object/sp-lpe-item.cpp:1261
 msgid "An exception occurred during execution of the Path Effect."
 msgstr "Došlo je do greške tijekom izvršavanja efekta staze."
-
-#: ../src/object/sp-marker.cpp:580
-msgid "Set marker orientation"
-msgstr "Postavi smjer markera"
-
-#: ../src/object/sp-marker.cpp:591
-msgid "Set marker size"
-msgstr "Postavi veličinu markera"
-
-#: ../src/object/sp-marker.cpp:601
-msgid "Set marker scale with stroke"
-msgstr "Postavi skaliranje markera s linijom"
-
-#: ../src/object/sp-marker.cpp:612
-msgid "Set marker offset"
-msgstr "Postavi odmak markera"
-
-#: ../src/object/sp-marker.cpp:622
-msgid "Set marker uniform scaling"
-msgstr "Postavi marker za proporcionalno skaliranje"
-
-#: ../src/object/sp-marker.cpp:635 ../share/ui/marker-popup.glade:290
-msgid "Flip marker horizontally"
-msgstr "Preokreni marker vodoravno"
-
-#: ../src/object/sp-marker.cpp:651
-#, fuzzy
-#| msgid "Stroke opacity:"
-msgid "Set marker opacity"
-msgstr "Neprozirnost linije:"
 
 #. TRANSLATORS COMMENT: %s is either "outset" or "inset" depending on sign
 #: ../src/object/sp-offset.cpp:335
@@ -22278,6 +22490,13 @@ msgstr "Odaberi <b>objekt(e)</b> za sjedinjavanje."
 msgid "Combining paths..."
 msgstr "Sjedinjavanje staza …"
 
+#: ../src/path-chemistry.cpp:189
+#, fuzzy
+#| msgid "Combine"
+msgctxt "Undo"
+msgid "Combine"
+msgstr "Sjedini"
+
 #: ../src/path-chemistry.cpp:196
 msgid "<b>No path(s)</b> to combine in the selection."
 msgstr "U odabiru <b>nema staza</b> za sjedinjavanje."
@@ -22291,6 +22510,9 @@ msgid "Breaking apart paths..."
 msgstr "Rastavljanje staze …"
 
 #: ../src/path-chemistry.cpp:295
+#, fuzzy
+#| msgid "Break apart"
+msgctxt "Undo"
 msgid "Break apart"
 msgstr "Rastavi"
 
@@ -22307,6 +22529,9 @@ msgid "Converting objects to paths..."
 msgstr "Pretvaranje objekata u stazu …"
 
 #: ../src/path-chemistry.cpp:336
+#, fuzzy
+#| msgid "Object to path"
+msgctxt "Undo"
 msgid "Object to path"
 msgstr "Objekt u stazu"
 
@@ -22323,6 +22548,9 @@ msgid "Reversing paths..."
 msgstr "Preokretanje staze …"
 
 #: ../src/path-chemistry.cpp:721
+#, fuzzy
+#| msgid "Reverse path"
+msgctxt "Undo"
 msgid "Reverse path"
 msgstr "Preokreni smjer staze"
 
@@ -22330,7 +22558,45 @@ msgstr "Preokreni smjer staze"
 msgid "<b>No paths</b> to reverse in the selection."
 msgstr "U odabiru <b>nema staza</b> za preokretanje smjera."
 
+#: ../src/path/path-boolop.cpp:48
+#, fuzzy
+#| msgid "Union"
+msgctxt "Undo"
+msgid "Union"
+msgstr "Unija"
+
+#: ../src/path/path-boolop.cpp:53
+#, fuzzy
+#| msgid "Intersection"
+msgctxt "Undo"
+msgid "Intersection"
+msgstr "Presjek"
+
+#: ../src/path/path-boolop.cpp:58
+#, fuzzy
+#| msgid "Difference"
+msgctxt "Undo"
+msgid "Difference"
+msgstr "Razlika"
+
+#: ../src/path/path-boolop.cpp:63
+#, fuzzy
+#| msgid "Exclusion"
+msgctxt "Undo"
+msgid "Exclusion"
+msgstr "Izuzimanje"
+
+#: ../src/path/path-boolop.cpp:68
+#, fuzzy
+#| msgid "Division"
+msgctxt "Undo"
+msgid "Division"
+msgstr "Podjela"
+
 #: ../src/path/path-boolop.cpp:73
+#, fuzzy
+#| msgid "Cut path"
+msgctxt "Undo"
 msgid "Cut path"
 msgstr "Izreži stazu"
 
@@ -22362,12 +22628,22 @@ msgid "<b>No stroked paths</b> in the selection."
 msgstr "U odabiru <b>nema linijskih staza</b>."
 
 #: ../src/path/path-object-set.cpp:69
+#, fuzzy
+#| msgid "Convert stroke to path"
+msgctxt "Undo"
 msgid "Convert stroke to path"
 msgstr "Pretvori liniju u stazu"
 
 #: ../src/path/path-object-set.cpp:81
 msgid "Select <b>path(s)</b> to simplify."
 msgstr "Odaberi <b>staze</b> koje želiš pojednostaviti."
+
+#: ../src/path/path-object-set.cpp:129
+#, fuzzy
+#| msgid "Simplify"
+msgctxt "Undo"
+msgid "Simplify"
+msgstr "Pojednostavni"
 
 #: ../src/path/path-object-set.cpp:135
 #, c-format
@@ -22383,10 +22659,16 @@ msgid "Selected object is <b>not a path</b>, cannot inset/outset."
 msgstr "Odabrani objekt <b>nije staza</b>. Ne može se suziti/proširiti."
 
 #: ../src/path/path-offset.cpp:188 ../src/path/path-offset.cpp:253
+#, fuzzy
+#| msgid "Create linked offset"
+msgctxt "Undo"
 msgid "Create linked offset"
 msgstr "Stvori povezani odmak"
 
 #: ../src/path/path-offset.cpp:189 ../src/path/path-offset.cpp:254
+#, fuzzy
+#| msgid "Create dynamic offset"
+msgctxt "Undo"
 msgid "Create dynamic offset"
 msgstr "Stvori dinamični odmak"
 
@@ -22395,10 +22677,16 @@ msgid "Select <b>path(s)</b> to inset/outset."
 msgstr "Odaberi <b>stazu ili staze</b> za sužavanje/širenje."
 
 #: ../src/path/path-offset.cpp:443
+#, fuzzy
+#| msgid "Outset path"
+msgctxt "Undo"
 msgid "Outset path"
 msgstr "Proširi stazu"
 
 #: ../src/path/path-offset.cpp:443
+#, fuzzy
+#| msgid "Inset path"
+msgctxt "Undo"
 msgid "Inset path"
 msgstr "Suzi stazu"
 
@@ -22666,9 +22954,23 @@ msgstr "XML dio za RDF odjelak „Licenca”"
 msgid "<b>Nothing</b> was deleted."
 msgstr "<b>Ništa</b> nije uklonjeno."
 
+#: ../src/selection-chemistry.cpp:379 ../src/ui/tools/text-tool.cpp:912
+#, fuzzy
+#| msgid "Delete"
+msgctxt "Undo"
+msgid "Delete"
+msgstr "Izbriši"
+
 #: ../src/selection-chemistry.cpp:414
 msgid "Select <b>object(s)</b> to duplicate."
 msgstr "Odaberi <b>objekt(e)</b> za dupliciranje."
+
+#: ../src/selection-chemistry.cpp:597 ../src/selection-chemistry.cpp:601
+#, fuzzy
+#| msgid "Duplicate"
+msgctxt "Undo"
+msgid "Duplicate"
+msgstr "Dupliciraj"
 
 #: ../src/selection-chemistry.cpp:607
 #, c-format
@@ -22676,6 +22978,9 @@ msgid "%s copy"
 msgstr "%s kopiraj"
 
 #: ../src/selection-chemistry.cpp:633
+#, fuzzy
+#| msgid "Delete all"
+msgctxt "Undo"
 msgid "Delete all"
 msgstr "Izbriši sve"
 
@@ -22696,6 +23001,9 @@ msgid "Objects in selection must have the same grandparents."
 msgstr "Objekti u odabiru moraju imati iste nad-nadređene objekte."
 
 #: ../src/selection-chemistry.cpp:863
+#, fuzzy
+#| msgid "Pop selection from group"
+msgctxt "Undo"
 msgid "Pop selection from group"
 msgstr "Izdvoji odabir iz grupe"
 
@@ -22720,11 +23028,16 @@ msgstr ""
 "<b>slojeva</b>."
 
 #: ../src/selection-chemistry.cpp:1051
-msgctxt "Undo action"
+#, fuzzy
+#| msgid "Raise"
+msgctxt "Undo"
 msgid "Raise"
 msgstr "Digni"
 
 #: ../src/selection-chemistry.cpp:1075
+#, fuzzy
+#| msgid "Raise to top"
+msgctxt "Undo"
 msgid "Raise to top"
 msgstr "Digni na vrh"
 
@@ -22733,7 +23046,9 @@ msgid "Select <b>object(s)</b> to lower."
 msgstr "Odaberi <b>objekt(e)</b> za spuštanje."
 
 #: ../src/selection-chemistry.cpp:1127
-msgctxt "Undo action"
+#, fuzzy
+#| msgid "Lower"
+msgctxt "Undo"
 msgid "Lower"
 msgstr "Spusti"
 
@@ -22742,6 +23057,9 @@ msgid "Select <b>object(s)</b> to lower to bottom."
 msgstr "Odaberi <b>objekt(e)</b> za spuštanje na dno."
 
 #: ../src/selection-chemistry.cpp:1162
+#, fuzzy
+#| msgid "Lower to bottom"
+msgctxt "Undo"
 msgid "Lower to bottom"
 msgstr "Spusti na dno"
 
@@ -22754,7 +23072,10 @@ msgid "We hit top."
 msgstr "Dosegnuli smo vrh."
 
 #: ../src/selection-chemistry.cpp:1186
-msgctxt "Undo action"
+#, fuzzy
+#| msgctxt "Undo action"
+#| msgid "stack up"
+msgctxt "Undo"
 msgid "stack up"
 msgstr "slaži prema gore"
 
@@ -22767,19 +23088,38 @@ msgid "We hit bottom."
 msgstr "Dosegnuli smo dno."
 
 #: ../src/selection-chemistry.cpp:1210
-msgctxt "Undo action"
+#, fuzzy
+#| msgctxt "Undo action"
+#| msgid "stack down"
+msgctxt "Undo"
 msgid "stack down"
 msgstr "slaži prema dolje"
 
 #: ../src/selection-chemistry.cpp:1221
+#, fuzzy
+#| msgid "Cut text"
+msgctxt "Undo"
 msgid "Cut text"
 msgstr "Izreži tekst"
 
+#: ../src/selection-chemistry.cpp:1297
+#, fuzzy
+#| msgid "Paste"
+msgctxt "Undo"
+msgid "Paste"
+msgstr "Zalijepi"
+
 #: ../src/selection-chemistry.cpp:1305
+#, fuzzy
+#| msgid "Paste style"
+msgctxt "Undo"
 msgid "Paste style"
 msgstr "Zalijepi stil"
 
 #: ../src/selection-chemistry.cpp:1313
+#, fuzzy
+#| msgid "Paste live path effect"
+msgctxt "Undo"
 msgid "Paste live path effect"
 msgstr "Zalijepi LPE efekt"
 
@@ -22789,6 +23129,9 @@ msgstr "Odaberi <b>objekt(e)</b> za uklanjanje njihovih LPE efekata."
 
 #: ../src/selection-chemistry.cpp:1343
 #: ../src/ui/dialog/object-attributes.cpp:313
+#, fuzzy
+#| msgid "Remove live path effect"
+msgctxt "Undo"
 msgid "Remove live path effect"
 msgstr "Ukloni PLE efekt"
 
@@ -22799,15 +23142,23 @@ msgstr "Odaberi <b>objekt(e)</b> za uklanjanje primijenjenih filtara."
 #: ../src/selection-chemistry.cpp:1372
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1802
 #: ../src/ui/dialog/object-attributes.cpp:702
-#: ../share/ui/object-properties.ui:333 ../share/ui/paint-attribute.ui:164
+#, fuzzy
+#| msgid "Remove filter"
+msgctxt "Undo"
 msgid "Remove filter"
 msgstr "Ukloni filtar"
 
 #: ../src/selection-chemistry.cpp:1381
+#, fuzzy
+#| msgid "Paste size"
+msgctxt "Undo"
 msgid "Paste size"
 msgstr "Zalijepi dimenzije"
 
 #: ../src/selection-chemistry.cpp:1389
+#, fuzzy
+#| msgid "Paste size separately"
+msgctxt "Undo"
 msgid "Paste size separately"
 msgstr "Zalijepi dimenzije pojedinačno"
 
@@ -22816,6 +23167,9 @@ msgid "Select <b>object(s)</b> to move to the layer above."
 msgstr "Odaberi <b>objekt(e)</b> za pomicanje na sloj iznad."
 
 #: ../src/selection-chemistry.cpp:1444
+#, fuzzy
+#| msgid "Raise to next layer"
+msgctxt "Undo"
 msgid "Raise to next layer"
 msgstr "Digni na sljedeći sloj"
 
@@ -22828,6 +23182,9 @@ msgid "Select <b>object(s)</b> to move to the layer below."
 msgstr "Odaberi <b>objekt(e)</b> za pomicanje na sloj ispod."
 
 #: ../src/selection-chemistry.cpp:1490
+#, fuzzy
+#| msgid "Lower to previous layer"
+msgctxt "Undo"
 msgid "Lower to previous layer"
 msgstr "Spusti na prethodni sloj"
 
@@ -22844,27 +23201,45 @@ msgid "Cannot transform an embedded SVG."
 msgstr "Nije mogće transformirati ugrađeni SVG."
 
 #: ../src/selection-chemistry.cpp:1829
+#, fuzzy
+#| msgid "Remove transform"
+msgctxt "Undo"
 msgid "Remove transform"
 msgstr "Ukloni transformaciju"
 
 #: ../src/selection-chemistry.cpp:2233
+#, fuzzy
+#| msgid "Move vertically"
+msgctxt "Undo"
 msgid "Move vertically"
 msgstr "Pomakni okomito"
 
 #: ../src/selection-chemistry.cpp:2235
+#, fuzzy
+#| msgid "Move horizontally"
+msgctxt "Undo"
 msgid "Move horizontally"
 msgstr "Pomakni vodoravno"
 
 #: ../src/selection-chemistry.cpp:2237 ../src/selection-chemistry.cpp:2282
 #: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:755
+#, fuzzy
+#| msgid "Move"
+msgctxt "Undo"
 msgid "Move"
 msgstr "Pomakni"
 
 #: ../src/selection-chemistry.cpp:2278
+#, fuzzy
+#| msgid "Move vertically by pixels"
+msgctxt "Undo"
 msgid "Move vertically by pixels"
 msgstr "Pomakni okomito određenim brojem piksela"
 
 #: ../src/selection-chemistry.cpp:2280
+#, fuzzy
+#| msgid "Move horizontally by pixels"
+msgctxt "Undo"
 msgid "Move horizontally by pixels"
 msgstr "Pomakni vodoravno određenim brojem piksela"
 
@@ -22877,7 +23252,9 @@ msgid "Select an <b>object</b> to clone."
 msgstr "Odaberi <b>objekt</b> za stvaranje klona."
 
 #: ../src/selection-chemistry.cpp:2577
-msgctxt "Action"
+#, fuzzy
+#| msgid "Clone"
+msgctxt "Undo"
 msgid "Clone"
 msgstr "Klon"
 
@@ -22896,6 +23273,9 @@ msgid "<b>No clones to relink</b> in the selection."
 msgstr "U odabiru <b>nema klonova za ponovno povezivanje</b>."
 
 #: ../src/selection-chemistry.cpp:2654
+#, fuzzy
+#| msgid "Relink clone"
+msgctxt "Undo"
 msgid "Relink clone"
 msgstr "Obnovi vezu klona"
 
@@ -22908,6 +23288,9 @@ msgid "<b>No clones to unlink</b> in the selection."
 msgstr "U odabiru <b>nema klonova s poveznicom</b>."
 
 #: ../src/selection-chemistry.cpp:2744
+#, fuzzy
+#| msgid "Unlink clone"
+msgctxt "Undo"
 msgid "Unlink clone"
 msgstr "Odspoji klon"
 
@@ -22920,6 +23303,9 @@ msgstr ""
 "postavkama."
 
 #: ../src/selection-chemistry.cpp:2781
+#, fuzzy
+#| msgid "Unlink clone recursively"
+msgctxt "Undo"
 msgid "Unlink clone recursively"
 msgstr "Odspoji klon rekurzivno"
 
@@ -22950,10 +23336,16 @@ msgstr ""
 "&lt;defs&gt;)"
 
 #: ../src/selection-chemistry.cpp:2975
+#, fuzzy
+#| msgid "Fill between many"
+msgctxt "Undo"
 msgid "Fill between many"
 msgstr "Ispuni između mnogih"
 
 #: ../src/selection-chemistry.cpp:2977
+#, fuzzy
+#| msgid "Clone original"
+msgctxt "Undo"
 msgid "Clone original"
 msgstr "Kloniraj orginal"
 
@@ -22966,6 +23358,9 @@ msgid "Select <b>object(s)</b> to convert to marker."
 msgstr "Odaberi <b>objekt(e)</b> za pretvaranje u marker."
 
 #: ../src/selection-chemistry.cpp:3059
+#, fuzzy
+#| msgid "Objects to marker"
+msgctxt "Undo"
 msgid "Objects to marker"
 msgstr "Objekti u marker"
 
@@ -22974,6 +23369,9 @@ msgid "Select <b>object(s)</b> to convert to guides."
 msgstr "Odaberi <b>objekt(e)</b> za pretvaranje u vodilice."
 
 #: ../src/selection-chemistry.cpp:3103
+#, fuzzy
+#| msgid "Objects to guides"
+msgctxt "Undo"
 msgid "Objects to guides"
 msgstr "Objekti u vodilice"
 
@@ -22982,10 +23380,16 @@ msgid "Select <b>objects</b> to convert to symbol."
 msgstr "Odaberi <b>objekt(e)</b> za pretvaranje u simbole."
 
 #: ../src/selection-chemistry.cpp:3251
+#, fuzzy
+#| msgid "Group to symbol"
+msgctxt "Undo"
 msgid "Group to symbol"
 msgstr "Grupa u simbol"
 
 #: ../src/selection-chemistry.cpp:3268
+#, fuzzy
+#| msgid "unSymbol all selected symbols"
+msgctxt "Undo"
 msgid "unSymbol all selected symbols"
 msgstr "Ukloni simbolsko svojstvo svih odabranih simbola"
 
@@ -22994,6 +23398,9 @@ msgid "Select <b>object(s)</b> to convert to pattern."
 msgstr "Odaberi <b>objekt(e)</b> za pretvaranje u mustru."
 
 #: ../src/selection-chemistry.cpp:3364
+#, fuzzy
+#| msgid "Objects to pattern"
+msgctxt "Undo"
 msgid "Objects to pattern"
 msgstr "Objekti u mustru"
 
@@ -23007,6 +23414,9 @@ msgid "<b>No pattern fills</b> in the selection."
 msgstr "U odabiru <b>nema ispune mustrom</b>."
 
 #: ../src/selection-chemistry.cpp:3436
+#, fuzzy
+#| msgid "Pattern to objects"
+msgctxt "Undo"
 msgid "Pattern to objects"
 msgstr "Mustra u objekte"
 
@@ -23019,6 +23429,9 @@ msgid "Rendering bitmap..."
 msgstr "Iscrtavanje bitmapa …"
 
 #: ../src/selection-chemistry.cpp:3552
+#, fuzzy
+#| msgid "Create bitmap"
+msgctxt "Undo"
 msgid "Create bitmap"
 msgstr "Stvori bitmap"
 
@@ -23028,8 +23441,19 @@ msgstr ""
 "Odaberi <b>objekt(e)</b> iz kojih želiš stvoriti isijecajuću stazu ili masku."
 
 #: ../src/selection-chemistry.cpp:3656
+#, fuzzy
+#| msgid "Create Clip Group"
+msgctxt "Undo"
 msgid "Create Clip Group"
 msgstr "Stvori grupu isječaka"
+
+#: ../src/selection-chemistry.cpp:3695
+#, fuzzy
+#| msgctxt "Palette"
+#| msgid "Chameleon 1"
+msgctxt "Undo"
+msgid "Chameleon Fill"
+msgstr "Kameleon 1"
 
 #: ../src/selection-chemistry.cpp:3723
 msgid "Select mask object and <b>object(s)</b> to apply clippath or mask to."
@@ -23046,17 +23470,35 @@ msgstr ""
 msgid "Select <b>object(s)</b> to fit canvas to."
 msgstr "Odaberi <b>objekt(e)</b> čijoj će se veličini prilagoditi platno."
 
+#: ../src/selection-chemistry.cpp:4005
+#, fuzzy
+#| msgid "Fit Page to Selection"
+msgctxt "Undo"
+msgid "Fit Page to Selection"
+msgstr "Prilagodi veličinu stranice odabiru"
+
+#: ../src/selection-chemistry.cpp:4076
+#, fuzzy
+#| msgid "Swap fill and stroke of an object"
+msgctxt "Undo"
+msgid "Swap fill and stroke of an object"
+msgstr "Zamijeni ispunu i liniju objekta"
+
 #: ../src/selection-chemistry.cpp:4095
 msgid "Select <b>path(s)</b> to create fill between."
 msgstr "Odaberi <b>staze</b> za stvaranje ispune između staza."
 
 #: ../src/selection-chemistry.cpp:4149
+#, fuzzy
+#| msgid "Create linked fill object between paths"
+msgctxt "Undo"
 msgid "Create linked fill object between paths"
 msgstr "Stvori povezani objekt ispune između staza"
 
 #: ../src/selection-chemistry.cpp:4418
 #, fuzzy
 #| msgid "Unhid selected items."
+msgctxt "Undo"
 msgid "Transform selected items"
 msgstr "Prikaži odabrane elemente."
 
@@ -23154,31 +23596,38 @@ msgstr[0] "; <i>%d filtrirani objekt</i> "
 msgstr[1] "; <i>%d filtrirana objekta</i> "
 msgstr[2] "; <i>%d filtriranih objekata</i> "
 
-#: ../src/selection.cpp:222
-msgid "Grow"
-msgstr "Povećaj"
+#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:816
+#, fuzzy
+#| msgid "Scale"
+msgctxt "Undo"
+msgid "Scale"
+msgstr "Skaliraj"
 
-#: ../src/selection.cpp:222
-msgid "Shrink"
-msgstr "Smanji"
-
-#: ../src/selection.cpp:263 ../share/ui/menus.ui:904
-msgid "Rotate 90° CW"
-msgstr "Okreni za 90 ° nadesno"
-
-#: ../src/selection.cpp:265 ../share/ui/menus.ui:910
-msgid "Rotate 90° CCW"
-msgstr "Okreni za 90 ° nalijevo"
+#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
+#, fuzzy
+#| msgid "Rotate"
+msgctxt "Undo"
+msgid "Rotate"
+msgstr "Okreni"
 
 #: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:934
+#, fuzzy
+#| msgid "Skew"
+msgctxt "Undo"
 msgid "Skew"
 msgstr "Ukosi"
 
 #: ../src/seltrans.cpp:509
+#, fuzzy
+#| msgid "Set center"
+msgctxt "Undo"
 msgid "Set center"
 msgstr "Postavi središte"
 
 #: ../src/seltrans.cpp:661
+#, fuzzy
+#| msgid "Stamp"
+msgctxt "Undo"
 msgid "Stamp"
 msgstr "Pečat"
 
@@ -23239,6 +23688,9 @@ msgstr ""
 "vodoravnog."
 
 #: ../src/seltrans.cpp:878
+#, fuzzy
+#| msgid "Reset center"
+msgctxt "Undo"
 msgid "Reset center"
 msgstr "Resetiraj središte"
 
@@ -23293,6 +23745,13 @@ msgid "The flowed text(s) must be <b>visible</b> in order to be put on a path."
 msgstr ""
 "Prelamajući tekst mora biti <b>vidljiv</b>, ako ga želiš staviti na stazu."
 
+#: ../src/text-chemistry.cpp:170
+#, fuzzy
+#| msgid "Put text on path"
+msgctxt "Undo"
+msgid "Put text on path"
+msgstr "Postavi tekst na stazu"
+
 #: ../src/text-chemistry.cpp:181
 msgid "Select <b>a text on path</b> to remove it from path."
 msgstr "Odaberi <b>tekst na stazi</b> za uklanjanje sa staze."
@@ -23301,15 +23760,28 @@ msgstr "Odaberi <b>tekst na stazi</b> za uklanjanje sa staze."
 msgid "<b>No texts-on-paths</b> in the selection."
 msgstr "<b>Nema teksta na stazi</b> u odabiru."
 
+#: ../src/text-chemistry.cpp:200
+#, fuzzy
+#| msgid "Remove text from path"
+msgctxt "Undo"
+msgid "Remove text from path"
+msgstr "Ukloni tekst sa staze"
+
 #: ../src/text-chemistry.cpp:240 ../src/text-chemistry.cpp:258
 msgid "Select <b>text(s)</b> to remove kerns from."
 msgstr "Odaberi <b>tekst</b> za poništavanje podrezivanja slova."
 
 #: ../src/text-chemistry.cpp:260
+#, fuzzy
+#| msgid "Remove manual kerns"
+msgctxt "Undo"
 msgid "Remove manual kerns"
 msgstr "Ukloni ručno podrezivanje"
 
 #: ../src/text-chemistry.cpp:290
+#, fuzzy
+#| msgid "Flow text subtract shape"
+msgctxt "Undo"
 msgid "Flow text subtract shape"
 msgstr "Prelomi tekst oduzimanjem oblika"
 
@@ -23325,6 +23797,9 @@ msgstr ""
 "teksta."
 
 #: ../src/text-chemistry.cpp:347 ../src/text-chemistry.cpp:414
+#, fuzzy
+#| msgid "Flow text into shape"
+msgctxt "Undo"
 msgid "Flow text into shape"
 msgstr "Prelomi tekst u oblik"
 
@@ -23333,6 +23808,9 @@ msgid "Select <b>a flowed text</b> to unflow it."
 msgstr "Odaberi <b>prelamajući tekst</b> kojem želiš ukloniti prelamanje."
 
 #: ../src/text-chemistry.cpp:555
+#, fuzzy
+#| msgid "Unflow flowed text"
+msgctxt "Undo"
 msgid "Unflow flowed text"
 msgstr "Ukloni prelamanje teksta"
 
@@ -23345,6 +23823,7 @@ msgstr "Odaberi <b>objekt(e)</b> za pretvaranje u stazu."
 #: ../src/text-chemistry.cpp:678
 #, fuzzy
 #| msgid "Convert text to paths"
+msgctxt "Undo"
 msgid "Convert text to glyphs"
 msgstr "Pretvori tekst u staze"
 
@@ -23353,6 +23832,9 @@ msgid "Select <b>flowed text(s)</b> to convert."
 msgstr "Odaberi <b>prelamajući tekst</b> koji želš pretvoriti."
 
 #: ../src/text-chemistry.cpp:731
+#, fuzzy
+#| msgid "Convert flowed text to text"
+msgctxt "Undo"
 msgid "Convert flowed text to text"
 msgstr "Pretvori prelamajući tekst u običan tekst"
 
@@ -23405,6 +23887,9 @@ msgid "Trace: Starting trace..."
 msgstr "Precrtaj: Započinje precrtavanje …"
 
 #: ../src/trace/trace.cpp:535
+#, fuzzy
+#| msgid "Trace bitmap"
+msgctxt "Undo"
 msgid "Trace bitmap"
 msgstr "Precrtaj bitmap"
 
@@ -23754,10 +24239,16 @@ msgid "_Unlock All Layers"
 msgstr "_Otključaj sve slojeve"
 
 #: ../src/ui/contextmenu.cpp:415
+#, fuzzy
+#| msgid "Unhid objects"
+msgctxt "Undo"
 msgid "Unhid objects"
 msgstr "Prikaži objekte"
 
 #: ../src/ui/contextmenu.cpp:415
+#, fuzzy
+#| msgid "Unlocked objects"
+msgctxt "Undo"
 msgid "Unlocked objects"
 msgstr "Otključani objekti"
 
@@ -23811,6 +24302,9 @@ msgid "No items found"
 msgstr "Ništa nije pronađeno"
 
 #: ../src/ui/dialog/attrdialog.cpp:130 ../src/ui/tools/text-tool.cpp:1807
+#, fuzzy
+#| msgid "Type text"
+msgctxt "Undo"
 msgid "Type text"
 msgstr "Upiši tekst"
 
@@ -23827,6 +24321,9 @@ msgid "Attribute Value"
 msgstr "Vrijednost atributa"
 
 #: ../src/ui/dialog/attrdialog.cpp:508
+#, fuzzy
+#| msgid "Delete attribute"
+msgctxt "Undo"
 msgid "Delete attribute"
 msgstr "Izbriši atribut"
 
@@ -23844,10 +24341,16 @@ msgstr ""
 "uređivanjem, za potvrđivanje promjene."
 
 #: ../src/ui/dialog/attrdialog.cpp:726
+#, fuzzy
+#| msgid "Rename attribute"
+msgctxt "Undo"
 msgid "Rename attribute"
 msgstr "Preimenuj atribut"
 
 #: ../src/ui/dialog/attrdialog.cpp:764
+#, fuzzy
+#| msgid "Change attribute value"
+msgctxt "Undo"
 msgid "Change attribute value"
 msgstr "Promijeni vrijednost atributa"
 
@@ -24583,6 +25086,9 @@ msgid "Select <b>one object</b> whose tiled clones to unclump."
 msgstr "Odaberi <b>objekt</b>, čije popločene klonove želiš razdvojiti."
 
 #: ../src/ui/dialog/clonetiler.cpp:1970
+#, fuzzy
+#| msgid "Unclump tiled clones"
+msgctxt "Undo"
 msgid "Unclump tiled clones"
 msgstr "Razmakni popločene klonove"
 
@@ -24591,6 +25097,9 @@ msgid "Select <b>one object</b> whose tiled clones to remove."
 msgstr "Odaberi <b>objekt</b>, čije popločene klonove želiš raspodijeliti ."
 
 #: ../src/ui/dialog/clonetiler.cpp:2016
+#, fuzzy
+#| msgid "Delete tiled clones"
+msgctxt "Undo"
 msgid "Delete tiled clones"
 msgstr "Izbriši popločane kopije"
 
@@ -24607,6 +25116,9 @@ msgid "<small>Creating tiled clones...</small>"
 msgstr "<small>Stvara popločene klonove …</small>"
 
 #: ../src/ui/dialog/clonetiler.cpp:2458
+#, fuzzy
+#| msgid "Create tiled clones"
+msgctxt "Undo"
 msgid "Create tiled clones"
 msgstr "Stvori pločaste klonove"
 
@@ -24637,18 +25149,30 @@ msgstr ""
 "postavljanje linije"
 
 #: ../src/ui/dialog/color-item.cpp:330
+#, fuzzy
+#| msgid "Set stroke color to none"
+msgctxt "Undo"
 msgid "Set stroke color to none"
 msgstr "Postavi boju linije na bezbojno"
 
 #: ../src/ui/dialog/color-item.cpp:330
+#, fuzzy
+#| msgid "Set fill color to none"
+msgctxt "Undo"
 msgid "Set fill color to none"
 msgstr "Postavi boju ispune na ništa"
 
 #: ../src/ui/dialog/color-item.cpp:333 ../src/ui/dialog/color-item.cpp:339
+#, fuzzy
+#| msgid "Set stroke color from swatch"
+msgctxt "Undo"
 msgid "Set stroke color from swatch"
 msgstr "Postavi boju linije iz palete boja"
 
 #: ../src/ui/dialog/color-item.cpp:333 ../src/ui/dialog/color-item.cpp:339
+#, fuzzy
+#| msgid "Set fill color from swatch"
+msgctxt "Undo"
 msgid "Set fill color from swatch"
 msgstr "Postavi boju ispune iz palete boja"
 
@@ -24682,11 +25206,24 @@ msgstr "Prikvači boju"
 msgid "Convert"
 msgstr "Pretvori"
 
+#: ../src/ui/dialog/color-item.cpp:429 ../src/ui/widget/paint-attribute.cpp:238
+#, fuzzy
+#| msgid "Delete swatch"
+msgctxt "Undo"
+msgid "Delete swatch"
+msgstr "Izbriši paletu boja"
+
 #: ../src/ui/dialog/color-item.cpp:465
+#, fuzzy
+#| msgid "Pin swatch"
+msgctxt "Undo"
 msgid "Pin swatch"
 msgstr "Prikvači paletu boja"
 
 #: ../src/ui/dialog/color-item.cpp:465
+#, fuzzy
+#| msgid "Unpin swatch"
+msgctxt "Undo"
 msgid "Unpin swatch"
 msgstr "Otkvači paletu boja"
 
@@ -25007,63 +25544,110 @@ msgstr "Licenca"
 
 #: ../src/ui/dialog/document-properties.cpp:309
 #: ../src/ui/toolbar/page-toolbar.cpp:389
+#, fuzzy
+#| msgid "Set page size"
+msgctxt "Undo"
 msgid "Set page size"
 msgstr "Postavi veličinu stranice"
 
 #: ../src/ui/dialog/document-properties.cpp:320
+#, fuzzy
+#| msgid "Set viewbox position"
+msgctxt "Undo"
 msgid "Set viewbox position"
 msgstr "Postavi položaj okvira prikaza"
 
 #: ../src/ui/dialog/document-properties.cpp:332
+#, fuzzy
+#| msgid "Set viewbox size"
+msgctxt "Undo"
 msgid "Set viewbox size"
 msgstr "Postavi veličinu okvira prikaza"
 
 #: ../src/ui/dialog/document-properties.cpp:384
+#, fuzzy
+#| msgid "Set page scale"
+msgctxt "Undo"
 msgid "Set page scale"
 msgstr "Postavi skaliranje stranice"
 
 #: ../src/ui/dialog/document-properties.cpp:464
-#: ../src/ui/widget/page-properties.cpp:151
+#, fuzzy
+#| msgid "Desk color"
+msgctxt "Undo"
 msgid "Desk color"
 msgstr "Boja radne površine"
 
+#: ../src/ui/dialog/document-properties.cpp:467
+#, fuzzy
+#| msgid "Background color"
+msgctxt "Undo"
+msgid "Background color"
+msgstr "Boja pozadine"
+
 #: ../src/ui/dialog/document-properties.cpp:470
+#, fuzzy
+#| msgid "Border color"
+msgctxt "Undo"
 msgid "Border color"
 msgstr "Boja ruba"
 
 #: ../src/ui/dialog/document-properties.cpp:513
+#, fuzzy
+#| msgid "Toggle checkerboard"
+msgctxt "Undo"
 msgid "Toggle checkerboard"
 msgstr "Uključi/Isključi kariranu pozadinu"
 
 #: ../src/ui/dialog/document-properties.cpp:516
+#, fuzzy
+#| msgid "Toggle page border"
+msgctxt "Undo"
 msgid "Toggle page border"
 msgstr "Uključi/Isključi rub stranice"
 
 #: ../src/ui/dialog/document-properties.cpp:519
+#, fuzzy
+#| msgid "Toggle border on top"
+msgctxt "Undo"
 msgid "Toggle border on top"
 msgstr "Uključi/Isključi gornji rub"
 
 #: ../src/ui/dialog/document-properties.cpp:522
+#, fuzzy
+#| msgid "Toggle page shadow"
+msgctxt "Undo"
 msgid "Toggle page shadow"
 msgstr "Uključi/Isključi sjenu stranice"
 
 #: ../src/ui/dialog/document-properties.cpp:525
+#, fuzzy
+#| msgid "Toggle anti-aliasing"
+msgctxt "Undo"
 msgid "Toggle anti-aliasing"
 msgstr "Uključi/Isključi zaglađivanje rubova"
 
 #: ../src/ui/dialog/document-properties.cpp:528
+#, fuzzy
+#| msgid "Toggle clip to page mode"
+msgctxt "Undo"
 msgid "Toggle clip to page mode"
 msgstr "Uključi/Isključi modus „Isijeci na stranicu”"
 
 #: ../src/ui/dialog/document-properties.cpp:531
+#, fuzzy
+#| msgid "Toggle page label style"
+msgctxt "Undo"
 msgid "Toggle page label style"
 msgstr "Uključi/Isključi stil oznake stranice"
 
 #: ../src/ui/dialog/document-properties.cpp:534
+msgctxt "Undo"
 msgid "Toggle system coordinate Y axis orientation"
 msgstr ""
 
 #: ../src/ui/dialog/document-properties.cpp:537
+msgctxt "Undo"
 msgid "Toggle system coordinate origin correction"
 msgstr ""
 
@@ -25072,10 +25656,16 @@ msgid "<b>Guides</b>"
 msgstr "<b>Vodilice</b>"
 
 #: ../src/ui/dialog/document-properties.cpp:685
+#, fuzzy
+#| msgid "Link Color Profile"
+msgctxt "Undo"
 msgid "Link Color Profile"
 msgstr "Poveži profil boja"
 
 #: ../src/ui/dialog/document-properties.cpp:735
+#, fuzzy
+#| msgid "Remove linked color profile"
+msgctxt "Undo"
 msgid "Remove linked color profile"
 msgstr "Ukloni povezani profil boja"
 
@@ -25153,6 +25743,9 @@ msgid "<b>License</b>"
 msgstr "<b>Licenca</b>"
 
 #: ../src/ui/dialog/document-properties.cpp:1087
+#, fuzzy
+#| msgid "Add external script..."
+msgctxt "Undo"
 msgid "Add external script..."
 msgstr "Dodaj vanjski skript …"
 
@@ -25167,18 +25760,30 @@ msgid "Select a script to load"
 msgstr "Odaberi skript za učitavanje"
 
 #: ../src/ui/dialog/document-properties.cpp:1128
+#, fuzzy
+#| msgid "Add embedded script..."
+msgctxt "Undo"
 msgid "Add embedded script..."
 msgstr "Dodaj ugrađeni skript …"
 
 #: ../src/ui/dialog/document-properties.cpp:1160
+#, fuzzy
+#| msgid "Remove external script"
+msgctxt "Undo"
 msgid "Remove external script"
 msgstr "Ukloni vanjski skript"
 
 #: ../src/ui/dialog/document-properties.cpp:1188
+#, fuzzy
+#| msgid "Remove embedded script"
+msgctxt "Undo"
 msgid "Remove embedded script"
 msgstr "Ukloni ugrađeni skript"
 
 #: ../src/ui/dialog/document-properties.cpp:1285
+#, fuzzy
+#| msgid "Edit embedded script"
+msgctxt "Undo"
 msgid "Edit embedded script"
 msgstr "Uredi ugrađeni skript"
 
@@ -25193,6 +25798,9 @@ msgid "There are no grids defined."
 msgstr ""
 
 #: ../src/ui/dialog/document-properties.cpp:1622
+#, fuzzy
+#| msgid "Create new grid"
+msgctxt "Undo"
 msgid "Create new grid"
 msgstr "Stvori novu mrežu"
 
@@ -25404,6 +26012,7 @@ msgstr "Broj folija"
 #: ../src/ui/dialog/document-properties.cpp:1827
 #, fuzzy
 #| msgid "Change index of knot"
+msgctxt "Undo"
 msgid "Change grid units"
 msgstr "Promijeni registar čvora"
 
@@ -25412,16 +26021,21 @@ msgstr "Promijeni registar čvora"
 #: ../src/ui/dialog/document-properties.cpp:1833
 #, fuzzy
 #| msgid "Page dimensions"
+msgctxt "Undo"
 msgid "Change grid dimensions"
 msgstr "Dimenzije stranice"
 
 #: ../src/ui/dialog/document-properties.cpp:1830
 #, fuzzy
 #| msgid "Change gradient stop color"
+msgctxt "Undo"
 msgid "Change grid color"
 msgstr "Promijeni kontrolnu točku gradijenta"
 
 #: ../src/ui/dialog/document-properties.cpp:1831
+#, fuzzy
+#| msgid "Change grid number of lines"
+msgctxt "Undo"
 msgid "Change grid number of lines"
 msgstr "Promijeni broj linija mreže"
 
@@ -25432,6 +26046,9 @@ msgid "Delete this grid"
 msgstr "Izbriši vodilicu"
 
 #: ../src/ui/dialog/document-properties.cpp:1864
+#, fuzzy
+#| msgid "Remove grid"
+msgctxt "Undo"
 msgid "Remove grid"
 msgstr "Ukloni mrežu"
 
@@ -25476,10 +26093,16 @@ msgid "Export Color Palette"
 msgstr "Izvezi paletu boja"
 
 #: ../src/ui/dialog/document-resources.cpp:190
+#, fuzzy
+#| msgid "Delete pattern"
+msgctxt "Undo"
 msgid "Delete pattern"
 msgstr "Izbriši mustru"
 
 #: ../src/ui/dialog/document-resources.cpp:195
+#, fuzzy
+#| msgid "Delete gradient"
+msgctxt "Undo"
 msgid "Delete gradient"
 msgstr "Izbriši gradijent"
 
@@ -25572,6 +26195,9 @@ msgid "Style "
 msgstr "Stil "
 
 #: ../src/ui/dialog/document-resources.cpp:1204
+#, fuzzy
+#| msgid "Edit object title"
+msgctxt "Undo"
 msgid "Edit object title"
 msgstr "Uredi naslov objekta"
 
@@ -25631,6 +26257,7 @@ msgstr "Format %1, Odabir %2"
 #: ../src/ui/dialog/export-batch.cpp:875
 #, fuzzy
 #| msgid "Set Export Options"
+msgctxt "Undo"
 msgid "Set Batch Export Options"
 msgstr "Postavi opcije za izvoz"
 
@@ -25643,6 +26270,9 @@ msgid "Exporting %1 (%2 x %3)"
 msgstr "Izvoz datoeke %1 (%2 × %3)"
 
 #: ../src/ui/dialog/export-single.cpp:781
+#, fuzzy
+#| msgid "Set Export Options"
+msgctxt "Undo"
 msgid "Set Export Options"
 msgstr "Postavi opcije za izvoz"
 
@@ -25895,6 +26525,9 @@ msgid "List of discrete values for a step function"
 msgstr "Popis diskretnih vrijednosti za funkciju koraka"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1259
+#, fuzzy
+#| msgid "New transfer function type"
+msgctxt "Undo"
 msgid "New transfer function type"
 msgstr "Nova vrsta funkcije prijenosa"
 
@@ -25954,6 +26587,9 @@ msgstr ""
 "koju svjetli) i stožca spot svjetla. Svjetlo se ne projicira izvan stožca."
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1391
+#, fuzzy
+#| msgid "New light source"
+msgctxt "Undo"
 msgid "New light source"
 msgstr "Novi izvor svjetla"
 
@@ -25982,10 +26618,16 @@ msgid "Select Filter Elements"
 msgstr "Odaberi elemente filtra"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1584
+#, fuzzy
+#| msgid "Rename filter"
+msgctxt "Undo"
 msgid "Rename filter"
 msgstr "Preimenuj filtar"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1642
+#, fuzzy
+#| msgid "Apply filter"
+msgctxt "Undo"
 msgid "Apply filter"
 msgstr "Primijeni filtar"
 
@@ -25995,10 +26637,16 @@ msgid "filter"
 msgstr "filtri"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1769
+#, fuzzy
+#| msgid "Add filter"
+msgctxt "Undo"
 msgid "Add filter"
 msgstr "Dodaj filtar"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1824
+#, fuzzy
+#| msgid "Duplicate filter"
+msgctxt "Undo"
 msgid "Duplicate filter"
 msgstr "Dupliciraj filtar"
 
@@ -26011,14 +26659,23 @@ msgid "Connections"
 msgstr "Spojnice"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2087
+#, fuzzy
+#| msgid "Remove filter primitive"
+msgctxt "Undo"
 msgid "Remove filter primitive"
 msgstr "Ukloni osnovni filtar"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2609
+#, fuzzy
+#| msgid "Remove merge node"
+msgctxt "Undo"
 msgid "Remove merge node"
 msgstr "Ukloni točku spajanja"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2728
+#, fuzzy
+#| msgid "Reorder filter primitive"
+msgctxt "Undo"
 msgid "Reorder filter primitive"
 msgstr "Preuredi osnovni filtar"
 
@@ -26523,14 +27180,23 @@ msgid "The starting number for the pseudo random number generator."
 msgstr "Početni broj za pseudo generator slučajnih brojeva."
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3241
+#, fuzzy
+#| msgid "Add filter primitive"
+msgctxt "Undo"
 msgid "Add filter primitive"
 msgstr "Dodaj osnovni filtar"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3263
+#, fuzzy
+#| msgid "Duplicate filter primitive"
+msgctxt "Undo"
 msgid "Duplicate filter primitive"
 msgstr "Dupliciraj osnovni filtar"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3316
+#, fuzzy
+#| msgid "Set filter primitive attribute"
+msgctxt "Undo"
 msgid "Set filter primitive attribute"
 msgstr "Postavi atribut osnovnog filtra"
 
@@ -26836,6 +27502,9 @@ msgstr[1] "pronađena su %1 objekta"
 msgstr[2] "pronađeno je %1 objekata"
 
 #: ../src/ui/dialog/find.cpp:1013
+#, fuzzy
+#| msgid "Replace text or property"
+msgctxt "Undo"
 msgid "Replace text or property"
 msgstr "Zamijeni tekst ili svojstvo"
 
@@ -26948,6 +27617,9 @@ msgid "Load color palette"
 msgstr "Učitaj paletu boja"
 
 #: ../src/ui/dialog/grid-arrange-tab.cpp:254
+#, fuzzy
+#| msgid "Arrange in a grid"
+msgctxt "Undo"
 msgid "Arrange in a grid"
 msgstr "Rasporedi u mrežu"
 
@@ -27050,10 +27722,16 @@ msgid "Move and/or rotate the guide relative to current settings"
 msgstr "Pomakni i/ili okreni vodilice relativno u odnosu na aktualne postavke"
 
 #: ../src/ui/dialog/guides.cpp:96
+#, fuzzy
+#| msgid "Set guide properties"
+msgctxt "Undo"
 msgid "Set guide properties"
 msgstr "Postavi svojstva vodilice"
 
 #: ../src/ui/dialog/guides.cpp:154
+#, fuzzy
+#| msgid "Duplicate guide"
+msgctxt "Undo"
 msgid "Duplicate guide"
 msgstr "Dupliciraj vodilicu"
 
@@ -30803,7 +31481,7 @@ msgid "Rendering"
 msgstr "Iscrtavanje"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:3128
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1376
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1380
 msgid "Edit"
 msgstr "Uredi"
 
@@ -31356,7 +32034,17 @@ msgstr "Položaj y (%s):"
 msgid "Layer name:"
 msgstr "Ime sloja:"
 
+#: ../src/ui/dialog/layer-properties.cpp:169
+#, fuzzy
+#| msgid "Move selection to layer"
+msgctxt "Undo"
+msgid "Move selection to layer"
+msgstr "Pomakni odabir na sloj"
+
 #: ../src/ui/dialog/layer-properties.cpp:189
+#, fuzzy
+#| msgid "Rename layer"
+msgctxt "Undo"
 msgid "Rename layer"
 msgstr "Preimenuj sloj"
 
@@ -31394,10 +32082,16 @@ msgid "Add Live Path Effect"
 msgstr "Dodaj LPE efekt"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:326
+#, fuzzy
+#| msgid "Deactivate path effect"
+msgctxt "Undo"
 msgid "Deactivate path effect"
 msgstr "Deaktiviraj efekt staze"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:326
+#, fuzzy
+#| msgid "Activate path effect"
+msgctxt "Undo"
 msgid "Activate path effect"
 msgstr "Aktiviraj efekt staze"
 
@@ -31491,22 +32185,37 @@ msgid "Drag to change position in path effects stack"
 msgstr "Povuci za mijenjanje položaja u nizu efekata staze"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1008
+#, fuzzy
+#| msgid "Flatten path effect(s)"
+msgctxt "Undo"
 msgid "Flatten path effect(s)"
 msgstr "Izravnaj efekte staze"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1030
+#, fuzzy
+#| msgid "Remove path effect"
+msgctxt "Undo"
 msgid "Remove path effect"
 msgstr "Ukloni efekt staze"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1130
+#, fuzzy
+#| msgid "Duplicate path effect"
+msgctxt "Undo"
 msgid "Duplicate path effect"
 msgstr "Dupliciraj efekt staze"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1132
+#, fuzzy
+#| msgid "Move path effect up"
+msgctxt "Undo"
 msgid "Move path effect up"
 msgstr "Pomakni efekt staze prema gore"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1134
+#, fuzzy
+#| msgid "Move path effect down"
+msgctxt "Undo"
 msgid "Move path effect down"
 msgstr "Pomakni efekt staze prema dolje"
 
@@ -31567,6 +32276,9 @@ msgid "Cancel"
 msgstr "Odustani"
 
 #: ../src/ui/dialog/object-attributes.cpp:148
+#, fuzzy
+#| msgid "Removed live path effect"
+msgctxt "Undo"
 msgid "Removed live path effect"
 msgstr "LPE efekt uklonjen"
 
@@ -31597,14 +32309,23 @@ msgid "Actuate:"
 msgstr "Actuate:"
 
 #: ../src/ui/dialog/object-attributes.cpp:488
+#, fuzzy
+#| msgid "Set object ID"
+msgctxt "Undo"
 msgid "Set object ID"
 msgstr "Postavi ID objekta"
 
 #: ../src/ui/dialog/object-attributes.cpp:503
+#, fuzzy
+#| msgid "Set object title"
+msgctxt "Undo"
 msgid "Set object title"
 msgstr "Postavi naslov objekta"
 
 #: ../src/ui/dialog/object-attributes.cpp:512
+#, fuzzy
+#| msgid "Set object description"
+msgctxt "Undo"
 msgid "Set object description"
 msgstr "Postavi opis objekta"
 
@@ -31621,15 +32342,16 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/dialog/object-attributes.cpp:710
-#: ../share/ui/object-properties.ui:341 ../share/ui/paint-attribute.ui:172
 #, fuzzy
 #| msgid "Add filter"
+msgctxt "Undo"
 msgid "Add blur filter"
 msgstr "Dodaj filtar"
 
 #: ../src/ui/dialog/object-attributes.cpp:719
 #, fuzzy
 #| msgid "Change blur/blend filter"
+msgctxt "Undo"
 msgid "Change blur filter"
 msgstr "Promijeni filtar zamućivanja/stapanja"
 
@@ -31647,20 +32369,36 @@ msgstr ""
 #: ../src/ui/dialog/object-attributes.cpp:980
 #: ../src/ui/dialog/object-attributes.cpp:991
 #: ../src/ui/dialog/object-attributes.cpp:1002
+#, fuzzy
+#| msgid "Change object attribute"
+msgctxt "Undo"
 msgid "Change object attribute"
 msgstr "Promijeni atribut objekta"
 
 #: ../src/ui/dialog/object-attributes.cpp:1019
+#, fuzzy
+#| msgid "Set object label"
+msgctxt "Undo"
 msgid "Set object label"
 msgstr "Postavi etiketu objekta"
 
 #: ../src/ui/dialog/object-attributes.cpp:1029
+#, fuzzy
+#| msgid "Lock object"
+msgctxt "Undo"
 msgid "Lock object"
 msgstr "Zaključaj objekt"
 
 #: ../src/ui/dialog/object-attributes.cpp:1029
+#, fuzzy
+#| msgid "Unlock object"
+msgctxt "Undo"
 msgid "Unlock object"
 msgstr "Otključaj objekt"
+
+#: ../src/ui/dialog/object-attributes.cpp:1091
+msgid "Anchor"
+msgstr "Sidro"
 
 #: ../src/ui/dialog/object-attributes.cpp:1128
 msgid ""
@@ -31673,16 +32411,21 @@ msgstr ""
 #: ../src/ui/dialog/object-attributes.cpp:1227
 #, fuzzy
 #| msgid "Add path effect"
+msgctxt "Undo"
 msgid "Add fillet/chamfer effect"
 msgstr "Dodaj efekt staze"
 
 #: ../src/ui/dialog/object-attributes.cpp:1323
 #, fuzzy
 #| msgid "Change node type"
+msgctxt "Undo"
 msgid "Change ellipse type"
 msgstr "Promijeni vrstu čvora"
 
 #: ../src/ui/dialog/object-attributes.cpp:1413
+#, fuzzy
+#| msgid "Change arc type"
+msgctxt "Undo"
 msgid "Change arc type"
 msgstr "Promijeni vrsta luka"
 
@@ -31713,6 +32456,7 @@ msgstr "Čvorovi: "
 #: ../src/ui/dialog/object-attributes.cpp:1920
 #, fuzzy
 #| msgid "Change opacity"
+msgctxt "Undo"
 msgid "Change path"
 msgstr "Promijeni neprozirnost"
 
@@ -31749,6 +32493,7 @@ msgstr ""
 #: ../src/ui/dialog/object-attributes.cpp:1987
 #, fuzzy
 #| msgid "Remove stroke"
+msgctxt "Undo"
 msgid "Removed style"
 msgstr "Ulkoni liniju"
 
@@ -31797,6 +32542,7 @@ msgstr "Poveži na element"
 #: ../src/ui/dialog/object-attributes.cpp:2093
 #, fuzzy
 #| msgid "Transfer type:"
+msgctxt "Undo"
 msgid "Transferred style"
 msgstr "Vrsta prijenosa:"
 
@@ -31818,6 +32564,13 @@ msgstr "Ispuna"
 msgid "Stroke widths"
 msgstr "Debljina linije"
 
+#: ../src/ui/dialog/object-attributes.cpp:2214
+#, fuzzy
+#| msgid "Stroke width"
+msgctxt "Undo"
+msgid "stroke width"
+msgstr "Debljina linije"
+
 #: ../src/ui/dialog/object-attributes.cpp:2225
 msgid "%1 Object"
 msgid_plural "%1 Objects"
@@ -31829,18 +32582,25 @@ msgstr[2] "%1 objekta"
 msgid "Defaults"
 msgstr "Standardne vrijednosti"
 
-#: ../src/ui/dialog/objects.cpp:853
-#: ../src/ui/widget/object-composite-settings.cpp:155
-#: ../src/ui/widget/selected-style.cpp:571
+#: ../src/ui/dialog/objects.cpp:853 ../src/ui/widget/selected-style.cpp:571
 #: ../src/ui/widget/selected-style.cpp:978
+#, fuzzy
+#| msgid "Change opacity"
+msgctxt "Undo"
 msgid "Change opacity"
 msgstr "Promijeni neprozirnost"
 
 #: ../src/ui/dialog/objects.cpp:890
+#, fuzzy
+#| msgid "Change blend mode"
+msgctxt "Undo"
 msgid "Change blend mode"
 msgstr "Promijeni način stapanja"
 
 #: ../src/ui/dialog/objects.cpp:1289 ../src/ui/dialog/objects.cpp:1666
+#, fuzzy
+#| msgid "Toggle item visibility"
+msgctxt "Undo"
 msgid "Toggle item visibility"
 msgstr "Uključi/isključi vidljivost elementa"
 
@@ -31849,10 +32609,16 @@ msgid "Highlight Color"
 msgstr "Boja isticanja"
 
 #: ../src/ui/dialog/objects.cpp:1344
+#, fuzzy
+#| msgid "Set item highlight color"
+msgctxt "Undo"
 msgid "Set item highlight color"
 msgstr "Postavi boju za isticanje elementa"
 
 #: ../src/ui/dialog/objects.cpp:1383 ../src/ui/dialog/objects.cpp:1670
+#, fuzzy
+#| msgid "Toggle item locking"
+msgctxt "Undo"
 msgid "Toggle item locking"
 msgstr "Uključi/isključi zaključavanje elementa"
 
@@ -31866,10 +32632,16 @@ msgstr ""
 "zaključavanje svih elemenata."
 
 #: ../src/ui/dialog/objects.cpp:1878
+#, fuzzy
+#| msgid "Rename object"
+msgctxt "Undo"
 msgid "Rename object"
 msgstr "Preimenuj objekt"
 
 #: ../src/ui/dialog/objects.cpp:2066
+#, fuzzy
+#| msgid "Move items"
+msgctxt "Undo"
 msgid "Move items"
 msgstr "Pomakni elemente"
 
@@ -31974,6 +32746,9 @@ msgid "No objects to arrange"
 msgstr "Nijedan objekt nije pronađen"
 
 #: ../src/ui/dialog/polar-arrange-tab.cpp:373
+#, fuzzy
+#| msgid "Arrange on ellipse"
+msgctxt "Undo"
 msgid "Arrange on ellipse"
 msgstr "Namjesti na elipsu"
 
@@ -32027,6 +32802,9 @@ msgstr "_Opis:"
 
 #: ../src/ui/dialog/selectorsdialog.cpp:584
 #: ../src/ui/dialog/styledialog.cpp:1029
+#, fuzzy
+#| msgid "Edited style element."
+msgctxt "Undo"
 msgid "Edited style element."
 msgstr "Uređeni element stila."
 
@@ -32067,6 +32845,9 @@ msgid "<i>Checking...</i>"
 msgstr "<i>Provjeravanje …</i>"
 
 #: ../src/ui/dialog/spellcheck.cpp:536
+#, fuzzy
+#| msgid "Fix spelling"
+msgctxt "Undo"
 msgid "Fix spelling"
 msgstr "Ispravi pravopis"
 
@@ -32126,78 +32907,87 @@ msgstr "Atributi u istom retku"
 
 #: ../src/ui/dialog/svg-fonts-dialog.cpp:174
 #: ../src/ui/dialog/svg-fonts-dialog.cpp:244
+#, fuzzy
+#| msgid "Set SVG Font attribute"
+msgctxt "Undo"
 msgid "Set SVG Font attribute"
 msgstr "Postavi atribut SVG fonta"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:324
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:327
+#, fuzzy
+#| msgid "Adjust kerning value"
+msgctxt "Undo"
 msgid "Adjust kerning value"
 msgstr "Podesi vrijednost za podrezivanje"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:774
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:778
 #: ../share/extensions/setup_typography_canvas.py:69
 msgid "ascender"
 msgstr "uzlazni potez"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:775
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:779
 #: ../share/extensions/setup_typography_canvas.py:70
 msgid "caps"
 msgstr "verzali"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:776 ../share/ui/units.xml:162
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:780 ../share/ui/units.xml:162
 msgid "x-height"
 msgstr "visina kurenta"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:777
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:781
 #: ../share/extensions/setup_typography_canvas.py:68
 msgid "baseline"
 msgstr "osnovna pismovna linija"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:778
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:782
 #: ../share/extensions/setup_typography_canvas.py:72
 msgid "descender"
 msgstr "silazni potez"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:799
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:803
+#, fuzzy
+#| msgid "Set up typography canvas"
+msgctxt "Undo"
 msgid "Set up typography canvas"
 msgstr "Postavi tipografsko platno"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:831
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:835
 msgid "Font Attributes"
 msgstr "Atributi fonta"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:832
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
 msgid "Horizontal advance X:"
 msgstr "Vodoravna širina x:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:832
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
 msgid "Default glyph width for horizontal text"
 msgstr "Standardna širina grafema za vodoravni tekst"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:833
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
 msgid "Horizontal origin X:"
 msgstr "Vodoravno ishodište x:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:833
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
 msgid "Default X-coordinate of the origin of a glyph (for horizontal text)"
 msgstr "Standardna x-koordinata ishodišta grafema (za vodoravni tekst)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:834
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
 msgid "Horizontal origin Y:"
 msgstr "Vodoravno ishodište y:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:834
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
 msgid "Default Y-coordinate of the origin of a glyph (for horizontal text)"
 msgstr "Standardna y-koordinata ishodišta grafema (za vodoravni tekst)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:835
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
 msgid "Font face attributes"
 msgstr "Atributi pismovnog reza"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
 msgid "Family name:"
 msgstr "Ime obitelji:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
 msgid ""
 "Name of the font as it appears in font selectors and css font-family "
 "properties"
@@ -32205,248 +32995,290 @@ msgstr ""
 "Ime fonta, kako se pojavljuje u izbornicima fontova i CSS svojstvima "
 "obitelji fontova (font-family)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
 #: ../share/extensions/setup_typography_canvas.inx:5
 msgid "Em-size:"
 msgstr "Veličina četverca:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
 msgid ""
 "Display units per <italic>em</italic> (nominally width of 'M' character)"
 msgstr ""
 "Prikaži broj jedinica po <italic>četvercu</italic> (nominalna širina slova "
 "„M”)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
 #: ../share/extensions/setup_typography_canvas.inx:6
 msgid "Ascender:"
 msgstr "Uzlazni potez:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
 msgid ""
 "Amount of space taken up by ascenders like the tall line on the letter 'h'"
 msgstr "Količina prostora koju zauzimaju uzlazni potezi poput slova „h”"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
 msgid "Caps height:"
 msgstr "Visina verzala:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
 msgid ""
 "The height of a capital letter above the baseline like the letter 'H' or 'I'"
 msgstr ""
 "Visina velikih slova u odnosu na osnovnu pismovnu liniju poput slova „H” ili "
 "„I”"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
 msgid "x-height:"
 msgstr "Visina kurenta:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
 msgid ""
 "The height of a lower-case letter above the baseline like the letter 'x'"
 msgstr "Visina malih slova u odnosu na osnovnu pismovnu liniju poput slova „x”"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
 #: ../share/extensions/setup_typography_canvas.inx:9
 msgid "Descender:"
 msgstr "Silazni potez:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
 msgid "Amount of space taken up by descenders like the tail on the letter 'g'"
 msgstr "Količina prostora koju zauzimaju silazni potezi poput slova „p”"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:875
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:879
 msgid "Set up canvas"
 msgstr "Postavi platno"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1029
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1033
+#, fuzzy
+#| msgid "Add glyph"
+msgctxt "Undo"
 msgid "Add glyph"
 msgstr "Dodaj grafem"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1072
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1112
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1076
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1116
 msgid "Select a <b>path</b> to define the curves of a glyph"
 msgstr "Odaberi <b>stazu</b> za određivanje oblika grafema"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1080
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1120
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1084
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1124
 msgid "The selected object does not have a <b>path</b> description."
 msgstr "Odabrani objekt nema opis <b>staze</b>."
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1087
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1091
 msgid "No glyph selected in the SVGFonts dialog."
 msgstr "Nijedan grafem nije odabran u SVG font dijalogu."
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1097
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1132
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1101
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1136
+#, fuzzy
+#| msgid "Set glyph curves"
+msgctxt "Undo"
 msgid "Set glyph curves"
 msgstr "Postavi krivulje grafema"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1144
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1148
+#, fuzzy
+#| msgid "Reset missing-glyph"
+msgctxt "Undo"
 msgid "Reset missing-glyph"
 msgstr "Resetiraj „nedostajući grafem”"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1176
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1180
+#, fuzzy
+#| msgid "Edit glyph name"
+msgctxt "Undo"
 msgid "Edit glyph name"
 msgstr "Uredi ime grafema"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1191
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1195
+#, fuzzy
+#| msgid "Set glyph unicode"
+msgctxt "Undo"
 msgid "Set glyph unicode"
 msgstr "Postavi Unicode grafema"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1210
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1214
+#, fuzzy
+#| msgid "Set glyph advance"
+msgctxt "Undo"
 msgid "Set glyph advance"
 msgstr "Postavi širinu grafema"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1224
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1228
+#, fuzzy
+#| msgid "Remove font"
+msgctxt "Undo"
 msgid "Remove font"
 msgstr "Ukloni font"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1235
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1239
+#, fuzzy
+#| msgid "Remove glyph"
+msgctxt "Undo"
 msgid "Remove glyph"
 msgstr "Ukloni grafem"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1246
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1250
+#, fuzzy
+#| msgid "Remove kerning pair"
+msgctxt "Undo"
 msgid "Remove kerning pair"
 msgstr "Ukloni par za podrezivanje"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1296
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1300
+#, fuzzy
+#| msgid "Toggle layer solo"
+msgctxt "Undo"
 msgid "Toggle layer solo"
 msgstr "Promijeni vidljivost aktivnog sloja"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1317
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
 msgid "From selection"
 msgstr "Iz odabira"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1331
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1335
 msgid "Missing glyph"
 msgstr "Nedostajući grafem"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1352
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
 msgid "Glyph"
 msgstr "Grafem"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1357
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1361
 msgid "Characters"
 msgstr "Znakovi"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1358
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1362
 msgid "Unicode"
 msgstr "Unicode"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1359
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1363
 msgid "Advance"
 msgstr "Širina"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1368
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1372
 msgid "Get curves"
 msgstr "Nađi krivulje"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1370
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1374
 msgid "Get curves from selection to replace current glyph"
 msgstr "Nađi krivulje u odabiru za zamjenjivanje aktualnog grafema"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1378
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
 msgid "Switch to a layer with the same name as current glyph"
 msgstr "Prijeđi na sloj s istim imenom kao aktualni grafem"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1381
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1385
 #, fuzzy
 #| msgid "_Sort glyphs"
 msgid "Sort glyphs"
 msgstr "_Razvrstaj grafeme"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1386
 #, fuzzy
 #| msgid "Set glyph unicode"
 msgid "Sort glyphs in Unicode order"
 msgstr "Postavi Unicode grafema"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1387
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1391
 msgid "Add new glyph"
 msgstr "Dodaj novi grafem"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1392
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1396
 msgid "Delete current glyph"
 msgstr "Izbriši aktualni grafem"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1452
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1456
 msgid "Glyph list view"
 msgstr "Prikaz popisa grafema"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1458
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1462
 msgid "Glyph grid view"
 msgstr "Prikaz sličica grafema"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1537
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1541
+#, fuzzy
+#| msgid "Add kerning pair"
+msgctxt "Undo"
 msgid "Add kerning pair"
 msgstr "Dodaj par za podrezivanje"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1541
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1545
 msgid "Add pair"
 msgstr "Dodaj par"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1544
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1548
 #, fuzzy
 #| msgid "Remove path"
 msgid "Remove pair"
 msgstr "Ukloni stazu"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1548
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1552
 msgid "Select glyphs:"
 msgstr "Odaberi grafeme:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1555
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1559
 msgid "First glyph"
 msgstr "Prvi grafem"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1556
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1560
 msgid "Second glyph"
 msgstr "Drugi grafem"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1566
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1570
 msgid "Kerning value:"
 msgstr "Vrijednost podrezivanja:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1633
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1637
+#, fuzzy
+#| msgid "Set font family"
+msgctxt "Undo"
 msgid "Set font family"
 msgstr "Postavi obitelj fontova"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1642
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1646
 msgid "font"
 msgstr "font"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1656
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1660
+#, fuzzy
+#| msgid "Add font"
+msgctxt "Undo"
 msgid "Add font"
 msgstr "Dodaj font"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1677
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1681
 msgid "_Fonts"
 msgstr "_Fontovi"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1687
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1691
+#, fuzzy
+#| msgid "Set SVG font name"
+msgctxt "Undo"
 msgid "Set SVG font name"
 msgstr "Postavi SVG ime fonta"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1695
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1699
 msgid "_Global settings"
 msgstr "_Globalne postavke"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1696
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1700
 msgid "_Glyphs"
 msgstr "_Grafemi"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1697
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1701
 msgid "_Kerning"
 msgstr "_Podrezivanje"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1713
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1714
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1717
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1718
 msgid "Sample text"
 msgstr "Tekstualni primjer"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1718
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1722
 msgid "Preview text:"
 msgstr "Pregledaj tekst:"
 
@@ -32488,6 +33320,9 @@ msgstr ""
 "ili dodaj novi simbol."
 
 #: ../src/ui/dialog/symbols.cpp:696
+#, fuzzy
+#| msgid "Group from symbol"
+msgctxt "Undo"
 msgid "Group from symbol"
 msgstr "Grupiraj iz simbola"
 
@@ -32505,6 +33340,9 @@ msgstr "AaČčĆćĐđGgJjŠšŽž;?(1234/67)"
 
 #: ../src/ui/dialog/text-edit.cpp:522 ../src/ui/dialog/text-edit.cpp:525
 #: ../src/ui/tools/text-tool.cpp:1431
+#, fuzzy
+#| msgid "Set text style"
+msgctxt "Undo"
 msgid "Set text style"
 msgstr "Postavi stil teksta"
 
@@ -32722,6 +33560,9 @@ msgid "Transform matrix is singular, <b>not used</b>."
 msgstr "Matrica transformacije je singularna, <b>ne koristi se</b>."
 
 #: ../src/ui/dialog/transformation.cpp:959
+#, fuzzy
+#| msgid "Edit transformation matrix"
+msgctxt "Undo"
 msgid "Edit transformation matrix"
 msgstr "Uredi matricu transformacije"
 
@@ -32750,50 +33591,74 @@ msgid "Vertical panel layout"
 msgstr "Okomiti raspored ploča"
 
 #: ../src/ui/dialog/xml-tree.cpp:592
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgctxt "Undo History / XML Editor"
+#| msgid "Create new element node"
+msgctxt "Undo/XML Editor"
 msgid "Create new element node"
 msgstr "Stvori novi čvor elementa"
 
 #: ../src/ui/dialog/xml-tree.cpp:607
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgctxt "Undo History / XML Editor"
+#| msgid "Create new text node"
+msgctxt "Undo/XML Editor"
 msgid "Create new text node"
 msgstr "Stvori novi čvor teksta"
 
 #: ../src/ui/dialog/xml-tree.cpp:625
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Duplicate node"
+msgctxt "Undo/XML Editor"
 msgid "Duplicate node"
 msgstr "Dupliciraj čvor"
 
 #: ../src/ui/dialog/xml-tree.cpp:652
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Delete node"
+msgctxt "Undo/XML Editor"
 msgid "Delete node"
 msgstr "Izbriši čvor"
 
 #: ../src/ui/dialog/xml-tree.cpp:676
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Raise node"
+msgctxt "Undo/XML Editor"
 msgid "Raise node"
 msgstr "Digni čvor"
 
 #: ../src/ui/dialog/xml-tree.cpp:697
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Lower node"
+msgctxt "Undo/XML Editor"
 msgid "Lower node"
 msgstr "Spusti čvor"
 
 #: ../src/ui/dialog/xml-tree.cpp:731
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Indent node"
+msgctxt "Undo/XML Editor"
 msgid "Indent node"
 msgstr "Uvuci čvor"
 
 #: ../src/ui/dialog/xml-tree.cpp:758
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Unindent node"
+msgctxt "Undo/XML Editor"
 msgid "Unindent node"
 msgstr "Izvuci čvor"
 
 #: ../src/ui/drag-and-drop.cpp:238
+#, fuzzy
+#| msgid "Drop color on gradient"
+msgctxt "Undo"
 msgid "Drop color on gradient"
 msgstr "Ispusti boju na gradient"
 
 #: ../src/ui/drag-and-drop.cpp:278 ../src/ui/widget/selected-style.cpp:182
+#, fuzzy
+#| msgid "Drop color"
+msgctxt "Undo"
 msgid "Drop color"
 msgstr "Ispusti boju"
 
@@ -32802,14 +33667,23 @@ msgid "Could not parse SVG data"
 msgstr "Nije bilo moguće obraditi SVG podatke"
 
 #: ../src/ui/drag-and-drop.cpp:319
+#, fuzzy
+#| msgid "Drop SVG"
+msgctxt "Undo"
 msgid "Drop SVG"
 msgstr "Ispusti SVG"
 
 #: ../src/ui/drag-and-drop.cpp:334
+#, fuzzy
+#| msgid "Drop Symbol"
+msgctxt "Undo"
 msgid "Drop Symbol"
 msgstr "Ispusti simbol"
 
 #: ../src/ui/drag-and-drop.cpp:351
+#, fuzzy
+#| msgid "Drop bitmap image"
+msgctxt "Undo"
 msgid "Drop bitmap image"
 msgstr "Ispusti bitmap sliku"
 
@@ -32838,6 +33712,9 @@ msgid "Replace"
 msgstr "Zamijeni"
 
 #: ../src/ui/knot/knot-holder.cpp:197
+#, fuzzy
+#| msgid "Change handle"
+msgctxt "Undo"
 msgid "Change handle"
 msgstr "Promijeni ručku"
 
@@ -33340,13 +34217,14 @@ msgid "Adjust the <b>offset distance</b>"
 msgstr "Podesi <b>udaljenost odmaka</b>"
 
 #: ../src/ui/shape-editor-knotholders.cpp:2440
+msgctxt "Undo"
 msgid "Modify textpath startOffset"
 msgstr ""
 
 #: ../src/ui/shape-editor-knotholders.cpp:2461
-#: ../src/ui/widget/textpath-popover.cpp:78
 #, fuzzy
 #| msgid "Change text parameter"
+msgctxt "Undo"
 msgid "Change textpath side"
 msgstr "Promijeni parametar teksta"
 
@@ -33395,15 +34273,23 @@ msgid "Select a filename for export"
 msgstr "Odaberi ime datoteke za izvoz"
 
 #: ../src/ui/tool/curve-drag-point.cpp:133
+#, fuzzy
+#| msgid "Drag curve"
+msgctxt "Undo"
 msgid "Drag curve"
 msgstr "Vuci krivulju"
 
 #: ../src/ui/tool/curve-drag-point.cpp:177
+#, fuzzy
+#| msgid "Remove segment"
+msgctxt "Undo"
 msgid "Remove segment"
 msgstr "Ukloni segment"
 
 #: ../src/ui/tool/curve-drag-point.cpp:181
-#: ../src/ui/tool/multi-path-manipulator.cpp:318
+#, fuzzy
+#| msgid "Straighten segments"
+msgctxt "Undo"
 msgid "Straighten segments"
 msgstr "Izravnaj segmente"
 
@@ -33472,98 +34358,6 @@ msgstr ""
 "<b>Bézierov segment</b>: povuci za mijenjanje oblika segmenta, klikni dvaput "
 "za dodavanje čvora, klikni za biranje (više: Shift, Ctrl+Alt)"
 
-#: ../src/ui/tool/multi-path-manipulator.cpp:310
-msgid "Retract handles"
-msgstr "Uvuci ručke"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:310 ../src/ui/tool/node.cpp:374
-#: ../src/ui/tool/node.cpp:397
-msgid "Change node type"
-msgstr "Promijeni vrstu čvora"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:320
-msgid "Make segments curves"
-msgstr "Pretvori segmente u krivulje"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:328
-#: ../src/ui/tool/multi-path-manipulator.cpp:342
-msgid "Add nodes"
-msgstr "Dodaj čvorove"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:334
-msgid "Add extremum nodes"
-msgstr "Dodaj čvorove ekstrema"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:349
-msgid "Duplicate nodes"
-msgstr "Dupliciraj čvorove"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:357
-msgid "Copy nodes"
-msgstr "Kopiraj čvorove"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:420
-msgid "Join nodes"
-msgstr "Poveži čvorove"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:427
-msgid "Break nodes"
-msgstr "Rastavi čvorove"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:442
-msgid "Delete nodes"
-msgstr "Izbriši čvorove"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:807
-msgid "Move nodes"
-msgstr "Pomakni čvorove"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:810
-msgid "Move nodes horizontally"
-msgstr "Pomakni čvorove vodoravno"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:814
-msgid "Move nodes vertically"
-msgstr "Pomakni čvorove okomito"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:818
-#: ../src/ui/tool/multi-path-manipulator.cpp:821
-msgid "Rotate nodes"
-msgstr "Okreni čvorove"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:825
-#: ../src/ui/tool/multi-path-manipulator.cpp:831
-msgid "Scale nodes uniformly"
-msgstr "Skaliraj čvorove proporcionalno"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:828
-msgid "Scale nodes"
-msgstr "Skaliraj čvorove"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:835
-msgid "Scale nodes horizontally"
-msgstr "Skaliraj čvorove vodoravno"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:839
-msgid "Scale nodes vertically"
-msgstr "Skaliraj čvorove okomito"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:843
-msgid "Skew nodes horizontally"
-msgstr "Ukosi čvorove vodoravno"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:847
-msgid "Skew nodes vertically"
-msgstr "Ukosi čvorove okomito"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:851
-msgid "Flip nodes horizontally"
-msgstr "Preokreni čvorova vodoravno"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:854
-msgid "Flip nodes vertically"
-msgstr "Preokreni čvorova okomito"
-
 #: ../src/ui/tool/node.cpp:336
 msgid "Corner node handle"
 msgstr "Ručka kutnog čvora"
@@ -33579,6 +34373,13 @@ msgstr "Ručka simetričnog čvora"
 #: ../src/ui/tool/node.cpp:342
 msgid "Auto-smooth node handle"
 msgstr "Ručka automatsko izglađenog čvora"
+
+#: ../src/ui/tool/node.cpp:374 ../src/ui/tool/node.cpp:397
+#, fuzzy
+#| msgid "Change node type"
+msgctxt "Undo"
+msgid "Change node type"
+msgstr "Promijeni vrstu čvora"
 
 #: ../src/ui/tool/node.cpp:623
 msgctxt "Status line hint"
@@ -33816,34 +34617,6 @@ msgstr "Simetrični čvor"
 msgid "Auto-smooth node"
 msgstr "Automatsko izglađivanje čvorova"
 
-#: ../src/ui/tool/path-manipulator.cpp:277
-msgid "Add node"
-msgstr "Dodaj čvor"
-
-#: ../src/ui/tool/path-manipulator.cpp:951
-msgid "Scale handle"
-msgstr "Skaliraj ručku"
-
-#: ../src/ui/tool/path-manipulator.cpp:975
-msgid "Rotate handle"
-msgstr "Okreni ručku"
-
-#: ../src/ui/tool/path-manipulator.cpp:1657 ../share/ui/dialog-xml.glade:61
-msgid "Delete node"
-msgstr "Izbriši čvor"
-
-#: ../src/ui/tool/path-manipulator.cpp:1665
-msgid "Cycle node type"
-msgstr "Prolistaj vrste čvorova"
-
-#: ../src/ui/tool/path-manipulator.cpp:1680
-msgid "Drag handle"
-msgstr "Izvuci ručku"
-
-#: ../src/ui/tool/path-manipulator.cpp:1689
-msgid "Retract handle"
-msgstr "Uvuci ručku"
-
 #: ../src/ui/tool/transform-handle-set.cpp:188
 msgctxt "Transform handle tip"
 msgid "<b>Shift+Ctrl</b>: scale uniformly about the rotation center"
@@ -33962,20 +34735,29 @@ msgid "<b>Rotation center</b>: drag to change the origin of transforms"
 msgstr "<b>Središte okretanja</b>: povuci za promjenu ishodišta transformacije"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:233
+#, fuzzy
+#| msgid "Ellipse: Change radius"
+msgctxt "Undo"
 msgid "Ellipse: Change radius"
 msgstr "Elipsa: Promijeni polumjer"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:270
+#, fuzzy
+#| msgid "Arc: Change start/end"
+msgctxt "Undo"
 msgid "Arc: Change start/end"
 msgstr "Luk: Promijeni početak/kraj"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:318
+#, fuzzy
+#| msgid "Arc: Change arc type"
+msgctxt "Undo"
 msgid "Arc: Change arc type"
 msgstr "Luk: Promijeni vrsta luka"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:365 ../src/ui/toolbar/rect-toolbar.cpp:275
 #: ../src/ui/toolbar/spiral-toolbar.cpp:204
-#: ../src/ui/toolbar/star-toolbar.cpp:438 ../share/ui/toolbar-arc.ui:32
+#: ../src/ui/toolbar/star-toolbar.cpp:441 ../share/ui/toolbar-arc.ui:32
 #: ../share/ui/toolbar-gradient.ui:16 ../share/ui/toolbar-mesh.ui:22
 #: ../share/ui/toolbar-rect.ui:30 ../share/ui/toolbar-spiral.ui:26
 #: ../share/ui/toolbar-star.ui:44
@@ -33984,13 +34766,9 @@ msgstr "<b>Novo:</b>"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:365 ../src/ui/toolbar/rect-toolbar.cpp:275
 #: ../src/ui/toolbar/spiral-toolbar.cpp:204
-#: ../src/ui/toolbar/star-toolbar.cpp:438
+#: ../src/ui/toolbar/star-toolbar.cpp:441
 msgid "<b>Change:</b>"
 msgstr "<b>Promijeni:</b>"
-
-#: ../src/ui/toolbar/box3d-toolbar.cpp:181
-msgid "3D Box: Change perspective (angle of infinite axis)"
-msgstr "3D kutija: promijeni perspektivu (kut beskonačnih osi)"
 
 #: ../src/ui/toolbar/calligraphy-toolbar.cpp:93
 #: ../src/ui/toolbar/eraser-toolbar.cpp:73
@@ -34145,26 +34923,6 @@ msgstr "(divlji valovi i uvojci)"
 msgid "No preset"
 msgstr "Nepostavljeno"
 
-#: ../src/ui/toolbar/connector-toolbar.cpp:177
-msgid "Set connector type: orthogonal"
-msgstr "Postavi vrstu spojnica: okomito"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:177
-msgid "Set connector type: polyline"
-msgstr "Postavi vrstu spojnica: polilinija"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:213
-msgid "Change connector curvature"
-msgstr "Promijeni zakrivljenost spojnica"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:254
-msgid "Change connector spacing"
-msgstr "Promijeni razmak spojnica"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:272
-msgid "Arrange connector network"
-msgstr "Rasporedi mrežu spojnica"
-
 #: ../src/ui/toolbar/eraser-toolbar.cpp:72
 msgid "(no width)"
 msgstr "(bez širine)"
@@ -34194,16 +34952,25 @@ msgid "No stops in gradient"
 msgstr "Bez kontrolnih točaka u gradijentu"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:481
+#, fuzzy
+#| msgid "Assign gradient to object"
+msgctxt "Undo"
 msgid "Assign gradient to object"
 msgstr "Dodijeli gradijent objektu"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:519
 #: ../src/ui/widget/gradient-editor.cpp:325
+#, fuzzy
+#| msgid "Set gradient repeat"
+msgctxt "Undo"
 msgid "Set gradient repeat"
 msgstr "Postavi ponavljanje gradijenta"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:616
 #: ../src/ui/widget/gradient-editor.cpp:448
+#, fuzzy
+#| msgid "Change gradient stop offset"
+msgctxt "Undo"
 msgid "Change gradient stop offset"
 msgstr "Promijeni odmak kontrolne točke gradijenta"
 
@@ -34277,6 +35044,9 @@ msgstr ""
 "Za ispis: izvezi u PDF."
 
 #: ../src/ui/toolbar/mesh-toolbar.cpp:381
+#, fuzzy
+#| msgid "Set mesh type"
+msgctxt "Undo"
 msgid "Set mesh type"
 msgstr "Postavi vrstu mreže"
 
@@ -34294,6 +35064,9 @@ msgstr ""
 
 #: ../src/ui/toolbar/page-toolbar.cpp:160
 #: ../src/ui/toolbar/page-toolbar.cpp:319
+#, fuzzy
+#| msgid "Resize Page"
+msgctxt "Undo"
 msgid "Resize Page"
 msgstr "Promijeni veličinu stranice"
 
@@ -34304,15 +35077,24 @@ msgid "Change page orientation"
 msgstr "Tekst: Promijeni usmjerenost"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:249
+#, fuzzy
+#| msgid "Relabel Page"
+msgctxt "Undo"
 msgid "Relabel Page"
 msgstr "Promijeni etiketu stranice"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:263
+#, fuzzy
+#| msgid "Edit page bleed"
+msgctxt "Undo"
 msgid "Edit page bleed"
 msgstr "Uredi napust stranice"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:278
 #: ../src/ui/toolbar/page-toolbar.cpp:296
+#, fuzzy
+#| msgid "Edit page margin"
+msgctxt "Undo"
 msgid "Edit page margin"
 msgstr "Uredi margine stranice"
 
@@ -34377,10 +35159,16 @@ msgid "not rounded"
 msgstr "nije zaobljeno"
 
 #: ../src/ui/toolbar/rect-toolbar.cpp:231
+#, fuzzy
+#| msgid "Change rectangle"
+msgctxt "Undo"
 msgid "Change rectangle"
 msgstr "Promijeni pravokutnik"
 
 #: ../src/ui/toolbar/select-toolbar.cpp:279
+#, fuzzy
+#| msgid "Transform by toolbar"
+msgctxt "Undo"
 msgid "Transform by toolbar"
 msgstr "Transformiraj s alatnom trakom"
 
@@ -34489,6 +35277,9 @@ msgid "starts near edge"
 msgstr "počinje blizu ruba"
 
 #: ../src/ui/toolbar/spiral-toolbar.cpp:174
+#, fuzzy
+#| msgid "Change spiral"
+msgctxt "Undo"
 msgid "Change spiral"
 msgstr "Promijeni spiralu"
 
@@ -34629,33 +35420,52 @@ msgstr "vidljiva slučajnost"
 msgid "strongly randomized"
 msgstr "jaka slučajnost"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:237
+#: ../src/ui/toolbar/star-toolbar.cpp:239
+#, fuzzy
+#| msgid "Make polygon"
+msgctxt "Undo"
 msgid "Make polygon"
 msgstr "Stvori poligon"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:237
+#: ../src/ui/toolbar/star-toolbar.cpp:239
+#, fuzzy
+#| msgid "Make star"
+msgctxt "Undo"
 msgid "Make star"
 msgstr "Stvori zvijezdu"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:270
+#: ../src/ui/toolbar/star-toolbar.cpp:273
+#, fuzzy
+#| msgid "Star: Change number of corners"
+msgctxt "Undo"
 msgid "Star: Change number of corners"
 msgstr "Zvijezda: Promijeni broj uglova"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:310
+#: ../src/ui/toolbar/star-toolbar.cpp:313
+#, fuzzy
+#| msgid "Star: Change spoke ratio"
+msgctxt "Undo"
 msgid "Star: Change spoke ratio"
 msgstr "Zvijezda: Promijeni omjer vrhova"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:339
+#: ../src/ui/toolbar/star-toolbar.cpp:342
+#, fuzzy
+#| msgid "Star: Change rounding"
+msgctxt "Undo"
 msgid "Star: Change rounding"
 msgstr "Zvijezda: Promijeni zaobljenost"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:368
+#: ../src/ui/toolbar/star-toolbar.cpp:371
+#, fuzzy
+#| msgid "Star: Change randomization"
+msgctxt "Undo"
 msgid "Star: Change randomization"
 msgstr "Zvijezda: Promijeni slučajnost"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:416
+#: ../src/ui/toolbar/star-toolbar.cpp:419
 #, fuzzy
 #| msgid "Set custom defaults"
+msgctxt "Undo"
 msgid "Star: Reset to defaults"
 msgstr "Postavi prilagođene standardne vrijednosti"
 
@@ -34703,7 +35513,7 @@ msgid "Font style"
 msgstr "Stil fonta"
 
 #: ../src/ui/toolbar/text-toolbar.cpp:303
-#: ../src/ui/toolbar/text-toolbar.cpp:1575
+#: ../src/ui/toolbar/text-toolbar.cpp:1569
 #: ../src/ui/widget/font-selector.cpp:38 ../src/ui/widget/font-selector.cpp:232
 #: ../share/ui/font-list.glade:418 ../share/ui/font-list.glade:620
 #: ../share/ui/object-attributes.glade:768
@@ -34714,63 +35524,108 @@ msgstr "Veličina fonta"
 msgid "Font Size"
 msgstr "Veličina fonta"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:507
+#: ../src/ui/toolbar/text-toolbar.cpp:503
+#, fuzzy
+#| msgid "Text: Change font family"
+msgctxt "Undo"
 msgid "Text: Change font family"
 msgstr "Tekst: Promijeni obitelj fontova"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:571
+#: ../src/ui/toolbar/text-toolbar.cpp:567
+#, fuzzy
+#| msgid "Text: Change font size"
+msgctxt "Undo"
 msgid "Text: Change font size"
 msgstr "Tekst: Promijeni veličinu fonta"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:602
+#: ../src/ui/toolbar/text-toolbar.cpp:596
+#, fuzzy
+#| msgid "Text: Change font style"
+msgctxt "Undo"
 msgid "Text: Change font style"
 msgstr "Tekst: Promijeni stil fonta"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:680
+#: ../src/ui/toolbar/text-toolbar.cpp:674
+#, fuzzy
+#| msgid "Text: Change superscript or subscript"
+msgctxt "Undo"
 msgid "Text: Change superscript or subscript"
 msgstr "Tekst: Promijeni eksponent ili indeks"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:842
+#: ../src/ui/toolbar/text-toolbar.cpp:836
+#, fuzzy
+#| msgid "Text: Change alignment"
+msgctxt "Undo"
 msgid "Text: Change alignment"
 msgstr "Tekst: Promijeni poravnanje"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:876
+#: ../src/ui/toolbar/text-toolbar.cpp:870
+#, fuzzy
+#| msgid "Text: Change writing mode"
+msgctxt "Undo"
 msgid "Text: Change writing mode"
 msgstr "Tekst: Promijeni modus pisanja"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:911
+#: ../src/ui/toolbar/text-toolbar.cpp:905
+#, fuzzy
+#| msgid "Text: Change orientation"
+msgctxt "Undo"
 msgid "Text: Change orientation"
 msgstr "Tekst: Promijeni usmjerenost"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:942
+#: ../src/ui/toolbar/text-toolbar.cpp:936
+#, fuzzy
+#| msgid "Text: Change direction"
+msgctxt "Undo"
 msgid "Text: Change direction"
 msgstr "Tekst: Promijeni smjer"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1036
+#: ../src/ui/toolbar/text-toolbar.cpp:1030
+#, fuzzy
+#| msgid "Text: Change line-height"
+msgctxt "Undo"
 msgid "Text: Change line-height"
 msgstr "Tekst: Promijeni visinu retka"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1254
+#: ../src/ui/toolbar/text-toolbar.cpp:1248
+#, fuzzy
+#| msgid "Text: Change line-height unit"
+msgctxt "Undo"
 msgid "Text: Change line-height unit"
 msgstr "Tekst: Promijeni jedinicu visine retka"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1294
+#: ../src/ui/toolbar/text-toolbar.cpp:1288
+#, fuzzy
+#| msgid "Text: Change word-spacing"
+msgctxt "Undo"
 msgid "Text: Change word-spacing"
 msgstr "Tekst: Promijeni razmak između riječi"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1319
+#: ../src/ui/toolbar/text-toolbar.cpp:1313
+#, fuzzy
+#| msgid "Text: Change letter-spacing"
+msgctxt "Undo"
 msgid "Text: Change letter-spacing"
 msgstr "Tekst: Promijeni razmak između slova"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1349
+#: ../src/ui/toolbar/text-toolbar.cpp:1343
+#, fuzzy
+#| msgid "Text: Change dx (kern)"
+msgctxt "Undo"
 msgid "Text: Change dx (kern)"
 msgstr "Tekst: Promijeni dx (podrezivanje)"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1377
+#: ../src/ui/toolbar/text-toolbar.cpp:1371
+#, fuzzy
+#| msgid "Text: Change dy"
+msgctxt "Undo"
 msgid "Text: Change dy"
 msgstr "Tekst: Promijeni dy"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1405
+#: ../src/ui/toolbar/text-toolbar.cpp:1399
+#, fuzzy
+#| msgid "Text: Change rotate"
+msgctxt "Undo"
 msgid "Text: Change rotate"
 msgstr "Tekst: Promijeni okretanje"
 
@@ -34859,8 +35714,18 @@ msgstr ""
 "<b>Shift</b> za crtanje oko početne točke"
 
 #: ../src/ui/tools/arc-tool.cpp:391
+#, fuzzy
+#| msgid "Create ellipse"
+msgctxt "Undo"
 msgid "Create ellipse"
 msgstr "Stvori elipsu"
+
+#: ../src/ui/tools/booleans-tool.cpp:107
+#, fuzzy
+#| msgid "Shapes"
+msgctxt "Undo"
+msgid "Built Shapes"
+msgstr "Oblici"
 
 #: ../src/ui/tools/booleans-tool.cpp:116
 msgid "You must select some objects to use the Shape Builder tool."
@@ -34873,6 +35738,9 @@ msgstr "Alat za izradu oblika zahtijeva biranje regularnih oblika"
 #: ../src/ui/tools/box3d-tool.cpp:296 ../src/ui/tools/box3d-tool.cpp:302
 #: ../src/ui/tools/box3d-tool.cpp:308 ../src/ui/tools/box3d-tool.cpp:314
 #: ../src/ui/tools/box3d-tool.cpp:320 ../src/ui/tools/box3d-tool.cpp:326
+#, fuzzy
+#| msgid "Change perspective (angle of PLs)"
+msgctxt "Undo"
 msgid "Change perspective (angle of PLs)"
 msgstr "Promijeni perspektivu"
 
@@ -34881,6 +35749,9 @@ msgid "<b>3D Box</b>; with <b>Shift</b> to extrude along the Z axis"
 msgstr "<b>3D kutija</b>; sa <b>Shift</b> za potiskivanje duž osi z"
 
 #: ../src/ui/tools/box3d-tool.cpp:506
+#, fuzzy
+#| msgid "Create 3D box"
+msgctxt "Undo"
 msgid "Create 3D box"
 msgstr "Stvori 3D kutiju"
 
@@ -34908,6 +35779,9 @@ msgid "<b>Drawing</b> a calligraphic stroke"
 msgstr "<b>Crtanje</b> kaligrafskog poteza"
 
 #: ../src/ui/tools/calligraphic-tool.cpp:883
+#, fuzzy
+#| msgid "Draw calligraphic stroke"
+msgctxt "Undo"
 msgid "Draw calligraphic stroke"
 msgstr "Crtaj kaligrafski potez"
 
@@ -34920,10 +35794,16 @@ msgid "Connector endpoint drag cancelled."
 msgstr "Prekinuto je povlačenje krajnje točke spojnice."
 
 #: ../src/ui/tools/connector-tool.cpp:712
+#, fuzzy
+#| msgid "Reroute connector"
+msgctxt "Undo"
 msgid "Reroute connector"
 msgstr "Preusmjeri spojnicu"
 
 #: ../src/ui/tools/connector-tool.cpp:856
+#, fuzzy
+#| msgid "Create connector"
+msgctxt "Undo"
 msgid "Create connector"
 msgstr "Stvori spojnicu"
 
@@ -34945,15 +35825,24 @@ msgstr ""
 msgid "Select <b>at least one non-connector object</b>."
 msgstr "Odaberi <b>barem jedan objekt, koji nije spojnica</b>."
 
-#: ../src/ui/tools/connector-tool.cpp:1232 ../share/ui/toolbar-connector.ui:30
+#: ../src/ui/tools/connector-tool.cpp:1232
+#, fuzzy
+#| msgid "Make connectors avoid selected objects"
+msgctxt "Undo"
 msgid "Make connectors avoid selected objects"
 msgstr "Spojnice zaobilaze odabrane objekte"
 
-#: ../src/ui/tools/connector-tool.cpp:1233 ../share/ui/toolbar-connector.ui:45
+#: ../src/ui/tools/connector-tool.cpp:1233
+#, fuzzy
+#| msgid "Make connectors ignore selected objects"
+msgctxt "Undo"
 msgid "Make connectors ignore selected objects"
 msgstr "Spojnice ne zaobilaze odabrane objekte"
 
 #: ../src/ui/tools/dropper-tool.cpp:271
+#, fuzzy
+#| msgid "Set picked color"
+msgctxt "Undo"
 msgid "Set picked color"
 msgstr "Postavi odabranu boju"
 
@@ -34990,6 +35879,9 @@ msgid "<b>Drawing</b> an eraser stroke"
 msgstr "<b>Crtanje</b> brisajućeg poteza"
 
 #: ../src/ui/tools/eraser-tool.cpp:426
+#, fuzzy
+#| msgid "Draw eraser stroke"
+msgctxt "Undo"
 msgid "Draw eraser stroke"
 msgstr "Crtaj brisajući potez"
 
@@ -35074,10 +35966,16 @@ msgstr ""
 "cijelo područje, poništi posljednju radnju, umanji prikaz i ponovo oboji."
 
 #: ../src/ui/tools/flood-tool.cpp:1004 ../src/ui/tools/flood-tool.cpp:1131
+#, fuzzy
+#| msgid "Fill bounded area"
+msgctxt "Undo"
 msgid "Fill bounded area"
 msgstr "Ispuni ograničeno područje"
 
 #: ../src/ui/tools/flood-tool.cpp:1021
+#, fuzzy
+#| msgid "Set style on object"
+msgctxt "Undo"
 msgid "Set style on object"
 msgstr "Postavi stil za objekt"
 
@@ -35096,6 +35994,9 @@ msgid "Closing path."
 msgstr "Zatvaranje staze."
 
 #: ../src/ui/tools/freehand-base.cpp:797
+#, fuzzy
+#| msgid "Draw path"
+msgctxt "Undo"
 msgid "Draw path"
 msgstr "Crtaj stazu"
 
@@ -35104,6 +36005,9 @@ msgid "Creating single dot"
 msgstr "Stvaranje jedne točke"
 
 #: ../src/ui/tools/freehand-base.cpp:930
+#, fuzzy
+#| msgid "Create single dot"
+msgctxt "Undo"
 msgid "Create single dot"
 msgstr "Stvori jednu točku"
 
@@ -35175,10 +36079,16 @@ msgstr[2] ""
 "objekata"
 
 #: ../src/ui/tools/gradient-tool.cpp:387
+#, fuzzy
+#| msgid "Simplify gradient"
+msgctxt "Undo"
 msgid "Simplify gradient"
 msgstr "Pojednostavni gradijent"
 
 #: ../src/ui/tools/gradient-tool.cpp:437
+#, fuzzy
+#| msgid "Create default gradient"
+msgctxt "Undo"
 msgid "Create default gradient"
 msgstr "Stvori standardni gradijent"
 
@@ -35227,18 +36137,30 @@ msgid "Base"
 msgstr "Baza"
 
 #: ../src/ui/tools/measure-tool.cpp:675
+#, fuzzy
+#| msgid "Add guides from measure tool"
+msgctxt "Undo"
 msgid "Add guides from measure tool"
 msgstr "Dodaj vodilice iz alata za mjerenje"
 
 #: ../src/ui/tools/measure-tool.cpp:690
+#, fuzzy
+#| msgid "Keep last measure on the canvas, for reference"
+msgctxt "Undo"
 msgid "Keep last measure on the canvas, for reference"
 msgstr "Zadrži zadnje mjerenje na platnu, kao referencu"
 
 #: ../src/ui/tools/measure-tool.cpp:709
+#, fuzzy
+#| msgid "Convert measure to items"
+msgctxt "Undo"
 msgid "Convert measure to items"
 msgstr "Pretvori mjerenje u elemente"
 
 #: ../src/ui/tools/measure-tool.cpp:752
+#, fuzzy
+#| msgid "Add global measure line"
+msgctxt "Undo"
 msgid "Add global measure line"
 msgstr "Dodaj globalnu mjernu traku"
 
@@ -35372,38 +36294,65 @@ msgstr[2] ""
 "objekata"
 
 #: ../src/ui/tools/mesh-tool.cpp:225
+#, fuzzy
+#| msgid "Split mesh row/column"
+msgctxt "Undo"
 msgid "Split mesh row/column"
 msgstr "Razdvoji retke/stupce mreže"
 
 #: ../src/ui/tools/mesh-tool.cpp:312
+#, fuzzy
+#| msgid "Toggled mesh path type."
+msgctxt "Undo"
 msgid "Toggled mesh path type."
 msgstr "Vrsta staze mreže je promijenjena."
 
 #: ../src/ui/tools/mesh-tool.cpp:317
+#, fuzzy
+#| msgid "Approximated arc for mesh side."
+msgctxt "Undo"
 msgid "Approximated arc for mesh side."
 msgstr "Približno je određen luk za stranu mreže."
 
 #: ../src/ui/tools/mesh-tool.cpp:322
+#, fuzzy
+#| msgid "Toggled mesh tensors."
+msgctxt "Undo"
 msgid "Toggled mesh tensors."
 msgstr "Tenzor mreže je promijenjen."
 
 #: ../src/ui/tools/mesh-tool.cpp:327
+#, fuzzy
+#| msgid "Smoothed mesh corner color."
+msgctxt "Undo"
 msgid "Smoothed mesh corner color."
 msgstr "Zaglađena je boja kuta mreže."
 
 #: ../src/ui/tools/mesh-tool.cpp:332
+#, fuzzy
+#| msgid "Picked mesh corner color."
+msgctxt "Undo"
 msgid "Picked mesh corner color."
 msgstr "Odabrana je boja kuta mreže."
 
 #: ../src/ui/tools/mesh-tool.cpp:337
+#, fuzzy
+#| msgid "Inserted new row or column."
+msgctxt "Undo"
 msgid "Inserted new row or column."
 msgstr "Umetnut je novi redak ili stupac."
 
 #: ../src/ui/tools/mesh-tool.cpp:399
+#, fuzzy
+#| msgid "Fit mesh inside bounding box"
+msgctxt "Undo"
 msgid "Fit mesh inside bounding box"
 msgstr "Prilagodi veličinu mreže graničnom okviru"
 
 #: ../src/ui/tools/mesh-tool.cpp:879
+#, fuzzy
+#| msgid "Create mesh"
+msgctxt "Undo"
 msgid "Create mesh"
 msgstr "Stvori mrežu"
 
@@ -35495,7 +36444,7 @@ msgctxt "Node tool tip"
 msgid "Drag to select objects to edit"
 msgstr "Povuci za odabir objekata za uređivanje"
 
-#: ../src/ui/tools/pages-tool.cpp:54 ../src/ui/tools/pages-tool.cpp:260
+#: ../src/ui/tools/pages-tool.cpp:54
 msgid "Resize page"
 msgstr "Promijeni veličinu stranice"
 
@@ -35512,8 +36461,37 @@ msgstr "Odmak za cijan"
 #: ../src/ui/tools/pages-tool.cpp:234
 #, fuzzy
 #| msgid "Average offset:"
+msgctxt "Undo"
 msgid "Move page offset"
 msgstr "Prosječni odmak:"
+
+#: ../src/ui/tools/pages-tool.cpp:260
+#, fuzzy
+#| msgid "Resize page"
+msgctxt "Undo"
+msgid "Resize page"
+msgstr "Promijeni veličinu stranice"
+
+#: ../src/ui/tools/pages-tool.cpp:295
+#, fuzzy
+#| msgid "Edit page margin"
+msgctxt "Undo"
+msgid "Adjust page margin"
+msgstr "Uredi margine stranice"
+
+#: ../src/ui/tools/pages-tool.cpp:412
+#, fuzzy
+#| msgid "Average offset:"
+msgctxt "Undo"
+msgid "Move page position"
+msgstr "Prosječni odmak:"
+
+#: ../src/ui/tools/pages-tool.cpp:416
+#, fuzzy
+#| msgid "Create a new page"
+msgctxt "Undo"
+msgid "Create new drawn page"
+msgstr "Stvori novu stranicu"
 
 #: ../src/ui/tools/pen-tool.cpp:146 ../src/ui/tools/pencil-tool.cpp:482
 msgid "Drawing cancelled"
@@ -35707,6 +36685,9 @@ msgstr ""
 "zlatnog reza; <b>Shift</b> za crtanje oko početne točke"
 
 #: ../src/ui/tools/rect-tool.cpp:391
+#, fuzzy
+#| msgid "Create rectangle"
+msgctxt "Undo"
 msgid "Create rectangle"
 msgstr "Stvori pravokutnik"
 
@@ -35857,6 +36838,9 @@ msgstr ""
 "na kut"
 
 #: ../src/ui/tools/spiral-tool.cpp:344
+#, fuzzy
+#| msgid "Create spiral"
+msgctxt "Undo"
 msgid "Create spiral"
 msgstr "Stvori spiralu"
 
@@ -35913,14 +36897,23 @@ msgid "<b>Nothing selected!</b> Select objects to spray."
 msgstr "<b>Ništa nije odabrano!</b> Odaberi objekte za sprejanje."
 
 #: ../src/ui/tools/spray-tool.cpp:1300
+#, fuzzy
+#| msgid "Spray with copies"
+msgctxt "Undo"
 msgid "Spray with copies"
 msgstr "Sprejaj s kopijama"
 
 #: ../src/ui/tools/spray-tool.cpp:1303
+#, fuzzy
+#| msgid "Spray with clones"
+msgctxt "Undo"
 msgid "Spray with clones"
 msgstr "Sprejaj s klonovima"
 
 #: ../src/ui/tools/spray-tool.cpp:1306
+#, fuzzy
+#| msgid "Spray in single path"
+msgctxt "Undo"
 msgid "Spray in single path"
 msgstr "Sprejaj u jednoj stazi"
 
@@ -35945,10 +36938,23 @@ msgstr ""
 "na kut"
 
 #: ../src/ui/tools/star-tool.cpp:357
+#, fuzzy
+#| msgid "Create star"
+msgctxt "Undo"
 msgid "Create star"
 msgstr "Stvori zvijezdu"
 
+#: ../src/ui/tools/text-tool.cpp:165
+#, fuzzy
+#| msgid "Delete text"
+msgctxt "Undo"
+msgid "Delete text"
+msgstr "Izbriši tekst"
+
 #: ../src/ui/tools/text-tool.cpp:277
+#, fuzzy
+#| msgid "Create text"
+msgctxt "Undo"
 msgid "Create text"
 msgstr "Stvori tekst"
 
@@ -35957,6 +36963,9 @@ msgid "Non-printable character"
 msgstr "Neispisivi znak"
 
 #: ../src/ui/tools/text-tool.cpp:317
+#, fuzzy
+#| msgid "Insert Unicode character"
+msgctxt "Undo"
 msgid "Insert Unicode character"
 msgstr "Umetni Unicode znak"
 
@@ -35991,6 +37000,9 @@ msgid "Flowed text is created."
 msgstr "Stvoren je prelamajući tekst."
 
 #: ../src/ui/tools/text-tool.cpp:571
+#, fuzzy
+#| msgid "Create flowed text"
+msgctxt "Undo"
 msgid "Create flowed text"
 msgstr "Stvori prelamajući tekst"
 
@@ -36011,66 +37023,114 @@ msgid "No-break space"
 msgstr "Nerastavni razmak"
 
 #: ../src/ui/tools/text-tool.cpp:710
+#, fuzzy
+#| msgid "Insert no-break space"
+msgctxt "Undo"
 msgid "Insert no-break space"
 msgstr "Umetni nerastavni razmak"
 
 #: ../src/ui/tools/text-tool.cpp:759
+#, fuzzy
+#| msgid "Make bold"
+msgctxt "Undo"
 msgid "Make bold"
 msgstr "Postavi podebljano"
 
 #: ../src/ui/tools/text-tool.cpp:789
+#, fuzzy
+#| msgid "Make italic"
+msgctxt "Undo"
 msgid "Make italic"
 msgstr "Postavi kurzivno"
 
 #: ../src/ui/tools/text-tool.cpp:832
+#, fuzzy
+#| msgid "New line"
+msgctxt "Undo"
 msgid "New line"
 msgstr "Novi redak"
 
 #: ../src/ui/tools/text-tool.cpp:874
+#, fuzzy
+#| msgid "Backspace"
+msgctxt "Undo"
 msgid "Backspace"
 msgstr "Izbriši"
 
 #: ../src/ui/tools/text-tool.cpp:927
+#, fuzzy
+#| msgid "Kern to the left"
+msgctxt "Undo"
 msgid "Kern to the left"
 msgstr "Podreži na lijevo"
 
 #: ../src/ui/tools/text-tool.cpp:954
+#, fuzzy
+#| msgid "Kern to the right"
+msgctxt "Undo"
 msgid "Kern to the right"
 msgstr "Podreži na desno"
 
 #: ../src/ui/tools/text-tool.cpp:981
+#, fuzzy
+#| msgid "Kern up"
+msgctxt "Undo"
 msgid "Kern up"
 msgstr "Podreži više"
 
 #: ../src/ui/tools/text-tool.cpp:1008
+#, fuzzy
+#| msgid "Kern down"
+msgctxt "Undo"
 msgid "Kern down"
 msgstr "Podreži manje"
 
 #: ../src/ui/tools/text-tool.cpp:1092
-msgid "Rotate counterclockwise"
+#, fuzzy
+#| msgid "Rotate counterclockwise"
+msgctxt "Undo"
+msgid "Rotate counter-clockwise"
 msgstr "Okreni nalijevo"
 
 #: ../src/ui/tools/text-tool.cpp:1113
+#, fuzzy
+#| msgid "Rotate clockwise"
+msgctxt "Undo"
 msgid "Rotate clockwise"
 msgstr "Okreni nadesno"
 
 #: ../src/ui/tools/text-tool.cpp:1131
+#, fuzzy
+#| msgid "Contract line spacing"
+msgctxt "Undo"
 msgid "Contract line spacing"
 msgstr "Smanji razmak između redaka"
 
 #: ../src/ui/tools/text-tool.cpp:1138
+#, fuzzy
+#| msgid "Contract letter spacing"
+msgctxt "Undo"
 msgid "Contract letter spacing"
 msgstr "Smanji razmak između slova"
 
 #: ../src/ui/tools/text-tool.cpp:1157
+#, fuzzy
+#| msgid "Expand line spacing"
+msgctxt "Undo"
 msgid "Expand line spacing"
 msgstr "Povećaj prored"
 
 #: ../src/ui/tools/text-tool.cpp:1164
+#, fuzzy
+#| msgid "Expand letter spacing"
+msgctxt "Undo"
 msgid "Expand letter spacing"
 msgstr "Povećaj razmak između slova"
 
 #: ../src/ui/tools/text-tool.cpp:1299
+#, fuzzy
+#| msgid "Paste text"
+msgctxt "Undo"
 msgid "Paste text"
 msgstr "Zalijepi tekst"
 
@@ -36370,54 +37430,93 @@ msgid "<b>Nothing selected!</b> Select objects to tweak."
 msgstr "<b>Ništa nije odabrano!</b> Odaberi objekte za podešavanje."
 
 #: ../src/ui/tools/tweak-tool.cpp:1102
+#, fuzzy
+#| msgid "Move tweak"
+msgctxt "Undo"
 msgid "Move tweak"
 msgstr "Podešavanje pomicanja"
 
 #: ../src/ui/tools/tweak-tool.cpp:1105
+#, fuzzy
+#| msgid "Move in/out tweak"
+msgctxt "Undo"
 msgid "Move in/out tweak"
 msgstr "Podešavanje pomicanja u/van"
 
 #: ../src/ui/tools/tweak-tool.cpp:1108
+#, fuzzy
+#| msgid "Move jitter tweak"
+msgctxt "Undo"
 msgid "Move jitter tweak"
 msgstr "Podešavanje variranja pomicanja"
 
 #: ../src/ui/tools/tweak-tool.cpp:1111
+#, fuzzy
+#| msgid "Scale tweak"
+msgctxt "Undo"
 msgid "Scale tweak"
 msgstr "Podešavanje skaliranja"
 
 #: ../src/ui/tools/tweak-tool.cpp:1114
+#, fuzzy
+#| msgid "Rotate tweak"
+msgctxt "Undo"
 msgid "Rotate tweak"
 msgstr "Podešavanje okretanja"
 
 #: ../src/ui/tools/tweak-tool.cpp:1117
+#, fuzzy
+#| msgid "Duplicate/delete tweak"
+msgctxt "Undo"
 msgid "Duplicate/delete tweak"
 msgstr "Podešavanje dupliciranja/brisanja"
 
 #: ../src/ui/tools/tweak-tool.cpp:1120
+#, fuzzy
+#| msgid "Push path tweak"
+msgctxt "Undo"
 msgid "Push path tweak"
 msgstr "Podešavanje guranja staze"
 
 #: ../src/ui/tools/tweak-tool.cpp:1123
+#, fuzzy
+#| msgid "Shrink/grow path tweak"
+msgctxt "Undo"
 msgid "Shrink/grow path tweak"
 msgstr "Podešavanje smanjivanja/povećavanja staze"
 
 #: ../src/ui/tools/tweak-tool.cpp:1126
+#, fuzzy
+#| msgid "Attract/repel path tweak"
+msgctxt "Undo"
 msgid "Attract/repel path tweak"
 msgstr "Podešavanje privlačenja/odbijanja staze"
 
 #: ../src/ui/tools/tweak-tool.cpp:1129
+#, fuzzy
+#| msgid "Roughen path tweak"
+msgctxt "Undo"
 msgid "Roughen path tweak"
 msgstr "Podešavanje grubosti staze"
 
 #: ../src/ui/tools/tweak-tool.cpp:1132
+#, fuzzy
+#| msgid "Color paint tweak"
+msgctxt "Undo"
 msgid "Color paint tweak"
 msgstr "Podešavanje bojenja"
 
 #: ../src/ui/tools/tweak-tool.cpp:1135
+#, fuzzy
+#| msgid "Color jitter tweak"
+msgctxt "Undo"
 msgid "Color jitter tweak"
 msgstr "Podešavanje variranja boje"
 
 #: ../src/ui/tools/tweak-tool.cpp:1138
+#, fuzzy
+#| msgid "Blur tweak"
+msgctxt "Undo"
 msgid "Blur tweak"
 msgstr "Podešavanje zamućenosti"
 
@@ -36439,6 +37538,9 @@ msgid "Display options"
 msgstr "Opcije prikaza"
 
 #: ../src/ui/widget/canvas-grid.cpp:657
+#, fuzzy
+#| msgid "Create guide"
+msgctxt "Undo"
 msgid "Create guide"
 msgstr "Stvori vodilicu"
 
@@ -36534,6 +37636,13 @@ msgstr "Uputa:"
 msgid "Select a template"
 msgstr "Odaberi filtar"
 
+#: ../src/ui/widget/entity-entry.cpp:129 ../src/ui/widget/entity-entry.cpp:203
+#, fuzzy
+#| msgid "Document license updated"
+msgctxt "Undo"
+msgid "Document metadata updated"
+msgstr "Licenca dokumenta je aktualizirana"
+
 #: ../src/ui/widget/export-lists.cpp:156
 msgid "Add Export"
 msgstr "Dodaj izvoz"
@@ -36545,82 +37654,6 @@ msgstr "Sufiks"
 #: ../src/ui/widget/export-lists.cpp:166 ../share/ui/page-properties.glade:78
 msgid "Format"
 msgstr "Format"
-
-#: ../src/ui/widget/fill-style.cpp:306 ../src/ui/widget/paint-attribute.cpp:316
-msgid "Change fill rule"
-msgstr "Promijeni pravilo ispune"
-
-#: ../src/ui/widget/fill-style.cpp:379 ../src/ui/widget/fill-style.cpp:458
-#: ../src/ui/widget/paint-attribute.cpp:352
-msgid "Set fill color"
-msgstr "Postavi boju ispune"
-
-#: ../src/ui/widget/fill-style.cpp:379 ../src/ui/widget/fill-style.cpp:458
-#: ../src/ui/widget/paint-attribute.cpp:352
-msgid "Set stroke color"
-msgstr "Postavi boju linija"
-
-#: ../src/ui/widget/fill-style.cpp:449 ../src/ui/widget/paint-attribute.cpp:304
-#: ../src/ui/widget/selected-style.cpp:282
-msgid "Remove fill"
-msgstr "Ukloni ispunu"
-
-#: ../src/ui/widget/fill-style.cpp:449 ../src/ui/widget/paint-attribute.cpp:304
-#: ../src/ui/widget/selected-style.cpp:290
-msgid "Remove stroke"
-msgstr "Ulkoni liniju"
-
-#: ../src/ui/widget/fill-style.cpp:532 ../src/ui/widget/paint-attribute.cpp:394
-msgid "Set gradient on fill"
-msgstr "Postavi gradijent na ispunu"
-
-#: ../src/ui/widget/fill-style.cpp:532 ../src/ui/widget/paint-attribute.cpp:394
-msgid "Set gradient on stroke"
-msgstr "Postavi gradijent na liniju"
-
-#: ../src/ui/widget/fill-style.cpp:628 ../src/ui/widget/paint-attribute.cpp:406
-msgid "Set mesh on fill"
-msgstr "Postavi mrežu na ispunu"
-
-#: ../src/ui/widget/fill-style.cpp:628 ../src/ui/widget/paint-attribute.cpp:406
-msgid "Set mesh on stroke"
-msgstr "Postavi mrežu na liniju"
-
-#: ../src/ui/widget/fill-style.cpp:748 ../src/ui/widget/paint-attribute.cpp:370
-#: ../src/ui/widget/paint-attribute.cpp:382
-msgid "Set pattern on fill"
-msgstr "Postavi mustru na ispunu"
-
-#: ../src/ui/widget/fill-style.cpp:748 ../src/ui/widget/paint-attribute.cpp:370
-#: ../src/ui/widget/paint-attribute.cpp:382
-msgid "Set pattern on stroke"
-msgstr "Postavi mustru na liniju"
-
-#: ../src/ui/widget/fill-style.cpp:781 ../src/ui/widget/paint-attribute.cpp:467
-#: ../src/ui/widget/selected-style.cpp:67
-#: ../src/ui/widget/selected-style.cpp:298
-#: ../src/ui/widget/style-swatch.cpp:250
-msgid "Unset fill"
-msgstr "Poništi ispunu"
-
-#: ../src/ui/widget/fill-style.cpp:781 ../src/ui/widget/paint-attribute.cpp:467
-#: ../src/ui/widget/selected-style.cpp:68
-#: ../src/ui/widget/selected-style.cpp:314
-#: ../src/ui/widget/style-swatch.cpp:250
-msgid "Unset stroke"
-msgstr "Poništi liniju"
-
-#: ../src/ui/widget/fill-style.cpp:790
-#, fuzzy
-#| msgid "Set fill"
-msgid "Set fill"
-msgstr "Postavi ispunu"
-
-#: ../src/ui/widget/fill-style.cpp:790
-#, fuzzy
-#| msgid "Set stroke"
-msgid "Set stroke"
-msgstr "Postavi liniju"
 
 #: ../src/ui/widget/filter-effect-chooser.cpp:26
 msgctxt "BlendMode"
@@ -37810,8 +38843,18 @@ msgid "Reflected"
 msgstr "Reflektirano"
 
 #: ../src/ui/widget/gradient-editor.cpp:301
+#, fuzzy
+#| msgid "Rotate gradient"
+msgctxt "Undo"
 msgid "Rotate gradient"
 msgstr "Okreni gradijent"
+
+#: ../src/ui/widget/gradient-editor.cpp:310
+#, fuzzy
+#| msgid "Reverse gradient"
+msgctxt "Undo"
+msgid "Reverse gradient"
+msgstr "Preokreni gradijent"
 
 #: ../src/ui/widget/gradient-selector.cpp:63
 #: ../src/ui/widget/gradient-selector.cpp:187
@@ -37830,12 +38873,20 @@ msgstr "Izbriši nekorišteni gradijent"
 msgid "Edit gradient"
 msgstr "Uredi gradijent"
 
+#: ../src/ui/widget/gradient-selector.cpp:152
+#: ../share/ui/dialog-swatches.glade:129
+msgid "Delete swatch"
+msgstr "Izbriši paletu boja"
+
 #: ../src/ui/widget/gradient-selector.cpp:176
 #: ../src/ui/widget/paint-selector.cpp:154
 msgid "Swatch"
 msgstr "Varijanta boje"
 
 #: ../src/ui/widget/gradient-selector.cpp:210
+#, fuzzy
+#| msgid "Rename gradient"
+msgctxt "Undo"
 msgid "Rename gradient"
 msgstr "Preimenuj gradijent"
 
@@ -37857,22 +38908,37 @@ msgid "Change Image"
 msgstr "Promijeni sliku"
 
 #: ../src/ui/widget/image-properties.cpp:74
+#, fuzzy
+#| msgid "Change image"
+msgctxt "Undo"
 msgid "Change image"
 msgstr "Promijeni sliku"
 
 #: ../src/ui/widget/image-properties.cpp:88
+#, fuzzy
+#| msgid "Set image rendering option"
+msgctxt "Undo"
 msgid "Set image rendering option"
 msgstr "Postavi opcije za iscrtavanje slike"
 
 #: ../src/ui/widget/image-properties.cpp:96
+#, fuzzy
+#| msgid "Preserve image aspect ratio"
+msgctxt "Undo"
 msgid "Preserve image aspect ratio"
 msgstr "Zadrži omjer slike"
 
 #: ../src/ui/widget/image-properties.cpp:145
+#, fuzzy
+#| msgid "Embed image"
+msgctxt "Undo"
 msgid "Embed image"
 msgstr "Ugradi sliku"
 
 #: ../src/ui/widget/image-properties.cpp:159
+#, fuzzy
+#| msgid "Set image DPI"
+msgctxt "Undo"
 msgid "Set image DPI"
 msgstr "Postavi DPI slike"
 
@@ -37905,18 +38971,30 @@ msgid "Lock or unlock current layer"
 msgstr "Zaključaj ili otključaj aktualni sloj"
 
 #: ../src/ui/widget/layer-selector.cpp:208
+#, fuzzy
+#| msgid "Lock layer"
+msgctxt "Undo"
 msgid "Lock layer"
 msgstr "Zaključaj sloj"
 
 #: ../src/ui/widget/layer-selector.cpp:208
+#, fuzzy
+#| msgid "Unlock layer"
+msgctxt "Undo"
 msgid "Unlock layer"
 msgstr "Otključaj sloj"
 
 #: ../src/ui/widget/layer-selector.cpp:217
+#, fuzzy
+#| msgid "Hide layer"
+msgctxt "Undo"
 msgid "Hide layer"
 msgstr "Sakrij sloj"
 
 #: ../src/ui/widget/layer-selector.cpp:217
+#, fuzzy
+#| msgid "Unhide layer"
+msgctxt "Undo"
 msgid "Unhide layer"
 msgstr "Prikaži sloj"
 
@@ -37930,6 +39008,9 @@ msgid "Other"
 msgstr "Drugo"
 
 #: ../src/ui/widget/licensor.cpp:71
+#, fuzzy
+#| msgid "Document license updated"
+msgctxt "Undo"
 msgid "Document license updated"
 msgstr "Licenca dokumenta je aktualizirana"
 
@@ -38005,14 +39086,6 @@ msgstr "Odaberi zasićenost boje"
 msgid "lock hue angles for colors set"
 msgstr ""
 
-#: ../src/ui/widget/object-composite-settings.cpp:124
-msgid "Change blur/blend filter"
-msgstr "Promijeni filtar zamućivanja/stapanja"
-
-#: ../src/ui/widget/object-composite-settings.cpp:185
-msgid "Change isolation"
-msgstr "Promijeni izoliranost"
-
 #. TRANSLATORS: "US" is an abbreviation for United States.
 #: ../src/ui/widget/page-properties.cpp:55
 #, fuzzy
@@ -38036,6 +39109,10 @@ msgstr "Drugo"
 #: ../src/ui/widget/page-properties.cpp:150
 msgid "Border and shadow color"
 msgstr "Boja ruba i sjene"
+
+#: ../src/ui/widget/page-properties.cpp:151
+msgid "Desk color"
+msgstr "Boja radne površine"
 
 #: ../src/ui/widget/page-selector.cpp:32
 msgid "Move to previous page"
@@ -38064,154 +39141,283 @@ msgid "Stroke"
 msgstr "Linija"
 
 #: ../src/ui/widget/paint-attribute.cpp:98
+#, fuzzy
+#| msgid "Hide object"
+msgctxt "Undo"
 msgid "Hide object"
 msgstr "Sakrij objekt"
 
 #: ../src/ui/widget/paint-attribute.cpp:98
+#, fuzzy
+#| msgid "Unhide object"
+msgctxt "Undo"
 msgid "Unhide object"
 msgstr "Prikaži objekt"
 
 #: ../src/ui/widget/paint-attribute.cpp:219
-#: ../src/ui/widget/paint-attribute.cpp:228
+#: ../src/ui/widget/paint-attribute.cpp:231
 #, fuzzy
 #| msgid "Set mesh on fill"
+msgctxt "Undo"
 msgid "Set swatch on fill"
 msgstr "Postavi mrežu na ispunu"
 
 #: ../src/ui/widget/paint-attribute.cpp:219
-#: ../src/ui/widget/paint-attribute.cpp:228
+#: ../src/ui/widget/paint-attribute.cpp:231
 #, fuzzy
 #| msgid "Set mesh on stroke"
+msgctxt "Undo"
 msgid "Set swatch on stroke"
 msgstr "Postavi mrežu na liniju"
 
 #: ../src/ui/widget/paint-attribute.cpp:224
 #: ../src/ui/widget/swatch-selector.cpp:64
+#, fuzzy
+#| msgid "Change swatch color"
+msgctxt "Undo"
 msgid "Change swatch color"
 msgstr "Promijeni boju palete boja"
 
-#: ../src/ui/widget/paint-attribute.cpp:237
+#: ../src/ui/widget/paint-attribute.cpp:242
 #, fuzzy
 #| msgid "Pin swatch"
+msgctxt "Undo"
 msgid "Rename swatch"
 msgstr "Prikvači paletu boja"
 
-#: ../src/ui/widget/paint-attribute.cpp:269 ../share/ui/paint-inherit.ui:57
+#: ../src/ui/widget/paint-attribute.cpp:274 ../share/ui/paint-inherit.ui:57
 #, fuzzy
 #| msgid "Fill Paint"
 msgid "Fill paint"
 msgstr "Boja ispune"
 
-#: ../src/ui/widget/paint-attribute.cpp:269 ../share/ui/paint-inherit.ui:66
+#: ../src/ui/widget/paint-attribute.cpp:274 ../share/ui/paint-inherit.ui:66
 #, fuzzy
 #| msgid "Stroke _paint"
 msgid "Stroke paint"
 msgstr "Boja _linije"
 
-#: ../src/ui/widget/paint-attribute.cpp:280
+#: ../src/ui/widget/paint-attribute.cpp:285
 #, fuzzy
 #| msgid "Add filter"
 msgid "Add fill"
 msgstr "Dodaj filtar"
 
-#: ../src/ui/widget/paint-attribute.cpp:280
+#: ../src/ui/widget/paint-attribute.cpp:285
 #, fuzzy
 #| msgid "stroke"
 msgid "Add stroke"
 msgstr "linija"
 
-#: ../src/ui/widget/paint-attribute.cpp:281
+#: ../src/ui/widget/paint-attribute.cpp:286
 #, fuzzy
 #| msgctxt "Fill and stroke"
 #| msgid "No stroke"
 msgid "No stroke"
 msgstr "Bez linije"
 
-#: ../src/ui/widget/paint-attribute.cpp:456
+#: ../src/ui/widget/paint-attribute.cpp:309
+#: ../src/ui/widget/selected-style.cpp:282
+#, fuzzy
+#| msgid "Remove fill"
+msgctxt "Undo"
+msgid "Remove fill"
+msgstr "Ukloni ispunu"
+
+#: ../src/ui/widget/paint-attribute.cpp:309
+#: ../src/ui/widget/selected-style.cpp:290
+#, fuzzy
+#| msgid "Remove stroke"
+msgctxt "Undo"
+msgid "Remove stroke"
+msgstr "Ulkoni liniju"
+
+#: ../src/ui/widget/paint-attribute.cpp:321
+#, fuzzy
+#| msgid "Change fill rule"
+msgctxt "Undo"
+msgid "Change fill rule"
+msgstr "Promijeni pravilo ispune"
+
+#: ../src/ui/widget/paint-attribute.cpp:357
+#, fuzzy
+#| msgid "Set fill color"
+msgctxt "Undo"
+msgid "Set fill color"
+msgstr "Postavi boju ispune"
+
+#: ../src/ui/widget/paint-attribute.cpp:357
+#, fuzzy
+#| msgid "Set stroke color"
+msgctxt "Undo"
+msgid "Set stroke color"
+msgstr "Postavi boju linija"
+
+#: ../src/ui/widget/paint-attribute.cpp:375
+#: ../src/ui/widget/paint-attribute.cpp:387
+#, fuzzy
+#| msgid "Set pattern on fill"
+msgctxt "Undo"
+msgid "Set pattern on fill"
+msgstr "Postavi mustru na ispunu"
+
+#: ../src/ui/widget/paint-attribute.cpp:375
+#: ../src/ui/widget/paint-attribute.cpp:387
+#, fuzzy
+#| msgid "Set pattern on stroke"
+msgctxt "Undo"
+msgid "Set pattern on stroke"
+msgstr "Postavi mustru na liniju"
+
+#: ../src/ui/widget/paint-attribute.cpp:399
+#, fuzzy
+#| msgid "Set gradient on fill"
+msgctxt "Undo"
+msgid "Set gradient on fill"
+msgstr "Postavi gradijent na ispunu"
+
+#: ../src/ui/widget/paint-attribute.cpp:399
+#, fuzzy
+#| msgid "Set gradient on stroke"
+msgctxt "Undo"
+msgid "Set gradient on stroke"
+msgstr "Postavi gradijent na liniju"
+
+#: ../src/ui/widget/paint-attribute.cpp:411
+#, fuzzy
+#| msgid "Set mesh on fill"
+msgctxt "Undo"
+msgid "Set mesh on fill"
+msgstr "Postavi mrežu na ispunu"
+
+#: ../src/ui/widget/paint-attribute.cpp:411
+#, fuzzy
+#| msgid "Set mesh on stroke"
+msgctxt "Undo"
+msgid "Set mesh on stroke"
+msgstr "Postavi mrežu na liniju"
+
+#: ../src/ui/widget/paint-attribute.cpp:461
 #, fuzzy
 #| msgid "Invert fill"
+msgctxt "Undo"
 msgid "Inherit fill"
 msgstr "Invertiraj ispunu"
 
-#: ../src/ui/widget/paint-attribute.cpp:456
+#: ../src/ui/widget/paint-attribute.cpp:461
 #, fuzzy
 #| msgid "Invert stroke"
+msgctxt "Undo"
 msgid "Inherit stroke"
 msgstr "Invertiraj liniju"
 
-#: ../src/ui/widget/paint-attribute.cpp:492
+#: ../src/ui/widget/paint-attribute.cpp:472
+#: ../src/ui/widget/selected-style.cpp:298
+#, fuzzy
+#| msgid "Unset fill"
+msgctxt "Undo"
+msgid "Unset fill"
+msgstr "Poništi ispunu"
+
+#: ../src/ui/widget/paint-attribute.cpp:472
+#: ../src/ui/widget/selected-style.cpp:314
+#, fuzzy
+#| msgid "Unset stroke"
+msgctxt "Undo"
+msgid "Unset stroke"
+msgstr "Poništi liniju"
+
+#: ../src/ui/widget/paint-attribute.cpp:497
 #, fuzzy
 #| msgid "Fill opacity:"
+msgctxt "Undo"
 msgid "Set fill opacity"
 msgstr "Neprozirnost ispune:"
 
-#: ../src/ui/widget/paint-attribute.cpp:492
+#: ../src/ui/widget/paint-attribute.cpp:497
 #, fuzzy
 #| msgid "Stroke opacity:"
+msgctxt "Undo"
 msgid "Set stroke opacity"
 msgstr "Neprozirnost linije:"
 
-#: ../src/ui/widget/paint-attribute.cpp:628
+#: ../src/ui/widget/paint-attribute.cpp:633
 #, fuzzy
 #| msgid "Set markers"
+msgctxt "Undo"
 msgid "Set marker"
 msgstr "Postavi markere"
 
-#: ../src/ui/widget/paint-attribute.cpp:660
+#: ../src/ui/widget/paint-attribute.cpp:665
 #: ../src/ui/widget/stroke-style.cpp:985
+#, fuzzy
+#| msgid "Set stroke width"
+msgctxt "Undo"
 msgid "Set stroke width"
 msgstr "Postavi debljinu linije"
 
-#: ../src/ui/widget/paint-attribute.cpp:674
+#: ../src/ui/widget/paint-attribute.cpp:679
 #, fuzzy
 #| msgid "Set stroke width"
+msgctxt "Undo"
 msgid "Set stroke unit"
 msgstr "Postavi debljinu linije"
 
-#: ../src/ui/widget/paint-attribute.cpp:696
+#: ../src/ui/widget/paint-attribute.cpp:701
 #: ../src/ui/widget/stroke-style.cpp:1098
+#, fuzzy
+#| msgid "Set stroke style"
+msgctxt "Undo"
 msgid "Set stroke style"
 msgstr "Postavi stil linije"
 
-#: ../src/ui/widget/paint-attribute.cpp:704
+#: ../src/ui/widget/paint-attribute.cpp:709
 #: ../src/ui/widget/stroke-style.cpp:1049
+#, fuzzy
+#| msgid "Set stroke miter"
+msgctxt "Undo"
 msgid "Set stroke miter"
 msgstr "Postavi tupi kut linije"
 
-#: ../src/ui/widget/paint-attribute.cpp:710
+#: ../src/ui/widget/paint-attribute.cpp:715
 #: ../src/ui/widget/selected-style.cpp:903
 #: ../src/ui/widget/stroke-style.cpp:257 ../src/ui/widget/style-swatch.cpp:259
 #: ../src/ui/widget/style-swatch.cpp:262
 msgid "Hairline"
 msgstr "Tanka linija"
 
-#: ../src/ui/widget/paint-attribute.cpp:758
+#: ../src/ui/widget/paint-attribute.cpp:763
 #, fuzzy
 #| msgid "Set stroke dash"
+msgctxt "Undo"
 msgid "Set stroke dash pattern"
 msgstr "Postavi crticu linije"
 
-#: ../src/ui/widget/paint-attribute.cpp:787
+#: ../src/ui/widget/paint-attribute.cpp:792
 #, fuzzy
 #| msgid "Global opacity"
+msgctxt "Undo"
 msgid "Clear opacity"
 msgstr "Globalna neprozirnost"
 
-#: ../src/ui/widget/paint-attribute.cpp:787
+#: ../src/ui/widget/paint-attribute.cpp:792
 #, fuzzy
 #| msgid "Stroke opacity:"
+msgctxt "Undo"
 msgid "Set opacity"
 msgstr "Neprozirnost linije:"
 
-#: ../src/ui/widget/paint-attribute.cpp:804
+#: ../src/ui/widget/paint-attribute.cpp:809
 #, fuzzy
 #| msgid "Change blend mode"
+msgctxt "Undo"
 msgid "Clear blending mode"
 msgstr "Promijeni način stapanja"
 
-#: ../src/ui/widget/paint-attribute.cpp:804
+#: ../src/ui/widget/paint-attribute.cpp:809
 #, fuzzy
 #| msgid "Change blend mode"
+msgctxt "Undo"
 msgid "Set blending mode"
 msgstr "Promijeni način stapanja"
 
@@ -38489,6 +39695,7 @@ msgstr ""
 #: ../src/ui/widget/recolor-art.cpp:247
 #, fuzzy
 #| msgid "Change gradient stop color"
+msgctxt "Undo"
 msgid "Change item color"
 msgstr "Promijeni kontrolnu točku gradijenta"
 
@@ -38500,15 +39707,18 @@ msgstr "<b>Jednobojno</b>"
 
 #: ../src/ui/widget/recolor-art.cpp:429
 #, fuzzy
-#| msgid "Change swatch color"
-msgid "changed Item color"
-msgstr "Promijeni boju palete boja"
-
-#: ../src/ui/widget/recolor-art.cpp:429
-#, fuzzy
 #| msgid "Remove item"
+msgctxt "Undo"
 msgid "Recolor items"
 msgstr "Ukloni element"
+
+#: ../src/ui/widget/registered-widget.cpp:452
+#: ../src/ui/widget/registered-widget.cpp:463
+#, fuzzy
+#| msgid "Document cleanup"
+msgctxt "Undo"
+msgid "Document color changed"
+msgstr "Čišćenje dokumenta"
 
 #: ../src/ui/widget/registered-widget.cpp:615
 msgid "Distance:"
@@ -38582,6 +39792,14 @@ msgstr "Bez linije, srednji klik za crnu liniju"
 #: ../src/ui/widget/selected-style.cpp:68 ../src/ui/widget/style-swatch.cpp:248
 msgid "<b>Unset</b>"
 msgstr "<b>Ukloni</b>"
+
+#: ../src/ui/widget/selected-style.cpp:67 ../src/ui/widget/style-swatch.cpp:250
+msgid "Unset fill"
+msgstr "Poništi ispunu"
+
+#: ../src/ui/widget/selected-style.cpp:68 ../src/ui/widget/style-swatch.cpp:250
+msgid "Unset stroke"
+msgstr "Poništi liniju"
 
 #: ../src/ui/widget/selected-style.cpp:69
 #: ../src/ui/widget/selected-style.cpp:70
@@ -38671,54 +39889,93 @@ msgstr "Ispuna:"
 
 #: ../src/ui/widget/selected-style.cpp:322
 #: ../src/ui/widget/selected-style.cpp:330
+#, fuzzy
+#| msgid "Make fill opaque"
+msgctxt "Undo"
 msgid "Make fill opaque"
 msgstr "Učini ispunu neprozirnom"
 
 #: ../src/ui/widget/selected-style.cpp:339
+#, fuzzy
+#| msgid "Apply last set color to fill"
+msgctxt "Undo"
 msgid "Apply last set color to fill"
 msgstr "Primijeni zadnje postavljenu boju na ispunu"
 
 #: ../src/ui/widget/selected-style.cpp:348
+#, fuzzy
+#| msgid "Apply last set color to stroke"
+msgctxt "Undo"
 msgid "Apply last set color to stroke"
 msgstr "Primijeni zadnje postavljenu boju na liniju"
 
 #: ../src/ui/widget/selected-style.cpp:356
+#, fuzzy
+#| msgid "Apply last selected color to fill"
+msgctxt "Undo"
 msgid "Apply last selected color to fill"
 msgstr "Primijeni zadnje odabranu boju na ispunu"
 
 #: ../src/ui/widget/selected-style.cpp:364
+#, fuzzy
+#| msgid "Apply last selected color to stroke"
+msgctxt "Undo"
 msgid "Apply last selected color to stroke"
 msgstr "Primijeni zadnje odabranu boju na potez"
 
 #: ../src/ui/widget/selected-style.cpp:381
+#, fuzzy
+#| msgid "Invert fill"
+msgctxt "Undo"
 msgid "Invert fill"
 msgstr "Invertiraj ispunu"
 
 #: ../src/ui/widget/selected-style.cpp:396
+#, fuzzy
+#| msgid "Invert stroke"
+msgctxt "Undo"
 msgid "Invert stroke"
 msgstr "Invertiraj liniju"
 
 #: ../src/ui/widget/selected-style.cpp:405
+#, fuzzy
+#| msgid "White fill"
+msgctxt "Undo"
 msgid "White fill"
 msgstr "Bijela ispuna"
 
 #: ../src/ui/widget/selected-style.cpp:414
+#, fuzzy
+#| msgid "White stroke"
+msgctxt "Undo"
 msgid "White stroke"
 msgstr "Bijela linija"
 
 #: ../src/ui/widget/selected-style.cpp:423
+#, fuzzy
+#| msgid "Black fill"
+msgctxt "Undo"
 msgid "Black fill"
 msgstr "Crna ispuna"
 
 #: ../src/ui/widget/selected-style.cpp:432
+#, fuzzy
+#| msgid "Black stroke"
+msgctxt "Undo"
 msgid "Black stroke"
 msgstr "Crna linija"
 
 #: ../src/ui/widget/selected-style.cpp:472
+#, fuzzy
+#| msgid "Paste fill"
+msgctxt "Undo"
 msgid "Paste fill"
 msgstr "Zalijepi ispunu"
 
 #: ../src/ui/widget/selected-style.cpp:472
+#, fuzzy
+#| msgid "Paste stroke"
+msgctxt "Undo"
 msgid "Paste stroke"
 msgstr "Zalijepi liniju"
 
@@ -38809,6 +40066,9 @@ msgid "<b>Stroke Width</b>"
 msgstr "Debljina linije"
 
 #: ../src/ui/widget/selected-style.cpp:706
+#, fuzzy
+#| msgid "Change stroke width"
+msgctxt "Undo"
 msgid "Change stroke width"
 msgstr "Promijeni debljinu linije"
 
@@ -38870,6 +40130,10 @@ msgid "100% (Opaque)"
 msgstr "100 % (neprozirno)"
 
 #: ../src/ui/widget/selected-style.cpp:1043
+#: ../src/ui/widget/selected-style.cpp:1093
+#, fuzzy
+#| msgid "Adjust alpha"
+msgctxt "Undo"
 msgid "Adjust alpha"
 msgstr "Podesi transparentnost"
 
@@ -38885,6 +40149,10 @@ msgstr ""
 "za podešavanje zasićenosti, bez modifikatora za podešavanje nijanse"
 
 #: ../src/ui/widget/selected-style.cpp:1050
+#: ../src/ui/widget/selected-style.cpp:1096
+#, fuzzy
+#| msgid "Adjust saturation"
+msgctxt "Undo"
 msgid "Adjust saturation"
 msgstr "Podesi zasićenost"
 
@@ -38900,6 +40168,10 @@ msgstr ""
 "podešavanje transparentnosti, bez modifikatora za podešavanje nijanse"
 
 #: ../src/ui/widget/selected-style.cpp:1057
+#: ../src/ui/widget/selected-style.cpp:1099
+#, fuzzy
+#| msgid "Adjust lightness"
+msgctxt "Undo"
 msgid "Adjust lightness"
 msgstr "Podesi osvijetljenost"
 
@@ -38915,6 +40187,10 @@ msgstr ""
 "podešavanje transparentnosti, bez modifikatora za podešavanje nijanse"
 
 #: ../src/ui/widget/selected-style.cpp:1064
+#: ../src/ui/widget/selected-style.cpp:1102
+#, fuzzy
+#| msgid "Adjust hue"
+msgctxt "Undo"
 msgid "Adjust hue"
 msgstr "Podesi nijansu"
 
@@ -38931,6 +40207,9 @@ msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:1167
 #: ../src/ui/widget/selected-style.cpp:1179
+#, fuzzy
+#| msgid "Adjust stroke width"
+msgctxt "Undo"
 msgid "Adjust stroke width"
 msgstr "Podesi debljinu linije"
 
@@ -39032,14 +40311,23 @@ msgid "End Markers are drawn on the last node of a path or shape"
 msgstr "Markeri kraja se crtaju na zadnjem čvoru staze ili oblika"
 
 #: ../src/ui/widget/stroke-style.cpp:589
+#, fuzzy
+#| msgid "Set markers"
+msgctxt "Undo"
 msgid "Set markers"
 msgstr "Postavi markere"
 
 #: ../src/ui/widget/stroke-style.cpp:637
+#, fuzzy
+#| msgid "Remove hairline stroke"
+msgctxt "Undo"
 msgid "Remove hairline stroke"
 msgstr "Ulkoni tanke linije"
 
 #: ../src/ui/widget/stroke-style.cpp:1027
+#, fuzzy
+#| msgid "Set stroke dash"
+msgctxt "Undo"
 msgid "Set stroke dash"
 msgstr "Postavi crticu linije"
 
@@ -39155,10 +40443,16 @@ msgid "The content of the shape"
 msgstr "Krajnji položaj suženja"
 
 #: ../src/ui/widget/swatch-editor.cpp:53
+#, fuzzy
+#| msgid "Removed unused swatches"
+msgctxt "Undo"
 msgid "Removed unused swatches"
 msgstr "Nekorišteni uzorci boja su uklonjeni"
 
-#: ../src/ui/widget/swatch-editor.cpp:417 ../share/ui/dialog-swatches.glade:138
+#: ../src/ui/widget/swatch-editor.cpp:417
+#, fuzzy
+#| msgid "Import swatches"
+msgctxt "Undo"
 msgid "Import swatches"
 msgstr "Uvezi uzorke boja"
 
@@ -39185,10 +40479,6 @@ msgstr "Otvori dokument …"
 #: ../src/ui/widget/template-list.cpp:115
 msgid "<new template>"
 msgstr "<novi predložak>"
-
-#: ../src/ui/widget/textpath-popover.cpp:61
-msgid "Update textpath startOffset"
-msgstr ""
 
 #: ../src/util/font-collections.h:35
 msgid "Recently Used Fonts"
@@ -39878,14 +41168,23 @@ msgid "Symbols and Pictographs Extended-A"
 msgstr "Simboli i piktogrami prošireno-A"
 
 #: ../src/vanishing-point.cpp:113
+#, fuzzy
+#| msgid "Split vanishing points"
+msgctxt "Undo"
 msgid "Split vanishing points"
 msgstr "Razdvoji točke nestajanja"
 
 #: ../src/vanishing-point.cpp:159
+#, fuzzy
+#| msgid "Merge vanishing points"
+msgctxt "Undo"
 msgid "Merge vanishing points"
 msgstr "Sjedini točke nestajanja"
 
 #: ../src/vanishing-point.cpp:226
+#, fuzzy
+#| msgid "3D box: Move vanishing point"
+msgctxt "Undo"
 msgid "3D box: Move vanishing point"
 msgstr "3D kutija: pomakni točku nestajanja"
 
@@ -39936,6 +41235,9 @@ msgstr[2] ""
 "sa <b>Shift</b> za rastavljanje"
 
 #: ../src/widgets/sp-attribute-widget.cpp:222
+#, fuzzy
+#| msgid "Set attribute"
+msgctxt "Undo"
 msgid "Set attribute"
 msgstr "Postavi atribut"
 
@@ -40416,6 +41718,10 @@ msgstr "Postavi boju ispune iz palete boja"
 msgid "New swatch"
 msgstr "Prikvači paletu boja"
 
+#: ../share/ui/dialog-swatches.glade:138
+msgid "Import swatches"
+msgstr "Uvezi uzorke boja"
+
 #: ../share/ui/dialog-swatches.glade:151
 #, fuzzy
 #| msgid "Show color labels"
@@ -40848,6 +42154,10 @@ msgstr "Novi čvor za tekst"
 #: ../share/ui/dialog-xml.glade:52
 msgid "Duplicate node"
 msgstr "Dupliciraj čvor"
+
+#: ../share/ui/dialog-xml.glade:61
+msgid "Delete node"
+msgstr "Izbriši čvor"
 
 #: ../share/ui/dialog-xml.glade:70
 msgid "Unindent node"
@@ -41563,6 +42873,10 @@ msgstr "Usmjeri duž staze"
 msgid "Fixed specified angle"
 msgstr "Fiksiran određeni kut"
 
+#: ../share/ui/marker-popup.glade:290
+msgid "Flip marker horizontally"
+msgstr "Preokreni marker vodoravno"
+
 #: ../share/ui/marker-popup.glade:300
 #, fuzzy
 #| msgid "Fixed angle:"
@@ -42026,6 +43340,10 @@ msgstr "Prikaži velike etikete stranica"
 msgid "Show the big page labels below the page border."
 msgstr "Prikaži velike etikete stranica ispod ruba stranice."
 
+#: ../share/ui/page-properties.glade:876
+msgid "Clip to page"
+msgstr "Isijeci na stranicu"
+
 #: ../share/ui/page-properties.glade:878
 msgid "Anything that is not on a page will not be displayed"
 msgstr "Sve što se ne nalazi na stranici se neće prikazati"
@@ -42192,6 +43510,18 @@ msgstr "Poravnaj gornje rubove objekata s donjim rubom sidra"
 #| msgid "Distribute text anchors vertically"
 msgid "Align text anchors vertically"
 msgstr "Raspodijeli tekstualna sidra okomito"
+
+#: ../share/ui/align-and-distribute.ui:413
+msgid "Align"
+msgstr "Poravnaj"
+
+#: ../share/ui/align-and-distribute.ui:635
+msgid "Distribute"
+msgstr "Raspodijeli"
+
+#: ../share/ui/align-and-distribute.ui:777
+msgid "Rearrange"
+msgstr "Promijeni raspored"
 
 #: ../share/ui/align-and-distribute.ui:801
 #, fuzzy
@@ -42885,6 +44215,14 @@ msgstr "_Spusti"
 msgid "Lower to _Bottom"
 msgstr "Spusti na _dno"
 
+#: ../share/ui/menus.ui:904
+msgid "Rotate 90° CW"
+msgstr "Okreni za 90 ° nadesno"
+
+#: ../share/ui/menus.ui:910
+msgid "Rotate 90° CCW"
+msgstr "Okreni za 90 ° nalijevo"
+
 #: ../share/ui/menus.ui:916
 msgid "Flip _Horizontal"
 msgstr "Preokreni _vodoravno"
@@ -43208,6 +44546,16 @@ msgstr "filtri"
 #| msgid "Edit profile"
 msgid "Edit filter"
 msgstr "Uredi profil"
+
+#: ../share/ui/object-properties.ui:333 ../share/ui/paint-attribute.ui:164
+msgid "Remove filter"
+msgstr "Ukloni filtar"
+
+#: ../share/ui/object-properties.ui:341 ../share/ui/paint-attribute.ui:172
+#, fuzzy
+#| msgid "Add filter"
+msgid "Add blur filter"
+msgstr "Dodaj filtar"
 
 #. Title for "Live path effects". It should be kept short or else it will push content.
 #: ../share/ui/object-properties.ui:355
@@ -43671,6 +45019,14 @@ msgstr "Por_avnaj i raspodijeli …"
 #| msgid "Preferences"
 msgid "Preferences..."
 msgstr "Osobitosti"
+
+#: ../share/ui/toolbar-connector.ui:30
+msgid "Make connectors avoid selected objects"
+msgstr "Spojnice zaobilaze odabrane objekte"
+
+#: ../share/ui/toolbar-connector.ui:45
+msgid "Make connectors ignore selected objects"
+msgstr "Spojnice ne zaobilaze odabrane objekte"
 
 #: ../share/ui/toolbar-connector.ui:60
 msgid "Make connector orthogonal or polyline"
@@ -54953,6 +56309,243 @@ msgstr "Pola visine fonta"
 msgid "Percentage"
 msgstr "Postotak"
 
+#~ msgid "Change gradient stop color"
+#~ msgstr "Promijeni kontrolnu točku gradijenta"
+
+#~ msgid "Invert gradient colors"
+#~ msgstr "Invertiraj boje gradijenta"
+
+#~ msgid "Fixup broken links"
+#~ msgstr "Popravi pokidane poveznice"
+
+#~ msgid "Change bool parameter"
+#~ msgstr "Promijeni logički parametar"
+
+#~ msgid "Change color button parameter"
+#~ msgstr "Promijeni parametar gumba za boje"
+
+#~ msgid "Change enumeration parameter"
+#~ msgstr "Promijeni parametar nabrajanja"
+
+#~ msgid "Change font button parameter"
+#~ msgstr "Promijeni parametar gumba za font"
+
+#~ msgid "Change point parameter"
+#~ msgstr "Promijeni parametar točke"
+
+#~ msgid "Change random parameter"
+#~ msgstr "Promijeni parametar slučajnosti"
+
+#, fuzzy
+#~| msgid "Bump"
+#~ msgid "up"
+#~ msgstr "Neravnina"
+
+#, fuzzy
+#~| msgid "Kern down"
+#~ msgid "down"
+#~ msgstr "Podreži manje"
+
+#~ msgid "Change text parameter"
+#~ msgstr "Promijeni parametar teksta"
+
+#~ msgid "Change togglebutton parameter"
+#~ msgstr "Promijeni parametar gumba za uključavanje"
+
+#~ msgid "Change vector parameter"
+#~ msgstr "Promijeni parametar vektora"
+
+#~ msgid "Change unit parameter"
+#~ msgstr "Promijeni parametar jedinice"
+
+#~ msgid "Toggle vanishing point"
+#~ msgstr "Uključi/Isključi točku nestajanja"
+
+#~ msgid "Toggle multiple vanishing points"
+#~ msgstr "Uključi/Isključi višestruke točke nestajanja"
+
+#~ msgid "Set marker orientation"
+#~ msgstr "Postavi smjer markera"
+
+#~ msgid "Set marker size"
+#~ msgstr "Postavi veličinu markera"
+
+#~ msgid "Set marker scale with stroke"
+#~ msgstr "Postavi skaliranje markera s linijom"
+
+#~ msgid "Set marker offset"
+#~ msgstr "Postavi odmak markera"
+
+#~ msgid "Set marker uniform scaling"
+#~ msgstr "Postavi marker za proporcionalno skaliranje"
+
+#, fuzzy
+#~| msgid "Stroke opacity:"
+#~ msgid "Set marker opacity"
+#~ msgstr "Neprozirnost linije:"
+
+#~ msgctxt "Undo action"
+#~ msgid "Raise"
+#~ msgstr "Digni"
+
+#~ msgctxt "Undo action"
+#~ msgid "Lower"
+#~ msgstr "Spusti"
+
+#~ msgctxt "Action"
+#~ msgid "Clone"
+#~ msgstr "Klon"
+
+#~ msgid "Grow"
+#~ msgstr "Povećaj"
+
+#~ msgid "Shrink"
+#~ msgstr "Smanji"
+
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Duplicate node"
+#~ msgstr "Dupliciraj čvor"
+
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Delete node"
+#~ msgstr "Izbriši čvor"
+
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Raise node"
+#~ msgstr "Digni čvor"
+
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Lower node"
+#~ msgstr "Spusti čvor"
+
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Indent node"
+#~ msgstr "Uvuci čvor"
+
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Unindent node"
+#~ msgstr "Izvuci čvor"
+
+#~ msgid "Retract handles"
+#~ msgstr "Uvuci ručke"
+
+#~ msgid "Make segments curves"
+#~ msgstr "Pretvori segmente u krivulje"
+
+#~ msgid "Add nodes"
+#~ msgstr "Dodaj čvorove"
+
+#~ msgid "Add extremum nodes"
+#~ msgstr "Dodaj čvorove ekstrema"
+
+#~ msgid "Duplicate nodes"
+#~ msgstr "Dupliciraj čvorove"
+
+#~ msgid "Copy nodes"
+#~ msgstr "Kopiraj čvorove"
+
+#~ msgid "Join nodes"
+#~ msgstr "Poveži čvorove"
+
+#~ msgid "Break nodes"
+#~ msgstr "Rastavi čvorove"
+
+#~ msgid "Delete nodes"
+#~ msgstr "Izbriši čvorove"
+
+#~ msgid "Move nodes"
+#~ msgstr "Pomakni čvorove"
+
+#~ msgid "Move nodes horizontally"
+#~ msgstr "Pomakni čvorove vodoravno"
+
+#~ msgid "Move nodes vertically"
+#~ msgstr "Pomakni čvorove okomito"
+
+#~ msgid "Rotate nodes"
+#~ msgstr "Okreni čvorove"
+
+#~ msgid "Scale nodes uniformly"
+#~ msgstr "Skaliraj čvorove proporcionalno"
+
+#~ msgid "Scale nodes"
+#~ msgstr "Skaliraj čvorove"
+
+#~ msgid "Scale nodes horizontally"
+#~ msgstr "Skaliraj čvorove vodoravno"
+
+#~ msgid "Scale nodes vertically"
+#~ msgstr "Skaliraj čvorove okomito"
+
+#~ msgid "Skew nodes horizontally"
+#~ msgstr "Ukosi čvorove vodoravno"
+
+#~ msgid "Skew nodes vertically"
+#~ msgstr "Ukosi čvorove okomito"
+
+#~ msgid "Flip nodes horizontally"
+#~ msgstr "Preokreni čvorova vodoravno"
+
+#~ msgid "Flip nodes vertically"
+#~ msgstr "Preokreni čvorova okomito"
+
+#~ msgid "Add node"
+#~ msgstr "Dodaj čvor"
+
+#~ msgid "Scale handle"
+#~ msgstr "Skaliraj ručku"
+
+#~ msgid "Rotate handle"
+#~ msgstr "Okreni ručku"
+
+#~ msgid "Cycle node type"
+#~ msgstr "Prolistaj vrste čvorova"
+
+#~ msgid "Drag handle"
+#~ msgstr "Izvuci ručku"
+
+#~ msgid "Retract handle"
+#~ msgstr "Uvuci ručku"
+
+#~ msgid "3D Box: Change perspective (angle of infinite axis)"
+#~ msgstr "3D kutija: promijeni perspektivu (kut beskonačnih osi)"
+
+#~ msgid "Set connector type: orthogonal"
+#~ msgstr "Postavi vrstu spojnica: okomito"
+
+#~ msgid "Set connector type: polyline"
+#~ msgstr "Postavi vrstu spojnica: polilinija"
+
+#~ msgid "Change connector curvature"
+#~ msgstr "Promijeni zakrivljenost spojnica"
+
+#~ msgid "Change connector spacing"
+#~ msgstr "Promijeni razmak spojnica"
+
+#~ msgid "Arrange connector network"
+#~ msgstr "Rasporedi mrežu spojnica"
+
+#, fuzzy
+#~| msgid "Set fill"
+#~ msgid "Set fill"
+#~ msgstr "Postavi ispunu"
+
+#, fuzzy
+#~| msgid "Set stroke"
+#~ msgid "Set stroke"
+#~ msgstr "Postavi liniju"
+
+#~ msgid "Change blur/blend filter"
+#~ msgstr "Promijeni filtar zamućivanja/stapanja"
+
+#~ msgid "Change isolation"
+#~ msgstr "Promijeni izoliranost"
+
+#, fuzzy
+#~| msgid "Change swatch color"
+#~ msgid "changed Item color"
+#~ msgstr "Promijeni boju palete boja"
+
 #, fuzzy
 #~| msgid "Effects"
 #~ msgid "All Effects"
@@ -56035,9 +57628,6 @@ msgstr "Postotak"
 #~ msgstr ""
 #~ "Efekt staze „pokaži ručke”, će ukloniti svaki prilagođeni stil na objekt, "
 #~ "na koji ga primjenjuješ. Ako to ne želiš, klikni „Prekini”."
-
-#~ msgid "Move item down"
-#~ msgstr "Pomakni element prema dolje"
 
 #~ msgid "(invalid UTF-8 string)"
 #~ msgstr "(neispravan UTF-8 znakovni niz)"

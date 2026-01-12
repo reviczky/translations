@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-01-05 01:26+0000\n"
+"POT-Creation-Date: 2026-01-12 01:26+0000\n"
 "PO-Revision-Date: 2025-04-19 09:29+0000\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <https://translate.inkscape.org/projects/inkscape/"
@@ -7203,17 +7203,24 @@ msgid "Show or hide all dialogs"
 msgstr "הצגת או הסתרת חלוניות"
 
 #: ../src/actions/actions-edit-document.cpp:59
-#: ../src/actions/actions-edit-document.cpp:96
 #: ../src/selection-chemistry.cpp:4230
+#, fuzzy
+#| msgid "Fit Page to Drawing"
+msgctxt "Undo"
 msgid "Fit Page to Drawing"
 msgstr "התאמת העמוד לציור"
 
 #: ../src/actions/actions-edit-document.cpp:70
+#, fuzzy
+#| msgid "Changed default display unit"
+msgctxt "Undo"
 msgid "Changed default display unit"
 msgstr "יחידת התצוגה כברירת המחדל השתנתה"
 
 #: ../src/actions/actions-edit-document.cpp:79
-#: ../share/ui/page-properties.glade:876
+#, fuzzy
+#| msgid "Clip to page"
+msgctxt "Undo"
 msgid "Clip to page"
 msgstr "חיתוך לעמוד"
 
@@ -7225,7 +7232,7 @@ msgctxt "Action Section"
 msgid "Edit Document"
 msgstr "עדכון מסמך"
 
-#: ../src/actions/actions-edit-document.cpp:92 ../src/object/sp-guide.cpp:289
+#: ../src/actions/actions-edit-document.cpp:92
 msgid "Create Guides Around the Current Page"
 msgstr "יצירת קווים מנחים מסביב לעמוד הנוכחי"
 
@@ -7251,14 +7258,17 @@ msgstr "הצגת כל הקווים המנחים"
 msgid "Toggle visibility of all guides in the document"
 msgstr ""
 
-#: ../src/actions/actions-edit-document.cpp:95 ../src/object/sp-guide.cpp:301
-#: ../share/ui/menus.ui:345
+#: ../src/actions/actions-edit-document.cpp:95 ../share/ui/menus.ui:345
 msgid "Delete All Guides"
 msgstr "מחיקת כל הקווים המנחים"
 
 #: ../src/actions/actions-edit-document.cpp:95
 msgid "Delete all the guides in the document"
 msgstr "מחיקת כל הקווים המנחים במסמך"
+
+#: ../src/actions/actions-edit-document.cpp:96
+msgid "Fit Page to Drawing"
+msgstr "התאמת העמוד לציור"
 
 #: ../src/actions/actions-edit-document.cpp:96
 msgid "Fit the page to the drawing"
@@ -7289,7 +7299,7 @@ msgid "Edit"
 msgstr "_עריכה"
 
 #: ../src/actions/actions-edit-window.cpp:65
-#: ../src/selection-chemistry.cpp:1297 ../share/ui/toolbar-commands.ui:223
+#: ../share/ui/toolbar-commands.ui:223
 msgid "Paste"
 msgstr "הדבקה"
 
@@ -7314,7 +7324,10 @@ msgstr "משתנה אפקט הנתיב הבא"
 msgid "Show next editable path effect parameter"
 msgstr "הצגת משתנה אפקט הנתיב הבא הניתן לעריכה"
 
-#: ../src/actions/actions-edit.cpp:164 ../src/actions/actions-edit.cpp:313
+#: ../src/actions/actions-edit.cpp:164
+#, fuzzy
+#| msgid "Duplicate and Transform"
+msgctxt "Undo"
 msgid "Duplicate and Transform"
 msgstr "שכפול והתמרה"
 
@@ -7429,7 +7442,6 @@ msgid ""
 msgstr "שינוי גודלו של כל פריט שנבחר כדי להתאים לגובה הפריט המועתק"
 
 #: ../src/actions/actions-edit.cpp:312 ../src/filter-enums.cpp:96
-#: ../src/selection-chemistry.cpp:597 ../src/selection-chemistry.cpp:601
 #: ../share/ui/dialog-livepatheffect-item.glade:7
 #: ../share/ui/toolbar-commands.ui:327
 msgid "Duplicate"
@@ -7438,6 +7450,10 @@ msgstr "שכפול"
 #: ../src/actions/actions-edit.cpp:312
 msgid "Duplicate Selected Objects"
 msgstr "שכפול הפריטים הנבחרים"
+
+#: ../src/actions/actions-edit.cpp:313
+msgid "Duplicate and Transform"
+msgstr "שכפול והתמרה"
 
 #: ../src/actions/actions-edit.cpp:313
 msgid "Duplicate selected objects and reapply last transformation"
@@ -7495,8 +7511,7 @@ msgid ""
 "selected path"
 msgstr "יצירת נתיב חדש, חל על האנ״ח/LPE המקורי של הכפיל ומתייחס לנתיב הנבחר"
 
-#: ../src/actions/actions-edit.cpp:320 ../src/selection-chemistry.cpp:379
-#: ../src/ui/dialog/color-item.cpp:369 ../src/ui/tools/text-tool.cpp:912
+#: ../src/actions/actions-edit.cpp:320 ../src/ui/dialog/color-item.cpp:369
 msgid "Delete"
 msgstr "מחיקה"
 
@@ -7532,11 +7547,11 @@ msgstr "הסרת כל אפקט נתיב שהוא מהפריטים הנבחרים
 msgid "Swap fill and stroke"
 msgstr "החלפה בין המילוי לקו המתאר"
 
-#: ../src/actions/actions-edit.cpp:324 ../src/selection-chemistry.cpp:4076
+#: ../src/actions/actions-edit.cpp:324
 msgid "Swap fill and stroke of an object"
 msgstr "החלפה בין צבעי המילוי והמתאר של פריט"
 
-#: ../src/actions/actions-edit.cpp:325 ../src/selection-chemistry.cpp:4005
+#: ../src/actions/actions-edit.cpp:325
 msgid "Fit Page to Selection"
 msgstr "התאמת עמוד לבחירה"
 
@@ -7544,8 +7559,7 @@ msgstr "התאמת עמוד לבחירה"
 msgid "Fit the page to the current selection"
 msgstr "התאמת העמוד לבחירה הנוכחית"
 
-#: ../src/actions/actions-edit.cpp:326 ../src/selection-chemistry.cpp:3695
-#: ../src/ui/widget/color-notebook.cpp:175
+#: ../src/actions/actions-edit.cpp:326 ../src/ui/widget/color-notebook.cpp:175
 #, fuzzy
 #| msgctxt "Palette"
 #| msgid "Chameleon 1"
@@ -7658,6 +7672,13 @@ msgstr[1] "%s בתים נוספו!"
 msgstr[2] "%s בתים נוספו!"
 msgstr[3] "%s בתים נוספו!"
 
+#: ../src/actions/actions-element-image.cpp:193
+#, fuzzy
+#| msgid "Images"
+msgctxt "Undo"
+msgid "Crop Images"
+msgstr "תמונות"
+
 #: ../src/actions/actions-element-image.cpp:195
 msgid "No images cropped!"
 msgstr "אף תמונה לא נחתכה!"
@@ -7706,13 +7727,16 @@ msgid "Select file(s) to import"
 msgstr "בחירת קובץ ליבוא"
 
 #: ../src/actions/actions-file-window.cpp:97
-#: ../src/actions/actions-file-window.cpp:154 ../src/file.cpp:705
+#: ../src/actions/actions-file-window.cpp:154
 #: ../src/ui/dialog/command-palette.cpp:215
 #: ../src/ui/dialog/inkscape-preferences.cpp:3146
 msgid "Import"
 msgstr "יבוא"
 
 #: ../src/actions/actions-file-window.cpp:120
+#, fuzzy
+#| msgid "Clean up document"
+msgctxt "Undo"
 msgid "Clean up document"
 msgstr "ניקוי המסמך"
 
@@ -7840,6 +7864,9 @@ msgid "Close document (unless last document)"
 msgstr "סגירת החלון (אלא אם כן זה החלון האחרון)"
 
 #: ../src/actions/actions-file.cpp:90
+#, fuzzy
+#| msgid "Replace file contents"
+msgctxt "Undo"
 msgid "Replace file contents"
 msgstr "החלפת תוכן הקובץ"
 
@@ -7966,34 +7993,58 @@ msgid "en"
 msgstr "he"
 
 #: ../src/actions/actions-hide-lock.cpp:82
+#, fuzzy
+#| msgid "Delete the current layer"
+msgctxt "Undo"
 msgid "Unhid all objects in the current layer"
-msgstr ""
+msgstr "מחיקת השכבה הנוכחית"
 
 #: ../src/actions/actions-hide-lock.cpp:96
+#, fuzzy
+#| msgid "Delete the current layer"
+msgctxt "Undo"
 msgid "Unlocked all objects in the current layer"
-msgstr ""
+msgstr "מחיקת השכבה הנוכחית"
 
 #: ../src/actions/actions-hide-lock.cpp:119
+#, fuzzy
+#| msgid "Unhid selected items."
+msgctxt "Undo"
 msgid "Unhid selected items and their descendents."
-msgstr ""
+msgstr "בוטלה הסתרת הפריטים הנבחרים."
 
 #: ../src/actions/actions-hide-lock.cpp:142
+#, fuzzy
+#| msgid "Unlocked selected items."
+msgctxt "Undo"
 msgid "Unlocked selected items and their descendents."
-msgstr ""
+msgstr "הפריטים הנבחרים שוחררו."
 
 #: ../src/actions/actions-hide-lock.cpp:165
+#, fuzzy
+#| msgid "Hid selected items."
+msgctxt "Undo"
 msgid "Hid selected items."
 msgstr "הוסתרו הפריטים הנבחרים."
 
 #: ../src/actions/actions-hide-lock.cpp:165
+#, fuzzy
+#| msgid "Unhid selected items."
+msgctxt "Undo"
 msgid "Unhid selected items."
 msgstr "בוטלה הסתרת הפריטים הנבחרים."
 
 #: ../src/actions/actions-hide-lock.cpp:189
+#, fuzzy
+#| msgid "Locked selected items."
+msgctxt "Undo"
 msgid "Locked selected items."
 msgstr "הפריטים הנבחרים ננעלו."
 
 #: ../src/actions/actions-hide-lock.cpp:189
+#, fuzzy
+#| msgid "Unlocked selected items."
+msgctxt "Undo"
 msgid "Unlocked selected items."
 msgstr "הפריטים הנבחרים שוחררו."
 
@@ -8070,7 +8121,10 @@ msgstr "ביטול נעילת כל הפריטים בתוך הפריטים הנב
 
 #: ../src/actions/actions-layer.cpp:64
 #: ../src/ui/dialog/layer-properties.cpp:160
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:500
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:502
+#, fuzzy
+#| msgid "Add layer"
+msgctxt "Undo"
 msgid "Add layer"
 msgstr "הוספת שכבה"
 
@@ -8080,6 +8134,9 @@ msgid "New layer created."
 msgstr "נוצרה שכבה חדשה."
 
 #: ../src/actions/actions-layer.cpp:76
+#, fuzzy
+#| msgid "Duplicate layer"
+msgctxt "Undo"
 msgid "Duplicate layer"
 msgstr "שכפול שכבה"
 
@@ -8097,6 +8154,9 @@ msgid "No current layer."
 msgstr "אין שכבה נוכחית."
 
 #: ../src/actions/actions-layer.cpp:128
+#, fuzzy
+#| msgid "Delete layer"
+msgctxt "Undo"
 msgid "Delete layer"
 msgstr "מחיקת שכבה"
 
@@ -8105,30 +8165,51 @@ msgid "Deleted layer."
 msgstr "השכבה נמחקה."
 
 #: ../src/actions/actions-layer.cpp:150
+#, fuzzy
+#| msgid "Hide all layers"
+msgctxt "Undo"
 msgid "Hide all layers"
 msgstr "הסתרת כל השכבות"
 
 #: ../src/actions/actions-layer.cpp:158
+#, fuzzy
+#| msgid "Show all layers"
+msgctxt "Undo"
 msgid "Show all layers"
 msgstr "הצגת כל השכבות"
 
 #: ../src/actions/actions-layer.cpp:184 ../src/ui/dialog/objects.cpp:1274
+#, fuzzy
+#| msgid "Hide other layers"
+msgctxt "Undo"
 msgid "Hide other layers"
 msgstr "הסתרת שכבות אחרות"
 
 #: ../src/actions/actions-layer.cpp:193
+#, fuzzy
+#| msgid "Lock all layers"
+msgctxt "Undo"
 msgid "Lock all layers"
 msgstr "נעילת כל השכבות"
 
 #: ../src/actions/actions-layer.cpp:201
+#, fuzzy
+#| msgid "Unlock all layers"
+msgctxt "Undo"
 msgid "Unlock all layers"
 msgstr "שחרור כל השכבות"
 
 #: ../src/actions/actions-layer.cpp:227 ../src/ui/dialog/objects.cpp:1368
+#, fuzzy
+#| msgid "Lock other layers"
+msgctxt "Undo"
 msgid "Lock other layers"
 msgstr "נעילת שכבות אחרות"
 
 #: ../src/actions/actions-layer.cpp:239
+#, fuzzy
+#| msgid "Switch to next layer"
+msgctxt "Undo"
 msgid "Switch to next layer"
 msgstr "מעבר לשכבה הבאה"
 
@@ -8141,6 +8222,9 @@ msgid "Cannot go past last layer."
 msgstr "לא ניתן לגשת מעבר לשכבה האחרונה."
 
 #: ../src/actions/actions-layer.cpp:254
+#, fuzzy
+#| msgid "Switch to previous layer"
+msgctxt "Undo"
 msgid "Switch to previous layer"
 msgstr "מעבר לשכבה הקודמת"
 
@@ -8158,6 +8242,9 @@ msgid "Raised layer <b>%s</b>."
 msgstr "השכבה המוגבהת <b>%s</b>."
 
 #: ../src/actions/actions-layer.cpp:306
+#, fuzzy
+#| msgid "Layer to top"
+msgctxt "Undo"
 msgid "Layer to top"
 msgstr "העברה כעליונה"
 
@@ -8167,6 +8254,9 @@ msgid "Cannot move layer any further."
 msgstr "לא ניתן להעביר את השכבה הלאה."
 
 #: ../src/actions/actions-layer.cpp:337
+#, fuzzy
+#| msgid "Raise layer"
+msgctxt "Undo"
 msgid "Raise layer"
 msgstr "הגבהת שכבה"
 
@@ -8176,18 +8266,30 @@ msgid "Lowered layer <b>%s</b>."
 msgstr "השכבה <b>%s</b> הונמכה."
 
 #: ../src/actions/actions-layer.cpp:364
+#, fuzzy
+#| msgid "Lower layer"
+msgctxt "Undo"
 msgid "Lower layer"
 msgstr "הנמכת שכבה"
 
 #: ../src/actions/actions-layer.cpp:391
+#, fuzzy
+#| msgid "Layer to bottom"
+msgctxt "Undo"
 msgid "Layer to bottom"
 msgstr "שכבה לתחתית"
 
 #: ../src/actions/actions-layer.cpp:414
+#, fuzzy
+#| msgid "Layer to group"
+msgctxt "Undo"
 msgid "Layer to group"
 msgstr "שכבה לקבוצה"
 
 #: ../src/actions/actions-layer.cpp:433
+#, fuzzy
+#| msgid "Group to layer"
+msgctxt "Undo"
 msgid "Group to layer"
 msgstr "קבוצה לשכבה"
 
@@ -8311,7 +8413,6 @@ msgid "Move Selection to Layer..."
 msgstr "העברת בחירה לשכבה…"
 
 #: ../src/actions/actions-layer.cpp:494
-#: ../src/ui/dialog/layer-properties.cpp:169
 msgid "Move selection to layer"
 msgstr "העברת הבחירה לשכבה"
 
@@ -8425,24 +8526,31 @@ msgstr "חלוקת המפרקים הנבחרים אנכית"
 
 #: ../src/actions/actions-object-align.cpp:267
 #: ../src/actions/actions-object-align.cpp:569
-#: ../share/ui/align-and-distribute.ui:413
+#, fuzzy
+#| msgid "Align"
+msgctxt "Undo"
 msgid "Align"
 msgstr "יישור"
 
 #: ../src/actions/actions-object-align.cpp:386
 #: ../src/actions/actions-object-align.cpp:462
-#: ../share/ui/align-and-distribute.ui:635
+#, fuzzy
+#| msgid "Distribute"
+msgctxt "Undo"
 msgid "Distribute"
 msgstr "חלוקה"
 
 #: ../src/actions/actions-object-align.cpp:730
-#: ../share/ui/align-and-distribute.ui:777
+#, fuzzy
+#| msgid "Rearrange"
+msgctxt "Undo"
 msgid "Rearrange"
 msgstr "סידור מחדש"
 
 #: ../src/actions/actions-object-align.cpp:765
-#: ../src/actions/actions-object-align.cpp:808
-#: ../share/ui/align-and-distribute.ui:845
+#, fuzzy
+#| msgid "Remove overlaps"
+msgctxt "Undo"
 msgid "Remove overlaps"
 msgstr "הסרת חפיפות"
 
@@ -8709,6 +8817,11 @@ msgid "Unclump objects: try to equalize edge-to-edge distances"
 msgstr "ניתוק פריטים: יש לנסות להשוות את המרחקים מקצה לקצה"
 
 #: ../src/actions/actions-object-align.cpp:808
+#: ../share/ui/align-and-distribute.ui:845
+msgid "Remove overlaps"
+msgstr "הסרת חפיפות"
+
+#: ../src/actions/actions-object-align.cpp:808
 msgid ""
 "Remove overlaps between objects: requires two comma separated numbers "
 "(horizontal and vertical gaps)"
@@ -8741,48 +8854,77 @@ msgstr ""
 #: ../src/actions/actions-object.cpp:156
 #, fuzzy
 #| msgid "Align and distribute objects"
+msgctxt "Undo"
 msgid "Action remove attribute from objects"
 msgstr "יישור וחלוקת הפריטים"
 
 #: ../src/actions/actions-object.cpp:176
 #, fuzzy
 #| msgid "move cursor out of object"
+msgctxt "Undo"
 msgid "Action remove property from objects"
 msgstr "להעביר את הסמן מחוץ לפריט"
 
 #: ../src/actions/actions-object.cpp:266
+#, fuzzy
+#| msgid "Set clipping path"
+msgctxt "Undo"
 msgid "Set clipping path"
 msgstr "בחירת נתיב חיתוך"
 
 #: ../src/actions/actions-object.cpp:277
+#, fuzzy
+#| msgid "_Set Inverse Clip (LPE)"
+msgctxt "Undo"
 msgid "Set Inverse Clip(LPE)"
-msgstr ""
+msgstr "הגדרת חי_תוך הפוך (LPE)"
 
 #: ../src/actions/actions-object.cpp:288
+#, fuzzy
+#| msgid "Release clipping path"
+msgctxt "Undo"
 msgid "Release clipping path"
 msgstr "שחרור נתיב חיתוך"
 
 #: ../src/actions/actions-object.cpp:306
+#, fuzzy
+#| msgid "Set mask"
+msgctxt "Undo"
 msgid "Set mask"
 msgstr "הגדרת מסכה"
 
 #: ../src/actions/actions-object.cpp:317
+#, fuzzy
+#| msgid "_Set Inverse Mask (LPE)"
+msgctxt "Undo"
 msgid "Set Inverse Mask (LPE)"
-msgstr ""
+msgstr "הגדרת מסכה ה_פוכה (LPE)"
 
 #: ../src/actions/actions-object.cpp:328
+#, fuzzy
+#| msgid "Release mask"
+msgctxt "Undo"
 msgid "Release mask"
 msgstr "שחרור מסכה"
 
 #: ../src/actions/actions-object.cpp:371
+#, fuzzy
+#| msgid "Flip horizontally"
+msgctxt "Undo"
 msgid "Flip horizontally"
 msgstr "היפוך אופקי"
 
 #: ../src/actions/actions-object.cpp:394
+#, fuzzy
+#| msgid "Flip vertically"
+msgctxt "Undo"
 msgid "Flip vertically"
 msgstr "היפוך אנכי"
 
 #: ../src/actions/actions-object.cpp:422
+#, fuzzy
+#| msgid "Remove Live Path Effect"
+msgctxt "Undo"
 msgid "Remove Live Path Effect"
 msgstr "הסרת אפקט נתיב חי"
 
@@ -8790,6 +8932,9 @@ msgstr "הסרת אפקט נתיב חי"
 #: ../src/ui/dialog/livepatheffect-editor.cpp:490
 #: ../src/ui/dialog/livepatheffect-editor.cpp:498
 #: ../src/ui/dialog/object-attributes.cpp:135
+#, fuzzy
+#| msgid "Create and apply path effect"
+msgctxt "Undo"
 msgid "Create and apply path effect"
 msgstr "יצירה והחלה של אפקט נתיב"
 
@@ -9320,6 +9465,34 @@ msgstr "Enter integer for PNG compression level (0 (none) to 9 (max))"
 msgid "Enter integer for PNG antialiasing level (0 (none) to 3 (best))"
 msgstr "Enter integer for PNG antialiasing level (0 (none) to 3 (best))"
 
+#: ../src/actions/actions-pages.cpp:30
+#, fuzzy
+#| msgid "Automatic Region"
+msgctxt "Undo"
+msgid "New Automatic Page"
+msgstr "אזור אוטומטי"
+
+#: ../src/actions/actions-pages.cpp:47 ../src/ui/tools/pages-tool.cpp:433
+#, fuzzy
+#| msgid "_Delete Page"
+msgctxt "Undo"
+msgid "Delete Page"
+msgstr "מחיקת _עמוד"
+
+#: ../src/actions/actions-pages.cpp:65
+#, fuzzy
+#| msgid "Move Page _Backward"
+msgctxt "Undo"
+msgid "Shift Page Backwards"
+msgstr "העברת עמוד _קדימה"
+
+#: ../src/actions/actions-pages.cpp:75
+#, fuzzy
+#| msgid "Move Page _Forward"
+msgctxt "Undo"
+msgid "Shift Page Forwards"
+msgstr "העברת עמוד _אחורה"
+
 #: ../src/actions/actions-pages.cpp:95
 #: ../src/actions/actions-selection-object.cpp:145
 #, fuzzy
@@ -9376,6 +9549,20 @@ msgstr ""
 msgid "Delete the selected page and center view on next page"
 msgstr ""
 
+#: ../src/actions/actions-paths.cpp:112
+#, fuzzy
+#| msgid "Fracture"
+msgctxt "Undo"
+msgid "Fracture"
+msgstr "שבירה"
+
+#: ../src/actions/actions-paths.cpp:121
+#, fuzzy
+#| msgid "Flatten"
+msgctxt "Undo"
+msgid "Flatten"
+msgstr "שיטוח"
+
 #: ../src/actions/actions-paths.cpp:244
 #, fuzzy
 #| msgid "Path"
@@ -9383,7 +9570,7 @@ msgctxt "Action Section"
 msgid "Path"
 msgstr "נתיב"
 
-#: ../src/actions/actions-paths.cpp:249 ../src/path/path-boolop.cpp:48
+#: ../src/actions/actions-paths.cpp:249
 msgid "Union"
 msgstr "איחוד"
 
@@ -9392,7 +9579,7 @@ msgid "Create union of selected paths"
 msgstr "יצירת איחוד של הנתיבים הנבחרים"
 
 #: ../src/actions/actions-paths.cpp:250
-#: ../src/extension/internal/filter/color.h:1592 ../src/path/path-boolop.cpp:58
+#: ../src/extension/internal/filter/color.h:1592
 msgid "Difference"
 msgstr "הבדל"
 
@@ -9400,7 +9587,7 @@ msgstr "הבדל"
 msgid "Create difference of selected paths (bottom minus top)"
 msgstr "יצירת הבדל הנתיבים הנבחרים (תחתון פחות עליון)"
 
-#: ../src/actions/actions-paths.cpp:251 ../src/path/path-boolop.cpp:53
+#: ../src/actions/actions-paths.cpp:251
 msgid "Intersection"
 msgstr "חיתוך"
 
@@ -9409,7 +9596,7 @@ msgid "Create intersection of selected paths"
 msgstr "יצירת הצטלבות הנתיבים הנבחרים"
 
 #: ../src/actions/actions-paths.cpp:252
-#: ../src/extension/internal/filter/color.h:1601 ../src/path/path-boolop.cpp:63
+#: ../src/extension/internal/filter/color.h:1601
 msgid "Exclusion"
 msgstr "הפרדה"
 
@@ -9420,7 +9607,7 @@ msgid ""
 msgstr ""
 "יצירת שער „או” בלעדי של הנתיבים הנבחרים (החלקים השייכים לנתיב אחד בלבד)"
 
-#: ../src/actions/actions-paths.cpp:253 ../src/path/path-boolop.cpp:68
+#: ../src/actions/actions-paths.cpp:253
 msgid "Division"
 msgstr "חלוקה"
 
@@ -9436,7 +9623,7 @@ msgstr "חיתוך נתיב"
 msgid "Cut the bottom path's stroke into pieces, removing fill"
 msgstr "חיתוך קו המתאר של הנתיב התחתון לחתיכות, המילוי יוסר"
 
-#: ../src/actions/actions-paths.cpp:255 ../src/path-chemistry.cpp:189
+#: ../src/actions/actions-paths.cpp:255
 msgid "Combine"
 msgstr "שילוב"
 
@@ -9490,7 +9677,6 @@ msgstr "יצירת עצם מילוי באמצעות הנתיבים הנבחרי�
 #: ../src/extension/internal/filter/paint.h:494
 #: ../src/extension/internal/filter/paint.h:592
 #: ../src/extension/internal/filter/paint.h:973
-#: ../src/path/path-object-set.cpp:129
 msgid "Simplify"
 msgstr "פישוט"
 
@@ -9586,31 +9772,50 @@ msgid "Remove selected objects when shape building is completed"
 msgstr "Remove selected objects when shape building is completed"
 
 #: ../src/actions/actions-selection-object.cpp:37
+#, fuzzy
+#| msgctxt "Verb"
+#| msgid "Group"
+msgctxt "Undo"
+msgid "Group"
+msgstr "קיבוץ"
+
+#: ../src/actions/actions-selection-object.cpp:46
+#: ../src/selection-chemistry.cpp:942
+#, fuzzy
+#| msgid "Ungroup"
+msgctxt "Undo"
+msgid "Ungroup"
+msgstr "הפרדת קבוצה"
+
+#: ../src/actions/actions-selection-object.cpp:69
+#, fuzzy
+#| msgid "Anchor"
+msgctxt "Undo"
+msgid "Anchor"
+msgstr "עוגן"
+
+#: ../src/actions/actions-selection-object.cpp:141
+#: ../src/ui/dialog/document-properties.cpp:563
+#, fuzzy
+#| msgid "Resize page to fit"
+msgctxt "Undo"
+msgid "Resize page to fit"
+msgstr "שינוי גודל העמוד להתאמה"
+
 #: ../src/actions/actions-selection-object.cpp:150
 #: ../share/ui/toolbar-commands.ui:388
 msgctxt "Verb"
 msgid "Group"
 msgstr "קיבוץ"
 
-#: ../src/actions/actions-selection-object.cpp:46
-#: ../src/actions/actions-selection-object.cpp:151
-#: ../src/selection-chemistry.cpp:942 ../share/ui/toolbar-commands.ui:406
-msgid "Ungroup"
-msgstr "הפרדת קבוצה"
-
-#: ../src/actions/actions-selection-object.cpp:69
-#: ../src/ui/dialog/object-attributes.cpp:1091
-msgid "Anchor"
-msgstr "עוגן"
-
-#: ../src/actions/actions-selection-object.cpp:141
-#: ../src/ui/dialog/document-properties.cpp:563
-msgid "Resize page to fit"
-msgstr "שינוי גודל העמוד להתאמה"
-
 #: ../src/actions/actions-selection-object.cpp:150
 msgid "Group selected objects"
 msgstr "קיבוץ הפריטים הנבחרים"
+
+#: ../src/actions/actions-selection-object.cpp:151
+#: ../share/ui/toolbar-commands.ui:406
+msgid "Ungroup"
+msgstr "הפרדת קבוצה"
 
 #: ../src/actions/actions-selection-object.cpp:151
 msgid "Ungroup selected objects"
@@ -10040,7 +10245,7 @@ msgstr "טקסט"
 msgid "Put on Path"
 msgstr "הצבה על נתיב"
 
-#: ../src/actions/actions-text.cpp:75 ../src/text-chemistry.cpp:170
+#: ../src/actions/actions-text.cpp:75
 msgid "Put text on path"
 msgstr "הנחת טקסט על נתיב"
 
@@ -10048,7 +10253,7 @@ msgstr "הנחת טקסט על נתיב"
 msgid "Remove from Path"
 msgstr "הסרה מנתיב"
 
-#: ../src/actions/actions-text.cpp:76 ../src/text-chemistry.cpp:200
+#: ../src/actions/actions-text.cpp:76
 msgid "Remove text from path"
 msgstr "הסרת טקסט מנתיב"
 
@@ -10327,9 +10532,18 @@ msgid "Toggle between Dropper tool and last used tool"
 msgstr ""
 
 #: ../src/actions/actions-transform.cpp:126
-#: ../src/actions/actions-transform.cpp:156
+#, fuzzy
+#| msgid "Transforms"
+msgctxt "Undo"
 msgid "Reapply Transforms"
-msgstr ""
+msgstr "שינויי צורה"
+
+#: ../src/actions/actions-transform.cpp:135
+#, fuzzy
+#| msgid "Rotate Page 90°"
+msgctxt "Undo"
+msgid "Rotate Page"
+msgstr "הטיית העמוד ב־90°"
 
 #: ../src/actions/actions-transform.cpp:138
 #, fuzzy
@@ -10347,8 +10561,7 @@ msgid "Translate selected objects (dx,dy)"
 msgstr ""
 
 #: ../src/actions/actions-transform.cpp:144
-#: ../src/actions/actions-transform.cpp:149 ../src/selection.cpp:269
-#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
+#: ../src/actions/actions-transform.cpp:149
 msgid "Rotate"
 msgstr "הטיה"
 
@@ -10358,11 +10571,10 @@ msgstr ""
 
 #: ../src/actions/actions-transform.cpp:145
 #: ../src/live_effects/lpe-measure-segments.cpp:84
-#: ../src/live_effects/lpe-sketch.cpp:55 ../src/seltrans.cpp:488
-#: ../src/ui/dialog/transformation.cpp:816
-#: ../share/ui/page-properties.glade:404 ../share/ui/pattern-edit.glade:272
-#: ../share/ui/toolbar-measure.ui:82 ../share/ui/toolbar-pencil.ui:244
-#: ../share/ui/toolbar-spray.ui:197 ../share/extensions/interp_att_g.inx:10
+#: ../src/live_effects/lpe-sketch.cpp:55 ../share/ui/page-properties.glade:404
+#: ../share/ui/pattern-edit.glade:272 ../share/ui/toolbar-measure.ui:82
+#: ../share/ui/toolbar-pencil.ui:244 ../share/ui/toolbar-spray.ui:197
+#: ../share/extensions/interp_att_g.inx:10
 msgid "Scale"
 msgstr "התאם מידות"
 
@@ -10454,6 +10666,10 @@ msgstr ""
 
 #: ../src/actions/actions-transform.cpp:155
 msgid "Remove any transforms from selected objects"
+msgstr ""
+
+#: ../src/actions/actions-transform.cpp:156
+msgid "Reapply Transforms"
 msgstr ""
 
 #: ../src/actions/actions-transform.cpp:156
@@ -11225,11 +11441,17 @@ msgid "<b>Current layer is locked</b>. Unlock it to be able to draw on it."
 msgstr "<b>השכבה הנוכחית נעולה</b>. יש לשחרר את הנעילה כדי לצייר עליה."
 
 #: ../src/desktop-events.cpp:244
+#, fuzzy
+#| msgid "Move guide"
+msgctxt "Undo"
 msgid "Move guide"
 msgstr "הזזת קו מנחה"
 
 #: ../src/desktop-events.cpp:253 ../src/desktop-events.cpp:310
 #: ../src/ui/dialog/guides.cpp:147
+#, fuzzy
+#| msgid "Delete guide"
+msgctxt "Undo"
 msgid "Delete guide"
 msgstr "מחיקת קו מנחה"
 
@@ -11624,12 +11846,16 @@ msgid "OK"
 msgstr "אישור"
 
 #: ../src/document-update.cpp:633
+#, fuzzy
+#| msgid "Update Document"
+msgctxt "Undo"
 msgid "Update Document"
 msgstr "עדכון מסמך"
 
 #: ../src/document-update.cpp:761
 #, fuzzy
 #| msgid "Convert shapes to paths"
+msgctxt "Undo"
 msgid "Convert Pages to SVG2"
 msgstr "המרת צורות לנתיבים"
 
@@ -12897,7 +13123,6 @@ msgstr "סחיפה"
 #: ../src/extension/internal/filter/blurs.h:354
 #: ../src/extension/internal/filter/color.h:1303
 #: ../src/extension/internal/filter/color.h:1410
-#: ../src/ui/dialog/document-properties.cpp:467
 #: ../src/ui/dialog/export-batch.cpp:361 ../src/ui/dialog/export-single.cpp:72
 #: ../src/ui/widget/page-properties.cpp:149
 msgid "Background color"
@@ -13650,7 +13875,7 @@ msgid "Narrow"
 msgstr "צר"
 
 #: ../src/extension/internal/filter/distort.h:83
-#: ../src/ui/widget/paint-attribute.cpp:281
+#: ../src/ui/widget/paint-attribute.cpp:286
 msgid "No fill"
 msgstr "ללא מילוי"
 
@@ -14613,18 +14838,18 @@ msgstr "ציור OpenDocument‏ (‎*.odg)"
 msgid "OpenDocument drawing file"
 msgstr "קובץ ציור OpenDocument"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:166
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:167
 #: ../src/extension/internal/rvng-import-dialog.cpp:68
 #: ../src/extension/prefdialog/prefdialog.cpp:66
 #: ../src/ui/dialog/guides.cpp:297
 msgid "_OK"
 msgstr "_אישור"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:172
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:173
 msgid "PDF Import Settings"
 msgstr "הגדרות ייבוא PDF"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:178
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:179
 #: ../src/extension/internal/rvng-import-dialog.cpp:67
 #: ../src/extension/prefdialog/prefdialog.cpp:65
 #: ../src/ui/desktop/document-check.cpp:49
@@ -14636,64 +14861,63 @@ msgstr "הגדרות ייבוא PDF"
 msgid "_Cancel"
 msgstr "_ביטול"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:235
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
 msgctxt "PDF input precision"
 msgid "rough"
 msgstr "גס"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:235
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
 msgctxt "PDF input precision"
 msgid "medium"
 msgstr "בינוני"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:237
 msgctxt "PDF input precision"
 msgid "fine"
 msgstr "עדין"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:237
 msgctxt "PDF input precision"
 msgid "very fine"
 msgstr "עדין מאוד"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:392
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:393
 msgid "Convert to paths"
 msgstr "המרה לנתיבים"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:395
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:396
 msgid "Keep original font name"
 msgstr "לשמור על שם הגופן המקורי"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:398
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:399
 msgid "Replace by closest-named installed font"
 msgstr "להחליף בגופן שהשם שלו הכי קרוב"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:401
-#: ../src/ui/tools/text-tool.cpp:165
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:402
 msgid "Delete text"
 msgstr "מחיקת טקסט"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:869
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:870
 msgid "PDF Input"
 msgstr "קלט PDF"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:875
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:876
 msgid "Portable Document Format (*.pdf)"
 msgstr "תצורת מסמך ניידת (‎*.pdf)"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:876
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:877
 msgid "Portable Document Format"
 msgstr "תצורת מסמך ניידת - PDF"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:885
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:886
 msgid "AI Input"
 msgstr "קלט AI"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:891
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:892
 msgid "Adobe Illustrator 9.0 and above (*.ai)"
 msgstr "Adobe Illustrator 9.0 ומעלה (‎*.ai)"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:892
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:893
 msgid "Open files saved in Adobe Illustrator 9.0 and newer versions"
 msgstr "פתיחת קבצים שנשמרו תחת Adobe Illustrator 9.0 או גרסאות חדשות יותר"
 
@@ -14710,7 +14934,7 @@ msgstr "הטמעת תמונות"
 msgid "Convert Colors to sRGB"
 msgstr "המרת קווי מתאר לנתיבים"
 
-#: ../src/extension/internal/pdfinput/pdf-input.h:31 ../src/file.cpp:666
+#: ../src/extension/internal/pdfinput/pdf-input.h:31
 #: ../share/ui/extension-pdfinput.glade:323
 msgid "Import Pages"
 msgstr "ייבוא עמודים"
@@ -15831,6 +16055,20 @@ msgstr "המסמך נשמר…"
 msgid "Failed to load the requested file %s"
 msgstr "שגיאה בטעינת הקובץ המבוקש %s"
 
+#: ../src/file.cpp:666
+#, fuzzy
+#| msgid "Import Pages"
+msgctxt "Undo"
+msgid "Import Pages"
+msgstr "ייבוא עמודים"
+
+#: ../src/file.cpp:705
+#, fuzzy
+#| msgid "Import"
+msgctxt "Undo"
+msgid "Import"
+msgstr "יבוא"
+
 #: ../src/filter-enums.cpp:24
 msgid "Color Matrix"
 msgstr "מטריצת צבעים"
@@ -15965,36 +16203,6 @@ msgstr "אור נקודתי"
 msgid "Spot Light"
 msgstr "זרקור"
 
-#: ../src/gradient-chemistry.cpp:771 ../src/gradient-drag.cpp:1217
-msgid "Delete gradient stop"
-msgstr "מחיקת עצירת המדרג"
-
-#: ../src/gradient-chemistry.cpp:856 ../src/gradient-chemistry.cpp:873
-#: ../src/gradient-drag.cpp:1265 ../src/ui/dialog/color-item.cpp:484
-#: ../src/ui/tools/gradient-tool.cpp:272 ../src/ui/tools/gradient-tool.cpp:325
-#: ../src/ui/tools/gradient-tool.cpp:399
-msgid "Add gradient stop"
-msgstr "הוספת עצירת מדרג"
-
-#: ../src/gradient-chemistry.cpp:885
-msgid "Change gradient stop color"
-msgstr "החלפת צבע של עצירת מדרג"
-
-#: ../src/gradient-chemistry.cpp:1804
-msgid "Invert gradient colors"
-msgstr "היפוך צבעי מדרג"
-
-#: ../src/gradient-chemistry.cpp:1830 ../src/ui/widget/gradient-editor.cpp:310
-msgid "Reverse gradient"
-msgstr "היפוך מדרג"
-
-#: ../src/gradient-chemistry.cpp:1843 ../src/ui/dialog/color-item.cpp:429
-#: ../src/ui/widget/gradient-selector.cpp:152
-#: ../src/ui/widget/paint-attribute.cpp:233
-#: ../share/ui/dialog-swatches.glade:129
-msgid "Delete swatch"
-msgstr ""
-
 #: ../src/gradient-drag.cpp:78 ../src/ui/tools/gradient-tool.cpp:78
 #: ../src/ui/tools/mesh-tool.cpp:94
 msgid "Linear gradient <b>start</b>"
@@ -16048,16 +16256,41 @@ msgid "Mesh gradient <b>tensor</b>"
 msgstr "<b>מותחן</b> מדרג שלוב"
 
 #: ../src/gradient-drag.cpp:542
+#, fuzzy
+#| msgid "Added patch row or column"
+msgctxt "Undo"
 msgid "Added patch row or column"
 msgstr "הוספת שורת או עמודת טלאי"
 
 #: ../src/gradient-drag.cpp:848
+#, fuzzy
+#| msgid "Merge gradient handles"
+msgctxt "Undo"
 msgid "Merge gradient handles"
 msgstr "מיזוג ידיות המדרג"
 
 #: ../src/gradient-drag.cpp:1159
+#, fuzzy
+#| msgid "Move gradient handle"
+msgctxt "Undo"
 msgid "Move gradient handle"
 msgstr "הזזת ידית המדרג"
+
+#: ../src/gradient-drag.cpp:1217
+#, fuzzy
+#| msgid "Delete gradient stop"
+msgctxt "Undo"
+msgid "Delete gradient stop"
+msgstr "מחיקת עצירת המדרג"
+
+#: ../src/gradient-drag.cpp:1265 ../src/ui/dialog/color-item.cpp:484
+#: ../src/ui/tools/gradient-tool.cpp:272 ../src/ui/tools/gradient-tool.cpp:325
+#: ../src/ui/tools/gradient-tool.cpp:399
+#, fuzzy
+#| msgid "Add gradient stop"
+msgctxt "Undo"
+msgid "Add gradient stop"
+msgstr "הוספת עצירת מדרג"
 
 #: ../src/gradient-drag.cpp:1497
 #, c-format
@@ -16113,14 +16346,23 @@ msgstr[3] ""
 "נקודת המדרג משותפת ל־<b>%d</b> מדרגים; גרירה עם <b>Shift</b> כדי להפריד"
 
 #: ../src/gradient-drag.cpp:2807
+#, fuzzy
+#| msgid "Move gradient handle(s)"
+msgctxt "Undo"
 msgid "Move gradient handle(s)"
 msgstr "הזזת ידית/ות המדרג"
 
 #: ../src/gradient-drag.cpp:2839
+#, fuzzy
+#| msgid "Move gradient mid stop(s)"
+msgctxt "Undo"
 msgid "Move gradient mid stop(s)"
 msgstr "הזזת נקודת/ות אמצע המדרג"
 
 #: ../src/gradient-drag.cpp:3192
+#, fuzzy
+#| msgid "Delete gradient stop(s)"
+msgctxt "Undo"
 msgid "Delete gradient stop(s)"
 msgstr "מחיקת עצירת/ות המדרג"
 
@@ -16635,10 +16877,6 @@ msgstr "שגיאה"
 #: ../src/inkview-application.cpp:136
 msgid "No (valid) files to open."
 msgstr "אין קבצים (תקינים) לפתיחה."
-
-#: ../src/io/fix-broken-links.cpp:356
-msgid "Fixup broken links"
-msgstr "תיקון קישורים שבורים"
 
 #: ../src/libnrtype/font-factory.cpp:669
 msgid "Ignoring font without family that will crash Pango"
@@ -17553,16 +17791,23 @@ msgid "Make cusp"
 msgstr ""
 
 #: ../src/live_effects/lpe-bspline.cpp:140
+#, fuzzy
+#| msgid "Change to default weight"
+msgctxt "Undo"
 msgid "Change to default weight"
 msgstr "שינוי למשקל ברירת המחדל"
 
 #: ../src/live_effects/lpe-bspline.cpp:147
+#, fuzzy
+#| msgid "Change to 0 weight"
+msgctxt "Undo"
 msgid "Change to 0 weight"
 msgstr "שינוי למשקל 0"
 
 #: ../src/live_effects/lpe-bspline.cpp:154
-#: ../src/live_effects/parameter/parameter.cpp:343
-#: ../src/live_effects/parameter/scalararray.cpp:68
+#, fuzzy
+#| msgid "Change scalar parameter"
+msgctxt "Undo"
 msgid "Change scalar parameter"
 msgstr "שינוי משתנה שינוי הגודל"
 
@@ -18476,6 +18721,9 @@ msgid ""
 msgstr ""
 
 #: ../src/live_effects/lpe-knot.cpp:699
+#, fuzzy
+#| msgid "Change knot crossing"
+msgctxt "Undo"
 msgid "Change knot crossing"
 msgstr "שינוי ריווח המחברים"
 
@@ -19254,11 +19502,17 @@ msgstr "מרכז אופקי"
 
 #: ../src/live_effects/lpe-mirror_symmetry.cpp:197
 #: ../src/live_effects/lpe-slice.cpp:156
+#, fuzzy
+#| msgid "Center Vertical"
+msgctxt "Undo"
 msgid "Center Vertical"
 msgstr "מירכוז אנכי"
 
 #: ../src/live_effects/lpe-mirror_symmetry.cpp:204
 #: ../src/live_effects/lpe-slice.cpp:163
+#, fuzzy
+#| msgid "Center Horizontal"
+msgctxt "Undo"
 msgid "Center Horizontal"
 msgstr "מירכוז אופקי"
 
@@ -19276,12 +19530,11 @@ msgstr "נקודת היסט"
 
 #: ../src/live_effects/lpe-offset.cpp:352
 #: ../src/live_effects/parameter/nodesatellitesarray.cpp:362
-#: ../src/live_effects/parameter/point.cpp:226
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:292
-#: ../src/live_effects/parameter/transformedpoint.cpp:167
-#: ../src/live_effects/parameter/vector.cpp:170
-#: ../src/live_effects/parameter/vector.cpp:197
-#: ../src/ui/knot/knot-holder-entity.h:91 ../src/ui/knot/knot-holder.cpp:318
+#: ../src/ui/knot/knot-holder.cpp:318
+#, fuzzy
+#| msgid "Move handle"
+msgctxt "Undo"
 msgid "Move handle"
 msgstr "הזזת ידית"
 
@@ -20924,7 +21177,7 @@ msgstr "גודל מסייע סיבוב"
 #: ../src/live_effects/lpe-transform_2pts.cpp:336
 #: ../src/ui/dialog/inkscape-preferences.cpp:3336
 #: ../src/ui/dialog/inkscape-preferences.cpp:3791
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1325
 #: ../src/ui/widget/preferences-widget.cpp:693
 #: ../share/ui/dialog-trace.glade:1173
 msgid "Reset"
@@ -20981,23 +21234,6 @@ msgstr ""
 #: ../src/live_effects/lpe-vonkoch.cpp:57
 msgid "Disable effect if the output is too complex"
 msgstr "ביטול האפקט אם הפלט מורכב מדי"
-
-#: ../src/live_effects/parameter/bool.cpp:81
-msgid "Change bool parameter"
-msgstr "שינוי המשתנה הבוליאני"
-
-#: ../src/live_effects/parameter/colorpicker.cpp:87
-msgid "Change color button parameter"
-msgstr ""
-
-#: ../src/live_effects/parameter/enum.h:49
-#: ../src/live_effects/parameter/enumarray.h:53
-msgid "Change enumeration parameter"
-msgstr "שינוי משתנה המנייה"
-
-#: ../src/live_effects/parameter/fontbutton.cpp:77
-msgid "Change font button parameter"
-msgstr ""
 
 #: ../src/live_effects/parameter/nodesatellitesarray.cpp:211
 msgid ""
@@ -21059,7 +21295,7 @@ msgid "Select original"
 msgstr "בחירת המקור"
 
 #: ../src/live_effects/parameter/originalsatellite.cpp:54
-#: ../src/live_effects/parameter/satellitearray.cpp:355
+#: ../src/live_effects/parameter/satellitearray.cpp:352
 msgid "Link to item"
 msgstr "קישור לפריט"
 
@@ -21076,11 +21312,17 @@ msgid "Paste path"
 msgstr "הדבקת נתיב"
 
 #: ../src/live_effects/parameter/path.cpp:563
+#, fuzzy
+#| msgid "Paste path parameter"
+msgctxt "Undo"
 msgid "Paste path parameter"
 msgstr "הדבקת המשתנים של הנתיב"
 
 #: ../src/live_effects/parameter/path.cpp:590
 #: ../src/live_effects/parameter/patharray.cpp:135
+#, fuzzy
+#| msgid "Link path parameter to path"
+msgctxt "Undo"
 msgid "Link path parameter to path"
 msgstr "קישור משתנה הנתיב לנתיב"
 
@@ -21093,51 +21335,62 @@ msgstr "גלוי"
 #: ../src/ui/dialog/attrdialog.cpp:162
 #: ../src/ui/dialog/inkscape-preferences.cpp:3235
 #: ../src/ui/dialog/inkscape-preferences.cpp:3284
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1360
 #: ../src/ui/widget/gradient-selector.cpp:69
 #: ../share/ui/dialog-save-template.glade:18
 msgid "Name"
 msgstr "שם"
 
 #: ../src/live_effects/parameter/patharray.cpp:146
+#, fuzzy
+#| msgid "Toggle current layer visibility"
+msgctxt "Undo"
 msgid "Toggle path parameter visibility"
-msgstr ""
+msgstr "החלפת מצב ההסתרה של השכבה הנוכחית"
 
 #: ../src/live_effects/parameter/patharray.cpp:183
 msgid "Remove Path"
 msgstr "הסרת נתיב"
 
 #: ../src/live_effects/parameter/patharray.cpp:193
-#: ../src/live_effects/parameter/satellitearray.cpp:375
+#: ../src/live_effects/parameter/satellitearray.cpp:372
 #: ../share/ui/dialog-livepatheffect-item.glade:16
 msgid "Move Down"
 msgstr "העברה למטה"
 
 #: ../src/live_effects/parameter/patharray.cpp:203
-#: ../src/live_effects/parameter/satellitearray.cpp:385
+#: ../src/live_effects/parameter/satellitearray.cpp:382
 #: ../share/ui/dialog-livepatheffect-item.glade:11
 msgid "Move Up"
 msgstr "העברה למעלה"
 
 #: ../src/live_effects/parameter/patharray.cpp:250
+#, fuzzy
+#| msgid "Move path up"
+msgctxt "Undo"
 msgid "Move path up"
 msgstr "העברת נתיב למעלה"
 
 #: ../src/live_effects/parameter/patharray.cpp:274
+#, fuzzy
+#| msgid "Move item down"
+msgctxt "Undo"
 msgid "Move path down"
-msgstr ""
+msgstr "העברת הפריט למטה"
 
 #: ../src/live_effects/parameter/patharray.cpp:286
+#, fuzzy
+#| msgid "Remove path"
+msgctxt "Undo"
 msgid "Remove path"
 msgstr "הסרת נתיב"
 
 #: ../src/live_effects/parameter/patharray.cpp:326
+#, fuzzy
+#| msgid "Link path parameter to path"
+msgctxt "Undo"
 msgid "Link patharray parameter to path"
-msgstr ""
-
-#: ../src/live_effects/parameter/point.cpp:165
-msgid "Change point parameter"
-msgstr "שינוי משתנה הנקודה"
+msgstr "קישור משתנה הנתיב לנתיב"
 
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:342
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:358
@@ -21147,11 +21400,10 @@ msgid ""
 "<b>Shift+click</b> launches width dialog."
 msgstr ""
 
-#: ../src/live_effects/parameter/random.cpp:177
-msgid "Change random parameter"
-msgstr "שינוי משתנה אקראי"
-
 #: ../src/live_effects/parameter/satellite.cpp:161
+#, fuzzy
+#| msgid "Link item parameter to path"
+msgctxt "Undo"
 msgid "Link item parameter to path"
 msgstr "קישור משתנה פריט לנתיב"
 
@@ -21165,64 +21417,45 @@ msgid "Active"
 msgstr ""
 
 #: ../src/live_effects/parameter/satellitearray.cpp:176
+msgctxt "Undo"
 msgid "Active switched"
 msgstr ""
 
-#. TRANSLATORS: %1 is the translated version of "up" or "down".
-#: ../src/live_effects/parameter/satellitearray.cpp:255
-msgid "Move item %1"
+#: ../src/live_effects/parameter/satellitearray.cpp:254
+#, fuzzy
+#| msgid "Move item %1"
+msgctxt "Undo"
+msgid "Move item up"
 msgstr "הזזת הפריט %1"
 
-#. TRANSLATORS: This belongs into the sentence 'Move item up'
-#: ../src/live_effects/parameter/satellitearray.cpp:262
-msgid "up"
-msgstr "up"
+#: ../src/live_effects/parameter/satellitearray.cpp:254
+#, fuzzy
+#| msgid "Move item down"
+msgctxt "Undo"
+msgid "Move item down"
+msgstr "העברת הפריט למטה"
 
-#. TRANSLATORS: This belongs into the sentence 'Move item down'
-#: ../src/live_effects/parameter/satellitearray.cpp:268
-msgid "down"
-msgstr "למטה"
-
-#: ../src/live_effects/parameter/satellitearray.cpp:277
+#: ../src/live_effects/parameter/satellitearray.cpp:274
+#, fuzzy
+#| msgid "Remove item"
+msgctxt "Undo"
 msgid "Remove item"
 msgstr "הסרת פריט"
 
-#: ../src/live_effects/parameter/satellitearray.cpp:328
+#: ../src/live_effects/parameter/satellitearray.cpp:325
+#, fuzzy
+#| msgid "Link item parameter to path"
+msgctxt "Undo"
 msgid "Link itemarray parameter to item"
-msgstr ""
+msgstr "קישור משתנה פריט לנתיב"
 
-#: ../src/live_effects/parameter/satellitearray.cpp:365
+#: ../src/live_effects/parameter/satellitearray.cpp:362
 msgid "Remove Item"
 msgstr "הסרת פריט"
-
-#: ../src/live_effects/parameter/text.cpp:133
-msgid "Change text parameter"
-msgstr "שינוי משתנה הטקסט"
-
-#: ../src/live_effects/parameter/togglebutton.cpp:136
-msgid "Change togglebutton parameter"
-msgstr ""
-
-#: ../src/live_effects/parameter/transformedpoint.cpp:119
-#: ../src/live_effects/parameter/vector.cpp:116
-msgid "Change vector parameter"
-msgstr "שינוי משתנה הווקטור"
-
-#: ../src/live_effects/parameter/unit.cpp:92
-msgid "Change unit parameter"
-msgstr "שינוי משתנה היחידה"
 
 #: ../src/object/box3d.cpp:238 ../src/object/box3d.cpp:1304
 msgid "3D Box"
 msgstr "תיבה תלת ממדית"
-
-#: ../src/object/persp3d.cpp:360
-msgid "Toggle vanishing point"
-msgstr "החלפת נקודת ההעלמות"
-
-#: ../src/object/persp3d.cpp:370
-msgid "Toggle multiple vanishing points"
-msgstr "החלפת מספר נקודות העלמות"
 
 #: ../src/object/sp-anchor.cpp:142
 msgctxt "Hyperlink|Noun"
@@ -21301,6 +21534,20 @@ msgstr ""
 #: ../src/object/sp-grid.cpp:610 ../src/ui/dialog/inkscape-preferences.cpp:2213
 msgid "Modular Grid"
 msgstr "רשת מתגמשת"
+
+#: ../src/object/sp-guide.cpp:289
+#, fuzzy
+#| msgid "Create Guides Around the Current Page"
+msgctxt "Undo"
+msgid "Create Guides Around the Current Page"
+msgstr "יצירת קווים מנחים מסביב לעמוד הנוכחי"
+
+#: ../src/object/sp-guide.cpp:301
+#, fuzzy
+#| msgid "Delete All Guides"
+msgctxt "Undo"
+msgid "Delete All Guides"
+msgstr "מחיקת כל הקווים המנחים"
 
 #: ../src/object/sp-guide.cpp:492
 msgid "Deleted"
@@ -21402,36 +21649,6 @@ msgstr "קו"
 #: ../src/object/sp-lpe-item.cpp:285 ../src/object/sp-lpe-item.cpp:1261
 msgid "An exception occurred during execution of the Path Effect."
 msgstr "אירעה חריגה בעת החלת האפקט על הנתיב."
-
-#: ../src/object/sp-marker.cpp:580
-msgid "Set marker orientation"
-msgstr "הגדרת כיוון סמן"
-
-#: ../src/object/sp-marker.cpp:591
-msgid "Set marker size"
-msgstr ""
-
-#: ../src/object/sp-marker.cpp:601
-msgid "Set marker scale with stroke"
-msgstr ""
-
-#: ../src/object/sp-marker.cpp:612
-msgid "Set marker offset"
-msgstr ""
-
-#: ../src/object/sp-marker.cpp:622
-msgid "Set marker uniform scaling"
-msgstr ""
-
-#: ../src/object/sp-marker.cpp:635 ../share/ui/marker-popup.glade:290
-msgid "Flip marker horizontally"
-msgstr ""
-
-#: ../src/object/sp-marker.cpp:651
-#, fuzzy
-#| msgid "Stroke opacity:"
-msgid "Set marker opacity"
-msgstr "אטימות קו המתאר:"
 
 #. TRANSLATORS COMMENT: %s is either "outset" or "inset" depending on sign
 #: ../src/object/sp-offset.cpp:335
@@ -21608,6 +21825,13 @@ msgstr "בחירת <b>פריט/ים</b> לשילוב."
 msgid "Combining paths..."
 msgstr "הנתיבים משולבים..."
 
+#: ../src/path-chemistry.cpp:189
+#, fuzzy
+#| msgid "Combine"
+msgctxt "Undo"
+msgid "Combine"
+msgstr "שילוב"
+
 #: ../src/path-chemistry.cpp:196
 msgid "<b>No path(s)</b> to combine in the selection."
 msgstr "<b>אין נתיב/ים</b> לשילוב בבחירה."
@@ -21621,6 +21845,9 @@ msgid "Breaking apart paths..."
 msgstr "הנתיבים מפורקים..."
 
 #: ../src/path-chemistry.cpp:295
+#, fuzzy
+#| msgid "Break apart"
+msgctxt "Undo"
 msgid "Break apart"
 msgstr "פירוק"
 
@@ -21637,6 +21864,9 @@ msgid "Converting objects to paths..."
 msgstr "הפריטים מומרים לנתיבים..."
 
 #: ../src/path-chemistry.cpp:336
+#, fuzzy
+#| msgid "Object to path"
+msgctxt "Undo"
 msgid "Object to path"
 msgstr "פריט לנתיב"
 
@@ -21653,6 +21883,9 @@ msgid "Reversing paths..."
 msgstr "נתיבים מתהפכים..."
 
 #: ../src/path-chemistry.cpp:721
+#, fuzzy
+#| msgid "Reverse path"
+msgctxt "Undo"
 msgid "Reverse path"
 msgstr "היפוך נתיבים"
 
@@ -21660,7 +21893,45 @@ msgstr "היפוך נתיבים"
 msgid "<b>No paths</b> to reverse in the selection."
 msgstr "<b>אין נתיבים</b> להיפוך בבחירה."
 
+#: ../src/path/path-boolop.cpp:48
+#, fuzzy
+#| msgid "Union"
+msgctxt "Undo"
+msgid "Union"
+msgstr "איחוד"
+
+#: ../src/path/path-boolop.cpp:53
+#, fuzzy
+#| msgid "Intersection"
+msgctxt "Undo"
+msgid "Intersection"
+msgstr "חיתוך"
+
+#: ../src/path/path-boolop.cpp:58
+#, fuzzy
+#| msgid "Difference"
+msgctxt "Undo"
+msgid "Difference"
+msgstr "הבדל"
+
+#: ../src/path/path-boolop.cpp:63
+#, fuzzy
+#| msgid "Exclusion"
+msgctxt "Undo"
+msgid "Exclusion"
+msgstr "הפרדה"
+
+#: ../src/path/path-boolop.cpp:68
+#, fuzzy
+#| msgid "Division"
+msgctxt "Undo"
+msgid "Division"
+msgstr "חלוקה"
+
 #: ../src/path/path-boolop.cpp:73
+#, fuzzy
+#| msgid "Cut path"
+msgctxt "Undo"
 msgid "Cut path"
 msgstr "חיתוך נתיב"
 
@@ -21692,12 +21963,22 @@ msgid "<b>No stroked paths</b> in the selection."
 msgstr "<b>אין כל נתיבים בעלי קו מתאר </b> בבחירה."
 
 #: ../src/path/path-object-set.cpp:69
+#, fuzzy
+#| msgid "Convert stroke to path"
+msgctxt "Undo"
 msgid "Convert stroke to path"
 msgstr "המרת קו מתאר לנתיב"
 
 #: ../src/path/path-object-set.cpp:81
 msgid "Select <b>path(s)</b> to simplify."
 msgstr "יש לבחור <b>נתיב/ים</b> להפשטה."
+
+#: ../src/path/path-object-set.cpp:129
+#, fuzzy
+#| msgid "Simplify"
+msgctxt "Undo"
+msgid "Simplify"
+msgstr "פישוט"
 
 #: ../src/path/path-object-set.cpp:135
 #, c-format
@@ -21713,10 +21994,16 @@ msgid "Selected object is <b>not a path</b>, cannot inset/outset."
 msgstr "הפריט הנבחר <b>איננו נתיב</b>, לא ניתן לצמצם/להרחיב."
 
 #: ../src/path/path-offset.cpp:188 ../src/path/path-offset.cpp:253
+#, fuzzy
+#| msgid "Create linked offset"
+msgctxt "Undo"
 msgid "Create linked offset"
 msgstr "יצירת היסט מקושר"
 
 #: ../src/path/path-offset.cpp:189 ../src/path/path-offset.cpp:254
+#, fuzzy
+#| msgid "Create dynamic offset"
+msgctxt "Undo"
 msgid "Create dynamic offset"
 msgstr "יצירת היסט דינמי"
 
@@ -21725,10 +22012,16 @@ msgid "Select <b>path(s)</b> to inset/outset."
 msgstr "בחירת <b>נתיב/ים</b> להרחיב/לצמצם."
 
 #: ../src/path/path-offset.cpp:443
+#, fuzzy
+#| msgid "Outset path"
+msgctxt "Undo"
 msgid "Outset path"
 msgstr "הרחבת נתיב"
 
 #: ../src/path/path-offset.cpp:443
+#, fuzzy
+#| msgid "Inset path"
+msgctxt "Undo"
 msgid "Inset path"
 msgstr "צמצום נתיב"
 
@@ -21990,9 +22283,23 @@ msgstr "מקטע ה־XML עבור הסעיף ‚רישיון’ ב־RDF"
 msgid "<b>Nothing</b> was deleted."
 msgstr "לא נמחק <b>שום דבר</b>."
 
+#: ../src/selection-chemistry.cpp:379 ../src/ui/tools/text-tool.cpp:912
+#, fuzzy
+#| msgid "Delete"
+msgctxt "Undo"
+msgid "Delete"
+msgstr "מחיקה"
+
 #: ../src/selection-chemistry.cpp:414
 msgid "Select <b>object(s)</b> to duplicate."
 msgstr "בחירת <b>פריט/ים</b> לשכפול."
+
+#: ../src/selection-chemistry.cpp:597 ../src/selection-chemistry.cpp:601
+#, fuzzy
+#| msgid "Duplicate"
+msgctxt "Undo"
+msgid "Duplicate"
+msgstr "שכפול"
 
 #: ../src/selection-chemistry.cpp:607
 #, c-format
@@ -22000,6 +22307,9 @@ msgid "%s copy"
 msgstr "עותק של %s"
 
 #: ../src/selection-chemistry.cpp:633
+#, fuzzy
+#| msgid "Delete all"
+msgctxt "Undo"
 msgid "Delete all"
 msgstr "מחיקת הכול"
 
@@ -22020,8 +22330,11 @@ msgid "Objects in selection must have the same grandparents."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:863
+#, fuzzy
+#| msgid "Treat selection as group"
+msgctxt "Undo"
 msgid "Pop selection from group"
-msgstr ""
+msgstr "להתייחס לבחירה כקבוצה"
 
 #: ../src/selection-chemistry.cpp:929
 msgid "Select a <b>group</b> to ungroup."
@@ -22042,11 +22355,16 @@ msgid ""
 msgstr "לא ניתן להנמיך/להגביה פריטים מ<b>קבוצות</b> או <b>שכבות שונות</b>."
 
 #: ../src/selection-chemistry.cpp:1051
-msgctxt "Undo action"
+#, fuzzy
+#| msgid "Raise"
+msgctxt "Undo"
 msgid "Raise"
 msgstr "הגבהה"
 
 #: ../src/selection-chemistry.cpp:1075
+#, fuzzy
+#| msgid "Raise to top"
+msgctxt "Undo"
 msgid "Raise to top"
 msgstr "הגבהה לעליון"
 
@@ -22055,7 +22373,9 @@ msgid "Select <b>object(s)</b> to lower."
 msgstr "בחירת <b>פריט/ים</b> להנמכה."
 
 #: ../src/selection-chemistry.cpp:1127
-msgctxt "Undo action"
+#, fuzzy
+#| msgid "Lower"
+msgctxt "Undo"
 msgid "Lower"
 msgstr "הנמכה"
 
@@ -22064,6 +22384,9 @@ msgid "Select <b>object(s)</b> to lower to bottom."
 msgstr "בחירת <b>פריט/ים</b> להנמכה לתחתית."
 
 #: ../src/selection-chemistry.cpp:1162
+#, fuzzy
+#| msgid "Lower to bottom"
+msgctxt "Undo"
 msgid "Lower to bottom"
 msgstr "הנמכה לתחתית"
 
@@ -22076,9 +22399,11 @@ msgid "We hit top."
 msgstr "הגענו לראש."
 
 #: ../src/selection-chemistry.cpp:1186
-msgctxt "Undo action"
+#, fuzzy
+#| msgid "Restack"
+msgctxt "Undo"
 msgid "stack up"
-msgstr ""
+msgstr "ערימה מחדש"
 
 #: ../src/selection-chemistry.cpp:1192
 msgid "Select <b>object(s)</b> to stack down."
@@ -22089,19 +22414,35 @@ msgid "We hit bottom."
 msgstr "הגענו לתחתית."
 
 #: ../src/selection-chemistry.cpp:1210
-msgctxt "Undo action"
+msgctxt "Undo"
 msgid "stack down"
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:1221
+#, fuzzy
+#| msgid "Create text"
+msgctxt "Undo"
 msgid "Cut text"
-msgstr ""
+msgstr "יצירת טקסט"
+
+#: ../src/selection-chemistry.cpp:1297
+#, fuzzy
+#| msgid "Paste"
+msgctxt "Undo"
+msgid "Paste"
+msgstr "הדבקה"
 
 #: ../src/selection-chemistry.cpp:1305
+#, fuzzy
+#| msgid "Paste style"
+msgctxt "Undo"
 msgid "Paste style"
 msgstr "הדבקה בסגנון"
 
 #: ../src/selection-chemistry.cpp:1313
+#, fuzzy
+#| msgid "Paste live path effect"
+msgctxt "Undo"
 msgid "Paste live path effect"
 msgstr "הדבקת אפקט נתיב חי"
 
@@ -22111,6 +22452,9 @@ msgstr "בחירת <b>פריט/ים</b> מהם יוסרו אפקטי הנתיב 
 
 #: ../src/selection-chemistry.cpp:1343
 #: ../src/ui/dialog/object-attributes.cpp:313
+#, fuzzy
+#| msgid "Remove live path effect"
+msgctxt "Undo"
 msgid "Remove live path effect"
 msgstr "הסרת אפקט נתיב חי"
 
@@ -22121,15 +22465,23 @@ msgstr "בחירת <b>פריטים</b> מהם יש להסיר מסננים."
 #: ../src/selection-chemistry.cpp:1372
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1802
 #: ../src/ui/dialog/object-attributes.cpp:702
-#: ../share/ui/object-properties.ui:333 ../share/ui/paint-attribute.ui:164
+#, fuzzy
+#| msgid "Remove filter"
+msgctxt "Undo"
 msgid "Remove filter"
 msgstr "הסרת מסנן"
 
 #: ../src/selection-chemistry.cpp:1381
+#, fuzzy
+#| msgid "Paste size"
+msgctxt "Undo"
 msgid "Paste size"
 msgstr "הדבקת גודל"
 
 #: ../src/selection-chemistry.cpp:1389
+#, fuzzy
+#| msgid "Paste size separately"
+msgctxt "Undo"
 msgid "Paste size separately"
 msgstr "הדבקת הגודל בנפרד"
 
@@ -22138,6 +22490,9 @@ msgid "Select <b>object(s)</b> to move to the layer above."
 msgstr "בחירת <b>פריט/ים</b> להעברה לשכבה מעל."
 
 #: ../src/selection-chemistry.cpp:1444
+#, fuzzy
+#| msgid "Raise to next layer"
+msgctxt "Undo"
 msgid "Raise to next layer"
 msgstr "העלאה לשכבה הבאה"
 
@@ -22150,6 +22505,9 @@ msgid "Select <b>object(s)</b> to move to the layer below."
 msgstr "בחירת <b>פריט/ים</b> להעברה לשכבה שמתחת."
 
 #: ../src/selection-chemistry.cpp:1490
+#, fuzzy
+#| msgid "Lower to previous layer"
+msgctxt "Undo"
 msgid "Lower to previous layer"
 msgstr "הנמכה לשכבה הקודמת"
 
@@ -22166,27 +22524,45 @@ msgid "Cannot transform an embedded SVG."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:1829
+#, fuzzy
+#| msgid "Remove transform"
+msgctxt "Undo"
 msgid "Remove transform"
 msgstr "הסרת שינוי הצורה"
 
 #: ../src/selection-chemistry.cpp:2233
+#, fuzzy
+#| msgid "Move vertically"
+msgctxt "Undo"
 msgid "Move vertically"
 msgstr "הזזה אנכית"
 
 #: ../src/selection-chemistry.cpp:2235
+#, fuzzy
+#| msgid "Move horizontally"
+msgctxt "Undo"
 msgid "Move horizontally"
 msgstr "הזזה אופקית"
 
 #: ../src/selection-chemistry.cpp:2237 ../src/selection-chemistry.cpp:2282
 #: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:755
+#, fuzzy
+#| msgid "Move"
+msgctxt "Undo"
 msgid "Move"
 msgstr "הזזה"
 
 #: ../src/selection-chemistry.cpp:2278
+#, fuzzy
+#| msgid "Move vertically by pixels"
+msgctxt "Undo"
 msgid "Move vertically by pixels"
 msgstr "הזזה אנכית לפי פיקסלים"
 
 #: ../src/selection-chemistry.cpp:2280
+#, fuzzy
+#| msgid "Move horizontally by pixels"
+msgctxt "Undo"
 msgid "Move horizontally by pixels"
 msgstr "הזזה אופקית לפי פיקסלים"
 
@@ -22199,7 +22575,10 @@ msgid "Select an <b>object</b> to clone."
 msgstr "בחירת <b>פריט</b> לשכפול."
 
 #: ../src/selection-chemistry.cpp:2577
-msgctxt "Action"
+#, fuzzy
+#| msgctxt "Action"
+#| msgid "Clone"
+msgctxt "Undo"
 msgid "Clone"
 msgstr "שכפול"
 
@@ -22216,6 +22595,9 @@ msgid "<b>No clones to relink</b> in the selection."
 msgstr "<b>אין כפילים לחיבור מחדש</b> בבחירה."
 
 #: ../src/selection-chemistry.cpp:2654
+#, fuzzy
+#| msgid "Relink clone"
+msgctxt "Undo"
 msgid "Relink clone"
 msgstr "קישור כפיל מחדש"
 
@@ -22228,6 +22610,9 @@ msgid "<b>No clones to unlink</b> in the selection."
 msgstr "<b>אין כפילים לניתוק</b> בבחירה."
 
 #: ../src/selection-chemistry.cpp:2744
+#, fuzzy
+#| msgid "Unlink clone"
+msgctxt "Undo"
 msgid "Unlink clone"
 msgstr "ניתוק כפיל"
 
@@ -22238,8 +22623,11 @@ msgid ""
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:2781
+#, fuzzy
+#| msgid "Unlink Clones recursively"
+msgctxt "Undo"
 msgid "Unlink clone recursively"
-msgstr ""
+msgstr "ניתוק הכפילים באופן נסיגתי"
 
 #: ../src/selection-chemistry.cpp:2821
 msgid ""
@@ -22265,12 +22653,18 @@ msgid ""
 msgstr "הפריט המיועד לבחירה הנו <b>בלתי נראה</b> (זה ב־&lt;defs&gt;)"
 
 #: ../src/selection-chemistry.cpp:2975
+#, fuzzy
+#| msgid "Fill between paths"
+msgctxt "Undo"
 msgid "Fill between many"
-msgstr ""
+msgstr "מילוי בין הנתיבים"
 
 #: ../src/selection-chemistry.cpp:2977
+#, fuzzy
+#| msgid "Select original"
+msgctxt "Undo"
 msgid "Clone original"
-msgstr ""
+msgstr "בחירת המקור"
 
 #: ../src/selection-chemistry.cpp:2983
 msgid "Select path(s) to fill."
@@ -22281,6 +22675,9 @@ msgid "Select <b>object(s)</b> to convert to marker."
 msgstr "בחירת <b>פריט/ים</b> להמרה לסמנים."
 
 #: ../src/selection-chemistry.cpp:3059
+#, fuzzy
+#| msgid "Objects to marker"
+msgctxt "Undo"
 msgid "Objects to marker"
 msgstr "פריטים לסמנים"
 
@@ -22289,6 +22686,9 @@ msgid "Select <b>object(s)</b> to convert to guides."
 msgstr "בחירת <b>הפריט/ים</b> להמרה לנתיבים."
 
 #: ../src/selection-chemistry.cpp:3103
+#, fuzzy
+#| msgid "Objects to guides"
+msgctxt "Undo"
 msgid "Objects to guides"
 msgstr "פריטים לנתיבים"
 
@@ -22297,18 +22697,27 @@ msgid "Select <b>objects</b> to convert to symbol."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:3251
+#, fuzzy
+#| msgid "Group to layer"
+msgctxt "Undo"
 msgid "Group to symbol"
-msgstr ""
+msgstr "קבוצה לשכבה"
 
 #: ../src/selection-chemistry.cpp:3268
+#, fuzzy
+#| msgid "Unlock all selected objects"
+msgctxt "Undo"
 msgid "unSymbol all selected symbols"
-msgstr ""
+msgstr "ביטול נעילת כל הפריטים הנבחרים"
 
 #: ../src/selection-chemistry.cpp:3282
 msgid "Select <b>object(s)</b> to convert to pattern."
 msgstr "בחירת <b>פריט/ים</b> להמרה לתבנית."
 
 #: ../src/selection-chemistry.cpp:3364
+#, fuzzy
+#| msgid "Objects to pattern"
+msgctxt "Undo"
 msgid "Objects to pattern"
 msgstr "פריטים לתבנית"
 
@@ -22321,6 +22730,9 @@ msgid "<b>No pattern fills</b> in the selection."
 msgstr "<b>אין תבנית מילוי</b> בבחירה."
 
 #: ../src/selection-chemistry.cpp:3436
+#, fuzzy
+#| msgid "Pattern to objects"
+msgctxt "Undo"
 msgid "Pattern to objects"
 msgstr "תבנית לפריטים"
 
@@ -22333,6 +22745,9 @@ msgid "Rendering bitmap..."
 msgstr "מפת הסיביות בעיבוד..."
 
 #: ../src/selection-chemistry.cpp:3552
+#, fuzzy
+#| msgid "Create bitmap"
+msgctxt "Undo"
 msgid "Create bitmap"
 msgstr "יצירת מפת סיביות"
 
@@ -22341,8 +22756,19 @@ msgid "Select <b>object(s)</b> to create clippath or mask from."
 msgstr "בחירת <b>פריט/ים</b> מהם ייווצר נתיב חיתוך או מסכה."
 
 #: ../src/selection-chemistry.cpp:3656
+#, fuzzy
+#| msgid "Create Clone"
+msgctxt "Undo"
 msgid "Create Clip Group"
-msgstr ""
+msgstr "יצירת כפיל"
+
+#: ../src/selection-chemistry.cpp:3695
+#, fuzzy
+#| msgctxt "Palette"
+#| msgid "Chameleon 1"
+msgctxt "Undo"
+msgid "Chameleon Fill"
+msgstr "זיקית 1"
 
 #: ../src/selection-chemistry.cpp:3723
 msgid "Select mask object and <b>object(s)</b> to apply clippath or mask to."
@@ -22356,17 +22782,35 @@ msgstr "בחירת <b>פריט/ים</b> מהם יוסרו נתיב חיתוך א
 msgid "Select <b>object(s)</b> to fit canvas to."
 msgstr "בחירת <b>פריט/ים</b> אליהם יותאם משטח הציור."
 
+#: ../src/selection-chemistry.cpp:4005
+#, fuzzy
+#| msgid "Fit Page to Selection"
+msgctxt "Undo"
+msgid "Fit Page to Selection"
+msgstr "התאמת עמוד לבחירה"
+
+#: ../src/selection-chemistry.cpp:4076
+#, fuzzy
+#| msgid "Swap fill and stroke of an object"
+msgctxt "Undo"
+msgid "Swap fill and stroke of an object"
+msgstr "החלפה בין צבעי המילוי והמתאר של פריט"
+
 #: ../src/selection-chemistry.cpp:4095
 msgid "Select <b>path(s)</b> to create fill between."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:4149
+#, fuzzy
+#| msgid "Create a fill object using the selected paths"
+msgctxt "Undo"
 msgid "Create linked fill object between paths"
-msgstr ""
+msgstr "יצירת עצם מילוי באמצעות הנתיבים הנבחרים"
 
 #: ../src/selection-chemistry.cpp:4418
 #, fuzzy
 #| msgid "Unhid selected items."
+msgctxt "Undo"
 msgid "Transform selected items"
 msgstr "בוטלה הסתרת הפריטים הנבחרים."
 
@@ -22468,31 +22912,38 @@ msgstr[1] ""
 msgstr[2] ""
 msgstr[3] ""
 
-#: ../src/selection.cpp:222
-msgid "Grow"
-msgstr "הגדלה"
+#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:816
+#, fuzzy
+#| msgid "Scale"
+msgctxt "Undo"
+msgid "Scale"
+msgstr "התאם מידות"
 
-#: ../src/selection.cpp:222
-msgid "Shrink"
-msgstr "כיווץ"
-
-#: ../src/selection.cpp:263 ../share/ui/menus.ui:904
-msgid "Rotate 90° CW"
-msgstr "הטייה ב־90° עם כיוון השעון"
-
-#: ../src/selection.cpp:265 ../share/ui/menus.ui:910
-msgid "Rotate 90° CCW"
-msgstr "הטייה ב־90° נגד כיוון השעון"
+#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
+#, fuzzy
+#| msgid "Rotate"
+msgctxt "Undo"
+msgid "Rotate"
+msgstr "הטיה"
 
 #: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:934
+#, fuzzy
+#| msgid "Skew"
+msgctxt "Undo"
 msgid "Skew"
 msgstr "מתיחה"
 
 #: ../src/seltrans.cpp:509
+#, fuzzy
+#| msgid "Set center"
+msgctxt "Undo"
 msgid "Set center"
 msgstr "הגדרת המרכז"
 
 #: ../src/seltrans.cpp:661
+#, fuzzy
+#| msgid "Stamp"
+msgctxt "Undo"
 msgid "Stamp"
 msgstr "חותמת"
 
@@ -22539,6 +22990,9 @@ msgid ""
 msgstr ""
 
 #: ../src/seltrans.cpp:878
+#, fuzzy
+#| msgid "Reset center"
+msgctxt "Undo"
 msgid "Reset center"
 msgstr "איפוס המרכז"
 
@@ -22589,6 +23043,13 @@ msgstr ""
 msgid "The flowed text(s) must be <b>visible</b> in order to be put on a path."
 msgstr "הטקסט/ים הזורמים חייבים להיות <b>גלויים</b> כדי להצמיד אותם לנתיב."
 
+#: ../src/text-chemistry.cpp:170
+#, fuzzy
+#| msgid "Put text on path"
+msgctxt "Undo"
+msgid "Put text on path"
+msgstr "הנחת טקסט על נתיב"
+
 #: ../src/text-chemistry.cpp:181
 msgid "Select <b>a text on path</b> to remove it from path."
 msgstr "יש לבחור <b>בטקסט על נתיב</b> כדי להסיר אותו מהנתיב."
@@ -22597,17 +23058,30 @@ msgstr "יש לבחור <b>בטקסט על נתיב</b> כדי להסיר אות
 msgid "<b>No texts-on-paths</b> in the selection."
 msgstr "<b>אין טקסטים על נתיבים</b> בבחירה."
 
+#: ../src/text-chemistry.cpp:200
+#, fuzzy
+#| msgid "Remove text from path"
+msgctxt "Undo"
+msgid "Remove text from path"
+msgstr "הסרת טקסט מנתיב"
+
 #: ../src/text-chemistry.cpp:240 ../src/text-chemistry.cpp:258
 msgid "Select <b>text(s)</b> to remove kerns from."
 msgstr "בחירת <b>טקסט/ים</b> מהם יש להסיר ריווח אותיות."
 
 #: ../src/text-chemistry.cpp:260
+#, fuzzy
+#| msgid "Remove manual kerns"
+msgctxt "Undo"
 msgid "Remove manual kerns"
 msgstr "הסרת ריווח אותיות ידני"
 
 #: ../src/text-chemistry.cpp:290
+#, fuzzy
+#| msgid "Flow text into shape"
+msgctxt "Undo"
 msgid "Flow text subtract shape"
-msgstr ""
+msgstr "הטקסט יצוף בתוך הצורה"
 
 #: ../src/text-chemistry.cpp:293
 msgid "Subtraction not available for SVG 1.2 Flowed text."
@@ -22619,6 +23093,9 @@ msgid ""
 msgstr ""
 
 #: ../src/text-chemistry.cpp:347 ../src/text-chemistry.cpp:414
+#, fuzzy
+#| msgid "Flow text into shape"
+msgctxt "Undo"
 msgid "Flow text into shape"
 msgstr "הטקסט יצוף בתוך הצורה"
 
@@ -22627,6 +23104,9 @@ msgid "Select <b>a flowed text</b> to unflow it."
 msgstr "יש לבחור ה<b>טקסט צף</b> על מנת לבטל את ציפתו."
 
 #: ../src/text-chemistry.cpp:555
+#, fuzzy
+#| msgid "Unflow flowed text"
+msgctxt "Undo"
 msgid "Unflow flowed text"
 msgstr "ביטול ציפת טקסט צף"
 
@@ -22635,6 +23115,9 @@ msgid "Select <b>text(s)</b> to convert to glyphs."
 msgstr "נא לבחור <b>טקסט/ים</b> להמרה לגליפים."
 
 #: ../src/text-chemistry.cpp:678
+#, fuzzy
+#| msgid "Convert text to glyphs"
+msgctxt "Undo"
 msgid "Convert text to glyphs"
 msgstr "המרת טקסט לגליפים"
 
@@ -22643,6 +23126,9 @@ msgid "Select <b>flowed text(s)</b> to convert."
 msgstr "בחירת <b>טקסט/ים צף/פים</b> להמרה."
 
 #: ../src/text-chemistry.cpp:731
+#, fuzzy
+#| msgid "Convert flowed text to text"
+msgctxt "Undo"
 msgid "Convert flowed text to text"
 msgstr "המרת טקסט צף לטקסט"
 
@@ -22695,6 +23181,9 @@ msgid "Trace: Starting trace..."
 msgstr "מעקב: מתחיל במעקב..."
 
 #: ../src/trace/trace.cpp:535
+#, fuzzy
+#| msgid "Trace bitmap"
+msgctxt "Undo"
 msgid "Trace bitmap"
 msgstr "מעקב אחר מפת הסיביות"
 
@@ -23022,12 +23511,18 @@ msgid "_Unlock All Layers"
 msgstr ""
 
 #: ../src/ui/contextmenu.cpp:415
+#, fuzzy
+#| msgid "Unhide object"
+msgctxt "Undo"
 msgid "Unhid objects"
-msgstr ""
+msgstr "הצגת הפריט"
 
 #: ../src/ui/contextmenu.cpp:415
+#, fuzzy
+#| msgid "Unlock object"
+msgctxt "Undo"
 msgid "Unlocked objects"
-msgstr ""
+msgstr "שחרור פריט"
 
 #: ../src/ui/desktop/document-check.cpp:47
 msgid "Save Document"
@@ -23077,6 +23572,9 @@ msgid "No items found"
 msgstr ""
 
 #: ../src/ui/dialog/attrdialog.cpp:130 ../src/ui/tools/text-tool.cpp:1807
+#, fuzzy
+#| msgid "Type text"
+msgctxt "Undo"
 msgid "Type text"
 msgstr "הקלדת טקסט"
 
@@ -23093,6 +23591,9 @@ msgid "Attribute Value"
 msgstr "ערך מאפיין"
 
 #: ../src/ui/dialog/attrdialog.cpp:508
+#, fuzzy
+#| msgid "Delete attribute"
+msgctxt "Undo"
 msgid "Delete attribute"
 msgstr "מחיקת מאפיין"
 
@@ -23110,10 +23611,16 @@ msgstr ""
 "השינויים."
 
 #: ../src/ui/dialog/attrdialog.cpp:726
+#, fuzzy
+#| msgid "Rename attribute"
+msgctxt "Undo"
 msgid "Rename attribute"
 msgstr "שינוי שם מאפיין"
 
 #: ../src/ui/dialog/attrdialog.cpp:764
+#, fuzzy
+#| msgid "Change attribute value"
+msgctxt "Undo"
 msgid "Change attribute value"
 msgstr "החלפת ערך מאפיין"
 
@@ -23824,6 +24331,9 @@ msgid "Select <b>one object</b> whose tiled clones to unclump."
 msgstr "נא לבחור <b>בפריט אחד</b> שיש לנתק ממנו את כפיליו הפרוסים."
 
 #: ../src/ui/dialog/clonetiler.cpp:1970
+#, fuzzy
+#| msgid "Unclump tiled clones"
+msgctxt "Undo"
 msgid "Unclump tiled clones"
 msgstr "ניתוק כפילים פרוסים"
 
@@ -23832,6 +24342,9 @@ msgid "Select <b>one object</b> whose tiled clones to remove."
 msgstr "יש לבחור <b>בפריט אחד</b> שברצונך להסיר את כפיליו הפרוסים."
 
 #: ../src/ui/dialog/clonetiler.cpp:2016
+#, fuzzy
+#| msgid "Delete tiled clones"
+msgctxt "Undo"
 msgid "Delete tiled clones"
 msgstr "מחיקת כפילים פרוסים"
 
@@ -23847,6 +24360,9 @@ msgid "<small>Creating tiled clones...</small>"
 msgstr "<small>נוצרים כפילים פרושים...</small>"
 
 #: ../src/ui/dialog/clonetiler.cpp:2458
+#, fuzzy
+#| msgid "Create tiled clones"
+msgctxt "Undo"
 msgid "Create tiled clones"
 msgstr "יצירת כפילים פרוסים"
 
@@ -23875,18 +24391,30 @@ msgstr ""
 "להגדיר צבע מתאר"
 
 #: ../src/ui/dialog/color-item.cpp:330
+#, fuzzy
+#| msgid "Set stroke color to none"
+msgctxt "Undo"
 msgid "Set stroke color to none"
 msgstr "הגדרת צבע קו המתאר לחסר"
 
 #: ../src/ui/dialog/color-item.cpp:330
+#, fuzzy
+#| msgid "Set fill color to none"
+msgctxt "Undo"
 msgid "Set fill color to none"
 msgstr "הגדרת צבע המילוי לחסר"
 
 #: ../src/ui/dialog/color-item.cpp:333 ../src/ui/dialog/color-item.cpp:339
+#, fuzzy
+#| msgid "Set stroke color from swatch"
+msgctxt "Undo"
 msgid "Set stroke color from swatch"
 msgstr "הגדרת צבע קו המתאר ממרקם"
 
 #: ../src/ui/dialog/color-item.cpp:333 ../src/ui/dialog/color-item.cpp:339
+#, fuzzy
+#| msgid "Set fill color from swatch"
+msgctxt "Undo"
 msgid "Set fill color from swatch"
 msgstr "הגדרת צבע המילוי ממרקם"
 
@@ -23916,13 +24444,26 @@ msgstr "הצמדת צבע"
 msgid "Convert"
 msgstr "המרה"
 
-#: ../src/ui/dialog/color-item.cpp:465
-msgid "Pin swatch"
-msgstr ""
+#: ../src/ui/dialog/color-item.cpp:429 ../src/ui/widget/paint-attribute.cpp:238
+#, fuzzy
+#| msgid "Delete current filter"
+msgctxt "Undo"
+msgid "Delete swatch"
+msgstr "מחיקת המסנן הנוכחי"
 
 #: ../src/ui/dialog/color-item.cpp:465
+#, fuzzy
+#| msgid "By name match"
+msgctxt "Undo"
+msgid "Pin swatch"
+msgstr "לפי התאמת שם"
+
+#: ../src/ui/dialog/color-item.cpp:465
+#, fuzzy
+#| msgid "By name match"
+msgctxt "Undo"
 msgid "Unpin swatch"
-msgstr ""
+msgstr "לפי התאמת שם"
 
 #: ../src/ui/dialog/command-palette.cpp:523
 msgid "boolean"
@@ -24224,63 +24765,110 @@ msgstr "רישיון"
 
 #: ../src/ui/dialog/document-properties.cpp:309
 #: ../src/ui/toolbar/page-toolbar.cpp:389
+#, fuzzy
+#| msgid "Set page size"
+msgctxt "Undo"
 msgid "Set page size"
 msgstr "הגדרת גודל העמוד"
 
 #: ../src/ui/dialog/document-properties.cpp:320
+#, fuzzy
+#| msgid "Set viewbox position"
+msgctxt "Undo"
 msgid "Set viewbox position"
 msgstr "הגדרת מיקום תיבת צפייה"
 
 #: ../src/ui/dialog/document-properties.cpp:332
+#, fuzzy
+#| msgid "Set viewbox size"
+msgctxt "Undo"
 msgid "Set viewbox size"
 msgstr "הגדרת גודל תיבת צפייה"
 
 #: ../src/ui/dialog/document-properties.cpp:384
+#, fuzzy
+#| msgid "Set page scale"
+msgctxt "Undo"
 msgid "Set page scale"
 msgstr "הגדרת קנה מידה לעמוד"
 
 #: ../src/ui/dialog/document-properties.cpp:464
-#: ../src/ui/widget/page-properties.cpp:151
+#, fuzzy
+#| msgid "Desk color"
+msgctxt "Undo"
 msgid "Desk color"
 msgstr "צבע משטח"
 
+#: ../src/ui/dialog/document-properties.cpp:467
+#, fuzzy
+#| msgid "Background color"
+msgctxt "Undo"
+msgid "Background color"
+msgstr "צבע הרקע"
+
 #: ../src/ui/dialog/document-properties.cpp:470
+#, fuzzy
+#| msgid "Border color"
+msgctxt "Undo"
 msgid "Border color"
 msgstr "צבע מסגרת"
 
 #: ../src/ui/dialog/document-properties.cpp:513
+#, fuzzy
+#| msgid "Checkerboard"
+msgctxt "Undo"
 msgid "Toggle checkerboard"
-msgstr ""
+msgstr "לוח דמקה"
 
 #: ../src/ui/dialog/document-properties.cpp:516
+#, fuzzy
+#| msgid "page border"
+msgctxt "Undo"
 msgid "Toggle page border"
-msgstr ""
+msgstr "גבול העמוד"
 
 #: ../src/ui/dialog/document-properties.cpp:519
+#, fuzzy
+#| msgid "Toggle layer solo"
+msgctxt "Undo"
 msgid "Toggle border on top"
-msgstr ""
+msgstr "החלפת מצב בידוד השכבה"
 
 #: ../src/ui/dialog/document-properties.cpp:522
+#, fuzzy
+#| msgid "Toggle layer solo"
+msgctxt "Undo"
 msgid "Toggle page shadow"
-msgstr ""
+msgstr "החלפת מצב בידוד השכבה"
 
 #: ../src/ui/dialog/document-properties.cpp:525
+#, fuzzy
+#| msgid "Use antialiasing"
+msgctxt "Undo"
 msgid "Toggle anti-aliasing"
-msgstr ""
+msgstr "להשתמש בהחלקת קצוות"
 
 #: ../src/ui/dialog/document-properties.cpp:528
+#, fuzzy
+#| msgid "Toggle Clip to Page"
+msgctxt "Undo"
 msgid "Toggle clip to page mode"
-msgstr ""
+msgstr "החלפת מצב חיתוך לעמוד"
 
 #: ../src/ui/dialog/document-properties.cpp:531
+#, fuzzy
+#| msgid "Toggle layer solo"
+msgctxt "Undo"
 msgid "Toggle page label style"
-msgstr ""
+msgstr "החלפת מצב בידוד השכבה"
 
 #: ../src/ui/dialog/document-properties.cpp:534
+msgctxt "Undo"
 msgid "Toggle system coordinate Y axis orientation"
 msgstr ""
 
 #: ../src/ui/dialog/document-properties.cpp:537
+msgctxt "Undo"
 msgid "Toggle system coordinate origin correction"
 msgstr ""
 
@@ -24289,10 +24877,16 @@ msgid "<b>Guides</b>"
 msgstr "<b>קווים מנחים</b>"
 
 #: ../src/ui/dialog/document-properties.cpp:685
+#, fuzzy
+#| msgid "Link Color Profile"
+msgctxt "Undo"
 msgid "Link Color Profile"
 msgstr "קישור לפרופיל צבע"
 
 #: ../src/ui/dialog/document-properties.cpp:735
+#, fuzzy
+#| msgid "Remove linked color profile"
+msgctxt "Undo"
 msgid "Remove linked color profile"
 msgstr "הסרת פרופיל הצבע המקושר"
 
@@ -24370,6 +24964,9 @@ msgid "<b>License</b>"
 msgstr "<b>רישיון</b>"
 
 #: ../src/ui/dialog/document-properties.cpp:1087
+#, fuzzy
+#| msgid "Add external script..."
+msgctxt "Undo"
 msgid "Add external script..."
 msgstr "הוספת סקריפט חיצוני..."
 
@@ -24382,18 +24979,30 @@ msgid "Select a script to load"
 msgstr "בחירת סקריפט לטעינה"
 
 #: ../src/ui/dialog/document-properties.cpp:1128
+#, fuzzy
+#| msgid "Add embedded script..."
+msgctxt "Undo"
 msgid "Add embedded script..."
 msgstr "הוספת סקריפט מוטמע…"
 
 #: ../src/ui/dialog/document-properties.cpp:1160
+#, fuzzy
+#| msgid "Remove external script"
+msgctxt "Undo"
 msgid "Remove external script"
 msgstr "הסרת סקריפט חיצוני"
 
 #: ../src/ui/dialog/document-properties.cpp:1188
+#, fuzzy
+#| msgid "Remove embedded script"
+msgctxt "Undo"
 msgid "Remove embedded script"
 msgstr "הסרת סקריפט מוטמע"
 
 #: ../src/ui/dialog/document-properties.cpp:1285
+#, fuzzy
+#| msgid "Edit embedded script"
+msgctxt "Undo"
 msgid "Edit embedded script"
 msgstr "עריכת סקריפט מוטמע"
 
@@ -24408,6 +25017,9 @@ msgid "There are no grids defined."
 msgstr ""
 
 #: ../src/ui/dialog/document-properties.cpp:1622
+#, fuzzy
+#| msgid "Create new grid"
+msgctxt "Undo"
 msgid "Create new grid"
 msgstr "יצירת רשת חדשה"
 
@@ -24589,20 +25201,32 @@ msgid "Number of lines"
 msgstr "מספר שורות"
 
 #: ../src/ui/dialog/document-properties.cpp:1827
+#, fuzzy
+#| msgid "Change grid units"
+msgctxt "Undo"
 msgid "Change grid units"
 msgstr "החלפת יחידות הרשת"
 
 #: ../src/ui/dialog/document-properties.cpp:1828
 #: ../src/ui/dialog/document-properties.cpp:1829
 #: ../src/ui/dialog/document-properties.cpp:1833
+#, fuzzy
+#| msgid "Change grid dimensions"
+msgctxt "Undo"
 msgid "Change grid dimensions"
 msgstr "החלפת ממדי הרשת"
 
 #: ../src/ui/dialog/document-properties.cpp:1830
+#, fuzzy
+#| msgid "Change grid color"
+msgctxt "Undo"
 msgid "Change grid color"
 msgstr "החלפת צבע הרשת"
 
 #: ../src/ui/dialog/document-properties.cpp:1831
+#, fuzzy
+#| msgid "Change grid number of lines"
+msgctxt "Undo"
 msgid "Change grid number of lines"
 msgstr "החלפת מספר שורות הרשת"
 
@@ -24613,6 +25237,9 @@ msgid "Delete this grid"
 msgstr "מחיקת קו מנחה"
 
 #: ../src/ui/dialog/document-properties.cpp:1864
+#, fuzzy
+#| msgid "Remove grid"
+msgctxt "Undo"
 msgid "Remove grid"
 msgstr "הסרת רשת"
 
@@ -24653,10 +25280,16 @@ msgid "Export Color Palette"
 msgstr ""
 
 #: ../src/ui/dialog/document-resources.cpp:190
+#, fuzzy
+#| msgid "_Delete Page"
+msgctxt "Undo"
 msgid "Delete pattern"
-msgstr ""
+msgstr "מחיקת _עמוד"
 
 #: ../src/ui/dialog/document-resources.cpp:195
+#, fuzzy
+#| msgid "Delete gradient"
+msgctxt "Undo"
 msgid "Delete gradient"
 msgstr "מחיקת מדרג"
 
@@ -24749,8 +25382,11 @@ msgid "Style "
 msgstr ""
 
 #: ../src/ui/dialog/document-resources.cpp:1204
+#, fuzzy
+#| msgid "Set object title"
+msgctxt "Undo"
 msgid "Edit object title"
-msgstr ""
+msgstr "הגדרת כותרת לפריט"
 
 #: ../src/ui/dialog/export-batch.cpp:479
 #, c-format
@@ -24809,6 +25445,9 @@ msgid "Format %1, Selection %2"
 msgstr ""
 
 #: ../src/ui/dialog/export-batch.cpp:875
+#, fuzzy
+#| msgid "Set Batch Export Options"
+msgctxt "Undo"
 msgid "Set Batch Export Options"
 msgstr "בחירת אפשרויות ייצוא במרוכז"
 
@@ -24821,8 +25460,11 @@ msgid "Exporting %1 (%2 x %3)"
 msgstr ""
 
 #: ../src/ui/dialog/export-single.cpp:781
+#, fuzzy
+#| msgid "Set Batch Export Options"
+msgctxt "Undo"
 msgid "Set Export Options"
-msgstr ""
+msgstr "בחירת אפשרויות ייצוא במרוכז"
 
 #: ../src/ui/dialog/export-single.cpp:811
 msgid "Select a filename for exporting"
@@ -25056,8 +25698,11 @@ msgid "List of discrete values for a step function"
 msgstr ""
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1259
+#, fuzzy
+#| msgid "Transfer type:"
+msgctxt "Undo"
 msgid "New transfer function type"
-msgstr ""
+msgstr "מצב ההעברה:"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1300
 msgid "Light Source:"
@@ -25115,6 +25760,9 @@ msgstr ""
 "הוא מצביע) וחרוט נקודת האור. האור לא מוקרן מחוץ לחרוט."
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1391
+#, fuzzy
+#| msgid "New light source"
+msgctxt "Undo"
 msgid "New light source"
 msgstr "מקור אור חדש"
 
@@ -25141,10 +25789,16 @@ msgid "Select Filter Elements"
 msgstr ""
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1584
+#, fuzzy
+#| msgid "Rename filter"
+msgctxt "Undo"
 msgid "Rename filter"
 msgstr "שינוי שם המסנן"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1642
+#, fuzzy
+#| msgid "Apply filter"
+msgctxt "Undo"
 msgid "Apply filter"
 msgstr "החלת מסנן"
 
@@ -25154,10 +25808,16 @@ msgid "filter"
 msgstr "מסנן"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1769
+#, fuzzy
+#| msgid "Add filter"
+msgctxt "Undo"
 msgid "Add filter"
 msgstr "הוספת מסנן"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1824
+#, fuzzy
+#| msgid "Duplicate filter"
+msgctxt "Undo"
 msgid "Duplicate filter"
 msgstr "שכפול מסנן"
 
@@ -25170,14 +25830,23 @@ msgid "Connections"
 msgstr "חיבורים"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2087
+#, fuzzy
+#| msgid "Remove filter primitive"
+msgctxt "Undo"
 msgid "Remove filter primitive"
 msgstr "הסרת סינון קדמוני"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2609
+#, fuzzy
+#| msgid "Remove merge node"
+msgctxt "Undo"
 msgid "Remove merge node"
 msgstr "הסרת מיזוג המפרקים"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2728
+#, fuzzy
+#| msgid "Reorder filter primitive"
+msgctxt "Undo"
 msgid "Reorder filter primitive"
 msgstr "סידור מחדש סינון קדמוני"
 
@@ -25638,14 +26307,23 @@ msgid "The starting number for the pseudo random number generator."
 msgstr "המספר ההתחלתי עבור יצרן המספרים הפסודו־אקראיים."
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3241
+#, fuzzy
+#| msgid "Add filter primitive"
+msgctxt "Undo"
 msgid "Add filter primitive"
 msgstr "הוספת מסנן קדמוני"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3263
+#, fuzzy
+#| msgid "Duplicate filter primitive"
+msgctxt "Undo"
 msgid "Duplicate filter primitive"
 msgstr "שכפול מסנן קדמוני"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3316
+#, fuzzy
+#| msgid "Set filter primitive attribute"
+msgctxt "Undo"
 msgid "Set filter primitive attribute"
 msgstr "הגדרת תכונות המסנן הקדמוני"
 
@@ -25953,8 +26631,11 @@ msgstr[2] ""
 msgstr[3] ""
 
 #: ../src/ui/dialog/find.cpp:1013
+#, fuzzy
+#| msgid "Select a property"
+msgctxt "Undo"
 msgid "Replace text or property"
-msgstr ""
+msgstr "בחירת מאפיין"
 
 #: ../src/ui/dialog/find.cpp:1017
 msgid "Nothing found"
@@ -26057,6 +26738,9 @@ msgid "Load color palette"
 msgstr ""
 
 #: ../src/ui/dialog/grid-arrange-tab.cpp:254
+#, fuzzy
+#| msgid "Arrange in a grid"
+msgctxt "Undo"
 msgid "Arrange in a grid"
 msgstr "סידור ברשת"
 
@@ -26153,10 +26837,16 @@ msgid "Move and/or rotate the guide relative to current settings"
 msgstr "הזזה ו/או הטיה של הקו המנחה ביחס להגדרותיו הנוכחיות"
 
 #: ../src/ui/dialog/guides.cpp:96
+#, fuzzy
+#| msgid "Set guide properties"
+msgctxt "Undo"
 msgid "Set guide properties"
 msgstr "הגדרת מאפייני הקו המנחה"
 
 #: ../src/ui/dialog/guides.cpp:154
+#, fuzzy
+#| msgid "Duplicate guide"
+msgctxt "Undo"
 msgid "Duplicate guide"
 msgstr "שכפול קו מנחה"
 
@@ -29705,7 +30395,7 @@ msgid "Rendering"
 msgstr "עיבוד תמונה"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:3128
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1376
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1380
 msgid "Edit"
 msgstr ""
 
@@ -30218,7 +30908,17 @@ msgstr ""
 msgid "Layer name:"
 msgstr "שם השכבה:"
 
+#: ../src/ui/dialog/layer-properties.cpp:169
+#, fuzzy
+#| msgid "Move selection to layer"
+msgctxt "Undo"
+msgid "Move selection to layer"
+msgstr "העברת הבחירה לשכבה"
+
 #: ../src/ui/dialog/layer-properties.cpp:189
+#, fuzzy
+#| msgid "Rename layer"
+msgctxt "Undo"
 msgid "Rename layer"
 msgstr "שינוי שם השכבה"
 
@@ -30256,10 +30956,16 @@ msgid "Add Live Path Effect"
 msgstr ""
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:326
+#, fuzzy
+#| msgid "Deactivate path effect"
+msgctxt "Undo"
 msgid "Deactivate path effect"
 msgstr "נטרול אפקט הנתיב"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:326
+#, fuzzy
+#| msgid "Activate path effect"
+msgctxt "Undo"
 msgid "Activate path effect"
 msgstr "הפעלת אפקט הנתיב"
 
@@ -30369,24 +31075,39 @@ msgid "Drag to change position in path effects stack"
 msgstr ""
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1008
+#, fuzzy
+#| msgid "Deactivate path effect"
+msgctxt "Undo"
 msgid "Flatten path effect(s)"
-msgstr ""
+msgstr "נטרול אפקט הנתיב"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1030
+#, fuzzy
+#| msgid "Remove Path Effect"
+msgctxt "Undo"
 msgid "Remove path effect"
-msgstr ""
+msgstr "הסרת אפקט נתיב"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1130
+#, fuzzy
+#| msgid "Duplicate effect"
+msgctxt "Undo"
 msgid "Duplicate path effect"
-msgstr ""
+msgstr "שכפול אפקט"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1132
+#, fuzzy
+#| msgid "Move path up"
+msgctxt "Undo"
 msgid "Move path effect up"
-msgstr ""
+msgstr "העברת נתיב למעלה"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1134
+#, fuzzy
+#| msgid "Move item down"
+msgctxt "Undo"
 msgid "Move path effect down"
-msgstr ""
+msgstr "העברת הפריט למטה"
 
 #: ../src/ui/dialog/lpe-fillet-chamfer-properties.cpp:33
 msgid "Radius (pixels):"
@@ -30445,8 +31166,11 @@ msgid "Cancel"
 msgstr "ביטול"
 
 #: ../src/ui/dialog/object-attributes.cpp:148
+#, fuzzy
+#| msgid "Remove live path effect"
+msgctxt "Undo"
 msgid "Removed live path effect"
-msgstr ""
+msgstr "הסרת אפקט נתיב חי"
 
 #: ../src/ui/dialog/object-attributes.cpp:164
 msgid "Href:"
@@ -30475,14 +31199,23 @@ msgid "Actuate:"
 msgstr "הפעלה:"
 
 #: ../src/ui/dialog/object-attributes.cpp:488
+#, fuzzy
+#| msgid "Set object ID"
+msgctxt "Undo"
 msgid "Set object ID"
 msgstr "הגדרת מזהה פריט"
 
 #: ../src/ui/dialog/object-attributes.cpp:503
+#, fuzzy
+#| msgid "Set object title"
+msgctxt "Undo"
 msgid "Set object title"
 msgstr "הגדרת כותרת לפריט"
 
 #: ../src/ui/dialog/object-attributes.cpp:512
+#, fuzzy
+#| msgid "Set object description"
+msgctxt "Undo"
 msgid "Set object description"
 msgstr "הגדרת תיאור הפריט"
 
@@ -30501,15 +31234,16 @@ msgstr ""
 "small>"
 
 #: ../src/ui/dialog/object-attributes.cpp:710
-#: ../share/ui/object-properties.ui:341 ../share/ui/paint-attribute.ui:172
 #, fuzzy
 #| msgid "Add filter"
+msgctxt "Undo"
 msgid "Add blur filter"
 msgstr "הוספת מסנן"
 
 #: ../src/ui/dialog/object-attributes.cpp:719
 #, fuzzy
 #| msgid "Change bool parameter"
+msgctxt "Undo"
 msgid "Change blur filter"
 msgstr "שינוי המשתנה הבוליאני"
 
@@ -30527,20 +31261,36 @@ msgstr ""
 #: ../src/ui/dialog/object-attributes.cpp:980
 #: ../src/ui/dialog/object-attributes.cpp:991
 #: ../src/ui/dialog/object-attributes.cpp:1002
+#, fuzzy
+#| msgid "Change attribute value"
+msgctxt "Undo"
 msgid "Change object attribute"
-msgstr ""
+msgstr "החלפת ערך מאפיין"
 
 #: ../src/ui/dialog/object-attributes.cpp:1019
+#, fuzzy
+#| msgid "Set object label"
+msgctxt "Undo"
 msgid "Set object label"
 msgstr "הגדרת תווית לפריט"
 
 #: ../src/ui/dialog/object-attributes.cpp:1029
+#, fuzzy
+#| msgid "Lock object"
+msgctxt "Undo"
 msgid "Lock object"
 msgstr "נעילת פריט"
 
 #: ../src/ui/dialog/object-attributes.cpp:1029
+#, fuzzy
+#| msgid "Unlock object"
+msgctxt "Undo"
 msgid "Unlock object"
 msgstr "שחרור פריט"
+
+#: ../src/ui/dialog/object-attributes.cpp:1091
+msgid "Anchor"
+msgstr "עוגן"
 
 #: ../src/ui/dialog/object-attributes.cpp:1128
 msgid ""
@@ -30551,18 +31301,25 @@ msgstr ""
 "בחירת עצמים בלוח הציור"
 
 #: ../src/ui/dialog/object-attributes.cpp:1227
+#, fuzzy
+#| msgid "Add fillet/chamfer effect"
+msgctxt "Undo"
 msgid "Add fillet/chamfer effect"
 msgstr "Add fillet/chamfer effect"
 
 #: ../src/ui/dialog/object-attributes.cpp:1323
 #, fuzzy
 #| msgid "Change node type"
+msgctxt "Undo"
 msgid "Change ellipse type"
 msgstr "שינוי את סוג המפרק"
 
 #: ../src/ui/dialog/object-attributes.cpp:1413
+#, fuzzy
+#| msgid "Change node type"
+msgctxt "Undo"
 msgid "Change arc type"
-msgstr ""
+msgstr "שינוי את סוג המפרק"
 
 #: ../src/ui/dialog/object-attributes.cpp:1667
 #: ../share/extensions/layers2svgfont.inx:8
@@ -30589,6 +31346,9 @@ msgid "Nodes: "
 msgstr "מפרקים: "
 
 #: ../src/ui/dialog/object-attributes.cpp:1920
+#, fuzzy
+#| msgid "Change path"
+msgctxt "Undo"
 msgid "Change path"
 msgstr "החלפת נתיב"
 
@@ -30628,6 +31388,7 @@ msgstr ""
 #: ../src/ui/dialog/object-attributes.cpp:1987
 #, fuzzy
 #| msgid "Remove stroke"
+msgctxt "Undo"
 msgid "Removed style"
 msgstr "הסרת קו המתאר"
 
@@ -30676,6 +31437,7 @@ msgstr "קישור לפריט"
 #: ../src/ui/dialog/object-attributes.cpp:2093
 #, fuzzy
 #| msgid "Transfer type:"
+msgctxt "Undo"
 msgid "Transferred style"
 msgstr "מצב ההעברה:"
 
@@ -30697,6 +31459,13 @@ msgstr "מילוי"
 msgid "Stroke widths"
 msgstr "עובי קו המתאר"
 
+#: ../src/ui/dialog/object-attributes.cpp:2214
+#, fuzzy
+#| msgid "Stroke width"
+msgctxt "Undo"
+msgid "stroke width"
+msgstr "עובי קו המתאר"
+
 #: ../src/ui/dialog/object-attributes.cpp:2225
 #, fuzzy
 #| msgid "Object"
@@ -30711,32 +31480,45 @@ msgstr[3] "פריט"
 msgid "Defaults"
 msgstr "בררות מחדל"
 
-#: ../src/ui/dialog/objects.cpp:853
-#: ../src/ui/widget/object-composite-settings.cpp:155
-#: ../src/ui/widget/selected-style.cpp:571
+#: ../src/ui/dialog/objects.cpp:853 ../src/ui/widget/selected-style.cpp:571
 #: ../src/ui/widget/selected-style.cpp:978
+#, fuzzy
+#| msgid "Change opacity"
+msgctxt "Undo"
 msgid "Change opacity"
 msgstr "שינוי האטימות"
 
 #: ../src/ui/dialog/objects.cpp:890
+#, fuzzy
+#| msgid "Use normal rendering mode"
+msgctxt "Undo"
 msgid "Change blend mode"
-msgstr ""
+msgstr "להשתמש במצב תיצוג רגיל"
 
 #: ../src/ui/dialog/objects.cpp:1289 ../src/ui/dialog/objects.cpp:1666
+#, fuzzy
+#| msgid "Toggle the visibility of grids"
+msgctxt "Undo"
 msgid "Toggle item visibility"
-msgstr ""
+msgstr "הצגת/הסתרת רשתות"
 
 #: ../src/ui/dialog/objects.cpp:1338
 msgid "Highlight Color"
 msgstr ""
 
 #: ../src/ui/dialog/objects.cpp:1344
+#, fuzzy
+#| msgid "_Highlight color:"
+msgctxt "Undo"
 msgid "Set item highlight color"
-msgstr ""
+msgstr "צבע הה_דגשה:"
 
 #: ../src/ui/dialog/objects.cpp:1383 ../src/ui/dialog/objects.cpp:1670
+#, fuzzy
+#| msgid "Toggle superscript"
+msgctxt "Undo"
 msgid "Toggle item locking"
-msgstr ""
+msgstr "החלפת מצב כתב עלי"
 
 #: ../src/ui/dialog/objects.cpp:1595
 msgid ""
@@ -30745,12 +31527,18 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/dialog/objects.cpp:1878
+#, fuzzy
+#| msgid "Rearrange objects"
+msgctxt "Undo"
 msgid "Rename object"
-msgstr ""
+msgstr "סידור פריטים מחדש"
 
 #: ../src/ui/dialog/objects.cpp:2066
+#, fuzzy
+#| msgid "Move item %1"
+msgctxt "Undo"
 msgid "Move items"
-msgstr ""
+msgstr "הזזת הפריט %1"
 
 #: ../src/ui/dialog/polar-arrange-tab.cpp:29
 msgctxt "Polar arrange tab"
@@ -30848,8 +31636,11 @@ msgid "No objects to arrange"
 msgstr "לא נמצאו פריטים"
 
 #: ../src/ui/dialog/polar-arrange-tab.cpp:373
+#, fuzzy
+#| msgid "Create ellipse"
+msgctxt "Undo"
 msgid "Arrange on ellipse"
-msgstr ""
+msgstr "יצירת אליפסה"
 
 #: ../src/ui/dialog/print.cpp:49
 msgid "SVG Document"
@@ -30899,8 +31690,11 @@ msgstr "תיאור"
 
 #: ../src/ui/dialog/selectorsdialog.cpp:584
 #: ../src/ui/dialog/styledialog.cpp:1029
+#, fuzzy
+#| msgid "Compute all elements."
+msgctxt "Undo"
 msgid "Edited style element."
-msgstr ""
+msgstr "חישוב כל הרכיבים."
 
 #: ../src/ui/dialog/selectorsdialog.cpp:969
 msgid "CSS selector"
@@ -30937,6 +31731,9 @@ msgid "<i>Checking...</i>"
 msgstr "<i>בתהליכי בדיקה...</i>"
 
 #: ../src/ui/dialog/spellcheck.cpp:536
+#, fuzzy
+#| msgid "Fix spelling"
+msgctxt "Undo"
 msgid "Fix spelling"
 msgstr "תיקון האיות"
 
@@ -30986,315 +31783,366 @@ msgstr ""
 
 #: ../src/ui/dialog/svg-fonts-dialog.cpp:174
 #: ../src/ui/dialog/svg-fonts-dialog.cpp:244
+#, fuzzy
+#| msgid "Set SVG Font attribute"
+msgctxt "Undo"
 msgid "Set SVG Font attribute"
 msgstr "הגדרת מאפיין גופן SVG"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:324
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:327
+#, fuzzy
+#| msgid "Adjust kerning value"
+msgctxt "Undo"
 msgid "Adjust kerning value"
 msgstr "התאמת ערך הריווח"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:774
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:778
 #: ../share/extensions/setup_typography_canvas.py:69
 msgid "ascender"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:775
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:779
 #: ../share/extensions/setup_typography_canvas.py:70
 msgid "caps"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:776 ../share/ui/units.xml:162
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:780 ../share/ui/units.xml:162
 msgid "x-height"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:777
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:781
 #: ../share/extensions/setup_typography_canvas.py:68
 msgid "baseline"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:778
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:782
 #: ../share/extensions/setup_typography_canvas.py:72
 msgid "descender"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:799
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:803
+#, fuzzy
+#| msgid "Do not split canvas"
+msgctxt "Undo"
 msgid "Set up typography canvas"
-msgstr ""
+msgstr "לא לפצל את לוח הציור"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:831
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:835
 msgid "Font Attributes"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:832
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
 msgid "Horizontal advance X:"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:832
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
 msgid "Default glyph width for horizontal text"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:833
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
 msgid "Horizontal origin X:"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:833
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
 msgid "Default X-coordinate of the origin of a glyph (for horizontal text)"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:834
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
 msgid "Horizontal origin Y:"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:834
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
 msgid "Default Y-coordinate of the origin of a glyph (for horizontal text)"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:835
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
 msgid "Font face attributes"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
 msgid "Family name:"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
 msgid ""
 "Name of the font as it appears in font selectors and css font-family "
 "properties"
 msgstr "שם הגופן כפי שהוא מופיע בבוררי הגופנים ובמאפייני font-family ב־css"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
 #: ../share/extensions/setup_typography_canvas.inx:5
 msgid "Em-size:"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
 msgid ""
 "Display units per <italic>em</italic> (nominally width of 'M' character)"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
 #: ../share/extensions/setup_typography_canvas.inx:6
 msgid "Ascender:"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
 msgid ""
 "Amount of space taken up by ascenders like the tall line on the letter 'h'"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
 msgid "Caps height:"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
 msgid ""
 "The height of a capital letter above the baseline like the letter 'H' or 'I'"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
 msgid "x-height:"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
 msgid ""
 "The height of a lower-case letter above the baseline like the letter 'x'"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
 #: ../share/extensions/setup_typography_canvas.inx:9
 msgid "Descender:"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
 msgid "Amount of space taken up by descenders like the tail on the letter 'g'"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:875
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:879
 msgid "Set up canvas"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1029
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1033
+#, fuzzy
+#| msgid "Add glyph"
+msgctxt "Undo"
 msgid "Add glyph"
 msgstr "הוספת גליף"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1072
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1112
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1076
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1116
 msgid "Select a <b>path</b> to define the curves of a glyph"
 msgstr "בחירת <b>נתיב</b> להגדרות קימורי הגליף"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1080
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1120
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1084
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1124
 msgid "The selected object does not have a <b>path</b> description."
 msgstr "לפריט הנבחר אין תיאור <b>נתיב</b>."
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1087
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1091
 msgid "No glyph selected in the SVGFonts dialog."
 msgstr "לא נבחר שום גליף בחלונית ה־SVGFonts."
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1097
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1132
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1101
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1136
+#, fuzzy
+#| msgid "Set glyph curves"
+msgctxt "Undo"
 msgid "Set glyph curves"
 msgstr "הגדרת קימורי הגליף"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1144
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1148
+#, fuzzy
+#| msgid "Reset missing-glyph"
+msgctxt "Undo"
 msgid "Reset missing-glyph"
 msgstr "איפוס גליף חסר"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1176
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1180
+#, fuzzy
+#| msgid "Edit glyph name"
+msgctxt "Undo"
 msgid "Edit glyph name"
 msgstr "עריכת שם הגליף"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1191
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1195
+#, fuzzy
+#| msgid "Set glyph unicode"
+msgctxt "Undo"
 msgid "Set glyph unicode"
 msgstr "הגדרת היוניקוד של הגליף"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1210
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1214
+#, fuzzy
+#| msgid "Set glyph unicode"
+msgctxt "Undo"
 msgid "Set glyph advance"
-msgstr ""
+msgstr "הגדרת היוניקוד של הגליף"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1224
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1228
+#, fuzzy
+#| msgid "Remove font"
+msgctxt "Undo"
 msgid "Remove font"
 msgstr "הסרת הגופן"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1235
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1239
+#, fuzzy
+#| msgid "Remove glyph"
+msgctxt "Undo"
 msgid "Remove glyph"
 msgstr "הסרת הגליף"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1246
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1250
+#, fuzzy
+#| msgid "Remove kerning pair"
+msgctxt "Undo"
 msgid "Remove kerning pair"
 msgstr "הסרת צמד ריווח"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1296
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1300
+#, fuzzy
+#| msgid "Toggle layer solo"
+msgctxt "Undo"
 msgid "Toggle layer solo"
 msgstr "החלפת מצב בידוד השכבה"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1317
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
 msgid "From selection"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1331
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1335
 msgid "Missing glyph"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1352
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
 msgid "Glyph"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1357
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1361
 msgid "Characters"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1358
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1362
 msgid "Unicode"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1359
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1363
 msgid "Advance"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1368
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1372
 msgid "Get curves"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1370
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1374
 msgid "Get curves from selection to replace current glyph"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1378
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
 msgid "Switch to a layer with the same name as current glyph"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1381
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1385
 msgid "Sort glyphs"
 msgstr "מיון גליפים"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1386
 msgid "Sort glyphs in Unicode order"
 msgstr "מיון גליפים לפי הסדר ביוניקוד"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1387
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1391
 msgid "Add new glyph"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1392
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1396
 msgid "Delete current glyph"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1452
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1456
 msgid "Glyph list view"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1458
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1462
 msgid "Glyph grid view"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1537
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1541
+#, fuzzy
+#| msgid "Add kerning pair"
+msgctxt "Undo"
 msgid "Add kerning pair"
 msgstr "הוספת צמד ריווח"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1541
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1545
 msgid "Add pair"
 msgstr "הוספת צמד"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1544
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1548
 msgid "Remove pair"
 msgstr "הסרת צמד"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1548
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1552
 msgid "Select glyphs:"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1555
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1559
 msgid "First glyph"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1556
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1560
 msgid "Second glyph"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1566
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1570
 msgid "Kerning value:"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1633
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1637
+#, fuzzy
+#| msgid "Set font family"
+msgctxt "Undo"
 msgid "Set font family"
 msgstr "הגדרת משפחת הגופן"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1642
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1646
 msgid "font"
 msgstr "גופן"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1656
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1660
+#, fuzzy
+#| msgid "Add font"
+msgctxt "Undo"
 msgid "Add font"
 msgstr "הוספת גופן"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1677
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1681
 msgid "_Fonts"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1687
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1691
+#, fuzzy
+#| msgid "Set SVG Font attribute"
+msgctxt "Undo"
 msgid "Set SVG font name"
-msgstr ""
+msgstr "הגדרת מאפיין גופן SVG"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1695
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1699
 msgid "_Global settings"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1696
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1700
 msgid "_Glyphs"
 msgstr "_גליפים"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1697
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1701
 msgid "_Kerning"
 msgstr "_ריווח"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1713
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1714
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1717
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1718
 msgid "Sample text"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1718
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1722
 msgid "Preview text:"
 msgstr ""
 
@@ -31329,6 +32177,7 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/dialog/symbols.cpp:696
+msgctxt "Undo"
 msgid "Group from symbol"
 msgstr ""
 
@@ -31346,6 +32195,9 @@ msgstr ""
 
 #: ../src/ui/dialog/text-edit.cpp:522 ../src/ui/dialog/text-edit.cpp:525
 #: ../src/ui/tools/text-tool.cpp:1431
+#, fuzzy
+#| msgid "Set text style"
+msgctxt "Undo"
 msgid "Set text style"
 msgstr "הגדרת סגנון הטקסט"
 
@@ -31555,6 +32407,9 @@ msgid "Transform matrix is singular, <b>not used</b>."
 msgstr ""
 
 #: ../src/ui/dialog/transformation.cpp:959
+#, fuzzy
+#| msgid "Edit transformation matrix"
+msgctxt "Undo"
 msgid "Edit transformation matrix"
 msgstr "עריכת מטריצת שינוי הצורה"
 
@@ -31581,50 +32436,72 @@ msgid "Vertical panel layout"
 msgstr ""
 
 #: ../src/ui/dialog/xml-tree.cpp:592
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "New element node"
+msgctxt "Undo/XML Editor"
 msgid "Create new element node"
-msgstr ""
+msgstr "מפרק רכיב חדש"
 
 #: ../src/ui/dialog/xml-tree.cpp:607
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "New text node"
+msgctxt "Undo/XML Editor"
 msgid "Create new text node"
-msgstr ""
+msgstr "מפרק טקסט חדש"
 
 #: ../src/ui/dialog/xml-tree.cpp:625
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Duplicate node"
+msgctxt "Undo/XML Editor"
 msgid "Duplicate node"
-msgstr ""
+msgstr "שכפול מפרק"
 
 #: ../src/ui/dialog/xml-tree.cpp:652
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Delete node"
+msgctxt "Undo/XML Editor"
 msgid "Delete node"
-msgstr ""
+msgstr "מחיקת מפרק"
 
 #: ../src/ui/dialog/xml-tree.cpp:676
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Raise node"
+msgctxt "Undo/XML Editor"
 msgid "Raise node"
-msgstr ""
+msgstr "הגבהת מפרק"
 
 #: ../src/ui/dialog/xml-tree.cpp:697
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Lower node"
+msgctxt "Undo/XML Editor"
 msgid "Lower node"
-msgstr ""
+msgstr "הנמכת מפרק"
 
 #: ../src/ui/dialog/xml-tree.cpp:731
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Indent node"
+msgctxt "Undo/XML Editor"
 msgid "Indent node"
-msgstr ""
+msgstr "קירוב מפרקים"
 
 #: ../src/ui/dialog/xml-tree.cpp:758
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Unindent node"
+msgctxt "Undo/XML Editor"
 msgid "Unindent node"
-msgstr ""
+msgstr "הרחקת מפרקים"
 
 #: ../src/ui/drag-and-drop.cpp:238
+#, fuzzy
+#| msgid "Drop color on gradient"
+msgctxt "Undo"
 msgid "Drop color on gradient"
 msgstr "השמטת צבע מהמדרג"
 
 #: ../src/ui/drag-and-drop.cpp:278 ../src/ui/widget/selected-style.cpp:182
+#, fuzzy
+#| msgid "Drop color"
+msgctxt "Undo"
 msgid "Drop color"
 msgstr "השמטת צבע"
 
@@ -31633,14 +32510,23 @@ msgid "Could not parse SVG data"
 msgstr "לא ניתן לנתח את נתוני ה־SVG"
 
 #: ../src/ui/drag-and-drop.cpp:319
+#, fuzzy
+#| msgid "Drop SVG"
+msgctxt "Undo"
 msgid "Drop SVG"
 msgstr "השמטת SVG"
 
 #: ../src/ui/drag-and-drop.cpp:334
+#, fuzzy
+#| msgid "Symbol"
+msgctxt "Undo"
 msgid "Drop Symbol"
-msgstr ""
+msgstr "סמל"
 
 #: ../src/ui/drag-and-drop.cpp:351
+#, fuzzy
+#| msgid "Drop bitmap image"
+msgctxt "Undo"
 msgid "Drop bitmap image"
 msgstr "השמטת מפת סיביות"
 
@@ -31658,6 +32544,9 @@ msgid "Replace"
 msgstr "החלפה"
 
 #: ../src/ui/knot/knot-holder.cpp:197
+#, fuzzy
+#| msgid "Change handle"
+msgctxt "Undo"
 msgid "Change handle"
 msgstr "שינוי ידית"
 
@@ -32137,13 +33026,14 @@ msgid "Adjust the <b>offset distance</b>"
 msgstr "הגדרת <b>מרחק ההיסט</b>"
 
 #: ../src/ui/shape-editor-knotholders.cpp:2440
+msgctxt "Undo"
 msgid "Modify textpath startOffset"
 msgstr ""
 
 #: ../src/ui/shape-editor-knotholders.cpp:2461
-#: ../src/ui/widget/textpath-popover.cpp:78
 #, fuzzy
 #| msgid "Change text parameter"
+msgctxt "Undo"
 msgid "Change textpath side"
 msgstr "שינוי משתנה הטקסט"
 
@@ -32192,15 +33082,23 @@ msgid "Select a filename for export"
 msgstr ""
 
 #: ../src/ui/tool/curve-drag-point.cpp:133
+#, fuzzy
+#| msgid "Drag curve"
+msgctxt "Undo"
 msgid "Drag curve"
 msgstr "גרירת עקומה"
 
 #: ../src/ui/tool/curve-drag-point.cpp:177
+#, fuzzy
+#| msgid "Remove Green"
+msgctxt "Undo"
 msgid "Remove segment"
-msgstr ""
+msgstr "הסרת ירוק"
 
 #: ../src/ui/tool/curve-drag-point.cpp:181
-#: ../src/ui/tool/multi-path-manipulator.cpp:318
+#, fuzzy
+#| msgid "Straighten segments"
+msgctxt "Undo"
 msgid "Straighten segments"
 msgstr "יישור מקטעים"
 
@@ -32269,98 +33167,6 @@ msgstr ""
 "<b>מקטע בזייה</b>: יש לגרור כדי לעצב את צורת המקטע, לחיצה כפולה כדי להוסיף "
 "מפרק, לחיצה בודדת לבחירה (עוד: Shift, Ctrl+Alt)"
 
-#: ../src/ui/tool/multi-path-manipulator.cpp:310
-msgid "Retract handles"
-msgstr "משיכת הידיות"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:310 ../src/ui/tool/node.cpp:374
-#: ../src/ui/tool/node.cpp:397
-msgid "Change node type"
-msgstr "שינוי את סוג המפרק"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:320
-msgid "Make segments curves"
-msgstr "הפיכת המקטעים לעיקולים"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:328
-#: ../src/ui/tool/multi-path-manipulator.cpp:342
-msgid "Add nodes"
-msgstr "הוספת מפרקים"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:334
-msgid "Add extremum nodes"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:349
-msgid "Duplicate nodes"
-msgstr "שכפול מפרקים"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:357
-msgid "Copy nodes"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:420
-msgid "Join nodes"
-msgstr "צירוף מפרקים"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:427
-msgid "Break nodes"
-msgstr "שבירת מפרקים"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:442
-msgid "Delete nodes"
-msgstr "מחיקת מפרקים"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:807
-msgid "Move nodes"
-msgstr "הזזת מפרקים"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:810
-msgid "Move nodes horizontally"
-msgstr "הזזת מפרקים אופקית"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:814
-msgid "Move nodes vertically"
-msgstr "הזזת מפרקים אנכית"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:818
-#: ../src/ui/tool/multi-path-manipulator.cpp:821
-msgid "Rotate nodes"
-msgstr "הטיית מפרקים"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:825
-#: ../src/ui/tool/multi-path-manipulator.cpp:831
-msgid "Scale nodes uniformly"
-msgstr "שינוי יחס המפרקים באופן אחיד"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:828
-msgid "Scale nodes"
-msgstr "שינוי יחס המפרקים"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:835
-msgid "Scale nodes horizontally"
-msgstr "שינוי יחס המפרקים אופקית"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:839
-msgid "Scale nodes vertically"
-msgstr "שינוי יחס המפרקים אנכית"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:843
-msgid "Skew nodes horizontally"
-msgstr "הטיית המפרקים אופקית"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:847
-msgid "Skew nodes vertically"
-msgstr "הטיית המפרקים אנכית"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:851
-msgid "Flip nodes horizontally"
-msgstr "היפוך המפרקים אופקית"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:854
-msgid "Flip nodes vertically"
-msgstr "היפוך המפרקים אנכית"
-
 #: ../src/ui/tool/node.cpp:336
 msgid "Corner node handle"
 msgstr ""
@@ -32376,6 +33182,13 @@ msgstr "ידית מפרק סימטרי"
 #: ../src/ui/tool/node.cpp:342
 msgid "Auto-smooth node handle"
 msgstr "החלקה אוטומטית של ידית המפרק"
+
+#: ../src/ui/tool/node.cpp:374 ../src/ui/tool/node.cpp:397
+#, fuzzy
+#| msgid "Change node type"
+msgctxt "Undo"
+msgid "Change node type"
+msgstr "שינוי את סוג המפרק"
 
 #: ../src/ui/tool/node.cpp:623
 msgctxt "Status line hint"
@@ -32588,34 +33401,6 @@ msgstr "מפרק סימטרי"
 msgid "Auto-smooth node"
 msgstr "החלקת המפרק אוטומטית"
 
-#: ../src/ui/tool/path-manipulator.cpp:277
-msgid "Add node"
-msgstr "הוספת מפרק"
-
-#: ../src/ui/tool/path-manipulator.cpp:951
-msgid "Scale handle"
-msgstr "שינוי יחס המפרק"
-
-#: ../src/ui/tool/path-manipulator.cpp:975
-msgid "Rotate handle"
-msgstr "הטיית המפרק"
-
-#: ../src/ui/tool/path-manipulator.cpp:1657 ../share/ui/dialog-xml.glade:61
-msgid "Delete node"
-msgstr "מחיקת מפרק"
-
-#: ../src/ui/tool/path-manipulator.cpp:1665
-msgid "Cycle node type"
-msgstr "החלפה בין סוגי המפרקים"
-
-#: ../src/ui/tool/path-manipulator.cpp:1680
-msgid "Drag handle"
-msgstr "גרירת ידית"
-
-#: ../src/ui/tool/path-manipulator.cpp:1689
-msgid "Retract handle"
-msgstr "משיכת ידית פנימה"
-
 #: ../src/ui/tool/transform-handle-set.cpp:188
 msgctxt "Transform handle tip"
 msgid "<b>Shift+Ctrl</b>: scale uniformly about the rotation center"
@@ -32729,20 +33514,27 @@ msgid "<b>Rotation center</b>: drag to change the origin of transforms"
 msgstr "<b>מרכז ההטיה</b>: יש לגרור כדי לשנות את מקור השינויים לצורה"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:233
+msgctxt "Undo"
 msgid "Ellipse: Change radius"
 msgstr ""
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:270
+#, fuzzy
+#| msgid "Arc: Change start/end"
+msgctxt "Undo"
 msgid "Arc: Change start/end"
 msgstr "קשת: שינוי התחלה/סיום"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:318
+#, fuzzy
+#| msgid "Arc: Change start/end"
+msgctxt "Undo"
 msgid "Arc: Change arc type"
-msgstr ""
+msgstr "קשת: שינוי התחלה/סיום"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:365 ../src/ui/toolbar/rect-toolbar.cpp:275
 #: ../src/ui/toolbar/spiral-toolbar.cpp:204
-#: ../src/ui/toolbar/star-toolbar.cpp:438 ../share/ui/toolbar-arc.ui:32
+#: ../src/ui/toolbar/star-toolbar.cpp:441 ../share/ui/toolbar-arc.ui:32
 #: ../share/ui/toolbar-gradient.ui:16 ../share/ui/toolbar-mesh.ui:22
 #: ../share/ui/toolbar-rect.ui:30 ../share/ui/toolbar-spiral.ui:26
 #: ../share/ui/toolbar-star.ui:44
@@ -32751,13 +33543,9 @@ msgstr "<b>חדש:</b>"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:365 ../src/ui/toolbar/rect-toolbar.cpp:275
 #: ../src/ui/toolbar/spiral-toolbar.cpp:204
-#: ../src/ui/toolbar/star-toolbar.cpp:438
+#: ../src/ui/toolbar/star-toolbar.cpp:441
 msgid "<b>Change:</b>"
 msgstr "<b>שינוי:</b>"
-
-#: ../src/ui/toolbar/box3d-toolbar.cpp:181
-msgid "3D Box: Change perspective (angle of infinite axis)"
-msgstr "תיבת תלת ממדית: שינוי פרספקטיבה (זווית של ציר אין סופי)"
 
 #: ../src/ui/toolbar/calligraphy-toolbar.cpp:93
 #: ../src/ui/toolbar/eraser-toolbar.cpp:73
@@ -32912,26 +33700,6 @@ msgstr "(גלים וסלסולים פרועים)"
 msgid "No preset"
 msgstr "אין ערכה"
 
-#: ../src/ui/toolbar/connector-toolbar.cpp:177
-msgid "Set connector type: orthogonal"
-msgstr "הגדרת סוג המחבר: מאונך"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:177
-msgid "Set connector type: polyline"
-msgstr "הגדרת סוג המחבר: קו שבור"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:213
-msgid "Change connector curvature"
-msgstr "שינוי ריווח המחברים"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:254
-msgid "Change connector spacing"
-msgstr "שינוי ריווח המחברים"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:272
-msgid "Arrange connector network"
-msgstr "סידור רשת המחברים"
-
 #: ../src/ui/toolbar/eraser-toolbar.cpp:72
 #, fuzzy
 #| msgid "Zero width"
@@ -32963,16 +33731,25 @@ msgid "No stops in gradient"
 msgstr "אין עצירות במדרג"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:481
+#, fuzzy
+#| msgid "Assign gradient to object"
+msgctxt "Undo"
 msgid "Assign gradient to object"
 msgstr "הקצאת מדרג לפריט"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:519
 #: ../src/ui/widget/gradient-editor.cpp:325
+#, fuzzy
+#| msgid "Set gradient on stroke"
+msgctxt "Undo"
 msgid "Set gradient repeat"
-msgstr ""
+msgstr "הגדרת מדרג על קו המתאר"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:616
 #: ../src/ui/widget/gradient-editor.cpp:448
+#, fuzzy
+#| msgid "Change gradient stop offset"
+msgctxt "Undo"
 msgid "Change gradient stop offset"
 msgstr "שינוי היסט עצירת המדרג"
 
@@ -33040,8 +33817,11 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/toolbar/mesh-toolbar.cpp:381
+#, fuzzy
+#| msgid "Set mesh on stroke"
+msgctxt "Undo"
 msgid "Set mesh type"
-msgstr ""
+msgstr "הגדרת המדרג השלוב על קו המתאר"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:152
 msgid "ex.: 100x100cm"
@@ -33055,8 +33835,11 @@ msgstr ""
 
 #: ../src/ui/toolbar/page-toolbar.cpp:160
 #: ../src/ui/toolbar/page-toolbar.cpp:319
+#, fuzzy
+#| msgid "Resize page to fit"
+msgctxt "Undo"
 msgid "Resize Page"
-msgstr ""
+msgstr "שינוי גודל העמוד להתאמה"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:163
 #, fuzzy
@@ -33065,17 +33848,26 @@ msgid "Change page orientation"
 msgstr "טקסט: שינוי הכיווניות"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:249
+#, fuzzy
+#| msgid "_Delete Page"
+msgctxt "Undo"
 msgid "Relabel Page"
-msgstr ""
+msgstr "מחיקת _עמוד"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:263
+#, fuzzy
+#| msgid "Edit label"
+msgctxt "Undo"
 msgid "Edit page bleed"
-msgstr ""
+msgstr "עריכת תווית"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:278
 #: ../src/ui/toolbar/page-toolbar.cpp:296
+#, fuzzy
+#| msgid "Page margins"
+msgctxt "Undo"
 msgid "Edit page margin"
-msgstr ""
+msgstr "שולי עמוד"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:460
 msgid "Page label"
@@ -33138,10 +33930,16 @@ msgid "not rounded"
 msgstr "לא מעוגל"
 
 #: ../src/ui/toolbar/rect-toolbar.cpp:231
+#, fuzzy
+#| msgid "Change rectangle"
+msgctxt "Undo"
 msgid "Change rectangle"
 msgstr "שינוי מרובע"
 
 #: ../src/ui/toolbar/select-toolbar.cpp:279
+#, fuzzy
+#| msgid "Transform by toolbar"
+msgctxt "Undo"
 msgid "Transform by toolbar"
 msgstr "שינוי צורה לפי סרגל הכלים"
 
@@ -33242,6 +34040,9 @@ msgid "starts near edge"
 msgstr "התחלה קרוב לקצה"
 
 #: ../src/ui/toolbar/spiral-toolbar.cpp:174
+#, fuzzy
+#| msgid "Change spiral"
+msgctxt "Undo"
 msgid "Change spiral"
 msgstr "שינוי ספירלה"
 
@@ -33386,33 +34187,54 @@ msgstr "אקראי באופן ברור"
 msgid "strongly randomized"
 msgstr "אקראי בחוזקה"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:237
+#: ../src/ui/toolbar/star-toolbar.cpp:239
+#, fuzzy
+#| msgid "Make polygon"
+msgctxt "Undo"
 msgid "Make polygon"
 msgstr "הפיכה למצולע"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:237
+#: ../src/ui/toolbar/star-toolbar.cpp:239
+#, fuzzy
+#| msgid "Make star"
+msgctxt "Undo"
 msgid "Make star"
 msgstr "הפיכה לכוכב"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:270
+#: ../src/ui/toolbar/star-toolbar.cpp:273
+#, fuzzy
+#| msgid "Star: Change number of corners"
+msgctxt "Undo"
 msgid "Star: Change number of corners"
 msgstr "כוכב: שינוי מספר הפינות"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:310
+#: ../src/ui/toolbar/star-toolbar.cpp:313
+#, fuzzy
+#| msgid "Star: Change spoke ratio"
+msgctxt "Undo"
 msgid "Star: Change spoke ratio"
 msgstr "כוכב: שינוי יחס הקרניים"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:339
+#: ../src/ui/toolbar/star-toolbar.cpp:342
+#, fuzzy
+#| msgid "Star: Change rounding"
+msgctxt "Undo"
 msgid "Star: Change rounding"
 msgstr "כוכב: החלפת עיגול"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:368
+#: ../src/ui/toolbar/star-toolbar.cpp:371
+#, fuzzy
+#| msgid "Star: Change randomization"
+msgctxt "Undo"
 msgid "Star: Change randomization"
 msgstr "כוכב: שינוו האקראיות"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:416
+#: ../src/ui/toolbar/star-toolbar.cpp:419
+#, fuzzy
+#| msgid "Set Custom Defaults"
+msgctxt "Undo"
 msgid "Star: Reset to defaults"
-msgstr ""
+msgstr "הגדרת ברירות מחדל מותאמות אישית"
 
 #: ../src/ui/toolbar/text-toolbar.cpp:221
 #, fuzzy
@@ -33458,7 +34280,7 @@ msgid "Font style"
 msgstr ""
 
 #: ../src/ui/toolbar/text-toolbar.cpp:303
-#: ../src/ui/toolbar/text-toolbar.cpp:1575
+#: ../src/ui/toolbar/text-toolbar.cpp:1569
 #: ../src/ui/widget/font-selector.cpp:38 ../src/ui/widget/font-selector.cpp:232
 #: ../share/ui/font-list.glade:418 ../share/ui/font-list.glade:620
 #: ../share/ui/object-attributes.glade:768
@@ -33469,63 +34291,108 @@ msgstr "גודל גופן"
 msgid "Font Size"
 msgstr "גודל הגופן"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:507
+#: ../src/ui/toolbar/text-toolbar.cpp:503
+#, fuzzy
+#| msgid "Text: Change font family"
+msgctxt "Undo"
 msgid "Text: Change font family"
 msgstr "טקסט: שינוי משפחת הגופן"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:571
+#: ../src/ui/toolbar/text-toolbar.cpp:567
+#, fuzzy
+#| msgid "Text: Change font size"
+msgctxt "Undo"
 msgid "Text: Change font size"
 msgstr "טקסט: שינוי גודל הגופן"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:602
+#: ../src/ui/toolbar/text-toolbar.cpp:596
+#, fuzzy
+#| msgid "Text: Change font style"
+msgctxt "Undo"
 msgid "Text: Change font style"
 msgstr "טקסט: שינוי סגנון הגופן"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:680
+#: ../src/ui/toolbar/text-toolbar.cpp:674
+#, fuzzy
+#| msgid "Text: Change superscript or subscript"
+msgctxt "Undo"
 msgid "Text: Change superscript or subscript"
 msgstr "טקסט: שינוי טקסט עילי או תחתי"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:842
+#: ../src/ui/toolbar/text-toolbar.cpp:836
+#, fuzzy
+#| msgid "Text: Change alignment"
+msgctxt "Undo"
 msgid "Text: Change alignment"
 msgstr "טקסט: שינוי היישור"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:876
+#: ../src/ui/toolbar/text-toolbar.cpp:870
+#, fuzzy
+#| msgid "Text: Change orientation"
+msgctxt "Undo"
 msgid "Text: Change writing mode"
-msgstr ""
+msgstr "טקסט: שינוי הכיווניות"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:911
+#: ../src/ui/toolbar/text-toolbar.cpp:905
+#, fuzzy
+#| msgid "Text: Change orientation"
+msgctxt "Undo"
 msgid "Text: Change orientation"
 msgstr "טקסט: שינוי הכיווניות"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:942
+#: ../src/ui/toolbar/text-toolbar.cpp:936
+#, fuzzy
+#| msgid "Text: Change orientation"
+msgctxt "Undo"
 msgid "Text: Change direction"
-msgstr ""
+msgstr "טקסט: שינוי הכיווניות"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1036
+#: ../src/ui/toolbar/text-toolbar.cpp:1030
+#, fuzzy
+#| msgid "Text: Change line-height"
+msgctxt "Undo"
 msgid "Text: Change line-height"
 msgstr "טקסט: שינוי גובה השורה"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1254
+#: ../src/ui/toolbar/text-toolbar.cpp:1248
+#, fuzzy
+#| msgid "Text: Change line-height"
+msgctxt "Undo"
 msgid "Text: Change line-height unit"
-msgstr ""
+msgstr "טקסט: שינוי גובה השורה"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1294
+#: ../src/ui/toolbar/text-toolbar.cpp:1288
+#, fuzzy
+#| msgid "Text: Change word-spacing"
+msgctxt "Undo"
 msgid "Text: Change word-spacing"
 msgstr "טקסט: שינוי ריווח המילים"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1319
+#: ../src/ui/toolbar/text-toolbar.cpp:1313
+#, fuzzy
+#| msgid "Text: Change letter-spacing"
+msgctxt "Undo"
 msgid "Text: Change letter-spacing"
 msgstr "טקסט: שינוי ריווח האותיות"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1349
+#: ../src/ui/toolbar/text-toolbar.cpp:1343
+#, fuzzy
+#| msgid "Text: Change dx (kern)"
+msgctxt "Undo"
 msgid "Text: Change dx (kern)"
 msgstr "טקסט: שינוי ההפרשים בציר ה־x (ריווח)"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1377
+#: ../src/ui/toolbar/text-toolbar.cpp:1371
+#, fuzzy
+#| msgid "Text: Change dy"
+msgctxt "Undo"
 msgid "Text: Change dy"
 msgstr "טקסט: שינוי ההפרשים בציר ה־y"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1405
+#: ../src/ui/toolbar/text-toolbar.cpp:1399
+#, fuzzy
+#| msgid "Text: Change rotate"
+msgctxt "Undo"
 msgid "Text: Change rotate"
 msgstr "טקסט: שינוי ההטיה"
 
@@ -33602,8 +34469,18 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/tools/arc-tool.cpp:391
+#, fuzzy
+#| msgid "Create ellipse"
+msgctxt "Undo"
 msgid "Create ellipse"
 msgstr "יצירת אליפסה"
+
+#: ../src/ui/tools/booleans-tool.cpp:107
+#, fuzzy
+#| msgid "Shapes"
+msgctxt "Undo"
+msgid "Built Shapes"
+msgstr "צורות"
 
 #: ../src/ui/tools/booleans-tool.cpp:116
 msgid "You must select some objects to use the Shape Builder tool."
@@ -33616,6 +34493,9 @@ msgstr "בונה הצורות דורש בחירה של צורות רגילות."
 #: ../src/ui/tools/box3d-tool.cpp:296 ../src/ui/tools/box3d-tool.cpp:302
 #: ../src/ui/tools/box3d-tool.cpp:308 ../src/ui/tools/box3d-tool.cpp:314
 #: ../src/ui/tools/box3d-tool.cpp:320 ../src/ui/tools/box3d-tool.cpp:326
+#, fuzzy
+#| msgid "Change perspective (angle of PLs)"
+msgctxt "Undo"
 msgid "Change perspective (angle of PLs)"
 msgstr "שינוי פרספקטיבה (זווית קווי הפרספקטיבה)"
 
@@ -33624,6 +34504,9 @@ msgid "<b>3D Box</b>; with <b>Shift</b> to extrude along the Z axis"
 msgstr "<b>תיבה תלת ממדית</b>; עם <b>Shift</b> כדי להרחיק לאורך ציר ה־Z"
 
 #: ../src/ui/tools/box3d-tool.cpp:506
+#, fuzzy
+#| msgid "Create 3D box"
+msgctxt "Undo"
 msgid "Create 3D box"
 msgstr "יצירת תיבה תלת ממדית"
 
@@ -33649,6 +34532,9 @@ msgid "<b>Drawing</b> a calligraphic stroke"
 msgstr "<b>ציור</b> קו מתאר קליגרפי"
 
 #: ../src/ui/tools/calligraphic-tool.cpp:883
+#, fuzzy
+#| msgid "Draw calligraphic stroke"
+msgctxt "Undo"
 msgid "Draw calligraphic stroke"
 msgstr "ציור קו מתאר קליגרפי"
 
@@ -33661,10 +34547,16 @@ msgid "Connector endpoint drag cancelled."
 msgstr "בוטלה גרירת נקודת הקצה של המחבר."
 
 #: ../src/ui/tools/connector-tool.cpp:712
+#, fuzzy
+#| msgid "Reroute connector"
+msgctxt "Undo"
 msgid "Reroute connector"
 msgstr "ניתוב המחבר מחדש"
 
 #: ../src/ui/tools/connector-tool.cpp:856
+#, fuzzy
+#| msgid "Create connector"
+msgctxt "Undo"
 msgid "Create connector"
 msgstr "יצירת מחבר"
 
@@ -33684,15 +34576,24 @@ msgstr "<b>מחבר הסיום</b>: לגרור לניתוב מחדש או לחב
 msgid "Select <b>at least one non-connector object</b>."
 msgstr "יש לבחור <b>לפחות בפריט אחד שאינו מחבר</b>."
 
-#: ../src/ui/tools/connector-tool.cpp:1232 ../share/ui/toolbar-connector.ui:30
+#: ../src/ui/tools/connector-tool.cpp:1232
+#, fuzzy
+#| msgid "Make connectors avoid selected objects"
+msgctxt "Undo"
 msgid "Make connectors avoid selected objects"
 msgstr "אילוץ המחברים להימנע מהפריטים הנבחרים"
 
-#: ../src/ui/tools/connector-tool.cpp:1233 ../share/ui/toolbar-connector.ui:45
+#: ../src/ui/tools/connector-tool.cpp:1233
+#, fuzzy
+#| msgid "Make connectors ignore selected objects"
+msgctxt "Undo"
 msgid "Make connectors ignore selected objects"
 msgstr "אילוץ המחברים להתעלם מהפריטים הנבחרים"
 
 #: ../src/ui/tools/dropper-tool.cpp:271
+#, fuzzy
+#| msgid "Set picked color"
+msgctxt "Undo"
 msgid "Set picked color"
 msgstr "הגדרת הצבע שנבחר"
 
@@ -33729,6 +34630,9 @@ msgid "<b>Drawing</b> an eraser stroke"
 msgstr "<b>ציור</b> קו מתאר למחק"
 
 #: ../src/ui/tools/eraser-tool.cpp:426
+#, fuzzy
+#| msgid "Draw eraser stroke"
+msgctxt "Undo"
 msgid "Draw eraser stroke"
 msgstr "ציור קו מתאר למחק"
 
@@ -33806,10 +34710,16 @@ msgstr ""
 "לחזור על הפעולה, להתרחק ולמלא שוב."
 
 #: ../src/ui/tools/flood-tool.cpp:1004 ../src/ui/tools/flood-tool.cpp:1131
+#, fuzzy
+#| msgid "Fill bounded area"
+msgctxt "Undo"
 msgid "Fill bounded area"
 msgstr "מילוי את האזור המתוחם"
 
 #: ../src/ui/tools/flood-tool.cpp:1021
+#, fuzzy
+#| msgid "Set style on object"
+msgctxt "Undo"
 msgid "Set style on object"
 msgstr "הגדרת סגנון לפריט"
 
@@ -33827,6 +34737,9 @@ msgid "Closing path."
 msgstr "סוגר נתיב."
 
 #: ../src/ui/tools/freehand-base.cpp:797
+#, fuzzy
+#| msgid "Draw path"
+msgctxt "Undo"
 msgid "Draw path"
 msgstr "ציור נתיב"
 
@@ -33835,6 +34748,9 @@ msgid "Creating single dot"
 msgstr "יצירת נקודה בודדת"
 
 #: ../src/ui/tools/freehand-base.cpp:930
+#, fuzzy
+#| msgid "Create single dot"
+msgctxt "Undo"
 msgid "Create single dot"
 msgstr "יצירת נקודה בודדת"
 
@@ -33899,10 +34815,16 @@ msgstr[2] "‫<b>לא</b> נבחרו ידיות מדרג מתוך %d ב־%d הפ
 msgstr[3] "<b>לא</b> נבחרו ידיות מדרג מתוך %d ב־%d הפריטים שנבחרו"
 
 #: ../src/ui/tools/gradient-tool.cpp:387
+#, fuzzy
+#| msgid "Simplify gradient"
+msgctxt "Undo"
 msgid "Simplify gradient"
 msgstr "פישוט המדרג"
 
 #: ../src/ui/tools/gradient-tool.cpp:437
+#, fuzzy
+#| msgid "Create default gradient"
+msgctxt "Undo"
 msgid "Create default gradient"
 msgstr "יצירת מדרג ברירת המחדל"
 
@@ -33952,18 +34874,24 @@ msgid "Base"
 msgstr ""
 
 #: ../src/ui/tools/measure-tool.cpp:675
+msgctxt "Undo"
 msgid "Add guides from measure tool"
 msgstr ""
 
 #: ../src/ui/tools/measure-tool.cpp:690
+msgctxt "Undo"
 msgid "Keep last measure on the canvas, for reference"
 msgstr ""
 
 #: ../src/ui/tools/measure-tool.cpp:709
+#, fuzzy
+#| msgid "Convert to item"
+msgctxt "Undo"
 msgid "Convert measure to items"
-msgstr ""
+msgstr "המרה לפריט"
 
 #: ../src/ui/tools/measure-tool.cpp:752
+msgctxt "Undo"
 msgid "Add global measure line"
 msgstr ""
 
@@ -34088,38 +35016,61 @@ msgstr[2] ""
 msgstr[3] ""
 
 #: ../src/ui/tools/mesh-tool.cpp:225
+msgctxt "Undo"
 msgid "Split mesh row/column"
 msgstr ""
 
 #: ../src/ui/tools/mesh-tool.cpp:312
+#, fuzzy
+#| msgid "Toggled mesh tensors."
+msgctxt "Undo"
 msgid "Toggled mesh path type."
-msgstr ""
+msgstr "מותחני האזור השלוב הוחלפו."
 
 #: ../src/ui/tools/mesh-tool.cpp:317
+msgctxt "Undo"
 msgid "Approximated arc for mesh side."
 msgstr ""
 
 #: ../src/ui/tools/mesh-tool.cpp:322
+#, fuzzy
+#| msgid "Toggled mesh tensors."
+msgctxt "Undo"
 msgid "Toggled mesh tensors."
 msgstr "מותחני האזור השלוב הוחלפו."
 
 #: ../src/ui/tools/mesh-tool.cpp:327
+#, fuzzy
+#| msgid "Smooth corners"
+msgctxt "Undo"
 msgid "Smoothed mesh corner color."
-msgstr ""
+msgstr "פינות חלקות"
 
 #: ../src/ui/tools/mesh-tool.cpp:332
+#, fuzzy
+#| msgid "Pick the hue of the color"
+msgctxt "Undo"
 msgid "Picked mesh corner color."
-msgstr ""
+msgstr "בחירת גוון הצבע"
 
 #: ../src/ui/tools/mesh-tool.cpp:337
+#, fuzzy
+#| msgid "Added patch row or column"
+msgctxt "Undo"
 msgid "Inserted new row or column."
-msgstr ""
+msgstr "הוספת שורת או עמודת טלאי"
 
 #: ../src/ui/tools/mesh-tool.cpp:399
+#, fuzzy
+#| msgid "Uses the visual bounding box"
+msgctxt "Undo"
 msgid "Fit mesh inside bounding box"
-msgstr ""
+msgstr "משתמש בתיבה התוחמת החזותית"
 
 #: ../src/ui/tools/mesh-tool.cpp:879
+#, fuzzy
+#| msgid "Create mesh"
+msgctxt "Undo"
 msgid "Create mesh"
 msgstr "יצירת מדרג שלוב"
 
@@ -34194,7 +35145,7 @@ msgctxt "Node tool tip"
 msgid "Drag to select objects to edit"
 msgstr "גרירה לבחירת פריטים לעריכה"
 
-#: ../src/ui/tools/pages-tool.cpp:54 ../src/ui/tools/pages-tool.cpp:260
+#: ../src/ui/tools/pages-tool.cpp:54
 msgid "Resize page"
 msgstr ""
 
@@ -34211,8 +35162,37 @@ msgstr "היסט אופקי:"
 #: ../src/ui/tools/pages-tool.cpp:234
 #, fuzzy
 #| msgid "Green offset"
+msgctxt "Undo"
 msgid "Move page offset"
 msgstr "היסט ירוק"
+
+#: ../src/ui/tools/pages-tool.cpp:260
+#, fuzzy
+#| msgid "Resize page to fit"
+msgctxt "Undo"
+msgid "Resize page"
+msgstr "שינוי גודל העמוד להתאמה"
+
+#: ../src/ui/tools/pages-tool.cpp:295
+#, fuzzy
+#| msgid "Page margins"
+msgctxt "Undo"
+msgid "Adjust page margin"
+msgstr "שולי עמוד"
+
+#: ../src/ui/tools/pages-tool.cpp:412
+#, fuzzy
+#| msgid "Green offset"
+msgctxt "Undo"
+msgid "Move page position"
+msgstr "היסט ירוק"
+
+#: ../src/ui/tools/pages-tool.cpp:416
+#, fuzzy
+#| msgid "Create new grid"
+msgctxt "Undo"
+msgid "Create new drawn page"
+msgstr "יצירת רשת חדשה"
 
 #: ../src/ui/tools/pen-tool.cpp:146 ../src/ui/tools/pencil-tool.cpp:482
 msgid "Drawing cancelled"
@@ -34387,6 +35367,9 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/tools/rect-tool.cpp:391
+#, fuzzy
+#| msgid "Create rectangle"
+msgctxt "Undo"
 msgid "Create rectangle"
 msgstr "יצירת מרובע"
 
@@ -34507,6 +35490,9 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/tools/spiral-tool.cpp:344
+#, fuzzy
+#| msgid "Create spiral"
+msgctxt "Undo"
 msgid "Create spiral"
 msgstr "יצירת ספירלה"
 
@@ -34558,14 +35544,23 @@ msgid "<b>Nothing selected!</b> Select objects to spray."
 msgstr "<b>לא נבחר כלום!</b> נא לבחור פריטים לריסוס."
 
 #: ../src/ui/tools/spray-tool.cpp:1300
+#, fuzzy
+#| msgid "Spray with copies"
+msgctxt "Undo"
 msgid "Spray with copies"
 msgstr "ריסוס עם עותקים"
 
 #: ../src/ui/tools/spray-tool.cpp:1303
+#, fuzzy
+#| msgid "Spray with clones"
+msgctxt "Undo"
 msgid "Spray with clones"
 msgstr "ריסוס עם כפילים"
 
 #: ../src/ui/tools/spray-tool.cpp:1306
+#, fuzzy
+#| msgid "Spray in single path"
+msgctxt "Undo"
 msgid "Spray in single path"
 msgstr "ריסוס נתיב יחיד"
 
@@ -34586,10 +35581,23 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/tools/star-tool.cpp:357
+#, fuzzy
+#| msgid "Create star"
+msgctxt "Undo"
 msgid "Create star"
 msgstr "יצירת כוכב"
 
+#: ../src/ui/tools/text-tool.cpp:165
+#, fuzzy
+#| msgid "Delete text"
+msgctxt "Undo"
+msgid "Delete text"
+msgstr "מחיקת טקסט"
+
 #: ../src/ui/tools/text-tool.cpp:277
+#, fuzzy
+#| msgid "Create text"
+msgctxt "Undo"
 msgid "Create text"
 msgstr "יצירת טקסט"
 
@@ -34598,6 +35606,9 @@ msgid "Non-printable character"
 msgstr "תו שאינו ניתן להדפסה"
 
 #: ../src/ui/tools/text-tool.cpp:317
+#, fuzzy
+#| msgid "Insert Unicode character"
+msgctxt "Undo"
 msgid "Insert Unicode character"
 msgstr "הזנת תו יוניקוד"
 
@@ -34632,6 +35643,9 @@ msgid "Flowed text is created."
 msgstr "טקסט צף נוצר."
 
 #: ../src/ui/tools/text-tool.cpp:571
+#, fuzzy
+#| msgid "Create flowed text"
+msgctxt "Undo"
 msgid "Create flowed text"
 msgstr "יצירת טקסט צף"
 
@@ -34650,66 +35664,114 @@ msgid "No-break space"
 msgstr "רווח ללא עצירה"
 
 #: ../src/ui/tools/text-tool.cpp:710
+#, fuzzy
+#| msgid "Insert no-break space"
+msgctxt "Undo"
 msgid "Insert no-break space"
 msgstr "הוספת רווח ללא עצירה"
 
 #: ../src/ui/tools/text-tool.cpp:759
+#, fuzzy
+#| msgid "Make bold"
+msgctxt "Undo"
 msgid "Make bold"
 msgstr "הפיכה למודגש"
 
 #: ../src/ui/tools/text-tool.cpp:789
+#, fuzzy
+#| msgid "Make italic"
+msgctxt "Undo"
 msgid "Make italic"
 msgstr "הפיכה לנטוי"
 
 #: ../src/ui/tools/text-tool.cpp:832
+#, fuzzy
+#| msgid "New line"
+msgctxt "Undo"
 msgid "New line"
 msgstr "שורה חדשה"
 
 #: ../src/ui/tools/text-tool.cpp:874
+#, fuzzy
+#| msgid "Backspace"
+msgctxt "Undo"
 msgid "Backspace"
 msgstr "מחיקה אחורה"
 
 #: ../src/ui/tools/text-tool.cpp:927
+#, fuzzy
+#| msgid "Kern to the left"
+msgctxt "Undo"
 msgid "Kern to the left"
 msgstr "הסטת הריווח לשמאל"
 
 #: ../src/ui/tools/text-tool.cpp:954
+#, fuzzy
+#| msgid "Kern to the right"
+msgctxt "Undo"
 msgid "Kern to the right"
 msgstr "הסטת הריווח לימין"
 
 #: ../src/ui/tools/text-tool.cpp:981
+#, fuzzy
+#| msgid "Kern up"
+msgctxt "Undo"
 msgid "Kern up"
 msgstr "ריווח למעלה"
 
 #: ../src/ui/tools/text-tool.cpp:1008
+#, fuzzy
+#| msgid "Kern down"
+msgctxt "Undo"
 msgid "Kern down"
 msgstr "ריווח למטה"
 
 #: ../src/ui/tools/text-tool.cpp:1092
-msgid "Rotate counterclockwise"
+#, fuzzy
+#| msgid "Rotate counterclockwise"
+msgctxt "Undo"
+msgid "Rotate counter-clockwise"
 msgstr "הטיה נגד כיוון השעון"
 
 #: ../src/ui/tools/text-tool.cpp:1113
+#, fuzzy
+#| msgid "Rotate clockwise"
+msgctxt "Undo"
 msgid "Rotate clockwise"
 msgstr "הטיה עם כיוון השעון"
 
 #: ../src/ui/tools/text-tool.cpp:1131
+#, fuzzy
+#| msgid "Contract line spacing"
+msgctxt "Undo"
 msgid "Contract line spacing"
 msgstr "צמצום מרווח השורות"
 
 #: ../src/ui/tools/text-tool.cpp:1138
+#, fuzzy
+#| msgid "Contract letter spacing"
+msgctxt "Undo"
 msgid "Contract letter spacing"
 msgstr "צמצום הרווח בין האותיות"
 
 #: ../src/ui/tools/text-tool.cpp:1157
+#, fuzzy
+#| msgid "Expand line spacing"
+msgctxt "Undo"
 msgid "Expand line spacing"
 msgstr "הרחבת הרווח שבין השורות"
 
 #: ../src/ui/tools/text-tool.cpp:1164
+#, fuzzy
+#| msgid "Expand letter spacing"
+msgctxt "Undo"
 msgid "Expand letter spacing"
 msgstr "הרחבת הרווח שבין האותיות"
 
 #: ../src/ui/tools/text-tool.cpp:1299
+#, fuzzy
+#| msgid "Paste text"
+msgctxt "Undo"
 msgid "Paste text"
 msgstr "הדבקת טקסט"
 
@@ -34980,54 +36042,93 @@ msgid "<b>Nothing selected!</b> Select objects to tweak."
 msgstr "<b>לא נבחר כלום!</b> נא לבחור פריטים לוויסות."
 
 #: ../src/ui/tools/tweak-tool.cpp:1102
+#, fuzzy
+#| msgid "Move tweak"
+msgctxt "Undo"
 msgid "Move tweak"
 msgstr "ויסות בהזזה"
 
 #: ../src/ui/tools/tweak-tool.cpp:1105
+#, fuzzy
+#| msgid "Move in/out tweak"
+msgctxt "Undo"
 msgid "Move in/out tweak"
 msgstr "ויסות בהזזה פנימה/החוצה"
 
 #: ../src/ui/tools/tweak-tool.cpp:1108
+#, fuzzy
+#| msgid "Move jitter tweak"
+msgctxt "Undo"
 msgid "Move jitter tweak"
 msgstr "ויסות בהזזת ריצוד"
 
 #: ../src/ui/tools/tweak-tool.cpp:1111
+#, fuzzy
+#| msgid "Scale tweak"
+msgctxt "Undo"
 msgid "Scale tweak"
 msgstr "ויסות במתיחה"
 
 #: ../src/ui/tools/tweak-tool.cpp:1114
+#, fuzzy
+#| msgid "Rotate tweak"
+msgctxt "Undo"
 msgid "Rotate tweak"
 msgstr "ויסות בהטיה"
 
 #: ../src/ui/tools/tweak-tool.cpp:1117
+#, fuzzy
+#| msgid "Duplicate/delete tweak"
+msgctxt "Undo"
 msgid "Duplicate/delete tweak"
 msgstr "ויסות במחיקה/שכפול"
 
 #: ../src/ui/tools/tweak-tool.cpp:1120
+#, fuzzy
+#| msgid "Push path tweak"
+msgctxt "Undo"
 msgid "Push path tweak"
 msgstr "ויסות בדחיפת נתיב"
 
 #: ../src/ui/tools/tweak-tool.cpp:1123
+#, fuzzy
+#| msgid "Shrink/grow path tweak"
+msgctxt "Undo"
 msgid "Shrink/grow path tweak"
 msgstr "ויסות בכיווץ/הגדלה"
 
 #: ../src/ui/tools/tweak-tool.cpp:1126
+#, fuzzy
+#| msgid "Attract/repel path tweak"
+msgctxt "Undo"
 msgid "Attract/repel path tweak"
 msgstr "ויסות במשיכה/דחייה"
 
 #: ../src/ui/tools/tweak-tool.cpp:1129
+#, fuzzy
+#| msgid "Roughen path tweak"
+msgctxt "Undo"
 msgid "Roughen path tweak"
 msgstr "ויסות בחספוס נתיב"
 
 #: ../src/ui/tools/tweak-tool.cpp:1132
+#, fuzzy
+#| msgid "Color paint tweak"
+msgctxt "Undo"
 msgid "Color paint tweak"
 msgstr "ויסות בצביעת צבע"
 
 #: ../src/ui/tools/tweak-tool.cpp:1135
+#, fuzzy
+#| msgid "Color jitter tweak"
+msgctxt "Undo"
 msgid "Color jitter tweak"
 msgstr "ויסות בריצוד צבע"
 
 #: ../src/ui/tools/tweak-tool.cpp:1138
+#, fuzzy
+#| msgid "Blur tweak"
+msgctxt "Undo"
 msgid "Blur tweak"
 msgstr "ויסות בטשטוש"
 
@@ -35049,6 +36150,9 @@ msgid "Display options"
 msgstr ""
 
 #: ../src/ui/widget/canvas-grid.cpp:657
+#, fuzzy
+#| msgid "Create guide"
+msgctxt "Undo"
 msgid "Create guide"
 msgstr "יצירת קו מנחה"
 
@@ -35148,6 +36252,13 @@ msgstr ""
 msgid "Select a template"
 msgstr "בחירת מסנן"
 
+#: ../src/ui/widget/entity-entry.cpp:129 ../src/ui/widget/entity-entry.cpp:203
+#, fuzzy
+#| msgid "Document license updated"
+msgctxt "Undo"
+msgid "Document metadata updated"
+msgstr "רישיון המסמך עודכן"
+
 #: ../src/ui/widget/export-lists.cpp:156
 msgid "Add Export"
 msgstr ""
@@ -35159,82 +36270,6 @@ msgstr ""
 #: ../src/ui/widget/export-lists.cpp:166 ../share/ui/page-properties.glade:78
 msgid "Format"
 msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:306 ../src/ui/widget/paint-attribute.cpp:316
-msgid "Change fill rule"
-msgstr "שינוי כל המילוי"
-
-#: ../src/ui/widget/fill-style.cpp:379 ../src/ui/widget/fill-style.cpp:458
-#: ../src/ui/widget/paint-attribute.cpp:352
-msgid "Set fill color"
-msgstr "הגדרת צבע המילוי"
-
-#: ../src/ui/widget/fill-style.cpp:379 ../src/ui/widget/fill-style.cpp:458
-#: ../src/ui/widget/paint-attribute.cpp:352
-msgid "Set stroke color"
-msgstr "הגדרת צבע קו המתאר"
-
-#: ../src/ui/widget/fill-style.cpp:449 ../src/ui/widget/paint-attribute.cpp:304
-#: ../src/ui/widget/selected-style.cpp:282
-msgid "Remove fill"
-msgstr "הסרת המילוי"
-
-#: ../src/ui/widget/fill-style.cpp:449 ../src/ui/widget/paint-attribute.cpp:304
-#: ../src/ui/widget/selected-style.cpp:290
-msgid "Remove stroke"
-msgstr "הסרת קו המתאר"
-
-#: ../src/ui/widget/fill-style.cpp:532 ../src/ui/widget/paint-attribute.cpp:394
-msgid "Set gradient on fill"
-msgstr "הגדרת מדרג על המילוי"
-
-#: ../src/ui/widget/fill-style.cpp:532 ../src/ui/widget/paint-attribute.cpp:394
-msgid "Set gradient on stroke"
-msgstr "הגדרת מדרג על קו המתאר"
-
-#: ../src/ui/widget/fill-style.cpp:628 ../src/ui/widget/paint-attribute.cpp:406
-msgid "Set mesh on fill"
-msgstr "הגדרת המדרג השלוב על המילוי"
-
-#: ../src/ui/widget/fill-style.cpp:628 ../src/ui/widget/paint-attribute.cpp:406
-msgid "Set mesh on stroke"
-msgstr "הגדרת המדרג השלוב על קו המתאר"
-
-#: ../src/ui/widget/fill-style.cpp:748 ../src/ui/widget/paint-attribute.cpp:370
-#: ../src/ui/widget/paint-attribute.cpp:382
-msgid "Set pattern on fill"
-msgstr "הגדרת תבנית על מילוי"
-
-#: ../src/ui/widget/fill-style.cpp:748 ../src/ui/widget/paint-attribute.cpp:370
-#: ../src/ui/widget/paint-attribute.cpp:382
-msgid "Set pattern on stroke"
-msgstr "הגדרת תבנית על קו המתאר"
-
-#: ../src/ui/widget/fill-style.cpp:781 ../src/ui/widget/paint-attribute.cpp:467
-#: ../src/ui/widget/selected-style.cpp:67
-#: ../src/ui/widget/selected-style.cpp:298
-#: ../src/ui/widget/style-swatch.cpp:250
-msgid "Unset fill"
-msgstr "ביטול הגדרת המילוי"
-
-#: ../src/ui/widget/fill-style.cpp:781 ../src/ui/widget/paint-attribute.cpp:467
-#: ../src/ui/widget/selected-style.cpp:68
-#: ../src/ui/widget/selected-style.cpp:314
-#: ../src/ui/widget/style-swatch.cpp:250
-msgid "Unset stroke"
-msgstr "ביטול הגדרת קו המתאר"
-
-#: ../src/ui/widget/fill-style.cpp:790
-#, fuzzy
-#| msgid "Set Fill"
-msgid "Set fill"
-msgstr "הגדרת מילוי"
-
-#: ../src/ui/widget/fill-style.cpp:790
-#, fuzzy
-#| msgid "Set Stroke"
-msgid "Set stroke"
-msgstr "הגדרת מתאר"
 
 #: ../src/ui/widget/filter-effect-chooser.cpp:26
 msgctxt "BlendMode"
@@ -36376,8 +37411,18 @@ msgid "Reflected"
 msgstr "%s נבחר/ו"
 
 #: ../src/ui/widget/gradient-editor.cpp:301
+#, fuzzy
+#| msgid "Rename gradient"
+msgctxt "Undo"
 msgid "Rotate gradient"
-msgstr ""
+msgstr "שינוי שם מדרג"
+
+#: ../src/ui/widget/gradient-editor.cpp:310
+#, fuzzy
+#| msgid "Reverse gradient"
+msgctxt "Undo"
+msgid "Reverse gradient"
+msgstr "היפוך מדרג"
 
 #: ../src/ui/widget/gradient-selector.cpp:63
 #: ../src/ui/widget/gradient-selector.cpp:187
@@ -36396,12 +37441,20 @@ msgstr ""
 msgid "Edit gradient"
 msgstr "עריכת מדרג"
 
+#: ../src/ui/widget/gradient-selector.cpp:152
+#: ../share/ui/dialog-swatches.glade:129
+msgid "Delete swatch"
+msgstr ""
+
 #: ../src/ui/widget/gradient-selector.cpp:176
 #: ../src/ui/widget/paint-selector.cpp:154
 msgid "Swatch"
 msgstr "החלפה"
 
 #: ../src/ui/widget/gradient-selector.cpp:210
+#, fuzzy
+#| msgid "Rename gradient"
+msgctxt "Undo"
 msgid "Rename gradient"
 msgstr "שינוי שם מדרג"
 
@@ -36423,24 +37476,37 @@ msgid "Change Image"
 msgstr ""
 
 #: ../src/ui/widget/image-properties.cpp:74
+#, fuzzy
+#| msgid "Change Case"
+msgctxt "Undo"
 msgid "Change image"
-msgstr ""
+msgstr "החלפת רישיות"
 
 #: ../src/ui/widget/image-properties.cpp:88
+#, fuzzy
+#| msgid "Device rendering intent:"
+msgctxt "Undo"
 msgid "Set image rendering option"
-msgstr ""
+msgstr "תכלית עיבוד ההתקן:"
 
 #: ../src/ui/widget/image-properties.cpp:96
+msgctxt "Undo"
 msgid "Preserve image aspect ratio"
 msgstr ""
 
 #: ../src/ui/widget/image-properties.cpp:145
+#, fuzzy
+#| msgid "Embed Image"
+msgctxt "Undo"
 msgid "Embed image"
-msgstr ""
+msgstr "שיבוץ תמונה"
 
 #: ../src/ui/widget/image-properties.cpp:159
+#, fuzzy
+#| msgid "Stretch image"
+msgctxt "Undo"
 msgid "Set image DPI"
-msgstr ""
+msgstr "מתיחת תמונה"
 
 #: ../src/ui/widget/image-properties.cpp:214
 msgid "Embedded"
@@ -36471,18 +37537,30 @@ msgid "Lock or unlock current layer"
 msgstr "נעילה או שחרור של השכבה הנוכחית"
 
 #: ../src/ui/widget/layer-selector.cpp:208
+#, fuzzy
+#| msgid "Lock layer"
+msgctxt "Undo"
 msgid "Lock layer"
 msgstr "נעילת השכבה"
 
 #: ../src/ui/widget/layer-selector.cpp:208
+#, fuzzy
+#| msgid "Unlock layer"
+msgctxt "Undo"
 msgid "Unlock layer"
 msgstr "שחרור השכבה"
 
 #: ../src/ui/widget/layer-selector.cpp:217
+#, fuzzy
+#| msgid "Hide layer"
+msgctxt "Undo"
 msgid "Hide layer"
 msgstr "הסתרת השכבה"
 
 #: ../src/ui/widget/layer-selector.cpp:217
+#, fuzzy
+#| msgid "Unhide layer"
+msgctxt "Undo"
 msgid "Unhide layer"
 msgstr "הצגת השכבה"
 
@@ -36496,6 +37574,9 @@ msgid "Other"
 msgstr "אחר"
 
 #: ../src/ui/widget/licensor.cpp:71
+#, fuzzy
+#| msgid "Document license updated"
+msgctxt "Undo"
 msgid "Document license updated"
 msgstr "רישיון המסמך עודכן"
 
@@ -36571,14 +37652,6 @@ msgstr "בחירת רוויית הצבע"
 msgid "lock hue angles for colors set"
 msgstr ""
 
-#: ../src/ui/widget/object-composite-settings.cpp:124
-msgid "Change blur/blend filter"
-msgstr ""
-
-#: ../src/ui/widget/object-composite-settings.cpp:185
-msgid "Change isolation"
-msgstr "החלפת בידוד"
-
 #. TRANSLATORS: "US" is an abbreviation for United States.
 #: ../src/ui/widget/page-properties.cpp:55
 msgid "US"
@@ -36597,6 +37670,10 @@ msgstr ""
 #: ../src/ui/widget/page-properties.cpp:150
 msgid "Border and shadow color"
 msgstr ""
+
+#: ../src/ui/widget/page-properties.cpp:151
+msgid "Desk color"
+msgstr "צבע משטח"
 
 #: ../src/ui/widget/page-selector.cpp:32
 msgid "Move to previous page"
@@ -36625,153 +37702,282 @@ msgid "Stroke"
 msgstr "קו מתאר"
 
 #: ../src/ui/widget/paint-attribute.cpp:98
+#, fuzzy
+#| msgid "Hide object"
+msgctxt "Undo"
 msgid "Hide object"
 msgstr "הסתרת הפריט"
 
 #: ../src/ui/widget/paint-attribute.cpp:98
+#, fuzzy
+#| msgid "Unhide object"
+msgctxt "Undo"
 msgid "Unhide object"
 msgstr "הצגת הפריט"
 
 #: ../src/ui/widget/paint-attribute.cpp:219
-#: ../src/ui/widget/paint-attribute.cpp:228
+#: ../src/ui/widget/paint-attribute.cpp:231
 #, fuzzy
 #| msgid "Set mesh on fill"
+msgctxt "Undo"
 msgid "Set swatch on fill"
 msgstr "הגדרת המדרג השלוב על המילוי"
 
 #: ../src/ui/widget/paint-attribute.cpp:219
-#: ../src/ui/widget/paint-attribute.cpp:228
+#: ../src/ui/widget/paint-attribute.cpp:231
 #, fuzzy
 #| msgid "Set mesh on stroke"
+msgctxt "Undo"
 msgid "Set swatch on stroke"
 msgstr "הגדרת המדרג השלוב על קו המתאר"
 
 #: ../src/ui/widget/paint-attribute.cpp:224
 #: ../src/ui/widget/swatch-selector.cpp:64
+#, fuzzy
+#| msgid "Change swatch color"
+msgctxt "Undo"
 msgid "Change swatch color"
 msgstr "שינוי צבע ההחלפה"
 
-#: ../src/ui/widget/paint-attribute.cpp:237
+#: ../src/ui/widget/paint-attribute.cpp:242
 #, fuzzy
 #| msgid "By name match"
+msgctxt "Undo"
 msgid "Rename swatch"
 msgstr "לפי התאמת שם"
 
-#: ../src/ui/widget/paint-attribute.cpp:269 ../share/ui/paint-inherit.ui:57
+#: ../src/ui/widget/paint-attribute.cpp:274 ../share/ui/paint-inherit.ui:57
 #, fuzzy
 #| msgid "Fill Paint"
 msgid "Fill paint"
 msgstr "צבע המילוי"
 
-#: ../src/ui/widget/paint-attribute.cpp:269 ../share/ui/paint-inherit.ui:66
+#: ../src/ui/widget/paint-attribute.cpp:274 ../share/ui/paint-inherit.ui:66
 #, fuzzy
 #| msgid "Stroke _paint"
 msgid "Stroke paint"
 msgstr "צבע _קו המתאר"
 
-#: ../src/ui/widget/paint-attribute.cpp:280
+#: ../src/ui/widget/paint-attribute.cpp:285
 #, fuzzy
 #| msgid "Add filter"
 msgid "Add fill"
 msgstr "הוספת מסנן"
 
-#: ../src/ui/widget/paint-attribute.cpp:280
+#: ../src/ui/widget/paint-attribute.cpp:285
 #, fuzzy
 #| msgid " (stroke)"
 msgid "Add stroke"
 msgstr " (קו מתאר)"
 
-#: ../src/ui/widget/paint-attribute.cpp:281
+#: ../src/ui/widget/paint-attribute.cpp:286
 #, fuzzy
 #| msgid " (stroke)"
 msgid "No stroke"
 msgstr " (קו מתאר)"
 
-#: ../src/ui/widget/paint-attribute.cpp:456
+#: ../src/ui/widget/paint-attribute.cpp:309
+#: ../src/ui/widget/selected-style.cpp:282
+#, fuzzy
+#| msgid "Remove fill"
+msgctxt "Undo"
+msgid "Remove fill"
+msgstr "הסרת המילוי"
+
+#: ../src/ui/widget/paint-attribute.cpp:309
+#: ../src/ui/widget/selected-style.cpp:290
+#, fuzzy
+#| msgid "Remove stroke"
+msgctxt "Undo"
+msgid "Remove stroke"
+msgstr "הסרת קו המתאר"
+
+#: ../src/ui/widget/paint-attribute.cpp:321
+#, fuzzy
+#| msgid "Change fill rule"
+msgctxt "Undo"
+msgid "Change fill rule"
+msgstr "שינוי כל המילוי"
+
+#: ../src/ui/widget/paint-attribute.cpp:357
+#, fuzzy
+#| msgid "Set fill color"
+msgctxt "Undo"
+msgid "Set fill color"
+msgstr "הגדרת צבע המילוי"
+
+#: ../src/ui/widget/paint-attribute.cpp:357
+#, fuzzy
+#| msgid "Set stroke color"
+msgctxt "Undo"
+msgid "Set stroke color"
+msgstr "הגדרת צבע קו המתאר"
+
+#: ../src/ui/widget/paint-attribute.cpp:375
+#: ../src/ui/widget/paint-attribute.cpp:387
+#, fuzzy
+#| msgid "Set pattern on fill"
+msgctxt "Undo"
+msgid "Set pattern on fill"
+msgstr "הגדרת תבנית על מילוי"
+
+#: ../src/ui/widget/paint-attribute.cpp:375
+#: ../src/ui/widget/paint-attribute.cpp:387
+#, fuzzy
+#| msgid "Set pattern on stroke"
+msgctxt "Undo"
+msgid "Set pattern on stroke"
+msgstr "הגדרת תבנית על קו המתאר"
+
+#: ../src/ui/widget/paint-attribute.cpp:399
+#, fuzzy
+#| msgid "Set gradient on fill"
+msgctxt "Undo"
+msgid "Set gradient on fill"
+msgstr "הגדרת מדרג על המילוי"
+
+#: ../src/ui/widget/paint-attribute.cpp:399
+#, fuzzy
+#| msgid "Set gradient on stroke"
+msgctxt "Undo"
+msgid "Set gradient on stroke"
+msgstr "הגדרת מדרג על קו המתאר"
+
+#: ../src/ui/widget/paint-attribute.cpp:411
+#, fuzzy
+#| msgid "Set mesh on fill"
+msgctxt "Undo"
+msgid "Set mesh on fill"
+msgstr "הגדרת המדרג השלוב על המילוי"
+
+#: ../src/ui/widget/paint-attribute.cpp:411
+#, fuzzy
+#| msgid "Set mesh on stroke"
+msgctxt "Undo"
+msgid "Set mesh on stroke"
+msgstr "הגדרת המדרג השלוב על קו המתאר"
+
+#: ../src/ui/widget/paint-attribute.cpp:461
 #, fuzzy
 #| msgid "Invert fill"
+msgctxt "Undo"
 msgid "Inherit fill"
 msgstr "היפוך המילוי"
 
-#: ../src/ui/widget/paint-attribute.cpp:456
+#: ../src/ui/widget/paint-attribute.cpp:461
 #, fuzzy
 #| msgid "Invert stroke"
+msgctxt "Undo"
 msgid "Inherit stroke"
 msgstr "היפווך קו המתאר"
 
-#: ../src/ui/widget/paint-attribute.cpp:492
+#: ../src/ui/widget/paint-attribute.cpp:472
+#: ../src/ui/widget/selected-style.cpp:298
+#, fuzzy
+#| msgid "Unset fill"
+msgctxt "Undo"
+msgid "Unset fill"
+msgstr "ביטול הגדרת המילוי"
+
+#: ../src/ui/widget/paint-attribute.cpp:472
+#: ../src/ui/widget/selected-style.cpp:314
+#, fuzzy
+#| msgid "Unset stroke"
+msgctxt "Undo"
+msgid "Unset stroke"
+msgstr "ביטול הגדרת קו המתאר"
+
+#: ../src/ui/widget/paint-attribute.cpp:497
 #, fuzzy
 #| msgid "Fill opacity:"
+msgctxt "Undo"
 msgid "Set fill opacity"
 msgstr "אטימות המילוי:"
 
-#: ../src/ui/widget/paint-attribute.cpp:492
+#: ../src/ui/widget/paint-attribute.cpp:497
 #, fuzzy
 #| msgid "Stroke opacity:"
+msgctxt "Undo"
 msgid "Set stroke opacity"
 msgstr "אטימות קו המתאר:"
 
-#: ../src/ui/widget/paint-attribute.cpp:628
+#: ../src/ui/widget/paint-attribute.cpp:633
 #, fuzzy
 #| msgid "Set markers"
+msgctxt "Undo"
 msgid "Set marker"
 msgstr "הגדרת סמנים"
 
-#: ../src/ui/widget/paint-attribute.cpp:660
+#: ../src/ui/widget/paint-attribute.cpp:665
 #: ../src/ui/widget/stroke-style.cpp:985
+#, fuzzy
+#| msgid "Scale stroke width"
+msgctxt "Undo"
 msgid "Set stroke width"
-msgstr ""
+msgstr "שינוי גודל קו המתאר"
 
-#: ../src/ui/widget/paint-attribute.cpp:674
+#: ../src/ui/widget/paint-attribute.cpp:679
 #, fuzzy
 #| msgid "Set stroke style"
+msgctxt "Undo"
 msgid "Set stroke unit"
 msgstr "הגדרת סגנון קו המתאר"
 
-#: ../src/ui/widget/paint-attribute.cpp:696
+#: ../src/ui/widget/paint-attribute.cpp:701
 #: ../src/ui/widget/stroke-style.cpp:1098
+#, fuzzy
+#| msgid "Set stroke style"
+msgctxt "Undo"
 msgid "Set stroke style"
 msgstr "הגדרת סגנון קו המתאר"
 
-#: ../src/ui/widget/paint-attribute.cpp:704
+#: ../src/ui/widget/paint-attribute.cpp:709
 #: ../src/ui/widget/stroke-style.cpp:1049
+#, fuzzy
+#| msgid "Set stroke style"
+msgctxt "Undo"
 msgid "Set stroke miter"
-msgstr ""
+msgstr "הגדרת סגנון קו המתאר"
 
-#: ../src/ui/widget/paint-attribute.cpp:710
+#: ../src/ui/widget/paint-attribute.cpp:715
 #: ../src/ui/widget/selected-style.cpp:903
 #: ../src/ui/widget/stroke-style.cpp:257 ../src/ui/widget/style-swatch.cpp:259
 #: ../src/ui/widget/style-swatch.cpp:262
 msgid "Hairline"
 msgstr ""
 
-#: ../src/ui/widget/paint-attribute.cpp:758
+#: ../src/ui/widget/paint-attribute.cpp:763
 #, fuzzy
 #| msgid "Set stroke style"
+msgctxt "Undo"
 msgid "Set stroke dash pattern"
 msgstr "הגדרת סגנון קו המתאר"
 
-#: ../src/ui/widget/paint-attribute.cpp:787
+#: ../src/ui/widget/paint-attribute.cpp:792
 #, fuzzy
 #| msgid "Global opacity"
+msgctxt "Undo"
 msgid "Clear opacity"
 msgstr "אטימות כללית"
 
-#: ../src/ui/widget/paint-attribute.cpp:787
+#: ../src/ui/widget/paint-attribute.cpp:792
 #, fuzzy
 #| msgid "Stroke opacity:"
+msgctxt "Undo"
 msgid "Set opacity"
 msgstr "אטימות קו המתאר:"
 
-#: ../src/ui/widget/paint-attribute.cpp:804
+#: ../src/ui/widget/paint-attribute.cpp:809
 #, fuzzy
 #| msgid "Use normal rendering mode"
+msgctxt "Undo"
 msgid "Clear blending mode"
 msgstr "להשתמש במצב תיצוג רגיל"
 
-#: ../src/ui/widget/paint-attribute.cpp:804
+#: ../src/ui/widget/paint-attribute.cpp:809
 #, fuzzy
 #| msgid "Use normal rendering mode"
+msgctxt "Undo"
 msgid "Set blending mode"
 msgstr "להשתמש במצב תיצוג רגיל"
 
@@ -37047,6 +38253,7 @@ msgstr ""
 #: ../src/ui/widget/recolor-art.cpp:247
 #, fuzzy
 #| msgid "Change grid color"
+msgctxt "Undo"
 msgid "Change item color"
 msgstr "החלפת צבע הרשת"
 
@@ -37058,15 +38265,18 @@ msgstr "<b>צבע אחיד</b>"
 
 #: ../src/ui/widget/recolor-art.cpp:429
 #, fuzzy
-#| msgid "Change swatch color"
-msgid "changed Item color"
-msgstr "שינוי צבע ההחלפה"
-
-#: ../src/ui/widget/recolor-art.cpp:429
-#, fuzzy
 #| msgid "Remove item"
+msgctxt "Undo"
 msgid "Recolor items"
 msgstr "הסרת פריט"
+
+#: ../src/ui/widget/registered-widget.cpp:452
+#: ../src/ui/widget/registered-widget.cpp:463
+#, fuzzy
+#| msgid "Document cleanup"
+msgctxt "Undo"
+msgid "Document color changed"
+msgstr "ניקוי המסמך"
 
 #: ../src/ui/widget/registered-widget.cpp:615
 msgid "Distance:"
@@ -37134,6 +38344,14 @@ msgstr "No stroke, middle-click for black stroke"
 #: ../src/ui/widget/selected-style.cpp:68 ../src/ui/widget/style-swatch.cpp:248
 msgid "<b>Unset</b>"
 msgstr "<b>לא הוגדר</b>"
+
+#: ../src/ui/widget/selected-style.cpp:67 ../src/ui/widget/style-swatch.cpp:250
+msgid "Unset fill"
+msgstr "ביטול הגדרת המילוי"
+
+#: ../src/ui/widget/selected-style.cpp:68 ../src/ui/widget/style-swatch.cpp:250
+msgid "Unset stroke"
+msgstr "ביטול הגדרת קו המתאר"
 
 #: ../src/ui/widget/selected-style.cpp:69
 #: ../src/ui/widget/selected-style.cpp:70
@@ -37221,54 +38439,93 @@ msgstr "מילוי:"
 
 #: ../src/ui/widget/selected-style.cpp:322
 #: ../src/ui/widget/selected-style.cpp:330
+#, fuzzy
+#| msgid "Make fill opaque"
+msgctxt "Undo"
 msgid "Make fill opaque"
 msgstr "הפיכת המילוי לאטום"
 
 #: ../src/ui/widget/selected-style.cpp:339
+#, fuzzy
+#| msgid "Apply last set color to fill"
+msgctxt "Undo"
 msgid "Apply last set color to fill"
 msgstr "החלת הצבע האחרון שהוגדר כמילוי"
 
 #: ../src/ui/widget/selected-style.cpp:348
+#, fuzzy
+#| msgid "Apply last set color to stroke"
+msgctxt "Undo"
 msgid "Apply last set color to stroke"
 msgstr "החלת הצבע האחרון שהוגדר כקו מתאר"
 
 #: ../src/ui/widget/selected-style.cpp:356
+#, fuzzy
+#| msgid "Apply last selected color to fill"
+msgctxt "Undo"
 msgid "Apply last selected color to fill"
 msgstr "החלת הצבע האחרון שנבחר כמילוי"
 
 #: ../src/ui/widget/selected-style.cpp:364
+#, fuzzy
+#| msgid "Apply last selected color to stroke"
+msgctxt "Undo"
 msgid "Apply last selected color to stroke"
 msgstr "החלת הצבע האחרון שנבחר כקו מתאר"
 
 #: ../src/ui/widget/selected-style.cpp:381
+#, fuzzy
+#| msgid "Invert fill"
+msgctxt "Undo"
 msgid "Invert fill"
 msgstr "היפוך המילוי"
 
 #: ../src/ui/widget/selected-style.cpp:396
+#, fuzzy
+#| msgid "Invert stroke"
+msgctxt "Undo"
 msgid "Invert stroke"
 msgstr "היפווך קו המתאר"
 
 #: ../src/ui/widget/selected-style.cpp:405
+#, fuzzy
+#| msgid "White fill"
+msgctxt "Undo"
 msgid "White fill"
 msgstr "מילוי לבן"
 
 #: ../src/ui/widget/selected-style.cpp:414
+#, fuzzy
+#| msgid "White stroke"
+msgctxt "Undo"
 msgid "White stroke"
 msgstr "קו מתאר לבן"
 
 #: ../src/ui/widget/selected-style.cpp:423
+#, fuzzy
+#| msgid "Black fill"
+msgctxt "Undo"
 msgid "Black fill"
 msgstr "מילוי שחור"
 
 #: ../src/ui/widget/selected-style.cpp:432
+#, fuzzy
+#| msgid "Black stroke"
+msgctxt "Undo"
 msgid "Black stroke"
 msgstr "קו מתאר שחור"
 
 #: ../src/ui/widget/selected-style.cpp:472
+#, fuzzy
+#| msgid "Paste fill"
+msgctxt "Undo"
 msgid "Paste fill"
 msgstr "הדבקת מילוי"
 
 #: ../src/ui/widget/selected-style.cpp:472
+#, fuzzy
+#| msgid "Paste stroke"
+msgctxt "Undo"
 msgid "Paste stroke"
 msgstr "הדבקת קו מתאר"
 
@@ -37331,6 +38588,9 @@ msgid "<b>Stroke Width</b>"
 msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:706
+#, fuzzy
+#| msgid "Change stroke width"
+msgctxt "Undo"
 msgid "Change stroke width"
 msgstr "שינוי עובי קו המתאר"
 
@@ -37384,8 +38644,12 @@ msgid "100% (Opaque)"
 msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:1043
+#: ../src/ui/widget/selected-style.cpp:1093
+#, fuzzy
+#| msgid "Adjust hue"
+msgctxt "Undo"
 msgid "Adjust alpha"
-msgstr ""
+msgstr "כוונון הגוון"
 
 #: ../src/ui/widget/selected-style.cpp:1046
 #, c-format
@@ -37396,6 +38660,10 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:1050
+#: ../src/ui/widget/selected-style.cpp:1096
+#, fuzzy
+#| msgid "Adjust saturation"
+msgctxt "Undo"
 msgid "Adjust saturation"
 msgstr "כוונון הרוויה"
 
@@ -37408,6 +38676,10 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:1057
+#: ../src/ui/widget/selected-style.cpp:1099
+#, fuzzy
+#| msgid "Adjust lightness"
+msgctxt "Undo"
 msgid "Adjust lightness"
 msgstr "כוונון התאורה"
 
@@ -37420,6 +38692,10 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:1064
+#: ../src/ui/widget/selected-style.cpp:1102
+#, fuzzy
+#| msgid "Adjust hue"
+msgctxt "Undo"
 msgid "Adjust hue"
 msgstr "כוונון הגוון"
 
@@ -37433,6 +38709,9 @@ msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:1167
 #: ../src/ui/widget/selected-style.cpp:1179
+#, fuzzy
+#| msgid "Adjust stroke width"
+msgctxt "Undo"
 msgid "Adjust stroke width"
 msgstr "התאמת עובי קו המתאר"
 
@@ -37532,16 +38811,25 @@ msgid "End Markers are drawn on the last node of a path or shape"
 msgstr "סמני הסוף מצוירים על מפרק האחרון של נתיב או צורה"
 
 #: ../src/ui/widget/stroke-style.cpp:589
+#, fuzzy
+#| msgid "Set markers"
+msgctxt "Undo"
 msgid "Set markers"
 msgstr "הגדרת סמנים"
 
 #: ../src/ui/widget/stroke-style.cpp:637
+#, fuzzy
+#| msgid "Remove stroke"
+msgctxt "Undo"
 msgid "Remove hairline stroke"
-msgstr ""
+msgstr "הסרת קו המתאר"
 
 #: ../src/ui/widget/stroke-style.cpp:1027
+#, fuzzy
+#| msgid "Set Stroke"
+msgctxt "Undo"
 msgid "Set stroke dash"
-msgstr ""
+msgstr "הגדרת מתאר"
 
 #: ../src/ui/widget/style-swatch.cpp:217
 msgid "L Gradient"
@@ -37654,12 +38942,14 @@ msgstr "נושא המשאב"
 #: ../src/ui/widget/swatch-editor.cpp:53
 #, fuzzy
 #| msgid "Remove unused definitions"
+msgctxt "Undo"
 msgid "Removed unused swatches"
 msgstr "הסרת הגדרות שאינן בשימוש"
 
-#: ../src/ui/widget/swatch-editor.cpp:417 ../share/ui/dialog-swatches.glade:138
+#: ../src/ui/widget/swatch-editor.cpp:417
 #, fuzzy
 #| msgid "Import Pages"
+msgctxt "Undo"
 msgid "Import swatches"
 msgstr "ייבוא עמודים"
 
@@ -37694,10 +38984,6 @@ msgstr "פתיחת מסמך…"
 #| msgid "Save Template"
 msgid "<new template>"
 msgstr "שמירת תבנית"
-
-#: ../src/ui/widget/textpath-popover.cpp:61
-msgid "Update textpath startOffset"
-msgstr ""
 
 #: ../src/util/font-collections.h:35
 msgid "Recently Used Fonts"
@@ -38387,14 +39673,23 @@ msgid "Symbols and Pictographs Extended-A"
 msgstr ""
 
 #: ../src/vanishing-point.cpp:113
+#, fuzzy
+#| msgid "Split vanishing points"
+msgctxt "Undo"
 msgid "Split vanishing points"
 msgstr "פיצול נקודות ההעלמות"
 
 #: ../src/vanishing-point.cpp:159
+#, fuzzy
+#| msgid "Merge vanishing points"
+msgctxt "Undo"
 msgid "Merge vanishing points"
 msgstr "מיזוג נקודות ההעלמות"
 
 #: ../src/vanishing-point.cpp:226
+#, fuzzy
+#| msgid "3D box: Move vanishing point"
+msgctxt "Undo"
 msgid "3D box: Move vanishing point"
 msgstr "תיבה תלת־ממדית: הזזת נקודת ההעלמות"
 
@@ -38434,6 +39729,9 @@ msgstr[2] ""
 msgstr[3] ""
 
 #: ../src/widgets/sp-attribute-widget.cpp:222
+#, fuzzy
+#| msgid "Set attribute"
+msgctxt "Undo"
 msgid "Set attribute"
 msgstr "הגדרת מאפיין"
 
@@ -38904,6 +40202,12 @@ msgstr ""
 msgid "New swatch"
 msgstr ""
 
+#: ../share/ui/dialog-swatches.glade:138
+#, fuzzy
+#| msgid "Import Pages"
+msgid "Import swatches"
+msgstr "ייבוא עמודים"
+
 #: ../share/ui/dialog-swatches.glade:151
 msgid "Show colors with names"
 msgstr "הצגת צבעים עם שמות"
@@ -39293,6 +40597,10 @@ msgstr "מפרק טקסט חדש"
 #: ../share/ui/dialog-xml.glade:52
 msgid "Duplicate node"
 msgstr "שכפול מפרק"
+
+#: ../share/ui/dialog-xml.glade:61
+msgid "Delete node"
+msgstr "מחיקת מפרק"
 
 #: ../share/ui/dialog-xml.glade:70
 msgid "Unindent node"
@@ -39950,6 +41258,10 @@ msgstr ""
 msgid "Fixed specified angle"
 msgstr ""
 
+#: ../share/ui/marker-popup.glade:290
+msgid "Flip marker horizontally"
+msgstr ""
+
 #: ../share/ui/marker-popup.glade:300
 #, fuzzy
 #| msgid "Fixed angle:"
@@ -40405,6 +41717,10 @@ msgstr ""
 msgid "Show the big page labels below the page border."
 msgstr ""
 
+#: ../share/ui/page-properties.glade:876
+msgid "Clip to page"
+msgstr "חיתוך לעמוד"
+
 #: ../share/ui/page-properties.glade:878
 msgid "Anything that is not on a page will not be displayed"
 msgstr ""
@@ -40565,6 +41881,18 @@ msgstr ""
 #: ../share/ui/align-and-distribute.ui:392
 msgid "Align text anchors vertically"
 msgstr ""
+
+#: ../share/ui/align-and-distribute.ui:413
+msgid "Align"
+msgstr "יישור"
+
+#: ../share/ui/align-and-distribute.ui:635
+msgid "Distribute"
+msgstr "חלוקה"
+
+#: ../share/ui/align-and-distribute.ui:777
+msgid "Rearrange"
+msgstr "סידור מחדש"
 
 #: ../share/ui/align-and-distribute.ui:801
 #, fuzzy
@@ -41247,6 +42575,14 @@ msgstr "ה_נמכה"
 msgid "Lower to _Bottom"
 msgstr "הנמכה ל_תחתית"
 
+#: ../share/ui/menus.ui:904
+msgid "Rotate 90° CW"
+msgstr "הטייה ב־90° עם כיוון השעון"
+
+#: ../share/ui/menus.ui:910
+msgid "Rotate 90° CCW"
+msgstr "הטייה ב־90° נגד כיוון השעון"
+
 #: ../share/ui/menus.ui:916
 msgid "Flip _Horizontal"
 msgstr "היפוך או_פקי"
@@ -41558,6 +42894,16 @@ msgstr "מסנן"
 #| msgid "Edit profile"
 msgid "Edit filter"
 msgstr "עריכת פרופיל"
+
+#: ../share/ui/object-properties.ui:333 ../share/ui/paint-attribute.ui:164
+msgid "Remove filter"
+msgstr "הסרת מסנן"
+
+#: ../share/ui/object-properties.ui:341 ../share/ui/paint-attribute.ui:172
+#, fuzzy
+#| msgid "Add filter"
+msgid "Add blur filter"
+msgstr "הוספת מסנן"
 
 #. Title for "Live path effects". It should be kept short or else it will push content.
 #: ../share/ui/object-properties.ui:355
@@ -41983,6 +43329,14 @@ msgstr "יישור וחלוקה…"
 #: ../share/ui/toolbar-commands.ui:571
 msgid "Preferences..."
 msgstr "העדפות…"
+
+#: ../share/ui/toolbar-connector.ui:30
+msgid "Make connectors avoid selected objects"
+msgstr "אילוץ המחברים להימנע מהפריטים הנבחרים"
+
+#: ../share/ui/toolbar-connector.ui:45
+msgid "Make connectors ignore selected objects"
+msgstr "אילוץ המחברים להתעלם מהפריטים הנבחרים"
 
 #: ../share/ui/toolbar-connector.ui:60
 msgid "Make connector orthogonal or polyline"
@@ -52326,6 +53680,176 @@ msgstr "חצי מגובה הגופן"
 msgid "Percentage"
 msgstr "אחוזים"
 
+#~ msgid "Change gradient stop color"
+#~ msgstr "החלפת צבע של עצירת מדרג"
+
+#~ msgid "Invert gradient colors"
+#~ msgstr "היפוך צבעי מדרג"
+
+#~ msgid "Fixup broken links"
+#~ msgstr "תיקון קישורים שבורים"
+
+#~ msgid "Change bool parameter"
+#~ msgstr "שינוי המשתנה הבוליאני"
+
+#~ msgid "Change enumeration parameter"
+#~ msgstr "שינוי משתנה המנייה"
+
+#~ msgid "Change point parameter"
+#~ msgstr "שינוי משתנה הנקודה"
+
+#~ msgid "Change random parameter"
+#~ msgstr "שינוי משתנה אקראי"
+
+#~ msgid "up"
+#~ msgstr "up"
+
+#~ msgid "down"
+#~ msgstr "למטה"
+
+#~ msgid "Change text parameter"
+#~ msgstr "שינוי משתנה הטקסט"
+
+#~ msgid "Change vector parameter"
+#~ msgstr "שינוי משתנה הווקטור"
+
+#~ msgid "Change unit parameter"
+#~ msgstr "שינוי משתנה היחידה"
+
+#~ msgid "Toggle vanishing point"
+#~ msgstr "החלפת נקודת ההעלמות"
+
+#~ msgid "Toggle multiple vanishing points"
+#~ msgstr "החלפת מספר נקודות העלמות"
+
+#~ msgid "Set marker orientation"
+#~ msgstr "הגדרת כיוון סמן"
+
+#, fuzzy
+#~| msgid "Stroke opacity:"
+#~ msgid "Set marker opacity"
+#~ msgstr "אטימות קו המתאר:"
+
+#~ msgctxt "Undo action"
+#~ msgid "Raise"
+#~ msgstr "הגבהה"
+
+#~ msgctxt "Undo action"
+#~ msgid "Lower"
+#~ msgstr "הנמכה"
+
+#~ msgid "Grow"
+#~ msgstr "הגדלה"
+
+#~ msgid "Shrink"
+#~ msgstr "כיווץ"
+
+#~ msgid "Retract handles"
+#~ msgstr "משיכת הידיות"
+
+#~ msgid "Make segments curves"
+#~ msgstr "הפיכת המקטעים לעיקולים"
+
+#~ msgid "Add nodes"
+#~ msgstr "הוספת מפרקים"
+
+#~ msgid "Duplicate nodes"
+#~ msgstr "שכפול מפרקים"
+
+#~ msgid "Join nodes"
+#~ msgstr "צירוף מפרקים"
+
+#~ msgid "Break nodes"
+#~ msgstr "שבירת מפרקים"
+
+#~ msgid "Delete nodes"
+#~ msgstr "מחיקת מפרקים"
+
+#~ msgid "Move nodes"
+#~ msgstr "הזזת מפרקים"
+
+#~ msgid "Move nodes horizontally"
+#~ msgstr "הזזת מפרקים אופקית"
+
+#~ msgid "Move nodes vertically"
+#~ msgstr "הזזת מפרקים אנכית"
+
+#~ msgid "Rotate nodes"
+#~ msgstr "הטיית מפרקים"
+
+#~ msgid "Scale nodes uniformly"
+#~ msgstr "שינוי יחס המפרקים באופן אחיד"
+
+#~ msgid "Scale nodes"
+#~ msgstr "שינוי יחס המפרקים"
+
+#~ msgid "Scale nodes horizontally"
+#~ msgstr "שינוי יחס המפרקים אופקית"
+
+#~ msgid "Scale nodes vertically"
+#~ msgstr "שינוי יחס המפרקים אנכית"
+
+#~ msgid "Skew nodes horizontally"
+#~ msgstr "הטיית המפרקים אופקית"
+
+#~ msgid "Skew nodes vertically"
+#~ msgstr "הטיית המפרקים אנכית"
+
+#~ msgid "Flip nodes horizontally"
+#~ msgstr "היפוך המפרקים אופקית"
+
+#~ msgid "Flip nodes vertically"
+#~ msgstr "היפוך המפרקים אנכית"
+
+#~ msgid "Add node"
+#~ msgstr "הוספת מפרק"
+
+#~ msgid "Scale handle"
+#~ msgstr "שינוי יחס המפרק"
+
+#~ msgid "Rotate handle"
+#~ msgstr "הטיית המפרק"
+
+#~ msgid "Cycle node type"
+#~ msgstr "החלפה בין סוגי המפרקים"
+
+#~ msgid "Drag handle"
+#~ msgstr "גרירת ידית"
+
+#~ msgid "Retract handle"
+#~ msgstr "משיכת ידית פנימה"
+
+#~ msgid "3D Box: Change perspective (angle of infinite axis)"
+#~ msgstr "תיבת תלת ממדית: שינוי פרספקטיבה (זווית של ציר אין סופי)"
+
+#~ msgid "Set connector type: orthogonal"
+#~ msgstr "הגדרת סוג המחבר: מאונך"
+
+#~ msgid "Set connector type: polyline"
+#~ msgstr "הגדרת סוג המחבר: קו שבור"
+
+#~ msgid "Change connector curvature"
+#~ msgstr "שינוי ריווח המחברים"
+
+#~ msgid "Change connector spacing"
+#~ msgstr "שינוי ריווח המחברים"
+
+#~ msgid "Arrange connector network"
+#~ msgstr "סידור רשת המחברים"
+
+#, fuzzy
+#~| msgid "Set Fill"
+#~ msgid "Set fill"
+#~ msgstr "הגדרת מילוי"
+
+#~ msgid "Change isolation"
+#~ msgstr "החלפת בידוד"
+
+#, fuzzy
+#~| msgid "Change swatch color"
+#~ msgid "changed Item color"
+#~ msgstr "שינוי צבע ההחלפה"
+
 #~ msgid "All Effects"
 #~ msgstr "כל האפקטים"
 
@@ -53055,9 +54579,6 @@ msgstr "אחוזים"
 
 #~ msgid "Edit the ID, locked and visible status, and other object properties"
 #~ msgstr "עריכת המזהה, מצב ההסתרה והנעילה ומאפייני פריט נוספים"
-
-#~ msgid "Move item down"
-#~ msgstr "העברת הפריט למטה"
 
 #~ msgid "(invalid UTF-8 string)"
 #~ msgstr "(מחרוזת UTF-8 שגויה)"

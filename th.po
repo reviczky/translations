@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-01-05 01:26+0000\n"
+"POT-Creation-Date: 2026-01-12 01:26+0000\n"
 "PO-Revision-Date: 2025-09-16 22:19+0700\n"
 "Last-Translator: Aefgh Threenine <aefgh39622@gmail.com>\n"
 "Language-Team: Thai\n"
@@ -7292,17 +7292,24 @@ msgid "Show or hide all dialogs"
 msgstr "แสดงหรือซ่อนกล่องโต้ตอบทั้งหมด"
 
 #: ../src/actions/actions-edit-document.cpp:59
-#: ../src/actions/actions-edit-document.cpp:96
 #: ../src/selection-chemistry.cpp:4230
+#, fuzzy
+#| msgid "Fit Page to Drawing"
+msgctxt "Undo"
 msgid "Fit Page to Drawing"
 msgstr "ปรับหน้าให้พอดีกับรูปวาด"
 
 #: ../src/actions/actions-edit-document.cpp:70
+#, fuzzy
+#| msgid "Changed default display unit"
+msgctxt "Undo"
 msgid "Changed default display unit"
 msgstr "เปลี่ยนหน่วยแสดงผลเริ่มต้นแล้ว"
 
 #: ../src/actions/actions-edit-document.cpp:79
-#: ../share/ui/page-properties.glade:876
+#, fuzzy
+#| msgid "Clip to page"
+msgctxt "Undo"
 msgid "Clip to page"
 msgstr "คลิปเท่าหน้า"
 
@@ -7312,7 +7319,7 @@ msgctxt "Action Section"
 msgid "Edit Document"
 msgstr "แก้ไขเอกสาร"
 
-#: ../src/actions/actions-edit-document.cpp:92 ../src/object/sp-guide.cpp:289
+#: ../src/actions/actions-edit-document.cpp:92
 msgid "Create Guides Around the Current Page"
 msgstr "สร้างไกด์รอบ ๆ หน้าปัจจุบัน"
 
@@ -7338,14 +7345,17 @@ msgstr "แสดงทุกไกด์"
 msgid "Toggle visibility of all guides in the document"
 msgstr "สลับการปรากฏของทุกไกด์ในเอกสาร"
 
-#: ../src/actions/actions-edit-document.cpp:95 ../src/object/sp-guide.cpp:301
-#: ../share/ui/menus.ui:345
+#: ../src/actions/actions-edit-document.cpp:95 ../share/ui/menus.ui:345
 msgid "Delete All Guides"
 msgstr "ลบทุกไกด์"
 
 #: ../src/actions/actions-edit-document.cpp:95
 msgid "Delete all the guides in the document"
 msgstr "ลบทุกไกด์ในเอกสาร"
+
+#: ../src/actions/actions-edit-document.cpp:96
+msgid "Fit Page to Drawing"
+msgstr "ปรับหน้าให้พอดีกับรูปวาด"
 
 #: ../src/actions/actions-edit-document.cpp:96
 msgid "Fit the page to the drawing"
@@ -7374,7 +7384,7 @@ msgid "Edit"
 msgstr "แก้ไข"
 
 #: ../src/actions/actions-edit-window.cpp:65
-#: ../src/selection-chemistry.cpp:1297 ../share/ui/toolbar-commands.ui:223
+#: ../share/ui/toolbar-commands.ui:223
 msgid "Paste"
 msgstr "วาง"
 
@@ -7399,7 +7409,10 @@ msgstr "พารามิเตอร์ลูกเล่นพาธตัว
 msgid "Show next editable path effect parameter"
 msgstr "แสดงพารามิเตอร์ลูกเล่นพาธที่แก้ไขได้ตัวถัดไป"
 
-#: ../src/actions/actions-edit.cpp:164 ../src/actions/actions-edit.cpp:313
+#: ../src/actions/actions-edit.cpp:164
+#, fuzzy
+#| msgid "Duplicate and Transform"
+msgctxt "Undo"
 msgid "Duplicate and Transform"
 msgstr "ทำซ้ำและแปลงลักษณะ"
 
@@ -7514,7 +7527,6 @@ msgid ""
 msgstr "ปรับสัดส่วนแต่ละวัตถุที่เลือกตามแนวตั้งให้ตรงกับความสูงของวัตถุที่คัดลอก"
 
 #: ../src/actions/actions-edit.cpp:312 ../src/filter-enums.cpp:96
-#: ../src/selection-chemistry.cpp:597 ../src/selection-chemistry.cpp:601
 #: ../share/ui/dialog-livepatheffect-item.glade:7
 #: ../share/ui/toolbar-commands.ui:327
 msgid "Duplicate"
@@ -7523,6 +7535,10 @@ msgstr "ทำซ้ำ"
 #: ../src/actions/actions-edit.cpp:312
 msgid "Duplicate Selected Objects"
 msgstr "ทำซ้ำวัตถุที่เลือก"
+
+#: ../src/actions/actions-edit.cpp:313
+msgid "Duplicate and Transform"
+msgstr "ทำซ้ำและแปลงลักษณะ"
 
 #: ../src/actions/actions-edit.cpp:313
 msgid "Duplicate selected objects and reapply last transformation"
@@ -7580,8 +7596,7 @@ msgid ""
 "selected path"
 msgstr "สร้างพาธใหม่ นำ LPE ของโคลนต้นฉบับไปใช้ และอ้างอิงไปยังพาธที่เลือก"
 
-#: ../src/actions/actions-edit.cpp:320 ../src/selection-chemistry.cpp:379
-#: ../src/ui/dialog/color-item.cpp:369 ../src/ui/tools/text-tool.cpp:912
+#: ../src/actions/actions-edit.cpp:320 ../src/ui/dialog/color-item.cpp:369
 msgid "Delete"
 msgstr "ลบ"
 
@@ -7617,11 +7632,11 @@ msgstr "ลบลูกเล่นพาธทั้งหมดออกจา
 msgid "Swap fill and stroke"
 msgstr "สลับสีพื้นและเส้น"
 
-#: ../src/actions/actions-edit.cpp:324 ../src/selection-chemistry.cpp:4076
+#: ../src/actions/actions-edit.cpp:324
 msgid "Swap fill and stroke of an object"
 msgstr "สลับสีพื้นและเส้นของวัตถุ"
 
-#: ../src/actions/actions-edit.cpp:325 ../src/selection-chemistry.cpp:4005
+#: ../src/actions/actions-edit.cpp:325
 msgid "Fit Page to Selection"
 msgstr "จัดหน้าพอดีกับส่วนที่เลือก"
 
@@ -7629,8 +7644,7 @@ msgstr "จัดหน้าพอดีกับส่วนที่เลื
 msgid "Fit the page to the current selection"
 msgstr "จัดหน้าพอดีกับส่วนที่เลือกปัจจุบัน"
 
-#: ../src/actions/actions-edit.cpp:326 ../src/selection-chemistry.cpp:3695
-#: ../src/ui/widget/color-notebook.cpp:175
+#: ../src/actions/actions-edit.cpp:326 ../src/ui/widget/color-notebook.cpp:175
 msgid "Chameleon Fill"
 msgstr "เติมแบบกิ้งก่าเปลี่ยนสี"
 
@@ -7726,6 +7740,13 @@ msgid "%s byte added!"
 msgid_plural "%s bytes added!"
 msgstr[0] "%s ไบต์ถูกเพิ่ม!"
 
+#: ../src/actions/actions-element-image.cpp:193
+#, fuzzy
+#| msgid "Images"
+msgctxt "Undo"
+msgid "Crop Images"
+msgstr "ภาพ"
+
 #: ../src/actions/actions-element-image.cpp:195
 msgid "No images cropped!"
 msgstr "ไม่มีภาพที่ถูกครอบตัด!"
@@ -7768,13 +7789,16 @@ msgid "Select file(s) to import"
 msgstr "เลือกไฟล์ที่จะนำเข้า"
 
 #: ../src/actions/actions-file-window.cpp:97
-#: ../src/actions/actions-file-window.cpp:154 ../src/file.cpp:705
+#: ../src/actions/actions-file-window.cpp:154
 #: ../src/ui/dialog/command-palette.cpp:215
 #: ../src/ui/dialog/inkscape-preferences.cpp:3146
 msgid "Import"
 msgstr "นำเข้า"
 
 #: ../src/actions/actions-file-window.cpp:120
+#, fuzzy
+#| msgid "Clean up document"
+msgctxt "Undo"
 msgid "Clean up document"
 msgstr "เก็บกวาดเอกสาร"
 
@@ -7898,6 +7922,9 @@ msgid "Close document (unless last document)"
 msgstr "ปิดหน้าต่าง (ยกเว้นหน้าต่างสุดท้าย)"
 
 #: ../src/actions/actions-file.cpp:90
+#, fuzzy
+#| msgid "Replace file contents"
+msgctxt "Undo"
 msgid "Replace file contents"
 msgstr "แทนที่เนื้อหาในไฟล์"
 
@@ -8021,34 +8048,58 @@ msgid "en"
 msgstr "th"
 
 #: ../src/actions/actions-hide-lock.cpp:82
+#, fuzzy
+#| msgid "Unhid all objects in the current layer"
+msgctxt "Undo"
 msgid "Unhid all objects in the current layer"
 msgstr "เลิกซ่อนทุกวัตถุในเลเยอร์ปัจจุบันแล้ว"
 
 #: ../src/actions/actions-hide-lock.cpp:96
+#, fuzzy
+#| msgid "Unlocked all objects in the current layer"
+msgctxt "Undo"
 msgid "Unlocked all objects in the current layer"
 msgstr "เลิกล็อกทุกวัตถุในเลเยอร์ปัจจุบันแล้ว"
 
 #: ../src/actions/actions-hide-lock.cpp:119
+#, fuzzy
+#| msgid "Unhid selected items and their descendents."
+msgctxt "Undo"
 msgid "Unhid selected items and their descendents."
 msgstr "เลิกซ่อนรายการที่เลือกและหน่วยย่อยของรายการเหล่านั้นแล้ว"
 
 #: ../src/actions/actions-hide-lock.cpp:142
+#, fuzzy
+#| msgid "Unlocked selected items and their descendents."
+msgctxt "Undo"
 msgid "Unlocked selected items and their descendents."
 msgstr "เลิกล็อกรายการที่เลือกและหน่วยย่อยของรายการเหล่านั้นแล้ว"
 
 #: ../src/actions/actions-hide-lock.cpp:165
+#, fuzzy
+#| msgid "Hid selected items."
+msgctxt "Undo"
 msgid "Hid selected items."
 msgstr "ซ่อนรายการที่เลือกแล้ว"
 
 #: ../src/actions/actions-hide-lock.cpp:165
+#, fuzzy
+#| msgid "Unhid selected items."
+msgctxt "Undo"
 msgid "Unhid selected items."
 msgstr "เลิกซ่อนรายการที่เลือกแล้ว"
 
 #: ../src/actions/actions-hide-lock.cpp:189
+#, fuzzy
+#| msgid "Locked selected items."
+msgctxt "Undo"
 msgid "Locked selected items."
 msgstr "ล็อกรายการที่เลือกแล้ว"
 
 #: ../src/actions/actions-hide-lock.cpp:189
+#, fuzzy
+#| msgid "Unlocked selected items."
+msgctxt "Undo"
 msgid "Unlocked selected items."
 msgstr "เลิกล็อกรายการที่เลือกแล้ว"
 
@@ -8124,7 +8175,10 @@ msgstr "เลิกล็อกทุกรายการภายในวั
 
 #: ../src/actions/actions-layer.cpp:64
 #: ../src/ui/dialog/layer-properties.cpp:160
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:500
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:502
+#, fuzzy
+#| msgid "Add layer"
+msgctxt "Undo"
 msgid "Add layer"
 msgstr "เพิ่มเลเยอร์"
 
@@ -8134,6 +8188,9 @@ msgid "New layer created."
 msgstr "สร้างเลเยอร์ใหม่แล้ว"
 
 #: ../src/actions/actions-layer.cpp:76
+#, fuzzy
+#| msgid "Duplicate layer"
+msgctxt "Undo"
 msgid "Duplicate layer"
 msgstr "ทำซ้ำเลเยอร์"
 
@@ -8151,6 +8208,9 @@ msgid "No current layer."
 msgstr "ไม่มีเลเยอร์ปัจจุบัน"
 
 #: ../src/actions/actions-layer.cpp:128
+#, fuzzy
+#| msgid "Delete layer"
+msgctxt "Undo"
 msgid "Delete layer"
 msgstr "ลบเลเยอร์"
 
@@ -8159,30 +8219,51 @@ msgid "Deleted layer."
 msgstr "ลบเลเยอร์แล้ว"
 
 #: ../src/actions/actions-layer.cpp:150
+#, fuzzy
+#| msgid "Hide all layers"
+msgctxt "Undo"
 msgid "Hide all layers"
 msgstr "ซ่อนทุกเลเยอร์"
 
 #: ../src/actions/actions-layer.cpp:158
+#, fuzzy
+#| msgid "Show all layers"
+msgctxt "Undo"
 msgid "Show all layers"
 msgstr "แสดงทุกเลเยอร์"
 
 #: ../src/actions/actions-layer.cpp:184 ../src/ui/dialog/objects.cpp:1274
+#, fuzzy
+#| msgid "Hide other layers"
+msgctxt "Undo"
 msgid "Hide other layers"
 msgstr "ซ่อนเลเยอร์อื่น ๆ"
 
 #: ../src/actions/actions-layer.cpp:193
+#, fuzzy
+#| msgid "Lock all layers"
+msgctxt "Undo"
 msgid "Lock all layers"
 msgstr "ล็อกทุกเลเยอร์"
 
 #: ../src/actions/actions-layer.cpp:201
+#, fuzzy
+#| msgid "Unlock all layers"
+msgctxt "Undo"
 msgid "Unlock all layers"
 msgstr "ยกเลิกการล็อกทุกเลเยอร์"
 
 #: ../src/actions/actions-layer.cpp:227 ../src/ui/dialog/objects.cpp:1368
+#, fuzzy
+#| msgid "Lock other layers"
+msgctxt "Undo"
 msgid "Lock other layers"
 msgstr "ล็อกเลเยอร์อื่น ๆ"
 
 #: ../src/actions/actions-layer.cpp:239
+#, fuzzy
+#| msgid "Switch to next layer"
+msgctxt "Undo"
 msgid "Switch to next layer"
 msgstr "สลับไปเลเยอร์ถัดไป"
 
@@ -8195,6 +8276,9 @@ msgid "Cannot go past last layer."
 msgstr "ไม่สามารถเลยเลเยอร์สุดท้ายไปได้"
 
 #: ../src/actions/actions-layer.cpp:254
+#, fuzzy
+#| msgid "Switch to previous layer"
+msgctxt "Undo"
 msgid "Switch to previous layer"
 msgstr "สลับไปเลเยอร์ก่อนหน้า"
 
@@ -8212,6 +8296,9 @@ msgid "Raised layer <b>%s</b>."
 msgstr "ยกเลเยอร์ <b>%s</b> ขึ้นแล้ว"
 
 #: ../src/actions/actions-layer.cpp:306
+#, fuzzy
+#| msgid "Layer to top"
+msgctxt "Undo"
 msgid "Layer to top"
 msgstr "ยกเลเยอร์มาบนสุด"
 
@@ -8221,6 +8308,9 @@ msgid "Cannot move layer any further."
 msgstr "ไม่สามารถเลื่อนเลเยอร์ไปได้อีกแล้ว"
 
 #: ../src/actions/actions-layer.cpp:337
+#, fuzzy
+#| msgid "Raise layer"
+msgctxt "Undo"
 msgid "Raise layer"
 msgstr "ยกเลเยอร์ขึ้น"
 
@@ -8230,18 +8320,30 @@ msgid "Lowered layer <b>%s</b>."
 msgstr "ลดเลเยอร์ <b>%s</b> ลงแล้ว"
 
 #: ../src/actions/actions-layer.cpp:364
+#, fuzzy
+#| msgid "Lower layer"
+msgctxt "Undo"
 msgid "Lower layer"
 msgstr "ลดเลเยอร์ลง"
 
 #: ../src/actions/actions-layer.cpp:391
+#, fuzzy
+#| msgid "Layer to bottom"
+msgctxt "Undo"
 msgid "Layer to bottom"
 msgstr "ลดเลเยอร์ไปล่างสุด"
 
 #: ../src/actions/actions-layer.cpp:414
+#, fuzzy
+#| msgid "Layer to group"
+msgctxt "Undo"
 msgid "Layer to group"
 msgstr "แปลงเลเยอร์เป็นกลุ่ม"
 
 #: ../src/actions/actions-layer.cpp:433
+#, fuzzy
+#| msgid "Group to layer"
+msgctxt "Undo"
 msgid "Group to layer"
 msgstr "แปลงกลุ่มเป็นเลเยอร์"
 
@@ -8361,7 +8463,6 @@ msgid "Move Selection to Layer..."
 msgstr "ย้ายส่วนที่เลือกไปยังเลเยอร์..."
 
 #: ../src/actions/actions-layer.cpp:494
-#: ../src/ui/dialog/layer-properties.cpp:169
 msgid "Move selection to layer"
 msgstr "ย้ายส่วนที่เลือกไปยังเลเยอร์"
 
@@ -8474,24 +8575,31 @@ msgstr "กระจายโหนดที่เลือกตามแนว
 
 #: ../src/actions/actions-object-align.cpp:267
 #: ../src/actions/actions-object-align.cpp:569
-#: ../share/ui/align-and-distribute.ui:413
+#, fuzzy
+#| msgid "Align"
+msgctxt "Undo"
 msgid "Align"
 msgstr "จัดเรียง"
 
 #: ../src/actions/actions-object-align.cpp:386
 #: ../src/actions/actions-object-align.cpp:462
-#: ../share/ui/align-and-distribute.ui:635
+#, fuzzy
+#| msgid "Distribute"
+msgctxt "Undo"
 msgid "Distribute"
 msgstr "กระจาย"
 
 #: ../src/actions/actions-object-align.cpp:730
-#: ../share/ui/align-and-distribute.ui:777
+#, fuzzy
+#| msgid "Rearrange"
+msgctxt "Undo"
 msgid "Rearrange"
 msgstr "จัดเรียงใหม่"
 
 #: ../src/actions/actions-object-align.cpp:765
-#: ../src/actions/actions-object-align.cpp:808
-#: ../share/ui/align-and-distribute.ui:845
+#, fuzzy
+#| msgid "Remove overlaps"
+msgctxt "Undo"
 msgid "Remove overlaps"
 msgstr "ลบส่วนที่เหลื่อมกัน"
 
@@ -8767,6 +8875,11 @@ msgid "Unclump objects: try to equalize edge-to-edge distances"
 msgstr ""
 
 #: ../src/actions/actions-object-align.cpp:808
+#: ../share/ui/align-and-distribute.ui:845
+msgid "Remove overlaps"
+msgstr "ลบส่วนที่เหลื่อมกัน"
+
+#: ../src/actions/actions-object-align.cpp:808
 msgid ""
 "Remove overlaps between objects: requires two comma separated numbers "
 "(horizontal and vertical gaps)"
@@ -8798,46 +8911,77 @@ msgstr ""
 #: ../src/actions/actions-object.cpp:156
 #, fuzzy
 #| msgid "Align and distribute objects"
+msgctxt "Undo"
 msgid "Action remove attribute from objects"
 msgstr "จัดเรียงและกระจายวัตถุ"
 
 #: ../src/actions/actions-object.cpp:176
+#, fuzzy
+#| msgid "Align and distribute objects"
+msgctxt "Undo"
 msgid "Action remove property from objects"
-msgstr ""
+msgstr "จัดเรียงและกระจายวัตถุ"
 
 #: ../src/actions/actions-object.cpp:266
+#, fuzzy
+#| msgid "Set clipping path"
+msgctxt "Undo"
 msgid "Set clipping path"
 msgstr "ตั้งค่าพาธการตัด"
 
 #: ../src/actions/actions-object.cpp:277
+#, fuzzy
+#| msgid "Set Inverse Clip(LPE)"
+msgctxt "Undo"
 msgid "Set Inverse Clip(LPE)"
 msgstr "ตั้งค่าการตัดแบบกลับด้าน (LPE)"
 
 #: ../src/actions/actions-object.cpp:288
+#, fuzzy
+#| msgid "Release clipping path"
+msgctxt "Undo"
 msgid "Release clipping path"
 msgstr "ปล่อยพาธการตัด"
 
 #: ../src/actions/actions-object.cpp:306
+#, fuzzy
+#| msgid "Set mask"
+msgctxt "Undo"
 msgid "Set mask"
 msgstr "ตั้งค่าหน้ากาก"
 
 #: ../src/actions/actions-object.cpp:317
+#, fuzzy
+#| msgid "Set Inverse Mask (LPE)"
+msgctxt "Undo"
 msgid "Set Inverse Mask (LPE)"
 msgstr "ตั้งค่าหน้ากากแบบกลับด้าน (LPE)"
 
 #: ../src/actions/actions-object.cpp:328
+#, fuzzy
+#| msgid "Release mask"
+msgctxt "Undo"
 msgid "Release mask"
 msgstr "ปล่อยหน้ากาก"
 
 #: ../src/actions/actions-object.cpp:371
+#, fuzzy
+#| msgid "Flip horizontally"
+msgctxt "Undo"
 msgid "Flip horizontally"
 msgstr "พลิกตามแนวนอน"
 
 #: ../src/actions/actions-object.cpp:394
+#, fuzzy
+#| msgid "Flip vertically"
+msgctxt "Undo"
 msgid "Flip vertically"
 msgstr "พลิกตามแนวตั้ง"
 
 #: ../src/actions/actions-object.cpp:422
+#, fuzzy
+#| msgid "Remove Live Path Effect"
+msgctxt "Undo"
 msgid "Remove Live Path Effect"
 msgstr "ลบลูกเล่นพาธแบบสดออก"
 
@@ -8845,6 +8989,9 @@ msgstr "ลบลูกเล่นพาธแบบสดออก"
 #: ../src/ui/dialog/livepatheffect-editor.cpp:490
 #: ../src/ui/dialog/livepatheffect-editor.cpp:498
 #: ../src/ui/dialog/object-attributes.cpp:135
+#, fuzzy
+#| msgid "Create and apply path effect"
+msgctxt "Undo"
 msgid "Create and apply path effect"
 msgstr "สร้างและนำลูกเล่นพาธไปใช้"
 
@@ -9380,6 +9527,33 @@ msgstr "ป้อนเลขจำนวนเต็มสำหรับระ
 msgid "Enter integer for PNG antialiasing level (0 (none) to 3 (best))"
 msgstr "ป้อนเลขจำนวนเต็มสำหรับระดับการลบรอยหยัก PNG (0 (ไม่ใช้) ถึง 3 (ดีที่สุด))"
 
+#: ../src/actions/actions-pages.cpp:30
+#, fuzzy
+msgctxt "Undo"
+msgid "New Automatic Page"
+msgstr "ผู้เ_ขียน"
+
+#: ../src/actions/actions-pages.cpp:47 ../src/ui/tools/pages-tool.cpp:433
+#, fuzzy
+#| msgid "Delete Page"
+msgctxt "Undo"
+msgid "Delete Page"
+msgstr "ลบหน้า"
+
+#: ../src/actions/actions-pages.cpp:65
+#, fuzzy
+#| msgid "Move Page _Backward"
+msgctxt "Undo"
+msgid "Shift Page Backwards"
+msgstr "ย้ายหน้าไปข้างหลั_ง"
+
+#: ../src/actions/actions-pages.cpp:75
+#, fuzzy
+#| msgid "Move Page _Forward"
+msgctxt "Undo"
+msgid "Shift Page Forwards"
+msgstr "ย้ายหน้าไปข้างหน้_า"
+
 #: ../src/actions/actions-pages.cpp:95
 #: ../src/actions/actions-selection-object.cpp:145
 msgctxt "Action Section"
@@ -9434,12 +9608,25 @@ msgstr "สร้างหน้าใหม่และจัดมุมมอ
 msgid "Delete the selected page and center view on next page"
 msgstr "ลบหน้าที่เลือกและจัดมุมมองให้อยู่ตรงกลางของหน้าถัดไป"
 
+#: ../src/actions/actions-paths.cpp:112
+#, fuzzy
+#| msgid "Fracture"
+msgctxt "Undo"
+msgid "Fracture"
+msgstr "ทำให้แตก"
+
+#: ../src/actions/actions-paths.cpp:121
+#, fuzzy
+msgctxt "Undo"
+msgid "Flatten"
+msgstr "ความอิ่มสี"
+
 #: ../src/actions/actions-paths.cpp:244
 msgctxt "Action Section"
 msgid "Path"
 msgstr "พาธ"
 
-#: ../src/actions/actions-paths.cpp:249 ../src/path/path-boolop.cpp:48
+#: ../src/actions/actions-paths.cpp:249
 msgid "Union"
 msgstr "ส่วนรวม"
 
@@ -9448,7 +9635,7 @@ msgid "Create union of selected paths"
 msgstr "สร้างส่วนรวมของพาธที่เลือก"
 
 #: ../src/actions/actions-paths.cpp:250
-#: ../src/extension/internal/filter/color.h:1592 ../src/path/path-boolop.cpp:58
+#: ../src/extension/internal/filter/color.h:1592
 msgid "Difference"
 msgstr "ความต่าง"
 
@@ -9456,7 +9643,7 @@ msgstr "ความต่าง"
 msgid "Create difference of selected paths (bottom minus top)"
 msgstr "สร้างความต่างของพาธที่เลือก (ด้านล่างลบด้านบน)"
 
-#: ../src/actions/actions-paths.cpp:251 ../src/path/path-boolop.cpp:53
+#: ../src/actions/actions-paths.cpp:251
 msgid "Intersection"
 msgstr "ส่วนทับซ้อน"
 
@@ -9465,7 +9652,7 @@ msgid "Create intersection of selected paths"
 msgstr "สร้างส่วนทับซ้อนของพาธที่เลือก"
 
 #: ../src/actions/actions-paths.cpp:252
-#: ../src/extension/internal/filter/color.h:1601 ../src/path/path-boolop.cpp:63
+#: ../src/extension/internal/filter/color.h:1601
 msgid "Exclusion"
 msgstr "การแยกออก"
 
@@ -9475,7 +9662,7 @@ msgid ""
 "path)"
 msgstr "สร้างเอกซ์คลูซีฟออร์ของพาธที่เลือก (ส่วนเหล่านั้นซึ่งเป็นของพาธเพียงพาธเดียวเท่านั้น)"
 
-#: ../src/actions/actions-paths.cpp:253 ../src/path/path-boolop.cpp:68
+#: ../src/actions/actions-paths.cpp:253
 msgid "Division"
 msgstr "การแบ่ง"
 
@@ -9491,7 +9678,7 @@ msgstr "ตัดพาธ"
 msgid "Cut the bottom path's stroke into pieces, removing fill"
 msgstr "ตัดเส้นของพาธด้านล่างให้เป็นชิ้น ๆ และลบสีพื้นออก"
 
-#: ../src/actions/actions-paths.cpp:255 ../src/path-chemistry.cpp:189
+#: ../src/actions/actions-paths.cpp:255
 msgid "Combine"
 msgstr "เชื่อม"
 
@@ -9545,7 +9732,6 @@ msgstr "สร้างวัตถุสีพื้นโดยใช้พา
 #: ../src/extension/internal/filter/paint.h:494
 #: ../src/extension/internal/filter/paint.h:592
 #: ../src/extension/internal/filter/paint.h:973
-#: ../src/path/path-object-set.cpp:129
 msgid "Simplify"
 msgstr "ลดความซับซ้อน"
 
@@ -9641,31 +9827,48 @@ msgid "Remove selected objects when shape building is completed"
 msgstr "ลบวัตถุที่เลือกออกเมื่อการสร้างรูปร่างเสร็จสมบูรณ์แล้ว"
 
 #: ../src/actions/actions-selection-object.cpp:37
+#, fuzzy
+msgctxt "Undo"
+msgid "Group"
+msgstr "จัดกลุ่ม"
+
+#: ../src/actions/actions-selection-object.cpp:46
+#: ../src/selection-chemistry.cpp:942
+#, fuzzy
+#| msgid "Ungroup"
+msgctxt "Undo"
+msgid "Ungroup"
+msgstr "เลิกจัดกลุ่ม"
+
+#: ../src/actions/actions-selection-object.cpp:69
+#, fuzzy
+#| msgid "Anchor"
+msgctxt "Undo"
+msgid "Anchor"
+msgstr "จุดสมอ"
+
+#: ../src/actions/actions-selection-object.cpp:141
+#: ../src/ui/dialog/document-properties.cpp:563
+#, fuzzy
+#| msgid "Resize page to fit"
+msgctxt "Undo"
+msgid "Resize page to fit"
+msgstr "ปรับขนาดหน้าให้พอดี"
+
 #: ../src/actions/actions-selection-object.cpp:150
 #: ../share/ui/toolbar-commands.ui:388
 msgctxt "Verb"
 msgid "Group"
 msgstr "จัดกลุ่ม"
 
-#: ../src/actions/actions-selection-object.cpp:46
-#: ../src/actions/actions-selection-object.cpp:151
-#: ../src/selection-chemistry.cpp:942 ../share/ui/toolbar-commands.ui:406
-msgid "Ungroup"
-msgstr "เลิกจัดกลุ่ม"
-
-#: ../src/actions/actions-selection-object.cpp:69
-#: ../src/ui/dialog/object-attributes.cpp:1091
-msgid "Anchor"
-msgstr "จุดสมอ"
-
-#: ../src/actions/actions-selection-object.cpp:141
-#: ../src/ui/dialog/document-properties.cpp:563
-msgid "Resize page to fit"
-msgstr "ปรับขนาดหน้าให้พอดี"
-
 #: ../src/actions/actions-selection-object.cpp:150
 msgid "Group selected objects"
 msgstr "จัดกลุ่มวัตถุที่เลือก"
+
+#: ../src/actions/actions-selection-object.cpp:151
+#: ../share/ui/toolbar-commands.ui:406
+msgid "Ungroup"
+msgstr "เลิกจัดกลุ่ม"
 
 #: ../src/actions/actions-selection-object.cpp:151
 msgid "Ungroup selected objects"
@@ -10086,7 +10289,7 @@ msgstr "ข้อความ"
 msgid "Put on Path"
 msgstr "วางบนพาธ"
 
-#: ../src/actions/actions-text.cpp:75 ../src/text-chemistry.cpp:170
+#: ../src/actions/actions-text.cpp:75
 msgid "Put text on path"
 msgstr "วางข้อความบนพาธ"
 
@@ -10094,7 +10297,7 @@ msgstr "วางข้อความบนพาธ"
 msgid "Remove from Path"
 msgstr "ลบออกจากพาธ"
 
-#: ../src/actions/actions-text.cpp:76 ../src/text-chemistry.cpp:200
+#: ../src/actions/actions-text.cpp:76
 msgid "Remove text from path"
 msgstr "ลบข้อความออกจากพาธ"
 
@@ -10373,9 +10576,18 @@ msgid "Toggle between Dropper tool and last used tool"
 msgstr "สลับระหว่างเครื่องมือหลอดดูดสีและเครื่องมือที่ใช้ล่าสุด"
 
 #: ../src/actions/actions-transform.cpp:126
-#: ../src/actions/actions-transform.cpp:156
+#, fuzzy
+#| msgid "Reapply Transforms"
+msgctxt "Undo"
 msgid "Reapply Transforms"
 msgstr "นำการแปลงลักษณะไปใช้ใหม่"
+
+#: ../src/actions/actions-transform.cpp:135
+#, fuzzy
+#| msgid "Rotate Page 90°"
+msgctxt "Undo"
+msgid "Rotate Page"
+msgstr "หมุนหน้า 90º"
 
 #: ../src/actions/actions-transform.cpp:138
 msgctxt "Action Section"
@@ -10391,8 +10603,7 @@ msgid "Translate selected objects (dx,dy)"
 msgstr "แปลงวัตถุที่เลือก (dx,dy)"
 
 #: ../src/actions/actions-transform.cpp:144
-#: ../src/actions/actions-transform.cpp:149 ../src/selection.cpp:269
-#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
+#: ../src/actions/actions-transform.cpp:149
 msgid "Rotate"
 msgstr "หมุน"
 
@@ -10402,11 +10613,10 @@ msgstr "หมุนวัตถุที่เลือกตามองศา
 
 #: ../src/actions/actions-transform.cpp:145
 #: ../src/live_effects/lpe-measure-segments.cpp:84
-#: ../src/live_effects/lpe-sketch.cpp:55 ../src/seltrans.cpp:488
-#: ../src/ui/dialog/transformation.cpp:816
-#: ../share/ui/page-properties.glade:404 ../share/ui/pattern-edit.glade:272
-#: ../share/ui/toolbar-measure.ui:82 ../share/ui/toolbar-pencil.ui:244
-#: ../share/ui/toolbar-spray.ui:197 ../share/extensions/interp_att_g.inx:10
+#: ../src/live_effects/lpe-sketch.cpp:55 ../share/ui/page-properties.glade:404
+#: ../share/ui/pattern-edit.glade:272 ../share/ui/toolbar-measure.ui:82
+#: ../share/ui/toolbar-pencil.ui:244 ../share/ui/toolbar-spray.ui:197
+#: ../share/extensions/interp_att_g.inx:10
 msgid "Scale"
 msgstr "ปรับสัดส่วน"
 
@@ -10489,6 +10699,10 @@ msgstr "ลบการแปลงลักษณะออก"
 #: ../src/actions/actions-transform.cpp:155
 msgid "Remove any transforms from selected objects"
 msgstr "ลบการแปลงลักษณะทั้งหมดออกจากวัตถุที่เลือก"
+
+#: ../src/actions/actions-transform.cpp:156
+msgid "Reapply Transforms"
+msgstr "นำการแปลงลักษณะไปใช้ใหม่"
 
 #: ../src/actions/actions-transform.cpp:156
 msgid "Reapply the last transformation to the selection"
@@ -11197,11 +11411,17 @@ msgid "<b>Current layer is locked</b>. Unlock it to be able to draw on it."
 msgstr "<b>เลเยอร์ปัจจุบันถูกล็อกอยู่</b> เลิกล็อกเพื่อให้สามารถวาดในเลเยอร์นี้ได้"
 
 #: ../src/desktop-events.cpp:244
+#, fuzzy
+#| msgid "Move guide"
+msgctxt "Undo"
 msgid "Move guide"
 msgstr "ย้ายไกด์"
 
 #: ../src/desktop-events.cpp:253 ../src/desktop-events.cpp:310
 #: ../src/ui/dialog/guides.cpp:147
+#, fuzzy
+#| msgid "Delete guide"
+msgctxt "Undo"
 msgid "Delete guide"
 msgstr "ลบไกด์"
 
@@ -11600,11 +11820,15 @@ msgid "OK"
 msgstr "ตกลง"
 
 #: ../src/document-update.cpp:633
+#, fuzzy
+#| msgid "Update Document"
+msgctxt "Undo"
 msgid "Update Document"
 msgstr "ปรับข้อมูลเอกสาร"
 
 #: ../src/document-update.cpp:761
 #, fuzzy
+msgctxt "Undo"
 msgid "Convert Pages to SVG2"
 msgstr "แปลงข้อความไปยังพาธ"
 
@@ -12879,7 +13103,6 @@ msgstr "ตำแหน่ง:"
 #: ../src/extension/internal/filter/blurs.h:354
 #: ../src/extension/internal/filter/color.h:1303
 #: ../src/extension/internal/filter/color.h:1410
-#: ../src/ui/dialog/document-properties.cpp:467
 #: ../src/ui/dialog/export-batch.cpp:361 ../src/ui/dialog/export-single.cpp:72
 #: ../src/ui/widget/page-properties.cpp:149
 msgid "Background color"
@@ -13742,7 +13965,7 @@ msgid "Narrow"
 msgstr "ลดลงไปด้านหลัง"
 
 #: ../src/extension/internal/filter/distort.h:83
-#: ../src/ui/widget/paint-attribute.cpp:281
+#: ../src/ui/widget/paint-attribute.cpp:286
 msgid "No fill"
 msgstr "ไม่เติมสีพื้น"
 
@@ -14815,7 +15038,7 @@ msgstr "รูปวาด OpenDocument (*.odg)"
 msgid "OpenDocument drawing file"
 msgstr "ไฟล์รูปวาด OpenDocument"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:166
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:167
 #: ../src/extension/internal/rvng-import-dialog.cpp:68
 #: ../src/extension/prefdialog/prefdialog.cpp:66
 #: ../src/ui/dialog/guides.cpp:297
@@ -14823,11 +15046,11 @@ msgstr "ไฟล์รูปวาด OpenDocument"
 msgid "_OK"
 msgstr "_K"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:172
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:173
 msgid "PDF Import Settings"
 msgstr ""
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:178
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:179
 #: ../src/extension/internal/rvng-import-dialog.cpp:67
 #: ../src/extension/prefdialog/prefdialog.cpp:65
 #: ../src/ui/desktop/document-check.cpp:49
@@ -14840,75 +15063,74 @@ msgstr ""
 msgid "_Cancel"
 msgstr "ยกเลิก"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:235
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
 #, fuzzy
 msgctxt "PDF input precision"
 msgid "rough"
 msgstr "จัดกลุ่ม"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:235
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
 #, fuzzy
 msgctxt "PDF input precision"
 msgid "medium"
 msgstr "กลาง"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:237
 #, fuzzy
 msgctxt "PDF input precision"
 msgid "fine"
 msgstr "เส้น"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:237
 #, fuzzy
 msgctxt "PDF input precision"
 msgid "very fine"
 msgstr "ลบสีพื้นออก"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:392
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:393
 #, fuzzy
 msgid "Convert to paths"
 msgstr "แปลงข้อความไปยังพาธ"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:395
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:396
 #, fuzzy
 msgid "Keep original font name"
 msgstr "ลบโหนดที่เลือก"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:398
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:399
 msgid "Replace by closest-named installed font"
 msgstr ""
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:401
-#: ../src/ui/tools/text-tool.cpp:165
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:402
 msgid "Delete text"
 msgstr "ลบข้อความ"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:869
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:870
 #, fuzzy
 msgid "PDF Input"
 msgstr "ข้อมูลเข้าแบบ XFIG"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:875
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:876
 #, fuzzy
 msgid "Portable Document Format (*.pdf)"
 msgstr "งานวาด OpenDocument (*.odg)"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:876
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:877
 #, fuzzy
 msgid "Portable Document Format"
 msgstr "จำนวนแถว"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:885
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:886
 #, fuzzy
 msgid "AI Input"
 msgstr "ข้อมูลเข้าแบบ XFIG"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:891
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:892
 #, fuzzy
 msgid "Adobe Illustrator 9.0 and above (*.ai)"
 msgstr "Adobe Illustrator (*.ai)"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:892
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:893
 #, fuzzy
 msgid "Open files saved in Adobe Illustrator 9.0 and newer versions"
 msgstr "เปิดแฟ้มที่บันทึกด้วย Adobe Illustrator"
@@ -14926,7 +15148,7 @@ msgstr "ค้นหาภาพ"
 msgid "Convert Colors to sRGB"
 msgstr "แปลงข้อความไปยังพาธ"
 
-#: ../src/extension/internal/pdfinput/pdf-input.h:31 ../src/file.cpp:666
+#: ../src/extension/internal/pdfinput/pdf-input.h:31
 #: ../share/ui/extension-pdfinput.glade:323
 #, fuzzy
 msgid "Import Pages"
@@ -16078,6 +16300,19 @@ msgstr "กำลังบันทึกเอกสาร..."
 msgid "Failed to load the requested file %s"
 msgstr "โหลดไฟล์ %s ที่ต้องการไม่สำเร็จ"
 
+#: ../src/file.cpp:666
+#, fuzzy
+msgctxt "Undo"
+msgid "Import Pages"
+msgstr "ค้นหาภาพ"
+
+#: ../src/file.cpp:705
+#, fuzzy
+#| msgid "Import"
+msgctxt "Undo"
+msgid "Import"
+msgstr "นำเข้า"
+
 #: ../src/filter-enums.cpp:24
 msgid "Color Matrix"
 msgstr "เมทริกซ์สี"
@@ -16216,42 +16451,6 @@ msgstr "จัดเรียงชิดขวา"
 msgid "Spot Light"
 msgstr ""
 
-#: ../src/gradient-chemistry.cpp:771 ../src/gradient-drag.cpp:1217
-#, fuzzy
-msgid "Delete gradient stop"
-msgstr "ลบเส้น"
-
-#: ../src/gradient-chemistry.cpp:856 ../src/gradient-chemistry.cpp:873
-#: ../src/gradient-drag.cpp:1265 ../src/ui/dialog/color-item.cpp:484
-#: ../src/ui/tools/gradient-tool.cpp:272 ../src/ui/tools/gradient-tool.cpp:325
-#: ../src/ui/tools/gradient-tool.cpp:399
-#, fuzzy
-msgid "Add gradient stop"
-msgstr "เครื่องมือแก้ไขการไล่ระดับสี"
-
-#: ../src/gradient-chemistry.cpp:885
-#, fuzzy
-msgid "Change gradient stop color"
-msgstr "เปลี่ยนชนิดเส้น"
-
-#: ../src/gradient-chemistry.cpp:1804
-#, fuzzy
-msgid "Invert gradient colors"
-msgstr "การไล่ระดับสีเชิงเส้น"
-
-#: ../src/gradient-chemistry.cpp:1830 ../src/ui/widget/gradient-editor.cpp:310
-#, fuzzy
-msgid "Reverse gradient"
-msgstr "การไล่ระดับสีเชิงเส้น"
-
-#: ../src/gradient-chemistry.cpp:1843 ../src/ui/dialog/color-item.cpp:429
-#: ../src/ui/widget/gradient-selector.cpp:152
-#: ../src/ui/widget/paint-attribute.cpp:233
-#: ../share/ui/dialog-swatches.glade:129
-#, fuzzy
-msgid "Delete swatch"
-msgstr "ลบทั้งหมด"
-
 #: ../src/gradient-drag.cpp:78 ../src/ui/tools/gradient-tool.cpp:78
 #: ../src/ui/tools/mesh-tool.cpp:94
 msgid "Linear gradient <b>start</b>"
@@ -16310,17 +16509,36 @@ msgid "Mesh gradient <b>tensor</b>"
 msgstr "การไล่ระดับสีเชิงเส้น"
 
 #: ../src/gradient-drag.cpp:542
+#, fuzzy
+msgctxt "Undo"
 msgid "Added patch row or column"
-msgstr ""
+msgstr "จำนวนคอลัมน์"
 
 #: ../src/gradient-drag.cpp:848
+#, fuzzy
+msgctxt "Undo"
 msgid "Merge gradient handles"
-msgstr ""
+msgstr "ไม่ไล่ระดับสีในเอกสาร"
 
 #: ../src/gradient-drag.cpp:1159
 #, fuzzy
+msgctxt "Undo"
 msgid "Move gradient handle"
 msgstr "ไม่ไล่ระดับสีในเอกสาร"
+
+#: ../src/gradient-drag.cpp:1217
+#, fuzzy
+msgctxt "Undo"
+msgid "Delete gradient stop"
+msgstr "ลบเส้น"
+
+#: ../src/gradient-drag.cpp:1265 ../src/ui/dialog/color-item.cpp:484
+#: ../src/ui/tools/gradient-tool.cpp:272 ../src/ui/tools/gradient-tool.cpp:325
+#: ../src/ui/tools/gradient-tool.cpp:399
+#, fuzzy
+msgctxt "Undo"
+msgid "Add gradient stop"
+msgstr "เครื่องมือแก้ไขการไล่ระดับสี"
 
 #: ../src/gradient-drag.cpp:1497
 #, c-format
@@ -16364,16 +16582,19 @@ msgstr[0] ""
 
 #: ../src/gradient-drag.cpp:2807
 #, fuzzy
+msgctxt "Undo"
 msgid "Move gradient handle(s)"
 msgstr "ไม่ไล่ระดับสีในเอกสาร"
 
 #: ../src/gradient-drag.cpp:2839
 #, fuzzy
+msgctxt "Undo"
 msgid "Move gradient mid stop(s)"
 msgstr "ลบเส้น"
 
 #: ../src/gradient-drag.cpp:3192
 #, fuzzy
+msgctxt "Undo"
 msgid "Delete gradient stop(s)"
 msgstr "ลบเส้น"
 
@@ -16964,10 +17185,6 @@ msgstr "แนวการวางหน้า:"
 #, fuzzy
 msgid "No (valid) files to open."
 msgstr "เลือกแฟ้มที่จะเปิด"
-
-#: ../src/io/fix-broken-links.cpp:356
-msgid "Fixup broken links"
-msgstr ""
 
 #: ../src/libnrtype/font-factory.cpp:669
 msgid "Ignoring font without family that will crash Pango"
@@ -17996,18 +18213,19 @@ msgstr "บานเย็น"
 
 #: ../src/live_effects/lpe-bspline.cpp:140
 #, fuzzy
+msgctxt "Undo"
 msgid "Change to default weight"
 msgstr "_หน่วยปริยาย:"
 
 #: ../src/live_effects/lpe-bspline.cpp:147
 #, fuzzy
+msgctxt "Undo"
 msgid "Change to 0 weight"
 msgstr "ความสูง:"
 
 #: ../src/live_effects/lpe-bspline.cpp:154
-#: ../src/live_effects/parameter/parameter.cpp:343
-#: ../src/live_effects/parameter/scalararray.cpp:68
 #, fuzzy
+msgctxt "Undo"
 msgid "Change scalar parameter"
 msgstr "ความ_ทึบแสงหลัก"
 
@@ -19021,6 +19239,7 @@ msgstr ""
 
 #: ../src/live_effects/lpe-knot.cpp:699
 #, fuzzy
+msgctxt "Undo"
 msgid "Change knot crossing"
 msgstr "สร้างเส้นเชื่อม"
 
@@ -19936,12 +20155,14 @@ msgstr "ข้อความแนวนอน"
 #: ../src/live_effects/lpe-mirror_symmetry.cpp:197
 #: ../src/live_effects/lpe-slice.cpp:156
 #, fuzzy
+msgctxt "Undo"
 msgid "Center Vertical"
 msgstr "เรียงตรงกลางบนแกนแนวตั้ง"
 
 #: ../src/live_effects/lpe-mirror_symmetry.cpp:204
 #: ../src/live_effects/lpe-slice.cpp:163
 #, fuzzy
+msgctxt "Undo"
 msgid "Center Horizontal"
 msgstr "เรียงตรงกลางบนแกนแนวนอน"
 
@@ -19961,13 +20182,10 @@ msgstr "แนวการวางหน้า:"
 
 #: ../src/live_effects/lpe-offset.cpp:352
 #: ../src/live_effects/parameter/nodesatellitesarray.cpp:362
-#: ../src/live_effects/parameter/point.cpp:226
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:292
-#: ../src/live_effects/parameter/transformedpoint.cpp:167
-#: ../src/live_effects/parameter/vector.cpp:170
-#: ../src/live_effects/parameter/vector.cpp:197
-#: ../src/ui/knot/knot-holder-entity.h:91 ../src/ui/knot/knot-holder.cpp:318
+#: ../src/ui/knot/knot-holder.cpp:318
 #, fuzzy
+msgctxt "Undo"
 msgid "Move handle"
 msgstr "เลื่อนโหนด"
 
@@ -21835,7 +22053,7 @@ msgstr "การห_มุน"
 #: ../src/live_effects/lpe-transform_2pts.cpp:336
 #: ../src/ui/dialog/inkscape-preferences.cpp:3336
 #: ../src/ui/dialog/inkscape-preferences.cpp:3791
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1325
 #: ../src/ui/widget/preferences-widget.cpp:693
 #: ../share/ui/dialog-trace.glade:1173
 #, fuzzy
@@ -21895,27 +22113,6 @@ msgstr ""
 #: ../src/live_effects/lpe-vonkoch.cpp:57
 msgid "Disable effect if the output is too complex"
 msgstr ""
-
-#: ../src/live_effects/parameter/bool.cpp:81
-#, fuzzy
-msgid "Change bool parameter"
-msgstr "ความ_ทึบแสงหลัก"
-
-#: ../src/live_effects/parameter/colorpicker.cpp:87
-#, fuzzy
-msgid "Change color button parameter"
-msgstr "สร้างรูปก้นหอย"
-
-#: ../src/live_effects/parameter/enum.h:49
-#: ../src/live_effects/parameter/enumarray.h:53
-#, fuzzy
-msgid "Change enumeration parameter"
-msgstr "เปลี่ยนชนิดเส้น"
-
-#: ../src/live_effects/parameter/fontbutton.cpp:77
-#, fuzzy
-msgid "Change font button parameter"
-msgstr "สร้างรูปก้นหอย"
 
 #: ../src/live_effects/parameter/nodesatellitesarray.cpp:211
 msgid ""
@@ -21979,7 +22176,7 @@ msgid "Select original"
 msgstr "เลือก_ต้นฉบับ"
 
 #: ../src/live_effects/parameter/originalsatellite.cpp:54
-#: ../src/live_effects/parameter/satellitearray.cpp:355
+#: ../src/live_effects/parameter/satellitearray.cpp:352
 #, fuzzy
 msgid "Link to item"
 msgstr "ยึดเข้ากับ_พาธของวัตถุ"
@@ -22000,12 +22197,14 @@ msgstr "ปิดพาธย่อย"
 
 #: ../src/live_effects/parameter/path.cpp:563
 #, fuzzy
+msgctxt "Undo"
 msgid "Paste path parameter"
 msgstr "วางรูปแบบ"
 
 #: ../src/live_effects/parameter/path.cpp:590
 #: ../src/live_effects/parameter/patharray.cpp:135
 #, fuzzy
+msgctxt "Undo"
 msgid "Link path parameter to path"
 msgstr "วางรูปแบบ"
 
@@ -22019,7 +22218,7 @@ msgstr "สี:"
 #: ../src/ui/dialog/attrdialog.cpp:162
 #: ../src/ui/dialog/inkscape-preferences.cpp:3235
 #: ../src/ui/dialog/inkscape-preferences.cpp:3284
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1360
 #: ../src/ui/widget/gradient-selector.cpp:69
 #: ../share/ui/dialog-save-template.glade:18
 #, fuzzy
@@ -22028,6 +22227,7 @@ msgstr "ชื่อ:"
 
 #: ../src/live_effects/parameter/patharray.cpp:146
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle path parameter visibility"
 msgstr "วางรูปแบบ"
 
@@ -22037,14 +22237,14 @@ msgid "Remove Path"
 msgstr "_ลบออกจากพาธ"
 
 #: ../src/live_effects/parameter/patharray.cpp:193
-#: ../src/live_effects/parameter/satellitearray.cpp:375
+#: ../src/live_effects/parameter/satellitearray.cpp:372
 #: ../share/ui/dialog-livepatheffect-item.glade:16
 #, fuzzy
 msgid "Move Down"
 msgstr "เลื่อนโหนด"
 
 #: ../src/live_effects/parameter/patharray.cpp:203
-#: ../src/live_effects/parameter/satellitearray.cpp:385
+#: ../src/live_effects/parameter/satellitearray.cpp:382
 #: ../share/ui/dialog-livepatheffect-item.glade:11
 #, fuzzy
 msgid "Move Up"
@@ -22052,28 +22252,27 @@ msgstr "พารามิเตอร์"
 
 #: ../src/live_effects/parameter/patharray.cpp:250
 #, fuzzy
+msgctxt "Undo"
 msgid "Move path up"
 msgstr "พารามิเตอร์"
 
 #: ../src/live_effects/parameter/patharray.cpp:274
 #, fuzzy
+msgctxt "Undo"
 msgid "Move path down"
 msgstr "ลบออก"
 
 #: ../src/live_effects/parameter/patharray.cpp:286
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove path"
 msgstr "พารามิเตอร์"
 
 #: ../src/live_effects/parameter/patharray.cpp:326
 #, fuzzy
+msgctxt "Undo"
 msgid "Link patharray parameter to path"
 msgstr "วางรูปแบบ"
-
-#: ../src/live_effects/parameter/point.cpp:165
-#, fuzzy
-msgid "Change point parameter"
-msgstr "สร้างรูปก้นหอย"
 
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:342
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:358
@@ -22083,13 +22282,9 @@ msgid ""
 "<b>Shift+click</b> launches width dialog."
 msgstr ""
 
-#: ../src/live_effects/parameter/random.cpp:177
-#, fuzzy
-msgid "Change random parameter"
-msgstr "เปลี่ยนชนิดโหนด"
-
 #: ../src/live_effects/parameter/satellite.cpp:161
 #, fuzzy
+msgctxt "Undo"
 msgid "Link item parameter to path"
 msgstr "วางรูปแบบ"
 
@@ -22105,73 +22300,41 @@ msgid "Active"
 msgstr "ความละเอียด:"
 
 #: ../src/live_effects/parameter/satellitearray.cpp:176
+msgctxt "Undo"
 msgid "Active switched"
 msgstr ""
 
-#. TRANSLATORS: %1 is the translated version of "up" or "down".
-#: ../src/live_effects/parameter/satellitearray.cpp:255
+#: ../src/live_effects/parameter/satellitearray.cpp:254
 #, fuzzy
-msgid "Move item %1"
+msgctxt "Undo"
+msgid "Move item up"
 msgstr "พารามิเตอร์"
 
-#. TRANSLATORS: This belongs into the sentence 'Move item up'
-#: ../src/live_effects/parameter/satellitearray.cpp:262
+#: ../src/live_effects/parameter/satellitearray.cpp:254
 #, fuzzy
-msgid "up"
-msgstr "ขึ้น"
+msgctxt "Undo"
+msgid "Move item down"
+msgstr "ลบออก"
 
-#. TRANSLATORS: This belongs into the sentence 'Move item down'
-#: ../src/live_effects/parameter/satellitearray.cpp:268
+#: ../src/live_effects/parameter/satellitearray.cpp:274
 #, fuzzy
-msgid "down"
-msgstr "เลื่อนโหนด"
-
-#: ../src/live_effects/parameter/satellitearray.cpp:277
-#, fuzzy
+msgctxt "Undo"
 msgid "Remove item"
 msgstr "ลบสีพื้นออก"
 
-#: ../src/live_effects/parameter/satellitearray.cpp:328
+#: ../src/live_effects/parameter/satellitearray.cpp:325
 #, fuzzy
+msgctxt "Undo"
 msgid "Link itemarray parameter to item"
 msgstr "วางรูปแบบ"
 
-#: ../src/live_effects/parameter/satellitearray.cpp:365
+#: ../src/live_effects/parameter/satellitearray.cpp:362
 #, fuzzy
 msgid "Remove Item"
 msgstr "ลบออก"
 
-#: ../src/live_effects/parameter/text.cpp:133
-#, fuzzy
-msgid "Change text parameter"
-msgstr "สร้างรูปก้นหอย"
-
-#: ../src/live_effects/parameter/togglebutton.cpp:136
-#, fuzzy
-msgid "Change togglebutton parameter"
-msgstr "สร้างรูปก้นหอย"
-
-#: ../src/live_effects/parameter/transformedpoint.cpp:119
-#: ../src/live_effects/parameter/vector.cpp:116
-#, fuzzy
-msgid "Change vector parameter"
-msgstr "สร้างรูปก้นหอย"
-
-#: ../src/live_effects/parameter/unit.cpp:92
-#, fuzzy
-msgid "Change unit parameter"
-msgstr "สร้างรูปก้นหอย"
-
 #: ../src/object/box3d.cpp:238 ../src/object/box3d.cpp:1304
 msgid "3D Box"
-msgstr ""
-
-#: ../src/object/persp3d.cpp:360
-msgid "Toggle vanishing point"
-msgstr ""
-
-#: ../src/object/persp3d.cpp:370
-msgid "Toggle multiple vanishing points"
 msgstr ""
 
 #: ../src/object/sp-anchor.cpp:142
@@ -22257,6 +22420,20 @@ msgstr "ล่าง"
 #, fuzzy
 msgid "Modular Grid"
 msgstr "สี่เหลี่ยม"
+
+#: ../src/object/sp-guide.cpp:289
+#, fuzzy
+#| msgid "Create Guides Around the Current Page"
+msgctxt "Undo"
+msgid "Create Guides Around the Current Page"
+msgstr "สร้างไกด์รอบ ๆ หน้าปัจจุบัน"
+
+#: ../src/object/sp-guide.cpp:301
+#, fuzzy
+#| msgid "Delete All Guides"
+msgctxt "Undo"
+msgid "Delete All Guides"
+msgstr "ลบทุกไกด์"
 
 #: ../src/object/sp-guide.cpp:492
 #, fuzzy
@@ -22357,41 +22534,6 @@ msgstr "เส้น"
 #: ../src/object/sp-lpe-item.cpp:285 ../src/object/sp-lpe-item.cpp:1261
 msgid "An exception occurred during execution of the Path Effect."
 msgstr ""
-
-#: ../src/object/sp-marker.cpp:580
-#, fuzzy
-msgid "Set marker orientation"
-msgstr "แนวการวางหน้า:"
-
-#: ../src/object/sp-marker.cpp:591
-#, fuzzy
-msgid "Set marker size"
-msgstr "หัวเส้น:"
-
-#: ../src/object/sp-marker.cpp:601
-#, fuzzy
-msgid "Set marker scale with stroke"
-msgstr "แนวการวางหน้า:"
-
-#: ../src/object/sp-marker.cpp:612
-#, fuzzy
-msgid "Set marker offset"
-msgstr "หัวเส้น:"
-
-#: ../src/object/sp-marker.cpp:622
-#, fuzzy
-msgid "Set marker uniform scaling"
-msgstr "แปะสี"
-
-#: ../src/object/sp-marker.cpp:635 ../share/ui/marker-popup.glade:290
-#, fuzzy
-msgid "Flip marker horizontally"
-msgstr "พลิกตามแนวนอน"
-
-#: ../src/object/sp-marker.cpp:651
-#, fuzzy
-msgid "Set marker opacity"
-msgstr "สีเ_ส้น"
 
 #. TRANSLATORS COMMENT: %s is either "outset" or "inset" depending on sign
 #: ../src/object/sp-offset.cpp:335
@@ -22568,6 +22710,13 @@ msgstr "เลือก<b>วัตถุ</b>เพื่อรวมเข้�
 msgid "Combining paths..."
 msgstr "กำลังรวมพาธเข้าด้วยกัน..."
 
+#: ../src/path-chemistry.cpp:189
+#, fuzzy
+#| msgid "Combine"
+msgctxt "Undo"
+msgid "Combine"
+msgstr "เชื่อม"
+
 #: ../src/path-chemistry.cpp:196
 msgid "<b>No path(s)</b> to combine in the selection."
 msgstr "<b>ไม่มีพาธ</b>ที่จะรวมในส่วนที่เลือก"
@@ -22581,6 +22730,9 @@ msgid "Breaking apart paths..."
 msgstr "กำลังแยกพาธจากกัน..."
 
 #: ../src/path-chemistry.cpp:295
+#, fuzzy
+#| msgid "Break apart"
+msgctxt "Undo"
 msgid "Break apart"
 msgstr "แยกจากกัน"
 
@@ -22597,6 +22749,9 @@ msgid "Converting objects to paths..."
 msgstr "กำลังแปลงวัตถุเป็นพาธ..."
 
 #: ../src/path-chemistry.cpp:336
+#, fuzzy
+#| msgid "Object to path"
+msgctxt "Undo"
 msgid "Object to path"
 msgstr "แปลงวัตถุเป็นพาธ"
 
@@ -22613,6 +22768,9 @@ msgid "Reversing paths..."
 msgstr "กำลังกลับด้านพาธ..."
 
 #: ../src/path-chemistry.cpp:721
+#, fuzzy
+#| msgid "Reverse path"
+msgctxt "Undo"
 msgid "Reverse path"
 msgstr "กลับด้านพาธ"
 
@@ -22620,8 +22778,44 @@ msgstr "กลับด้านพาธ"
 msgid "<b>No paths</b> to reverse in the selection."
 msgstr "<b>ไม่มีพาธ</b>ที่จะกลับด้านในส่วนที่เลือก"
 
+#: ../src/path/path-boolop.cpp:48
+#, fuzzy
+#| msgid "Union"
+msgctxt "Undo"
+msgid "Union"
+msgstr "ส่วนรวม"
+
+#: ../src/path/path-boolop.cpp:53
+#, fuzzy
+#| msgid "Intersection"
+msgctxt "Undo"
+msgid "Intersection"
+msgstr "ส่วนทับซ้อน"
+
+#: ../src/path/path-boolop.cpp:58
+#, fuzzy
+#| msgid "Difference"
+msgctxt "Undo"
+msgid "Difference"
+msgstr "ความต่าง"
+
+#: ../src/path/path-boolop.cpp:63
+#, fuzzy
+#| msgid "Exclusion"
+msgctxt "Undo"
+msgid "Exclusion"
+msgstr "การแยกออก"
+
+#: ../src/path/path-boolop.cpp:68
+#, fuzzy
+#| msgid "Division"
+msgctxt "Undo"
+msgid "Division"
+msgstr "การแบ่ง"
+
 #: ../src/path/path-boolop.cpp:73
 #, fuzzy
+msgctxt "Undo"
 msgid "Cut path"
 msgstr "_วางบนพาธ"
 
@@ -22655,12 +22849,20 @@ msgstr "<b>ไม่มีข้อความบนพาธ</b>ในส่�
 
 #: ../src/path/path-object-set.cpp:69
 #, fuzzy
+msgctxt "Undo"
 msgid "Convert stroke to path"
 msgstr "แปลงข้อความไปยังพาธ"
 
 #: ../src/path/path-object-set.cpp:81
 msgid "Select <b>path(s)</b> to simplify."
 msgstr ""
+
+#: ../src/path/path-object-set.cpp:129
+#, fuzzy
+#| msgid "Simplify"
+msgctxt "Undo"
+msgid "Simplify"
+msgstr "ลดความซับซ้อน"
 
 #: ../src/path/path-object-set.cpp:135
 #, c-format
@@ -22677,12 +22879,16 @@ msgstr ""
 
 #: ../src/path/path-offset.cpp:188 ../src/path/path-offset.cpp:253
 #, fuzzy
+msgctxt "Undo"
 msgid "Create linked offset"
 msgstr "สร้างวงรี"
 
 #: ../src/path/path-offset.cpp:189 ../src/path/path-offset.cpp:254
+#, fuzzy
+#| msgid "Create a dynamic offset object"
+msgctxt "Undo"
 msgid "Create dynamic offset"
-msgstr ""
+msgstr "สร้างวัตถุออฟเซตไดนามิก"
 
 #: ../src/path/path-offset.cpp:273
 msgid "Select <b>path(s)</b> to inset/outset."
@@ -22690,11 +22896,13 @@ msgstr ""
 
 #: ../src/path/path-offset.cpp:443
 #, fuzzy
+msgctxt "Undo"
 msgid "Outset path"
 msgstr "วางข้อความบนพาธ"
 
 #: ../src/path/path-offset.cpp:443
 #, fuzzy
+msgctxt "Undo"
 msgid "Inset path"
 msgstr "ปิดพาธย่อย"
 
@@ -22988,9 +23196,23 @@ msgstr ""
 msgid "<b>Nothing</b> was deleted."
 msgstr "<b>ไม่มีอะไร</b> ถูกลบ"
 
+#: ../src/selection-chemistry.cpp:379 ../src/ui/tools/text-tool.cpp:912
+#, fuzzy
+#| msgid "Delete"
+msgctxt "Undo"
+msgid "Delete"
+msgstr "ลบ"
+
 #: ../src/selection-chemistry.cpp:414
 msgid "Select <b>object(s)</b> to duplicate."
 msgstr "เลือก<b>วัตถุ</b>ที่จะทำซ้ำ"
+
+#: ../src/selection-chemistry.cpp:597 ../src/selection-chemistry.cpp:601
+#, fuzzy
+#| msgid "Duplicate"
+msgctxt "Undo"
+msgid "Duplicate"
+msgstr "ทำซ้ำ"
 
 #: ../src/selection-chemistry.cpp:607
 #, c-format
@@ -22998,6 +23220,9 @@ msgid "%s copy"
 msgstr "สำเนา %s"
 
 #: ../src/selection-chemistry.cpp:633
+#, fuzzy
+#| msgid "Delete all"
+msgctxt "Undo"
 msgid "Delete all"
 msgstr "ลบทั้งหมด"
 
@@ -23018,6 +23243,9 @@ msgid "Objects in selection must have the same grandparents."
 msgstr "วัตถุในส่วนที่เลือกจะต้องมีบรรพบุรุษเดียวกัน"
 
 #: ../src/selection-chemistry.cpp:863
+#, fuzzy
+#| msgid "Pop selection from group"
+msgctxt "Undo"
 msgid "Pop selection from group"
 msgstr "ดึงส่วนที่เลือกออกจากกลุ่ม"
 
@@ -23040,11 +23268,16 @@ msgid ""
 msgstr "คุณไม่สามารถยก/ลดวัตถุจาก<b>กลุ่ม</b>หรือ<b>เลเยอร์อื่น</b>ได้"
 
 #: ../src/selection-chemistry.cpp:1051
-msgctxt "Undo action"
+#, fuzzy
+#| msgid "Raise"
+msgctxt "Undo"
 msgid "Raise"
 msgstr "ยกขึ้นมาด้านบน"
 
 #: ../src/selection-chemistry.cpp:1075
+#, fuzzy
+#| msgid "Raise to top"
+msgctxt "Undo"
 msgid "Raise to top"
 msgstr "ยกขึ้นมาบนสุด"
 
@@ -23053,7 +23286,9 @@ msgid "Select <b>object(s)</b> to lower."
 msgstr "เลือก<b>วัตถุ</b>ที่จะลดลงไปด้านล่าง"
 
 #: ../src/selection-chemistry.cpp:1127
-msgctxt "Undo action"
+#, fuzzy
+#| msgid "Lower"
+msgctxt "Undo"
 msgid "Lower"
 msgstr "ลดลงไปด้านล่าง"
 
@@ -23062,6 +23297,9 @@ msgid "Select <b>object(s)</b> to lower to bottom."
 msgstr "เลือก<b>วัตถุ</b>ที่จะลดลงไปล่างสุด"
 
 #: ../src/selection-chemistry.cpp:1162
+#, fuzzy
+#| msgid "Lower to bottom"
+msgctxt "Undo"
 msgid "Lower to bottom"
 msgstr "ลดลงไปล่างสุด"
 
@@ -23077,7 +23315,7 @@ msgstr "ยกขึ้นมาหน้าสุด"
 
 #: ../src/selection-chemistry.cpp:1186
 #, fuzzy
-msgctxt "Undo action"
+msgctxt "Undo"
 msgid "stack up"
 msgstr "_ตั้งค่าใหม่"
 
@@ -23093,19 +23331,35 @@ msgstr "ลดลงไปหลังสุด"
 
 #: ../src/selection-chemistry.cpp:1210
 #, fuzzy
-msgctxt "Undo action"
+msgctxt "Undo"
 msgid "stack down"
 msgstr "_ตั้งค่าใหม่"
 
 #: ../src/selection-chemistry.cpp:1221
+#, fuzzy
+#| msgid "Cut text"
+msgctxt "Undo"
 msgid "Cut text"
 msgstr "ตัดข้อความ"
 
+#: ../src/selection-chemistry.cpp:1297
+#, fuzzy
+#| msgid "Paste"
+msgctxt "Undo"
+msgid "Paste"
+msgstr "วาง"
+
 #: ../src/selection-chemistry.cpp:1305
+#, fuzzy
+#| msgid "Paste style"
+msgctxt "Undo"
 msgid "Paste style"
 msgstr "วางรูปแบบ"
 
 #: ../src/selection-chemistry.cpp:1313
+#, fuzzy
+#| msgid "Paste live path effect"
+msgctxt "Undo"
 msgid "Paste live path effect"
 msgstr "วางลูกเล่นพาธแบบสด"
 
@@ -23115,6 +23369,9 @@ msgstr "เลือก<b>วัตถุ</b>ที่จะลบลูกเ�
 
 #: ../src/selection-chemistry.cpp:1343
 #: ../src/ui/dialog/object-attributes.cpp:313
+#, fuzzy
+#| msgid "Remove live path effect"
+msgctxt "Undo"
 msgid "Remove live path effect"
 msgstr "ลบลูกเล่นพาธแบบสดออก"
 
@@ -23125,15 +23382,23 @@ msgstr "เลือก<b>วัตถุ</b>ที่จะลบฟิลเ�
 #: ../src/selection-chemistry.cpp:1372
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1802
 #: ../src/ui/dialog/object-attributes.cpp:702
-#: ../share/ui/object-properties.ui:333 ../share/ui/paint-attribute.ui:164
+#, fuzzy
+#| msgid "Remove filter"
+msgctxt "Undo"
 msgid "Remove filter"
 msgstr "ลบฟิลเตอร์ออก"
 
 #: ../src/selection-chemistry.cpp:1381
+#, fuzzy
+#| msgid "Paste size"
+msgctxt "Undo"
 msgid "Paste size"
 msgstr "วางขนาด"
 
 #: ../src/selection-chemistry.cpp:1389
+#, fuzzy
+#| msgid "Paste size separately"
+msgctxt "Undo"
 msgid "Paste size separately"
 msgstr "วางขนาดแยกกัน"
 
@@ -23142,6 +23407,9 @@ msgid "Select <b>object(s)</b> to move to the layer above."
 msgstr "เลือก<b>วัตถุ</b>ที่จะย้ายไปเลเยอร์เหนือขึ้นไป"
 
 #: ../src/selection-chemistry.cpp:1444
+#, fuzzy
+#| msgid "Raise to next layer"
+msgctxt "Undo"
 msgid "Raise to next layer"
 msgstr "ยกขึ้นมาที่เลเยอร์ถัดไป"
 
@@ -23154,6 +23422,9 @@ msgid "Select <b>object(s)</b> to move to the layer below."
 msgstr "เลือก<b>วัตถุ</b>ที่จะย้ายไปยังเลเยอร์ล่าง"
 
 #: ../src/selection-chemistry.cpp:1490
+#, fuzzy
+#| msgid "Lower to previous layer"
+msgctxt "Undo"
 msgid "Lower to previous layer"
 msgstr "ลดลงไปที่เลเยอร์ก่อนหน้า"
 
@@ -23170,27 +23441,45 @@ msgid "Cannot transform an embedded SVG."
 msgstr "ไม่สามารถแปลงลักษณะ SVG ที่ฝัง"
 
 #: ../src/selection-chemistry.cpp:1829
+#, fuzzy
+#| msgid "Remove transform"
+msgctxt "Undo"
 msgid "Remove transform"
 msgstr "ลบการแปลงลักษณะออก"
 
 #: ../src/selection-chemistry.cpp:2233
+#, fuzzy
+#| msgid "Move vertically"
+msgctxt "Undo"
 msgid "Move vertically"
 msgstr "เลื่อนตามแนวตั้ง"
 
 #: ../src/selection-chemistry.cpp:2235
+#, fuzzy
+#| msgid "Move horizontally"
+msgctxt "Undo"
 msgid "Move horizontally"
 msgstr "เลื่อนตามแนวนอน"
 
 #: ../src/selection-chemistry.cpp:2237 ../src/selection-chemistry.cpp:2282
 #: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:755
+#, fuzzy
+#| msgid "Move"
+msgctxt "Undo"
 msgid "Move"
 msgstr "เลื่อน"
 
 #: ../src/selection-chemistry.cpp:2278
+#, fuzzy
+#| msgid "Move vertically by pixels"
+msgctxt "Undo"
 msgid "Move vertically by pixels"
 msgstr "เลื่อนตามแนวตั้งเป็นพิกเซล"
 
 #: ../src/selection-chemistry.cpp:2280
+#, fuzzy
+#| msgid "Move horizontally by pixels"
+msgctxt "Undo"
 msgid "Move horizontally by pixels"
 msgstr "เลื่อนตามแนวนอนเป็นพิกเซล"
 
@@ -23203,9 +23492,10 @@ msgid "Select an <b>object</b> to clone."
 msgstr "เลือก<b>วัตถุ</b>เพื่อโคลน"
 
 #: ../src/selection-chemistry.cpp:2577
-msgctxt "Action"
+#, fuzzy
+msgctxt "Undo"
 msgid "Clone"
-msgstr "โคลน"
+msgstr "สำเนาเงา"
 
 #: ../src/selection-chemistry.cpp:2587
 msgid "Select <b>clones</b> to relink."
@@ -23220,6 +23510,9 @@ msgid "<b>No clones to relink</b> in the selection."
 msgstr "<b>ไม่มีโคลนที่จะเชื่อมใหม่</b>ในส่วนที่เลือก"
 
 #: ../src/selection-chemistry.cpp:2654
+#, fuzzy
+#| msgid "Relink clone"
+msgctxt "Undo"
 msgid "Relink clone"
 msgstr "เชื่อมโคลนใหม่"
 
@@ -23232,6 +23525,9 @@ msgid "<b>No clones to unlink</b> in the selection."
 msgstr "<b>ไม่มีโคลนที่จะเลิกเชื่อม</b>ในส่วนที่เลือก"
 
 #: ../src/selection-chemistry.cpp:2744
+#, fuzzy
+#| msgid "Unlink clone"
+msgctxt "Undo"
 msgid "Unlink clone"
 msgstr "เลิกเชื่อมโคลน"
 
@@ -23243,6 +23539,9 @@ msgstr ""
 "ไม่สามารถเลิกเชื่อม โปรดตรวจสอบการตั้งค่าสำหรับ 'การเลิกเชื่อมโคลน' ในค่าปรับแต่งของคุณ"
 
 #: ../src/selection-chemistry.cpp:2781
+#, fuzzy
+#| msgid "Unlink clone recursively"
+msgctxt "Undo"
 msgid "Unlink clone recursively"
 msgstr "เลิกเชื่อมโคลนแบบเรียกซ้ำ"
 
@@ -23266,11 +23565,14 @@ msgid ""
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:2975
+#, fuzzy
+msgctxt "Undo"
 msgid "Fill between many"
-msgstr ""
+msgstr "_สีพื้นและเส้น"
 
 #: ../src/selection-chemistry.cpp:2977
 #, fuzzy
+msgctxt "Undo"
 msgid "Clone original"
 msgstr "_ปล่อย"
 
@@ -23286,6 +23588,7 @@ msgstr "เลือก <b>วัตถุ</b> เพื่อแปลงเป
 
 #: ../src/selection-chemistry.cpp:3059
 #, fuzzy
+msgctxt "Undo"
 msgid "Objects to marker"
 msgstr "วัตถุไปเป็นพาธ"
 
@@ -23296,6 +23599,7 @@ msgstr "เลือก <b>วัตถุ</b> เพื่อแปลงเป
 
 #: ../src/selection-chemistry.cpp:3103
 #, fuzzy
+msgctxt "Undo"
 msgid "Objects to guides"
 msgstr "วัตถุไปเป็นพาธ"
 
@@ -23305,20 +23609,28 @@ msgid "Select <b>objects</b> to convert to symbol."
 msgstr "เลือก <b>วัตถุ</b> เพื่อแปลงเป็นพาธ"
 
 #: ../src/selection-chemistry.cpp:3251
+#, fuzzy
+msgctxt "Undo"
 msgid "Group to symbol"
-msgstr ""
+msgstr "คัดลอกสี"
 
 #: ../src/selection-chemistry.cpp:3268
+#, fuzzy
+#| msgid "Unlock all selected objects"
+msgctxt "Undo"
 msgid "unSymbol all selected symbols"
-msgstr ""
+msgstr "เลิกล็อกทุกวัตถุที่เลือก"
 
 #: ../src/selection-chemistry.cpp:3282
 msgid "Select <b>object(s)</b> to convert to pattern."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:3364
+#, fuzzy
+#| msgid "Objects to Pattern"
+msgctxt "Undo"
 msgid "Objects to pattern"
-msgstr ""
+msgstr "วัตถุไปเป็นลวดลาย"
 
 #: ../src/selection-chemistry.cpp:3376
 msgid "Select an <b>object with pattern fill</b> to extract objects from."
@@ -23329,8 +23641,11 @@ msgid "<b>No pattern fills</b> in the selection."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:3436
+#, fuzzy
+#| msgid "Pattern to Objects"
+msgctxt "Undo"
 msgid "Pattern to objects"
-msgstr ""
+msgstr "ลวดลายไปเป็นวัตถุ"
 
 #: ../src/selection-chemistry.cpp:3450
 msgid "Select <b>object(s)</b> to make a bitmap copy."
@@ -23341,6 +23656,9 @@ msgid "Rendering bitmap..."
 msgstr "กำลังเรนเดอร์บิตแมป..."
 
 #: ../src/selection-chemistry.cpp:3552
+#, fuzzy
+#| msgid "Create bitmap"
+msgctxt "Undo"
 msgid "Create bitmap"
 msgstr "สร้างบิตแมป"
 
@@ -23350,8 +23668,16 @@ msgstr ""
 
 #: ../src/selection-chemistry.cpp:3656
 #, fuzzy
+msgctxt "Undo"
 msgid "Create Clip Group"
 msgstr "สร้าง_สำเนาเงา"
+
+#: ../src/selection-chemistry.cpp:3695
+#, fuzzy
+#| msgid "Chameleon Fill"
+msgctxt "Undo"
+msgid "Chameleon Fill"
+msgstr "เติมแบบกิ้งก่าเปลี่ยนสี"
 
 #: ../src/selection-chemistry.cpp:3723
 msgid "Select mask object and <b>object(s)</b> to apply clippath or mask to."
@@ -23366,6 +23692,20 @@ msgstr ""
 msgid "Select <b>object(s)</b> to fit canvas to."
 msgstr "เลือก<b>วัตถุ</b>ที่จะวางขนาดให้"
 
+#: ../src/selection-chemistry.cpp:4005
+#, fuzzy
+#| msgid "Fit Page to Selection"
+msgctxt "Undo"
+msgid "Fit Page to Selection"
+msgstr "จัดหน้าพอดีกับส่วนที่เลือก"
+
+#: ../src/selection-chemistry.cpp:4076
+#, fuzzy
+#| msgid "Swap fill and stroke of an object"
+msgctxt "Undo"
+msgid "Swap fill and stroke of an object"
+msgstr "สลับสีพื้นและเส้นของวัตถุ"
+
 #: ../src/selection-chemistry.cpp:4095
 #, fuzzy
 msgid "Select <b>path(s)</b> to create fill between."
@@ -23373,11 +23713,13 @@ msgstr "เลือก <b>พาธ</b> เพื่อแยกจากกั
 
 #: ../src/selection-chemistry.cpp:4149
 #, fuzzy
+msgctxt "Undo"
 msgid "Create linked fill object between paths"
 msgstr "แปลงวัตถุที่เลือกไปยังพาธ"
 
 #: ../src/selection-chemistry.cpp:4418
 #, fuzzy
+msgctxt "Undo"
 msgid "Transform selected items"
 msgstr "จัดกลุ่มวัตถุที่เลือก"
 
@@ -23468,31 +23810,36 @@ msgid "; <i>%d filtered object</i> "
 msgid_plural "; <i>%d filtered objects</i> "
 msgstr[0] "<i>%s</i>"
 
-#: ../src/selection.cpp:222
-msgid "Grow"
-msgstr "ขยาย"
+#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:816
+#, fuzzy
+#| msgid "Scale"
+msgctxt "Undo"
+msgid "Scale"
+msgstr "ปรับสัดส่วน"
 
-#: ../src/selection.cpp:222
-msgid "Shrink"
-msgstr "sด"
-
-#: ../src/selection.cpp:263 ../share/ui/menus.ui:904
-msgid "Rotate 90° CW"
-msgstr "หมุน 90º ตามเข็ม"
-
-#: ../src/selection.cpp:265 ../share/ui/menus.ui:910
-msgid "Rotate 90° CCW"
-msgstr "หมุน 90º ทวนเข็ม"
+#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
+#, fuzzy
+#| msgid "Rotate"
+msgctxt "Undo"
+msgid "Rotate"
+msgstr "หมุน"
 
 #: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:934
+#, fuzzy
+#| msgid "Skew"
+msgctxt "Undo"
 msgid "Skew"
 msgstr "เบน"
 
 #: ../src/seltrans.cpp:509
+#, fuzzy
+#| msgid "Set center"
+msgctxt "Undo"
 msgid "Set center"
 msgstr "ตั้งศูนย์กลาง"
 
 #: ../src/seltrans.cpp:661
+msgctxt "Undo"
 msgid "Stamp"
 msgstr ""
 
@@ -23552,6 +23899,9 @@ msgid ""
 msgstr ""
 
 #: ../src/seltrans.cpp:878
+#, fuzzy
+#| msgid "Reset center"
+msgctxt "Undo"
 msgid "Reset center"
 msgstr "ตั้งศูนย์กลางใหม่"
 
@@ -23602,6 +23952,13 @@ msgstr ""
 msgid "The flowed text(s) must be <b>visible</b> in order to be put on a path."
 msgstr "ข้อความไหลจะต้อง<b>มองเห็นได้</b>ก่อนที่จะนำมาวางบนพาธ"
 
+#: ../src/text-chemistry.cpp:170
+#, fuzzy
+#| msgid "Put text on path"
+msgctxt "Undo"
+msgid "Put text on path"
+msgstr "วางข้อความบนพาธ"
+
 #: ../src/text-chemistry.cpp:181
 msgid "Select <b>a text on path</b> to remove it from path."
 msgstr "เลือก<b>ข้อความบนพาธ</b>เพื่อลบข้อความนั้นออกจากพาธ"
@@ -23610,16 +23967,27 @@ msgstr "เลือก<b>ข้อความบนพาธ</b>เพื่�
 msgid "<b>No texts-on-paths</b> in the selection."
 msgstr "<b>ไม่มีข้อความบนพาธ</b>ในส่วนที่เลือก"
 
+#: ../src/text-chemistry.cpp:200
+#, fuzzy
+#| msgid "Remove text from path"
+msgctxt "Undo"
+msgid "Remove text from path"
+msgstr "ลบข้อความออกจากพาธ"
+
 #: ../src/text-chemistry.cpp:240 ../src/text-chemistry.cpp:258
 msgid "Select <b>text(s)</b> to remove kerns from."
 msgstr "เลือก<b>ข้อความ</b>ที่จะเอาช่องไฟออก"
 
 #: ../src/text-chemistry.cpp:260
+#, fuzzy
+#| msgid "Remove manual kerns"
+msgctxt "Undo"
 msgid "Remove manual kerns"
 msgstr "ลบช่องไฟเว้นด้วยมือออก"
 
 #: ../src/text-chemistry.cpp:290
 #, fuzzy
+msgctxt "Undo"
 msgid "Flow text subtract shape"
 msgstr "สร้างข้อความไหลแล้ว"
 
@@ -23636,6 +24004,7 @@ msgstr ""
 
 #: ../src/text-chemistry.cpp:347 ../src/text-chemistry.cpp:414
 #, fuzzy
+msgctxt "Undo"
 msgid "Flow text into shape"
 msgstr "สร้างข้อความไหลแล้ว"
 
@@ -23645,6 +24014,7 @@ msgstr ""
 
 #: ../src/text-chemistry.cpp:555
 #, fuzzy
+msgctxt "Undo"
 msgid "Unflow flowed text"
 msgstr "ข้อความไหล"
 
@@ -23655,6 +24025,7 @@ msgstr "เลือก <b>วัตถุ</b> เพื่อแปลงเป
 
 #: ../src/text-chemistry.cpp:678
 #, fuzzy
+msgctxt "Undo"
 msgid "Convert text to glyphs"
 msgstr "แปลงข้อความไปยังพาธ"
 
@@ -23665,6 +24036,7 @@ msgstr "เลือก <b>วัตถุ</b> เพื่อแปลงเป
 
 #: ../src/text-chemistry.cpp:731
 #, fuzzy
+msgctxt "Undo"
 msgid "Convert flowed text to text"
 msgstr "แปลงข้อความไปยังพาธ"
 
@@ -23720,6 +24092,9 @@ msgid "Trace: Starting trace..."
 msgstr "ลอกลาย: กำลังเริ่มลอกลาย..."
 
 #: ../src/trace/trace.cpp:535
+#, fuzzy
+#| msgid "Trace bitmap"
+msgctxt "Undo"
 msgid "Trace bitmap"
 msgstr "ลอกลายบิตแมป"
 
@@ -24045,10 +24420,16 @@ msgid "_Unlock All Layers"
 msgstr "_เลิกล็อกทุกเลเยอร์"
 
 #: ../src/ui/contextmenu.cpp:415
+#, fuzzy
+#| msgid "Unhid objects"
+msgctxt "Undo"
 msgid "Unhid objects"
 msgstr "เลิกซ่อนวัตถุแล้ว"
 
 #: ../src/ui/contextmenu.cpp:415
+#, fuzzy
+#| msgid "Unlocked objects"
+msgctxt "Undo"
 msgid "Unlocked objects"
 msgstr "เลิกล็อกวัตถุแล้ว"
 
@@ -24100,6 +24481,9 @@ msgid "No items found"
 msgstr "ไม่พบรายการ"
 
 #: ../src/ui/dialog/attrdialog.cpp:130 ../src/ui/tools/text-tool.cpp:1807
+#, fuzzy
+#| msgid "Type text"
+msgctxt "Undo"
 msgid "Type text"
 msgstr "พิมพ์ข้อความ"
 
@@ -24116,6 +24500,9 @@ msgid "Attribute Value"
 msgstr "ค่าคุณลักษณะ"
 
 #: ../src/ui/dialog/attrdialog.cpp:508
+#, fuzzy
+#| msgid "Delete attribute"
+msgctxt "Undo"
 msgid "Delete attribute"
 msgstr "ลบคุณลักษณะ"
 
@@ -24133,10 +24520,16 @@ msgstr ""
 "เมื่อแก้ไขเสร็จเพื่อยืนยันการเปลี่ยนแปลง"
 
 #: ../src/ui/dialog/attrdialog.cpp:726
+#, fuzzy
+#| msgid "Rename attribute"
+msgctxt "Undo"
 msgid "Rename attribute"
 msgstr "เปลี่ยนชื่อคุณลักษณะ"
 
 #: ../src/ui/dialog/attrdialog.cpp:764
+#, fuzzy
+#| msgid "Change attribute value"
+msgctxt "Undo"
 msgid "Change attribute value"
 msgstr "เปลี่ยนค่าคุณลักษณะ"
 
@@ -24856,6 +25249,7 @@ msgstr ""
 
 #: ../src/ui/dialog/clonetiler.cpp:1970
 #, fuzzy
+msgctxt "Undo"
 msgid "Unclump tiled clones"
 msgstr "ยกเลิกการเชื่อมสำเนาเงา"
 
@@ -24865,6 +25259,7 @@ msgstr ""
 
 #: ../src/ui/dialog/clonetiler.cpp:2016
 #, fuzzy
+msgctxt "Undo"
 msgid "Delete tiled clones"
 msgstr "ลบโหนดที่เลือก"
 
@@ -24881,6 +25276,7 @@ msgstr "<small>ไม่ได้เลือกอะไร</small>"
 
 #: ../src/ui/dialog/clonetiler.cpp:2458
 #, fuzzy
+msgctxt "Undo"
 msgid "Create tiled clones"
 msgstr "สร้าง_สำเนาเงา"
 
@@ -24909,21 +25305,25 @@ msgstr ""
 
 #: ../src/ui/dialog/color-item.cpp:330
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke color to none"
 msgstr "แปะสี"
 
 #: ../src/ui/dialog/color-item.cpp:330
 #, fuzzy
+msgctxt "Undo"
 msgid "Set fill color to none"
 msgstr "เลือกแฟ้มเพื่อนำเข้า"
 
 #: ../src/ui/dialog/color-item.cpp:333 ../src/ui/dialog/color-item.cpp:339
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke color from swatch"
 msgstr "แปะสี"
 
 #: ../src/ui/dialog/color-item.cpp:333 ../src/ui/dialog/color-item.cpp:339
 #, fuzzy
+msgctxt "Undo"
 msgid "Set fill color from swatch"
 msgstr "เลือกแฟ้มเพื่อนำเข้า"
 
@@ -24958,14 +25358,23 @@ msgstr "เลือกแฟ้มเพื่อนำเข้า"
 msgid "Convert"
 msgstr "เมตร"
 
+#: ../src/ui/dialog/color-item.cpp:429 ../src/ui/widget/paint-attribute.cpp:238
+#, fuzzy
+msgctxt "Undo"
+msgid "Delete swatch"
+msgstr "ลบทั้งหมด"
+
 #: ../src/ui/dialog/color-item.cpp:465
 #, fuzzy
+msgctxt "Undo"
 msgid "Pin swatch"
 msgstr "ตั้งค่า"
 
 #: ../src/ui/dialog/color-item.cpp:465
+#, fuzzy
+msgctxt "Undo"
 msgid "Unpin swatch"
-msgstr ""
+msgstr "ตั้งค่า"
 
 #: ../src/ui/dialog/command-palette.cpp:523
 msgid "boolean"
@@ -25266,69 +25675,103 @@ msgstr "สัญญาอนุญาต"
 
 #: ../src/ui/dialog/document-properties.cpp:309
 #: ../src/ui/toolbar/page-toolbar.cpp:389
+#, fuzzy
+#| msgid "Set page size"
+msgctxt "Undo"
 msgid "Set page size"
 msgstr "ตั้งค่าขนาดหน้า"
 
 #: ../src/ui/dialog/document-properties.cpp:320
+#, fuzzy
+#| msgid "Set viewbox position"
+msgctxt "Undo"
 msgid "Set viewbox position"
 msgstr "ตั้งค่าตำแหน่งกล่องมุมมอง"
 
 #: ../src/ui/dialog/document-properties.cpp:332
+#, fuzzy
+#| msgid "Set viewbox size"
+msgctxt "Undo"
 msgid "Set viewbox size"
 msgstr "ตั้งค่าขนาดกล่องมุมมอง"
 
 #: ../src/ui/dialog/document-properties.cpp:384
+#, fuzzy
+#| msgid "Set page scale"
+msgctxt "Undo"
 msgid "Set page scale"
 msgstr "ตั้งค่าสัดส่วนหน้า"
 
 #: ../src/ui/dialog/document-properties.cpp:464
-#: ../src/ui/widget/page-properties.cpp:151
 #, fuzzy
+msgctxt "Undo"
 msgid "Desk color"
 msgstr "คัดลอกสี"
 
+#: ../src/ui/dialog/document-properties.cpp:467
+#, fuzzy
+#| msgid "Background color"
+msgctxt "Undo"
+msgid "Background color"
+msgstr "สีพื้นหลัง"
+
 #: ../src/ui/dialog/document-properties.cpp:470
 #, fuzzy
+msgctxt "Undo"
 msgid "Border color"
 msgstr "_สีเส้นขอบ:"
 
 #: ../src/ui/dialog/document-properties.cpp:513
+#, fuzzy
+#| msgid "Checkerboard"
+msgctxt "Undo"
 msgid "Toggle checkerboard"
-msgstr ""
+msgstr "กระดานหมากรุก"
 
 #: ../src/ui/dialog/document-properties.cpp:516
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle page border"
 msgstr "สีเส้นขอบของหน้า"
 
 #: ../src/ui/dialog/document-properties.cpp:519
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle border on top"
 msgstr "สีเส้นขอบของหน้า"
 
 #: ../src/ui/dialog/document-properties.cpp:522
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle page shadow"
 msgstr "คัดลอกสี"
 
 #: ../src/ui/dialog/document-properties.cpp:525
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle anti-aliasing"
 msgstr "ขนาดอักษร:"
 
 #: ../src/ui/dialog/document-properties.cpp:528
+#, fuzzy
+#| msgid "Toggle Clip to Page"
+msgctxt "Undo"
 msgid "Toggle clip to page mode"
-msgstr ""
+msgstr "สลับการตัดเท่าหน้า"
 
 #: ../src/ui/dialog/document-properties.cpp:531
+#, fuzzy
+msgctxt "Undo"
 msgid "Toggle page label style"
-msgstr ""
+msgstr "สีเส้นขอบของหน้า"
 
 #: ../src/ui/dialog/document-properties.cpp:534
+msgctxt "Undo"
 msgid "Toggle system coordinate Y axis orientation"
 msgstr ""
 
 #: ../src/ui/dialog/document-properties.cpp:537
+msgctxt "Undo"
 msgid "Toggle system coordinate origin correction"
 msgstr ""
 
@@ -25337,12 +25780,16 @@ msgid "<b>Guides</b>"
 msgstr "<b>ไกด์</b>"
 
 #: ../src/ui/dialog/document-properties.cpp:685
+#, fuzzy
+msgctxt "Undo"
 msgid "Link Color Profile"
-msgstr ""
+msgstr "_คุณสมบัติลิงก์"
 
 #: ../src/ui/dialog/document-properties.cpp:735
+#, fuzzy
+msgctxt "Undo"
 msgid "Remove linked color profile"
-msgstr ""
+msgstr "ลบสีพื้นออก"
 
 #: ../src/ui/dialog/document-properties.cpp:753
 #, fuzzy
@@ -25430,6 +25877,7 @@ msgstr "<b>สัญญาอนุญาต</b>"
 
 #: ../src/ui/dialog/document-properties.cpp:1087
 #, fuzzy
+msgctxt "Undo"
 msgid "Add external script..."
 msgstr "แก้ไขสีพื้น..."
 
@@ -25445,21 +25893,25 @@ msgstr "ลบข้อความ"
 
 #: ../src/ui/dialog/document-properties.cpp:1128
 #, fuzzy
+msgctxt "Undo"
 msgid "Add embedded script..."
 msgstr "แก้ไขสีพื้น..."
 
 #: ../src/ui/dialog/document-properties.cpp:1160
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove external script"
 msgstr "ลบข้อความออกจากพาธ"
 
 #: ../src/ui/dialog/document-properties.cpp:1188
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove embedded script"
 msgstr "ลบออก"
 
 #: ../src/ui/dialog/document-properties.cpp:1285
 #, fuzzy
+msgctxt "Undo"
 msgid "Edit embedded script"
 msgstr "ลบออก"
 
@@ -25475,6 +25927,7 @@ msgstr "ไม่ได้กำหนดชื่อ"
 
 #: ../src/ui/dialog/document-properties.cpp:1622
 #, fuzzy
+msgctxt "Undo"
 msgid "Create new grid"
 msgstr "สร้างวงรี"
 
@@ -25672,6 +26125,7 @@ msgstr "จำนวนแถว"
 
 #: ../src/ui/dialog/document-properties.cpp:1827
 #, fuzzy
+msgctxt "Undo"
 msgid "Change grid units"
 msgstr "เปลี่ยนชนิดโหนด"
 
@@ -25679,16 +26133,19 @@ msgstr "เปลี่ยนชนิดโหนด"
 #: ../src/ui/dialog/document-properties.cpp:1829
 #: ../src/ui/dialog/document-properties.cpp:1833
 #, fuzzy
+msgctxt "Undo"
 msgid "Change grid dimensions"
 msgstr "ความละเอียด:"
 
 #: ../src/ui/dialog/document-properties.cpp:1830
 #, fuzzy
+msgctxt "Undo"
 msgid "Change grid color"
 msgstr "เปลี่ยนชนิดเส้น"
 
 #: ../src/ui/dialog/document-properties.cpp:1831
 #, fuzzy
+msgctxt "Undo"
 msgid "Change grid number of lines"
 msgstr "จำนวนแถว"
 
@@ -25699,6 +26156,7 @@ msgstr "ลบโหนด"
 
 #: ../src/ui/dialog/document-properties.cpp:1864
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove grid"
 msgstr "ลบออก"
 
@@ -25739,10 +26197,16 @@ msgid "Export Color Palette"
 msgstr "ส่งออกจานสี"
 
 #: ../src/ui/dialog/document-resources.cpp:190
+#, fuzzy
+#| msgid "Delete pattern"
+msgctxt "Undo"
 msgid "Delete pattern"
 msgstr "ลบลวดลาย"
 
 #: ../src/ui/dialog/document-resources.cpp:195
+#, fuzzy
+#| msgid "Delete gradient"
+msgctxt "Undo"
 msgid "Delete gradient"
 msgstr "ลบการไล่ระดับสี"
 
@@ -25835,6 +26299,9 @@ msgid "Style "
 msgstr "ลักษณะ "
 
 #: ../src/ui/dialog/document-resources.cpp:1204
+#, fuzzy
+#| msgid "Edit object title"
+msgctxt "Undo"
 msgid "Edit object title"
 msgstr "แก้ไขชื่อวัตถุ"
 
@@ -25886,6 +26353,9 @@ msgid "Format %1, Selection %2"
 msgstr "รูปแบบ %1, ส่วนที่เลือก %2"
 
 #: ../src/ui/dialog/export-batch.cpp:875
+#, fuzzy
+#| msgid "Set Batch Export Options"
+msgctxt "Undo"
 msgid "Set Batch Export Options"
 msgstr "ตั้งค่าตัวเลือกการส่งออกแบบกลุ่ม"
 
@@ -25898,6 +26368,9 @@ msgid "Exporting %1 (%2 x %3)"
 msgstr "กำลังส่งออก %1 (%2 x %3)"
 
 #: ../src/ui/dialog/export-single.cpp:781
+#, fuzzy
+#| msgid "Set Export Options"
+msgctxt "Undo"
 msgid "Set Export Options"
 msgstr "ตั้งค่าตัวเลือกการส่งออก"
 
@@ -26146,6 +26619,7 @@ msgstr ""
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1259
 #, fuzzy
+msgctxt "Undo"
 msgid "New transfer function type"
 msgstr "ทุกประเภท"
 
@@ -26209,8 +26683,10 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1391
+#, fuzzy
+msgctxt "Undo"
 msgid "New light source"
-msgstr ""
+msgstr "ความสว่าง"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1447
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1566
@@ -26240,11 +26716,13 @@ msgstr "ย่อ-ขยายโหนด"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1584
 #, fuzzy
+msgctxt "Undo"
 msgid "Rename filter"
 msgstr "ลบสีพื้นออก"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1642
 #, fuzzy
+msgctxt "Undo"
 msgid "Apply filter"
 msgstr "เพิ่มชั้นภาพ"
 
@@ -26256,11 +26734,13 @@ msgstr "แ_ฟ้ม"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1769
 #, fuzzy
+msgctxt "Undo"
 msgid "Add filter"
 msgstr "เพิ่มชั้นภาพ"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1824
 #, fuzzy
+msgctxt "Undo"
 msgid "Duplicate filter"
 msgstr "ทำซ้ำโหนด"
 
@@ -26275,17 +26755,23 @@ msgid "Connections"
 msgstr "เส้นเชื่อม"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2087
+#, fuzzy
+#| msgid "Remove filter"
+msgctxt "Undo"
 msgid "Remove filter primitive"
-msgstr ""
+msgstr "ลบฟิลเตอร์ออก"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2609
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove merge node"
 msgstr "ลบออก"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2728
+#, fuzzy
+msgctxt "Undo"
 msgid "Reorder filter primitive"
-msgstr ""
+msgstr "ลบคุณลักษณะ"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2783
 #, fuzzy
@@ -26758,15 +27244,20 @@ msgid "The starting number for the pseudo random number generator."
 msgstr ""
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3241
+#, fuzzy
+msgctxt "Undo"
 msgid "Add filter primitive"
-msgstr ""
+msgstr "ลบคุณลักษณะ"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3263
+#, fuzzy
+msgctxt "Undo"
 msgid "Duplicate filter primitive"
-msgstr ""
+msgstr "ทำซ้ำโหนด"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3316
 #, fuzzy
+msgctxt "Undo"
 msgid "Set filter primitive attribute"
 msgstr "ลบคุณลักษณะ"
 
@@ -27068,6 +27559,9 @@ msgid_plural "%1 objects found"
 msgstr[0] "พบวัตถุ %1 ชิ้น"
 
 #: ../src/ui/dialog/find.cpp:1013
+#, fuzzy
+#| msgid "Replace text or property"
+msgctxt "Undo"
 msgid "Replace text or property"
 msgstr "แทนที่ข้อความหรือคุณสมบัติ"
 
@@ -27176,8 +27670,11 @@ msgid "Load color palette"
 msgstr "กำลังส่งออก"
 
 #: ../src/ui/dialog/grid-arrange-tab.cpp:254
+#, fuzzy
+#| msgid "Triangle grid"
+msgctxt "Undo"
 msgid "Arrange in a grid"
-msgstr ""
+msgstr "กริดสามเหลี่ยม"
 
 #: ../src/ui/dialog/grid-arrange-tab.cpp:475
 #: ../src/ui/widget/registered-widget.cpp:617
@@ -27288,11 +27785,13 @@ msgstr ""
 
 #: ../src/ui/dialog/guides.cpp:96
 #, fuzzy
+msgctxt "Undo"
 msgid "Set guide properties"
 msgstr "คุณสมบัติการพิมพ์"
 
 #: ../src/ui/dialog/guides.cpp:154
 #, fuzzy
+msgctxt "Undo"
 msgid "Duplicate guide"
 msgstr "ทำซ้ำโหนด"
 
@@ -30930,7 +31429,7 @@ msgid "Rendering"
 msgstr ""
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:3128
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1376
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1380
 #, fuzzy
 msgid "Edit"
 msgstr "แ_ก้ไข"
@@ -31519,7 +32018,17 @@ msgstr "ตำแหน่ง:"
 msgid "Layer name:"
 msgstr "ชื่อเลเยอร์:"
 
+#: ../src/ui/dialog/layer-properties.cpp:169
+#, fuzzy
+#| msgid "Move selection to layer"
+msgctxt "Undo"
+msgid "Move selection to layer"
+msgstr "ย้ายส่วนที่เลือกไปยังเลเยอร์"
+
 #: ../src/ui/dialog/layer-properties.cpp:189
+#, fuzzy
+#| msgid "Rename layer"
+msgctxt "Undo"
 msgid "Rename layer"
 msgstr "เปลี่ยนชื่อเลเยอร์"
 
@@ -31559,11 +32068,13 @@ msgstr "ลบออก"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:326
 #, fuzzy
+msgctxt "Undo"
 msgid "Deactivate path effect"
 msgstr "ลบออก"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:326
 #, fuzzy
+msgctxt "Undo"
 msgid "Activate path effect"
 msgstr "ลบออก"
 
@@ -31676,26 +32187,31 @@ msgstr ""
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1008
 #, fuzzy
+msgctxt "Undo"
 msgid "Flatten path effect(s)"
 msgstr "ลบออก"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1030
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove path effect"
 msgstr "ลบออก"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1130
 #, fuzzy
+msgctxt "Undo"
 msgid "Duplicate path effect"
 msgstr "ลบออก"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1132
 #, fuzzy
+msgctxt "Undo"
 msgid "Move path effect up"
 msgstr "ลบออก"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1134
 #, fuzzy
+msgctxt "Undo"
 msgid "Move path effect down"
 msgstr "ลบออก"
 
@@ -31765,6 +32281,7 @@ msgstr "ยกเลิก"
 
 #: ../src/ui/dialog/object-attributes.cpp:148
 #, fuzzy
+msgctxt "Undo"
 msgid "Removed live path effect"
 msgstr "ลบออก"
 
@@ -31796,16 +32313,19 @@ msgstr ""
 
 #: ../src/ui/dialog/object-attributes.cpp:488
 #, fuzzy
+msgctxt "Undo"
 msgid "Set object ID"
 msgstr "ค้นหาวัตถุข้อความ"
 
 #: ../src/ui/dialog/object-attributes.cpp:503
 #, fuzzy
+msgctxt "Undo"
 msgid "Set object title"
 msgstr "ตั้งค่าคุณลักษณะ"
 
 #: ../src/ui/dialog/object-attributes.cpp:512
 #, fuzzy
+msgctxt "Undo"
 msgid "Set object description"
 msgstr "  คำอธิบาย: "
 
@@ -31821,13 +32341,14 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/dialog/object-attributes.cpp:710
-#: ../share/ui/object-properties.ui:341 ../share/ui/paint-attribute.ui:172
 #, fuzzy
+msgctxt "Undo"
 msgid "Add blur filter"
 msgstr "เพิ่มชั้นภาพ"
 
 #: ../src/ui/dialog/object-attributes.cpp:719
 #, fuzzy
+msgctxt "Undo"
 msgid "Change blur filter"
 msgstr "ตั้งค่าคุณลักษณะ"
 
@@ -31844,22 +32365,31 @@ msgstr ""
 #: ../src/ui/dialog/object-attributes.cpp:991
 #: ../src/ui/dialog/object-attributes.cpp:1002
 #, fuzzy
+msgctxt "Undo"
 msgid "Change object attribute"
 msgstr "ตั้งค่าคุณลักษณะ"
 
 #: ../src/ui/dialog/object-attributes.cpp:1019
+#, fuzzy
+msgctxt "Undo"
 msgid "Set object label"
-msgstr ""
+msgstr "ค้นหาวัตถุข้อความ"
 
 #: ../src/ui/dialog/object-attributes.cpp:1029
 #, fuzzy
+msgctxt "Undo"
 msgid "Lock object"
 msgstr "ไม่มีวัตถุ"
 
 #: ../src/ui/dialog/object-attributes.cpp:1029
 #, fuzzy
+msgctxt "Undo"
 msgid "Unlock object"
 msgstr "ไม่สนใจวัตถุที่ล็อคไว้"
+
+#: ../src/ui/dialog/object-attributes.cpp:1091
+msgid "Anchor"
+msgstr "จุดสมอ"
 
 #: ../src/ui/dialog/object-attributes.cpp:1128
 #, fuzzy
@@ -31870,16 +32400,19 @@ msgstr "<b>ไม่มีอะไร</b> ถูกลบ"
 
 #: ../src/ui/dialog/object-attributes.cpp:1227
 #, fuzzy
+msgctxt "Undo"
 msgid "Add fillet/chamfer effect"
 msgstr "ลบออก"
 
 #: ../src/ui/dialog/object-attributes.cpp:1323
 #, fuzzy
+msgctxt "Undo"
 msgid "Change ellipse type"
 msgstr "เปลี่ยนชนิดโหนด"
 
 #: ../src/ui/dialog/object-attributes.cpp:1413
 #, fuzzy
+msgctxt "Undo"
 msgid "Change arc type"
 msgstr "เปลี่ยนชนิดโหนด"
 
@@ -31908,6 +32441,7 @@ msgstr "โหนด"
 
 #: ../src/ui/dialog/object-attributes.cpp:1920
 #, fuzzy
+msgctxt "Undo"
 msgid "Change path"
 msgstr "ความ_ทึบแสงหลัก"
 
@@ -31941,6 +32475,7 @@ msgstr ""
 
 #: ../src/ui/dialog/object-attributes.cpp:1987
 #, fuzzy
+msgctxt "Undo"
 msgid "Removed style"
 msgstr "ลบสีพื้นออก"
 
@@ -31984,6 +32519,7 @@ msgstr "ยึดเข้ากับ_พาธของวัตถุ"
 
 #: ../src/ui/dialog/object-attributes.cpp:2093
 #, fuzzy
+msgctxt "Undo"
 msgid "Transferred style"
 msgstr "ทุกประเภท"
 
@@ -32002,6 +32538,13 @@ msgstr "สีพื้น"
 msgid "Stroke widths"
 msgstr "ความหนาของเส้น"
 
+#: ../src/ui/dialog/object-attributes.cpp:2214
+#, fuzzy
+#| msgid "Stroke width"
+msgctxt "Undo"
+msgid "stroke width"
+msgstr "ความกว้างของเส้น"
+
 #: ../src/ui/dialog/object-attributes.cpp:2225
 #, fuzzy
 msgid "%1 Object"
@@ -32012,18 +32555,25 @@ msgstr[0] "วัตถุ"
 msgid "Defaults"
 msgstr "ค่าเริ่มต้น"
 
-#: ../src/ui/dialog/objects.cpp:853
-#: ../src/ui/widget/object-composite-settings.cpp:155
-#: ../src/ui/widget/selected-style.cpp:571
+#: ../src/ui/dialog/objects.cpp:853 ../src/ui/widget/selected-style.cpp:571
 #: ../src/ui/widget/selected-style.cpp:978
+#, fuzzy
+#| msgid "Change opacity"
+msgctxt "Undo"
 msgid "Change opacity"
 msgstr "เปลี่ยนความทึบ"
 
 #: ../src/ui/dialog/objects.cpp:890
+#, fuzzy
+#| msgid "Change blend mode"
+msgctxt "Undo"
 msgid "Change blend mode"
 msgstr "เปลี่ยนโหมดการผสมผสาน"
 
 #: ../src/ui/dialog/objects.cpp:1289 ../src/ui/dialog/objects.cpp:1666
+#, fuzzy
+#| msgid "Toggle item visibility"
+msgctxt "Undo"
 msgid "Toggle item visibility"
 msgstr "เปิด/ปิดการมองเห็นของรายการ"
 
@@ -32032,10 +32582,16 @@ msgid "Highlight Color"
 msgstr "สีเน้น"
 
 #: ../src/ui/dialog/objects.cpp:1344
+#, fuzzy
+#| msgid "Set item highlight color"
+msgctxt "Undo"
 msgid "Set item highlight color"
 msgstr "ตั้งค่าสีเน้นของรายการ"
 
 #: ../src/ui/dialog/objects.cpp:1383 ../src/ui/dialog/objects.cpp:1670
+#, fuzzy
+#| msgid "Toggle item locking"
+msgctxt "Undo"
 msgid "Toggle item locking"
 msgstr "เปิด/ปิดการล็อกรายการ"
 
@@ -32048,10 +32604,16 @@ msgstr ""
 "b>และคลิกเพื่อซ่อน/ล็อกทั้งหมด"
 
 #: ../src/ui/dialog/objects.cpp:1878
+#, fuzzy
+#| msgid "Rename object"
+msgctxt "Undo"
 msgid "Rename object"
 msgstr "เปลี่ยนชื่อวัตถุ"
 
 #: ../src/ui/dialog/objects.cpp:2066
+#, fuzzy
+#| msgid "Move items"
+msgctxt "Undo"
 msgid "Move items"
 msgstr "ย้ายรายการ"
 
@@ -32166,6 +32728,7 @@ msgstr "ไม่พบวัตถุที่หา"
 
 #: ../src/ui/dialog/polar-arrange-tab.cpp:373
 #, fuzzy
+msgctxt "Undo"
 msgid "Arrange on ellipse"
 msgstr "สร้างวงรี"
 
@@ -32217,6 +32780,7 @@ msgstr "คำอธิบาย"
 #: ../src/ui/dialog/selectorsdialog.cpp:584
 #: ../src/ui/dialog/styledialog.cpp:1029
 #, fuzzy
+msgctxt "Undo"
 msgid "Edited style element."
 msgstr "tutorial-elements.svg"
 
@@ -32258,8 +32822,10 @@ msgid "<i>Checking...</i>"
 msgstr ""
 
 #: ../src/ui/dialog/spellcheck.cpp:536
+#, fuzzy
+msgctxt "Undo"
 msgid "Fix spelling"
-msgstr ""
+msgstr "มุม"
 
 #: ../src/ui/dialog/startup.cpp:323
 msgid "Browse for other files..."
@@ -32316,362 +32882,387 @@ msgstr "ตั้งค่าคุณลักษณะ"
 #: ../src/ui/dialog/svg-fonts-dialog.cpp:174
 #: ../src/ui/dialog/svg-fonts-dialog.cpp:244
 #, fuzzy
+msgctxt "Undo"
 msgid "Set SVG Font attribute"
 msgstr "ตั้งค่าคุณลักษณะ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:324
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:327
 #, fuzzy
+msgctxt "Undo"
 msgid "Adjust kerning value"
 msgstr "ลากเส้นโค้ง"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:774
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:778
 #: ../share/extensions/setup_typography_canvas.py:69
 #, fuzzy
 msgid "ascender"
 msgstr "เปอร์เซ็นต์"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:775
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:779
 #: ../share/extensions/setup_typography_canvas.py:70
 msgid "caps"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:776 ../share/ui/units.xml:162
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:780 ../share/ui/units.xml:162
 #, fuzzy
 msgid "x-height"
 msgstr "ความสูง:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:777
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:781
 #: ../share/extensions/setup_typography_canvas.py:68
 #, fuzzy
 msgid "baseline"
 msgstr "จัดเรียงด้านซ้าย"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:778
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:782
 #: ../share/extensions/setup_typography_canvas.py:72
 #, fuzzy
 msgid "descender"
 msgstr "เปอร์เซ็นต์"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:799
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:803
 #, fuzzy
+msgctxt "Undo"
 msgid "Set up typography canvas"
 msgstr "ก้นหอย"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:831
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:835
 #, fuzzy
 msgid "Font Attributes"
 msgstr "ตั้งค่าคุณลักษณะ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:832
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
 #, fuzzy
 msgid "Horizontal advance X:"
 msgstr "ระยะห่างตามแนวนอน"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:832
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
 msgid "Default glyph width for horizontal text"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:833
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
 #, fuzzy
 msgid "Horizontal origin X:"
 msgstr "ข้อความแนวนอน"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:833
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
 msgid "Default X-coordinate of the origin of a glyph (for horizontal text)"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:834
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
 #, fuzzy
 msgid "Horizontal origin Y:"
 msgstr "ข้อความแนวนอน"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:834
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
 msgid "Default Y-coordinate of the origin of a glyph (for horizontal text)"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:835
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
 #, fuzzy
 msgid "Font face attributes"
 msgstr "ตั้งค่าคุณลักษณะ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
 #, fuzzy
 msgid "Family name:"
 msgstr "ตั้งชื่อแฟ้ม"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
 msgid ""
 "Name of the font as it appears in font selectors and css font-family "
 "properties"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
 #: ../share/extensions/setup_typography_canvas.inx:5
 #, fuzzy
 msgid "Em-size:"
 msgstr "ขนาด"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
 msgid ""
 "Display units per <italic>em</italic> (nominally width of 'M' character)"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
 #: ../share/extensions/setup_typography_canvas.inx:6
 #, fuzzy
 msgid "Ascender:"
 msgstr "เปอร์เซ็นต์"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
 msgid ""
 "Amount of space taken up by ascenders like the tall line on the letter 'h'"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
 #, fuzzy
 msgid "Caps height:"
 msgstr "ความสูง:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
 msgid ""
 "The height of a capital letter above the baseline like the letter 'H' or 'I'"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
 #, fuzzy
 msgid "x-height:"
 msgstr "ความสูง:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
 msgid ""
 "The height of a lower-case letter above the baseline like the letter 'x'"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
 #: ../share/extensions/setup_typography_canvas.inx:9
 #, fuzzy
 msgid "Descender:"
 msgstr "เปอร์เซ็นต์"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
 msgid "Amount of space taken up by descenders like the tail on the letter 'g'"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:875
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:879
 #, fuzzy
 msgid "Set up canvas"
 msgstr "ส่งออก"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1029
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1033
 #, fuzzy
+msgctxt "Undo"
 msgid "Add glyph"
 msgstr "เพิ่มชั้นภาพ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1072
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1112
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1076
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1116
 #, fuzzy
 msgid "Select a <b>path</b> to define the curves of a glyph"
 msgstr "เลือก<b>ข้อความบนพาธ</b>เพื่อลบมันออกจากพาธ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1080
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1120
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1084
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1124
 msgid "The selected object does not have a <b>path</b> description."
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1087
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1091
 msgid "No glyph selected in the SVGFonts dialog."
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1097
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1132
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1101
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1136
+#, fuzzy
+msgctxt "Undo"
 msgid "Set glyph curves"
-msgstr ""
+msgstr "เชื่อมโหนด"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1144
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1148
+#, fuzzy
+#| msgid "Reset Flipping"
+msgctxt "Undo"
 msgid "Reset missing-glyph"
-msgstr ""
+msgstr "ล้างค่าการพลิก"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1176
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1180
+#, fuzzy
+msgctxt "Undo"
 msgid "Edit glyph name"
-msgstr ""
+msgstr "ชื่อชั้นภาพ:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1191
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1195
+msgctxt "Undo"
 msgid "Set glyph unicode"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1210
-msgid "Set glyph advance"
-msgstr ""
-
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1224
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1214
 #, fuzzy
+msgctxt "Undo"
+msgid "Set glyph advance"
+msgstr "สร้างรูปสี่เหลี่ยม"
+
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1228
+#, fuzzy
+msgctxt "Undo"
 msgid "Remove font"
 msgstr "ลบสีพื้นออก"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1235
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1239
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove glyph"
 msgstr "ลบสีพื้นออก"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1246
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1250
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove kerning pair"
 msgstr "สร้างรูปสี่เหลี่ยม"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1296
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1300
+#, fuzzy
+#| msgid "Toggle Selector Tool"
+msgctxt "Undo"
 msgid "Toggle layer solo"
-msgstr ""
+msgstr "สลับเครื่องมือตัวเลือก"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1317
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
 #, fuzzy
 msgid "From selection"
 msgstr "ใช้จากส่วนที่เลือก"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1331
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1335
 msgid "Missing glyph"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1352
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
 #, fuzzy
 msgid "Glyph"
 msgstr "เพิ่มชั้นภาพ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1357
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1361
 #, fuzzy
 msgid "Characters"
 msgstr "พารามิเตอร์"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1358
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1362
 #, fuzzy
 msgid "Unicode"
 msgstr "ยกเลิกการเชื่อมสำเนาเงา"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1359
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1363
 #, fuzzy
 msgid "Advance"
 msgstr "ยกเลิก"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1368
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1372
 #, fuzzy
 msgid "Get curves"
 msgstr "เชื่อมโหนด"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1370
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1374
 #, fuzzy
 msgid "Get curves from selection to replace current glyph"
 msgstr "ใช้จากส่วนที่เลือก"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1378
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
 msgid "Switch to a layer with the same name as current glyph"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1381
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1385
 #, fuzzy
 msgid "Sort glyphs"
 msgstr "แนวการวางหน้า:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1386
 msgid "Sort glyphs in Unicode order"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1387
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1391
 #, fuzzy
 msgid "Add new glyph"
 msgstr "เพิ่มชั้นภาพ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1392
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1396
 #, fuzzy
 msgid "Delete current glyph"
 msgstr "ลบชั้นภาพปัจจุบัน"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1452
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1456
 msgid "Glyph list view"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1458
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1462
 msgid "Glyph grid view"
-msgstr ""
-
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1537
-msgid "Add kerning pair"
 msgstr ""
 
 #: ../src/ui/dialog/svg-fonts-dialog.cpp:1541
 #, fuzzy
+msgctxt "Undo"
+msgid "Add kerning pair"
+msgstr "สร้างรูปสี่เหลี่ยม"
+
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1545
+#, fuzzy
 msgid "Add pair"
 msgstr "เพิ่มชั้นภาพ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1544
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1548
 #, fuzzy
 msgid "Remove pair"
 msgstr "พารามิเตอร์"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1548
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1552
 #, fuzzy
 msgid "Select glyphs:"
 msgstr "ลบข้อความ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1555
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1559
 #, fuzzy
 msgid "First glyph"
 msgstr "ที่เลือกครั้งแรก"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1556
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1560
 #, fuzzy
 msgid "Second glyph"
 msgstr "แยกพาธ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1566
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1570
 #, fuzzy
 msgid "Kerning value:"
 msgstr "ล้างค่า"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1633
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1637
 #, fuzzy
+msgctxt "Undo"
 msgid "Set font family"
 msgstr "ตระกูลแบบอักษร"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1642
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1646
 #, fuzzy
 msgid "font"
 msgstr "แบบอักษร"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1656
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1660
 #, fuzzy
+msgctxt "Undo"
 msgid "Add font"
 msgstr "เพิ่มชั้นภาพ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1677
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1681
 #, fuzzy
 msgid "_Fonts"
 msgstr "แบบอักษร"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1687
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1691
 #, fuzzy
+msgctxt "Undo"
 msgid "Set SVG font name"
 msgstr "ตั้งค่าคุณลักษณะ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1695
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1699
 #, fuzzy
 msgid "_Global settings"
 msgstr "แนวการวางหน้า:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1696
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1700
 msgid "_Glyphs"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1697
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1701
 #, fuzzy
 msgid "_Kerning"
 msgstr "_งานวาด"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1713
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1714
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1717
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1718
 #, fuzzy
 msgid "Sample text"
 msgstr "_สัดส่วน"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1718
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1722
 #, fuzzy
 msgid "Preview text:"
 msgstr "แสดงตัวอย่าง"
@@ -32710,8 +33301,11 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/dialog/symbols.cpp:696
+#, fuzzy
+#| msgid "Search for symbol"
+msgctxt "Undo"
 msgid "Group from symbol"
-msgstr ""
+msgstr "ค้นหาสัญลักษณ์"
 
 #: ../src/ui/dialog/symbols.cpp:967 ../src/ui/dialog/symbols.cpp:986
 #, fuzzy
@@ -32730,6 +33324,7 @@ msgstr "AaBbCcIiPpQq12369$€¢?.;/() วิญญูมุ่งรู้พิ
 #: ../src/ui/dialog/text-edit.cpp:522 ../src/ui/dialog/text-edit.cpp:525
 #: ../src/ui/tools/text-tool.cpp:1431
 #, fuzzy
+msgctxt "Undo"
 msgid "Set text style"
 msgstr "รูปแ_บบเส้น"
 
@@ -32942,8 +33537,10 @@ msgid "Transform matrix is singular, <b>not used</b>."
 msgstr ""
 
 #: ../src/ui/dialog/transformation.cpp:959
+#, fuzzy
+msgctxt "Undo"
 msgid "Edit transformation matrix"
-msgstr ""
+msgstr "ข้อมูล"
 
 #: ../src/ui/dialog/transformation.cpp:1037
 #, fuzzy
@@ -32972,59 +33569,67 @@ msgstr "ข้อความแนวตั้ง"
 
 #: ../src/ui/dialog/xml-tree.cpp:592
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+msgctxt "Undo/XML Editor"
 msgid "Create new element node"
 msgstr "สร้างชั้นภาพใหม่"
 
 #: ../src/ui/dialog/xml-tree.cpp:607
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+msgctxt "Undo/XML Editor"
 msgid "Create new text node"
 msgstr "โหนดข้อความใหม่"
 
 #: ../src/ui/dialog/xml-tree.cpp:625
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+#| msgid "Duplicate node"
+msgctxt "Undo/XML Editor"
 msgid "Duplicate node"
 msgstr "ทำซ้ำโหนด"
 
 #: ../src/ui/dialog/xml-tree.cpp:652
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+#| msgid "Delete node"
+msgctxt "Undo/XML Editor"
 msgid "Delete node"
 msgstr "ลบโหนด"
 
 #: ../src/ui/dialog/xml-tree.cpp:676
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+#| msgid "Raise node"
+msgctxt "Undo/XML Editor"
 msgid "Raise node"
-msgstr "เลื่อน"
+msgstr "ยกโหนดขึ้น"
 
 #: ../src/ui/dialog/xml-tree.cpp:697
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+#| msgid "Lower node"
+msgctxt "Undo/XML Editor"
 msgid "Lower node"
-msgstr "ปิดพาธย่อย"
+msgstr "ลดโหนดลง"
 
 #: ../src/ui/dialog/xml-tree.cpp:731
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+#| msgid "Indent node"
+msgctxt "Undo/XML Editor"
 msgid "Indent node"
-msgstr "ปิดพาธย่อย"
+msgstr "ร่นโหนด"
 
 #: ../src/ui/dialog/xml-tree.cpp:758
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+#| msgid "Unindent node"
+msgctxt "Undo/XML Editor"
 msgid "Unindent node"
-msgstr "ปิดพาธย่อย"
+msgstr "เลิกร่นโหนด"
 
 #: ../src/ui/drag-and-drop.cpp:238
 #, fuzzy
+msgctxt "Undo"
 msgid "Drop color on gradient"
 msgstr "คัดลอกสี"
 
 #: ../src/ui/drag-and-drop.cpp:278 ../src/ui/widget/selected-style.cpp:182
 #, fuzzy
+msgctxt "Undo"
 msgid "Drop color"
 msgstr "คัดลอกสี"
 
@@ -33033,16 +33638,20 @@ msgid "Could not parse SVG data"
 msgstr ""
 
 #: ../src/ui/drag-and-drop.cpp:319
+#, fuzzy
+msgctxt "Undo"
 msgid "Drop SVG"
-msgstr ""
+msgstr "คัดลอกสี"
 
 #: ../src/ui/drag-and-drop.cpp:334
 #, fuzzy
+msgctxt "Undo"
 msgid "Drop Symbol"
 msgstr "คัดลอกสี"
 
 #: ../src/ui/drag-and-drop.cpp:351
 #, fuzzy
+msgctxt "Undo"
 msgid "Drop bitmap image"
 msgstr "นำเข้าบิตแมปเป็น <image>"
 
@@ -33062,6 +33671,7 @@ msgstr "_ปล่อย"
 
 #: ../src/ui/knot/knot-holder.cpp:197
 #, fuzzy
+msgctxt "Undo"
 msgid "Change handle"
 msgstr "สร้างรูปสี่เหลี่ยม"
 
@@ -33560,12 +34170,13 @@ msgstr ""
 
 #: ../src/ui/shape-editor-knotholders.cpp:2440
 #, fuzzy
+msgctxt "Undo"
 msgid "Modify textpath startOffset"
 msgstr "ลากเส้นโค้ง"
 
 #: ../src/ui/shape-editor-knotholders.cpp:2461
-#: ../src/ui/widget/textpath-popover.cpp:78
 #, fuzzy
+msgctxt "Undo"
 msgid "Change textpath side"
 msgstr "สร้างรูปก้นหอย"
 
@@ -33618,17 +34229,21 @@ msgid "Select a filename for export"
 msgstr "เลือกชื่อแฟ้มสำหรับการส่งออก"
 
 #: ../src/ui/tool/curve-drag-point.cpp:133
+#, fuzzy
+#| msgid "Drag curve"
+msgctxt "Undo"
 msgid "Drag curve"
 msgstr "ลากเส้นโค้ง"
 
 #: ../src/ui/tool/curve-drag-point.cpp:177
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove segment"
 msgstr "ลบออก"
 
 #: ../src/ui/tool/curve-drag-point.cpp:181
-#: ../src/ui/tool/multi-path-manipulator.cpp:318
 #, fuzzy
+msgctxt "Undo"
 msgid "Straighten segments"
 msgstr "ลบเส้น"
 
@@ -33676,111 +34291,6 @@ msgid ""
 "node, click to select (more: Alt, Shift, Ctrl+Alt)"
 msgstr ""
 
-#: ../src/ui/tool/multi-path-manipulator.cpp:310
-#, fuzzy
-msgid "Retract handles"
-msgstr "หมุนโหนด"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:310 ../src/ui/tool/node.cpp:374
-#: ../src/ui/tool/node.cpp:397
-msgid "Change node type"
-msgstr "เปลี่ยนชนิดโหนด"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:320
-#, fuzzy
-msgid "Make segments curves"
-msgstr "ทำเส้นที่เลือกให้เป็นเส้นโค้ง"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:328
-#: ../src/ui/tool/multi-path-manipulator.cpp:342
-msgid "Add nodes"
-msgstr "เพิ่มโหนด"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:334
-#, fuzzy
-msgid "Add extremum nodes"
-msgstr "เพิ่มโหนด"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:349
-#, fuzzy
-msgid "Duplicate nodes"
-msgstr "ทำซ้ำโหนด"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:357
-#, fuzzy
-msgid "Copy nodes"
-msgstr "เลื่อนโหนด"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:420
-msgid "Join nodes"
-msgstr "เชื่อมโหนด"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:427
-#, fuzzy
-msgid "Break nodes"
-msgstr "เลื่อนโหนด"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:442
-msgid "Delete nodes"
-msgstr "ลบโหนด"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:807
-msgid "Move nodes"
-msgstr "เลื่อนโหนด"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:810
-msgid "Move nodes horizontally"
-msgstr "เลื่อนโหนดตามแนวนอน"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:814
-msgid "Move nodes vertically"
-msgstr "เลื่อนโหนดตามแนวตั้ง"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:818
-#: ../src/ui/tool/multi-path-manipulator.cpp:821
-msgid "Rotate nodes"
-msgstr "หมุนโหนด"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:825
-#: ../src/ui/tool/multi-path-manipulator.cpp:831
-#, fuzzy
-msgid "Scale nodes uniformly"
-msgstr "ย่อ-ขยายโหนด"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:828
-msgid "Scale nodes"
-msgstr "ย่อ-ขยายโหนด"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:835
-#, fuzzy
-msgid "Scale nodes horizontally"
-msgstr "เลื่อนโหนดตามแนวนอน"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:839
-#, fuzzy
-msgid "Scale nodes vertically"
-msgstr "เลื่อนโหนดตามแนวตั้ง"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:843
-#, fuzzy
-msgid "Skew nodes horizontally"
-msgstr "เลื่อนโหนดตามแนวนอน"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:847
-#, fuzzy
-msgid "Skew nodes vertically"
-msgstr "เลื่อนโหนดตามแนวตั้ง"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:851
-#, fuzzy
-msgid "Flip nodes horizontally"
-msgstr "พลิกตามแนวนอน"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:854
-#, fuzzy
-msgid "Flip nodes vertically"
-msgstr "พลิกตามแนวตั้ง"
-
 #: ../src/ui/tool/node.cpp:336
 #, fuzzy
 msgid "Corner node handle"
@@ -33800,6 +34310,13 @@ msgstr "ยึดเข้ากับโ_หนดของวัตถุ"
 #, fuzzy
 msgid "Auto-smooth node handle"
 msgstr "เชื่อมโหนด"
+
+#: ../src/ui/tool/node.cpp:374 ../src/ui/tool/node.cpp:397
+#, fuzzy
+#| msgid "Change node type"
+msgctxt "Undo"
+msgid "Change node type"
+msgstr "เปลี่ยนชนิดโหนด"
 
 #: ../src/ui/tool/node.cpp:623
 #, fuzzy
@@ -34023,38 +34540,6 @@ msgstr "เชื่อมโหนด"
 msgid "Auto-smooth node"
 msgstr "เชื่อมโหนด"
 
-#: ../src/ui/tool/path-manipulator.cpp:277
-msgid "Add node"
-msgstr "เพิ่มโหนด"
-
-#: ../src/ui/tool/path-manipulator.cpp:951
-#, fuzzy
-msgid "Scale handle"
-msgstr "ย่อ-ขยายโหนด"
-
-#: ../src/ui/tool/path-manipulator.cpp:975
-#, fuzzy
-msgid "Rotate handle"
-msgstr "หมุนโหนด"
-
-#: ../src/ui/tool/path-manipulator.cpp:1657 ../share/ui/dialog-xml.glade:61
-msgid "Delete node"
-msgstr "ลบโหนด"
-
-#: ../src/ui/tool/path-manipulator.cpp:1665
-#, fuzzy
-msgid "Cycle node type"
-msgstr "เปลี่ยนชนิดโหนด"
-
-#: ../src/ui/tool/path-manipulator.cpp:1680
-#, fuzzy
-msgid "Drag handle"
-msgstr "สร้างรูปสี่เหลี่ยม"
-
-#: ../src/ui/tool/path-manipulator.cpp:1689
-msgid "Retract handle"
-msgstr ""
-
 #: ../src/ui/tool/transform-handle-set.cpp:188
 #, fuzzy
 msgctxt "Transform handle tip"
@@ -34175,21 +34660,25 @@ msgid "<b>Rotation center</b>: drag to change the origin of transforms"
 msgstr ""
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:233
+msgctxt "Undo"
 msgid "Ellipse: Change radius"
 msgstr ""
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:270
+#, fuzzy
+msgctxt "Undo"
 msgid "Arc: Change start/end"
-msgstr ""
+msgstr "เปลี่ยนชนิดโหนด"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:318
 #, fuzzy
+msgctxt "Undo"
 msgid "Arc: Change arc type"
 msgstr "เปลี่ยนชนิดโหนด"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:365 ../src/ui/toolbar/rect-toolbar.cpp:275
 #: ../src/ui/toolbar/spiral-toolbar.cpp:204
-#: ../src/ui/toolbar/star-toolbar.cpp:438 ../share/ui/toolbar-arc.ui:32
+#: ../src/ui/toolbar/star-toolbar.cpp:441 ../share/ui/toolbar-arc.ui:32
 #: ../share/ui/toolbar-gradient.ui:16 ../share/ui/toolbar-mesh.ui:22
 #: ../share/ui/toolbar-rect.ui:30 ../share/ui/toolbar-spiral.ui:26
 #: ../share/ui/toolbar-star.ui:44
@@ -34198,13 +34687,9 @@ msgstr "<b>ใหม่:</b>"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:365 ../src/ui/toolbar/rect-toolbar.cpp:275
 #: ../src/ui/toolbar/spiral-toolbar.cpp:204
-#: ../src/ui/toolbar/star-toolbar.cpp:438
+#: ../src/ui/toolbar/star-toolbar.cpp:441
 msgid "<b>Change:</b>"
 msgstr "<b>เปลี่ยน:</b>"
-
-#: ../src/ui/toolbar/box3d-toolbar.cpp:181
-msgid "3D Box: Change perspective (angle of infinite axis)"
-msgstr ""
 
 #: ../src/ui/toolbar/calligraphy-toolbar.cpp:93
 #: ../src/ui/toolbar/eraser-toolbar.cpp:73
@@ -34365,29 +34850,6 @@ msgstr ""
 msgid "No preset"
 msgstr "แสดงตัวอย่าง"
 
-#: ../src/ui/toolbar/connector-toolbar.cpp:177
-msgid "Set connector type: orthogonal"
-msgstr ""
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:177
-msgid "Set connector type: polyline"
-msgstr ""
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:213
-#, fuzzy
-msgid "Change connector curvature"
-msgstr "สร้างเส้นเชื่อม"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:254
-#, fuzzy
-msgid "Change connector spacing"
-msgstr "สร้างเส้นเชื่อม"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:272
-#, fuzzy
-msgid "Arrange connector network"
-msgstr "กำลังสร้างเส้นเชื่อมใหม่"
-
 #: ../src/ui/toolbar/eraser-toolbar.cpp:72
 #, fuzzy
 msgid "(no width)"
@@ -34421,18 +34883,21 @@ msgstr ""
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:481
 #, fuzzy
+msgctxt "Undo"
 msgid "Assign gradient to object"
 msgstr "จัดเรียงและกระจายวัตถุ"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:519
 #: ../src/ui/widget/gradient-editor.cpp:325
 #, fuzzy
+msgctxt "Undo"
 msgid "Set gradient repeat"
 msgstr "สร้างการไล่ระดับสีในสีพื้น"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:616
 #: ../src/ui/widget/gradient-editor.cpp:448
 #, fuzzy
+msgctxt "Undo"
 msgid "Change gradient stop offset"
 msgstr "เปลี่ยนชนิดเส้น"
 
@@ -34508,6 +34973,7 @@ msgstr ""
 
 #: ../src/ui/toolbar/mesh-toolbar.cpp:381
 #, fuzzy
+msgctxt "Undo"
 msgid "Set mesh type"
 msgstr "รูปแ_บบเส้น"
 
@@ -34524,6 +34990,7 @@ msgstr ""
 #: ../src/ui/toolbar/page-toolbar.cpp:160
 #: ../src/ui/toolbar/page-toolbar.cpp:319
 #, fuzzy
+msgctxt "Undo"
 msgid "Resize Page"
 msgstr "ค้นหาภาพ"
 
@@ -34534,17 +35001,20 @@ msgstr "แนวการวางหน้า:"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:249
 #, fuzzy
+msgctxt "Undo"
 msgid "Relabel Page"
 msgstr "สร้างรูปสี่เหลี่ยม"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:263
 #, fuzzy
+msgctxt "Undo"
 msgid "Edit page bleed"
 msgstr "_ขนาดหน้า:"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:278
 #: ../src/ui/toolbar/page-toolbar.cpp:296
 #, fuzzy
+msgctxt "Undo"
 msgid "Edit page margin"
 msgstr "มุมซ้าย"
 
@@ -34620,11 +35090,13 @@ msgstr "ไม่มน"
 
 #: ../src/ui/toolbar/rect-toolbar.cpp:231
 #, fuzzy
+msgctxt "Undo"
 msgid "Change rectangle"
 msgstr "สร้างรูปสี่เหลี่ยม"
 
 #: ../src/ui/toolbar/select-toolbar.cpp:279
 #, fuzzy
+msgctxt "Undo"
 msgid "Transform by toolbar"
 msgstr "แปลงลักษณะแพทเทิร์น"
 
@@ -34723,6 +35195,7 @@ msgstr ""
 
 #: ../src/ui/toolbar/spiral-toolbar.cpp:174
 #, fuzzy
+msgctxt "Undo"
 msgid "Change spiral"
 msgstr "สร้างรูปก้นหอย"
 
@@ -34879,35 +35352,45 @@ msgstr "สุ่ม:"
 msgid "strongly randomized"
 msgstr "สุ่ม:"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:237
+#: ../src/ui/toolbar/star-toolbar.cpp:239
 #, fuzzy
+msgctxt "Undo"
 msgid "Make polygon"
 msgstr "รูปหลายเหลี่ยม"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:237
+#: ../src/ui/toolbar/star-toolbar.cpp:239
 #, fuzzy
+msgctxt "Undo"
 msgid "Make star"
 msgstr "บานเย็น"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:270
-msgid "Star: Change number of corners"
-msgstr ""
-
-#: ../src/ui/toolbar/star-toolbar.cpp:310
+#: ../src/ui/toolbar/star-toolbar.cpp:273
 #, fuzzy
+msgctxt "Undo"
+msgid "Star: Change number of corners"
+msgstr "จำนวนแถว"
+
+#: ../src/ui/toolbar/star-toolbar.cpp:313
+#, fuzzy
+msgctxt "Undo"
 msgid "Star: Change spoke ratio"
 msgstr "แนวการวางหน้า:"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:339
-msgid "Star: Change rounding"
-msgstr ""
-
-#: ../src/ui/toolbar/star-toolbar.cpp:368
-msgid "Star: Change randomization"
-msgstr ""
-
-#: ../src/ui/toolbar/star-toolbar.cpp:416
+#: ../src/ui/toolbar/star-toolbar.cpp:342
 #, fuzzy
+msgctxt "Undo"
+msgid "Star: Change rounding"
+msgstr "ไม่มน"
+
+#: ../src/ui/toolbar/star-toolbar.cpp:371
+#, fuzzy
+msgctxt "Undo"
+msgid "Star: Change randomization"
+msgstr "แนวการวางหน้า:"
+
+#: ../src/ui/toolbar/star-toolbar.cpp:419
+#, fuzzy
+msgctxt "Undo"
 msgid "Star: Reset to defaults"
 msgstr "ตั้งเป็นค่าปริยาย"
 
@@ -34958,7 +35441,7 @@ msgid "Font style"
 msgstr "ขนาดอักษร"
 
 #: ../src/ui/toolbar/text-toolbar.cpp:303
-#: ../src/ui/toolbar/text-toolbar.cpp:1575
+#: ../src/ui/toolbar/text-toolbar.cpp:1569
 #: ../src/ui/widget/font-selector.cpp:38 ../src/ui/widget/font-selector.cpp:232
 #: ../share/ui/font-list.glade:418 ../share/ui/font-list.glade:620
 #: ../share/ui/object-attributes.glade:768
@@ -34971,74 +35454,93 @@ msgstr "ขนาดอักษร:"
 msgid "Font Size"
 msgstr "ขนาดอักษร"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:507
-msgid "Text: Change font family"
-msgstr ""
-
-#: ../src/ui/toolbar/text-toolbar.cpp:571
-msgid "Text: Change font size"
-msgstr ""
-
-#: ../src/ui/toolbar/text-toolbar.cpp:602
+#: ../src/ui/toolbar/text-toolbar.cpp:503
 #, fuzzy
+msgctxt "Undo"
+msgid "Text: Change font family"
+msgstr "เปลี่ยนชนิดเส้น"
+
+#: ../src/ui/toolbar/text-toolbar.cpp:567
+#, fuzzy
+msgctxt "Undo"
+msgid "Text: Change font size"
+msgstr "เปลี่ยนชนิดเส้น"
+
+#: ../src/ui/toolbar/text-toolbar.cpp:596
+#, fuzzy
+msgctxt "Undo"
 msgid "Text: Change font style"
 msgstr "เปลี่ยนชนิดเส้น"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:680
-msgid "Text: Change superscript or subscript"
-msgstr ""
-
-#: ../src/ui/toolbar/text-toolbar.cpp:842
-msgid "Text: Change alignment"
-msgstr ""
-
-#: ../src/ui/toolbar/text-toolbar.cpp:876
+#: ../src/ui/toolbar/text-toolbar.cpp:674
 #, fuzzy
+msgctxt "Undo"
+msgid "Text: Change superscript or subscript"
+msgstr "แนวการวางหน้า:"
+
+#: ../src/ui/toolbar/text-toolbar.cpp:836
+#, fuzzy
+msgctxt "Undo"
+msgid "Text: Change alignment"
+msgstr "แนวการวางหน้า:"
+
+#: ../src/ui/toolbar/text-toolbar.cpp:870
+#, fuzzy
+msgctxt "Undo"
 msgid "Text: Change writing mode"
 msgstr "แนวการวางหน้า:"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:911
+#: ../src/ui/toolbar/text-toolbar.cpp:905
 #, fuzzy
+msgctxt "Undo"
 msgid "Text: Change orientation"
 msgstr "แนวการวางหน้า:"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:942
+#: ../src/ui/toolbar/text-toolbar.cpp:936
 #, fuzzy
+msgctxt "Undo"
 msgid "Text: Change direction"
 msgstr "แนวการวางหน้า:"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1036
+#: ../src/ui/toolbar/text-toolbar.cpp:1030
 #, fuzzy
+msgctxt "Undo"
 msgid "Text: Change line-height"
 msgstr "แนวการวางหน้า:"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1254
+#: ../src/ui/toolbar/text-toolbar.cpp:1248
 #, fuzzy
+msgctxt "Undo"
 msgid "Text: Change line-height unit"
 msgstr "แนวการวางหน้า:"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1294
+#: ../src/ui/toolbar/text-toolbar.cpp:1288
 #, fuzzy
+msgctxt "Undo"
 msgid "Text: Change word-spacing"
 msgstr "แนวการวางหน้า:"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1319
+#: ../src/ui/toolbar/text-toolbar.cpp:1313
 #, fuzzy
+msgctxt "Undo"
 msgid "Text: Change letter-spacing"
 msgstr "ตั้งค่าระยะห่าง:"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1349
+#: ../src/ui/toolbar/text-toolbar.cpp:1343
 #, fuzzy
+msgctxt "Undo"
 msgid "Text: Change dx (kern)"
 msgstr "เปลี่ยนชนิดเส้น"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1377
+#: ../src/ui/toolbar/text-toolbar.cpp:1371
 #, fuzzy
+msgctxt "Undo"
 msgid "Text: Change dy"
 msgstr "เปลี่ยนชนิดเส้น"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1405
+#: ../src/ui/toolbar/text-toolbar.cpp:1399
 #, fuzzy
+msgctxt "Undo"
 msgid "Text: Change rotate"
 msgstr "เปลี่ยนชนิดเส้น"
 
@@ -35122,8 +35624,18 @@ msgstr ""
 "ถ้าต้องการหมุนรอบมุมตรงข้าม"
 
 #: ../src/ui/tools/arc-tool.cpp:391
+#, fuzzy
+#| msgid "Create ellipse"
+msgctxt "Undo"
 msgid "Create ellipse"
 msgstr "สร้างวงรี"
+
+#: ../src/ui/tools/booleans-tool.cpp:107
+#, fuzzy
+#| msgid "Shapes"
+msgctxt "Undo"
+msgid "Built Shapes"
+msgstr "รูปร่าง"
 
 #: ../src/ui/tools/booleans-tool.cpp:116
 msgid "You must select some objects to use the Shape Builder tool."
@@ -35136,6 +35648,9 @@ msgstr "ตัวสร้างรูปร่างต้องการให
 #: ../src/ui/tools/box3d-tool.cpp:296 ../src/ui/tools/box3d-tool.cpp:302
 #: ../src/ui/tools/box3d-tool.cpp:308 ../src/ui/tools/box3d-tool.cpp:314
 #: ../src/ui/tools/box3d-tool.cpp:320 ../src/ui/tools/box3d-tool.cpp:326
+#, fuzzy
+#| msgid "Change perspective (angle of PLs)"
+msgctxt "Undo"
 msgid "Change perspective (angle of PLs)"
 msgstr "เปลี่ยนทัศนมิติ (มุมของเส้นขนาน)"
 
@@ -35144,6 +35659,9 @@ msgid "<b>3D Box</b>; with <b>Shift</b> to extrude along the Z axis"
 msgstr "<b>กล่อง 3 มิติ</b> ด้วยการกด <b>Shift</b> เพื่อให้โผล่ออกมาตามแกน Z"
 
 #: ../src/ui/tools/box3d-tool.cpp:506
+#, fuzzy
+#| msgid "Create 3D box"
+msgctxt "Undo"
 msgid "Create 3D box"
 msgstr "สร้างกล่อง 3 มิติ"
 
@@ -35169,6 +35687,9 @@ msgid "<b>Drawing</b> a calligraphic stroke"
 msgstr "<b>วาด</b>เส้นการเขียนตัวอักษร"
 
 #: ../src/ui/tools/calligraphic-tool.cpp:883
+#, fuzzy
+#| msgid "Draw calligraphic stroke"
+msgctxt "Undo"
 msgid "Draw calligraphic stroke"
 msgstr "วาดเส้นการเขียนตัวอักษร"
 
@@ -35181,10 +35702,16 @@ msgid "Connector endpoint drag cancelled."
 msgstr "การลากจุดปลายเส้นเชื่อมถูกยกเลิก"
 
 #: ../src/ui/tools/connector-tool.cpp:712
+#, fuzzy
+#| msgid "Reroute connector"
+msgctxt "Undo"
 msgid "Reroute connector"
 msgstr "จัดเส้นทางของเส้นเชื่อมใหม่"
 
 #: ../src/ui/tools/connector-tool.cpp:856
+#, fuzzy
+#| msgid "Create connector"
+msgctxt "Undo"
 msgid "Create connector"
 msgstr "สร้างเส้นเชื่อม"
 
@@ -35204,15 +35731,24 @@ msgstr "<b>จุดปลายเส้นเชื่อม</b>: ลากเ
 msgid "Select <b>at least one non-connector object</b>."
 msgstr "เลือก <b>วัตถุที่ไม่ใช่เส้นเชื่อมอย่างน้อยหนึ่งชิ้น</b>"
 
-#: ../src/ui/tools/connector-tool.cpp:1232 ../share/ui/toolbar-connector.ui:30
+#: ../src/ui/tools/connector-tool.cpp:1232
+#, fuzzy
+#| msgid "Make connectors avoid selected objects"
+msgctxt "Undo"
 msgid "Make connectors avoid selected objects"
 msgstr "ทำให้เส้นเชื่อมหลบวัตถุที่เลือก"
 
-#: ../src/ui/tools/connector-tool.cpp:1233 ../share/ui/toolbar-connector.ui:45
+#: ../src/ui/tools/connector-tool.cpp:1233
+#, fuzzy
+#| msgid "Make connectors ignore selected objects"
+msgctxt "Undo"
 msgid "Make connectors ignore selected objects"
 msgstr "ทำให้เส้นเชื่อมเพิกเฉยวัตถุที่เลือก"
 
 #: ../src/ui/tools/dropper-tool.cpp:271
+#, fuzzy
+#| msgid "Set picked color"
+msgctxt "Undo"
 msgid "Set picked color"
 msgstr "ตั้งค่าสีที่เลือก"
 
@@ -35248,6 +35784,9 @@ msgid "<b>Drawing</b> an eraser stroke"
 msgstr "<b>วาด</b>เส้นยางลบ"
 
 #: ../src/ui/tools/eraser-tool.cpp:426
+#, fuzzy
+#| msgid "Draw eraser stroke"
+msgctxt "Undo"
 msgid "Draw eraser stroke"
 msgstr "วาดเส้นยางลบ"
 
@@ -35319,10 +35858,16 @@ msgstr ""
 "ให้เรียกคืน ซูมออก และเติมใหม่อีกครั้ง"
 
 #: ../src/ui/tools/flood-tool.cpp:1004 ../src/ui/tools/flood-tool.cpp:1131
+#, fuzzy
+#| msgid "Fill bounded area"
+msgctxt "Undo"
 msgid "Fill bounded area"
 msgstr "เติมพื้นที่ที่ตีกรอบไว้"
 
 #: ../src/ui/tools/flood-tool.cpp:1021
+#, fuzzy
+#| msgid "Set style on object"
+msgctxt "Undo"
 msgid "Set style on object"
 msgstr "ตั้งค่าลักษณะให้กับวัตถุ"
 
@@ -35342,6 +35887,7 @@ msgstr ""
 
 #: ../src/ui/tools/freehand-base.cpp:797
 #, fuzzy
+msgctxt "Undo"
 msgid "Draw path"
 msgstr "แยกพาธ"
 
@@ -35352,6 +35898,7 @@ msgstr "กำลังสร้างพาธใหม่"
 
 #: ../src/ui/tools/freehand-base.cpp:930
 #, fuzzy
+msgctxt "Undo"
 msgid "Create single dot"
 msgstr "สร้าง_สำเนาเงา"
 
@@ -35402,11 +35949,13 @@ msgstr[0] ""
 
 #: ../src/ui/tools/gradient-tool.cpp:387
 #, fuzzy
+msgctxt "Undo"
 msgid "Simplify gradient"
 msgstr "การไล่ระดับสีแบบรัศมี"
 
 #: ../src/ui/tools/gradient-tool.cpp:437
 #, fuzzy
+msgctxt "Undo"
 msgid "Create default gradient"
 msgstr "สร้างและแก้ไขการไล่ระดับสี"
 
@@ -35453,19 +36002,23 @@ msgid "Base"
 msgstr ""
 
 #: ../src/ui/tools/measure-tool.cpp:675
+msgctxt "Undo"
 msgid "Add guides from measure tool"
 msgstr ""
 
 #: ../src/ui/tools/measure-tool.cpp:690
+msgctxt "Undo"
 msgid "Keep last measure on the canvas, for reference"
 msgstr ""
 
 #: ../src/ui/tools/measure-tool.cpp:709
 #, fuzzy
+msgctxt "Undo"
 msgid "Convert measure to items"
 msgstr "แปลงข้อความไปยังพาธ"
 
 #: ../src/ui/tools/measure-tool.cpp:752
+msgctxt "Undo"
 msgid "Add global measure line"
 msgstr ""
 
@@ -35578,43 +36131,53 @@ msgid_plural "<b>No</b> mesh handles selected out of %d on %d selected objects"
 msgstr[0] ""
 
 #: ../src/ui/tools/mesh-tool.cpp:225
+msgctxt "Undo"
 msgid "Split mesh row/column"
 msgstr ""
 
 #: ../src/ui/tools/mesh-tool.cpp:312
+#, fuzzy
+msgctxt "Undo"
 msgid "Toggled mesh path type."
-msgstr ""
+msgstr "รูปแ_บบเส้น"
 
 #: ../src/ui/tools/mesh-tool.cpp:317
+msgctxt "Undo"
 msgid "Approximated arc for mesh side."
 msgstr ""
 
 #: ../src/ui/tools/mesh-tool.cpp:322
+msgctxt "Undo"
 msgid "Toggled mesh tensors."
 msgstr ""
 
 #: ../src/ui/tools/mesh-tool.cpp:327
 #, fuzzy
+msgctxt "Undo"
 msgid "Smoothed mesh corner color."
 msgstr "เชื่อมโหนด"
 
 #: ../src/ui/tools/mesh-tool.cpp:332
 #, fuzzy
+msgctxt "Undo"
 msgid "Picked mesh corner color."
 msgstr "สีเส้นขอบของหน้า"
 
 #: ../src/ui/tools/mesh-tool.cpp:337
 #, fuzzy
+msgctxt "Undo"
 msgid "Inserted new row or column."
 msgstr "จำนวนคอลัมน์"
 
 #: ../src/ui/tools/mesh-tool.cpp:399
 #, fuzzy
+msgctxt "Undo"
 msgid "Fit mesh inside bounding box"
 msgstr "ลบคุณลักษณะ"
 
 #: ../src/ui/tools/mesh-tool.cpp:879
 #, fuzzy
+msgctxt "Undo"
 msgid "Create mesh"
 msgstr "สร้างและแก้ไขการไล่ระดับสี"
 
@@ -35689,7 +36252,7 @@ msgctxt "Node tool tip"
 msgid "Drag to select objects to edit"
 msgstr "แปลงวัตถุที่เลือกไปยังพาธ"
 
-#: ../src/ui/tools/pages-tool.cpp:54 ../src/ui/tools/pages-tool.cpp:260
+#: ../src/ui/tools/pages-tool.cpp:54
 #, fuzzy
 msgid "Resize page"
 msgstr "ลบข้อความ"
@@ -35706,8 +36269,34 @@ msgstr "สร้างวงรี"
 
 #: ../src/ui/tools/pages-tool.cpp:234
 #, fuzzy
+msgctxt "Undo"
 msgid "Move page offset"
 msgstr "ปกติ"
+
+#: ../src/ui/tools/pages-tool.cpp:260
+#, fuzzy
+msgctxt "Undo"
+msgid "Resize page"
+msgstr "ลบข้อความ"
+
+#: ../src/ui/tools/pages-tool.cpp:295
+#, fuzzy
+msgctxt "Undo"
+msgid "Adjust page margin"
+msgstr "มุมซ้าย"
+
+#: ../src/ui/tools/pages-tool.cpp:412
+#, fuzzy
+msgctxt "Undo"
+msgid "Move page position"
+msgstr "ปกติ"
+
+#: ../src/ui/tools/pages-tool.cpp:416
+#, fuzzy
+#| msgid "Create a new page"
+msgctxt "Undo"
+msgid "Create new drawn page"
+msgstr "สร้างหน้ากระดาษใหม่"
 
 #: ../src/ui/tools/pen-tool.cpp:146 ../src/ui/tools/pencil-tool.cpp:482
 msgid "Drawing cancelled"
@@ -35887,6 +36476,9 @@ msgstr ""
 "ถ้าต้องการหมุนรอบมุมตรงข้าม"
 
 #: ../src/ui/tools/rect-tool.cpp:391
+#, fuzzy
+#| msgid "Create rectangle"
+msgctxt "Undo"
 msgid "Create rectangle"
 msgstr "สร้างรูปสี่เหลี่ยม"
 
@@ -36015,6 +36607,7 @@ msgstr "<b>รูปก้นหอย</b>: รัศมี %s, มุม %5g&#1
 
 #: ../src/ui/tools/spiral-tool.cpp:344
 #, fuzzy
+msgctxt "Undo"
 msgid "Create spiral"
 msgstr "สร้างรูปก้นหอย"
 
@@ -36057,16 +36650,19 @@ msgstr "<b>ไม่มีอะไร</b> ถูกลบ"
 
 #: ../src/ui/tools/spray-tool.cpp:1300
 #, fuzzy
+msgctxt "Undo"
 msgid "Spray with copies"
 msgstr "ช่องว่างระหว่างบรรทัด"
 
 #: ../src/ui/tools/spray-tool.cpp:1303
 #, fuzzy
+msgctxt "Undo"
 msgid "Spray with clones"
 msgstr "ค้นหาสำเนาเงา"
 
 #: ../src/ui/tools/spray-tool.cpp:1306
 #, fuzzy
+msgctxt "Undo"
 msgid "Spray in single path"
 msgstr "กำลังสร้างพาธใหม่"
 
@@ -36088,11 +36684,20 @@ msgstr "<b>รูปดาว</b>: รัศมี %s, มุม %5g&#176;; ก�
 
 #: ../src/ui/tools/star-tool.cpp:357
 #, fuzzy
+msgctxt "Undo"
 msgid "Create star"
 msgstr "สร้างบิตแมป"
 
+#: ../src/ui/tools/text-tool.cpp:165
+#, fuzzy
+#| msgid "Delete text"
+msgctxt "Undo"
+msgid "Delete text"
+msgstr "ลบข้อความ"
+
 #: ../src/ui/tools/text-tool.cpp:277
 #, fuzzy
+msgctxt "Undo"
 msgid "Create text"
 msgstr "ลบข้อความ"
 
@@ -36101,8 +36706,10 @@ msgid "Non-printable character"
 msgstr ""
 
 #: ../src/ui/tools/text-tool.cpp:317
+#, fuzzy
+msgctxt "Undo"
 msgid "Insert Unicode character"
-msgstr ""
+msgstr "<b>ข้อความไหล</b> (%d อักขระ)"
 
 #: ../src/ui/tools/text-tool.cpp:349
 #, fuzzy, c-format
@@ -36134,6 +36741,9 @@ msgid "Flowed text is created."
 msgstr "สร้างข้อความไหลแล้ว"
 
 #: ../src/ui/tools/text-tool.cpp:571
+#, fuzzy
+#| msgid "Create flowed text"
+msgctxt "Undo"
 msgid "Create flowed text"
 msgstr "สร้างข้อความไหล"
 
@@ -36152,73 +36762,99 @@ msgid "No-break space"
 msgstr ""
 
 #: ../src/ui/tools/text-tool.cpp:710
+#, fuzzy
+msgctxt "Undo"
 msgid "Insert no-break space"
-msgstr ""
+msgstr "ปิดพาธย่อย"
 
 #: ../src/ui/tools/text-tool.cpp:759
+#, fuzzy
+msgctxt "Undo"
 msgid "Make bold"
-msgstr ""
+msgstr "รูปหลายเหลี่ยม"
 
 #: ../src/ui/tools/text-tool.cpp:789
+#, fuzzy
+msgctxt "Undo"
 msgid "Make italic"
-msgstr ""
+msgstr "บานเย็น"
 
 #: ../src/ui/tools/text-tool.cpp:832
 #, fuzzy
+msgctxt "Undo"
 msgid "New line"
 msgstr "เรียงกึ่งกลาง"
 
 #: ../src/ui/tools/text-tool.cpp:874
+#, fuzzy
+msgctxt "Undo"
 msgid "Backspace"
-msgstr ""
+msgstr "_พื้นหลัง:"
 
 #: ../src/ui/tools/text-tool.cpp:927
+#, fuzzy
+msgctxt "Undo"
 msgid "Kern to the left"
-msgstr ""
+msgstr "ความยาว:"
 
 #: ../src/ui/tools/text-tool.cpp:954
+#, fuzzy
+#| msgid "Left to right"
+msgctxt "Undo"
 msgid "Kern to the right"
-msgstr ""
+msgstr "ซ้ายไปขวา"
 
 #: ../src/ui/tools/text-tool.cpp:981
+#, fuzzy
+msgctxt "Undo"
 msgid "Kern up"
-msgstr ""
+msgstr "_งานวาด"
 
 #: ../src/ui/tools/text-tool.cpp:1008
+#, fuzzy
+msgctxt "Undo"
 msgid "Kern down"
-msgstr ""
+msgstr "_งานวาด"
 
 #: ../src/ui/tools/text-tool.cpp:1092
 #, fuzzy
-msgid "Rotate counterclockwise"
+msgctxt "Undo"
+msgid "Rotate counter-clockwise"
 msgstr "หมุนส่วนที่เลือก 90&#176; ทวนเข็มนาฬิกา"
 
 #: ../src/ui/tools/text-tool.cpp:1113
 #, fuzzy
+msgctxt "Undo"
 msgid "Rotate clockwise"
 msgstr "หมุนโหนด"
 
 #: ../src/ui/tools/text-tool.cpp:1131
 #, fuzzy
+msgctxt "Undo"
 msgid "Contract line spacing"
 msgstr "ระยะห่างบรรทัด:"
 
 #: ../src/ui/tools/text-tool.cpp:1138
+#, fuzzy
+msgctxt "Undo"
 msgid "Contract letter spacing"
-msgstr ""
+msgstr "ระยะห่างบรรทัด:"
 
 #: ../src/ui/tools/text-tool.cpp:1157
 #, fuzzy
+msgctxt "Undo"
 msgid "Expand line spacing"
 msgstr "ระยะห่างบรรทัด:"
 
 #: ../src/ui/tools/text-tool.cpp:1164
 #, fuzzy
+msgctxt "Undo"
 msgid "Expand letter spacing"
 msgstr "ตั้งค่าระยะห่าง:"
 
 #: ../src/ui/tools/text-tool.cpp:1299
 #, fuzzy
+msgctxt "Undo"
 msgid "Paste text"
 msgstr "วางรูปแบบ"
 
@@ -36476,60 +37112,79 @@ msgstr ""
 
 #: ../src/ui/tools/tweak-tool.cpp:1102
 #, fuzzy
+msgctxt "Undo"
 msgid "Move tweak"
 msgstr "เลื่อนไปที่:"
 
 #: ../src/ui/tools/tweak-tool.cpp:1105
+#, fuzzy
+msgctxt "Undo"
 msgid "Move in/out tweak"
-msgstr ""
+msgstr "เลื่อนโหนด"
 
 #: ../src/ui/tools/tweak-tool.cpp:1108
 #, fuzzy
+msgctxt "Undo"
 msgid "Move jitter tweak"
 msgstr "พารามิเตอร์"
 
 #: ../src/ui/tools/tweak-tool.cpp:1111
 #, fuzzy
+msgctxt "Undo"
 msgid "Scale tweak"
 msgstr "_สัดส่วน"
 
 #: ../src/ui/tools/tweak-tool.cpp:1114
 #, fuzzy
+msgctxt "Undo"
 msgid "Rotate tweak"
 msgstr "หมุนโหนด"
 
 #: ../src/ui/tools/tweak-tool.cpp:1117
 #, fuzzy
+msgctxt "Undo"
 msgid "Duplicate/delete tweak"
 msgstr "ทำซ้ำวัตถุที่เลือก"
 
 #: ../src/ui/tools/tweak-tool.cpp:1120
+#, fuzzy
+msgctxt "Undo"
 msgid "Push path tweak"
-msgstr ""
+msgstr "แยกพาธ"
 
 #: ../src/ui/tools/tweak-tool.cpp:1123
+#, fuzzy
+msgctxt "Undo"
 msgid "Shrink/grow path tweak"
-msgstr ""
+msgstr "เชื่อมโหนด"
 
 #: ../src/ui/tools/tweak-tool.cpp:1126
+#, fuzzy
+msgctxt "Undo"
 msgid "Attract/repel path tweak"
-msgstr ""
+msgstr "ชื่อคุณลักษณะ"
 
 #: ../src/ui/tools/tweak-tool.cpp:1129
 #, fuzzy
+msgctxt "Undo"
 msgid "Roughen path tweak"
 msgstr "แยกพาธ"
 
 #: ../src/ui/tools/tweak-tool.cpp:1132
+#, fuzzy
+msgctxt "Undo"
 msgid "Color paint tweak"
-msgstr ""
+msgstr "สีของเส้นขอบของหน้า"
 
 #: ../src/ui/tools/tweak-tool.cpp:1135
+#, fuzzy
+msgctxt "Undo"
 msgid "Color jitter tweak"
-msgstr ""
+msgstr "พารามิเตอร์"
 
 #: ../src/ui/tools/tweak-tool.cpp:1138
 #, fuzzy
+msgctxt "Undo"
 msgid "Blur tweak"
 msgstr " (เส้นวัตถุ)"
 
@@ -36556,6 +37211,7 @@ msgstr "ห_น่วยเส้นพิกัด:"
 
 #: ../src/ui/widget/canvas-grid.cpp:657
 #, fuzzy
+msgctxt "Undo"
 msgid "Create guide"
 msgstr "สร้างวงรี"
 
@@ -36656,6 +37312,12 @@ msgstr ""
 msgid "Select a template"
 msgstr "เลือกแฟ้มเพื่อนำเข้า"
 
+#: ../src/ui/widget/entity-entry.cpp:129 ../src/ui/widget/entity-entry.cpp:203
+#, fuzzy
+msgctxt "Undo"
+msgid "Document metadata updated"
+msgstr "เอกสาร"
+
 #: ../src/ui/widget/export-lists.cpp:156
 #, fuzzy
 msgid "Add Export"
@@ -36669,86 +37331,6 @@ msgstr ""
 #, fuzzy
 msgid "Format"
 msgstr "รูปแบบ"
-
-#: ../src/ui/widget/fill-style.cpp:306 ../src/ui/widget/paint-attribute.cpp:316
-msgid "Change fill rule"
-msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:379 ../src/ui/widget/fill-style.cpp:458
-#: ../src/ui/widget/paint-attribute.cpp:352
-#, fuzzy
-msgid "Set fill color"
-msgstr "เลือกแฟ้มเพื่อนำเข้า"
-
-#: ../src/ui/widget/fill-style.cpp:379 ../src/ui/widget/fill-style.cpp:458
-#: ../src/ui/widget/paint-attribute.cpp:352
-#, fuzzy
-msgid "Set stroke color"
-msgstr "แปะสี"
-
-#: ../src/ui/widget/fill-style.cpp:449 ../src/ui/widget/paint-attribute.cpp:304
-#: ../src/ui/widget/selected-style.cpp:282
-msgid "Remove fill"
-msgstr "ลบสีพื้นออก"
-
-#: ../src/ui/widget/fill-style.cpp:449 ../src/ui/widget/paint-attribute.cpp:304
-#: ../src/ui/widget/selected-style.cpp:290
-msgid "Remove stroke"
-msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:532 ../src/ui/widget/paint-attribute.cpp:394
-#, fuzzy
-msgid "Set gradient on fill"
-msgstr "สร้างการไล่ระดับสีในสีพื้น"
-
-#: ../src/ui/widget/fill-style.cpp:532 ../src/ui/widget/paint-attribute.cpp:394
-#, fuzzy
-msgid "Set gradient on stroke"
-msgstr "สร้างการไล่ระดับสีในสีพื้น"
-
-#: ../src/ui/widget/fill-style.cpp:628 ../src/ui/widget/paint-attribute.cpp:406
-#, fuzzy
-msgid "Set mesh on fill"
-msgstr "สร้างการไล่ระดับสีในสีพื้น"
-
-#: ../src/ui/widget/fill-style.cpp:628 ../src/ui/widget/paint-attribute.cpp:406
-#, fuzzy
-msgid "Set mesh on stroke"
-msgstr "สร้างการไล่ระดับสีในสีพื้น"
-
-#: ../src/ui/widget/fill-style.cpp:748 ../src/ui/widget/paint-attribute.cpp:370
-#: ../src/ui/widget/paint-attribute.cpp:382
-msgid "Set pattern on fill"
-msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:748 ../src/ui/widget/paint-attribute.cpp:370
-#: ../src/ui/widget/paint-attribute.cpp:382
-msgid "Set pattern on stroke"
-msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:781 ../src/ui/widget/paint-attribute.cpp:467
-#: ../src/ui/widget/selected-style.cpp:67
-#: ../src/ui/widget/selected-style.cpp:298
-#: ../src/ui/widget/style-swatch.cpp:250
-msgid "Unset fill"
-msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:781 ../src/ui/widget/paint-attribute.cpp:467
-#: ../src/ui/widget/selected-style.cpp:68
-#: ../src/ui/widget/selected-style.cpp:314
-#: ../src/ui/widget/style-swatch.cpp:250
-msgid "Unset stroke"
-msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:790
-#, fuzzy
-msgid "Set fill"
-msgstr "ลบสีพื้นออก"
-
-#: ../src/ui/widget/fill-style.cpp:790
-#, fuzzy
-msgid "Set stroke"
-msgstr " (เส้นวัตถุ)"
 
 #: ../src/ui/widget/filter-effect-chooser.cpp:26
 #, fuzzy
@@ -37960,8 +38542,17 @@ msgid "Reflected"
 msgstr "ที่เลือกสุดท้าย"
 
 #: ../src/ui/widget/gradient-editor.cpp:301
+#, fuzzy
+#| msgid "Rotate gradient"
+msgctxt "Undo"
 msgid "Rotate gradient"
 msgstr "หมุนเวียนการไล่ระดับสี"
+
+#: ../src/ui/widget/gradient-editor.cpp:310
+#, fuzzy
+msgctxt "Undo"
+msgid "Reverse gradient"
+msgstr "การไล่ระดับสีเชิงเส้น"
 
 #: ../src/ui/widget/gradient-selector.cpp:63
 #: ../src/ui/widget/gradient-selector.cpp:187
@@ -37980,12 +38571,21 @@ msgstr "ลบการไล่ระดับสีที่ไม่ได้
 msgid "Edit gradient"
 msgstr "แก้ไขการไล่ระดับสี"
 
+#: ../src/ui/widget/gradient-selector.cpp:152
+#: ../share/ui/dialog-swatches.glade:129
+#, fuzzy
+msgid "Delete swatch"
+msgstr "ลบทั้งหมด"
+
 #: ../src/ui/widget/gradient-selector.cpp:176
 #: ../src/ui/widget/paint-selector.cpp:154
 msgid "Swatch"
 msgstr "ชุดสี"
 
 #: ../src/ui/widget/gradient-selector.cpp:210
+#, fuzzy
+#| msgid "Rename gradient"
+msgctxt "Undo"
 msgid "Rename gradient"
 msgstr "เปลี่ยนชื่อการไล่ระดับสี"
 
@@ -38007,22 +38607,37 @@ msgid "Change Image"
 msgstr "เปลี่ยนภาพ"
 
 #: ../src/ui/widget/image-properties.cpp:74
+#, fuzzy
+#| msgid "Change image"
+msgctxt "Undo"
 msgid "Change image"
 msgstr "เปลี่ยนภาพ"
 
 #: ../src/ui/widget/image-properties.cpp:88
+#, fuzzy
+#| msgid "Set image rendering option"
+msgctxt "Undo"
 msgid "Set image rendering option"
 msgstr "ตั้งค่าตัวเลือกการเรนเดอร์ภาพ"
 
 #: ../src/ui/widget/image-properties.cpp:96
+#, fuzzy
+#| msgid "Preserve image aspect ratio"
+msgctxt "Undo"
 msgid "Preserve image aspect ratio"
 msgstr "คงอัตราส่วนภาพเดิม"
 
 #: ../src/ui/widget/image-properties.cpp:145
+#, fuzzy
+#| msgid "Embed image"
+msgctxt "Undo"
 msgid "Embed image"
 msgstr "ฝังภาพ"
 
 #: ../src/ui/widget/image-properties.cpp:159
+#, fuzzy
+#| msgid "Set image DPI"
+msgctxt "Undo"
 msgid "Set image DPI"
 msgstr "ตั้งค่า DPI ของภาพ"
 
@@ -38055,18 +38670,30 @@ msgid "Lock or unlock current layer"
 msgstr "ล็อกหรือเลิกล็อกเลเยอร์ปัจจุบัน"
 
 #: ../src/ui/widget/layer-selector.cpp:208
+#, fuzzy
+#| msgid "Lock layer"
+msgctxt "Undo"
 msgid "Lock layer"
 msgstr "ล็อกเลเยอร์"
 
 #: ../src/ui/widget/layer-selector.cpp:208
+#, fuzzy
+#| msgid "Unlock layer"
+msgctxt "Undo"
 msgid "Unlock layer"
 msgstr "เลิกล็อกเลเยอร์"
 
 #: ../src/ui/widget/layer-selector.cpp:217
+#, fuzzy
+#| msgid "Hide layer"
+msgctxt "Undo"
 msgid "Hide layer"
 msgstr "ซ่อนเลเยอร์"
 
 #: ../src/ui/widget/layer-selector.cpp:217
+#, fuzzy
+#| msgid "Unhide layer"
+msgctxt "Undo"
 msgid "Unhide layer"
 msgstr "เลิกซ่อนเลเยอร์"
 
@@ -38082,6 +38709,7 @@ msgstr "เมตร"
 
 #: ../src/ui/widget/licensor.cpp:71
 #, fuzzy
+msgctxt "Undo"
 msgid "Document license updated"
 msgstr "เอกสาร"
 
@@ -38158,16 +38786,6 @@ msgstr "เลือกความอิ่มสีของสี"
 msgid "lock hue angles for colors set"
 msgstr ""
 
-#: ../src/ui/widget/object-composite-settings.cpp:124
-#, fuzzy
-msgid "Change blur/blend filter"
-msgstr "ตั้งค่าคุณลักษณะ"
-
-#: ../src/ui/widget/object-composite-settings.cpp:185
-#, fuzzy
-msgid "Change isolation"
-msgstr "แนวการวางหน้า:"
-
 #. TRANSLATORS: "US" is an abbreviation for United States.
 #: ../src/ui/widget/page-properties.cpp:55
 #, fuzzy
@@ -38189,6 +38807,11 @@ msgstr "เมตร"
 #, fuzzy
 msgid "Border and shadow color"
 msgstr "_สีเส้นขอบ:"
+
+#: ../src/ui/widget/page-properties.cpp:151
+#, fuzzy
+msgid "Desk color"
+msgstr "คัดลอกสี"
 
 #: ../src/ui/widget/page-selector.cpp:32
 msgid "Move to previous page"
@@ -38217,109 +38840,215 @@ msgid "Stroke"
 msgstr "เส้น"
 
 #: ../src/ui/widget/paint-attribute.cpp:98
+#, fuzzy
+#| msgid "Hide object"
+msgctxt "Undo"
 msgid "Hide object"
 msgstr "ซ่อนวัตถุ"
 
 #: ../src/ui/widget/paint-attribute.cpp:98
+#, fuzzy
+#| msgid "Unhide object"
+msgctxt "Undo"
 msgid "Unhide object"
 msgstr "เลิกซ่อนวัตถุ"
 
 #: ../src/ui/widget/paint-attribute.cpp:219
-#: ../src/ui/widget/paint-attribute.cpp:228
+#: ../src/ui/widget/paint-attribute.cpp:231
 #, fuzzy
+msgctxt "Undo"
 msgid "Set swatch on fill"
 msgstr "สร้างการไล่ระดับสีในสีพื้น"
 
 #: ../src/ui/widget/paint-attribute.cpp:219
-#: ../src/ui/widget/paint-attribute.cpp:228
+#: ../src/ui/widget/paint-attribute.cpp:231
 #, fuzzy
+msgctxt "Undo"
 msgid "Set swatch on stroke"
 msgstr "สร้างการไล่ระดับสีในสีพื้น"
 
 #: ../src/ui/widget/paint-attribute.cpp:224
 #: ../src/ui/widget/swatch-selector.cpp:64
+#, fuzzy
+#| msgid "Change swatch color"
+msgctxt "Undo"
 msgid "Change swatch color"
 msgstr "เปลี่ยนสีในชุดสี"
 
-#: ../src/ui/widget/paint-attribute.cpp:237
+#: ../src/ui/widget/paint-attribute.cpp:242
 #, fuzzy
+msgctxt "Undo"
 msgid "Rename swatch"
 msgstr "ตั้งค่า"
 
-#: ../src/ui/widget/paint-attribute.cpp:269 ../share/ui/paint-inherit.ui:57
+#: ../src/ui/widget/paint-attribute.cpp:274 ../share/ui/paint-inherit.ui:57
 #, fuzzy
 msgid "Fill paint"
 msgstr "พิมพ์ออกเป็น PDF"
 
-#: ../src/ui/widget/paint-attribute.cpp:269 ../share/ui/paint-inherit.ui:66
+#: ../src/ui/widget/paint-attribute.cpp:274 ../share/ui/paint-inherit.ui:66
 #, fuzzy
 msgid "Stroke paint"
 msgstr "สีเ_ส้น"
 
-#: ../src/ui/widget/paint-attribute.cpp:280
+#: ../src/ui/widget/paint-attribute.cpp:285
 #, fuzzy
 msgid "Add fill"
 msgstr "เพิ่มชั้นภาพ"
 
-#: ../src/ui/widget/paint-attribute.cpp:280
+#: ../src/ui/widget/paint-attribute.cpp:285
 #, fuzzy
 msgid "Add stroke"
 msgstr "ความหนาของเส้น"
 
-#: ../src/ui/widget/paint-attribute.cpp:281
+#: ../src/ui/widget/paint-attribute.cpp:286
 #, fuzzy
 msgid "No stroke"
 msgstr "ไม่วาดเส้น"
 
-#: ../src/ui/widget/paint-attribute.cpp:456
+#: ../src/ui/widget/paint-attribute.cpp:309
+#: ../src/ui/widget/selected-style.cpp:282
 #, fuzzy
+#| msgid "Remove fill"
+msgctxt "Undo"
+msgid "Remove fill"
+msgstr "ลบสีพื้นออก"
+
+#: ../src/ui/widget/paint-attribute.cpp:309
+#: ../src/ui/widget/selected-style.cpp:290
+#, fuzzy
+msgctxt "Undo"
+msgid "Remove stroke"
+msgstr "แปะสี"
+
+#: ../src/ui/widget/paint-attribute.cpp:321
+#, fuzzy
+msgctxt "Undo"
+msgid "Change fill rule"
+msgstr "สร้างรูปก้นหอย"
+
+#: ../src/ui/widget/paint-attribute.cpp:357
+#, fuzzy
+msgctxt "Undo"
+msgid "Set fill color"
+msgstr "เลือกแฟ้มเพื่อนำเข้า"
+
+#: ../src/ui/widget/paint-attribute.cpp:357
+#, fuzzy
+msgctxt "Undo"
+msgid "Set stroke color"
+msgstr "แปะสี"
+
+#: ../src/ui/widget/paint-attribute.cpp:375
+#: ../src/ui/widget/paint-attribute.cpp:387
+#, fuzzy
+msgctxt "Undo"
+msgid "Set pattern on fill"
+msgstr "สร้างการไล่ระดับสีในสีพื้น"
+
+#: ../src/ui/widget/paint-attribute.cpp:375
+#: ../src/ui/widget/paint-attribute.cpp:387
+#, fuzzy
+msgctxt "Undo"
+msgid "Set pattern on stroke"
+msgstr "สร้างการไล่ระดับสีในสีพื้น"
+
+#: ../src/ui/widget/paint-attribute.cpp:399
+#, fuzzy
+msgctxt "Undo"
+msgid "Set gradient on fill"
+msgstr "สร้างการไล่ระดับสีในสีพื้น"
+
+#: ../src/ui/widget/paint-attribute.cpp:399
+#, fuzzy
+msgctxt "Undo"
+msgid "Set gradient on stroke"
+msgstr "สร้างการไล่ระดับสีในสีพื้น"
+
+#: ../src/ui/widget/paint-attribute.cpp:411
+#, fuzzy
+msgctxt "Undo"
+msgid "Set mesh on fill"
+msgstr "สร้างการไล่ระดับสีในสีพื้น"
+
+#: ../src/ui/widget/paint-attribute.cpp:411
+#, fuzzy
+msgctxt "Undo"
+msgid "Set mesh on stroke"
+msgstr "สร้างการไล่ระดับสีในสีพื้น"
+
+#: ../src/ui/widget/paint-attribute.cpp:461
+#, fuzzy
+msgctxt "Undo"
 msgid "Inherit fill"
 msgstr "ลบสีพื้นออก"
 
-#: ../src/ui/widget/paint-attribute.cpp:456
+#: ../src/ui/widget/paint-attribute.cpp:461
 #, fuzzy
+msgctxt "Undo"
 msgid "Inherit stroke"
 msgstr " (เส้นวัตถุ)"
 
-#: ../src/ui/widget/paint-attribute.cpp:492
+#: ../src/ui/widget/paint-attribute.cpp:472
+#: ../src/ui/widget/selected-style.cpp:298
 #, fuzzy
+msgctxt "Undo"
+msgid "Unset fill"
+msgstr "ลบสีพื้นออก"
+
+#: ../src/ui/widget/paint-attribute.cpp:472
+#: ../src/ui/widget/selected-style.cpp:314
+#, fuzzy
+msgctxt "Undo"
+msgid "Unset stroke"
+msgstr " (เส้นวัตถุ)"
+
+#: ../src/ui/widget/paint-attribute.cpp:497
+#, fuzzy
+msgctxt "Undo"
 msgid "Set fill opacity"
 msgstr "ความทึบแสง:"
 
-#: ../src/ui/widget/paint-attribute.cpp:492
+#: ../src/ui/widget/paint-attribute.cpp:497
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke opacity"
 msgstr "สีเ_ส้น"
 
-#: ../src/ui/widget/paint-attribute.cpp:628
+#: ../src/ui/widget/paint-attribute.cpp:633
 #, fuzzy
+msgctxt "Undo"
 msgid "Set marker"
 msgstr "หัวเส้น:"
 
-#: ../src/ui/widget/paint-attribute.cpp:660
+#: ../src/ui/widget/paint-attribute.cpp:665
 #: ../src/ui/widget/stroke-style.cpp:985
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke width"
 msgstr "ปรับสัดส่วนความหนาของเส้น"
 
-#: ../src/ui/widget/paint-attribute.cpp:674
+#: ../src/ui/widget/paint-attribute.cpp:679
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke unit"
 msgstr "ปรับสัดส่วนความหนาของเส้น"
 
-#: ../src/ui/widget/paint-attribute.cpp:696
+#: ../src/ui/widget/paint-attribute.cpp:701
 #: ../src/ui/widget/stroke-style.cpp:1098
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke style"
 msgstr "รูปแ_บบเส้น"
 
-#: ../src/ui/widget/paint-attribute.cpp:704
+#: ../src/ui/widget/paint-attribute.cpp:709
 #: ../src/ui/widget/stroke-style.cpp:1049
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke miter"
 msgstr "รูปแ_บบเส้น"
 
-#: ../src/ui/widget/paint-attribute.cpp:710
+#: ../src/ui/widget/paint-attribute.cpp:715
 #: ../src/ui/widget/selected-style.cpp:903
 #: ../src/ui/widget/stroke-style.cpp:257 ../src/ui/widget/style-swatch.cpp:259
 #: ../src/ui/widget/style-swatch.cpp:262
@@ -38327,28 +39056,33 @@ msgstr "รูปแ_บบเส้น"
 msgid "Hairline"
 msgstr "เ_ค้าโครง"
 
-#: ../src/ui/widget/paint-attribute.cpp:758
+#: ../src/ui/widget/paint-attribute.cpp:763
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke dash pattern"
 msgstr " (เส้นวัตถุ)"
 
-#: ../src/ui/widget/paint-attribute.cpp:787
+#: ../src/ui/widget/paint-attribute.cpp:792
 #, fuzzy
+msgctxt "Undo"
 msgid "Clear opacity"
 msgstr "แนวการวางหน้า:"
 
-#: ../src/ui/widget/paint-attribute.cpp:787
+#: ../src/ui/widget/paint-attribute.cpp:792
 #, fuzzy
+msgctxt "Undo"
 msgid "Set opacity"
 msgstr "สีเ_ส้น"
 
-#: ../src/ui/widget/paint-attribute.cpp:804
+#: ../src/ui/widget/paint-attribute.cpp:809
 #, fuzzy
+msgctxt "Undo"
 msgid "Clear blending mode"
 msgstr "ตั้งค่าคุณลักษณะ"
 
-#: ../src/ui/widget/paint-attribute.cpp:804
+#: ../src/ui/widget/paint-attribute.cpp:809
 #, fuzzy
+msgctxt "Undo"
 msgid "Set blending mode"
 msgstr "ตั้งค่าคุณลักษณะ"
 
@@ -38578,6 +39312,7 @@ msgstr ""
 
 #: ../src/ui/widget/recolor-art.cpp:247
 #, fuzzy
+msgctxt "Undo"
 msgid "Change item color"
 msgstr "เปลี่ยนชนิดเส้น"
 
@@ -38589,14 +39324,16 @@ msgstr "<b>สีเดียว</b>"
 
 #: ../src/ui/widget/recolor-art.cpp:429
 #, fuzzy
-#| msgid "Change swatch color"
-msgid "changed Item color"
-msgstr "เปลี่ยนสีในชุดสี"
-
-#: ../src/ui/widget/recolor-art.cpp:429
-#, fuzzy
+msgctxt "Undo"
 msgid "Recolor items"
 msgstr "ลบสีพื้นออก"
+
+#: ../src/ui/widget/registered-widget.cpp:452
+#: ../src/ui/widget/registered-widget.cpp:463
+#, fuzzy
+msgctxt "Undo"
+msgid "Document color changed"
+msgstr "เอกสาร"
 
 #: ../src/ui/widget/registered-widget.cpp:615
 #, fuzzy
@@ -38664,6 +39401,14 @@ msgstr ""
 #, fuzzy
 msgid "<b>Unset</b>"
 msgstr "<b>เส้น</b>"
+
+#: ../src/ui/widget/selected-style.cpp:67 ../src/ui/widget/style-swatch.cpp:250
+msgid "Unset fill"
+msgstr ""
+
+#: ../src/ui/widget/selected-style.cpp:68 ../src/ui/widget/style-swatch.cpp:250
+msgid "Unset stroke"
+msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:69
 #: ../src/ui/widget/selected-style.cpp:70
@@ -38766,64 +39511,80 @@ msgstr "สีพื้น"
 
 #: ../src/ui/widget/selected-style.cpp:322
 #: ../src/ui/widget/selected-style.cpp:330
+#, fuzzy
+msgctxt "Undo"
 msgid "Make fill opaque"
-msgstr ""
+msgstr "ดำ"
 
 #: ../src/ui/widget/selected-style.cpp:339
+#, fuzzy
+msgctxt "Undo"
 msgid "Apply last set color to fill"
-msgstr ""
+msgstr "สีที่เลือกครั้งสุดท้าย"
 
 #: ../src/ui/widget/selected-style.cpp:348
+#, fuzzy
+msgctxt "Undo"
 msgid "Apply last set color to stroke"
-msgstr ""
+msgstr "สีที่เลือกครั้งสุดท้าย"
 
 #: ../src/ui/widget/selected-style.cpp:356
 #, fuzzy
+msgctxt "Undo"
 msgid "Apply last selected color to fill"
 msgstr "สีที่เลือกครั้งสุดท้าย"
 
 #: ../src/ui/widget/selected-style.cpp:364
 #, fuzzy
+msgctxt "Undo"
 msgid "Apply last selected color to stroke"
 msgstr "สีที่เลือกครั้งสุดท้าย"
 
 #: ../src/ui/widget/selected-style.cpp:381
 #, fuzzy
+msgctxt "Undo"
 msgid "Invert fill"
 msgstr "ลบสีพื้นออก"
 
 #: ../src/ui/widget/selected-style.cpp:396
 #, fuzzy
+msgctxt "Undo"
 msgid "Invert stroke"
 msgstr " (เส้นวัตถุ)"
 
 #: ../src/ui/widget/selected-style.cpp:405
 #, fuzzy
+msgctxt "Undo"
 msgid "White fill"
 msgstr "ขาว"
 
 #: ../src/ui/widget/selected-style.cpp:414
 #, fuzzy
+msgctxt "Undo"
 msgid "White stroke"
 msgstr " (เส้นวัตถุ)"
 
 #: ../src/ui/widget/selected-style.cpp:423
 #, fuzzy
+msgctxt "Undo"
 msgid "Black fill"
 msgstr "ดำ"
 
 #: ../src/ui/widget/selected-style.cpp:432
 #, fuzzy
+msgctxt "Undo"
 msgid "Black stroke"
 msgstr " (เส้นวัตถุ)"
 
 #: ../src/ui/widget/selected-style.cpp:472
 #, fuzzy
+msgctxt "Undo"
 msgid "Paste fill"
 msgstr "วางขนาด"
 
 #: ../src/ui/widget/selected-style.cpp:472
 #, fuzzy
+msgctxt "Undo"
 msgid "Paste stroke"
 msgstr "วางรูปแบบ"
 
@@ -38901,6 +39662,7 @@ msgstr "ความหนาของเส้น"
 
 #: ../src/ui/widget/selected-style.cpp:706
 #, fuzzy
+msgctxt "Undo"
 msgid "Change stroke width"
 msgstr "ปรับสัดส่วนความหนาของเส้น"
 
@@ -38956,7 +39718,9 @@ msgid "100% (Opaque)"
 msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:1043
+#: ../src/ui/widget/selected-style.cpp:1093
 #, fuzzy
+msgctxt "Undo"
 msgid "Adjust alpha"
 msgstr "ลากเส้นโค้ง"
 
@@ -38969,7 +39733,9 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:1050
+#: ../src/ui/widget/selected-style.cpp:1096
 #, fuzzy
+msgctxt "Undo"
 msgid "Adjust saturation"
 msgstr "ความอิ่มสี"
 
@@ -38982,7 +39748,9 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:1057
+#: ../src/ui/widget/selected-style.cpp:1099
 #, fuzzy
+msgctxt "Undo"
 msgid "Adjust lightness"
 msgstr "ความสว่าง"
 
@@ -38995,7 +39763,9 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:1064
+#: ../src/ui/widget/selected-style.cpp:1102
 #, fuzzy
+msgctxt "Undo"
 msgid "Adjust hue"
 msgstr "ลากเส้นโค้ง"
 
@@ -39010,6 +39780,7 @@ msgstr ""
 #: ../src/ui/widget/selected-style.cpp:1167
 #: ../src/ui/widget/selected-style.cpp:1179
 #, fuzzy
+msgctxt "Undo"
 msgid "Adjust stroke width"
 msgstr "ความหนาของเส้น"
 
@@ -39105,16 +39876,19 @@ msgstr ""
 
 #: ../src/ui/widget/stroke-style.cpp:589
 #, fuzzy
+msgctxt "Undo"
 msgid "Set markers"
 msgstr "หัวเส้น:"
 
 #: ../src/ui/widget/stroke-style.cpp:637
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove hairline stroke"
 msgstr "ลบออก"
 
 #: ../src/ui/widget/stroke-style.cpp:1027
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke dash"
 msgstr " (เส้นวัตถุ)"
 
@@ -39214,10 +39988,16 @@ msgid "The content of the shape"
 msgstr "แนวการวางหน้า:"
 
 #: ../src/ui/widget/swatch-editor.cpp:53
+#, fuzzy
+#| msgid "Removed unused swatches"
+msgctxt "Undo"
 msgid "Removed unused swatches"
 msgstr "ลบชุดสีที่ไม่ได้ใช้ออก"
 
-#: ../src/ui/widget/swatch-editor.cpp:417 ../share/ui/dialog-swatches.glade:138
+#: ../src/ui/widget/swatch-editor.cpp:417
+#, fuzzy
+#| msgid "Import swatches"
+msgctxt "Undo"
 msgid "Import swatches"
 msgstr "นำเข้าชุดสี"
 
@@ -39244,11 +40024,6 @@ msgstr "เปิดเอกสาร..."
 #: ../src/ui/widget/template-list.cpp:115
 msgid "<new template>"
 msgstr "<แม่แบบใหม่>"
-
-#: ../src/ui/widget/textpath-popover.cpp:61
-#, fuzzy
-msgid "Update textpath startOffset"
-msgstr "ลากเส้นโค้ง"
 
 #: ../src/util/font-collections.h:35
 msgid "Recently Used Fonts"
@@ -39992,14 +40767,20 @@ msgid "Symbols and Pictographs Extended-A"
 msgstr ""
 
 #: ../src/vanishing-point.cpp:113
+#, fuzzy
+#| msgid "Splashing shading"
+msgctxt "Undo"
 msgid "Split vanishing points"
-msgstr ""
+msgstr "แรเงาสาดกระเด็น"
 
 #: ../src/vanishing-point.cpp:159
+#, fuzzy
+msgctxt "Undo"
 msgid "Merge vanishing points"
-msgstr ""
+msgstr "งานวาดสิ้นสุด"
 
 #: ../src/vanishing-point.cpp:226
+msgctxt "Undo"
 msgid "3D box: Move vanishing point"
 msgstr ""
 
@@ -40030,6 +40811,9 @@ msgid_plural ""
 msgstr[0] ""
 
 #: ../src/widgets/sp-attribute-widget.cpp:222
+#, fuzzy
+#| msgid "Set attribute"
+msgctxt "Undo"
 msgid "Set attribute"
 msgstr "ตั้งค่าคุณลักษณะ"
 
@@ -40505,6 +41289,10 @@ msgstr "โหลดจานสีหรือชุดสี"
 msgid "New swatch"
 msgstr "ชุดสีใหม่"
 
+#: ../share/ui/dialog-swatches.glade:138
+msgid "Import swatches"
+msgstr "นำเข้าชุดสี"
+
 #: ../share/ui/dialog-swatches.glade:151
 msgid "Show colors with names"
 msgstr "แสดงสีพร้อมชื่อ"
@@ -40911,6 +41699,10 @@ msgstr "โหนดข้อความใหม่"
 #: ../share/ui/dialog-xml.glade:52
 msgid "Duplicate node"
 msgstr "ทำซ้ำโหนด"
+
+#: ../share/ui/dialog-xml.glade:61
+msgid "Delete node"
+msgstr "ลบโหนด"
 
 #: ../share/ui/dialog-xml.glade:70
 msgid "Unindent node"
@@ -41573,6 +42365,11 @@ msgstr "ความกว้างของกระดาษ"
 msgid "Fixed specified angle"
 msgstr "มุม"
 
+#: ../share/ui/marker-popup.glade:290
+#, fuzzy
+msgid "Flip marker horizontally"
+msgstr "พลิกตามแนวนอน"
+
 #: ../share/ui/marker-popup.glade:300
 #, fuzzy
 msgid "Fixed angle"
@@ -42017,6 +42814,10 @@ msgstr "แสดงเส้น_ขอบของหน้ากระดา�
 msgid "Show the big page labels below the page border."
 msgstr ""
 
+#: ../share/ui/page-properties.glade:876
+msgid "Clip to page"
+msgstr "คลิปเท่าหน้า"
+
 #: ../share/ui/page-properties.glade:878
 msgid "Anything that is not on a page will not be displayed"
 msgstr ""
@@ -42196,6 +42997,18 @@ msgstr "จัดเรียงด้านบนของวัตถุให
 #, fuzzy
 msgid "Align text anchors vertically"
 msgstr "กระจายโหนดที่เลือกตามแนวตั้ง"
+
+#: ../share/ui/align-and-distribute.ui:413
+msgid "Align"
+msgstr "จัดเรียง"
+
+#: ../share/ui/align-and-distribute.ui:635
+msgid "Distribute"
+msgstr "กระจาย"
+
+#: ../share/ui/align-and-distribute.ui:777
+msgid "Rearrange"
+msgstr "จัดเรียงใหม่"
 
 #: ../share/ui/align-and-distribute.ui:801
 #, fuzzy
@@ -42865,6 +43678,14 @@ msgstr "ล_ดลงไปด้านล่าง"
 msgid "Lower to _Bottom"
 msgstr "ลดลงไป_ล่างสุด"
 
+#: ../share/ui/menus.ui:904
+msgid "Rotate 90° CW"
+msgstr "หมุน 90º ตามเข็ม"
+
+#: ../share/ui/menus.ui:910
+msgid "Rotate 90° CCW"
+msgstr "หมุน 90º ทวนเข็ม"
+
 #: ../share/ui/menus.ui:916
 msgid "Flip _Horizontal"
 msgstr "_พลิกตามแนวนอน"
@@ -43169,6 +43990,15 @@ msgstr "แ_ฟ้ม"
 #, fuzzy
 msgid "Edit filter"
 msgstr "_คุณสมบัติลิงก์"
+
+#: ../share/ui/object-properties.ui:333 ../share/ui/paint-attribute.ui:164
+msgid "Remove filter"
+msgstr "ลบฟิลเตอร์ออก"
+
+#: ../share/ui/object-properties.ui:341 ../share/ui/paint-attribute.ui:172
+#, fuzzy
+msgid "Add blur filter"
+msgstr "เพิ่มชั้นภาพ"
 
 #. Title for "Live path effects". It should be kept short or else it will push content.
 #: ../share/ui/object-properties.ui:355
@@ -43574,6 +44404,14 @@ msgstr "_จัดเรียงและกระจาย..."
 #, fuzzy
 msgid "Preferences..."
 msgstr "ปรับแต่งปากกา"
+
+#: ../share/ui/toolbar-connector.ui:30
+msgid "Make connectors avoid selected objects"
+msgstr "ทำให้เส้นเชื่อมหลบวัตถุที่เลือก"
+
+#: ../share/ui/toolbar-connector.ui:45
+msgid "Make connectors ignore selected objects"
+msgstr "ทำให้เส้นเชื่อมเพิกเฉยวัตถุที่เลือก"
 
 #: ../share/ui/toolbar-connector.ui:60
 msgid "Make connector orthogonal or polyline"
@@ -55296,6 +56134,266 @@ msgstr "ครึ่งหนึ่งของความสูงแบบอ
 msgid "Percentage"
 msgstr "เปอร์เซ็นต์"
 
+#, fuzzy
+#~ msgid "Change gradient stop color"
+#~ msgstr "เปลี่ยนชนิดเส้น"
+
+#, fuzzy
+#~ msgid "Invert gradient colors"
+#~ msgstr "การไล่ระดับสีเชิงเส้น"
+
+#, fuzzy
+#~ msgid "Change bool parameter"
+#~ msgstr "ความ_ทึบแสงหลัก"
+
+#, fuzzy
+#~ msgid "Change color button parameter"
+#~ msgstr "สร้างรูปก้นหอย"
+
+#, fuzzy
+#~ msgid "Change enumeration parameter"
+#~ msgstr "เปลี่ยนชนิดเส้น"
+
+#, fuzzy
+#~ msgid "Change font button parameter"
+#~ msgstr "สร้างรูปก้นหอย"
+
+#, fuzzy
+#~ msgid "Change point parameter"
+#~ msgstr "สร้างรูปก้นหอย"
+
+#, fuzzy
+#~ msgid "Change random parameter"
+#~ msgstr "เปลี่ยนชนิดโหนด"
+
+#, fuzzy
+#~ msgid "up"
+#~ msgstr "ขึ้น"
+
+#, fuzzy
+#~ msgid "down"
+#~ msgstr "เลื่อนโหนด"
+
+#, fuzzy
+#~ msgid "Change text parameter"
+#~ msgstr "สร้างรูปก้นหอย"
+
+#, fuzzy
+#~ msgid "Change togglebutton parameter"
+#~ msgstr "สร้างรูปก้นหอย"
+
+#, fuzzy
+#~ msgid "Change vector parameter"
+#~ msgstr "สร้างรูปก้นหอย"
+
+#, fuzzy
+#~ msgid "Change unit parameter"
+#~ msgstr "สร้างรูปก้นหอย"
+
+#, fuzzy
+#~ msgid "Set marker orientation"
+#~ msgstr "แนวการวางหน้า:"
+
+#, fuzzy
+#~ msgid "Set marker size"
+#~ msgstr "หัวเส้น:"
+
+#, fuzzy
+#~ msgid "Set marker scale with stroke"
+#~ msgstr "แนวการวางหน้า:"
+
+#, fuzzy
+#~ msgid "Set marker offset"
+#~ msgstr "หัวเส้น:"
+
+#, fuzzy
+#~ msgid "Set marker uniform scaling"
+#~ msgstr "แปะสี"
+
+#, fuzzy
+#~ msgid "Set marker opacity"
+#~ msgstr "สีเ_ส้น"
+
+#~ msgctxt "Undo action"
+#~ msgid "Raise"
+#~ msgstr "ยกขึ้นมาด้านบน"
+
+#~ msgctxt "Undo action"
+#~ msgid "Lower"
+#~ msgstr "ลดลงไปด้านล่าง"
+
+#~ msgctxt "Action"
+#~ msgid "Clone"
+#~ msgstr "โคลน"
+
+#~ msgid "Grow"
+#~ msgstr "ขยาย"
+
+#~ msgid "Shrink"
+#~ msgstr "sด"
+
+#, fuzzy
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Duplicate node"
+#~ msgstr "ทำซ้ำโหนด"
+
+#, fuzzy
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Delete node"
+#~ msgstr "ลบโหนด"
+
+#, fuzzy
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Raise node"
+#~ msgstr "เลื่อน"
+
+#, fuzzy
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Lower node"
+#~ msgstr "ปิดพาธย่อย"
+
+#, fuzzy
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Indent node"
+#~ msgstr "ปิดพาธย่อย"
+
+#, fuzzy
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Unindent node"
+#~ msgstr "ปิดพาธย่อย"
+
+#, fuzzy
+#~ msgid "Retract handles"
+#~ msgstr "หมุนโหนด"
+
+#, fuzzy
+#~ msgid "Make segments curves"
+#~ msgstr "ทำเส้นที่เลือกให้เป็นเส้นโค้ง"
+
+#~ msgid "Add nodes"
+#~ msgstr "เพิ่มโหนด"
+
+#, fuzzy
+#~ msgid "Add extremum nodes"
+#~ msgstr "เพิ่มโหนด"
+
+#, fuzzy
+#~ msgid "Duplicate nodes"
+#~ msgstr "ทำซ้ำโหนด"
+
+#, fuzzy
+#~ msgid "Copy nodes"
+#~ msgstr "เลื่อนโหนด"
+
+#~ msgid "Join nodes"
+#~ msgstr "เชื่อมโหนด"
+
+#, fuzzy
+#~ msgid "Break nodes"
+#~ msgstr "เลื่อนโหนด"
+
+#~ msgid "Delete nodes"
+#~ msgstr "ลบโหนด"
+
+#~ msgid "Move nodes"
+#~ msgstr "เลื่อนโหนด"
+
+#~ msgid "Move nodes horizontally"
+#~ msgstr "เลื่อนโหนดตามแนวนอน"
+
+#~ msgid "Move nodes vertically"
+#~ msgstr "เลื่อนโหนดตามแนวตั้ง"
+
+#~ msgid "Rotate nodes"
+#~ msgstr "หมุนโหนด"
+
+#, fuzzy
+#~ msgid "Scale nodes uniformly"
+#~ msgstr "ย่อ-ขยายโหนด"
+
+#~ msgid "Scale nodes"
+#~ msgstr "ย่อ-ขยายโหนด"
+
+#, fuzzy
+#~ msgid "Scale nodes horizontally"
+#~ msgstr "เลื่อนโหนดตามแนวนอน"
+
+#, fuzzy
+#~ msgid "Scale nodes vertically"
+#~ msgstr "เลื่อนโหนดตามแนวตั้ง"
+
+#, fuzzy
+#~ msgid "Skew nodes horizontally"
+#~ msgstr "เลื่อนโหนดตามแนวนอน"
+
+#, fuzzy
+#~ msgid "Skew nodes vertically"
+#~ msgstr "เลื่อนโหนดตามแนวตั้ง"
+
+#, fuzzy
+#~ msgid "Flip nodes horizontally"
+#~ msgstr "พลิกตามแนวนอน"
+
+#, fuzzy
+#~ msgid "Flip nodes vertically"
+#~ msgstr "พลิกตามแนวตั้ง"
+
+#~ msgid "Add node"
+#~ msgstr "เพิ่มโหนด"
+
+#, fuzzy
+#~ msgid "Scale handle"
+#~ msgstr "ย่อ-ขยายโหนด"
+
+#, fuzzy
+#~ msgid "Rotate handle"
+#~ msgstr "หมุนโหนด"
+
+#, fuzzy
+#~ msgid "Cycle node type"
+#~ msgstr "เปลี่ยนชนิดโหนด"
+
+#, fuzzy
+#~ msgid "Drag handle"
+#~ msgstr "สร้างรูปสี่เหลี่ยม"
+
+#, fuzzy
+#~ msgid "Change connector curvature"
+#~ msgstr "สร้างเส้นเชื่อม"
+
+#, fuzzy
+#~ msgid "Change connector spacing"
+#~ msgstr "สร้างเส้นเชื่อม"
+
+#, fuzzy
+#~ msgid "Arrange connector network"
+#~ msgstr "กำลังสร้างเส้นเชื่อมใหม่"
+
+#, fuzzy
+#~ msgid "Set fill"
+#~ msgstr "ลบสีพื้นออก"
+
+#, fuzzy
+#~ msgid "Set stroke"
+#~ msgstr " (เส้นวัตถุ)"
+
+#, fuzzy
+#~ msgid "Change blur/blend filter"
+#~ msgstr "ตั้งค่าคุณลักษณะ"
+
+#, fuzzy
+#~ msgid "Change isolation"
+#~ msgstr "แนวการวางหน้า:"
+
+#, fuzzy
+#~| msgid "Change swatch color"
+#~ msgid "changed Item color"
+#~ msgstr "เปลี่ยนสีในชุดสี"
+
+#, fuzzy
+#~ msgid "Update textpath startOffset"
+#~ msgstr "ลากเส้นโค้ง"
+
 #~ msgid "All Effects"
 #~ msgstr "ลูกเล่นทั้งหมด"
 
@@ -55692,10 +56790,6 @@ msgstr "เปอร์เซ็นต์"
 #, fuzzy
 #~ msgid "Paths separately"
 #~ msgstr "สร้างรูปก้นหอย"
-
-#, fuzzy
-#~ msgid "Move item down"
-#~ msgstr "ลบออก"
 
 #~ msgid ""
 #~ "One of the objects is <b>not a path</b>, cannot perform boolean operation."
@@ -56287,10 +57381,6 @@ msgstr "เปอร์เซ็นต์"
 #~ msgstr "เลื่อนโหนด"
 
 #, fuzzy
-#~ msgid "Move in/out mode"
-#~ msgstr "เลื่อนโหนด"
-
-#, fuzzy
 #~ msgid "Move jitter mode"
 #~ msgstr "หมุนโหนด"
 
@@ -56303,20 +57393,8 @@ msgstr "เปอร์เซ็นต์"
 #~ msgstr "ทำซ้ำโหนด"
 
 #, fuzzy
-#~ msgid "Shrink/grow mode"
-#~ msgstr "เชื่อมโหนด"
-
-#, fuzzy
-#~ msgid "Attract/repel mode"
-#~ msgstr "ชื่อคุณลักษณะ"
-
-#, fuzzy
 #~ msgid "Roughen mode"
 #~ msgstr "มน:"
-
-#, fuzzy
-#~ msgid "Color paint mode"
-#~ msgstr "สีของเส้นขอบของหน้า"
 
 #, fuzzy
 #~ msgid "Color jitter mode"
@@ -56875,10 +57953,6 @@ msgstr "เปอร์เซ็นต์"
 #~ msgid "Distribute baselines of texts vertically"
 #~ msgstr "กระจายโหนดที่เลือกตามแนวตั้ง"
 
-#, fuzzy
-#~ msgid "Remove fill color"
-#~ msgstr "ลบสีพื้นออก"
-
 #~ msgid "Border on _top of drawing"
 #~ msgstr "เส้นขอบ_ทับงานวาด"
 
@@ -56927,10 +58001,6 @@ msgstr "เปอร์เซ็นต์"
 #, fuzzy
 #~ msgid "<b>Miscellaneous</b>"
 #~ msgstr "<b>สัญญาอนุญาต</b>"
-
-#, fuzzy
-#~ msgid "Link Profile"
-#~ msgstr "_คุณสมบัติลิงก์"
 
 #, fuzzy
 #~ msgid "Script id"
@@ -57193,10 +58263,6 @@ msgstr "เปอร์เซ็นต์"
 #~ msgstr "สร้างและแก้ไขวัตถุข้อความ"
 
 #, fuzzy
-#~ msgid "Set object blur"
-#~ msgstr "ค้นหาวัตถุข้อความ"
-
-#, fuzzy
 #~ msgctxt "Lock"
 #~ msgid "L"
 #~ msgstr "_L"
@@ -57282,10 +58348,6 @@ msgstr "เปอร์เซ็นต์"
 #, fuzzy
 #~ msgid "Cap Height:"
 #~ msgstr "ความสูง:"
-
-#, fuzzy
-#~ msgid "Glyph name"
-#~ msgstr "ชื่อชั้นภาพ:"
 
 #, fuzzy
 #~ msgctxt "Swatches"
@@ -58988,10 +60050,6 @@ msgstr "เปอร์เซ็นต์"
 #~ msgstr "_กำหนดเอง"
 
 #, fuzzy
-#~ msgid "Kerning Setup"
-#~ msgstr "_งานวาด"
-
-#, fuzzy
 #~ msgid "Moved sets"
 #~ msgstr "ไม่ไล่ระดับสีในเอกสาร"
 
@@ -59173,10 +60231,6 @@ msgstr "เปอร์เซ็นต์"
 #, fuzzy
 #~ msgid "Eraser Stroke Thinning"
 #~ msgstr "สีเส้น"
-
-#, fuzzy
-#~ msgid "Eraser Cap rounding"
-#~ msgstr "ไม่มน"
 
 #, fuzzy
 #~ msgid "EraserStroke Tremor"
@@ -60443,11 +61497,6 @@ msgstr "เปอร์เซ็นต์"
 #~ msgctxt "Palette"
 #~ msgid "Purple3"
 #~ msgstr "_ปล่อย"
-
-#, fuzzy
-#~ msgctxt "Palette"
-#~ msgid "Metalic2"
-#~ msgstr "บานเย็น"
 
 #, fuzzy
 #~ msgctxt "Palette"

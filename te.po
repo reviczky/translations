@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-01-05 01:26+0000\n"
+"POT-Creation-Date: 2026-01-12 01:26+0000\n"
 "PO-Revision-Date: 2010-07-04 12:47+0530\n"
 "Last-Translator: Veeven <veeven@gmail.com>\n"
 "Language-Team: e-Telugu Localization Team\n"
@@ -7540,18 +7540,21 @@ msgid "Show or hide all dialogs"
 msgstr ""
 
 #: ../src/actions/actions-edit-document.cpp:59
-#: ../src/actions/actions-edit-document.cpp:96
 #: ../src/selection-chemistry.cpp:4230
+#, fuzzy
+msgctxt "Undo"
 msgid "Fit Page to Drawing"
-msgstr ""
+msgstr "నియాన్"
 
 #: ../src/actions/actions-edit-document.cpp:70
+#, fuzzy
+msgctxt "Undo"
 msgid "Changed default display unit"
-msgstr ""
+msgstr "పాఠ్యాన్ని తొలగించు"
 
 #: ../src/actions/actions-edit-document.cpp:79
-#: ../share/ui/page-properties.glade:876
 #, fuzzy
+msgctxt "Undo"
 msgid "Clip to page"
 msgstr "కుడి కోణం"
 
@@ -7562,7 +7565,7 @@ msgctxt "Action Section"
 msgid "Edit Document"
 msgstr "%s లక్షణాలు"
 
-#: ../src/actions/actions-edit-document.cpp:92 ../src/object/sp-guide.cpp:289
+#: ../src/actions/actions-edit-document.cpp:92
 msgid "Create Guides Around the Current Page"
 msgstr ""
 
@@ -7590,14 +7593,17 @@ msgstr "అన్నింటినీ తొలగించు"
 msgid "Toggle visibility of all guides in the document"
 msgstr ""
 
-#: ../src/actions/actions-edit-document.cpp:95 ../src/object/sp-guide.cpp:301
-#: ../share/ui/menus.ui:345
+#: ../src/actions/actions-edit-document.cpp:95 ../share/ui/menus.ui:345
 #, fuzzy
 msgid "Delete All Guides"
 msgstr "అన్నింటినీ తొలగించు"
 
 #: ../src/actions/actions-edit-document.cpp:95
 msgid "Delete all the guides in the document"
+msgstr ""
+
+#: ../src/actions/actions-edit-document.cpp:96
+msgid "Fit Page to Drawing"
 msgstr ""
 
 #: ../src/actions/actions-edit-document.cpp:96
@@ -7629,7 +7635,7 @@ msgid "Edit"
 msgstr "మార్చు..."
 
 #: ../src/actions/actions-edit-window.cpp:65
-#: ../src/selection-chemistry.cpp:1297 ../share/ui/toolbar-commands.ui:223
+#: ../share/ui/toolbar-commands.ui:223
 msgid "Paste"
 msgstr ""
 
@@ -7654,8 +7660,9 @@ msgstr ""
 msgid "Show next editable path effect parameter"
 msgstr ""
 
-#: ../src/actions/actions-edit.cpp:164 ../src/actions/actions-edit.cpp:313
+#: ../src/actions/actions-edit.cpp:164
 #, fuzzy
+msgctxt "Undo"
 msgid "Duplicate and Transform"
 msgstr "అన్నింటినీ తొలగించు"
 
@@ -7778,7 +7785,6 @@ msgid ""
 msgstr ""
 
 #: ../src/actions/actions-edit.cpp:312 ../src/filter-enums.cpp:96
-#: ../src/selection-chemistry.cpp:597 ../src/selection-chemistry.cpp:601
 #: ../share/ui/dialog-livepatheffect-item.glade:7
 #: ../share/ui/toolbar-commands.ui:327
 msgid "Duplicate"
@@ -7787,6 +7793,11 @@ msgstr ""
 #: ../src/actions/actions-edit.cpp:312
 msgid "Duplicate Selected Objects"
 msgstr ""
+
+#: ../src/actions/actions-edit.cpp:313
+#, fuzzy
+msgid "Duplicate and Transform"
+msgstr "అన్నింటినీ తొలగించు"
 
 #: ../src/actions/actions-edit.cpp:313
 msgid "Duplicate selected objects and reapply last transformation"
@@ -7848,8 +7859,7 @@ msgid ""
 "selected path"
 msgstr ""
 
-#: ../src/actions/actions-edit.cpp:320 ../src/selection-chemistry.cpp:379
-#: ../src/ui/dialog/color-item.cpp:369 ../src/ui/tools/text-tool.cpp:912
+#: ../src/actions/actions-edit.cpp:320 ../src/ui/dialog/color-item.cpp:369
 msgid "Delete"
 msgstr "తొలగించు"
 
@@ -7889,11 +7899,11 @@ msgstr ""
 msgid "Swap fill and stroke"
 msgstr ""
 
-#: ../src/actions/actions-edit.cpp:324 ../src/selection-chemistry.cpp:4076
+#: ../src/actions/actions-edit.cpp:324
 msgid "Swap fill and stroke of an object"
 msgstr ""
 
-#: ../src/actions/actions-edit.cpp:325 ../src/selection-chemistry.cpp:4005
+#: ../src/actions/actions-edit.cpp:325
 msgid "Fit Page to Selection"
 msgstr ""
 
@@ -7901,8 +7911,7 @@ msgstr ""
 msgid "Fit the page to the current selection"
 msgstr ""
 
-#: ../src/actions/actions-edit.cpp:326 ../src/selection-chemistry.cpp:3695
-#: ../src/ui/widget/color-notebook.cpp:175
+#: ../src/actions/actions-edit.cpp:326 ../src/ui/widget/color-notebook.cpp:175
 msgid "Chameleon Fill"
 msgstr ""
 
@@ -8009,6 +8018,13 @@ msgid_plural "%s bytes added!"
 msgstr[0] ""
 msgstr[1] ""
 
+#: ../src/actions/actions-element-image.cpp:193
+#, fuzzy
+#| msgid "Images"
+msgctxt "Undo"
+msgid "Crop Images"
+msgstr "చిత్రాలు"
+
 #: ../src/actions/actions-element-image.cpp:195
 msgid "No images cropped!"
 msgstr ""
@@ -8056,15 +8072,17 @@ msgid "Select file(s) to import"
 msgstr "ఎంపిక"
 
 #: ../src/actions/actions-file-window.cpp:97
-#: ../src/actions/actions-file-window.cpp:154 ../src/file.cpp:705
+#: ../src/actions/actions-file-window.cpp:154
 #: ../src/ui/dialog/command-palette.cpp:215
 #: ../src/ui/dialog/inkscape-preferences.cpp:3146
 msgid "Import"
 msgstr ""
 
 #: ../src/actions/actions-file-window.cpp:120
+#, fuzzy
+msgctxt "Undo"
 msgid "Clean up document"
-msgstr ""
+msgstr "%s లక్షణాలు"
 
 #: ../src/actions/actions-file-window.cpp:125
 #, c-format
@@ -8191,6 +8209,7 @@ msgstr ""
 
 #: ../src/actions/actions-file.cpp:90
 #, fuzzy
+msgctxt "Undo"
 msgid "Replace file contents"
 msgstr "నల్లని బిందువు"
 
@@ -8324,37 +8343,49 @@ msgid "en"
 msgstr "te"
 
 #: ../src/actions/actions-hide-lock.cpp:82
+#, fuzzy
+msgctxt "Undo"
 msgid "Unhid all objects in the current layer"
-msgstr ""
+msgstr "దొరికిన ఫైళ్ళు"
 
 #: ../src/actions/actions-hide-lock.cpp:96
+#, fuzzy
+msgctxt "Undo"
 msgid "Unlocked all objects in the current layer"
-msgstr ""
+msgstr "<b>కోణం:</b>"
 
 #: ../src/actions/actions-hide-lock.cpp:119
+msgctxt "Undo"
 msgid "Unhid selected items and their descendents."
 msgstr ""
 
 #: ../src/actions/actions-hide-lock.cpp:142
+#, fuzzy
+msgctxt "Undo"
 msgid "Unlocked selected items and their descendents."
-msgstr ""
+msgstr "అన్నింటినీ తొలగించు"
 
 #: ../src/actions/actions-hide-lock.cpp:165
 #, fuzzy
+msgctxt "Undo"
 msgid "Hid selected items."
 msgstr "చిత్రాలను పొదుగు"
 
 #: ../src/actions/actions-hide-lock.cpp:165
+#, fuzzy
+msgctxt "Undo"
 msgid "Unhid selected items."
-msgstr ""
+msgstr "చిత్రాలను పొదుగు"
 
 #: ../src/actions/actions-hide-lock.cpp:189
 #, fuzzy
+msgctxt "Undo"
 msgid "Locked selected items."
 msgstr "<b>కోణం:</b>"
 
 #: ../src/actions/actions-hide-lock.cpp:189
 #, fuzzy
+msgctxt "Undo"
 msgid "Unlocked selected items."
 msgstr "అన్నింటినీ తొలగించు"
 
@@ -8441,9 +8472,11 @@ msgstr ""
 
 #: ../src/actions/actions-layer.cpp:64
 #: ../src/ui/dialog/layer-properties.cpp:160
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:500
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:502
+#, fuzzy
+msgctxt "Undo"
 msgid "Add layer"
-msgstr ""
+msgstr "పైన మరియు ఎడమవైపు"
 
 #: ../src/actions/actions-layer.cpp:65
 #: ../src/ui/dialog/layer-properties.cpp:161
@@ -8451,8 +8484,10 @@ msgid "New layer created."
 msgstr ""
 
 #: ../src/actions/actions-layer.cpp:76
+#, fuzzy
+msgctxt "Undo"
 msgid "Duplicate layer"
-msgstr ""
+msgstr "అన్నింటినీ తొలగించు"
 
 #: ../src/actions/actions-layer.cpp:77
 msgid "Duplicated layer."
@@ -8468,41 +8503,56 @@ msgid "No current layer."
 msgstr ""
 
 #: ../src/actions/actions-layer.cpp:128
+#, fuzzy
+msgctxt "Undo"
 msgid "Delete layer"
-msgstr ""
+msgstr "తొలగించు (_D)"
 
 #: ../src/actions/actions-layer.cpp:129
 msgid "Deleted layer."
 msgstr ""
 
 #: ../src/actions/actions-layer.cpp:150
+#, fuzzy
+msgctxt "Undo"
 msgid "Hide all layers"
-msgstr ""
+msgstr "పుట సరిహద్దు"
 
 #: ../src/actions/actions-layer.cpp:158
+#, fuzzy
+msgctxt "Undo"
 msgid "Show all layers"
-msgstr ""
+msgstr "అన్నింటినీ తొలగించు"
 
 #: ../src/actions/actions-layer.cpp:184 ../src/ui/dialog/objects.cpp:1274
 #, fuzzy
+msgctxt "Undo"
 msgid "Hide other layers"
 msgstr "పుట సరిహద్దు"
 
 #: ../src/actions/actions-layer.cpp:193
+#, fuzzy
+msgctxt "Undo"
 msgid "Lock all layers"
-msgstr ""
+msgstr "అన్నింటినీ తొలగించు"
 
 #: ../src/actions/actions-layer.cpp:201
+#, fuzzy
+msgctxt "Undo"
 msgid "Unlock all layers"
-msgstr ""
+msgstr "<b>కోణం:</b>"
 
 #: ../src/actions/actions-layer.cpp:227 ../src/ui/dialog/objects.cpp:1368
+#, fuzzy
+msgctxt "Undo"
 msgid "Lock other layers"
-msgstr ""
+msgstr "పుట సరిహద్దు"
 
 #: ../src/actions/actions-layer.cpp:239
+#, fuzzy
+msgctxt "Undo"
 msgid "Switch to next layer"
-msgstr ""
+msgstr "ఫలకపు రీతి"
 
 #: ../src/actions/actions-layer.cpp:240
 msgid "Switched to next layer."
@@ -8513,8 +8563,10 @@ msgid "Cannot go past last layer."
 msgstr ""
 
 #: ../src/actions/actions-layer.cpp:254
+#, fuzzy
+msgctxt "Undo"
 msgid "Switch to previous layer"
-msgstr ""
+msgstr "క్రితం పుట:"
 
 #: ../src/actions/actions-layer.cpp:255
 msgid "Switched to previous layer."
@@ -8530,8 +8582,10 @@ msgid "Raised layer <b>%s</b>."
 msgstr ""
 
 #: ../src/actions/actions-layer.cpp:306
+#, fuzzy
+msgctxt "Undo"
 msgid "Layer to top"
-msgstr ""
+msgstr "దొరికిన ఫైళ్ళు"
 
 #: ../src/actions/actions-layer.cpp:311 ../src/actions/actions-layer.cpp:342
 #: ../src/actions/actions-layer.cpp:369 ../src/actions/actions-layer.cpp:396
@@ -8539,8 +8593,10 @@ msgid "Cannot move layer any further."
 msgstr ""
 
 #: ../src/actions/actions-layer.cpp:337
+#, fuzzy
+msgctxt "Undo"
 msgid "Raise layer"
-msgstr ""
+msgstr "పుట సరిహద్దు"
 
 #: ../src/actions/actions-layer.cpp:363 ../src/actions/actions-layer.cpp:390
 #, c-format
@@ -8548,20 +8604,26 @@ msgid "Lowered layer <b>%s</b>."
 msgstr ""
 
 #: ../src/actions/actions-layer.cpp:364
+#, fuzzy
+msgctxt "Undo"
 msgid "Lower layer"
-msgstr ""
+msgstr "పొర"
 
 #: ../src/actions/actions-layer.cpp:391
+#, fuzzy
+msgctxt "Undo"
 msgid "Layer to bottom"
-msgstr ""
+msgstr "దొరికిన ఫైళ్ళు"
 
 #: ../src/actions/actions-layer.cpp:414
 #, fuzzy
+msgctxt "Undo"
 msgid "Layer to group"
 msgstr "దొరికిన ఫైళ్ళు"
 
 #: ../src/actions/actions-layer.cpp:433
 #, fuzzy
+msgctxt "Undo"
 msgid "Group to layer"
 msgstr "పైన మరియు ఎడమవైపు"
 
@@ -8693,7 +8755,6 @@ msgid "Move Selection to Layer..."
 msgstr ""
 
 #: ../src/actions/actions-layer.cpp:494
-#: ../src/ui/dialog/layer-properties.cpp:169
 msgid "Move selection to layer"
 msgstr ""
 
@@ -8820,27 +8881,29 @@ msgstr ""
 
 #: ../src/actions/actions-object-align.cpp:267
 #: ../src/actions/actions-object-align.cpp:569
-#: ../share/ui/align-and-distribute.ui:413
+#, fuzzy
+msgctxt "Undo"
 msgid "Align"
-msgstr ""
+msgstr "లక్ష్యం:"
 
 #: ../src/actions/actions-object-align.cpp:386
 #: ../src/actions/actions-object-align.cpp:462
-#: ../share/ui/align-and-distribute.ui:635
+#, fuzzy
+msgctxt "Undo"
 msgid "Distribute"
-msgstr ""
+msgstr "CC ఆపాదింపు"
 
 #: ../src/actions/actions-object-align.cpp:730
-#: ../share/ui/align-and-distribute.ui:777
 #, fuzzy
+msgctxt "Undo"
 msgid "Rearrange"
 msgstr "చతుర్భుజి"
 
 #: ../src/actions/actions-object-align.cpp:765
-#: ../src/actions/actions-object-align.cpp:808
-#: ../share/ui/align-and-distribute.ui:845
+#, fuzzy
+msgctxt "Undo"
 msgid "Remove overlaps"
-msgstr ""
+msgstr " ప్రభావాలని తొలగించు"
 
 #: ../src/actions/actions-object-align.cpp:768
 #: ../src/actions/actions-object.cpp:447
@@ -9126,6 +9189,11 @@ msgid "Unclump objects: try to equalize edge-to-edge distances"
 msgstr ""
 
 #: ../src/actions/actions-object-align.cpp:808
+#: ../share/ui/align-and-distribute.ui:845
+msgid "Remove overlaps"
+msgstr ""
+
+#: ../src/actions/actions-object-align.cpp:808
 msgid ""
 "Remove overlaps between objects: requires two comma separated numbers "
 "(horizontal and vertical gaps)"
@@ -9156,48 +9224,67 @@ msgstr ""
 
 #: ../src/actions/actions-object.cpp:156
 #, fuzzy
+msgctxt "Undo"
 msgid "Action remove attribute from objects"
 msgstr "CC ఆపాదింపు"
 
 #: ../src/actions/actions-object.cpp:176
+#, fuzzy
+msgctxt "Undo"
 msgid "Action remove property from objects"
-msgstr ""
+msgstr "CC ఆపాదింపు"
 
 #: ../src/actions/actions-object.cpp:266
+#, fuzzy
+msgctxt "Undo"
 msgid "Set clipping path"
-msgstr ""
+msgstr "చతుర్భుజి"
 
 #: ../src/actions/actions-object.cpp:277
 #, fuzzy
+msgctxt "Undo"
 msgid "Set Inverse Clip(LPE)"
 msgstr "<b>గీత</b>"
 
 #: ../src/actions/actions-object.cpp:288
+#, fuzzy
+msgctxt "Undo"
 msgid "Release clipping path"
-msgstr ""
+msgstr "చతుర్భుజి"
 
 #: ../src/actions/actions-object.cpp:306
+#, fuzzy
+msgctxt "Undo"
 msgid "Set mask"
-msgstr ""
+msgstr "సంవత్సరపు రంగు"
 
 #: ../src/actions/actions-object.cpp:317
+#, fuzzy
+msgctxt "Undo"
 msgid "Set Inverse Mask (LPE)"
-msgstr ""
+msgstr "<b>గీత</b>"
 
 #: ../src/actions/actions-object.cpp:328
+#, fuzzy
+msgctxt "Undo"
 msgid "Release mask"
-msgstr ""
+msgstr "<b>గీత</b>"
 
 #: ../src/actions/actions-object.cpp:371
+#, fuzzy
+msgctxt "Undo"
 msgid "Flip horizontally"
-msgstr ""
+msgstr "దిశ:"
 
 #: ../src/actions/actions-object.cpp:394
+#, fuzzy
+msgctxt "Undo"
 msgid "Flip vertically"
-msgstr ""
+msgstr "శీర్షాలు"
 
 #: ../src/actions/actions-object.cpp:422
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove Live Path Effect"
 msgstr " ప్రభావాలని తొలగించు"
 
@@ -9205,8 +9292,10 @@ msgstr " ప్రభావాలని తొలగించు"
 #: ../src/ui/dialog/livepatheffect-editor.cpp:490
 #: ../src/ui/dialog/livepatheffect-editor.cpp:498
 #: ../src/ui/dialog/object-attributes.cpp:135
+#, fuzzy
+msgctxt "Undo"
 msgid "Create and apply path effect"
-msgstr ""
+msgstr " ప్రభావాలని తొలగించు"
 
 #: ../src/actions/actions-object.cpp:452
 #, fuzzy
@@ -9785,6 +9874,28 @@ msgstr ""
 msgid "Enter integer for PNG antialiasing level (0 (none) to 3 (best))"
 msgstr ""
 
+#: ../src/actions/actions-pages.cpp:30
+#, fuzzy
+msgctxt "Undo"
+msgid "New Automatic Page"
+msgstr "వృత్తాలు"
+
+#: ../src/actions/actions-pages.cpp:47 ../src/ui/tools/pages-tool.cpp:433
+#, fuzzy
+msgctxt "Undo"
+msgid "Delete Page"
+msgstr "అన్నింటినీ తొలగించు"
+
+#: ../src/actions/actions-pages.cpp:65
+msgctxt "Undo"
+msgid "Shift Page Backwards"
+msgstr ""
+
+#: ../src/actions/actions-pages.cpp:75
+msgctxt "Undo"
+msgid "Shift Page Forwards"
+msgstr ""
+
 #: ../src/actions/actions-pages.cpp:95
 #: ../src/actions/actions-selection-object.cpp:145
 #, fuzzy
@@ -9846,13 +9957,25 @@ msgstr ""
 msgid "Delete the selected page and center view on next page"
 msgstr ""
 
+#: ../src/actions/actions-paths.cpp:112
+#, fuzzy
+msgctxt "Undo"
+msgid "Fracture"
+msgstr "పాఠ్యాలు"
+
+#: ../src/actions/actions-paths.cpp:121
+#, fuzzy
+msgctxt "Undo"
+msgid "Flatten"
+msgstr "పట్టీ ఎత్తు:"
+
 #: ../src/actions/actions-paths.cpp:244
 #, fuzzy
 msgctxt "Action Section"
 msgid "Path"
 msgstr "పాఠ్యం (_T): "
 
-#: ../src/actions/actions-paths.cpp:249 ../src/path/path-boolop.cpp:48
+#: ../src/actions/actions-paths.cpp:249
 msgid "Union"
 msgstr ""
 
@@ -9861,7 +9984,7 @@ msgid "Create union of selected paths"
 msgstr ""
 
 #: ../src/actions/actions-paths.cpp:250
-#: ../src/extension/internal/filter/color.h:1592 ../src/path/path-boolop.cpp:58
+#: ../src/extension/internal/filter/color.h:1592
 msgid "Difference"
 msgstr ""
 
@@ -9869,7 +9992,7 @@ msgstr ""
 msgid "Create difference of selected paths (bottom minus top)"
 msgstr ""
 
-#: ../src/actions/actions-paths.cpp:251 ../src/path/path-boolop.cpp:53
+#: ../src/actions/actions-paths.cpp:251
 msgid "Intersection"
 msgstr ""
 
@@ -9878,7 +10001,7 @@ msgid "Create intersection of selected paths"
 msgstr ""
 
 #: ../src/actions/actions-paths.cpp:252
-#: ../src/extension/internal/filter/color.h:1601 ../src/path/path-boolop.cpp:63
+#: ../src/extension/internal/filter/color.h:1601
 msgid "Exclusion"
 msgstr ""
 
@@ -9888,7 +10011,7 @@ msgid ""
 "path)"
 msgstr ""
 
-#: ../src/actions/actions-paths.cpp:253 ../src/path/path-boolop.cpp:68
+#: ../src/actions/actions-paths.cpp:253
 msgid "Division"
 msgstr ""
 
@@ -9905,7 +10028,7 @@ msgstr "పాఠ్యం (_T): "
 msgid "Cut the bottom path's stroke into pieces, removing fill"
 msgstr ""
 
-#: ../src/actions/actions-paths.cpp:255 ../src/path-chemistry.cpp:189
+#: ../src/actions/actions-paths.cpp:255
 msgid "Combine"
 msgstr ""
 
@@ -9964,7 +10087,6 @@ msgstr ""
 #: ../src/extension/internal/filter/paint.h:494
 #: ../src/extension/internal/filter/paint.h:592
 #: ../src/extension/internal/filter/paint.h:973
-#: ../src/path/path-object-set.cpp:129
 msgid "Simplify"
 msgstr ""
 
@@ -10066,6 +10188,31 @@ msgid "Remove selected objects when shape building is completed"
 msgstr ""
 
 #: ../src/actions/actions-selection-object.cpp:37
+#, fuzzy
+msgctxt "Undo"
+msgid "Group"
+msgstr "సమూహించు"
+
+#: ../src/actions/actions-selection-object.cpp:46
+#: ../src/selection-chemistry.cpp:942
+#, fuzzy
+msgctxt "Undo"
+msgid "Ungroup"
+msgstr "దొరికిన ఫైళ్ళు"
+
+#: ../src/actions/actions-selection-object.cpp:69
+#, fuzzy
+msgctxt "Undo"
+msgid "Anchor"
+msgstr "దిశ:"
+
+#: ../src/actions/actions-selection-object.cpp:141
+#: ../src/ui/dialog/document-properties.cpp:563
+#, fuzzy
+msgctxt "Undo"
+msgid "Resize page to fit"
+msgstr "ఎంపిక"
+
 #: ../src/actions/actions-selection-object.cpp:150
 #: ../share/ui/toolbar-commands.ui:388
 #, fuzzy
@@ -10073,26 +10220,13 @@ msgctxt "Verb"
 msgid "Group"
 msgstr "సమూహించు"
 
-#: ../src/actions/actions-selection-object.cpp:46
-#: ../src/actions/actions-selection-object.cpp:151
-#: ../src/selection-chemistry.cpp:942 ../share/ui/toolbar-commands.ui:406
-msgid "Ungroup"
-msgstr ""
-
-#: ../src/actions/actions-selection-object.cpp:69
-#: ../src/ui/dialog/object-attributes.cpp:1091
-#, fuzzy
-msgid "Anchor"
-msgstr "దిశ:"
-
-#: ../src/actions/actions-selection-object.cpp:141
-#: ../src/ui/dialog/document-properties.cpp:563
-#, fuzzy
-msgid "Resize page to fit"
-msgstr "ఎంపిక"
-
 #: ../src/actions/actions-selection-object.cpp:150
 msgid "Group selected objects"
+msgstr ""
+
+#: ../src/actions/actions-selection-object.cpp:151
+#: ../share/ui/toolbar-commands.ui:406
+msgid "Ungroup"
 msgstr ""
 
 #: ../src/actions/actions-selection-object.cpp:151
@@ -10552,7 +10686,7 @@ msgstr "పాఠ్యం"
 msgid "Put on Path"
 msgstr "పాఠ్యం (_T): "
 
-#: ../src/actions/actions-text.cpp:75 ../src/text-chemistry.cpp:170
+#: ../src/actions/actions-text.cpp:75
 msgid "Put text on path"
 msgstr ""
 
@@ -10561,7 +10695,7 @@ msgstr ""
 msgid "Remove from Path"
 msgstr "తొలగించు"
 
-#: ../src/actions/actions-text.cpp:76 ../src/text-chemistry.cpp:200
+#: ../src/actions/actions-text.cpp:76
 msgid "Remove text from path"
 msgstr ""
 
@@ -10867,10 +11001,16 @@ msgid "Toggle between Dropper tool and last used tool"
 msgstr ""
 
 #: ../src/actions/actions-transform.cpp:126
-#: ../src/actions/actions-transform.cpp:156
 #, fuzzy
+msgctxt "Undo"
 msgid "Reapply Transforms"
 msgstr "పుట సమాచారం"
+
+#: ../src/actions/actions-transform.cpp:135
+#, fuzzy
+msgctxt "Undo"
+msgid "Rotate Page"
+msgstr "దిశ:"
 
 #: ../src/actions/actions-transform.cpp:138
 #, fuzzy
@@ -10888,8 +11028,7 @@ msgid "Translate selected objects (dx,dy)"
 msgstr ""
 
 #: ../src/actions/actions-transform.cpp:144
-#: ../src/actions/actions-transform.cpp:149 ../src/selection.cpp:269
-#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
+#: ../src/actions/actions-transform.cpp:149
 msgid "Rotate"
 msgstr ""
 
@@ -10899,11 +11038,10 @@ msgstr ""
 
 #: ../src/actions/actions-transform.cpp:145
 #: ../src/live_effects/lpe-measure-segments.cpp:84
-#: ../src/live_effects/lpe-sketch.cpp:55 ../src/seltrans.cpp:488
-#: ../src/ui/dialog/transformation.cpp:816
-#: ../share/ui/page-properties.glade:404 ../share/ui/pattern-edit.glade:272
-#: ../share/ui/toolbar-measure.ui:82 ../share/ui/toolbar-pencil.ui:244
-#: ../share/ui/toolbar-spray.ui:197 ../share/extensions/interp_att_g.inx:10
+#: ../src/live_effects/lpe-sketch.cpp:55 ../share/ui/page-properties.glade:404
+#: ../share/ui/pattern-edit.glade:272 ../share/ui/toolbar-measure.ui:82
+#: ../share/ui/toolbar-pencil.ui:244 ../share/ui/toolbar-spray.ui:197
+#: ../share/extensions/interp_att_g.inx:10
 msgid "Scale"
 msgstr ""
 
@@ -10989,6 +11127,11 @@ msgstr "CC ఆపాదింపు"
 #, fuzzy
 msgid "Remove any transforms from selected objects"
 msgstr " ప్రభావాలని తొలగించు"
+
+#: ../src/actions/actions-transform.cpp:156
+#, fuzzy
+msgid "Reapply Transforms"
+msgstr "పుట సమాచారం"
 
 #: ../src/actions/actions-transform.cpp:156
 msgid "Reapply the last transformation to the selection"
@@ -11738,13 +11881,17 @@ msgid "<b>Current layer is locked</b>. Unlock it to be able to draw on it."
 msgstr ""
 
 #: ../src/desktop-events.cpp:244
+#, fuzzy
+msgctxt "Undo"
 msgid "Move guide"
-msgstr ""
+msgstr "పైన మరియు ఎడమవైపు"
 
 #: ../src/desktop-events.cpp:253 ../src/desktop-events.cpp:310
 #: ../src/ui/dialog/guides.cpp:147
+#, fuzzy
+msgctxt "Undo"
 msgid "Delete guide"
-msgstr ""
+msgstr "అన్నింటినీ తొలగించు"
 
 #: ../src/desktop-events.cpp:288
 #, c-format
@@ -12150,11 +12297,14 @@ msgid "OK"
 msgstr ""
 
 #: ../src/document-update.cpp:633
+#, fuzzy
+msgctxt "Undo"
 msgid "Update Document"
-msgstr ""
+msgstr "%s లక్షణాలు"
 
 #: ../src/document-update.cpp:761
 #, fuzzy
+msgctxt "Undo"
 msgid "Convert Pages to SVG2"
 msgstr "గీత అకిరణ్యత, %"
 
@@ -13436,7 +13586,6 @@ msgstr "స్థానం:"
 #: ../src/extension/internal/filter/blurs.h:354
 #: ../src/extension/internal/filter/color.h:1303
 #: ../src/extension/internal/filter/color.h:1410
-#: ../src/ui/dialog/document-properties.cpp:467
 #: ../src/ui/dialog/export-batch.cpp:361 ../src/ui/dialog/export-single.cpp:72
 #: ../src/ui/widget/page-properties.cpp:149
 msgid "Background color"
@@ -14258,7 +14407,7 @@ msgid "Narrow"
 msgstr "బాణాలు"
 
 #: ../src/extension/internal/filter/distort.h:83
-#: ../src/ui/widget/paint-attribute.cpp:281
+#: ../src/ui/widget/paint-attribute.cpp:286
 msgid "No fill"
 msgstr ""
 
@@ -15276,18 +15425,18 @@ msgstr ""
 msgid "OpenDocument drawing file"
 msgstr ""
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:166
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:167
 #: ../src/extension/internal/rvng-import-dialog.cpp:68
 #: ../src/extension/prefdialog/prefdialog.cpp:66
 #: ../src/ui/dialog/guides.cpp:297
 msgid "_OK"
 msgstr ""
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:172
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:173
 msgid "PDF Import Settings"
 msgstr ""
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:178
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:179
 #: ../src/extension/internal/rvng-import-dialog.cpp:67
 #: ../src/extension/prefdialog/prefdialog.cpp:65
 #: ../src/ui/desktop/document-check.cpp:49
@@ -15300,68 +15449,67 @@ msgstr ""
 msgid "_Cancel"
 msgstr "రద్దుచేయి"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:235
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
 #, fuzzy
 msgctxt "PDF input precision"
 msgid "rough"
 msgstr "కుంచె"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:235
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
 msgctxt "PDF input precision"
 msgid "medium"
 msgstr ""
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:237
 #, fuzzy
 msgctxt "PDF input precision"
 msgid "fine"
 msgstr "గీత"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:237
 msgctxt "PDF input precision"
 msgid "very fine"
 msgstr ""
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:392
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:393
 #, fuzzy
 msgid "Convert to paths"
 msgstr "గీత అకిరణ్యత, %"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:395
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:396
 #, fuzzy
 msgid "Keep original font name"
 msgstr "నిడివి:"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:398
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:399
 msgid "Replace by closest-named installed font"
 msgstr ""
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:401
-#: ../src/ui/tools/text-tool.cpp:165
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:402
 msgid "Delete text"
 msgstr "పాఠ్యాన్ని తొలగించు"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:869
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:870
 msgid "PDF Input"
 msgstr ""
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:875
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:876
 msgid "Portable Document Format (*.pdf)"
 msgstr ""
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:876
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:877
 msgid "Portable Document Format"
 msgstr ""
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:885
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:886
 msgid "AI Input"
 msgstr ""
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:891
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:892
 msgid "Adobe Illustrator 9.0 and above (*.ai)"
 msgstr ""
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:892
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:893
 msgid "Open files saved in Adobe Illustrator 9.0 and newer versions"
 msgstr ""
 
@@ -15377,7 +15525,7 @@ msgstr "చిత్రాలను పొదుగు"
 msgid "Convert Colors to sRGB"
 msgstr "గీత అకిరణ్యత, %"
 
-#: ../src/extension/internal/pdfinput/pdf-input.h:31 ../src/file.cpp:666
+#: ../src/extension/internal/pdfinput/pdf-input.h:31
 #: ../share/ui/extension-pdfinput.glade:323
 #, fuzzy
 msgid "Import Pages"
@@ -16535,6 +16683,18 @@ msgstr ""
 msgid "Failed to load the requested file %s"
 msgstr ""
 
+#: ../src/file.cpp:666
+#, fuzzy
+msgctxt "Undo"
+msgid "Import Pages"
+msgstr "చిత్రాలను పొదుగు"
+
+#: ../src/file.cpp:705
+#, fuzzy
+msgctxt "Undo"
+msgid "Import"
+msgstr "ఎగుమతించు (_E)"
+
 #: ../src/filter-enums.cpp:24
 msgid "Color Matrix"
 msgstr "రంగుల మాత్రిక"
@@ -16672,39 +16832,6 @@ msgstr ""
 msgid "Spot Light"
 msgstr ""
 
-#: ../src/gradient-chemistry.cpp:771 ../src/gradient-drag.cpp:1217
-msgid "Delete gradient stop"
-msgstr ""
-
-#: ../src/gradient-chemistry.cpp:856 ../src/gradient-chemistry.cpp:873
-#: ../src/gradient-drag.cpp:1265 ../src/ui/dialog/color-item.cpp:484
-#: ../src/ui/tools/gradient-tool.cpp:272 ../src/ui/tools/gradient-tool.cpp:325
-#: ../src/ui/tools/gradient-tool.cpp:399
-msgid "Add gradient stop"
-msgstr ""
-
-#: ../src/gradient-chemistry.cpp:885
-msgid "Change gradient stop color"
-msgstr ""
-
-#: ../src/gradient-chemistry.cpp:1804
-#, fuzzy
-msgid "Invert gradient colors"
-msgstr "సరిహద్దు రంగు (_c):"
-
-#: ../src/gradient-chemistry.cpp:1830 ../src/ui/widget/gradient-editor.cpp:310
-#, fuzzy
-msgid "Reverse gradient"
-msgstr "<b>గీత</b>"
-
-#: ../src/gradient-chemistry.cpp:1843 ../src/ui/dialog/color-item.cpp:429
-#: ../src/ui/widget/gradient-selector.cpp:152
-#: ../src/ui/widget/paint-attribute.cpp:233
-#: ../share/ui/dialog-swatches.glade:129
-#, fuzzy
-msgid "Delete swatch"
-msgstr "అన్నింటినీ తొలగించు"
-
 #: ../src/gradient-drag.cpp:78 ../src/ui/tools/gradient-tool.cpp:78
 #: ../src/ui/tools/mesh-tool.cpp:94
 msgid "Linear gradient <b>start</b>"
@@ -16758,16 +16885,35 @@ msgid "Mesh gradient <b>tensor</b>"
 msgstr ""
 
 #: ../src/gradient-drag.cpp:542
+msgctxt "Undo"
 msgid "Added patch row or column"
 msgstr ""
 
 #: ../src/gradient-drag.cpp:848
+#, fuzzy
+msgctxt "Undo"
 msgid "Merge gradient handles"
-msgstr ""
+msgstr "<b>గీత</b>"
 
 #: ../src/gradient-drag.cpp:1159
+#, fuzzy
+msgctxt "Undo"
 msgid "Move gradient handle"
-msgstr ""
+msgstr "<b>గీత</b>"
+
+#: ../src/gradient-drag.cpp:1217
+#, fuzzy
+msgctxt "Undo"
+msgid "Delete gradient stop"
+msgstr "<b>గీత</b>"
+
+#: ../src/gradient-drag.cpp:1265 ../src/ui/dialog/color-item.cpp:484
+#: ../src/ui/tools/gradient-tool.cpp:272 ../src/ui/tools/gradient-tool.cpp:325
+#: ../src/ui/tools/gradient-tool.cpp:399
+#, fuzzy
+msgctxt "Undo"
+msgid "Add gradient stop"
+msgstr "<b>గీత</b>"
 
 #: ../src/gradient-drag.cpp:1497
 #, c-format
@@ -16811,16 +16957,22 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: ../src/gradient-drag.cpp:2807
+#, fuzzy
+msgctxt "Undo"
 msgid "Move gradient handle(s)"
-msgstr ""
+msgstr "<b>గీత</b>"
 
 #: ../src/gradient-drag.cpp:2839
+#, fuzzy
+msgctxt "Undo"
 msgid "Move gradient mid stop(s)"
-msgstr ""
+msgstr "<b>గీత</b>"
 
 #: ../src/gradient-drag.cpp:3192
+#, fuzzy
+msgctxt "Undo"
 msgid "Delete gradient stop(s)"
-msgstr ""
+msgstr "<b>గీత</b>"
 
 #: ../src/id-clash.cpp:502
 msgid "Invalid empty ID"
@@ -17410,10 +17562,6 @@ msgstr ""
 
 #: ../src/inkview-application.cpp:136
 msgid "No (valid) files to open."
-msgstr ""
-
-#: ../src/io/fix-broken-links.cpp:356
-msgid "Fixup broken links"
 msgstr ""
 
 #: ../src/libnrtype/font-factory.cpp:669
@@ -18425,19 +18573,21 @@ msgstr "వాలుగా చేయి"
 
 #: ../src/live_effects/lpe-bspline.cpp:140
 #, fuzzy
+msgctxt "Undo"
 msgid "Change to default weight"
 msgstr "పాఠ్యాన్ని తొలగించు"
 
 #: ../src/live_effects/lpe-bspline.cpp:147
 #, fuzzy
+msgctxt "Undo"
 msgid "Change to 0 weight"
 msgstr "పట్టీ ఎత్తు:"
 
 #: ../src/live_effects/lpe-bspline.cpp:154
-#: ../src/live_effects/parameter/parameter.cpp:343
-#: ../src/live_effects/parameter/scalararray.cpp:68
+#, fuzzy
+msgctxt "Undo"
 msgid "Change scalar parameter"
-msgstr ""
+msgstr "చుక్కల పారదర్శకత"
 
 #: ../src/live_effects/lpe-clone-original.cpp:43
 #, fuzzy
@@ -19398,8 +19548,10 @@ msgid ""
 msgstr ""
 
 #: ../src/live_effects/lpe-knot.cpp:699
+#, fuzzy
+msgctxt "Undo"
 msgid "Change knot crossing"
-msgstr ""
+msgstr "సంబంధం"
 
 #: ../src/live_effects/lpe-lattice2.cpp:41
 #: ../src/live_effects/lpe-perspective-envelope.cpp:53
@@ -20288,12 +20440,14 @@ msgstr "శీర్షాలు"
 #: ../src/live_effects/lpe-mirror_symmetry.cpp:197
 #: ../src/live_effects/lpe-slice.cpp:156
 #, fuzzy
+msgctxt "Undo"
 msgid "Center Vertical"
 msgstr "శీర్షాలు"
 
 #: ../src/live_effects/lpe-mirror_symmetry.cpp:204
 #: ../src/live_effects/lpe-slice.cpp:163
 #, fuzzy
+msgctxt "Undo"
 msgid "Center Horizontal"
 msgstr "దిశ:"
 
@@ -20312,14 +20466,12 @@ msgstr "దిశ:"
 
 #: ../src/live_effects/lpe-offset.cpp:352
 #: ../src/live_effects/parameter/nodesatellitesarray.cpp:362
-#: ../src/live_effects/parameter/point.cpp:226
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:292
-#: ../src/live_effects/parameter/transformedpoint.cpp:167
-#: ../src/live_effects/parameter/vector.cpp:170
-#: ../src/live_effects/parameter/vector.cpp:197
-#: ../src/ui/knot/knot-holder-entity.h:91 ../src/ui/knot/knot-holder.cpp:318
+#: ../src/ui/knot/knot-holder.cpp:318
+#, fuzzy
+msgctxt "Undo"
 msgid "Move handle"
-msgstr ""
+msgstr "చతుర్భుజులు"
 
 #: ../src/live_effects/lpe-parallel.cpp:51
 #, fuzzy
@@ -22136,7 +22288,7 @@ msgstr "భ్రమణం, డిగ్రీలు"
 #: ../src/live_effects/lpe-transform_2pts.cpp:336
 #: ../src/ui/dialog/inkscape-preferences.cpp:3336
 #: ../src/ui/dialog/inkscape-preferences.cpp:3791
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1325
 #: ../src/ui/widget/preferences-widget.cpp:693
 #: ../share/ui/dialog-trace.glade:1173
 msgid "Reset"
@@ -22191,23 +22343,6 @@ msgstr ""
 
 #: ../src/live_effects/lpe-vonkoch.cpp:57
 msgid "Disable effect if the output is too complex"
-msgstr ""
-
-#: ../src/live_effects/parameter/bool.cpp:81
-msgid "Change bool parameter"
-msgstr ""
-
-#: ../src/live_effects/parameter/colorpicker.cpp:87
-msgid "Change color button parameter"
-msgstr ""
-
-#: ../src/live_effects/parameter/enum.h:49
-#: ../src/live_effects/parameter/enumarray.h:53
-msgid "Change enumeration parameter"
-msgstr ""
-
-#: ../src/live_effects/parameter/fontbutton.cpp:77
-msgid "Change font button parameter"
 msgstr ""
 
 #: ../src/live_effects/parameter/nodesatellitesarray.cpp:211
@@ -22271,7 +22406,7 @@ msgid "Select original"
 msgstr "నల్లని బిందువు"
 
 #: ../src/live_effects/parameter/originalsatellite.cpp:54
-#: ../src/live_effects/parameter/satellitearray.cpp:355
+#: ../src/live_effects/parameter/satellitearray.cpp:352
 msgid "Link to item"
 msgstr ""
 
@@ -22288,11 +22423,14 @@ msgid "Paste path"
 msgstr ""
 
 #: ../src/live_effects/parameter/path.cpp:563
+#, fuzzy
+msgctxt "Undo"
 msgid "Paste path parameter"
-msgstr ""
+msgstr "చిత్ర ప్రభావాలు"
 
 #: ../src/live_effects/parameter/path.cpp:590
 #: ../src/live_effects/parameter/patharray.cpp:135
+msgctxt "Undo"
 msgid "Link path parameter to path"
 msgstr ""
 
@@ -22305,13 +22443,14 @@ msgstr ""
 #: ../src/ui/dialog/attrdialog.cpp:162
 #: ../src/ui/dialog/inkscape-preferences.cpp:3235
 #: ../src/ui/dialog/inkscape-preferences.cpp:3284
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1360
 #: ../src/ui/widget/gradient-selector.cpp:69
 #: ../share/ui/dialog-save-template.glade:18
 msgid "Name"
 msgstr "పేరు"
 
 #: ../src/live_effects/parameter/patharray.cpp:146
+msgctxt "Undo"
 msgid "Toggle path parameter visibility"
 msgstr ""
 
@@ -22321,13 +22460,13 @@ msgid "Remove Path"
 msgstr "తొలగించు"
 
 #: ../src/live_effects/parameter/patharray.cpp:193
-#: ../src/live_effects/parameter/satellitearray.cpp:375
+#: ../src/live_effects/parameter/satellitearray.cpp:372
 #: ../share/ui/dialog-livepatheffect-item.glade:16
 msgid "Move Down"
 msgstr ""
 
 #: ../src/live_effects/parameter/patharray.cpp:203
-#: ../src/live_effects/parameter/satellitearray.cpp:385
+#: ../src/live_effects/parameter/satellitearray.cpp:382
 #: ../share/ui/dialog-livepatheffect-item.glade:11
 #, fuzzy
 msgid "Move Up"
@@ -22335,25 +22474,25 @@ msgstr "పైన మరియు ఎడమవైపు"
 
 #: ../src/live_effects/parameter/patharray.cpp:250
 #, fuzzy
+msgctxt "Undo"
 msgid "Move path up"
 msgstr "పైన మరియు ఎడమవైపు"
 
 #: ../src/live_effects/parameter/patharray.cpp:274
 #, fuzzy
+msgctxt "Undo"
 msgid "Move path down"
 msgstr "పైన మరియు ఎడమవైపు"
 
 #: ../src/live_effects/parameter/patharray.cpp:286
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove path"
 msgstr "పైన మరియు ఎడమవైపు"
 
 #: ../src/live_effects/parameter/patharray.cpp:326
+msgctxt "Undo"
 msgid "Link patharray parameter to path"
-msgstr ""
-
-#: ../src/live_effects/parameter/point.cpp:165
-msgid "Change point parameter"
 msgstr ""
 
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:342
@@ -22364,11 +22503,8 @@ msgid ""
 "<b>Shift+click</b> launches width dialog."
 msgstr ""
 
-#: ../src/live_effects/parameter/random.cpp:177
-msgid "Change random parameter"
-msgstr ""
-
 #: ../src/live_effects/parameter/satellite.cpp:161
+msgctxt "Undo"
 msgid "Link item parameter to path"
 msgstr ""
 
@@ -22383,67 +22519,40 @@ msgid "Active"
 msgstr "ప్రాంతం"
 
 #: ../src/live_effects/parameter/satellitearray.cpp:176
+msgctxt "Undo"
 msgid "Active switched"
 msgstr ""
 
-#. TRANSLATORS: %1 is the translated version of "up" or "down".
-#: ../src/live_effects/parameter/satellitearray.cpp:255
+#: ../src/live_effects/parameter/satellitearray.cpp:254
 #, fuzzy
-msgid "Move item %1"
+msgctxt "Undo"
+msgid "Move item up"
 msgstr "పైన మరియు ఎడమవైపు"
 
-#. TRANSLATORS: This belongs into the sentence 'Move item up'
-#: ../src/live_effects/parameter/satellitearray.cpp:262
-msgid "up"
-msgstr ""
-
-#. TRANSLATORS: This belongs into the sentence 'Move item down'
-#: ../src/live_effects/parameter/satellitearray.cpp:268
+#: ../src/live_effects/parameter/satellitearray.cpp:254
 #, fuzzy
-msgid "down"
+msgctxt "Undo"
+msgid "Move item down"
 msgstr "పైన మరియు ఎడమవైపు"
 
-#: ../src/live_effects/parameter/satellitearray.cpp:277
+#: ../src/live_effects/parameter/satellitearray.cpp:274
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove item"
 msgstr " ప్రభావాలని తొలగించు"
 
-#: ../src/live_effects/parameter/satellitearray.cpp:328
+#: ../src/live_effects/parameter/satellitearray.cpp:325
+msgctxt "Undo"
 msgid "Link itemarray parameter to item"
 msgstr ""
 
-#: ../src/live_effects/parameter/satellitearray.cpp:365
+#: ../src/live_effects/parameter/satellitearray.cpp:362
 #, fuzzy
 msgid "Remove Item"
 msgstr " ప్రభావాలని తొలగించు"
 
-#: ../src/live_effects/parameter/text.cpp:133
-msgid "Change text parameter"
-msgstr ""
-
-#: ../src/live_effects/parameter/togglebutton.cpp:136
-msgid "Change togglebutton parameter"
-msgstr ""
-
-#: ../src/live_effects/parameter/transformedpoint.cpp:119
-#: ../src/live_effects/parameter/vector.cpp:116
-msgid "Change vector parameter"
-msgstr ""
-
-#: ../src/live_effects/parameter/unit.cpp:92
-msgid "Change unit parameter"
-msgstr ""
-
 #: ../src/object/box3d.cpp:238 ../src/object/box3d.cpp:1304
 msgid "3D Box"
-msgstr ""
-
-#: ../src/object/persp3d.cpp:360
-msgid "Toggle vanishing point"
-msgstr ""
-
-#: ../src/object/persp3d.cpp:370
-msgid "Toggle multiple vanishing points"
 msgstr ""
 
 #: ../src/object/sp-anchor.cpp:142
@@ -22526,6 +22635,17 @@ msgstr ""
 #, fuzzy
 msgid "Modular Grid"
 msgstr "చతుర్భుజి"
+
+#: ../src/object/sp-guide.cpp:289
+msgctxt "Undo"
+msgid "Create Guides Around the Current Page"
+msgstr ""
+
+#: ../src/object/sp-guide.cpp:301
+#, fuzzy
+msgctxt "Undo"
+msgid "Delete All Guides"
+msgstr "అన్నింటినీ తొలగించు"
 
 #: ../src/object/sp-guide.cpp:492
 #, fuzzy
@@ -22626,41 +22746,6 @@ msgstr "గీత"
 #: ../src/object/sp-lpe-item.cpp:285 ../src/object/sp-lpe-item.cpp:1261
 msgid "An exception occurred during execution of the Path Effect."
 msgstr ""
-
-#: ../src/object/sp-marker.cpp:580
-#, fuzzy
-msgid "Set marker orientation"
-msgstr "దిశ:"
-
-#: ../src/object/sp-marker.cpp:591
-#, fuzzy
-msgid "Set marker size"
-msgstr "సంవత్సరపు రంగు"
-
-#: ../src/object/sp-marker.cpp:601
-#, fuzzy
-msgid "Set marker scale with stroke"
-msgstr "దిశ:"
-
-#: ../src/object/sp-marker.cpp:612
-#, fuzzy
-msgid "Set marker offset"
-msgstr "సగటు నాణ్యత"
-
-#: ../src/object/sp-marker.cpp:622
-#, fuzzy
-msgid "Set marker uniform scaling"
-msgstr "సంవత్సరపు రంగు"
-
-#: ../src/object/sp-marker.cpp:635 ../share/ui/marker-popup.glade:290
-#, fuzzy
-msgid "Flip marker horizontally"
-msgstr "దిశ:"
-
-#: ../src/object/sp-marker.cpp:651
-#, fuzzy
-msgid "Set marker opacity"
-msgstr "గీత అకిరణ్యత, %"
 
 #. TRANSLATORS COMMENT: %s is either "outset" or "inset" depending on sign
 #: ../src/object/sp-offset.cpp:335
@@ -22835,6 +22920,11 @@ msgstr ""
 msgid "Combining paths..."
 msgstr ""
 
+#: ../src/path-chemistry.cpp:189
+msgctxt "Undo"
+msgid "Combine"
+msgstr ""
+
 #: ../src/path-chemistry.cpp:196
 msgid "<b>No path(s)</b> to combine in the selection."
 msgstr ""
@@ -22848,6 +22938,9 @@ msgid "Breaking apart paths..."
 msgstr ""
 
 #: ../src/path-chemistry.cpp:295
+#, fuzzy
+#| msgid "Break apart"
+msgctxt "Undo"
 msgid "Break apart"
 msgstr "విరగ్గొట్టు"
 
@@ -22864,8 +22957,10 @@ msgid "Converting objects to paths..."
 msgstr ""
 
 #: ../src/path-chemistry.cpp:336
+#, fuzzy
+msgctxt "Undo"
 msgid "Object to path"
-msgstr ""
+msgstr "పాఠ్యం (_T): "
 
 #: ../src/path-chemistry.cpp:339
 msgid "<b>No objects</b> to convert to path in the selection."
@@ -22880,16 +22975,49 @@ msgid "Reversing paths..."
 msgstr ""
 
 #: ../src/path-chemistry.cpp:721
+#, fuzzy
+msgctxt "Undo"
 msgid "Reverse path"
-msgstr ""
+msgstr "పైన మరియు ఎడమవైపు"
 
 #: ../src/path-chemistry.cpp:724
 msgid "<b>No paths</b> to reverse in the selection."
 msgstr ""
 
-#: ../src/path/path-boolop.cpp:73
-msgid "Cut path"
+#: ../src/path/path-boolop.cpp:48
+msgctxt "Undo"
+msgid "Union"
 msgstr ""
+
+#: ../src/path/path-boolop.cpp:53
+#, fuzzy
+msgctxt "Undo"
+msgid "Intersection"
+msgstr "దిశ"
+
+#: ../src/path/path-boolop.cpp:58
+#, fuzzy
+msgctxt "Undo"
+msgid "Difference"
+msgstr "శాతాలు"
+
+#: ../src/path/path-boolop.cpp:63
+#, fuzzy
+msgctxt "Undo"
+msgid "Exclusion"
+msgstr "సంబంధం"
+
+#: ../src/path/path-boolop.cpp:68
+#, fuzzy
+msgctxt "Undo"
+msgid "Division"
+msgstr "సలహాలు:"
+
+#: ../src/path/path-boolop.cpp:73
+#, fuzzy
+msgctxt "Undo"
+msgid "Cut path"
+msgstr "పాఠ్యం (_T): "
 
 #: ../src/path/path-boolop.cpp:364
 msgid "Select <b>at least 1 path</b> to perform a boolean union."
@@ -22915,12 +23043,20 @@ msgid "<b>No stroked paths</b> in the selection."
 msgstr ""
 
 #: ../src/path/path-object-set.cpp:69
+#, fuzzy
+msgctxt "Undo"
 msgid "Convert stroke to path"
-msgstr ""
+msgstr "గీత అకిరణ్యత, %"
 
 #: ../src/path/path-object-set.cpp:81
 msgid "Select <b>path(s)</b> to simplify."
 msgstr ""
+
+#: ../src/path/path-object-set.cpp:129
+#, fuzzy
+msgctxt "Undo"
+msgid "Simplify"
+msgstr "దిశ"
 
 #: ../src/path/path-object-set.cpp:135
 #, c-format
@@ -22936,24 +23072,32 @@ msgid "Selected object is <b>not a path</b>, cannot inset/outset."
 msgstr ""
 
 #: ../src/path/path-offset.cpp:188 ../src/path/path-offset.cpp:253
+#, fuzzy
+msgctxt "Undo"
 msgid "Create linked offset"
-msgstr ""
+msgstr "సగటు నాణ్యత"
 
 #: ../src/path/path-offset.cpp:189 ../src/path/path-offset.cpp:254
+#, fuzzy
+msgctxt "Undo"
 msgid "Create dynamic offset"
-msgstr ""
+msgstr "సగటు నాణ్యత"
 
 #: ../src/path/path-offset.cpp:273
 msgid "Select <b>path(s)</b> to inset/outset."
 msgstr ""
 
 #: ../src/path/path-offset.cpp:443
+#, fuzzy
+msgctxt "Undo"
 msgid "Outset path"
-msgstr ""
+msgstr "పైన మరియు ఎడమవైపు"
 
 #: ../src/path/path-offset.cpp:443
+#, fuzzy
+msgctxt "Undo"
 msgid "Inset path"
-msgstr ""
+msgstr "పైన మరియు ఎడమవైపు"
 
 #: ../src/path/path-offset.cpp:446
 msgid "<b>No paths</b> to inset/outset in the selection."
@@ -23226,9 +23370,22 @@ msgstr ""
 msgid "<b>Nothing</b> was deleted."
 msgstr ""
 
+#: ../src/selection-chemistry.cpp:379 ../src/ui/tools/text-tool.cpp:912
+#, fuzzy
+#| msgid "Delete"
+msgctxt "Undo"
+msgid "Delete"
+msgstr "తొలగించు"
+
 #: ../src/selection-chemistry.cpp:414
 msgid "Select <b>object(s)</b> to duplicate."
 msgstr ""
+
+#: ../src/selection-chemistry.cpp:597 ../src/selection-chemistry.cpp:601
+#, fuzzy
+msgctxt "Undo"
+msgid "Duplicate"
+msgstr "అన్నింటినీ తొలగించు"
 
 #: ../src/selection-chemistry.cpp:607
 #, c-format
@@ -23236,6 +23393,9 @@ msgid "%s copy"
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:633
+#, fuzzy
+#| msgid "Delete all"
+msgctxt "Undo"
 msgid "Delete all"
 msgstr "అన్నింటినీ తొలగించు"
 
@@ -23256,8 +23416,10 @@ msgid "Objects in selection must have the same grandparents."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:863
+#, fuzzy
+msgctxt "Undo"
 msgid "Pop selection from group"
-msgstr ""
+msgstr "<b>కోణం:</b>"
 
 #: ../src/selection-chemistry.cpp:929
 msgid "Select a <b>group</b> to ungroup."
@@ -23279,30 +23441,35 @@ msgstr ""
 
 #: ../src/selection-chemistry.cpp:1051
 #, fuzzy
-msgctxt "Undo action"
+msgctxt "Undo"
 msgid "Raise"
 msgstr "వ్యాసార్థం"
 
 #: ../src/selection-chemistry.cpp:1075
+#, fuzzy
+msgctxt "Undo"
 msgid "Raise to top"
-msgstr ""
+msgstr "పుట సరిహద్దు"
 
 #: ../src/selection-chemistry.cpp:1082
 msgid "Select <b>object(s)</b> to lower."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:1127
-msgctxt "Undo action"
+#, fuzzy
+msgctxt "Undo"
 msgid "Lower"
-msgstr ""
+msgstr "మూల"
 
 #: ../src/selection-chemistry.cpp:1136
 msgid "Select <b>object(s)</b> to lower to bottom."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:1162
+#, fuzzy
+msgctxt "Undo"
 msgid "Lower to bottom"
-msgstr ""
+msgstr "పై నుండి క్రిందికి (270)"
 
 #: ../src/selection-chemistry.cpp:1168
 msgid "Select <b>object(s)</b> to stack up."
@@ -23313,9 +23480,10 @@ msgid "We hit top."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:1186
-msgctxt "Undo action"
+#, fuzzy
+msgctxt "Undo"
 msgid "stack up"
-msgstr ""
+msgstr "అంచెలు"
 
 #: ../src/selection-chemistry.cpp:1192
 msgid "Select <b>object(s)</b> to stack down."
@@ -23327,22 +23495,33 @@ msgid "We hit bottom."
 msgstr "పై నుండి క్రిందికి (270)"
 
 #: ../src/selection-chemistry.cpp:1210
-msgctxt "Undo action"
+msgctxt "Undo"
 msgid "stack down"
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:1221
 #, fuzzy
+msgctxt "Undo"
 msgid "Cut text"
 msgstr "పాఠ్యాన్ని చీల్చు"
 
+#: ../src/selection-chemistry.cpp:1297
+#, fuzzy
+msgctxt "Undo"
+msgid "Paste"
+msgstr "భద్రపరచు..."
+
 #: ../src/selection-chemistry.cpp:1305
+#, fuzzy
+msgctxt "Undo"
 msgid "Paste style"
-msgstr ""
+msgstr "గీత అకిరణ్యత, %"
 
 #: ../src/selection-chemistry.cpp:1313
+#, fuzzy
+msgctxt "Undo"
 msgid "Paste live path effect"
-msgstr ""
+msgstr " ప్రభావాలని తొలగించు"
 
 #: ../src/selection-chemistry.cpp:1333
 msgid "Select <b>object(s)</b> to remove live path effects from."
@@ -23350,8 +23529,10 @@ msgstr ""
 
 #: ../src/selection-chemistry.cpp:1343
 #: ../src/ui/dialog/object-attributes.cpp:313
+#, fuzzy
+msgctxt "Undo"
 msgid "Remove live path effect"
-msgstr ""
+msgstr " ప్రభావాలని తొలగించు"
 
 #: ../src/selection-chemistry.cpp:1352
 msgid "Select <b>object(s)</b> to remove filters from."
@@ -23360,25 +23541,32 @@ msgstr ""
 #: ../src/selection-chemistry.cpp:1372
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1802
 #: ../src/ui/dialog/object-attributes.cpp:702
-#: ../share/ui/object-properties.ui:333 ../share/ui/paint-attribute.ui:164
+#, fuzzy
+msgctxt "Undo"
 msgid "Remove filter"
-msgstr ""
+msgstr "తొలగించు (_R)"
 
 #: ../src/selection-chemistry.cpp:1381
+#, fuzzy
+msgctxt "Undo"
 msgid "Paste size"
-msgstr ""
+msgstr "పరిమాణం"
 
 #: ../src/selection-chemistry.cpp:1389
+#, fuzzy
+msgctxt "Undo"
 msgid "Paste size separately"
-msgstr ""
+msgstr "కాగితం యొక్క ఎత్తు"
 
 #: ../src/selection-chemistry.cpp:1419
 msgid "Select <b>object(s)</b> to move to the layer above."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:1444
+#, fuzzy
+msgctxt "Undo"
 msgid "Raise to next layer"
-msgstr ""
+msgstr "పైన మరియు ఎడమవైపు"
 
 #: ../src/selection-chemistry.cpp:1451
 msgid "No more layers above."
@@ -23389,8 +23577,10 @@ msgid "Select <b>object(s)</b> to move to the layer below."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:1490
+#, fuzzy
+msgctxt "Undo"
 msgid "Lower to previous layer"
-msgstr ""
+msgstr "క్రితం పుట:"
 
 #: ../src/selection-chemistry.cpp:1497
 msgid "No more layers below."
@@ -23405,29 +23595,41 @@ msgid "Cannot transform an embedded SVG."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:1829
+#, fuzzy
+msgctxt "Undo"
 msgid "Remove transform"
-msgstr ""
+msgstr "CC ఆపాదింపు"
 
 #: ../src/selection-chemistry.cpp:2233
+#, fuzzy
+msgctxt "Undo"
 msgid "Move vertically"
-msgstr ""
+msgstr "శీర్షాలు"
 
 #: ../src/selection-chemistry.cpp:2235
+#, fuzzy
+msgctxt "Undo"
 msgid "Move horizontally"
-msgstr ""
+msgstr "దిశ:"
 
 #: ../src/selection-chemistry.cpp:2237 ../src/selection-chemistry.cpp:2282
 #: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:755
+#, fuzzy
+msgctxt "Undo"
 msgid "Move"
-msgstr ""
+msgstr "పైన మరియు ఎడమవైపు"
 
 #: ../src/selection-chemistry.cpp:2278
+#, fuzzy
+msgctxt "Undo"
 msgid "Move vertically by pixels"
-msgstr ""
+msgstr "శీర్షాలు"
 
 #: ../src/selection-chemistry.cpp:2280
+#, fuzzy
+msgctxt "Undo"
 msgid "Move horizontally by pixels"
-msgstr ""
+msgstr "దిశ:"
 
 #: ../src/selection-chemistry.cpp:2497
 msgid "The selection has no applied path effect."
@@ -23439,7 +23641,7 @@ msgstr ""
 
 #: ../src/selection-chemistry.cpp:2577
 #, fuzzy
-msgctxt "Action"
+msgctxt "Undo"
 msgid "Clone"
 msgstr "మూసివేయి"
 
@@ -23456,8 +23658,10 @@ msgid "<b>No clones to relink</b> in the selection."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:2654
+#, fuzzy
+msgctxt "Undo"
 msgid "Relink clone"
-msgstr ""
+msgstr "పుస్తకపు లక్షణాలు"
 
 #: ../src/selection-chemistry.cpp:2663 ../src/selection-chemistry.cpp:2752
 msgid "Select <b>clones</b> to unlink."
@@ -23468,8 +23672,10 @@ msgid "<b>No clones to unlink</b> in the selection."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:2744
+#, fuzzy
+msgctxt "Undo"
 msgid "Unlink clone"
-msgstr ""
+msgstr "పుస్తకపు లక్షణాలు"
 
 #: ../src/selection-chemistry.cpp:2759
 msgid ""
@@ -23478,8 +23684,10 @@ msgid ""
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:2781
+#, fuzzy
+msgctxt "Undo"
 msgid "Unlink clone recursively"
-msgstr ""
+msgstr "పుస్తకపు లక్షణాలు"
 
 #: ../src/selection-chemistry.cpp:2821
 msgid ""
@@ -23501,11 +23709,14 @@ msgid ""
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:2975
+#, fuzzy
+msgctxt "Undo"
 msgid "Fill between many"
-msgstr ""
+msgstr "రంగులను తేలికపరుచు"
 
 #: ../src/selection-chemistry.cpp:2977
 #, fuzzy
+msgctxt "Undo"
 msgid "Clone original"
 msgstr "నల్లని బిందువు"
 
@@ -23518,36 +23729,46 @@ msgid "Select <b>object(s)</b> to convert to marker."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:3059
+#, fuzzy
+msgctxt "Undo"
 msgid "Objects to marker"
-msgstr ""
+msgstr " ప్రభావాలు"
 
 #: ../src/selection-chemistry.cpp:3082
 msgid "Select <b>object(s)</b> to convert to guides."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:3103
+#, fuzzy
+msgctxt "Undo"
 msgid "Objects to guides"
-msgstr ""
+msgstr " ప్రభావాలు"
 
 #: ../src/selection-chemistry.cpp:3134
 msgid "Select <b>objects</b> to convert to symbol."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:3251
+#, fuzzy
+msgctxt "Undo"
 msgid "Group to symbol"
-msgstr ""
+msgstr "పైన మరియు ఎడమవైపు"
 
 #: ../src/selection-chemistry.cpp:3268
+#, fuzzy
+msgctxt "Undo"
 msgid "unSymbol all selected symbols"
-msgstr ""
+msgstr "<b>కోణం:</b>"
 
 #: ../src/selection-chemistry.cpp:3282
 msgid "Select <b>object(s)</b> to convert to pattern."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:3364
+#, fuzzy
+msgctxt "Undo"
 msgid "Objects to pattern"
-msgstr ""
+msgstr " ప్రభావాలు"
 
 #: ../src/selection-chemistry.cpp:3376
 msgid "Select an <b>object with pattern fill</b> to extract objects from."
@@ -23558,8 +23779,10 @@ msgid "<b>No pattern fills</b> in the selection."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:3436
+#, fuzzy
+msgctxt "Undo"
 msgid "Pattern to objects"
-msgstr ""
+msgstr "సృష్టించు"
 
 #: ../src/selection-chemistry.cpp:3450
 msgid "Select <b>object(s)</b> to make a bitmap copy."
@@ -23570,15 +23793,24 @@ msgid "Rendering bitmap..."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:3552
+#, fuzzy
+msgctxt "Undo"
 msgid "Create bitmap"
-msgstr ""
+msgstr "సృష్టించు"
 
 #: ../src/selection-chemistry.cpp:3573 ../src/selection-chemistry.cpp:3719
 msgid "Select <b>object(s)</b> to create clippath or mask from."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:3656
+#, fuzzy
+msgctxt "Undo"
 msgid "Create Clip Group"
+msgstr "సృష్టించు"
+
+#: ../src/selection-chemistry.cpp:3695
+msgctxt "Undo"
+msgid "Chameleon Fill"
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:3723
@@ -23593,16 +23825,30 @@ msgstr ""
 msgid "Select <b>object(s)</b> to fit canvas to."
 msgstr ""
 
+#: ../src/selection-chemistry.cpp:4005
+#, fuzzy
+msgctxt "Undo"
+msgid "Fit Page to Selection"
+msgstr "ఎంపిక"
+
+#: ../src/selection-chemistry.cpp:4076
+#, fuzzy
+msgctxt "Undo"
+msgid "Swap fill and stroke of an object"
+msgstr "రంగులను తేలికపరుచు"
+
 #: ../src/selection-chemistry.cpp:4095
 msgid "Select <b>path(s)</b> to create fill between."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:4149
+msgctxt "Undo"
 msgid "Create linked fill object between paths"
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:4418
 #, fuzzy
+msgctxt "Undo"
 msgid "Transform selected items"
 msgstr "అన్నింటినీ తొలగించు"
 
@@ -23696,32 +23942,31 @@ msgid_plural "; <i>%d filtered objects</i> "
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../src/selection.cpp:222
+#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:816
 #, fuzzy
-msgid "Grow"
-msgstr "గుంపు (_G)"
+msgctxt "Undo"
+msgid "Scale"
+msgstr "సరిసమాన వెడల్పు"
 
-#: ../src/selection.cpp:222
-msgid "Shrink"
-msgstr ""
-
-#: ../src/selection.cpp:263 ../share/ui/menus.ui:904
-msgid "Rotate 90° CW"
-msgstr ""
-
-#: ../src/selection.cpp:265 ../share/ui/menus.ui:910
-msgid "Rotate 90° CCW"
-msgstr ""
+#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
+#, fuzzy
+msgctxt "Undo"
+msgid "Rotate"
+msgstr "దిశ:"
 
 #: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:934
+msgctxt "Undo"
 msgid "Skew"
 msgstr ""
 
 #: ../src/seltrans.cpp:509
+#, fuzzy
+msgctxt "Undo"
 msgid "Set center"
-msgstr ""
+msgstr "పేజీ మూల"
 
 #: ../src/seltrans.cpp:661
+msgctxt "Undo"
 msgid "Stamp"
 msgstr ""
 
@@ -23772,8 +24017,10 @@ msgid ""
 msgstr ""
 
 #: ../src/seltrans.cpp:878
+#, fuzzy
+msgctxt "Undo"
 msgid "Reset center"
-msgstr ""
+msgstr "మధ్య"
 
 #: ../src/seltrans.cpp:1146 ../src/seltrans.cpp:1249
 #, c-format
@@ -23820,6 +24067,12 @@ msgstr ""
 msgid "The flowed text(s) must be <b>visible</b> in order to be put on a path."
 msgstr ""
 
+#: ../src/text-chemistry.cpp:170
+#, fuzzy
+msgctxt "Undo"
+msgid "Put text on path"
+msgstr "పాఠ్యం (_T): "
+
 #: ../src/text-chemistry.cpp:181
 msgid "Select <b>a text on path</b> to remove it from path."
 msgstr ""
@@ -23828,15 +24081,24 @@ msgstr ""
 msgid "<b>No texts-on-paths</b> in the selection."
 msgstr ""
 
+#: ../src/text-chemistry.cpp:200
+#, fuzzy
+msgctxt "Undo"
+msgid "Remove text from path"
+msgstr "తొలగించు"
+
 #: ../src/text-chemistry.cpp:240 ../src/text-chemistry.cpp:258
 msgid "Select <b>text(s)</b> to remove kerns from."
 msgstr ""
 
 #: ../src/text-chemistry.cpp:260
+#, fuzzy
+msgctxt "Undo"
 msgid "Remove manual kerns"
-msgstr ""
+msgstr "తొలగించు (_R)"
 
 #: ../src/text-chemistry.cpp:290
+msgctxt "Undo"
 msgid "Flow text subtract shape"
 msgstr ""
 
@@ -23850,16 +24112,20 @@ msgid ""
 msgstr ""
 
 #: ../src/text-chemistry.cpp:347 ../src/text-chemistry.cpp:414
+#, fuzzy
+msgctxt "Undo"
 msgid "Flow text into shape"
-msgstr ""
+msgstr "పరామితులు"
 
 #: ../src/text-chemistry.cpp:436
 msgid "Select <b>a flowed text</b> to unflow it."
 msgstr ""
 
 #: ../src/text-chemistry.cpp:555
+#, fuzzy
+msgctxt "Undo"
 msgid "Unflow flowed text"
-msgstr ""
+msgstr "నమూనా పాఠ్యం"
 
 #: ../src/text-chemistry.cpp:675
 msgid "Select <b>text(s)</b> to convert to glyphs."
@@ -23867,6 +24133,7 @@ msgstr ""
 
 #: ../src/text-chemistry.cpp:678
 #, fuzzy
+msgctxt "Undo"
 msgid "Convert text to glyphs"
 msgstr "గీత అకిరణ్యత, %"
 
@@ -23875,8 +24142,10 @@ msgid "Select <b>flowed text(s)</b> to convert."
 msgstr ""
 
 #: ../src/text-chemistry.cpp:731
+#, fuzzy
+msgctxt "Undo"
 msgid "Convert flowed text to text"
-msgstr ""
+msgstr "గీత అకిరణ్యత, %"
 
 #
 # File: ../src/text-chemistry.cpp, line: 558
@@ -23925,8 +24194,10 @@ msgid "Trace: Starting trace..."
 msgstr ""
 
 #: ../src/trace/trace.cpp:535
+#, fuzzy
+msgctxt "Undo"
 msgid "Trace bitmap"
-msgstr ""
+msgstr "బట్ట (bitmap)"
 
 #: ../src/trace/trace.cpp:537
 msgid "Trace: Done. %1 node(s) created"
@@ -24285,11 +24556,13 @@ msgstr "<b>కోణం:</b>"
 
 #: ../src/ui/contextmenu.cpp:415
 #, fuzzy
+msgctxt "Undo"
 msgid "Unhid objects"
 msgstr "దొరికిన ఫైళ్ళు"
 
 #: ../src/ui/contextmenu.cpp:415
 #, fuzzy
+msgctxt "Undo"
 msgid "Unlocked objects"
 msgstr "<b>కోణం:</b>"
 
@@ -24335,8 +24608,10 @@ msgid "No items found"
 msgstr "దొరికిన ఫైళ్ళు"
 
 #: ../src/ui/dialog/attrdialog.cpp:130 ../src/ui/tools/text-tool.cpp:1807
+#, fuzzy
+msgctxt "Undo"
 msgid "Type text"
-msgstr ""
+msgstr "పాఠ్యాన్ని చీల్చు"
 
 #: ../src/ui/dialog/attrdialog.cpp:147
 #, fuzzy
@@ -24354,8 +24629,10 @@ msgid "Attribute Value"
 msgstr "CC ఆపాదింపు"
 
 #: ../src/ui/dialog/attrdialog.cpp:508
+#, fuzzy
+msgctxt "Undo"
 msgid "Delete attribute"
-msgstr ""
+msgstr "CC ఆపాదింపు"
 
 #: ../src/ui/dialog/attrdialog.cpp:529
 msgid "<b>Click</b> attribute to edit."
@@ -24370,11 +24647,13 @@ msgstr ""
 
 #: ../src/ui/dialog/attrdialog.cpp:726
 #, fuzzy
+msgctxt "Undo"
 msgid "Rename attribute"
 msgstr "CC ఆపాదింపు"
 
 #: ../src/ui/dialog/attrdialog.cpp:764
 #, fuzzy
+msgctxt "Undo"
 msgid "Change attribute value"
 msgstr "CC ఆపాదింపు"
 
@@ -25081,16 +25360,20 @@ msgid "Select <b>one object</b> whose tiled clones to unclump."
 msgstr ""
 
 #: ../src/ui/dialog/clonetiler.cpp:1970
+#, fuzzy
+msgctxt "Undo"
 msgid "Unclump tiled clones"
-msgstr ""
+msgstr "సృష్టించు"
 
 #: ../src/ui/dialog/clonetiler.cpp:1997
 msgid "Select <b>one object</b> whose tiled clones to remove."
 msgstr ""
 
 #: ../src/ui/dialog/clonetiler.cpp:2016
+#, fuzzy
+msgctxt "Undo"
 msgid "Delete tiled clones"
-msgstr ""
+msgstr "అన్నింటినీ తొలగించు"
 
 #: ../src/ui/dialog/clonetiler.cpp:2067
 msgid ""
@@ -25103,8 +25386,10 @@ msgid "<small>Creating tiled clones...</small>"
 msgstr ""
 
 #: ../src/ui/dialog/clonetiler.cpp:2458
+#, fuzzy
+msgctxt "Undo"
 msgid "Create tiled clones"
-msgstr ""
+msgstr "సృష్టించు"
 
 #: ../src/ui/dialog/clonetiler.cpp:2633
 msgid "<small>Per row:</small>"
@@ -25131,18 +25416,25 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/dialog/color-item.cpp:330
+#, fuzzy
+msgctxt "Undo"
 msgid "Set stroke color to none"
-msgstr ""
+msgstr "ఆరంభ విలువ"
 
 #: ../src/ui/dialog/color-item.cpp:330
+#, fuzzy
+msgctxt "Undo"
 msgid "Set fill color to none"
-msgstr ""
+msgstr "ఆరంభ విలువ"
 
 #: ../src/ui/dialog/color-item.cpp:333 ../src/ui/dialog/color-item.cpp:339
+#, fuzzy
+msgctxt "Undo"
 msgid "Set stroke color from swatch"
-msgstr ""
+msgstr "గీత వెడల్పు, px"
 
 #: ../src/ui/dialog/color-item.cpp:333 ../src/ui/dialog/color-item.cpp:339
+msgctxt "Undo"
 msgid "Set fill color from swatch"
 msgstr ""
 
@@ -25176,14 +25468,23 @@ msgstr "రంగులను తేలికపరుచు"
 msgid "Convert"
 msgstr ""
 
+#: ../src/ui/dialog/color-item.cpp:429 ../src/ui/widget/paint-attribute.cpp:238
+#, fuzzy
+msgctxt "Undo"
+msgid "Delete swatch"
+msgstr "అన్నింటినీ తొలగించు"
+
 #: ../src/ui/dialog/color-item.cpp:465
 #, fuzzy
+msgctxt "Undo"
 msgid "Pin swatch"
 msgstr "అన్నింటినీ తొలగించు"
 
 #: ../src/ui/dialog/color-item.cpp:465
+#, fuzzy
+msgctxt "Undo"
 msgid "Unpin swatch"
-msgstr ""
+msgstr "అన్నింటినీ తొలగించు"
 
 #: ../src/ui/dialog/command-palette.cpp:523
 msgid "boolean"
@@ -25514,72 +25815,97 @@ msgstr "లైసెన్సు"
 
 #: ../src/ui/dialog/document-properties.cpp:309
 #: ../src/ui/toolbar/page-toolbar.cpp:389
+#, fuzzy
+msgctxt "Undo"
 msgid "Set page size"
-msgstr ""
+msgstr "సంవత్సరపు రంగు"
 
 #: ../src/ui/dialog/document-properties.cpp:320
 #, fuzzy
+msgctxt "Undo"
 msgid "Set viewbox position"
 msgstr "ఆరంభ విలువ"
 
 #: ../src/ui/dialog/document-properties.cpp:332
+#, fuzzy
+msgctxt "Undo"
 msgid "Set viewbox size"
-msgstr ""
+msgstr "ఆరంభ విలువ"
 
 #: ../src/ui/dialog/document-properties.cpp:384
 #, fuzzy
+msgctxt "Undo"
 msgid "Set page scale"
 msgstr "సంవత్సరపు రంగు"
 
 #: ../src/ui/dialog/document-properties.cpp:464
-#: ../src/ui/widget/page-properties.cpp:151
 #, fuzzy
+msgctxt "Undo"
 msgid "Desk color"
 msgstr "సంవత్సరపు రంగు"
 
+#: ../src/ui/dialog/document-properties.cpp:467
+#, fuzzy
+#| msgid "Background color"
+msgctxt "Undo"
+msgid "Background color"
+msgstr "నేపథ్యపు రంగు"
+
 #: ../src/ui/dialog/document-properties.cpp:470
 #, fuzzy
+msgctxt "Undo"
 msgid "Border color"
 msgstr "సరిహద్దు రంగు (_c):"
 
 #: ../src/ui/dialog/document-properties.cpp:513
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle checkerboard"
 msgstr "గళ్ళు"
 
 #: ../src/ui/dialog/document-properties.cpp:516
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle page border"
 msgstr "పుట సరిహద్దు"
 
 #: ../src/ui/dialog/document-properties.cpp:519
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle border on top"
 msgstr "పేజీ సరిహద్దు రంగు"
 
 #: ../src/ui/dialog/document-properties.cpp:522
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle page shadow"
 msgstr "ఖతి పరిమాణం"
 
 #: ../src/ui/dialog/document-properties.cpp:525
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle anti-aliasing"
 msgstr "ఖతి పరిమాణం:"
 
 #: ../src/ui/dialog/document-properties.cpp:528
+#, fuzzy
+msgctxt "Undo"
 msgid "Toggle clip to page mode"
-msgstr ""
+msgstr "పుట సరిహద్దు"
 
 #: ../src/ui/dialog/document-properties.cpp:531
+#, fuzzy
+msgctxt "Undo"
 msgid "Toggle page label style"
-msgstr ""
+msgstr "పుట సరిహద్దు"
 
 #: ../src/ui/dialog/document-properties.cpp:534
+msgctxt "Undo"
 msgid "Toggle system coordinate Y axis orientation"
 msgstr ""
 
 #: ../src/ui/dialog/document-properties.cpp:537
+msgctxt "Undo"
 msgid "Toggle system coordinate origin correction"
 msgstr ""
 
@@ -25588,12 +25914,16 @@ msgid "<b>Guides</b>"
 msgstr ""
 
 #: ../src/ui/dialog/document-properties.cpp:685
+#, fuzzy
+msgctxt "Undo"
 msgid "Link Color Profile"
-msgstr ""
+msgstr "రంగు"
 
 #: ../src/ui/dialog/document-properties.cpp:735
+#, fuzzy
+msgctxt "Undo"
 msgid "Remove linked color profile"
-msgstr ""
+msgstr "తొలగించు"
 
 #: ../src/ui/dialog/document-properties.cpp:753
 msgid "<b>Linked Color Profiles:</b>"
@@ -25674,8 +26004,10 @@ msgid "<b>License</b>"
 msgstr "<b>లైసెన్సు</b>"
 
 #: ../src/ui/dialog/document-properties.cpp:1087
+#, fuzzy
+msgctxt "Undo"
 msgid "Add external script..."
-msgstr ""
+msgstr " ప్రభావాలని తొలగించు"
 
 #: ../src/ui/dialog/document-properties.cpp:1101
 #, fuzzy
@@ -25687,21 +26019,28 @@ msgid "Select a script to load"
 msgstr ""
 
 #: ../src/ui/dialog/document-properties.cpp:1128
+#, fuzzy
+msgctxt "Undo"
 msgid "Add embedded script..."
-msgstr ""
+msgstr " ప్రభావాలని తొలగించు"
 
 #: ../src/ui/dialog/document-properties.cpp:1160
+#, fuzzy
+msgctxt "Undo"
 msgid "Remove external script"
-msgstr ""
+msgstr " ప్రభావాలని తొలగించు"
 
 #: ../src/ui/dialog/document-properties.cpp:1188
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove embedded script"
 msgstr " ప్రభావాలని తొలగించు"
 
 #: ../src/ui/dialog/document-properties.cpp:1285
+#, fuzzy
+msgctxt "Undo"
 msgid "Edit embedded script"
-msgstr ""
+msgstr " ప్రభావాలని తొలగించు"
 
 #: ../src/ui/dialog/document-properties.cpp:1397
 #, fuzzy
@@ -25713,8 +26052,10 @@ msgid "There are no grids defined."
 msgstr ""
 
 #: ../src/ui/dialog/document-properties.cpp:1622
+#, fuzzy
+msgctxt "Undo"
 msgid "Create new grid"
-msgstr ""
+msgstr "మునుజూపు లేదు"
 
 #: ../src/ui/dialog/document-properties.cpp:1657
 #, fuzzy
@@ -25909,6 +26250,7 @@ msgstr "ఫలకాల సంఖ్య"
 
 #: ../src/ui/dialog/document-properties.cpp:1827
 #, fuzzy
+msgctxt "Undo"
 msgid "Change grid units"
 msgstr "చుక్కల పారదర్శకత"
 
@@ -25916,16 +26258,19 @@ msgstr "చుక్కల పారదర్శకత"
 #: ../src/ui/dialog/document-properties.cpp:1829
 #: ../src/ui/dialog/document-properties.cpp:1833
 #, fuzzy
+msgctxt "Undo"
 msgid "Change grid dimensions"
 msgstr "పేజీ అమరికలు"
 
 #: ../src/ui/dialog/document-properties.cpp:1830
 #, fuzzy
+msgctxt "Undo"
 msgid "Change grid color"
 msgstr "సంబంధం"
 
 #: ../src/ui/dialog/document-properties.cpp:1831
 #, fuzzy
+msgctxt "Undo"
 msgid "Change grid number of lines"
 msgstr "నమూనాల సంఖ్య"
 
@@ -25935,8 +26280,10 @@ msgid "Delete this grid"
 msgstr "అన్నింటినీ తొలగించు"
 
 #: ../src/ui/dialog/document-properties.cpp:1864
+#, fuzzy
+msgctxt "Undo"
 msgid "Remove grid"
-msgstr ""
+msgstr "చతుర్భుజి"
 
 #: ../src/ui/dialog/document-properties.cpp:1880
 #, fuzzy
@@ -25979,11 +26326,13 @@ msgstr "ఎగుమతి జరుగుతోంది"
 
 #: ../src/ui/dialog/document-resources.cpp:190
 #, fuzzy
+msgctxt "Undo"
 msgid "Delete pattern"
 msgstr "పాఠ్యాన్ని తొలగించు"
 
 #: ../src/ui/dialog/document-resources.cpp:195
 #, fuzzy
+msgctxt "Undo"
 msgid "Delete gradient"
 msgstr "<b>గీత</b>"
 
@@ -26092,6 +26441,7 @@ msgstr "శైలి"
 
 #: ../src/ui/dialog/document-resources.cpp:1204
 #, fuzzy
+msgctxt "Undo"
 msgid "Edit object title"
 msgstr "CC ఆపాదింపు"
 
@@ -26148,6 +26498,7 @@ msgstr "ఖతి పరిమాణం"
 
 #: ../src/ui/dialog/export-batch.cpp:875
 #, fuzzy
+msgctxt "Undo"
 msgid "Set Batch Export Options"
 msgstr "దిశ:"
 
@@ -26163,6 +26514,7 @@ msgstr "%d దస్త్రాలను ఎగుమతిస్తూన్�
 
 #: ../src/ui/dialog/export-single.cpp:781
 #, fuzzy
+msgctxt "Undo"
 msgid "Set Export Options"
 msgstr "దిశ:"
 
@@ -26411,6 +26763,7 @@ msgstr ""
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1259
 #, fuzzy
+msgctxt "Undo"
 msgid "New transfer function type"
 msgstr "  రకం: "
 
@@ -26471,8 +26824,10 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1391
+#, fuzzy
+msgctxt "Undo"
 msgid "New light source"
-msgstr ""
+msgstr "కుడి"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1447
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1566
@@ -26498,12 +26853,16 @@ msgid "Select Filter Elements"
 msgstr "పాఠ్యాన్ని చీల్చు"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1584
+#, fuzzy
+msgctxt "Undo"
 msgid "Rename filter"
-msgstr ""
+msgstr "తొలగించు (_R)"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1642
+#, fuzzy
+msgctxt "Undo"
 msgid "Apply filter"
-msgstr ""
+msgstr "తొలగించు (_R)"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1663
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1762
@@ -26511,12 +26870,16 @@ msgid "filter"
 msgstr ""
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1769
+#, fuzzy
+msgctxt "Undo"
 msgid "Add filter"
-msgstr ""
+msgstr "తొలగించు (_R)"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1824
+#, fuzzy
+msgctxt "Undo"
 msgid "Duplicate filter"
-msgstr ""
+msgstr "అన్నింటినీ తొలగించు"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1938
 msgid "_Effect"
@@ -26527,16 +26890,22 @@ msgid "Connections"
 msgstr ""
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2087
+#, fuzzy
+msgctxt "Undo"
 msgid "Remove filter primitive"
-msgstr ""
+msgstr "ముద్రణ లక్షణాలు"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2609
+#, fuzzy
+msgctxt "Undo"
 msgid "Remove merge node"
-msgstr ""
+msgstr " ప్రభావాలని తొలగించు"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2728
+#, fuzzy
+msgctxt "Undo"
 msgid "Reorder filter primitive"
-msgstr ""
+msgstr "పరామితులు"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2783
 #, fuzzy
@@ -26981,16 +27350,21 @@ msgid "The starting number for the pseudo random number generator."
 msgstr ""
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3241
+msgctxt "Undo"
 msgid "Add filter primitive"
 msgstr ""
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3263
+#, fuzzy
+msgctxt "Undo"
 msgid "Duplicate filter primitive"
-msgstr ""
+msgstr "అన్నింటినీ తొలగించు"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3316
+#, fuzzy
+msgctxt "Undo"
 msgid "Set filter primitive attribute"
-msgstr ""
+msgstr "CC ఆపాదింపు"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3372
 msgid "Add effect from the search bar"
@@ -27312,8 +27686,10 @@ msgstr[0] "దొరికిన ఫైళ్ళు"
 msgstr[1] "దొరికిన ఫైళ్ళు"
 
 #: ../src/ui/dialog/find.cpp:1013
+#, fuzzy
+msgctxt "Undo"
 msgid "Replace text or property"
-msgstr ""
+msgstr "%s లక్షణాలు"
 
 #: ../src/ui/dialog/find.cpp:1017
 #, fuzzy
@@ -27419,8 +27795,10 @@ msgid "Load color palette"
 msgstr "ఎగుమతి జరుగుతోంది"
 
 #: ../src/ui/dialog/grid-arrange-tab.cpp:254
+#, fuzzy
+msgctxt "Undo"
 msgid "Arrange in a grid"
-msgstr ""
+msgstr "త్రిభుజం"
 
 #: ../src/ui/dialog/grid-arrange-tab.cpp:475
 #: ../src/ui/widget/registered-widget.cpp:617
@@ -27523,11 +27901,14 @@ msgid "Move and/or rotate the guide relative to current settings"
 msgstr ""
 
 #: ../src/ui/dialog/guides.cpp:96
+#, fuzzy
+msgctxt "Undo"
 msgid "Set guide properties"
-msgstr ""
+msgstr "ముద్రణ లక్షణాలు"
 
 #: ../src/ui/dialog/guides.cpp:154
 #, fuzzy
+msgctxt "Undo"
 msgid "Duplicate guide"
 msgstr "అన్నింటినీ తొలగించు"
 
@@ -31058,7 +31439,7 @@ msgid "Rendering"
 msgstr ""
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:3128
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1376
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1380
 #, fuzzy
 msgid "Edit"
 msgstr "మార్చు..."
@@ -31615,9 +31996,17 @@ msgstr "స్థానం:"
 msgid "Layer name:"
 msgstr "పొర పేరు:"
 
+#: ../src/ui/dialog/layer-properties.cpp:169
+#, fuzzy
+msgctxt "Undo"
+msgid "Move selection to layer"
+msgstr "పైన మరియు ఎడమవైపు"
+
 #: ../src/ui/dialog/layer-properties.cpp:189
+#, fuzzy
+msgctxt "Undo"
 msgid "Rename layer"
-msgstr ""
+msgstr "పుట సరిహద్దు"
 
 #. TRANSLATORS: This means "The layer has been renamed"
 #: ../src/ui/dialog/layer-properties.cpp:191
@@ -31655,12 +32044,16 @@ msgid "Add Live Path Effect"
 msgstr "చిత్ర ప్రభావాలు"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:326
+#, fuzzy
+msgctxt "Undo"
 msgid "Deactivate path effect"
-msgstr ""
+msgstr "అన్నింటినీ తొలగించు"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:326
+#, fuzzy
+msgctxt "Undo"
 msgid "Activate path effect"
-msgstr ""
+msgstr "అన్నింటినీ తొలగించు"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:332
 msgid "Favorites"
@@ -31763,25 +32156,33 @@ msgstr ""
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1008
 #, fuzzy
+msgctxt "Undo"
 msgid "Flatten path effect(s)"
 msgstr "చిత్ర ప్రభావాలు"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1030
+#, fuzzy
+msgctxt "Undo"
 msgid "Remove path effect"
-msgstr ""
+msgstr "తొలగించు"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1130
 #, fuzzy
+msgctxt "Undo"
 msgid "Duplicate path effect"
 msgstr "అన్నింటినీ తొలగించు"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1132
+#, fuzzy
+msgctxt "Undo"
 msgid "Move path effect up"
-msgstr ""
+msgstr "పైన మరియు ఎడమవైపు"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1134
+#, fuzzy
+msgctxt "Undo"
 msgid "Move path effect down"
-msgstr ""
+msgstr "పైన మరియు ఎడమవైపు"
 
 #: ../src/ui/dialog/lpe-fillet-chamfer-properties.cpp:33
 #, fuzzy
@@ -31847,6 +32248,7 @@ msgstr "రద్దుచేయి"
 
 #: ../src/ui/dialog/object-attributes.cpp:148
 #, fuzzy
+msgctxt "Undo"
 msgid "Removed live path effect"
 msgstr " ప్రభావాలని తొలగించు"
 
@@ -31877,16 +32279,22 @@ msgid "Actuate:"
 msgstr ""
 
 #: ../src/ui/dialog/object-attributes.cpp:488
+#, fuzzy
+msgctxt "Undo"
 msgid "Set object ID"
-msgstr ""
+msgstr "దొరికిన ఫైళ్ళు"
 
 #: ../src/ui/dialog/object-attributes.cpp:503
+#, fuzzy
+msgctxt "Undo"
 msgid "Set object title"
-msgstr ""
+msgstr "CC ఆపాదింపు"
 
 #: ../src/ui/dialog/object-attributes.cpp:512
+#, fuzzy
+msgctxt "Undo"
 msgid "Set object description"
-msgstr ""
+msgstr "  వివరణ:"
 
 #: ../src/ui/dialog/object-attributes.cpp:524
 #, fuzzy
@@ -31900,13 +32308,14 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/dialog/object-attributes.cpp:710
-#: ../share/ui/object-properties.ui:341 ../share/ui/paint-attribute.ui:172
 #, fuzzy
+msgctxt "Undo"
 msgid "Add blur filter"
 msgstr "తొలగించు (_R)"
 
 #: ../src/ui/dialog/object-attributes.cpp:719
 #, fuzzy
+msgctxt "Undo"
 msgid "Change blur filter"
 msgstr "చుక్కల పారదర్శకత"
 
@@ -31923,20 +32332,32 @@ msgstr ""
 #: ../src/ui/dialog/object-attributes.cpp:991
 #: ../src/ui/dialog/object-attributes.cpp:1002
 #, fuzzy
+msgctxt "Undo"
 msgid "Change object attribute"
 msgstr "CC ఆపాదింపు"
 
 #: ../src/ui/dialog/object-attributes.cpp:1019
+#, fuzzy
+msgctxt "Undo"
 msgid "Set object label"
-msgstr ""
+msgstr "దొరికిన ఫైళ్ళు"
 
 #: ../src/ui/dialog/object-attributes.cpp:1029
+#, fuzzy
+msgctxt "Undo"
 msgid "Lock object"
-msgstr ""
+msgstr "<b>కోణం:</b>"
 
 #: ../src/ui/dialog/object-attributes.cpp:1029
+#, fuzzy
+msgctxt "Undo"
 msgid "Unlock object"
-msgstr ""
+msgstr "<b>కోణం:</b>"
+
+#: ../src/ui/dialog/object-attributes.cpp:1091
+#, fuzzy
+msgid "Anchor"
+msgstr "దిశ:"
 
 #: ../src/ui/dialog/object-attributes.cpp:1128
 #, fuzzy
@@ -31947,16 +32368,19 @@ msgstr "<b>కోణం:</b>"
 
 #: ../src/ui/dialog/object-attributes.cpp:1227
 #, fuzzy
+msgctxt "Undo"
 msgid "Add fillet/chamfer effect"
 msgstr "చిత్ర ప్రభావాలు"
 
 #: ../src/ui/dialog/object-attributes.cpp:1323
 #, fuzzy
+msgctxt "Undo"
 msgid "Change ellipse type"
 msgstr "చుక్కల పారదర్శకత"
 
 #: ../src/ui/dialog/object-attributes.cpp:1413
 #, fuzzy
+msgctxt "Undo"
 msgid "Change arc type"
 msgstr "చుక్కల పారదర్శకత"
 
@@ -31991,6 +32415,7 @@ msgstr "పనిముట్లు"
 
 #: ../src/ui/dialog/object-attributes.cpp:1920
 #, fuzzy
+msgctxt "Undo"
 msgid "Change path"
 msgstr "చుక్కల పారదర్శకత"
 
@@ -32024,6 +32449,7 @@ msgstr ""
 
 #: ../src/ui/dialog/object-attributes.cpp:1987
 #, fuzzy
+msgctxt "Undo"
 msgid "Removed style"
 msgstr " ప్రభావాలని తొలగించు"
 
@@ -32067,6 +32493,7 @@ msgstr "లంకె:"
 
 #: ../src/ui/dialog/object-attributes.cpp:2093
 #, fuzzy
+msgctxt "Undo"
 msgid "Transferred style"
 msgstr "  రకం: "
 
@@ -32087,6 +32514,12 @@ msgstr "పూరణ"
 msgid "Stroke widths"
 msgstr "గీత వెడల్పు, px"
 
+#: ../src/ui/dialog/object-attributes.cpp:2214
+#, fuzzy
+msgctxt "Undo"
+msgid "stroke width"
+msgstr "గీత వెడల్పు, px"
+
 #: ../src/ui/dialog/object-attributes.cpp:2225
 #, fuzzy
 msgid "%1 Object"
@@ -32098,21 +32531,24 @@ msgstr[1] " ప్రభావాలు"
 msgid "Defaults"
 msgstr "అప్రమేయాలు"
 
-#: ../src/ui/dialog/objects.cpp:853
-#: ../src/ui/widget/object-composite-settings.cpp:155
-#: ../src/ui/widget/selected-style.cpp:571
+#: ../src/ui/dialog/objects.cpp:853 ../src/ui/widget/selected-style.cpp:571
 #: ../src/ui/widget/selected-style.cpp:978
+#, fuzzy
+msgctxt "Undo"
 msgid "Change opacity"
-msgstr ""
+msgstr "చుక్కల పారదర్శకత"
 
 #: ../src/ui/dialog/objects.cpp:890
 #, fuzzy
+msgctxt "Undo"
 msgid "Change blend mode"
 msgstr "నేపథ్యపు రంగు:"
 
 #: ../src/ui/dialog/objects.cpp:1289 ../src/ui/dialog/objects.cpp:1666
+#, fuzzy
+msgctxt "Undo"
 msgid "Toggle item visibility"
-msgstr ""
+msgstr "పైన మరియు ఎడమవైపు"
 
 #: ../src/ui/dialog/objects.cpp:1338
 #, fuzzy
@@ -32120,11 +32556,14 @@ msgid "Highlight Color"
 msgstr "పట్టీ ఎత్తు:"
 
 #: ../src/ui/dialog/objects.cpp:1344
+#, fuzzy
+msgctxt "Undo"
 msgid "Set item highlight color"
-msgstr ""
+msgstr "పట్టీ ఎత్తు:"
 
 #: ../src/ui/dialog/objects.cpp:1383 ../src/ui/dialog/objects.cpp:1670
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle item locking"
 msgstr "పైన మరియు ఎడమవైపు"
 
@@ -32136,11 +32575,13 @@ msgstr ""
 
 #: ../src/ui/dialog/objects.cpp:1878
 #, fuzzy
+msgctxt "Undo"
 msgid "Rename object"
 msgstr "<b>గీత</b>"
 
 #: ../src/ui/dialog/objects.cpp:2066
 #, fuzzy
+msgctxt "Undo"
 msgid "Move items"
 msgstr "పైన మరియు ఎడమవైపు"
 
@@ -32251,8 +32692,10 @@ msgid "No objects to arrange"
 msgstr " ప్రభావాలు"
 
 #: ../src/ui/dialog/polar-arrange-tab.cpp:373
+#, fuzzy
+msgctxt "Undo"
 msgid "Arrange on ellipse"
-msgstr ""
+msgstr "త్రిభుజం"
 
 #: ../src/ui/dialog/print.cpp:49
 msgid "SVG Document"
@@ -32299,6 +32742,7 @@ msgstr "వివరణ(_D)"
 
 #: ../src/ui/dialog/selectorsdialog.cpp:584
 #: ../src/ui/dialog/styledialog.cpp:1029
+msgctxt "Undo"
 msgid "Edited style element."
 msgstr ""
 
@@ -32338,8 +32782,10 @@ msgid "<i>Checking...</i>"
 msgstr ""
 
 #: ../src/ui/dialog/spellcheck.cpp:536
+#, fuzzy
+msgctxt "Undo"
 msgid "Fix spelling"
-msgstr ""
+msgstr "కోణం"
 
 #: ../src/ui/dialog/startup.cpp:323
 msgid "Browse for other files..."
@@ -32395,342 +32841,374 @@ msgstr "CC ఆపాదింపు"
 
 #: ../src/ui/dialog/svg-fonts-dialog.cpp:174
 #: ../src/ui/dialog/svg-fonts-dialog.cpp:244
+#, fuzzy
+msgctxt "Undo"
 msgid "Set SVG Font attribute"
-msgstr ""
+msgstr "CC ఆపాదింపు"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:324
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:327
+#, fuzzy
+msgctxt "Undo"
 msgid "Adjust kerning value"
-msgstr ""
+msgstr "అంతిమ విలువ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:774
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:778
 #: ../share/extensions/setup_typography_canvas.py:69
 #, fuzzy
 msgid "ascender"
 msgstr "శాతం"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:775
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:779
 #: ../share/extensions/setup_typography_canvas.py:70
 msgid "caps"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:776 ../share/ui/units.xml:162
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:780 ../share/ui/units.xml:162
 #, fuzzy
 msgid "x-height"
 msgstr "ఎత్తు"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:777
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:781
 #: ../share/extensions/setup_typography_canvas.py:68
 #, fuzzy
 msgid "baseline"
 msgstr "గీతలు"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:778
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:782
 #: ../share/extensions/setup_typography_canvas.py:72
 #, fuzzy
 msgid "descender"
 msgstr "శాతం"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:799
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:803
+#, fuzzy
+msgctxt "Undo"
 msgid "Set up typography canvas"
-msgstr ""
+msgstr "<b>కోణం:</b>"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:831
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:835
 #, fuzzy
 msgid "Font Attributes"
 msgstr "CC ఆపాదింపు"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:832
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
 #, fuzzy
 msgid "Horizontal advance X:"
 msgstr "దిశ:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:832
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
 msgid "Default glyph width for horizontal text"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:833
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
 #, fuzzy
 msgid "Horizontal origin X:"
 msgstr "దిశ:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:833
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
 msgid "Default X-coordinate of the origin of a glyph (for horizontal text)"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:834
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
 #, fuzzy
 msgid "Horizontal origin Y:"
 msgstr "దిశ:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:834
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
 msgid "Default Y-coordinate of the origin of a glyph (for horizontal text)"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:835
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
 #, fuzzy
 msgid "Font face attributes"
 msgstr "CC ఆపాదింపు"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
 #, fuzzy
 msgid "Family name:"
 msgstr "కుటుంబపుపేరు:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
 msgid ""
 "Name of the font as it appears in font selectors and css font-family "
 "properties"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
 #: ../share/extensions/setup_typography_canvas.inx:5
 #, fuzzy
 msgid "Em-size:"
 msgstr "పరిమాణం:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
 msgid ""
 "Display units per <italic>em</italic> (nominally width of 'M' character)"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
 #: ../share/extensions/setup_typography_canvas.inx:6
 #, fuzzy
 msgid "Ascender:"
 msgstr "శాతం"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
 msgid ""
 "Amount of space taken up by ascenders like the tall line on the letter 'h'"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
 #, fuzzy
 msgid "Caps height:"
 msgstr "పట్టీ ఎత్తు:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
 msgid ""
 "The height of a capital letter above the baseline like the letter 'H' or 'I'"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
 #, fuzzy
 msgid "x-height:"
 msgstr "ఎత్తు"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
 msgid ""
 "The height of a lower-case letter above the baseline like the letter 'x'"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
 #: ../share/extensions/setup_typography_canvas.inx:9
 #, fuzzy
 msgid "Descender:"
 msgstr "శాతం"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
 msgid "Amount of space taken up by descenders like the tail on the letter 'g'"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:875
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:879
 msgid "Set up canvas"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1029
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1033
+#, fuzzy
+msgctxt "Undo"
 msgid "Add glyph"
-msgstr ""
+msgstr "పైన మరియు ఎడమవైపు"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1072
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1112
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1076
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1116
 msgid "Select a <b>path</b> to define the curves of a glyph"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1080
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1120
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1084
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1124
 msgid "The selected object does not have a <b>path</b> description."
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1087
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1091
 msgid "No glyph selected in the SVGFonts dialog."
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1097
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1132
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1101
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1136
+#, fuzzy
+msgctxt "Undo"
 msgid "Set glyph curves"
-msgstr ""
+msgstr "దిశ:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1144
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1148
+#, fuzzy
+msgctxt "Undo"
 msgid "Reset missing-glyph"
-msgstr ""
+msgstr "చతుర్భుజి"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1176
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1180
+#, fuzzy
+msgctxt "Undo"
 msgid "Edit glyph name"
-msgstr ""
+msgstr "పూరణ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1191
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1195
+msgctxt "Undo"
 msgid "Set glyph unicode"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1210
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1214
+#, fuzzy
+msgctxt "Undo"
 msgid "Set glyph advance"
-msgstr ""
+msgstr "సంబంధం"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1224
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1228
+#, fuzzy
+msgctxt "Undo"
 msgid "Remove font"
-msgstr ""
+msgstr " ప్రభావాలని తొలగించు"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1235
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1239
+#, fuzzy
+msgctxt "Undo"
 msgid "Remove glyph"
-msgstr ""
+msgstr "పైన మరియు ఎడమవైపు"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1246
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1250
+#, fuzzy
+msgctxt "Undo"
 msgid "Remove kerning pair"
-msgstr ""
+msgstr "పైన మరియు ఎడమవైపు"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1296
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1300
+#, fuzzy
+msgctxt "Undo"
 msgid "Toggle layer solo"
-msgstr ""
+msgstr "ఎంపిక"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1317
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
 #, fuzzy
 msgid "From selection"
 msgstr "ఎంపిక"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1331
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1335
 msgid "Missing glyph"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1352
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
 msgid "Glyph"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1357
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1361
 #, fuzzy
 msgid "Characters"
 msgstr "పరామితులు"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1358
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1362
 msgid "Unicode"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1359
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1363
 #, fuzzy
 msgid "Advance"
 msgstr "రద్దుచేయి"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1368
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1372
 msgid "Get curves"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1370
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1374
 msgid "Get curves from selection to replace current glyph"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1378
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
 msgid "Switch to a layer with the same name as current glyph"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1381
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1385
 #, fuzzy
 msgid "Sort glyphs"
 msgstr "దిశ:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1386
 msgid "Sort glyphs in Unicode order"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1387
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1391
 msgid "Add new glyph"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1392
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1396
 msgid "Delete current glyph"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1452
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1456
 msgid "Glyph list view"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1458
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1462
 msgid "Glyph grid view"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1537
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1541
+msgctxt "Undo"
 msgid "Add kerning pair"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1541
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1545
 msgid "Add pair"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1544
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1548
 #, fuzzy
 msgid "Remove pair"
 msgstr "పైన మరియు ఎడమవైపు"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1548
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1552
 #, fuzzy
 msgid "Select glyphs:"
 msgstr "ఎంపిక"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1555
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1559
 #, fuzzy
 msgid "First glyph"
 msgstr "మొదటి ఫలకం:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1556
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1560
 #, fuzzy
 msgid "Second glyph"
 msgstr "పైన మరియు ఎడమవైపు"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1566
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1570
 #, fuzzy
 msgid "Kerning value:"
 msgstr "అంతిమ విలువ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1633
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1637
+#, fuzzy
+msgctxt "Undo"
 msgid "Set font family"
-msgstr ""
+msgstr "ఎంపిక"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1642
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1646
 msgid "font"
 msgstr "ఖతి"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1656
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1660
+#, fuzzy
+msgctxt "Undo"
 msgid "Add font"
-msgstr ""
+msgstr "ఖతి (_F)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1677
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1681
 #, fuzzy
 msgid "_Fonts"
 msgstr "ఖతి (_F)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1687
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1691
+#, fuzzy
+msgctxt "Undo"
 msgid "Set SVG font name"
-msgstr ""
+msgstr "విలువలని తుడిచివేయి"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1695
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1699
 #, fuzzy
 msgid "_Global settings"
 msgstr "సార్వత్రిక అమరికలు (_G)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1696
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1700
 msgid "_Glyphs"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1697
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1701
 msgid "_Kerning"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1713
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1714
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1717
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1718
 #, fuzzy
 msgid "Sample text"
 msgstr "నమూనా పాఠ్యం"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1718
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1722
 #, fuzzy
 msgid "Preview text:"
 msgstr "మునుజూపు"
@@ -32768,8 +33246,10 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/dialog/symbols.cpp:696
+#, fuzzy
+msgctxt "Undo"
 msgid "Group from symbol"
-msgstr ""
+msgstr "వెతుకు"
 
 #: ../src/ui/dialog/symbols.cpp:967 ../src/ui/dialog/symbols.cpp:986
 msgid "Unnamed Symbols"
@@ -32785,8 +33265,10 @@ msgstr ""
 
 #: ../src/ui/dialog/text-edit.cpp:522 ../src/ui/dialog/text-edit.cpp:525
 #: ../src/ui/tools/text-tool.cpp:1431
+#, fuzzy
+msgctxt "Undo"
 msgid "Set text style"
-msgstr ""
+msgstr "వెతుకు"
 
 #: ../src/ui/dialog/tile.cpp:55
 #, fuzzy
@@ -32995,8 +33477,10 @@ msgid "Transform matrix is singular, <b>not used</b>."
 msgstr ""
 
 #: ../src/ui/dialog/transformation.cpp:959
+#, fuzzy
+msgctxt "Undo"
 msgid "Edit transformation matrix"
-msgstr ""
+msgstr "పుట సమాచారం"
 
 #: ../src/ui/dialog/transformation.cpp:1037
 msgid "Rotation angle (positive = clockwise)"
@@ -33023,72 +33507,82 @@ msgid "Vertical panel layout"
 msgstr "శీర్షాలు"
 
 #: ../src/ui/dialog/xml-tree.cpp:592
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+msgctxt "Undo/XML Editor"
 msgid "Create new element node"
-msgstr ""
+msgstr "అక్షరాల భ్రమణం"
 
 #: ../src/ui/dialog/xml-tree.cpp:607
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+msgctxt "Undo/XML Editor"
 msgid "Create new text node"
-msgstr ""
+msgstr "అక్షరాల భ్రమణం"
 
 #: ../src/ui/dialog/xml-tree.cpp:625
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+msgctxt "Undo/XML Editor"
 msgid "Duplicate node"
 msgstr "అన్నింటినీ తొలగించు"
 
 #: ../src/ui/dialog/xml-tree.cpp:652
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+msgctxt "Undo/XML Editor"
 msgid "Delete node"
 msgstr "తొలగించు"
 
 #: ../src/ui/dialog/xml-tree.cpp:676
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+msgctxt "Undo/XML Editor"
 msgid "Raise node"
 msgstr "పుట సరిహద్దు"
 
 #: ../src/ui/dialog/xml-tree.cpp:697
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+msgctxt "Undo/XML Editor"
 msgid "Lower node"
 msgstr "మూల"
 
 #: ../src/ui/dialog/xml-tree.cpp:731
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+msgctxt "Undo/XML Editor"
 msgid "Indent node"
 msgstr "ఫలకపు రీతి"
 
 #: ../src/ui/dialog/xml-tree.cpp:758
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+msgctxt "Undo/XML Editor"
 msgid "Unindent node"
 msgstr "ఫలకపు రీతి"
 
 #: ../src/ui/drag-and-drop.cpp:238
+#, fuzzy
+msgctxt "Undo"
 msgid "Drop color on gradient"
-msgstr ""
+msgstr "ఆరంభ విలువ"
 
 #: ../src/ui/drag-and-drop.cpp:278 ../src/ui/widget/selected-style.cpp:182
+#, fuzzy
+msgctxt "Undo"
 msgid "Drop color"
-msgstr ""
+msgstr "సంవత్సరపు రంగు"
 
 #: ../src/ui/drag-and-drop.cpp:288
 msgid "Could not parse SVG data"
 msgstr ""
 
 #: ../src/ui/drag-and-drop.cpp:319
+msgctxt "Undo"
 msgid "Drop SVG"
 msgstr ""
 
 #: ../src/ui/drag-and-drop.cpp:334
+#, fuzzy
+msgctxt "Undo"
 msgid "Drop Symbol"
-msgstr ""
+msgstr "వాడుకరి భోగట్టా:"
 
 #: ../src/ui/drag-and-drop.cpp:351
+msgctxt "Undo"
 msgid "Drop bitmap image"
 msgstr ""
 
@@ -33106,8 +33600,10 @@ msgid "Replace"
 msgstr ""
 
 #: ../src/ui/knot/knot-holder.cpp:197
+#, fuzzy
+msgctxt "Undo"
 msgid "Change handle"
-msgstr ""
+msgstr "చుక్కల పారదర్శకత"
 
 #. TRANSLATORS: This refers to the pattern that's inside the object
 #: ../src/ui/knot/knot-holder.cpp:349
@@ -33576,12 +34072,13 @@ msgid "Adjust the <b>offset distance</b>"
 msgstr ""
 
 #: ../src/ui/shape-editor-knotholders.cpp:2440
+msgctxt "Undo"
 msgid "Modify textpath startOffset"
 msgstr ""
 
 #: ../src/ui/shape-editor-knotholders.cpp:2461
-#: ../src/ui/widget/textpath-popover.cpp:78
 #, fuzzy
+msgctxt "Undo"
 msgid "Change textpath side"
 msgstr "చుక్కల పారదర్శకత"
 
@@ -33631,18 +34128,22 @@ msgid "Select a filename for export"
 msgstr "ఎంపిక"
 
 #: ../src/ui/tool/curve-drag-point.cpp:133
+#, fuzzy
+msgctxt "Undo"
 msgid "Drag curve"
-msgstr ""
+msgstr "ఫలకపు సంఖ్య"
 
 #: ../src/ui/tool/curve-drag-point.cpp:177
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove segment"
 msgstr " ప్రభావాలని తొలగించు"
 
 #: ../src/ui/tool/curve-drag-point.cpp:181
-#: ../src/ui/tool/multi-path-manipulator.cpp:318
+#, fuzzy
+msgctxt "Undo"
 msgid "Straighten segments"
-msgstr ""
+msgstr "పట్టీ ఎత్తు:"
 
 #: ../src/ui/tool/curve-drag-point.cpp:206
 msgctxt "Path segment tip"
@@ -33685,100 +34186,6 @@ msgid ""
 "node, click to select (more: Alt, Shift, Ctrl+Alt)"
 msgstr ""
 
-#: ../src/ui/tool/multi-path-manipulator.cpp:310
-#, fuzzy
-msgid "Retract handles"
-msgstr "చతుర్భుజులు"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:310 ../src/ui/tool/node.cpp:374
-#: ../src/ui/tool/node.cpp:397
-msgid "Change node type"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:320
-msgid "Make segments curves"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:328
-#: ../src/ui/tool/multi-path-manipulator.cpp:342
-msgid "Add nodes"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:334
-msgid "Add extremum nodes"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:349
-msgid "Duplicate nodes"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:357
-#, fuzzy
-msgid "Copy nodes"
-msgstr "పొడవు పేరు"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:420
-msgid "Join nodes"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:427
-msgid "Break nodes"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:442
-msgid "Delete nodes"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:807
-msgid "Move nodes"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:810
-msgid "Move nodes horizontally"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:814
-msgid "Move nodes vertically"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:818
-#: ../src/ui/tool/multi-path-manipulator.cpp:821
-msgid "Rotate nodes"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:825
-#: ../src/ui/tool/multi-path-manipulator.cpp:831
-msgid "Scale nodes uniformly"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:828
-msgid "Scale nodes"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:835
-msgid "Scale nodes horizontally"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:839
-msgid "Scale nodes vertically"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:843
-msgid "Skew nodes horizontally"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:847
-msgid "Skew nodes vertically"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:851
-msgid "Flip nodes horizontally"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:854
-msgid "Flip nodes vertically"
-msgstr ""
-
 #
 # File: ../src/ui/tool/node.cpp, line: 273
 #: ../src/ui/tool/node.cpp:336
@@ -33796,6 +34203,12 @@ msgstr ""
 #: ../src/ui/tool/node.cpp:342
 msgid "Auto-smooth node handle"
 msgstr ""
+
+#: ../src/ui/tool/node.cpp:374 ../src/ui/tool/node.cpp:397
+#, fuzzy
+msgctxt "Undo"
+msgid "Change node type"
+msgstr "చుక్కల పారదర్శకత"
 
 #: ../src/ui/tool/node.cpp:623
 #, fuzzy
@@ -34017,34 +34430,6 @@ msgstr ""
 msgid "Auto-smooth node"
 msgstr ""
 
-#: ../src/ui/tool/path-manipulator.cpp:277
-msgid "Add node"
-msgstr ""
-
-#: ../src/ui/tool/path-manipulator.cpp:951
-msgid "Scale handle"
-msgstr ""
-
-#: ../src/ui/tool/path-manipulator.cpp:975
-msgid "Rotate handle"
-msgstr ""
-
-#: ../src/ui/tool/path-manipulator.cpp:1657 ../share/ui/dialog-xml.glade:61
-msgid "Delete node"
-msgstr ""
-
-#: ../src/ui/tool/path-manipulator.cpp:1665
-msgid "Cycle node type"
-msgstr ""
-
-#: ../src/ui/tool/path-manipulator.cpp:1680
-msgid "Drag handle"
-msgstr ""
-
-#: ../src/ui/tool/path-manipulator.cpp:1689
-msgid "Retract handle"
-msgstr ""
-
 #: ../src/ui/tool/transform-handle-set.cpp:188
 msgctxt "Transform handle tip"
 msgid "<b>Shift+Ctrl</b>: scale uniformly about the rotation center"
@@ -34157,20 +34542,25 @@ msgid "<b>Rotation center</b>: drag to change the origin of transforms"
 msgstr ""
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:233
+msgctxt "Undo"
 msgid "Ellipse: Change radius"
 msgstr ""
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:270
+#, fuzzy
+msgctxt "Undo"
 msgid "Arc: Change start/end"
-msgstr ""
+msgstr "అన్ని దస్త్రాలూ"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:318
+#, fuzzy
+msgctxt "Undo"
 msgid "Arc: Change arc type"
-msgstr ""
+msgstr "చుక్కల పారదర్శకత"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:365 ../src/ui/toolbar/rect-toolbar.cpp:275
 #: ../src/ui/toolbar/spiral-toolbar.cpp:204
-#: ../src/ui/toolbar/star-toolbar.cpp:438 ../share/ui/toolbar-arc.ui:32
+#: ../src/ui/toolbar/star-toolbar.cpp:441 ../share/ui/toolbar-arc.ui:32
 #: ../share/ui/toolbar-gradient.ui:16 ../share/ui/toolbar-mesh.ui:22
 #: ../share/ui/toolbar-rect.ui:30 ../share/ui/toolbar-spiral.ui:26
 #: ../share/ui/toolbar-star.ui:44
@@ -34179,12 +34569,8 @@ msgstr ""
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:365 ../src/ui/toolbar/rect-toolbar.cpp:275
 #: ../src/ui/toolbar/spiral-toolbar.cpp:204
-#: ../src/ui/toolbar/star-toolbar.cpp:438
+#: ../src/ui/toolbar/star-toolbar.cpp:441
 msgid "<b>Change:</b>"
-msgstr ""
-
-#: ../src/ui/toolbar/box3d-toolbar.cpp:181
-msgid "3D Box: Change perspective (angle of infinite axis)"
 msgstr ""
 
 #: ../src/ui/toolbar/calligraphy-toolbar.cpp:93
@@ -34340,26 +34726,6 @@ msgstr ""
 msgid "No preset"
 msgstr ""
 
-#: ../src/ui/toolbar/connector-toolbar.cpp:177
-msgid "Set connector type: orthogonal"
-msgstr ""
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:177
-msgid "Set connector type: polyline"
-msgstr ""
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:213
-msgid "Change connector curvature"
-msgstr ""
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:254
-msgid "Change connector spacing"
-msgstr ""
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:272
-msgid "Arrange connector network"
-msgstr ""
-
 #: ../src/ui/toolbar/eraser-toolbar.cpp:72
 #, fuzzy
 msgid "(no width)"
@@ -34390,18 +34756,24 @@ msgid "No stops in gradient"
 msgstr ""
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:481
+#, fuzzy
+msgctxt "Undo"
 msgid "Assign gradient to object"
-msgstr ""
+msgstr "<b>కోణం:</b>"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:519
 #: ../src/ui/widget/gradient-editor.cpp:325
+#, fuzzy
+msgctxt "Undo"
 msgid "Set gradient repeat"
-msgstr ""
+msgstr "<b>గీత</b>"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:616
 #: ../src/ui/widget/gradient-editor.cpp:448
+#, fuzzy
+msgctxt "Undo"
 msgid "Change gradient stop offset"
-msgstr ""
+msgstr "పేజీ అమరికలు"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:884
 msgid "Multiple stops"
@@ -34471,8 +34843,10 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/toolbar/mesh-toolbar.cpp:381
+#, fuzzy
+msgctxt "Undo"
 msgid "Set mesh type"
-msgstr ""
+msgstr "<b>గీత</b>"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:152
 msgid "ex.: 100x100cm"
@@ -34487,6 +34861,7 @@ msgstr ""
 #: ../src/ui/toolbar/page-toolbar.cpp:160
 #: ../src/ui/toolbar/page-toolbar.cpp:319
 #, fuzzy
+msgctxt "Undo"
 msgid "Resize Page"
 msgstr "ఎంపిక"
 
@@ -34496,17 +34871,21 @@ msgid "Change page orientation"
 msgstr "అక్షరాల భ్రమణం"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:249
+#, fuzzy
+msgctxt "Undo"
 msgid "Relabel Page"
-msgstr ""
+msgstr "అన్నింటినీ తొలగించు"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:263
 #, fuzzy
+msgctxt "Undo"
 msgid "Edit page bleed"
 msgstr "సంవత్సరపు రంగు"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:278
 #: ../src/ui/toolbar/page-toolbar.cpp:296
 #, fuzzy
+msgctxt "Undo"
 msgid "Edit page margin"
 msgstr "పుట సమాచారం"
 
@@ -34575,12 +34954,16 @@ msgid "not rounded"
 msgstr ""
 
 #: ../src/ui/toolbar/rect-toolbar.cpp:231
+#, fuzzy
+msgctxt "Undo"
 msgid "Change rectangle"
-msgstr ""
+msgstr "చుక్కల పారదర్శకత"
 
 #: ../src/ui/toolbar/select-toolbar.cpp:279
+#, fuzzy
+msgctxt "Undo"
 msgid "Transform by toolbar"
-msgstr ""
+msgstr "అనువాదకులు (_T)"
 
 #: ../src/ui/toolbar/select-toolbar.cpp:386
 msgid "Now <b>stroke width</b> is <b>scaled</b> when objects are scaled."
@@ -34671,8 +35054,10 @@ msgid "starts near edge"
 msgstr ""
 
 #: ../src/ui/toolbar/spiral-toolbar.cpp:174
+#, fuzzy
+msgctxt "Undo"
 msgid "Change spiral"
-msgstr ""
+msgstr "చుక్కల పారదర్శకత"
 
 #: ../src/ui/toolbar/spray-toolbar.cpp:93
 msgid "(narrow spray)"
@@ -34812,32 +35197,47 @@ msgstr ""
 msgid "strongly randomized"
 msgstr ""
 
-#: ../src/ui/toolbar/star-toolbar.cpp:237
-msgid "Make polygon"
-msgstr ""
-
-#: ../src/ui/toolbar/star-toolbar.cpp:237
-msgid "Make star"
-msgstr ""
-
-#: ../src/ui/toolbar/star-toolbar.cpp:270
-msgid "Star: Change number of corners"
-msgstr ""
-
-#: ../src/ui/toolbar/star-toolbar.cpp:310
-msgid "Star: Change spoke ratio"
-msgstr ""
-
-#: ../src/ui/toolbar/star-toolbar.cpp:339
-msgid "Star: Change rounding"
-msgstr ""
-
-#: ../src/ui/toolbar/star-toolbar.cpp:368
-msgid "Star: Change randomization"
-msgstr ""
-
-#: ../src/ui/toolbar/star-toolbar.cpp:416
+#: ../src/ui/toolbar/star-toolbar.cpp:239
 #, fuzzy
+#| msgid "Make bold"
+msgctxt "Undo"
+msgid "Make polygon"
+msgstr "బొద్దుగా చేయి"
+
+#: ../src/ui/toolbar/star-toolbar.cpp:239
+#, fuzzy
+#| msgid "Make italic"
+msgctxt "Undo"
+msgid "Make star"
+msgstr "వాలుగా చేయి"
+
+#: ../src/ui/toolbar/star-toolbar.cpp:273
+#, fuzzy
+msgctxt "Undo"
+msgid "Star: Change number of corners"
+msgstr "నమూనాల సంఖ్య"
+
+#: ../src/ui/toolbar/star-toolbar.cpp:313
+#, fuzzy
+msgctxt "Undo"
+msgid "Star: Change spoke ratio"
+msgstr "దిశ"
+
+#: ../src/ui/toolbar/star-toolbar.cpp:342
+#, fuzzy
+msgctxt "Undo"
+msgid "Star: Change rounding"
+msgstr "దిశ"
+
+#: ../src/ui/toolbar/star-toolbar.cpp:371
+#, fuzzy
+msgctxt "Undo"
+msgid "Star: Change randomization"
+msgstr "నిడివి:"
+
+#: ../src/ui/toolbar/star-toolbar.cpp:419
+#, fuzzy
+msgctxt "Undo"
 msgid "Star: Reset to defaults"
 msgstr "అప్రమేయం"
 
@@ -34885,7 +35285,7 @@ msgid "Font style"
 msgstr "ఖతి పరిమాణం"
 
 #: ../src/ui/toolbar/text-toolbar.cpp:303
-#: ../src/ui/toolbar/text-toolbar.cpp:1575
+#: ../src/ui/toolbar/text-toolbar.cpp:1569
 #: ../src/ui/widget/font-selector.cpp:38 ../src/ui/widget/font-selector.cpp:232
 #: ../share/ui/font-list.glade:418 ../share/ui/font-list.glade:620
 #: ../share/ui/object-attributes.glade:768
@@ -34897,66 +35297,94 @@ msgstr "ఖతి పరిమాణం:"
 msgid "Font Size"
 msgstr "ఖతి పరిమాణం"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:507
+#: ../src/ui/toolbar/text-toolbar.cpp:503
+#, fuzzy
+msgctxt "Undo"
 msgid "Text: Change font family"
-msgstr ""
+msgstr "దిశ"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:571
+#: ../src/ui/toolbar/text-toolbar.cpp:567
+#, fuzzy
+msgctxt "Undo"
 msgid "Text: Change font size"
-msgstr ""
+msgstr "దిశ"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:602
+#: ../src/ui/toolbar/text-toolbar.cpp:596
+#, fuzzy
+msgctxt "Undo"
 msgid "Text: Change font style"
-msgstr ""
+msgstr "దిశ"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:680
+#: ../src/ui/toolbar/text-toolbar.cpp:674
+msgctxt "Undo"
 msgid "Text: Change superscript or subscript"
 msgstr ""
 
-#: ../src/ui/toolbar/text-toolbar.cpp:842
-msgid "Text: Change alignment"
-msgstr ""
-
-#: ../src/ui/toolbar/text-toolbar.cpp:876
-msgid "Text: Change writing mode"
-msgstr ""
-
-#: ../src/ui/toolbar/text-toolbar.cpp:911
-msgid "Text: Change orientation"
-msgstr ""
-
-#: ../src/ui/toolbar/text-toolbar.cpp:942
+#: ../src/ui/toolbar/text-toolbar.cpp:836
 #, fuzzy
+msgctxt "Undo"
+msgid "Text: Change alignment"
+msgstr "దిశ"
+
+#: ../src/ui/toolbar/text-toolbar.cpp:870
+#, fuzzy
+msgctxt "Undo"
+msgid "Text: Change writing mode"
+msgstr "దిశ"
+
+#: ../src/ui/toolbar/text-toolbar.cpp:905
+#, fuzzy
+msgctxt "Undo"
+msgid "Text: Change orientation"
+msgstr "దిశ"
+
+#: ../src/ui/toolbar/text-toolbar.cpp:936
+#, fuzzy
+msgctxt "Undo"
 msgid "Text: Change direction"
 msgstr "దిశ"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1036
+#: ../src/ui/toolbar/text-toolbar.cpp:1030
+#, fuzzy
+msgctxt "Undo"
 msgid "Text: Change line-height"
-msgstr ""
+msgstr "దిశ"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1254
+#: ../src/ui/toolbar/text-toolbar.cpp:1248
+#, fuzzy
+msgctxt "Undo"
 msgid "Text: Change line-height unit"
-msgstr ""
+msgstr "దిశ"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1294
+#: ../src/ui/toolbar/text-toolbar.cpp:1288
+#, fuzzy
+msgctxt "Undo"
 msgid "Text: Change word-spacing"
-msgstr ""
+msgstr "దిశ"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1319
+#: ../src/ui/toolbar/text-toolbar.cpp:1313
+#, fuzzy
+msgctxt "Undo"
 msgid "Text: Change letter-spacing"
-msgstr ""
+msgstr "దిశ"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1349
+#: ../src/ui/toolbar/text-toolbar.cpp:1343
+#, fuzzy
+msgctxt "Undo"
 msgid "Text: Change dx (kern)"
-msgstr ""
+msgstr "దిశ"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1377
+#: ../src/ui/toolbar/text-toolbar.cpp:1371
+#, fuzzy
+msgctxt "Undo"
 msgid "Text: Change dy"
-msgstr ""
+msgstr "దిశ"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1405
+#: ../src/ui/toolbar/text-toolbar.cpp:1399
+#, fuzzy
+msgctxt "Undo"
 msgid "Text: Change rotate"
-msgstr ""
+msgstr "దిశ"
 
 #: ../src/ui/toolbar/tool-toolbar.cpp:111
 #, fuzzy
@@ -35030,8 +35458,17 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/tools/arc-tool.cpp:391
+#, fuzzy
+msgctxt "Undo"
 msgid "Create ellipse"
-msgstr ""
+msgstr "సృష్టించు"
+
+#: ../src/ui/tools/booleans-tool.cpp:107
+#, fuzzy
+#| msgid "Shapes"
+msgctxt "Undo"
+msgid "Built Shapes"
+msgstr "ఆకృతులు"
 
 #: ../src/ui/tools/booleans-tool.cpp:116
 msgid "You must select some objects to use the Shape Builder tool."
@@ -35044,6 +35481,7 @@ msgstr ""
 #: ../src/ui/tools/box3d-tool.cpp:296 ../src/ui/tools/box3d-tool.cpp:302
 #: ../src/ui/tools/box3d-tool.cpp:308 ../src/ui/tools/box3d-tool.cpp:314
 #: ../src/ui/tools/box3d-tool.cpp:320 ../src/ui/tools/box3d-tool.cpp:326
+msgctxt "Undo"
 msgid "Change perspective (angle of PLs)"
 msgstr ""
 
@@ -35052,8 +35490,10 @@ msgid "<b>3D Box</b>; with <b>Shift</b> to extrude along the Z axis"
 msgstr ""
 
 #: ../src/ui/tools/box3d-tool.cpp:506
+#, fuzzy
+msgctxt "Undo"
 msgid "Create 3D box"
-msgstr ""
+msgstr "సృష్టించు"
 
 #: ../src/ui/tools/calligraphic-tool.cpp:439
 msgid ""
@@ -35077,6 +35517,7 @@ msgid "<b>Drawing</b> a calligraphic stroke"
 msgstr ""
 
 #: ../src/ui/tools/calligraphic-tool.cpp:883
+msgctxt "Undo"
 msgid "Draw calligraphic stroke"
 msgstr ""
 
@@ -35089,12 +35530,15 @@ msgid "Connector endpoint drag cancelled."
 msgstr ""
 
 #: ../src/ui/tools/connector-tool.cpp:712
+msgctxt "Undo"
 msgid "Reroute connector"
 msgstr ""
 
 #: ../src/ui/tools/connector-tool.cpp:856
+#, fuzzy
+msgctxt "Undo"
 msgid "Create connector"
-msgstr ""
+msgstr "సృష్టించు"
 
 #: ../src/ui/tools/connector-tool.cpp:874
 msgid "Finishing connector"
@@ -35112,17 +35556,23 @@ msgstr ""
 msgid "Select <b>at least one non-connector object</b>."
 msgstr ""
 
-#: ../src/ui/tools/connector-tool.cpp:1232 ../share/ui/toolbar-connector.ui:30
+#: ../src/ui/tools/connector-tool.cpp:1232
+#, fuzzy
+msgctxt "Undo"
 msgid "Make connectors avoid selected objects"
-msgstr ""
+msgstr "<b>కోణం:</b>"
 
-#: ../src/ui/tools/connector-tool.cpp:1233 ../share/ui/toolbar-connector.ui:45
+#: ../src/ui/tools/connector-tool.cpp:1233
+#, fuzzy
+msgctxt "Undo"
 msgid "Make connectors ignore selected objects"
-msgstr ""
+msgstr "<b>కోణం:</b>"
 
 #: ../src/ui/tools/dropper-tool.cpp:271
+#, fuzzy
+msgctxt "Undo"
 msgid "Set picked color"
-msgstr ""
+msgstr "సంవత్సరపు రంగు"
 
 #: ../src/ui/tools/dropper-tool.cpp:313
 #, c-format
@@ -35154,8 +35604,10 @@ msgid "<b>Drawing</b> an eraser stroke"
 msgstr ""
 
 #: ../src/ui/tools/eraser-tool.cpp:426
+#, fuzzy
+msgctxt "Undo"
 msgid "Draw eraser stroke"
-msgstr ""
+msgstr "చారలు 1:1"
 
 #: ../src/ui/tools/eraser-tool.cpp:740
 msgid "Some objects could not be cut."
@@ -35229,12 +35681,16 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/tools/flood-tool.cpp:1004 ../src/ui/tools/flood-tool.cpp:1131
+#, fuzzy
+msgctxt "Undo"
 msgid "Fill bounded area"
-msgstr ""
+msgstr "రంగులను తేలికపరుచు"
 
 #: ../src/ui/tools/flood-tool.cpp:1021
+#, fuzzy
+msgctxt "Undo"
 msgid "Set style on object"
-msgstr ""
+msgstr "నల్లని బిందువు"
 
 #: ../src/ui/tools/flood-tool.cpp:1063
 msgid "<b>Draw over</b> areas to add to fill, hold <b>Alt</b> for touch fill"
@@ -35249,16 +35705,20 @@ msgid "Closing path."
 msgstr ""
 
 #: ../src/ui/tools/freehand-base.cpp:797
+#, fuzzy
+msgctxt "Undo"
 msgid "Draw path"
-msgstr ""
+msgstr "పైన మరియు ఎడమవైపు"
 
 #: ../src/ui/tools/freehand-base.cpp:929
 msgid "Creating single dot"
 msgstr ""
 
 #: ../src/ui/tools/freehand-base.cpp:930
+#, fuzzy
+msgctxt "Undo"
 msgid "Create single dot"
-msgstr ""
+msgstr "మునుజూపు లేదు"
 
 #. TRANSLATORS: %s will be substituted with the point name (see previous messages); This is part of a compound message
 #: ../src/ui/tools/gradient-tool.cpp:111 ../src/ui/tools/mesh-tool.cpp:130
@@ -35311,12 +35771,16 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: ../src/ui/tools/gradient-tool.cpp:387
+#, fuzzy
+msgctxt "Undo"
 msgid "Simplify gradient"
-msgstr ""
+msgstr "దిశ"
 
 #: ../src/ui/tools/gradient-tool.cpp:437
+#, fuzzy
+msgctxt "Undo"
 msgid "Create default gradient"
-msgstr ""
+msgstr "<b>గీత</b>"
 
 #: ../src/ui/tools/gradient-tool.cpp:480 ../src/ui/tools/mesh-tool.cpp:551
 msgid "<b>Draw around</b> handles to select them"
@@ -35362,18 +35826,23 @@ msgid "Base"
 msgstr ""
 
 #: ../src/ui/tools/measure-tool.cpp:675
+msgctxt "Undo"
 msgid "Add guides from measure tool"
 msgstr ""
 
 #: ../src/ui/tools/measure-tool.cpp:690
+msgctxt "Undo"
 msgid "Keep last measure on the canvas, for reference"
 msgstr ""
 
 #: ../src/ui/tools/measure-tool.cpp:709
+#, fuzzy
+msgctxt "Undo"
 msgid "Convert measure to items"
-msgstr ""
+msgstr "గీత అకిరణ్యత, %"
 
 #: ../src/ui/tools/measure-tool.cpp:752
+msgctxt "Undo"
 msgid "Add global measure line"
 msgstr ""
 
@@ -35488,42 +35957,52 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: ../src/ui/tools/mesh-tool.cpp:225
+msgctxt "Undo"
 msgid "Split mesh row/column"
 msgstr ""
 
 #: ../src/ui/tools/mesh-tool.cpp:312
+msgctxt "Undo"
 msgid "Toggled mesh path type."
 msgstr ""
 
 #: ../src/ui/tools/mesh-tool.cpp:317
+msgctxt "Undo"
 msgid "Approximated arc for mesh side."
 msgstr ""
 
 #: ../src/ui/tools/mesh-tool.cpp:322
+msgctxt "Undo"
 msgid "Toggled mesh tensors."
 msgstr ""
 
 #: ../src/ui/tools/mesh-tool.cpp:327
 #, fuzzy
+msgctxt "Undo"
 msgid "Smoothed mesh corner color."
 msgstr "సంవత్సరపు రంగు"
 
 #: ../src/ui/tools/mesh-tool.cpp:332
 #, fuzzy
+msgctxt "Undo"
 msgid "Picked mesh corner color."
 msgstr "పేజీ సరిహద్దు రంగు"
 
 #: ../src/ui/tools/mesh-tool.cpp:337
+#, fuzzy
+msgctxt "Undo"
 msgid "Inserted new row or column."
-msgstr ""
+msgstr "వారాంతంలోని రోజుల రంగు"
 
 #: ../src/ui/tools/mesh-tool.cpp:399
 #, fuzzy
+msgctxt "Undo"
 msgid "Fit mesh inside bounding box"
 msgstr "ఫలకపు రీతి"
 
 #: ../src/ui/tools/mesh-tool.cpp:879
 #, fuzzy
+msgctxt "Undo"
 msgid "Create mesh"
 msgstr "సృష్టించు"
 
@@ -35595,7 +36074,7 @@ msgctxt "Node tool tip"
 msgid "Drag to select objects to edit"
 msgstr ""
 
-#: ../src/ui/tools/pages-tool.cpp:54 ../src/ui/tools/pages-tool.cpp:260
+#: ../src/ui/tools/pages-tool.cpp:54
 msgid "Resize page"
 msgstr ""
 
@@ -35611,8 +36090,33 @@ msgstr "సగటు నాణ్యత"
 
 #: ../src/ui/tools/pages-tool.cpp:234
 #, fuzzy
+msgctxt "Undo"
 msgid "Move page offset"
 msgstr "సగటు నాణ్యత"
+
+#: ../src/ui/tools/pages-tool.cpp:260
+#, fuzzy
+msgctxt "Undo"
+msgid "Resize page"
+msgstr "ఎంపిక"
+
+#: ../src/ui/tools/pages-tool.cpp:295
+#, fuzzy
+msgctxt "Undo"
+msgid "Adjust page margin"
+msgstr "పుట సమాచారం"
+
+#: ../src/ui/tools/pages-tool.cpp:412
+#, fuzzy
+msgctxt "Undo"
+msgid "Move page position"
+msgstr "సగటు నాణ్యత"
+
+#: ../src/ui/tools/pages-tool.cpp:416
+#, fuzzy
+msgctxt "Undo"
+msgid "Create new drawn page"
+msgstr "మునుజూపు లేదు"
 
 #: ../src/ui/tools/pen-tool.cpp:146 ../src/ui/tools/pencil-tool.cpp:482
 msgid "Drawing cancelled"
@@ -35771,8 +36275,10 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/tools/rect-tool.cpp:391
+#, fuzzy
+msgctxt "Undo"
 msgid "Create rectangle"
-msgstr ""
+msgstr "చతుర్భుజి"
 
 #: ../src/ui/tools/select-tool.cpp:65
 #, c-format
@@ -35897,8 +36403,10 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/tools/spiral-tool.cpp:344
+#, fuzzy
+msgctxt "Undo"
 msgid "Create spiral"
-msgstr ""
+msgstr "సృష్టించు"
 
 #: ../src/ui/tools/spray-tool.cpp:193 ../src/ui/tools/tweak-tool.cpp:129
 #, c-format
@@ -35937,14 +36445,19 @@ msgid "<b>Nothing selected!</b> Select objects to spray."
 msgstr ""
 
 #: ../src/ui/tools/spray-tool.cpp:1300
+#, fuzzy
+msgctxt "Undo"
 msgid "Spray with copies"
-msgstr ""
+msgstr "రంగులను తేలికపరుచు"
 
 #: ../src/ui/tools/spray-tool.cpp:1303
+#, fuzzy
+msgctxt "Undo"
 msgid "Spray with clones"
-msgstr ""
+msgstr "పొర పేరు:"
 
 #: ../src/ui/tools/spray-tool.cpp:1306
+msgctxt "Undo"
 msgid "Spray in single path"
 msgstr ""
 
@@ -35965,20 +36478,33 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/tools/star-tool.cpp:357
+#, fuzzy
+msgctxt "Undo"
 msgid "Create star"
-msgstr ""
+msgstr "సృష్టించు"
+
+#: ../src/ui/tools/text-tool.cpp:165
+#, fuzzy
+#| msgid "Delete text"
+msgctxt "Undo"
+msgid "Delete text"
+msgstr "పాఠ్యాన్ని తొలగించు"
 
 #: ../src/ui/tools/text-tool.cpp:277
+#, fuzzy
+msgctxt "Undo"
 msgid "Create text"
-msgstr ""
+msgstr "పాఠ్యాన్ని చీల్చు"
 
 #: ../src/ui/tools/text-tool.cpp:299
 msgid "Non-printable character"
 msgstr ""
 
 #: ../src/ui/tools/text-tool.cpp:317
+#, fuzzy
+msgctxt "Undo"
 msgid "Insert Unicode character"
-msgstr ""
+msgstr "<b>ప్రవహిత పాఠ్యం</b> (%d అక్షరం%s)"
 
 #: ../src/ui/tools/text-tool.cpp:349
 #, c-format
@@ -36009,8 +36535,10 @@ msgid "Flowed text is created."
 msgstr ""
 
 #: ../src/ui/tools/text-tool.cpp:571
+#, fuzzy
+msgctxt "Undo"
 msgid "Create flowed text"
-msgstr ""
+msgstr "సృష్టించు"
 
 #: ../src/ui/tools/text-tool.cpp:574
 msgid ""
@@ -36027,68 +36555,100 @@ msgid "No-break space"
 msgstr ""
 
 #: ../src/ui/tools/text-tool.cpp:710
+#, fuzzy
+msgctxt "Undo"
 msgid "Insert no-break space"
-msgstr ""
+msgstr "చుక్కల పారదర్శకత"
 
 #: ../src/ui/tools/text-tool.cpp:759
+#, fuzzy
+#| msgid "Make bold"
+msgctxt "Undo"
 msgid "Make bold"
 msgstr "బొద్దుగా చేయి"
 
 #: ../src/ui/tools/text-tool.cpp:789
+#, fuzzy
+#| msgid "Make italic"
+msgctxt "Undo"
 msgid "Make italic"
 msgstr "వాలుగా చేయి"
 
 #: ../src/ui/tools/text-tool.cpp:832
+#, fuzzy
+#| msgid "New line"
+msgctxt "Undo"
 msgid "New line"
 msgstr "కొత్త పంక్తి"
 
 #: ../src/ui/tools/text-tool.cpp:874
+msgctxt "Undo"
 msgid "Backspace"
 msgstr ""
 
 #: ../src/ui/tools/text-tool.cpp:927
+#, fuzzy
+msgctxt "Undo"
 msgid "Kern to the left"
-msgstr ""
+msgstr "పొడవు:"
 
 #: ../src/ui/tools/text-tool.cpp:954
+#, fuzzy
+msgctxt "Undo"
 msgid "Kern to the right"
-msgstr ""
+msgstr "ఎడమ నుండి కుడికి (0)"
 
 #: ../src/ui/tools/text-tool.cpp:981
+msgctxt "Undo"
 msgid "Kern up"
 msgstr ""
 
 #: ../src/ui/tools/text-tool.cpp:1008
+#, fuzzy
+msgctxt "Undo"
 msgid "Kern down"
-msgstr ""
+msgstr "అంతిమ విలువ"
 
 #: ../src/ui/tools/text-tool.cpp:1092
-msgid "Rotate counterclockwise"
-msgstr ""
+#, fuzzy
+msgctxt "Undo"
+msgid "Rotate counter-clockwise"
+msgstr "భ్రమణం (డిగ్రీలు)"
 
 #: ../src/ui/tools/text-tool.cpp:1113
+#, fuzzy
+msgctxt "Undo"
 msgid "Rotate clockwise"
-msgstr ""
+msgstr "భ్రమణం (డిగ్రీలు)"
 
 #: ../src/ui/tools/text-tool.cpp:1131
+#, fuzzy
+msgctxt "Undo"
 msgid "Contract line spacing"
-msgstr ""
+msgstr "అక్షరాల భ్రమణం"
 
 #: ../src/ui/tools/text-tool.cpp:1138
+#, fuzzy
+msgctxt "Undo"
 msgid "Contract letter spacing"
-msgstr ""
+msgstr "నిడివి:"
 
 #: ../src/ui/tools/text-tool.cpp:1157
+msgctxt "Undo"
 msgid "Expand line spacing"
 msgstr ""
 
 #: ../src/ui/tools/text-tool.cpp:1164
+#, fuzzy
+msgctxt "Undo"
 msgid "Expand letter spacing"
-msgstr ""
+msgstr "నిడివి:"
 
 #: ../src/ui/tools/text-tool.cpp:1299
+#, fuzzy
+msgctxt "Undo"
 msgid "Paste text"
-msgstr ""
+msgstr "గీత అకిరణ్యత, %"
 
 #: ../src/ui/tools/text-tool.cpp:1584
 #, c-format
@@ -36323,56 +36883,78 @@ msgid "<b>Nothing selected!</b> Select objects to tweak."
 msgstr ""
 
 #: ../src/ui/tools/tweak-tool.cpp:1102
+#, fuzzy
+msgctxt "Undo"
 msgid "Move tweak"
-msgstr ""
+msgstr "పైన మరియు ఎడమవైపు"
 
 #: ../src/ui/tools/tweak-tool.cpp:1105
+#, fuzzy
+msgctxt "Undo"
 msgid "Move in/out tweak"
-msgstr ""
+msgstr "పైన మరియు ఎడమవైపు"
 
 #: ../src/ui/tools/tweak-tool.cpp:1108
+#, fuzzy
+msgctxt "Undo"
 msgid "Move jitter tweak"
-msgstr ""
+msgstr "పైన మరియు ఎడమవైపు"
 
 #: ../src/ui/tools/tweak-tool.cpp:1111
+#, fuzzy
+msgctxt "Undo"
 msgid "Scale tweak"
-msgstr ""
+msgstr "సరిసమాన వెడల్పు"
 
 #: ../src/ui/tools/tweak-tool.cpp:1114
+#, fuzzy
+msgctxt "Undo"
 msgid "Rotate tweak"
-msgstr ""
+msgstr "దిశ:"
 
 #: ../src/ui/tools/tweak-tool.cpp:1117
+#, fuzzy
+msgctxt "Undo"
 msgid "Duplicate/delete tweak"
-msgstr ""
+msgstr "అన్నింటినీ తొలగించు"
 
 #: ../src/ui/tools/tweak-tool.cpp:1120
+msgctxt "Undo"
 msgid "Push path tweak"
 msgstr ""
 
 #: ../src/ui/tools/tweak-tool.cpp:1123
+msgctxt "Undo"
 msgid "Shrink/grow path tweak"
 msgstr ""
 
 #: ../src/ui/tools/tweak-tool.cpp:1126
+msgctxt "Undo"
 msgid "Attract/repel path tweak"
 msgstr ""
 
 #: ../src/ui/tools/tweak-tool.cpp:1129
+msgctxt "Undo"
 msgid "Roughen path tweak"
 msgstr ""
 
 #: ../src/ui/tools/tweak-tool.cpp:1132
+#, fuzzy
+msgctxt "Undo"
 msgid "Color paint tweak"
-msgstr ""
+msgstr "రంగు"
 
 #: ../src/ui/tools/tweak-tool.cpp:1135
+#, fuzzy
+msgctxt "Undo"
 msgid "Color jitter tweak"
-msgstr ""
+msgstr "రంగులు:"
 
 #: ../src/ui/tools/tweak-tool.cpp:1138
+#, fuzzy
+msgctxt "Undo"
 msgid "Blur tweak"
-msgstr ""
+msgstr "  రకం: "
 
 #: ../src/ui/widget/canvas-grid.cpp:99
 msgid "Locked all guides"
@@ -36394,8 +36976,10 @@ msgid "Display options"
 msgstr "ఖతి పరిమాణం"
 
 #: ../src/ui/widget/canvas-grid.cpp:657
+#, fuzzy
+msgctxt "Undo"
 msgid "Create guide"
-msgstr ""
+msgstr "సృష్టించు"
 
 #: ../src/ui/widget/color-entry.cpp:39
 msgid "Hexadecimal RGB value of the color"
@@ -36491,6 +37075,11 @@ msgstr ""
 msgid "Select a template"
 msgstr "ఎంపిక"
 
+#: ../src/ui/widget/entity-entry.cpp:129 ../src/ui/widget/entity-entry.cpp:203
+msgctxt "Undo"
+msgid "Document metadata updated"
+msgstr ""
+
 #: ../src/ui/widget/export-lists.cpp:156
 #, fuzzy
 msgid "Add Export"
@@ -36504,81 +37093,6 @@ msgstr ""
 #, fuzzy
 msgid "Format"
 msgstr "పట్టీ ఎత్తు:"
-
-#: ../src/ui/widget/fill-style.cpp:306 ../src/ui/widget/paint-attribute.cpp:316
-msgid "Change fill rule"
-msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:379 ../src/ui/widget/fill-style.cpp:458
-#: ../src/ui/widget/paint-attribute.cpp:352
-msgid "Set fill color"
-msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:379 ../src/ui/widget/fill-style.cpp:458
-#: ../src/ui/widget/paint-attribute.cpp:352
-msgid "Set stroke color"
-msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:449 ../src/ui/widget/paint-attribute.cpp:304
-#: ../src/ui/widget/selected-style.cpp:282
-msgid "Remove fill"
-msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:449 ../src/ui/widget/paint-attribute.cpp:304
-#: ../src/ui/widget/selected-style.cpp:290
-msgid "Remove stroke"
-msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:532 ../src/ui/widget/paint-attribute.cpp:394
-msgid "Set gradient on fill"
-msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:532 ../src/ui/widget/paint-attribute.cpp:394
-msgid "Set gradient on stroke"
-msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:628 ../src/ui/widget/paint-attribute.cpp:406
-msgid "Set mesh on fill"
-msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:628 ../src/ui/widget/paint-attribute.cpp:406
-#, fuzzy
-msgid "Set mesh on stroke"
-msgstr "<b>గీత</b>"
-
-#: ../src/ui/widget/fill-style.cpp:748 ../src/ui/widget/paint-attribute.cpp:370
-#: ../src/ui/widget/paint-attribute.cpp:382
-msgid "Set pattern on fill"
-msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:748 ../src/ui/widget/paint-attribute.cpp:370
-#: ../src/ui/widget/paint-attribute.cpp:382
-msgid "Set pattern on stroke"
-msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:781 ../src/ui/widget/paint-attribute.cpp:467
-#: ../src/ui/widget/selected-style.cpp:67
-#: ../src/ui/widget/selected-style.cpp:298
-#: ../src/ui/widget/style-swatch.cpp:250
-msgid "Unset fill"
-msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:781 ../src/ui/widget/paint-attribute.cpp:467
-#: ../src/ui/widget/selected-style.cpp:68
-#: ../src/ui/widget/selected-style.cpp:314
-#: ../src/ui/widget/style-swatch.cpp:250
-msgid "Unset stroke"
-msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:790
-#, fuzzy
-msgid "Set fill"
-msgstr "పూరణ"
-
-#: ../src/ui/widget/fill-style.cpp:790
-#, fuzzy
-msgid "Set stroke"
-msgstr "చారలు 1:1"
 
 #: ../src/ui/widget/filter-effect-chooser.cpp:26
 #, fuzzy
@@ -37789,7 +38303,14 @@ msgstr "ఎంపిక"
 
 #: ../src/ui/widget/gradient-editor.cpp:301
 #, fuzzy
+msgctxt "Undo"
 msgid "Rotate gradient"
+msgstr "<b>గీత</b>"
+
+#: ../src/ui/widget/gradient-editor.cpp:310
+#, fuzzy
+msgctxt "Undo"
+msgid "Reverse gradient"
 msgstr "<b>గీత</b>"
 
 #: ../src/ui/widget/gradient-selector.cpp:63
@@ -37810,6 +38331,12 @@ msgstr "<b>గీత</b>"
 msgid "Edit gradient"
 msgstr ""
 
+#: ../src/ui/widget/gradient-selector.cpp:152
+#: ../share/ui/dialog-swatches.glade:129
+#, fuzzy
+msgid "Delete swatch"
+msgstr "అన్నింటినీ తొలగించు"
+
 #: ../src/ui/widget/gradient-selector.cpp:176
 #: ../src/ui/widget/paint-selector.cpp:154
 msgid "Swatch"
@@ -37817,6 +38344,7 @@ msgstr ""
 
 #: ../src/ui/widget/gradient-selector.cpp:210
 #, fuzzy
+msgctxt "Undo"
 msgid "Rename gradient"
 msgstr "<b>గీత</b>"
 
@@ -37840,25 +38368,31 @@ msgstr "చుక్కల పారదర్శకత"
 
 #: ../src/ui/widget/image-properties.cpp:74
 #, fuzzy
+msgctxt "Undo"
 msgid "Change image"
 msgstr "చుక్కల పారదర్శకత"
 
 #: ../src/ui/widget/image-properties.cpp:88
+#, fuzzy
+msgctxt "Undo"
 msgid "Set image rendering option"
-msgstr ""
+msgstr "CC ఆపాదింపు"
 
 #: ../src/ui/widget/image-properties.cpp:96
 #, fuzzy
+msgctxt "Undo"
 msgid "Preserve image aspect ratio"
 msgstr "దిశ"
 
 #: ../src/ui/widget/image-properties.cpp:145
 #, fuzzy
+msgctxt "Undo"
 msgid "Embed image"
 msgstr "చిత్రాలను పొదుగు"
 
 #: ../src/ui/widget/image-properties.cpp:159
 #, fuzzy
+msgctxt "Undo"
 msgid "Set image DPI"
 msgstr "చిత్రాలు"
 
@@ -37895,20 +38429,28 @@ msgid "Lock or unlock current layer"
 msgstr ""
 
 #: ../src/ui/widget/layer-selector.cpp:208
+#, fuzzy
+msgctxt "Undo"
 msgid "Lock layer"
-msgstr ""
+msgstr "అన్నింటినీ తొలగించు"
 
 #: ../src/ui/widget/layer-selector.cpp:208
+#, fuzzy
+msgctxt "Undo"
 msgid "Unlock layer"
-msgstr ""
+msgstr "<b>కోణం:</b>"
 
 #: ../src/ui/widget/layer-selector.cpp:217
+#, fuzzy
+msgctxt "Undo"
 msgid "Hide layer"
-msgstr ""
+msgstr "పుట సరిహద్దు"
 
 #: ../src/ui/widget/layer-selector.cpp:217
+#, fuzzy
+msgctxt "Undo"
 msgid "Unhide layer"
-msgstr ""
+msgstr "అక్షరాల భ్రమణం"
 
 #: ../src/ui/widget/licensor.cpp:36
 msgid "Proprietary"
@@ -37921,8 +38463,10 @@ msgid "Other"
 msgstr "ఇతర"
 
 #: ../src/ui/widget/licensor.cpp:71
+#, fuzzy
+msgctxt "Undo"
 msgid "Document license updated"
-msgstr ""
+msgstr "అంగుళాలు"
 
 #: ../src/ui/widget/memory.cpp:46
 msgid "Heap"
@@ -37994,15 +38538,6 @@ msgstr ""
 msgid "lock hue angles for colors set"
 msgstr ""
 
-#: ../src/ui/widget/object-composite-settings.cpp:124
-msgid "Change blur/blend filter"
-msgstr ""
-
-#: ../src/ui/widget/object-composite-settings.cpp:185
-#, fuzzy
-msgid "Change isolation"
-msgstr "సంబంధం"
-
 #. TRANSLATORS: "US" is an abbreviation for United States.
 #: ../src/ui/widget/page-properties.cpp:55
 msgid "US"
@@ -38024,6 +38559,11 @@ msgstr "ఇతర"
 #, fuzzy
 msgid "Border and shadow color"
 msgstr "సరిహద్దు రంగు (_c):"
+
+#: ../src/ui/widget/page-properties.cpp:151
+#, fuzzy
+msgid "Desk color"
+msgstr "సంవత్సరపు రంగు"
 
 #: ../src/ui/widget/page-selector.cpp:32
 #, fuzzy
@@ -38056,108 +38596,211 @@ msgid "Stroke"
 msgstr "చారలు 1:1"
 
 #: ../src/ui/widget/paint-attribute.cpp:98
+#, fuzzy
+msgctxt "Undo"
 msgid "Hide object"
-msgstr ""
+msgstr "దొరికిన ఫైళ్ళు"
 
 #: ../src/ui/widget/paint-attribute.cpp:98
+#, fuzzy
+msgctxt "Undo"
 msgid "Unhide object"
-msgstr ""
+msgstr "దొరికిన ఫైళ్ళు"
 
 #: ../src/ui/widget/paint-attribute.cpp:219
-#: ../src/ui/widget/paint-attribute.cpp:228
+#: ../src/ui/widget/paint-attribute.cpp:231
 #, fuzzy
+msgctxt "Undo"
 msgid "Set swatch on fill"
 msgstr "అక్షరాల భ్రమణం"
 
 #: ../src/ui/widget/paint-attribute.cpp:219
-#: ../src/ui/widget/paint-attribute.cpp:228
+#: ../src/ui/widget/paint-attribute.cpp:231
 #, fuzzy
+msgctxt "Undo"
 msgid "Set swatch on stroke"
 msgstr "<b>గీత</b>"
 
 #: ../src/ui/widget/paint-attribute.cpp:224
 #: ../src/ui/widget/swatch-selector.cpp:64
-msgid "Change swatch color"
-msgstr ""
-
-#: ../src/ui/widget/paint-attribute.cpp:237
 #, fuzzy
+msgctxt "Undo"
+msgid "Change swatch color"
+msgstr "సంబంధం"
+
+#: ../src/ui/widget/paint-attribute.cpp:242
+#, fuzzy
+msgctxt "Undo"
 msgid "Rename swatch"
 msgstr "అన్నింటినీ తొలగించు"
 
-#: ../src/ui/widget/paint-attribute.cpp:269 ../share/ui/paint-inherit.ui:57
+#: ../src/ui/widget/paint-attribute.cpp:274 ../share/ui/paint-inherit.ui:57
 #, fuzzy
 msgid "Fill paint"
 msgstr "అకిరణ్యత"
 
-#: ../src/ui/widget/paint-attribute.cpp:269 ../share/ui/paint-inherit.ui:66
+#: ../src/ui/widget/paint-attribute.cpp:274 ../share/ui/paint-inherit.ui:66
 #, fuzzy
 msgid "Stroke paint"
 msgstr "గీత అకిరణ్యత, %"
 
-#: ../src/ui/widget/paint-attribute.cpp:280
+#: ../src/ui/widget/paint-attribute.cpp:285
 #, fuzzy
 msgid "Add fill"
 msgstr "బాణాలు"
 
-#: ../src/ui/widget/paint-attribute.cpp:280
+#: ../src/ui/widget/paint-attribute.cpp:285
 #, fuzzy
 msgid "Add stroke"
 msgstr "చారలు 1:1"
 
-#: ../src/ui/widget/paint-attribute.cpp:281
+#: ../src/ui/widget/paint-attribute.cpp:286
 #, fuzzy
 msgid "No stroke"
 msgstr "చారలు 1:1"
 
-#: ../src/ui/widget/paint-attribute.cpp:456
+#: ../src/ui/widget/paint-attribute.cpp:309
+#: ../src/ui/widget/selected-style.cpp:282
 #, fuzzy
+msgctxt "Undo"
+msgid "Remove fill"
+msgstr "తొలగించు (_R)"
+
+#: ../src/ui/widget/paint-attribute.cpp:309
+#: ../src/ui/widget/selected-style.cpp:290
+#, fuzzy
+msgctxt "Undo"
+msgid "Remove stroke"
+msgstr " ప్రభావాలని తొలగించు"
+
+#: ../src/ui/widget/paint-attribute.cpp:321
+#, fuzzy
+msgctxt "Undo"
+msgid "Change fill rule"
+msgstr "ఆరంభ విలువ"
+
+#: ../src/ui/widget/paint-attribute.cpp:357
+#, fuzzy
+msgctxt "Undo"
+msgid "Set fill color"
+msgstr "రంగులను తేలికపరుచు"
+
+#: ../src/ui/widget/paint-attribute.cpp:357
+#, fuzzy
+msgctxt "Undo"
+msgid "Set stroke color"
+msgstr "సంవత్సరపు రంగు"
+
+#: ../src/ui/widget/paint-attribute.cpp:375
+#: ../src/ui/widget/paint-attribute.cpp:387
+#, fuzzy
+msgctxt "Undo"
+msgid "Set pattern on fill"
+msgstr "అక్షరాల భ్రమణం"
+
+#: ../src/ui/widget/paint-attribute.cpp:375
+#: ../src/ui/widget/paint-attribute.cpp:387
+#, fuzzy
+msgctxt "Undo"
+msgid "Set pattern on stroke"
+msgstr "<b>గీత</b>"
+
+#: ../src/ui/widget/paint-attribute.cpp:399
+#, fuzzy
+msgctxt "Undo"
+msgid "Set gradient on fill"
+msgstr "<b>గీత</b>"
+
+#: ../src/ui/widget/paint-attribute.cpp:399
+#, fuzzy
+msgctxt "Undo"
+msgid "Set gradient on stroke"
+msgstr "<b>గీత</b>"
+
+#: ../src/ui/widget/paint-attribute.cpp:411
+#, fuzzy
+msgctxt "Undo"
+msgid "Set mesh on fill"
+msgstr "అక్షరాల భ్రమణం"
+
+#: ../src/ui/widget/paint-attribute.cpp:411
+#, fuzzy
+msgctxt "Undo"
+msgid "Set mesh on stroke"
+msgstr "<b>గీత</b>"
+
+#: ../src/ui/widget/paint-attribute.cpp:461
+#, fuzzy
+msgctxt "Undo"
 msgid "Inherit fill"
 msgstr "<b>గీత</b>"
 
-#: ../src/ui/widget/paint-attribute.cpp:456
+#: ../src/ui/widget/paint-attribute.cpp:461
 #, fuzzy
+msgctxt "Undo"
 msgid "Inherit stroke"
 msgstr "చారలు 1:1"
 
-#: ../src/ui/widget/paint-attribute.cpp:492
+#: ../src/ui/widget/paint-attribute.cpp:472
+#: ../src/ui/widget/selected-style.cpp:298
 #, fuzzy
+msgctxt "Undo"
+msgid "Unset fill"
+msgstr "పూరణ"
+
+#: ../src/ui/widget/paint-attribute.cpp:472
+#: ../src/ui/widget/selected-style.cpp:314
+#, fuzzy
+msgctxt "Undo"
+msgid "Unset stroke"
+msgstr "చారలు 1:1"
+
+#: ../src/ui/widget/paint-attribute.cpp:497
+#, fuzzy
+msgctxt "Undo"
 msgid "Set fill opacity"
 msgstr "అకిరణ్యత"
 
-#: ../src/ui/widget/paint-attribute.cpp:492
+#: ../src/ui/widget/paint-attribute.cpp:497
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke opacity"
 msgstr "గీత అకిరణ్యత, %"
 
-#: ../src/ui/widget/paint-attribute.cpp:628
+#: ../src/ui/widget/paint-attribute.cpp:633
 #, fuzzy
+msgctxt "Undo"
 msgid "Set marker"
 msgstr "సంవత్సరపు రంగు"
 
-#: ../src/ui/widget/paint-attribute.cpp:660
+#: ../src/ui/widget/paint-attribute.cpp:665
 #: ../src/ui/widget/stroke-style.cpp:985
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke width"
 msgstr "గీత వెడల్పు, px"
 
-#: ../src/ui/widget/paint-attribute.cpp:674
+#: ../src/ui/widget/paint-attribute.cpp:679
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke unit"
 msgstr "గీత వెడల్పు, px"
 
-#: ../src/ui/widget/paint-attribute.cpp:696
+#: ../src/ui/widget/paint-attribute.cpp:701
 #: ../src/ui/widget/stroke-style.cpp:1098
+#, fuzzy
+msgctxt "Undo"
 msgid "Set stroke style"
-msgstr ""
+msgstr "గీత అకిరణ్యత, %"
 
-#: ../src/ui/widget/paint-attribute.cpp:704
+#: ../src/ui/widget/paint-attribute.cpp:709
 #: ../src/ui/widget/stroke-style.cpp:1049
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke miter"
 msgstr "గీత అకిరణ్యత, %"
 
-#: ../src/ui/widget/paint-attribute.cpp:710
+#: ../src/ui/widget/paint-attribute.cpp:715
 #: ../src/ui/widget/selected-style.cpp:903
 #: ../src/ui/widget/stroke-style.cpp:257 ../src/ui/widget/style-swatch.cpp:259
 #: ../src/ui/widget/style-swatch.cpp:262
@@ -38165,28 +38808,33 @@ msgstr "గీత అకిరణ్యత, %"
 msgid "Hairline"
 msgstr "గీతలు"
 
-#: ../src/ui/widget/paint-attribute.cpp:758
+#: ../src/ui/widget/paint-attribute.cpp:763
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke dash pattern"
 msgstr "గీత వెడల్పు, px"
 
-#: ../src/ui/widget/paint-attribute.cpp:787
+#: ../src/ui/widget/paint-attribute.cpp:792
 #, fuzzy
+msgctxt "Undo"
 msgid "Clear opacity"
 msgstr "సార్వత్రిక అమరికలు (_G)"
 
-#: ../src/ui/widget/paint-attribute.cpp:787
+#: ../src/ui/widget/paint-attribute.cpp:792
 #, fuzzy
+msgctxt "Undo"
 msgid "Set opacity"
 msgstr "గీత అకిరణ్యత, %"
 
-#: ../src/ui/widget/paint-attribute.cpp:804
+#: ../src/ui/widget/paint-attribute.cpp:809
 #, fuzzy
+msgctxt "Undo"
 msgid "Clear blending mode"
 msgstr "నేపథ్యపు రంగు:"
 
-#: ../src/ui/widget/paint-attribute.cpp:804
+#: ../src/ui/widget/paint-attribute.cpp:809
 #, fuzzy
+msgctxt "Undo"
 msgid "Set blending mode"
 msgstr "నేపథ్యపు రంగు:"
 
@@ -38436,6 +39084,7 @@ msgstr ""
 
 #: ../src/ui/widget/recolor-art.cpp:247
 #, fuzzy
+msgctxt "Undo"
 msgid "Change item color"
 msgstr "సంబంధం"
 
@@ -38446,13 +39095,16 @@ msgstr "<b>బహుభుజి</b>"
 
 #: ../src/ui/widget/recolor-art.cpp:429
 #, fuzzy
-msgid "changed Item color"
-msgstr "సంబంధం"
-
-#: ../src/ui/widget/recolor-art.cpp:429
-#, fuzzy
+msgctxt "Undo"
 msgid "Recolor items"
 msgstr " ప్రభావాలని తొలగించు"
+
+#: ../src/ui/widget/registered-widget.cpp:452
+#: ../src/ui/widget/registered-widget.cpp:463
+#, fuzzy
+msgctxt "Undo"
+msgid "Document color changed"
+msgstr "అంగుళాలు"
 
 #: ../src/ui/widget/registered-widget.cpp:615
 #, fuzzy
@@ -38516,6 +39168,14 @@ msgstr ""
 #: ../src/ui/widget/selected-style.cpp:67
 #: ../src/ui/widget/selected-style.cpp:68 ../src/ui/widget/style-swatch.cpp:248
 msgid "<b>Unset</b>"
+msgstr ""
+
+#: ../src/ui/widget/selected-style.cpp:67 ../src/ui/widget/style-swatch.cpp:250
+msgid "Unset fill"
+msgstr ""
+
+#: ../src/ui/widget/selected-style.cpp:68 ../src/ui/widget/style-swatch.cpp:250
+msgid "Unset stroke"
 msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:69
@@ -38615,56 +39275,80 @@ msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:322
 #: ../src/ui/widget/selected-style.cpp:330
+#, fuzzy
+msgctxt "Undo"
 msgid "Make fill opaque"
-msgstr ""
+msgstr "కృష్ణబిలం"
 
 #: ../src/ui/widget/selected-style.cpp:339
+msgctxt "Undo"
 msgid "Apply last set color to fill"
 msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:348
+#, fuzzy
+msgctxt "Undo"
 msgid "Apply last set color to stroke"
-msgstr ""
+msgstr "చారలు 1:1"
 
 #: ../src/ui/widget/selected-style.cpp:356
+#, fuzzy
+msgctxt "Undo"
 msgid "Apply last selected color to fill"
-msgstr ""
+msgstr "నల్లని బిందువు"
 
 #: ../src/ui/widget/selected-style.cpp:364
+msgctxt "Undo"
 msgid "Apply last selected color to stroke"
 msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:381
+#, fuzzy
+msgctxt "Undo"
 msgid "Invert fill"
-msgstr ""
+msgstr "<b>గీత</b>"
 
 #: ../src/ui/widget/selected-style.cpp:396
+#, fuzzy
+msgctxt "Undo"
 msgid "Invert stroke"
-msgstr ""
+msgstr "చారలు 1:1"
 
 #: ../src/ui/widget/selected-style.cpp:405
+#, fuzzy
+msgctxt "Undo"
 msgid "White fill"
-msgstr ""
+msgstr "<b>గీత</b>"
 
 #: ../src/ui/widget/selected-style.cpp:414
+#, fuzzy
+msgctxt "Undo"
 msgid "White stroke"
-msgstr ""
+msgstr "చారలు 1:1"
 
 #: ../src/ui/widget/selected-style.cpp:423
+#, fuzzy
+msgctxt "Undo"
 msgid "Black fill"
-msgstr ""
+msgstr "నలుపు"
 
 #: ../src/ui/widget/selected-style.cpp:432
+#, fuzzy
+msgctxt "Undo"
 msgid "Black stroke"
-msgstr ""
+msgstr "నలుపు"
 
 #: ../src/ui/widget/selected-style.cpp:472
+#, fuzzy
+msgctxt "Undo"
 msgid "Paste fill"
-msgstr ""
+msgstr "<b>పుట పరిమాణం</b>"
 
 #: ../src/ui/widget/selected-style.cpp:472
+#, fuzzy
+msgctxt "Undo"
 msgid "Paste stroke"
-msgstr ""
+msgstr "చారలు 1:1"
 
 #: ../src/ui/widget/selected-style.cpp:599
 #, fuzzy
@@ -38739,8 +39423,10 @@ msgid "<b>Stroke Width</b>"
 msgstr "గీత వెడల్పు, px"
 
 #: ../src/ui/widget/selected-style.cpp:706
+#, fuzzy
+msgctxt "Undo"
 msgid "Change stroke width"
-msgstr ""
+msgstr "గీత వెడల్పు"
 
 #: ../src/ui/widget/selected-style.cpp:820
 msgid ", drag to adjust, middle-click to remove"
@@ -38797,6 +39483,8 @@ msgid "100% (Opaque)"
 msgstr "100% (అకిరణ్యం)"
 
 #: ../src/ui/widget/selected-style.cpp:1043
+#: ../src/ui/widget/selected-style.cpp:1093
+msgctxt "Undo"
 msgid "Adjust alpha"
 msgstr ""
 
@@ -38809,8 +39497,11 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:1050
+#: ../src/ui/widget/selected-style.cpp:1096
+#, fuzzy
+msgctxt "Undo"
 msgid "Adjust saturation"
-msgstr ""
+msgstr "నిడివి:"
 
 #: ../src/ui/widget/selected-style.cpp:1053
 #, c-format
@@ -38821,8 +39512,11 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:1057
+#: ../src/ui/widget/selected-style.cpp:1099
+#, fuzzy
+msgctxt "Undo"
 msgid "Adjust lightness"
-msgstr ""
+msgstr "పట్టీ ఎత్తు:"
 
 #: ../src/ui/widget/selected-style.cpp:1060
 #, c-format
@@ -38833,8 +39527,11 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:1064
+#: ../src/ui/widget/selected-style.cpp:1102
+#, fuzzy
+msgctxt "Undo"
 msgid "Adjust hue"
-msgstr ""
+msgstr "సగటు నాణ్యత"
 
 #: ../src/ui/widget/selected-style.cpp:1067
 #, c-format
@@ -38846,8 +39543,10 @@ msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:1167
 #: ../src/ui/widget/selected-style.cpp:1179
+#, fuzzy
+msgctxt "Undo"
 msgid "Adjust stroke width"
-msgstr ""
+msgstr "గీత వెడల్పు, px"
 
 #: ../src/ui/widget/selected-style.cpp:1168
 #, c-format
@@ -38941,16 +39640,20 @@ msgid "End Markers are drawn on the last node of a path or shape"
 msgstr ""
 
 #: ../src/ui/widget/stroke-style.cpp:589
+#, fuzzy
+msgctxt "Undo"
 msgid "Set markers"
-msgstr ""
+msgstr "సంవత్సరపు రంగు"
 
 #: ../src/ui/widget/stroke-style.cpp:637
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove hairline stroke"
 msgstr "తొలగించు"
 
 #: ../src/ui/widget/stroke-style.cpp:1027
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke dash"
 msgstr "గీత వెడల్పు, px"
 
@@ -39054,11 +39757,13 @@ msgstr "దిశ:"
 
 #: ../src/ui/widget/swatch-editor.cpp:53
 #, fuzzy
+msgctxt "Undo"
 msgid "Removed unused swatches"
 msgstr "తొలగించు"
 
-#: ../src/ui/widget/swatch-editor.cpp:417 ../share/ui/dialog-swatches.glade:138
+#: ../src/ui/widget/swatch-editor.cpp:417
 #, fuzzy
+msgctxt "Undo"
 msgid "Import swatches"
 msgstr "చిత్రాలను పొదుగు"
 
@@ -39090,10 +39795,6 @@ msgstr "%s లక్షణాలు"
 #, fuzzy
 msgid "<new template>"
 msgstr "పైన మరియు ఎడమవైపు"
-
-#: ../src/ui/widget/textpath-popover.cpp:61
-msgid "Update textpath startOffset"
-msgstr ""
 
 #: ../src/util/font-collections.h:35
 msgid "Recently Used Fonts"
@@ -39788,14 +40489,17 @@ msgid "Symbols and Pictographs Extended-A"
 msgstr ""
 
 #: ../src/vanishing-point.cpp:113
+msgctxt "Undo"
 msgid "Split vanishing points"
 msgstr ""
 
 #: ../src/vanishing-point.cpp:159
+msgctxt "Undo"
 msgid "Merge vanishing points"
 msgstr ""
 
 #: ../src/vanishing-point.cpp:226
+msgctxt "Undo"
 msgid "3D box: Move vanishing point"
 msgstr ""
 
@@ -39829,8 +40533,10 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: ../src/widgets/sp-attribute-widget.cpp:222
+#, fuzzy
+msgctxt "Undo"
 msgid "Set attribute"
-msgstr ""
+msgstr "CC ఆపాదింపు"
 
 #. This symbolizes precision of 0 digits after the decimal separator.
 #: ../share/ui/attribute-edit-component.glade:56
@@ -40322,6 +41028,11 @@ msgstr ""
 msgid "New swatch"
 msgstr "అన్నింటినీ తొలగించు"
 
+#: ../share/ui/dialog-swatches.glade:138
+#, fuzzy
+msgid "Import swatches"
+msgstr "చిత్రాలను పొదుగు"
+
 #: ../share/ui/dialog-swatches.glade:151
 #, fuzzy
 msgid "Show colors with names"
@@ -40735,6 +41446,10 @@ msgstr ""
 
 #: ../share/ui/dialog-xml.glade:52
 msgid "Duplicate node"
+msgstr ""
+
+#: ../share/ui/dialog-xml.glade:61
+msgid "Delete node"
 msgstr ""
 
 #: ../share/ui/dialog-xml.glade:70
@@ -41392,6 +42107,11 @@ msgstr "దిశ:"
 msgid "Fixed specified angle"
 msgstr "కోణం"
 
+#: ../share/ui/marker-popup.glade:290
+#, fuzzy
+msgid "Flip marker horizontally"
+msgstr "దిశ:"
+
 #: ../share/ui/marker-popup.glade:300
 #, fuzzy
 msgid "Fixed angle"
@@ -41821,6 +42541,11 @@ msgstr "దిశ:"
 msgid "Show the big page labels below the page border."
 msgstr ""
 
+#: ../share/ui/page-properties.glade:876
+#, fuzzy
+msgid "Clip to page"
+msgstr "కుడి కోణం"
+
 #: ../share/ui/page-properties.glade:878
 msgid "Anything that is not on a page will not be displayed"
 msgstr ""
@@ -41987,6 +42712,19 @@ msgstr ""
 #, fuzzy
 msgid "Align text anchors vertically"
 msgstr "శీర్షాలు"
+
+#: ../share/ui/align-and-distribute.ui:413
+msgid "Align"
+msgstr ""
+
+#: ../share/ui/align-and-distribute.ui:635
+msgid "Distribute"
+msgstr ""
+
+#: ../share/ui/align-and-distribute.ui:777
+#, fuzzy
+msgid "Rearrange"
+msgstr "చతుర్భుజి"
 
 #: ../share/ui/align-and-distribute.ui:801
 msgctxt "Abbreviation of Horizontal"
@@ -42674,6 +43412,14 @@ msgstr ""
 msgid "Lower to _Bottom"
 msgstr ""
 
+#: ../share/ui/menus.ui:904
+msgid "Rotate 90° CW"
+msgstr ""
+
+#: ../share/ui/menus.ui:910
+msgid "Rotate 90° CCW"
+msgstr ""
+
 #: ../share/ui/menus.ui:916
 msgid "Flip _Horizontal"
 msgstr ""
@@ -42980,6 +43726,15 @@ msgstr "తొలగించు (_R)"
 #, fuzzy
 msgid "Edit filter"
 msgstr "పుస్తకపు లక్షణాలు"
+
+#: ../share/ui/object-properties.ui:333 ../share/ui/paint-attribute.ui:164
+msgid "Remove filter"
+msgstr ""
+
+#: ../share/ui/object-properties.ui:341 ../share/ui/paint-attribute.ui:172
+#, fuzzy
+msgid "Add blur filter"
+msgstr "తొలగించు (_R)"
 
 #. Title for "Live path effects". It should be kept short or else it will push content.
 #: ../share/ui/object-properties.ui:355
@@ -43370,6 +44125,14 @@ msgstr "CC ఆపాదింపు"
 #, fuzzy
 msgid "Preferences..."
 msgstr "శాతాలు"
+
+#: ../share/ui/toolbar-connector.ui:30
+msgid "Make connectors avoid selected objects"
+msgstr ""
+
+#: ../share/ui/toolbar-connector.ui:45
+msgid "Make connectors ignore selected objects"
+msgstr ""
 
 #: ../share/ui/toolbar-connector.ui:60
 msgid "Make connector orthogonal or polyline"
@@ -54931,6 +55694,67 @@ msgid "Percentage"
 msgstr "శాతం"
 
 #, fuzzy
+#~ msgid "Invert gradient colors"
+#~ msgstr "సరిహద్దు రంగు (_c):"
+
+#, fuzzy
+#~ msgid "down"
+#~ msgstr "పైన మరియు ఎడమవైపు"
+
+#, fuzzy
+#~ msgid "Set marker orientation"
+#~ msgstr "దిశ:"
+
+#, fuzzy
+#~ msgid "Set marker size"
+#~ msgstr "సంవత్సరపు రంగు"
+
+#, fuzzy
+#~ msgid "Set marker scale with stroke"
+#~ msgstr "దిశ:"
+
+#, fuzzy
+#~ msgid "Set marker offset"
+#~ msgstr "సగటు నాణ్యత"
+
+#, fuzzy
+#~ msgid "Set marker uniform scaling"
+#~ msgstr "సంవత్సరపు రంగు"
+
+#, fuzzy
+#~ msgid "Set marker opacity"
+#~ msgstr "గీత అకిరణ్యత, %"
+
+#, fuzzy
+#~ msgctxt "Action"
+#~ msgid "Clone"
+#~ msgstr "మూసివేయి"
+
+#, fuzzy
+#~ msgid "Grow"
+#~ msgstr "గుంపు (_G)"
+
+#, fuzzy
+#~ msgid "Retract handles"
+#~ msgstr "చతుర్భుజులు"
+
+#, fuzzy
+#~ msgid "Copy nodes"
+#~ msgstr "పొడవు పేరు"
+
+#, fuzzy
+#~ msgid "Set fill"
+#~ msgstr "పూరణ"
+
+#, fuzzy
+#~ msgid "Set stroke"
+#~ msgstr "చారలు 1:1"
+
+#, fuzzy
+#~ msgid "changed Item color"
+#~ msgstr "సంబంధం"
+
+#, fuzzy
 #~| msgid "Effects"
 #~ msgid "All Effects"
 #~ msgstr " ప్రభావాలు"
@@ -55160,16 +55984,8 @@ msgstr "శాతం"
 #~ msgstr "అక్షరాల భ్రమణం"
 
 #, fuzzy
-#~ msgid "Highlight color"
-#~ msgstr "పట్టీ ఎత్తు:"
-
-#, fuzzy
 #~ msgid "Select the first"
 #~ msgstr "అన్నింటినీ తొలగించు"
-
-#, fuzzy
-#~ msgid "Stop color"
-#~ msgstr "సంవత్సరపు రంగు"
 
 #, fuzzy
 #~ msgctxt "Stroke width"
@@ -55388,10 +56204,6 @@ msgstr "శాతం"
 #~ msgstr "CC ఆపాదింపు"
 
 #, fuzzy
-#~ msgid "Move item down"
-#~ msgstr "పైన మరియు ఎడమవైపు"
-
-#, fuzzy
 #~ msgid "Image _Properties..."
 #~ msgstr "%s లక్షణాలు"
 
@@ -55458,11 +56270,6 @@ msgstr "శాతం"
 #~ msgctxt "Input device axe"
 #~ msgid "None"
 #~ msgstr "ఏమీలేదు"
-
-#, fuzzy
-#~ msgctxt "Polar arrange tab"
-#~ msgid "Arrange on:"
-#~ msgstr "త్రిభుజం"
 
 #, fuzzy
 #~ msgid "Add/Edit Profile"
@@ -55568,10 +56375,6 @@ msgstr "శాతం"
 #, fuzzy
 #~ msgid "LPEName"
 #~ msgstr "పేరు"
-
-#, fuzzy
-#~ msgid "Move up"
-#~ msgstr "పైన మరియు ఎడమవైపు"
 
 #, fuzzy
 #~ msgid "Move Objects"
@@ -55868,14 +56671,6 @@ msgstr "శాతం"
 #~ msgid "Top"
 #~ msgstr "పైన"
 
-#, fuzzy
-#~ msgid "Set object blur"
-#~ msgstr "దొరికిన ఫైళ్ళు"
-
-#, fuzzy
-#~ msgid "Add layer..."
-#~ msgstr "పైన మరియు ఎడమవైపు"
-
 #~ msgid "Search"
 #~ msgstr "వెతుకు"
 
@@ -56045,23 +56840,11 @@ msgstr "శాతం"
 #~ msgstr " ప్రభావాలని తొలగించు"
 
 #, fuzzy
-#~ msgid "Add an embedded script"
-#~ msgstr " ప్రభావాలని తొలగించు"
-
-#, fuzzy
 #~ msgid "Edit Embedded Script"
 #~ msgstr " ప్రభావాలని తొలగించు"
 
 #, fuzzy
-#~ msgid "Edit an embedded script"
-#~ msgstr " ప్రభావాలని తొలగించు"
-
-#, fuzzy
 #~ msgid "Remove External Script"
-#~ msgstr " ప్రభావాలని తొలగించు"
-
-#, fuzzy
-#~ msgid "Remove an external script"
 #~ msgstr " ప్రభావాలని తొలగించు"
 
 #, fuzzy
@@ -56286,10 +57069,6 @@ msgstr "శాతం"
 #, fuzzy
 #~ msgid "Print unit after path length"
 #~ msgstr "గరిష్ఠ పొడవు"
-
-#, fuzzy
-#~ msgid "Stack step:"
-#~ msgstr "అంచెలు"
 
 #~ msgid "Millimeter"
 #~ msgstr "మిల్లీమీటరు"
@@ -56776,10 +57555,6 @@ msgstr "శాతం"
 #~ msgstr "వాలుగా చేయి"
 
 #, fuzzy
-#~ msgid "Scale*"
-#~ msgstr "సరిసమాన వెడల్పు"
-
-#, fuzzy
 #~ msgid "Rotate Anotation*"
 #~ msgstr "అక్షరాల భ్రమణం"
 
@@ -56901,10 +57676,6 @@ msgstr "శాతం"
 #, fuzzy
 #~ msgid "Blur:"
 #~ msgstr "నీలం"
-
-#, fuzzy
-#~ msgid "Blur type:"
-#~ msgstr "  రకం: "
 
 #~ msgid "Foot"
 #~ msgstr "అడుగు"
@@ -57197,11 +57968,6 @@ msgstr "శాతం"
 #~ msgctxt "Palette"
 #~ msgid "albatross background"
 #~ msgstr "నేపథ్యం"
-
-#, fuzzy
-#~ msgctxt "Palette"
-#~ msgid "fly text"
-#~ msgstr "పాఠ్యాన్ని చీల్చు"
 
 #, fuzzy
 #~ msgctxt "Palette"

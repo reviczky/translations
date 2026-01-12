@@ -19,7 +19,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Arabic Inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-01-05 01:26+0000\n"
+"POT-Creation-Date: 2026-01-12 01:26+0000\n"
 "PO-Revision-Date: 2025-05-06 01:22+0000\n"
 "Last-Translator: NA <nisreenalaas@gmail.com>\n"
 "Language-Team: Arabic <https://translate.inkscape.org/projects/inkscape/"
@@ -7568,18 +7568,22 @@ msgid "Show or hide all dialogs"
 msgstr "إظهار أو إخفاء جميع مربعات الحوار المفتوحة"
 
 #: ../src/actions/actions-edit-document.cpp:59
-#: ../src/actions/actions-edit-document.cpp:96
 #: ../src/selection-chemistry.cpp:4230
+#, fuzzy
+msgctxt "Undo"
 msgid "Fit Page to Drawing"
-msgstr ""
+msgstr "الرسم النيوني"
 
 #: ../src/actions/actions-edit-document.cpp:70
+#, fuzzy
+#| msgid "Changed default display unit"
+msgctxt "Undo"
 msgid "Changed default display unit"
 msgstr "تغيير وحدة العرض الافتراضية"
 
 #: ../src/actions/actions-edit-document.cpp:79
-#: ../share/ui/page-properties.glade:876
 #, fuzzy
+msgctxt "Undo"
 msgid "Clip to page"
 msgstr "مُحاذاة للصفحة:"
 
@@ -7590,7 +7594,7 @@ msgctxt "Action Section"
 msgid "Edit Document"
 msgstr "حفظ الملف"
 
-#: ../src/actions/actions-edit-document.cpp:92 ../src/object/sp-guide.cpp:289
+#: ../src/actions/actions-edit-document.cpp:92
 #, fuzzy
 msgid "Create Guides Around the Current Page"
 msgstr "إنشاﺀ أربعة خطوط إرشاد على طول أطراف الصفحة"
@@ -7622,13 +7626,16 @@ msgstr "فكّ قفل الكل"
 msgid "Toggle visibility of all guides in the document"
 msgstr "تحقق هجاء النص في المستند"
 
-#: ../src/actions/actions-edit-document.cpp:95 ../src/object/sp-guide.cpp:301
-#: ../share/ui/menus.ui:345
+#: ../src/actions/actions-edit-document.cpp:95 ../share/ui/menus.ui:345
 msgid "Delete All Guides"
 msgstr ""
 
 #: ../src/actions/actions-edit-document.cpp:95
 msgid "Delete all the guides in the document"
+msgstr ""
+
+#: ../src/actions/actions-edit-document.cpp:96
+msgid "Fit Page to Drawing"
 msgstr ""
 
 #: ../src/actions/actions-edit-document.cpp:96
@@ -7662,7 +7669,7 @@ msgid "Edit"
 msgstr "تحرير"
 
 #: ../src/actions/actions-edit-window.cpp:65
-#: ../src/selection-chemistry.cpp:1297 ../share/ui/toolbar-commands.ui:223
+#: ../share/ui/toolbar-commands.ui:223
 msgid "Paste"
 msgstr "لصق"
 
@@ -7689,8 +7696,9 @@ msgstr ""
 msgid "Show next editable path effect parameter"
 msgstr ""
 
-#: ../src/actions/actions-edit.cpp:164 ../src/actions/actions-edit.cpp:313
+#: ../src/actions/actions-edit.cpp:164
 #, fuzzy
+msgctxt "Undo"
 msgid "Duplicate and Transform"
 msgstr "استنساخ العقد"
 
@@ -7813,7 +7821,6 @@ msgid ""
 msgstr "تغيير حجم كل كائن عموديا مختار ليناسب حجم الكائن المنسوخ"
 
 #: ../src/actions/actions-edit.cpp:312 ../src/filter-enums.cpp:96
-#: ../src/selection-chemistry.cpp:597 ../src/selection-chemistry.cpp:601
 #: ../share/ui/dialog-livepatheffect-item.glade:7
 #: ../share/ui/toolbar-commands.ui:327
 msgid "Duplicate"
@@ -7822,6 +7829,11 @@ msgstr "إنتاج نسخة"
 #: ../src/actions/actions-edit.cpp:312
 msgid "Duplicate Selected Objects"
 msgstr "اِستنساخ الكائنات المختارة"
+
+#: ../src/actions/actions-edit.cpp:313
+#, fuzzy
+msgid "Duplicate and Transform"
+msgstr "استنساخ العقد"
 
 #: ../src/actions/actions-edit.cpp:313
 #, fuzzy
@@ -7884,8 +7896,7 @@ msgid ""
 "selected path"
 msgstr ""
 
-#: ../src/actions/actions-edit.cpp:320 ../src/selection-chemistry.cpp:379
-#: ../src/ui/dialog/color-item.cpp:369 ../src/ui/tools/text-tool.cpp:912
+#: ../src/actions/actions-edit.cpp:320 ../src/ui/dialog/color-item.cpp:369
 msgid "Delete"
 msgstr "أزِل"
 
@@ -7926,12 +7937,12 @@ msgstr "إزالة تأثيرات المسار من الكائنات المخت�
 msgid "Swap fill and stroke"
 msgstr "تبديل الملﺀ والحاشية"
 
-#: ../src/actions/actions-edit.cpp:324 ../src/selection-chemistry.cpp:4076
+#: ../src/actions/actions-edit.cpp:324
 #, fuzzy
 msgid "Swap fill and stroke of an object"
 msgstr "تبديل الملﺀ والحاشية"
 
-#: ../src/actions/actions-edit.cpp:325 ../src/selection-chemistry.cpp:4005
+#: ../src/actions/actions-edit.cpp:325
 msgid "Fit Page to Selection"
 msgstr ""
 
@@ -7939,8 +7950,7 @@ msgstr ""
 msgid "Fit the page to the current selection"
 msgstr ""
 
-#: ../src/actions/actions-edit.cpp:326 ../src/selection-chemistry.cpp:3695
-#: ../src/ui/widget/color-notebook.cpp:175
+#: ../src/actions/actions-edit.cpp:326 ../src/ui/widget/color-notebook.cpp:175
 #, fuzzy
 #| msgctxt "Palette"
 #| msgid "Chameleon 1"
@@ -8065,6 +8075,13 @@ msgstr[3] ""
 msgstr[4] ""
 msgstr[5] ""
 
+#: ../src/actions/actions-element-image.cpp:193
+#, fuzzy
+#| msgid "Images"
+msgctxt "Undo"
+msgid "Crop Images"
+msgstr "صور"
+
 #: ../src/actions/actions-element-image.cpp:195
 msgid "No images cropped!"
 msgstr ""
@@ -8114,13 +8131,16 @@ msgid "Select file(s) to import"
 msgstr "اختيار ملف لاستيراده"
 
 #: ../src/actions/actions-file-window.cpp:97
-#: ../src/actions/actions-file-window.cpp:154 ../src/file.cpp:705
+#: ../src/actions/actions-file-window.cpp:154
 #: ../src/ui/dialog/command-palette.cpp:215
 #: ../src/ui/dialog/inkscape-preferences.cpp:3146
 msgid "Import"
 msgstr "استيراد"
 
 #: ../src/actions/actions-file-window.cpp:120
+#, fuzzy
+#| msgid "Clean up document"
+msgctxt "Undo"
 msgid "Clean up document"
 msgstr "تنظيف المستند"
 
@@ -8257,6 +8277,7 @@ msgstr "إغلاق نافذة هذا المستند"
 
 #: ../src/actions/actions-file.cpp:90
 #, fuzzy
+msgctxt "Undo"
 msgid "Replace file contents"
 msgstr "غيّر النص"
 
@@ -8394,39 +8415,49 @@ msgstr "ar"
 
 #: ../src/actions/actions-hide-lock.cpp:82
 #, fuzzy
+msgctxt "Undo"
 msgid "Unhid all objects in the current layer"
 msgstr "إظهار جميع الكائنات في الطبقة الحالية"
 
 #: ../src/actions/actions-hide-lock.cpp:96
 #, fuzzy
+msgctxt "Undo"
 msgid "Unlocked all objects in the current layer"
 msgstr "فك قفل جميع الكاشنات في الطبقة الحالية"
 
 #: ../src/actions/actions-hide-lock.cpp:119
+#, fuzzy
+msgctxt "Undo"
 msgid "Unhid selected items and their descendents."
-msgstr ""
+msgstr "تطبيق مستوى العتبة على الصور(ة) النُقطيَّة المُحَدَّدَة"
 
 #: ../src/actions/actions-hide-lock.cpp:142
+#, fuzzy
+msgctxt "Undo"
 msgid "Unlocked selected items and their descendents."
-msgstr ""
+msgstr "تفجير الصور(ة) النُقطيَّة المُحَدَّدَة داخليًا"
 
 #: ../src/actions/actions-hide-lock.cpp:165
 #, fuzzy
+msgctxt "Undo"
 msgid "Hid selected items."
 msgstr "اِستنساخ الكائنات المختارة"
 
 #: ../src/actions/actions-hide-lock.cpp:165
 #, fuzzy
+msgctxt "Undo"
 msgid "Unhid selected items."
 msgstr "تطبيق مستوى العتبة على الصور(ة) النُقطيَّة المُحَدَّدَة"
 
 #: ../src/actions/actions-hide-lock.cpp:189
 #, fuzzy
+msgctxt "Undo"
 msgid "Locked selected items."
 msgstr "جمع الكائنات المختارة"
 
 #: ../src/actions/actions-hide-lock.cpp:189
 #, fuzzy
+msgctxt "Undo"
 msgid "Unlocked selected items."
 msgstr "تفجير الصور(ة) النُقطيَّة المُحَدَّدَة داخليًا"
 
@@ -8517,7 +8548,10 @@ msgstr "اِستنساخ الكائنات المختارة"
 
 #: ../src/actions/actions-layer.cpp:64
 #: ../src/ui/dialog/layer-properties.cpp:160
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:500
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:502
+#, fuzzy
+#| msgid "Add layer"
+msgctxt "Undo"
 msgid "Add layer"
 msgstr "إضافة طبقة"
 
@@ -8527,6 +8561,9 @@ msgid "New layer created."
 msgstr "تمّ إضافة الطبقة الجديدة"
 
 #: ../src/actions/actions-layer.cpp:76
+#, fuzzy
+#| msgid "Duplicate layer"
+msgctxt "Undo"
 msgid "Duplicate layer"
 msgstr "ضاعِف طبقة"
 
@@ -8544,6 +8581,9 @@ msgid "No current layer."
 msgstr "لا توجد الطبقة الحالية"
 
 #: ../src/actions/actions-layer.cpp:128
+#, fuzzy
+#| msgid "Delete layer"
+msgctxt "Undo"
 msgid "Delete layer"
 msgstr "حذف الطبقة"
 
@@ -8552,31 +8592,50 @@ msgid "Deleted layer."
 msgstr "طبقة المحذوفة"
 
 #: ../src/actions/actions-layer.cpp:150
+#, fuzzy
+#| msgid "Hide all layers"
+msgctxt "Undo"
 msgid "Hide all layers"
 msgstr "أخفِ كل الطبقات"
 
 #: ../src/actions/actions-layer.cpp:158
+#, fuzzy
+#| msgid "Show all layers"
+msgctxt "Undo"
 msgid "Show all layers"
 msgstr " أظهِر كل الطبقات"
 
 #: ../src/actions/actions-layer.cpp:184 ../src/ui/dialog/objects.cpp:1274
 #, fuzzy
+msgctxt "Undo"
 msgid "Hide other layers"
 msgstr "إخفاﺀ جميع الطبقات"
 
 #: ../src/actions/actions-layer.cpp:193
+#, fuzzy
+#| msgid "Lock all layers"
+msgctxt "Undo"
 msgid "Lock all layers"
 msgstr "أقفل كل الطبقات"
 
 #: ../src/actions/actions-layer.cpp:201
+#, fuzzy
+#| msgid "Unlock all layers"
+msgctxt "Undo"
 msgid "Unlock all layers"
 msgstr "افتح قفل كل الطبقات"
 
 #: ../src/actions/actions-layer.cpp:227 ../src/ui/dialog/objects.cpp:1368
+#, fuzzy
+#| msgid "Lock other layers"
+msgctxt "Undo"
 msgid "Lock other layers"
 msgstr "أقفل الطبقات الأخرى"
 
 #: ../src/actions/actions-layer.cpp:239
+#, fuzzy
+#| msgid "Switch to next layer"
+msgctxt "Undo"
 msgid "Switch to next layer"
 msgstr "التبديل إلى الطبقة التالية"
 
@@ -8589,6 +8648,9 @@ msgid "Cannot go past last layer."
 msgstr "لا يمكن الرجزه للطبقة الأخيرة."
 
 #: ../src/actions/actions-layer.cpp:254
+#, fuzzy
+#| msgid "Switch to previous layer"
+msgctxt "Undo"
 msgid "Switch to previous layer"
 msgstr "التبديل إلى الطبقة السابقة"
 
@@ -8606,6 +8668,9 @@ msgid "Raised layer <b>%s</b>."
 msgstr "طبقة مرفوعة <b>%s</b>."
 
 #: ../src/actions/actions-layer.cpp:306
+#, fuzzy
+#| msgid "Layer to top"
+msgctxt "Undo"
 msgid "Layer to top"
 msgstr "الطبقة إلى الأعلى"
 
@@ -8615,6 +8680,9 @@ msgid "Cannot move layer any further."
 msgstr "لا يمكن تحريك الطبقة أكثر من ذلك."
 
 #: ../src/actions/actions-layer.cpp:337
+#, fuzzy
+#| msgid "Raise layer"
+msgctxt "Undo"
 msgid "Raise layer"
 msgstr "رفع طبقة"
 
@@ -8624,20 +8692,30 @@ msgid "Lowered layer <b>%s</b>."
 msgstr "الطبقة المنخفضة <b>%s</b>."
 
 #: ../src/actions/actions-layer.cpp:364
+#, fuzzy
+#| msgid "Lower layer"
+msgctxt "Undo"
 msgid "Lower layer"
 msgstr "الطبقة السفلى"
 
 #: ../src/actions/actions-layer.cpp:391
+#, fuzzy
+#| msgid "Layer to bottom"
+msgctxt "Undo"
 msgid "Layer to bottom"
 msgstr "الطبقة إلى أسفل"
 
 #: ../src/actions/actions-layer.cpp:414
+#, fuzzy
+msgctxt "Undo"
 msgid "Layer to group"
-msgstr ""
+msgstr "الطبقة إلى الأعلى"
 
 #: ../src/actions/actions-layer.cpp:433
+#, fuzzy
+msgctxt "Undo"
 msgid "Group to layer"
-msgstr ""
+msgstr "اُنقل إلى الطبقة"
 
 #: ../src/actions/actions-layer.cpp:435
 #, fuzzy
@@ -8774,7 +8852,6 @@ msgid "Move Selection to Layer..."
 msgstr "اُنقل التحديد إلى الطبقة..."
 
 #: ../src/actions/actions-layer.cpp:494
-#: ../src/ui/dialog/layer-properties.cpp:169
 msgid "Move selection to layer"
 msgstr "نقل التحديد للطبقة"
 
@@ -8903,24 +8980,31 @@ msgstr "توزيع العقد المختارة عاموديا"
 
 #: ../src/actions/actions-object-align.cpp:267
 #: ../src/actions/actions-object-align.cpp:569
-#: ../share/ui/align-and-distribute.ui:413
+#, fuzzy
+#| msgid "Align"
+msgctxt "Undo"
 msgid "Align"
 msgstr "تراصف"
 
 #: ../src/actions/actions-object-align.cpp:386
 #: ../src/actions/actions-object-align.cpp:462
-#: ../share/ui/align-and-distribute.ui:635
+#, fuzzy
+#| msgid "Distribute"
+msgctxt "Undo"
 msgid "Distribute"
 msgstr "توزيع"
 
 #: ../src/actions/actions-object-align.cpp:730
-#: ../share/ui/align-and-distribute.ui:777
+#, fuzzy
+#| msgid "Rearrange"
+msgctxt "Undo"
 msgid "Rearrange"
 msgstr "إعادة الترتيب"
 
 #: ../src/actions/actions-object-align.cpp:765
-#: ../src/actions/actions-object-align.cpp:808
-#: ../share/ui/align-and-distribute.ui:845
+#, fuzzy
+#| msgid "Remove overlaps"
+msgctxt "Undo"
 msgid "Remove overlaps"
 msgstr "إزالة التداخل"
 
@@ -9224,6 +9308,11 @@ msgid "Unclump objects: try to equalize edge-to-edge distances"
 msgstr ""
 
 #: ../src/actions/actions-object-align.cpp:808
+#: ../share/ui/align-and-distribute.ui:845
+msgid "Remove overlaps"
+msgstr "إزالة التداخل"
+
+#: ../src/actions/actions-object-align.cpp:808
 msgid ""
 "Remove overlaps between objects: requires two comma separated numbers "
 "(horizontal and vertical gaps)"
@@ -9255,48 +9344,72 @@ msgstr ""
 #: ../src/actions/actions-object.cpp:156
 #, fuzzy
 #| msgid "Align and distribute objects"
+msgctxt "Undo"
 msgid "Action remove attribute from objects"
 msgstr "محاذاة وتوزيع الكائنات"
 
 #: ../src/actions/actions-object.cpp:176
+#, fuzzy
+#| msgid "Align and distribute objects"
+msgctxt "Undo"
 msgid "Action remove property from objects"
-msgstr ""
+msgstr "محاذاة وتوزيع الكائنات"
 
 #: ../src/actions/actions-object.cpp:266
+#, fuzzy
+msgctxt "Undo"
 msgid "Set clipping path"
-msgstr ""
+msgstr "أعد ضبط الشبكة"
 
 #: ../src/actions/actions-object.cpp:277
 #, fuzzy
+msgctxt "Undo"
 msgid "Set Inverse Clip(LPE)"
 msgstr "تقاطع"
 
 #: ../src/actions/actions-object.cpp:288
+#, fuzzy
+msgctxt "Undo"
 msgid "Release clipping path"
-msgstr ""
+msgstr "أعد ضبط الشبكة"
 
 #: ../src/actions/actions-object.cpp:306
+#, fuzzy
+#| msgid "Set mask"
+msgctxt "Undo"
 msgid "Set mask"
 msgstr "اضبط القناع"
 
 #: ../src/actions/actions-object.cpp:317
+#, fuzzy
+msgctxt "Undo"
 msgid "Set Inverse Mask (LPE)"
-msgstr ""
+msgstr "تقاطع"
 
 #: ../src/actions/actions-object.cpp:328
+#, fuzzy
+#| msgid "Release mask"
+msgctxt "Undo"
 msgid "Release mask"
 msgstr "أعتق القناع"
 
 #: ../src/actions/actions-object.cpp:371
+#, fuzzy
+#| msgid "Flip horizontally"
+msgctxt "Undo"
 msgid "Flip horizontally"
 msgstr "انعكاس أفقي"
 
 #: ../src/actions/actions-object.cpp:394
+#, fuzzy
+#| msgid "Flip vertically"
+msgctxt "Undo"
 msgid "Flip vertically"
 msgstr "انعكاس عمودي"
 
 #: ../src/actions/actions-object.cpp:422
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove Live Path Effect"
 msgstr "إزالة تأثير المسار الحيّ"
 
@@ -9304,6 +9417,9 @@ msgstr "إزالة تأثير المسار الحيّ"
 #: ../src/ui/dialog/livepatheffect-editor.cpp:490
 #: ../src/ui/dialog/livepatheffect-editor.cpp:498
 #: ../src/ui/dialog/object-attributes.cpp:135
+#, fuzzy
+#| msgid "Create and apply path effect"
+msgctxt "Undo"
 msgid "Create and apply path effect"
 msgstr "إنشاﺀ وتطبيق تأثير المسار"
 
@@ -9894,6 +10010,30 @@ msgstr ""
 msgid "Enter integer for PNG antialiasing level (0 (none) to 3 (best))"
 msgstr ""
 
+#: ../src/actions/actions-pages.cpp:30
+#, fuzzy
+msgctxt "Undo"
+msgid "New Automatic Page"
+msgstr "الحفظ التلقائي"
+
+#: ../src/actions/actions-pages.cpp:47 ../src/ui/tools/pages-tool.cpp:433
+#, fuzzy
+msgctxt "Undo"
+msgid "Delete Page"
+msgstr "حذف الدليل"
+
+#: ../src/actions/actions-pages.cpp:65
+msgctxt "Undo"
+msgid "Shift Page Backwards"
+msgstr ""
+
+#: ../src/actions/actions-pages.cpp:75
+#, fuzzy
+#| msgid "Shift nodes"
+msgctxt "Undo"
+msgid "Shift Page Forwards"
+msgstr "إزاحة العقد"
+
 #: ../src/actions/actions-pages.cpp:95
 #: ../src/actions/actions-selection-object.cpp:145
 #, fuzzy
@@ -9958,6 +10098,18 @@ msgstr ""
 msgid "Delete the selected page and center view on next page"
 msgstr ""
 
+#: ../src/actions/actions-paths.cpp:112
+#, fuzzy
+msgctxt "Undo"
+msgid "Fracture"
+msgstr "نسج"
+
+#: ../src/actions/actions-paths.cpp:121
+#, fuzzy
+msgctxt "Undo"
+msgid "Flatten"
+msgstr "نمط"
+
 #: ../src/actions/actions-paths.cpp:244
 #, fuzzy
 #| msgid "Path"
@@ -9965,7 +10117,7 @@ msgctxt "Action Section"
 msgid "Path"
 msgstr "مسار"
 
-#: ../src/actions/actions-paths.cpp:249 ../src/path/path-boolop.cpp:48
+#: ../src/actions/actions-paths.cpp:249
 msgid "Union"
 msgstr "جمع"
 
@@ -9974,7 +10126,7 @@ msgid "Create union of selected paths"
 msgstr "توحيد المسارات المختارة"
 
 #: ../src/actions/actions-paths.cpp:250
-#: ../src/extension/internal/filter/color.h:1592 ../src/path/path-boolop.cpp:58
+#: ../src/extension/internal/filter/color.h:1592
 msgid "Difference"
 msgstr "طرح"
 
@@ -9982,7 +10134,7 @@ msgstr "طرح"
 msgid "Create difference of selected paths (bottom minus top)"
 msgstr "طرح الكائنات من بعضها في الاختيار (الأسفل طرح الأعلى) "
 
-#: ../src/actions/actions-paths.cpp:251 ../src/path/path-boolop.cpp:53
+#: ../src/actions/actions-paths.cpp:251
 msgid "Intersection"
 msgstr "تقاطع"
 
@@ -9991,7 +10143,7 @@ msgid "Create intersection of selected paths"
 msgstr "إنشاﺀ المنطقة المشتركة بين المسارات في الاختيار"
 
 #: ../src/actions/actions-paths.cpp:252
-#: ../src/extension/internal/filter/color.h:1601 ../src/path/path-boolop.cpp:63
+#: ../src/extension/internal/filter/color.h:1601
 msgid "Exclusion"
 msgstr "عزل"
 
@@ -10002,7 +10154,7 @@ msgid ""
 msgstr ""
 "تطبيق أو الحصرية على المسارات المختارة (الأجزاﺀ التي تنتميإلى مسار واحد فقط)"
 
-#: ../src/actions/actions-paths.cpp:253 ../src/path/path-boolop.cpp:68
+#: ../src/actions/actions-paths.cpp:253
 msgid "Division"
 msgstr "قسمة"
 
@@ -10019,7 +10171,7 @@ msgstr "تقطيع الم_سار"
 msgid "Cut the bottom path's stroke into pieces, removing fill"
 msgstr "تقطيع حاشية المسار السفلي إلى أجزاﺀ، وإزالة الملﺀ"
 
-#: ../src/actions/actions-paths.cpp:255 ../src/path-chemistry.cpp:189
+#: ../src/actions/actions-paths.cpp:255
 msgid "Combine"
 msgstr "دمج"
 
@@ -10079,7 +10231,6 @@ msgstr "إنشاﺀ المنطقة المشتركة بين المسارات في
 #: ../src/extension/internal/filter/paint.h:494
 #: ../src/extension/internal/filter/paint.h:592
 #: ../src/extension/internal/filter/paint.h:973
-#: ../src/path/path-object-set.cpp:129
 msgid "Simplify"
 msgstr "تبسيط"
 
@@ -10180,33 +10331,48 @@ msgid "Remove selected objects when shape building is completed"
 msgstr ""
 
 #: ../src/actions/actions-selection-object.cpp:37
-#: ../src/actions/actions-selection-object.cpp:150
-#: ../share/ui/toolbar-commands.ui:388
-msgctxt "Verb"
+#, fuzzy
+#| msgctxt "Verb"
+#| msgid "Group"
+msgctxt "Undo"
 msgid "Group"
 msgstr "مجموعة"
 
 #: ../src/actions/actions-selection-object.cpp:46
-#: ../src/actions/actions-selection-object.cpp:151
-#: ../src/selection-chemistry.cpp:942 ../share/ui/toolbar-commands.ui:406
+#: ../src/selection-chemistry.cpp:942
+#, fuzzy
+#| msgid "Ungroup"
+msgctxt "Undo"
 msgid "Ungroup"
 msgstr "تفكيك المجموعة"
 
 #: ../src/actions/actions-selection-object.cpp:69
-#: ../src/ui/dialog/object-attributes.cpp:1091
 #, fuzzy
+msgctxt "Undo"
 msgid "Anchor"
 msgstr "نقطة الإرساء:"
 
 #: ../src/actions/actions-selection-object.cpp:141
 #: ../src/ui/dialog/document-properties.cpp:563
 #, fuzzy
+msgctxt "Undo"
 msgid "Resize page to fit"
 msgstr "تحجيم النافذة على حسب محتوى..."
 
 #: ../src/actions/actions-selection-object.cpp:150
+#: ../share/ui/toolbar-commands.ui:388
+msgctxt "Verb"
+msgid "Group"
+msgstr "مجموعة"
+
+#: ../src/actions/actions-selection-object.cpp:150
 msgid "Group selected objects"
 msgstr "جمع الكائنات المختارة"
+
+#: ../src/actions/actions-selection-object.cpp:151
+#: ../share/ui/toolbar-commands.ui:406
+msgid "Ungroup"
+msgstr "تفكيك المجموعة"
 
 #: ../src/actions/actions-selection-object.cpp:151
 #, fuzzy
@@ -10685,7 +10851,7 @@ msgstr "نص"
 msgid "Put on Path"
 msgstr "_ضع على المسار"
 
-#: ../src/actions/actions-text.cpp:75 ../src/text-chemistry.cpp:170
+#: ../src/actions/actions-text.cpp:75
 msgid "Put text on path"
 msgstr "وضع نص على مستطيل"
 
@@ -10694,7 +10860,7 @@ msgstr "وضع نص على مستطيل"
 msgid "Remove from Path"
 msgstr "أ_زِل من المسار"
 
-#: ../src/actions/actions-text.cpp:76 ../src/text-chemistry.cpp:200
+#: ../src/actions/actions-text.cpp:76
 msgid "Remove text from path"
 msgstr "إزالة النص عن المسار"
 
@@ -11009,10 +11175,17 @@ msgid "Toggle between Dropper tool and last used tool"
 msgstr ""
 
 #: ../src/actions/actions-transform.cpp:126
-#: ../src/actions/actions-transform.cpp:156
 #, fuzzy
+msgctxt "Undo"
 msgid "Reapply Transforms"
 msgstr "التحويل"
+
+#: ../src/actions/actions-transform.cpp:135
+#, fuzzy
+#| msgid "Rotate 90° CW"
+msgctxt "Undo"
+msgid "Rotate Page"
+msgstr "دوّر 90° مع عقارب الساعة"
 
 #: ../src/actions/actions-transform.cpp:138
 #, fuzzy
@@ -11032,8 +11205,7 @@ msgid "Translate selected objects (dx,dy)"
 msgstr "ترتيب الكائنات المختارة"
 
 #: ../src/actions/actions-transform.cpp:144
-#: ../src/actions/actions-transform.cpp:149 ../src/selection.cpp:269
-#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
+#: ../src/actions/actions-transform.cpp:149
 msgid "Rotate"
 msgstr "إدارة"
 
@@ -11044,11 +11216,10 @@ msgstr "جعْل العُقد المختارة حادّة"
 
 #: ../src/actions/actions-transform.cpp:145
 #: ../src/live_effects/lpe-measure-segments.cpp:84
-#: ../src/live_effects/lpe-sketch.cpp:55 ../src/seltrans.cpp:488
-#: ../src/ui/dialog/transformation.cpp:816
-#: ../share/ui/page-properties.glade:404 ../share/ui/pattern-edit.glade:272
-#: ../share/ui/toolbar-measure.ui:82 ../share/ui/toolbar-pencil.ui:244
-#: ../share/ui/toolbar-spray.ui:197 ../share/extensions/interp_att_g.inx:10
+#: ../src/live_effects/lpe-sketch.cpp:55 ../share/ui/page-properties.glade:404
+#: ../share/ui/pattern-edit.glade:272 ../share/ui/toolbar-measure.ui:82
+#: ../share/ui/toolbar-pencil.ui:244 ../share/ui/toolbar-spray.ui:197
+#: ../share/extensions/interp_att_g.inx:10
 msgid "Scale"
 msgstr "تحجيم"
 
@@ -11142,6 +11313,11 @@ msgstr "إزالة التحويل"
 #, fuzzy
 msgid "Remove any transforms from selected objects"
 msgstr "إزالة أي مرشّح من الكائنات المختارة"
+
+#: ../src/actions/actions-transform.cpp:156
+#, fuzzy
+msgid "Reapply Transforms"
+msgstr "التحويل"
 
 #: ../src/actions/actions-transform.cpp:156
 #, fuzzy
@@ -11936,11 +12112,17 @@ msgid "<b>Current layer is locked</b>. Unlock it to be able to draw on it."
 msgstr "<b>الطبقة الحالية مُقفلة</b>. ألغ قفلها لتتمكن من الرسم عليها."
 
 #: ../src/desktop-events.cpp:244
+#, fuzzy
+#| msgid "Move guide"
+msgctxt "Undo"
 msgid "Move guide"
 msgstr "تحريك الدليل"
 
 #: ../src/desktop-events.cpp:253 ../src/desktop-events.cpp:310
 #: ../src/ui/dialog/guides.cpp:147
+#, fuzzy
+#| msgid "Delete guide"
+msgctxt "Undo"
 msgid "Delete guide"
 msgstr "حذف الدليل"
 
@@ -12364,11 +12546,13 @@ msgstr "O:"
 
 #: ../src/document-update.cpp:633
 #, fuzzy
+msgctxt "Undo"
 msgid "Update Document"
 msgstr "حفظ الملف"
 
 #: ../src/document-update.cpp:761
 #, fuzzy
+msgctxt "Undo"
 msgid "Convert Pages to SVG2"
 msgstr "تحويل النُصوص إلى مسارات"
 
@@ -13645,7 +13829,6 @@ msgstr "تعرِيَة"
 #: ../src/extension/internal/filter/blurs.h:354
 #: ../src/extension/internal/filter/color.h:1303
 #: ../src/extension/internal/filter/color.h:1410
-#: ../src/ui/dialog/document-properties.cpp:467
 #: ../src/ui/dialog/export-batch.cpp:361 ../src/ui/dialog/export-single.cpp:72
 #: ../src/ui/widget/page-properties.cpp:149
 msgid "Background color"
@@ -14402,7 +14585,7 @@ msgid "Narrow"
 msgstr "ضيّق"
 
 #: ../src/extension/internal/filter/distort.h:83
-#: ../src/ui/widget/paint-attribute.cpp:281
+#: ../src/ui/widget/paint-attribute.cpp:286
 msgid "No fill"
 msgstr "لا ملﺀ"
 
@@ -15358,18 +15541,18 @@ msgstr "رسم المكتب المفتوح (*.odg)"
 msgid "OpenDocument drawing file"
 msgstr "ملف رسم المكتب المفتوح"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:166
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:167
 #: ../src/extension/internal/rvng-import-dialog.cpp:68
 #: ../src/extension/prefdialog/prefdialog.cpp:66
 #: ../src/ui/dialog/guides.cpp:297
 msgid "_OK"
 msgstr "_حسنًا"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:172
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:173
 msgid "PDF Import Settings"
 msgstr "استيراد إعدادات PDF"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:178
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:179
 #: ../src/extension/internal/rvng-import-dialog.cpp:67
 #: ../src/extension/prefdialog/prefdialog.cpp:65
 #: ../src/ui/desktop/document-check.cpp:49
@@ -15381,69 +15564,68 @@ msgstr "استيراد إعدادات PDF"
 msgid "_Cancel"
 msgstr "إل_غاء"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:235
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
 msgctxt "PDF input precision"
 msgid "rough"
 msgstr "سيّء"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:235
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
 msgctxt "PDF input precision"
 msgid "medium"
 msgstr "متوسط"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:237
 msgctxt "PDF input precision"
 msgid "fine"
 msgstr "جيّد"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:237
 msgctxt "PDF input precision"
 msgid "very fine"
 msgstr "جيّد جدّا"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:392
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:393
 #, fuzzy
 msgid "Convert to paths"
 msgstr "تحويل النُصوص إلى مَسارات"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:395
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:396
 #, fuzzy
 msgid "Keep original font name"
 msgstr "حفظ النص الأصلي"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:398
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:399
 #, fuzzy
 msgid "Replace by closest-named installed font"
 msgstr "إستبدال خطّ الملف بأقرب خط موجود"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:401
-#: ../src/ui/tools/text-tool.cpp:165
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:402
 msgid "Delete text"
 msgstr "إزالة النص"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:869
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:870
 msgid "PDF Input"
 msgstr "دخل PDF"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:875
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:876
 #, fuzzy
 msgid "Portable Document Format (*.pdf)"
 msgstr "صيغة المسند المحمول لأدوبي PDF"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:876
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:877
 #, fuzzy
 msgid "Portable Document Format"
 msgstr "صيغة المسند المحمول لأدوبي PDF"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:885
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:886
 msgid "AI Input"
 msgstr ""
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:891
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:892
 msgid "Adobe Illustrator 9.0 and above (*.ai)"
 msgstr ""
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:892
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:893
 msgid "Open files saved in Adobe Illustrator 9.0 and newer versions"
 msgstr ""
 
@@ -15459,7 +15641,7 @@ msgstr "دمج صور"
 msgid "Convert Colors to sRGB"
 msgstr "تحويل الحاشية إلى مسار"
 
-#: ../src/extension/internal/pdfinput/pdf-input.h:31 ../src/file.cpp:666
+#: ../src/extension/internal/pdfinput/pdf-input.h:31
 #: ../share/ui/extension-pdfinput.glade:323
 #, fuzzy
 msgid "Import Pages"
@@ -16652,6 +16834,19 @@ msgstr "حفظ الملف..."
 msgid "Failed to load the requested file %s"
 msgstr "فشل في تحميل الملف المطلوب %s"
 
+#: ../src/file.cpp:666
+#, fuzzy
+msgctxt "Undo"
+msgid "Import Pages"
+msgstr "دمج صور"
+
+#: ../src/file.cpp:705
+#, fuzzy
+#| msgid "Import"
+msgctxt "Undo"
+msgid "Import"
+msgstr "استيراد"
+
 #: ../src/filter-enums.cpp:24
 msgid "Color Matrix"
 msgstr "مصفوفة الألوان"
@@ -16787,36 +16982,6 @@ msgstr "ضوﺀ نقطي"
 msgid "Spot Light"
 msgstr "ضوﺀ موّجه"
 
-#: ../src/gradient-chemistry.cpp:771 ../src/gradient-drag.cpp:1217
-msgid "Delete gradient stop"
-msgstr "إزالة وقفة التدرّج"
-
-#: ../src/gradient-chemistry.cpp:856 ../src/gradient-chemistry.cpp:873
-#: ../src/gradient-drag.cpp:1265 ../src/ui/dialog/color-item.cpp:484
-#: ../src/ui/tools/gradient-tool.cpp:272 ../src/ui/tools/gradient-tool.cpp:325
-#: ../src/ui/tools/gradient-tool.cpp:399
-msgid "Add gradient stop"
-msgstr "إضافة وقفة للتدرّج"
-
-#: ../src/gradient-chemistry.cpp:885
-msgid "Change gradient stop color"
-msgstr "تغيير نهاية لون النهاية للتدرّج"
-
-#: ../src/gradient-chemistry.cpp:1804
-msgid "Invert gradient colors"
-msgstr "عكس ألوان التدرّج"
-
-#: ../src/gradient-chemistry.cpp:1830 ../src/ui/widget/gradient-editor.cpp:310
-msgid "Reverse gradient"
-msgstr "تدرّج معكوس"
-
-#: ../src/gradient-chemistry.cpp:1843 ../src/ui/dialog/color-item.cpp:429
-#: ../src/ui/widget/gradient-selector.cpp:152
-#: ../src/ui/widget/paint-attribute.cpp:233
-#: ../share/ui/dialog-swatches.glade:129
-msgid "Delete swatch"
-msgstr ""
-
 #: ../src/gradient-drag.cpp:78 ../src/ui/tools/gradient-tool.cpp:78
 #: ../src/ui/tools/mesh-tool.cpp:94
 msgid "Linear gradient <b>start</b>"
@@ -16870,16 +17035,41 @@ msgid "Mesh gradient <b>tensor</b>"
 msgstr ""
 
 #: ../src/gradient-drag.cpp:542
+#, fuzzy
+#| msgid "Added patch row or column"
+msgctxt "Undo"
 msgid "Added patch row or column"
 msgstr "صفّ وعمود المسار المُضاف"
 
 #: ../src/gradient-drag.cpp:848
+#, fuzzy
+#| msgid "Merge gradient handles"
+msgctxt "Undo"
 msgid "Merge gradient handles"
 msgstr "دمج مقابض التدرّج"
 
 #: ../src/gradient-drag.cpp:1159
+#, fuzzy
+#| msgid "Move gradient handle"
+msgctxt "Undo"
 msgid "Move gradient handle"
 msgstr "تحريك مقبض التدرّج"
+
+#: ../src/gradient-drag.cpp:1217
+#, fuzzy
+#| msgid "Delete gradient stop"
+msgctxt "Undo"
+msgid "Delete gradient stop"
+msgstr "إزالة وقفة التدرّج"
+
+#: ../src/gradient-drag.cpp:1265 ../src/ui/dialog/color-item.cpp:484
+#: ../src/ui/tools/gradient-tool.cpp:272 ../src/ui/tools/gradient-tool.cpp:325
+#: ../src/ui/tools/gradient-tool.cpp:399
+#, fuzzy
+#| msgid "Add gradient stop"
+msgctxt "Undo"
+msgid "Add gradient stop"
+msgstr "إضافة وقفة للتدرّج"
 
 #: ../src/gradient-drag.cpp:1497
 #, c-format
@@ -16929,14 +17119,23 @@ msgstr[4] "نقطة التدرّج مشتركة بين <b>%d</b> تدرّجًا;
 msgstr[5] "نقطة التدرّج مشتركة بين <b>%d</b> تدرّج; اسحب مع <b>Shift</b> للفصل"
 
 #: ../src/gradient-drag.cpp:2807
+#, fuzzy
+#| msgid "Move gradient handle(s)"
+msgctxt "Undo"
 msgid "Move gradient handle(s)"
 msgstr "حرّك مقبض التدرّج"
 
 #: ../src/gradient-drag.cpp:2839
+#, fuzzy
+#| msgid "Move gradient mid stop(s)"
+msgctxt "Undo"
 msgid "Move gradient mid stop(s)"
 msgstr "حرّك مقبض وقفة نصف التدرّج"
 
 #: ../src/gradient-drag.cpp:3192
+#, fuzzy
+#| msgid "Delete gradient stop(s)"
+msgctxt "Undo"
 msgid "Delete gradient stop(s)"
 msgstr "إزالة وقفة التدرّج"
 
@@ -17537,10 +17736,6 @@ msgstr "الخطأ: %s"
 #, fuzzy
 msgid "No (valid) files to open."
 msgstr "اختيار الملف لفتحه"
-
-#: ../src/io/fix-broken-links.cpp:356
-msgid "Fixup broken links"
-msgstr ""
 
 #: ../src/libnrtype/font-factory.cpp:669
 msgid "Ignoring font without family that will crash Pango"
@@ -18550,19 +18745,22 @@ msgstr ""
 
 #: ../src/live_effects/lpe-bspline.cpp:140
 #, fuzzy
+msgctxt "Undo"
 msgid "Change to default weight"
 msgstr "تغيير وحدة العرض الافتراضية"
 
 #: ../src/live_effects/lpe-bspline.cpp:147
 #, fuzzy
+msgctxt "Undo"
 msgid "Change to 0 weight"
 msgstr "النص: تغيير ارتفاع السطر"
 
 #: ../src/live_effects/lpe-bspline.cpp:154
-#: ../src/live_effects/parameter/parameter.cpp:343
-#: ../src/live_effects/parameter/scalararray.cpp:68
+#, fuzzy
+#| msgid "Change vector parameter"
+msgctxt "Undo"
 msgid "Change scalar parameter"
-msgstr ""
+msgstr "عدّل مُعامل الشّعاع"
 
 #: ../src/live_effects/lpe-clone-original.cpp:43
 #, fuzzy
@@ -19521,8 +19719,10 @@ msgid ""
 msgstr ""
 
 #: ../src/live_effects/lpe-knot.cpp:699
+#, fuzzy
+msgctxt "Undo"
 msgid "Change knot crossing"
-msgstr ""
+msgstr "تغيير تعريف اللون"
 
 #: ../src/live_effects/lpe-lattice2.cpp:41
 #: ../src/live_effects/lpe-perspective-envelope.cpp:53
@@ -20426,12 +20626,14 @@ msgstr "النقطة الأفقية:"
 #: ../src/live_effects/lpe-mirror_symmetry.cpp:197
 #: ../src/live_effects/lpe-slice.cpp:156
 #, fuzzy
+msgctxt "Undo"
 msgid "Center Vertical"
 msgstr "توسيط على المحور العمودي"
 
 #: ../src/live_effects/lpe-mirror_symmetry.cpp:204
 #: ../src/live_effects/lpe-slice.cpp:163
 #, fuzzy
+msgctxt "Undo"
 msgid "Center Horizontal"
 msgstr "توسط على المحور الأفقي"
 
@@ -20452,12 +20654,11 @@ msgstr "نقاط الأوفست"
 
 #: ../src/live_effects/lpe-offset.cpp:352
 #: ../src/live_effects/parameter/nodesatellitesarray.cpp:362
-#: ../src/live_effects/parameter/point.cpp:226
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:292
-#: ../src/live_effects/parameter/transformedpoint.cpp:167
-#: ../src/live_effects/parameter/vector.cpp:170
-#: ../src/live_effects/parameter/vector.cpp:197
-#: ../src/ui/knot/knot-holder-entity.h:91 ../src/ui/knot/knot-holder.cpp:318
+#: ../src/ui/knot/knot-holder.cpp:318
+#, fuzzy
+#| msgid "Move handle"
+msgctxt "Undo"
 msgid "Move handle"
 msgstr "تحريك المقبض "
 
@@ -22259,7 +22460,7 @@ msgstr "حجم المساعد"
 #: ../src/live_effects/lpe-transform_2pts.cpp:336
 #: ../src/ui/dialog/inkscape-preferences.cpp:3336
 #: ../src/ui/dialog/inkscape-preferences.cpp:3791
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1325
 #: ../src/ui/widget/preferences-widget.cpp:693
 #: ../share/ui/dialog-trace.glade:1173
 msgid "Reset"
@@ -22314,25 +22515,6 @@ msgstr "التعقيد الأ_قصى:"
 #: ../src/live_effects/lpe-vonkoch.cpp:57
 msgid "Disable effect if the output is too complex"
 msgstr "عطّل التأثير إذا كانت النتيجة معقّدة كثيرا"
-
-#: ../src/live_effects/parameter/bool.cpp:81
-msgid "Change bool parameter"
-msgstr "تغيير العامل البولي"
-
-#: ../src/live_effects/parameter/colorpicker.cpp:87
-#, fuzzy
-msgid "Change color button parameter"
-msgstr "تغيير عامل النقطة"
-
-#: ../src/live_effects/parameter/enum.h:49
-#: ../src/live_effects/parameter/enumarray.h:53
-msgid "Change enumeration parameter"
-msgstr "تغيير العامل التعديدي"
-
-#: ../src/live_effects/parameter/fontbutton.cpp:77
-#, fuzzy
-msgid "Change font button parameter"
-msgstr "تغيير عامل النقطة"
 
 #: ../src/live_effects/parameter/nodesatellitesarray.cpp:211
 msgid ""
@@ -22395,7 +22577,7 @@ msgid "Select original"
 msgstr "اختيار الأصلي"
 
 #: ../src/live_effects/parameter/originalsatellite.cpp:54
-#: ../src/live_effects/parameter/satellitearray.cpp:355
+#: ../src/live_effects/parameter/satellitearray.cpp:352
 #, fuzzy
 msgid "Link to item"
 msgstr "وصل إلى المسار"
@@ -22413,11 +22595,17 @@ msgid "Paste path"
 msgstr "لصق المسار"
 
 #: ../src/live_effects/parameter/path.cpp:563
+#, fuzzy
+#| msgid "Paste path parameter"
+msgctxt "Undo"
 msgid "Paste path parameter"
 msgstr "لصق عامل المسار"
 
 #: ../src/live_effects/parameter/path.cpp:590
 #: ../src/live_effects/parameter/patharray.cpp:135
+#, fuzzy
+#| msgid "Link path parameter to path"
+msgctxt "Undo"
 msgid "Link path parameter to path"
 msgstr "وصل عامل المسار إلى المسار"
 
@@ -22431,7 +22619,7 @@ msgstr "_مرئي"
 #: ../src/ui/dialog/attrdialog.cpp:162
 #: ../src/ui/dialog/inkscape-preferences.cpp:3235
 #: ../src/ui/dialog/inkscape-preferences.cpp:3284
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1360
 #: ../src/ui/widget/gradient-selector.cpp:69
 #: ../share/ui/dialog-save-template.glade:18
 msgid "Name"
@@ -22439,6 +22627,7 @@ msgstr "الاسم"
 
 #: ../src/live_effects/parameter/patharray.cpp:146
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle path parameter visibility"
 msgstr "وصل عامل المسار إلى المسار"
 
@@ -22447,37 +22636,43 @@ msgid "Remove Path"
 msgstr "احذف مسارا"
 
 #: ../src/live_effects/parameter/patharray.cpp:193
-#: ../src/live_effects/parameter/satellitearray.cpp:375
+#: ../src/live_effects/parameter/satellitearray.cpp:372
 #: ../share/ui/dialog-livepatheffect-item.glade:16
 msgid "Move Down"
 msgstr "اُنقل لأسفل"
 
 #: ../src/live_effects/parameter/patharray.cpp:203
-#: ../src/live_effects/parameter/satellitearray.cpp:385
+#: ../src/live_effects/parameter/satellitearray.cpp:382
 #: ../share/ui/dialog-livepatheffect-item.glade:11
 msgid "Move Up"
 msgstr "اُنقل لأعلى"
 
 #: ../src/live_effects/parameter/patharray.cpp:250
+#, fuzzy
+#| msgid "Move path up"
+msgctxt "Undo"
 msgid "Move path up"
 msgstr "نقل المسار للأعلى"
 
 #: ../src/live_effects/parameter/patharray.cpp:274
+#, fuzzy
+#| msgid "Move path down"
+msgctxt "Undo"
 msgid "Move path down"
 msgstr "نقل المسار للأسفل"
 
 #: ../src/live_effects/parameter/patharray.cpp:286
+#, fuzzy
+#| msgid "Remove path"
+msgctxt "Undo"
 msgid "Remove path"
 msgstr "حذف مسار"
 
 #: ../src/live_effects/parameter/patharray.cpp:326
 #, fuzzy
+msgctxt "Undo"
 msgid "Link patharray parameter to path"
 msgstr "وصل عامل المسار إلى المسار"
-
-#: ../src/live_effects/parameter/point.cpp:165
-msgid "Change point parameter"
-msgstr "تغيير عامل النقطة"
 
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:342
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:358
@@ -22487,12 +22682,9 @@ msgid ""
 "<b>Shift+click</b> launches width dialog."
 msgstr ""
 
-#: ../src/live_effects/parameter/random.cpp:177
-msgid "Change random parameter"
-msgstr "تغيير عشوائي للعامل"
-
 #: ../src/live_effects/parameter/satellite.cpp:161
 #, fuzzy
+msgctxt "Undo"
 msgid "Link item parameter to path"
 msgstr "وصل عامل المسار إلى المسار"
 
@@ -22508,70 +22700,42 @@ msgid "Active"
 msgstr "الكل معطّل"
 
 #: ../src/live_effects/parameter/satellitearray.cpp:176
+msgctxt "Undo"
 msgid "Active switched"
 msgstr ""
 
-#. TRANSLATORS: %1 is the translated version of "up" or "down".
-#: ../src/live_effects/parameter/satellitearray.cpp:255
+#: ../src/live_effects/parameter/satellitearray.cpp:254
 #, fuzzy
-msgid "Move item %1"
+msgctxt "Undo"
+msgid "Move item up"
 msgstr "نقل المسار للأعلى"
 
-#. TRANSLATORS: This belongs into the sentence 'Move item up'
-#: ../src/live_effects/parameter/satellitearray.cpp:262
+#: ../src/live_effects/parameter/satellitearray.cpp:254
 #, fuzzy
-msgid "up"
-msgstr "فوق"
+msgctxt "Undo"
+msgid "Move item down"
+msgstr "نقل المسار للأسفل"
 
-#. TRANSLATORS: This belongs into the sentence 'Move item down'
-#: ../src/live_effects/parameter/satellitearray.cpp:268
+#: ../src/live_effects/parameter/satellitearray.cpp:274
 #, fuzzy
-msgid "down"
-msgstr "اُنقل لأسفل"
-
-#: ../src/live_effects/parameter/satellitearray.cpp:277
-#, fuzzy
+msgctxt "Undo"
 msgid "Remove item"
 msgstr "إزالة المرشّح"
 
-#: ../src/live_effects/parameter/satellitearray.cpp:328
+#: ../src/live_effects/parameter/satellitearray.cpp:325
 #, fuzzy
+msgctxt "Undo"
 msgid "Link itemarray parameter to item"
 msgstr "وصل عامل المسار إلى المسار"
 
-#: ../src/live_effects/parameter/satellitearray.cpp:365
+#: ../src/live_effects/parameter/satellitearray.cpp:362
 #, fuzzy
 msgid "Remove Item"
 msgstr "حذف عنصر / مجموعة"
 
-#: ../src/live_effects/parameter/text.cpp:133
-msgid "Change text parameter"
-msgstr "تغيير عامل النص"
-
-#: ../src/live_effects/parameter/togglebutton.cpp:136
-msgid "Change togglebutton parameter"
-msgstr ""
-
-#: ../src/live_effects/parameter/transformedpoint.cpp:119
-#: ../src/live_effects/parameter/vector.cpp:116
-msgid "Change vector parameter"
-msgstr "عدّل مُعامل الشّعاع"
-
-#: ../src/live_effects/parameter/unit.cpp:92
-msgid "Change unit parameter"
-msgstr "تغيير عامل وحدة القياس"
-
 #: ../src/object/box3d.cpp:238 ../src/object/box3d.cpp:1304
 msgid "3D Box"
 msgstr "العلبة الثلاثية البعد"
-
-#: ../src/object/persp3d.cpp:360
-msgid "Toggle vanishing point"
-msgstr ""
-
-#: ../src/object/persp3d.cpp:370
-msgid "Toggle multiple vanishing points"
-msgstr ""
 
 #: ../src/object/sp-anchor.cpp:142
 #, fuzzy
@@ -22656,6 +22820,18 @@ msgstr "شبكة محورية"
 #, fuzzy
 msgid "Modular Grid"
 msgstr "شبكة مستطيلة"
+
+#: ../src/object/sp-guide.cpp:289
+#, fuzzy
+msgctxt "Undo"
+msgid "Create Guides Around the Current Page"
+msgstr "إنشاﺀ أربعة خطوط إرشاد على طول أطراف الصفحة"
+
+#: ../src/object/sp-guide.cpp:301
+#, fuzzy
+msgctxt "Undo"
+msgid "Delete All Guides"
+msgstr "إزالة معلَم"
 
 #: ../src/object/sp-guide.cpp:492
 msgid "Deleted"
@@ -22764,41 +22940,6 @@ msgstr "خط"
 #: ../src/object/sp-lpe-item.cpp:285 ../src/object/sp-lpe-item.cpp:1261
 msgid "An exception occurred during execution of the Path Effect."
 msgstr ""
-
-#: ../src/object/sp-marker.cpp:580
-#, fuzzy
-msgid "Set marker orientation"
-msgstr "النص: تغيير الاتجاه"
-
-#: ../src/object/sp-marker.cpp:591
-#, fuzzy
-msgid "Set marker size"
-msgstr "تحديد حجم الصفحة"
-
-#: ../src/object/sp-marker.cpp:601
-#, fuzzy
-msgid "Set marker scale with stroke"
-msgstr "شكل نهاية الحاشية"
-
-#: ../src/object/sp-marker.cpp:612
-#, fuzzy
-msgid "Set marker offset"
-msgstr "أوفست اللون الأرجواني"
-
-#: ../src/object/sp-marker.cpp:622
-msgid "Set marker uniform scaling"
-msgstr ""
-
-#: ../src/object/sp-marker.cpp:635 ../share/ui/marker-popup.glade:290
-#, fuzzy
-msgid "Flip marker horizontally"
-msgstr "انعكاس أفقي"
-
-#: ../src/object/sp-marker.cpp:651
-#, fuzzy
-#| msgid "Stroke opacity:"
-msgid "Set marker opacity"
-msgstr "عتامة الحاشية:"
 
 #. TRANSLATORS COMMENT: %s is either "outset" or "inset" depending on sign
 #: ../src/object/sp-offset.cpp:335
@@ -22981,6 +23122,13 @@ msgstr ""
 msgid "Combining paths..."
 msgstr "جار دمج المسارات..."
 
+#: ../src/path-chemistry.cpp:189
+#, fuzzy
+#| msgid "Combine"
+msgctxt "Undo"
+msgid "Combine"
+msgstr "دمج"
+
 #: ../src/path-chemistry.cpp:196
 msgid "<b>No path(s)</b> to combine in the selection."
 msgstr "<b>لا مسار(ات)</b> لجمعه(ا) في الاختيار"
@@ -22994,6 +23142,9 @@ msgid "Breaking apart paths..."
 msgstr "كسر المسارات..."
 
 #: ../src/path-chemistry.cpp:295
+#, fuzzy
+#| msgid "Break apart"
+msgctxt "Undo"
 msgid "Break apart"
 msgstr "كسر المسار"
 
@@ -23010,6 +23161,9 @@ msgid "Converting objects to paths..."
 msgstr "جار تحويل الكائنات إلى مسارات..."
 
 #: ../src/path-chemistry.cpp:336
+#, fuzzy
+#| msgid "Object to path"
+msgctxt "Undo"
 msgid "Object to path"
 msgstr "كائن إلى مسار"
 
@@ -23026,6 +23180,9 @@ msgid "Reversing paths..."
 msgstr "المسارات قيد العكس..."
 
 #: ../src/path-chemistry.cpp:721
+#, fuzzy
+#| msgid "Reverse path"
+msgctxt "Undo"
 msgid "Reverse path"
 msgstr "عكس المسار"
 
@@ -23033,7 +23190,45 @@ msgstr "عكس المسار"
 msgid "<b>No paths</b> to reverse in the selection."
 msgstr "لم يتم إخيار أي مسار للعكس"
 
+#: ../src/path/path-boolop.cpp:48
+#, fuzzy
+#| msgid "Union"
+msgctxt "Undo"
+msgid "Union"
+msgstr "جمع"
+
+#: ../src/path/path-boolop.cpp:53
+#, fuzzy
+#| msgid "Intersection"
+msgctxt "Undo"
+msgid "Intersection"
+msgstr "تقاطع"
+
+#: ../src/path/path-boolop.cpp:58
+#, fuzzy
+#| msgid "Difference"
+msgctxt "Undo"
+msgid "Difference"
+msgstr "طرح"
+
+#: ../src/path/path-boolop.cpp:63
+#, fuzzy
+#| msgid "Exclusion"
+msgctxt "Undo"
+msgid "Exclusion"
+msgstr "عزل"
+
+#: ../src/path/path-boolop.cpp:68
+#, fuzzy
+#| msgid "Division"
+msgctxt "Undo"
+msgid "Division"
+msgstr "قسمة"
+
 #: ../src/path/path-boolop.cpp:73
+#, fuzzy
+#| msgid "Cut path"
+msgctxt "Undo"
 msgid "Cut path"
 msgstr "قطع المسار"
 
@@ -23063,12 +23258,22 @@ msgid "<b>No stroked paths</b> in the selection."
 msgstr "<b>لا مسارات حاشية</b> في الاختيار."
 
 #: ../src/path/path-object-set.cpp:69
+#, fuzzy
+#| msgid "Convert stroke to path"
+msgctxt "Undo"
 msgid "Convert stroke to path"
 msgstr "تحويل الحاشية إلى مسار"
 
 #: ../src/path/path-object-set.cpp:81
 msgid "Select <b>path(s)</b> to simplify."
 msgstr "اختيار <b>المسارات</b> لتبسيطها."
+
+#: ../src/path/path-object-set.cpp:129
+#, fuzzy
+#| msgid "Simplify"
+msgctxt "Undo"
+msgid "Simplify"
+msgstr "تبسيط"
 
 #: ../src/path/path-object-set.cpp:135
 #, c-format
@@ -23084,22 +23289,34 @@ msgid "Selected object is <b>not a path</b>, cannot inset/outset."
 msgstr ""
 
 #: ../src/path/path-offset.cpp:188 ../src/path/path-offset.cpp:253
+#, fuzzy
+#| msgid "Create single dot"
+msgctxt "Undo"
 msgid "Create linked offset"
-msgstr ""
+msgstr "أنشئ نقطة واحدة"
 
 #: ../src/path/path-offset.cpp:189 ../src/path/path-offset.cpp:254
+#, fuzzy
+#| msgid "Green offset"
+msgctxt "Undo"
 msgid "Create dynamic offset"
-msgstr ""
+msgstr "أوفست اللون الأخضر"
 
 #: ../src/path/path-offset.cpp:273
 msgid "Select <b>path(s)</b> to inset/outset."
 msgstr ""
 
 #: ../src/path/path-offset.cpp:443
+#, fuzzy
+#| msgid "Offset path"
+msgctxt "Undo"
 msgid "Outset path"
-msgstr ""
+msgstr "إزاحة المسار"
 
 #: ../src/path/path-offset.cpp:443
+#, fuzzy
+#| msgid "Inset path"
+msgctxt "Undo"
 msgid "Inset path"
 msgstr "إدراج مسار"
 
@@ -23366,9 +23583,23 @@ msgstr ""
 msgid "<b>Nothing</b> was deleted."
 msgstr "<b>لا شيﺀ</b> أزيل."
 
+#: ../src/selection-chemistry.cpp:379 ../src/ui/tools/text-tool.cpp:912
+#, fuzzy
+#| msgid "Delete"
+msgctxt "Undo"
+msgid "Delete"
+msgstr "أزِل"
+
 #: ../src/selection-chemistry.cpp:414
 msgid "Select <b>object(s)</b> to duplicate."
 msgstr "اختيار <b>الكائنات</b> لإنشاﺀ نسخ."
+
+#: ../src/selection-chemistry.cpp:597 ../src/selection-chemistry.cpp:601
+#, fuzzy
+#| msgid "Duplicate"
+msgctxt "Undo"
+msgid "Duplicate"
+msgstr "إنتاج نسخة"
 
 #: ../src/selection-chemistry.cpp:607
 #, c-format
@@ -23376,6 +23607,9 @@ msgid "%s copy"
 msgstr "%s نسخ"
 
 #: ../src/selection-chemistry.cpp:633
+#, fuzzy
+#| msgid "Delete all"
+msgctxt "Undo"
 msgid "Delete all"
 msgstr "إزالة الكل"
 
@@ -23399,6 +23633,7 @@ msgstr ""
 
 #: ../src/selection-chemistry.cpp:863
 #, fuzzy
+msgctxt "Undo"
 msgid "Pop selection from group"
 msgstr "ت_عامَل مع التحديد على أنّه مجموعة:"
 
@@ -23421,11 +23656,16 @@ msgid ""
 msgstr "لا تستطيع رفع/خفض الكائنات من <b>مجموعات مختلفة</b> أو <b>طبقات</b>."
 
 #: ../src/selection-chemistry.cpp:1051
-msgctxt "Undo action"
+#, fuzzy
+#| msgid "Raise"
+msgctxt "Undo"
 msgid "Raise"
-msgstr "رفع"
+msgstr "رَفع"
 
 #: ../src/selection-chemistry.cpp:1075
+#, fuzzy
+#| msgid "Raise to top"
+msgctxt "Undo"
 msgid "Raise to top"
 msgstr "رفع إلى الأعلى"
 
@@ -23434,15 +23674,20 @@ msgid "Select <b>object(s)</b> to lower."
 msgstr "اختيار <b>الكائنات</b> لخفضها."
 
 #: ../src/selection-chemistry.cpp:1127
-msgctxt "Undo action"
+#, fuzzy
+#| msgid "Lower"
+msgctxt "Undo"
 msgid "Lower"
-msgstr ""
+msgstr "خفض"
 
 #: ../src/selection-chemistry.cpp:1136
 msgid "Select <b>object(s)</b> to lower to bottom."
 msgstr "اختيار <b>الكائنات</b> لخفضها إلى الأسفل."
 
 #: ../src/selection-chemistry.cpp:1162
+#, fuzzy
+#| msgid "Lower to bottom"
+msgctxt "Undo"
 msgid "Lower to bottom"
 msgstr "خفض إلى الأسفل"
 
@@ -23458,7 +23703,7 @@ msgstr "رفع إلى الأعلى"
 
 #: ../src/selection-chemistry.cpp:1186
 #, fuzzy
-msgctxt "Undo action"
+msgctxt "Undo"
 msgid "stack up"
 msgstr "اعادة تكديس"
 
@@ -23474,20 +23719,34 @@ msgstr "خفض إلى الأسفل"
 
 #: ../src/selection-chemistry.cpp:1210
 #, fuzzy
-msgctxt "Undo action"
+msgctxt "Undo"
 msgid "stack down"
 msgstr "اعادة تكديس"
 
 #: ../src/selection-chemistry.cpp:1221
 #, fuzzy
+msgctxt "Undo"
 msgid "Cut text"
 msgstr "إنشاﺀ نص"
 
+#: ../src/selection-chemistry.cpp:1297
+#, fuzzy
+#| msgid "Paste"
+msgctxt "Undo"
+msgid "Paste"
+msgstr "لصق"
+
 #: ../src/selection-chemistry.cpp:1305
+#, fuzzy
+#| msgid "Paste style"
+msgctxt "Undo"
 msgid "Paste style"
 msgstr "لصق الطراز"
 
 #: ../src/selection-chemistry.cpp:1313
+#, fuzzy
+#| msgid "Paste live path effect"
+msgctxt "Undo"
 msgid "Paste live path effect"
 msgstr "لصق تأثير المسار الحيّ"
 
@@ -23497,6 +23756,9 @@ msgstr "اختيار <b>الكائنات</b> لإزالة تأثير المسا�
 
 #: ../src/selection-chemistry.cpp:1343
 #: ../src/ui/dialog/object-attributes.cpp:313
+#, fuzzy
+#| msgid "Remove live path effect"
+msgctxt "Undo"
 msgid "Remove live path effect"
 msgstr "إزالة تأثير المسار الحيّ"
 
@@ -23507,15 +23769,23 @@ msgstr "اختيار <b>الكائنات</b> لإزالة المرشّحات م�
 #: ../src/selection-chemistry.cpp:1372
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1802
 #: ../src/ui/dialog/object-attributes.cpp:702
-#: ../share/ui/object-properties.ui:333 ../share/ui/paint-attribute.ui:164
+#, fuzzy
+#| msgid "Remove filter"
+msgctxt "Undo"
 msgid "Remove filter"
 msgstr "إزالة المرشّح"
 
 #: ../src/selection-chemistry.cpp:1381
+#, fuzzy
+#| msgid "Paste size"
+msgctxt "Undo"
 msgid "Paste size"
 msgstr "لصق الحجم"
 
 #: ../src/selection-chemistry.cpp:1389
+#, fuzzy
+#| msgid "Paste size separately"
+msgctxt "Undo"
 msgid "Paste size separately"
 msgstr "لصق الحجم مفصولا"
 
@@ -23524,6 +23794,9 @@ msgid "Select <b>object(s)</b> to move to the layer above."
 msgstr "اختيار <b>الكائنات</b> لرفعه إلى طبقة أعلى."
 
 #: ../src/selection-chemistry.cpp:1444
+#, fuzzy
+#| msgid "Raise to next layer"
+msgctxt "Undo"
 msgid "Raise to next layer"
 msgstr "رفع إلى الطبقة التالية"
 
@@ -23536,6 +23809,9 @@ msgid "Select <b>object(s)</b> to move to the layer below."
 msgstr "اختيار <b>الكائن</b> لنقله إلى الطبقة السابقة."
 
 #: ../src/selection-chemistry.cpp:1490
+#, fuzzy
+#| msgid "Lower to previous layer"
+msgctxt "Undo"
 msgid "Lower to previous layer"
 msgstr "إنزال إلى الطبقة السابقة"
 
@@ -23552,29 +23828,47 @@ msgid "Cannot transform an embedded SVG."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:1829
+#, fuzzy
+#| msgid "Remove transform"
+msgctxt "Undo"
 msgid "Remove transform"
 msgstr "إزالة التحويل"
 
 #: ../src/selection-chemistry.cpp:2233
+#, fuzzy
+#| msgid "Move vertically"
+msgctxt "Undo"
 msgid "Move vertically"
 msgstr "تحريك عامودي"
 
 #: ../src/selection-chemistry.cpp:2235
+#, fuzzy
+#| msgid "Move horizontally"
+msgctxt "Undo"
 msgid "Move horizontally"
 msgstr "تحريك أفقي"
 
 #: ../src/selection-chemistry.cpp:2237 ../src/selection-chemistry.cpp:2282
 #: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:755
+#, fuzzy
+#| msgid "Move"
+msgctxt "Undo"
 msgid "Move"
 msgstr "تحريك"
 
 #: ../src/selection-chemistry.cpp:2278
+#, fuzzy
+#| msgid "Move vertically"
+msgctxt "Undo"
 msgid "Move vertically by pixels"
-msgstr ""
+msgstr "تحريك عامودي"
 
 #: ../src/selection-chemistry.cpp:2280
+#, fuzzy
+#| msgid "Move horizontally"
+msgctxt "Undo"
 msgid "Move horizontally by pixels"
-msgstr ""
+msgstr "تحريك أفقي"
 
 #: ../src/selection-chemistry.cpp:2497
 msgid "The selection has no applied path effect."
@@ -23585,9 +23879,11 @@ msgid "Select an <b>object</b> to clone."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:2577
-msgctxt "Action"
+#, fuzzy
+#| msgid "Clone"
+msgctxt "Undo"
 msgid "Clone"
-msgstr "استنسخ"
+msgstr "نسخة"
 
 #: ../src/selection-chemistry.cpp:2587
 msgid "Select <b>clones</b> to relink."
@@ -23602,6 +23898,9 @@ msgid "<b>No clones to relink</b> in the selection."
 msgstr "<b>لا مستنسخات لإعادة وصلها</b> في الإخيتار."
 
 #: ../src/selection-chemistry.cpp:2654
+#, fuzzy
+#| msgid "Relink clone"
+msgctxt "Undo"
 msgid "Relink clone"
 msgstr "إعادة وصل المستنسخ"
 
@@ -23614,6 +23913,9 @@ msgid "<b>No clones to unlink</b> in the selection."
 msgstr "<b>لا مستنسخات لفكّ وصلتها</b> في الاختيار."
 
 #: ../src/selection-chemistry.cpp:2744
+#, fuzzy
+#| msgid "Unlink clone"
+msgctxt "Undo"
 msgid "Unlink clone"
 msgstr "فكّ وصلة المستنسخ"
 
@@ -23625,6 +23927,7 @@ msgstr ""
 
 #: ../src/selection-chemistry.cpp:2781
 #, fuzzy
+msgctxt "Undo"
 msgid "Unlink clone recursively"
 msgstr "فكّ وصلة المستنسخ"
 
@@ -23648,11 +23951,15 @@ msgid ""
 msgstr "الكائن الذي تحاول اختياره <b>ليس ظاهرا</b> (موجود في &lt;defs&gt;)"
 
 #: ../src/selection-chemistry.cpp:2975
+#, fuzzy
+#| msgid "Fill between many"
+msgctxt "Undo"
 msgid "Fill between many"
 msgstr "ملء بين كثير"
 
 #: ../src/selection-chemistry.cpp:2977
 #, fuzzy
+msgctxt "Undo"
 msgid "Clone original"
 msgstr "استنساخ المسار الأصلي"
 
@@ -23665,36 +23972,46 @@ msgid "Select <b>object(s)</b> to convert to marker."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:3059
+#, fuzzy
+msgctxt "Undo"
 msgid "Objects to marker"
-msgstr ""
+msgstr "كائنات إلى نم_ط"
 
 #: ../src/selection-chemistry.cpp:3082
 msgid "Select <b>object(s)</b> to convert to guides."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:3103
+#, fuzzy
+msgctxt "Undo"
 msgid "Objects to guides"
-msgstr ""
+msgstr "كائنات إلى خطوط إر_شاد"
 
 #: ../src/selection-chemistry.cpp:3134
 msgid "Select <b>objects</b> to convert to symbol."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:3251
+#, fuzzy
+msgctxt "Undo"
 msgid "Group to symbol"
-msgstr ""
+msgstr "اُنقل إلى الطبقة"
 
 #: ../src/selection-chemistry.cpp:3268
+#, fuzzy
+msgctxt "Undo"
 msgid "unSymbol all selected symbols"
-msgstr ""
+msgstr "جمع الكائنات المختارة"
 
 #: ../src/selection-chemistry.cpp:3282
 msgid "Select <b>object(s)</b> to convert to pattern."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:3364
+#, fuzzy
+msgctxt "Undo"
 msgid "Objects to pattern"
-msgstr ""
+msgstr "كائنات إلى نم_ط"
 
 #: ../src/selection-chemistry.cpp:3376
 msgid "Select an <b>object with pattern fill</b> to extract objects from."
@@ -23705,8 +24022,10 @@ msgid "<b>No pattern fills</b> in the selection."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:3436
+#, fuzzy
+msgctxt "Undo"
 msgid "Pattern to objects"
-msgstr ""
+msgstr "نمط إلى _كائنات"
 
 #: ../src/selection-chemistry.cpp:3450
 msgid "Select <b>object(s)</b> to make a bitmap copy."
@@ -23717,6 +24036,9 @@ msgid "Rendering bitmap..."
 msgstr "يجسّد نقطيًا..."
 
 #: ../src/selection-chemistry.cpp:3552
+#, fuzzy
+#| msgid "Create bitmap"
+msgctxt "Undo"
 msgid "Create bitmap"
 msgstr "إنشاء صورة نقطية"
 
@@ -23725,8 +24047,18 @@ msgid "Select <b>object(s)</b> to create clippath or mask from."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:3656
+#, fuzzy
+msgctxt "Undo"
 msgid "Create Clip Group"
-msgstr ""
+msgstr "تحديد الطلاﺀ"
+
+#: ../src/selection-chemistry.cpp:3695
+#, fuzzy
+#| msgctxt "Palette"
+#| msgid "Chameleon 1"
+msgctxt "Undo"
+msgid "Chameleon Fill"
+msgstr "حرباء 1"
 
 #: ../src/selection-chemistry.cpp:3723
 msgid "Select mask object and <b>object(s)</b> to apply clippath or mask to."
@@ -23740,6 +24072,18 @@ msgstr ""
 msgid "Select <b>object(s)</b> to fit canvas to."
 msgstr ""
 
+#: ../src/selection-chemistry.cpp:4005
+#, fuzzy
+msgctxt "Undo"
+msgid "Fit Page to Selection"
+msgstr "حجّم الصفحة على الرسم أو التحديد"
+
+#: ../src/selection-chemistry.cpp:4076
+#, fuzzy
+msgctxt "Undo"
+msgid "Swap fill and stroke of an object"
+msgstr "تبديل الملﺀ والحاشية"
+
 #: ../src/selection-chemistry.cpp:4095
 #, fuzzy
 msgid "Select <b>path(s)</b> to create fill between."
@@ -23747,11 +24091,13 @@ msgstr "إختر <b>المسار(ات)</b> لعكسها"
 
 #: ../src/selection-chemistry.cpp:4149
 #, fuzzy
+msgctxt "Undo"
 msgid "Create linked fill object between paths"
 msgstr "توحيد المسارات المختارة"
 
 #: ../src/selection-chemistry.cpp:4418
 #, fuzzy
+msgctxt "Undo"
 msgid "Transform selected items"
 msgstr "تطبيق مستوى العتبة على الصور(ة) النُقطيَّة المُحَدَّدَة"
 
@@ -23861,32 +24207,38 @@ msgstr[3] "، <i>%d كائنا رُشِّحت</i>"
 msgstr[4] "، <i>%d كائنًا رُشِّحت</i>"
 msgstr[5] "، <i>%d كائن رُشِّحت</i>"
 
-#: ../src/selection.cpp:222
+#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:816
 #, fuzzy
-msgid "Grow"
-msgstr "_جمّع"
+#| msgid "Scale"
+msgctxt "Undo"
+msgid "Scale"
+msgstr "تحجيم"
 
-#: ../src/selection.cpp:222
-msgid "Shrink"
-msgstr ""
-
-#: ../src/selection.cpp:263 ../share/ui/menus.ui:904
-msgid "Rotate 90° CW"
-msgstr "دوّر 90° مع عقارب الساعة"
-
-#: ../src/selection.cpp:265 ../share/ui/menus.ui:910
-msgid "Rotate 90° CCW"
-msgstr "دوّر 90° عكس عقارب الساعة"
+#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
+#, fuzzy
+#| msgid "Rotate"
+msgctxt "Undo"
+msgid "Rotate"
+msgstr "إدارة"
 
 #: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:934
+#, fuzzy
+#| msgid "Skew"
+msgctxt "Undo"
 msgid "Skew"
 msgstr "تمييل"
 
 #: ../src/seltrans.cpp:509
+#, fuzzy
+#| msgid "Set center"
+msgctxt "Undo"
 msgid "Set center"
 msgstr "حدد المركز"
 
 #: ../src/seltrans.cpp:661
+#, fuzzy
+#| msgid "Stamp"
+msgctxt "Undo"
 msgid "Stamp"
 msgstr "ختم"
 
@@ -23946,6 +24298,9 @@ msgid ""
 msgstr ""
 
 #: ../src/seltrans.cpp:878
+#, fuzzy
+#| msgid "Reset center"
+msgctxt "Undo"
 msgid "Reset center"
 msgstr "إستعادة المركز الأصلي"
 
@@ -23998,6 +24353,13 @@ msgstr ""
 msgid "The flowed text(s) must be <b>visible</b> in order to be put on a path."
 msgstr "على النص المنساب أن يكون <b>مرئيا</b> لتمكين وضعه على المسار."
 
+#: ../src/text-chemistry.cpp:170
+#, fuzzy
+#| msgid "Put text on path"
+msgctxt "Undo"
+msgid "Put text on path"
+msgstr "وضع نص على مستطيل"
+
 #: ../src/text-chemistry.cpp:181
 msgid "Select <b>a text on path</b> to remove it from path."
 msgstr "اختيار <b>نص على مسار</b> لإزالته عن المسار."
@@ -24006,16 +24368,26 @@ msgstr "اختيار <b>نص على مسار</b> لإزالته عن المسا�
 msgid "<b>No texts-on-paths</b> in the selection."
 msgstr "<b>لا نصوص على المسار</b> في هذا الاختيار."
 
+#: ../src/text-chemistry.cpp:200
+#, fuzzy
+#| msgid "Remove text from path"
+msgctxt "Undo"
+msgid "Remove text from path"
+msgstr "إزالة النص عن المسار"
+
 #: ../src/text-chemistry.cpp:240 ../src/text-chemistry.cpp:258
 msgid "Select <b>text(s)</b> to remove kerns from."
 msgstr ""
 
 #: ../src/text-chemistry.cpp:260
+#, fuzzy
+msgctxt "Undo"
 msgid "Remove manual kerns"
-msgstr ""
+msgstr "أزِل المرشحات"
 
 #: ../src/text-chemistry.cpp:290
 #, fuzzy
+msgctxt "Undo"
 msgid "Flow text subtract shape"
 msgstr "إنسياب النص على الشكل"
 
@@ -24030,6 +24402,9 @@ msgid ""
 msgstr "اختيار <b>نص ومسار</b> لتركيب النص على المسار."
 
 #: ../src/text-chemistry.cpp:347 ../src/text-chemistry.cpp:414
+#, fuzzy
+#| msgid "Flow text into shape"
+msgctxt "Undo"
 msgid "Flow text into shape"
 msgstr "إنسياب النص على الشكل"
 
@@ -24038,6 +24413,9 @@ msgid "Select <b>a flowed text</b> to unflow it."
 msgstr "اختيار <b>نص منساب</b> لإزالة إنسيابيته."
 
 #: ../src/text-chemistry.cpp:555
+#, fuzzy
+#| msgid "Unflow flowed text"
+msgctxt "Undo"
 msgid "Unflow flowed text"
 msgstr "إزالة إنسيايبية النص"
 
@@ -24050,6 +24428,7 @@ msgstr "أختر <b>كائن(ات)</b> لتحويله(ا) إلى مسار."
 #: ../src/text-chemistry.cpp:678
 #, fuzzy
 #| msgid "Convert text to paths"
+msgctxt "Undo"
 msgid "Convert text to glyphs"
 msgstr "تحويل النُصوص إلى مَسارات"
 
@@ -24058,6 +24437,9 @@ msgid "Select <b>flowed text(s)</b> to convert."
 msgstr "اختيار <b>النص المنساب</b> لتحويله."
 
 #: ../src/text-chemistry.cpp:731
+#, fuzzy
+#| msgid "Convert flowed text to text"
+msgctxt "Undo"
 msgid "Convert flowed text to text"
 msgstr "تحويل النص المنساب إلى نص"
 
@@ -24107,8 +24489,10 @@ msgid "Trace: Starting trace..."
 msgstr "تخطيط: بدﺀ التخطيط..."
 
 #: ../src/trace/trace.cpp:535
+#, fuzzy
+msgctxt "Undo"
 msgid "Trace bitmap"
-msgstr ""
+msgstr "إنشاء صورة نقطية"
 
 #: ../src/trace/trace.cpp:537
 msgid "Trace: Done. %1 node(s) created"
@@ -24472,11 +24856,13 @@ msgstr "أ_عتق كل الطبقات"
 
 #: ../src/ui/contextmenu.cpp:415
 #, fuzzy
+msgctxt "Undo"
 msgid "Unhid objects"
 msgstr "إظهار الكائن"
 
 #: ../src/ui/contextmenu.cpp:415
 #, fuzzy
+msgctxt "Undo"
 msgid "Unlocked objects"
 msgstr "فتح قفل الكائن"
 
@@ -24531,6 +24917,9 @@ msgid "No items found"
 msgstr "لا كائنات موجودة"
 
 #: ../src/ui/dialog/attrdialog.cpp:130 ../src/ui/tools/text-tool.cpp:1807
+#, fuzzy
+#| msgid "Type text"
+msgctxt "Undo"
 msgid "Type text"
 msgstr "أكتب نص"
 
@@ -24550,6 +24939,9 @@ msgid "Attribute Value"
 msgstr "قيمة الصّفة"
 
 #: ../src/ui/dialog/attrdialog.cpp:508
+#, fuzzy
+#| msgid "Delete attribute"
+msgctxt "Undo"
 msgid "Delete attribute"
 msgstr "إزالة الصّفة"
 
@@ -24568,11 +24960,13 @@ msgstr ""
 
 #: ../src/ui/dialog/attrdialog.cpp:726
 #, fuzzy
+msgctxt "Undo"
 msgid "Rename attribute"
 msgstr "إزالة الصفات"
 
 #: ../src/ui/dialog/attrdialog.cpp:764
 #, fuzzy
+msgctxt "Undo"
 msgid "Change attribute value"
 msgstr "تغيير الصّفة"
 
@@ -25279,16 +25673,21 @@ msgid "Select <b>one object</b> whose tiled clones to unclump."
 msgstr ""
 
 #: ../src/ui/dialog/clonetiler.cpp:1970
+#, fuzzy
+msgctxt "Undo"
 msgid "Unclump tiled clones"
-msgstr ""
+msgstr "إنشاﺀ مستنسخ"
 
 #: ../src/ui/dialog/clonetiler.cpp:1997
 msgid "Select <b>one object</b> whose tiled clones to remove."
 msgstr ""
 
 #: ../src/ui/dialog/clonetiler.cpp:2016
+#, fuzzy
+#| msgid "Delete selected nodes"
+msgctxt "Undo"
 msgid "Delete tiled clones"
-msgstr ""
+msgstr "حذف العُقد المحدّدة"
 
 #: ../src/ui/dialog/clonetiler.cpp:2067
 msgid ""
@@ -25301,8 +25700,10 @@ msgid "<small>Creating tiled clones...</small>"
 msgstr ""
 
 #: ../src/ui/dialog/clonetiler.cpp:2458
+#, fuzzy
+msgctxt "Undo"
 msgid "Create tiled clones"
-msgstr ""
+msgstr "إنشاﺀ مستنسخ"
 
 #: ../src/ui/dialog/clonetiler.cpp:2633
 msgid "<small>Per row:</small>"
@@ -25331,20 +25732,32 @@ msgstr ""
 "لون: <b>%s</b>; <b>كبسة</b> لتحديد الطلاﺀ, <b>Shift+كبسة</b> لتحديد حاشية"
 
 #: ../src/ui/dialog/color-item.cpp:330
+#, fuzzy
+#| msgid "Set stroke color to none"
+msgctxt "Undo"
 msgid "Set stroke color to none"
 msgstr "تحديد لون الحاشية إلى لا شئ"
 
 #: ../src/ui/dialog/color-item.cpp:330
+#, fuzzy
+#| msgid "Set fill color to none"
+msgctxt "Undo"
 msgid "Set fill color to none"
 msgstr "تحديد لون الطلاﺀ إلى لا شئ"
 
 #: ../src/ui/dialog/color-item.cpp:333 ../src/ui/dialog/color-item.cpp:339
+#, fuzzy
+#| msgid "Set stroke color to none"
+msgctxt "Undo"
 msgid "Set stroke color from swatch"
-msgstr ""
+msgstr "تحديد لون الحاشية إلى لا شئ"
 
 #: ../src/ui/dialog/color-item.cpp:333 ../src/ui/dialog/color-item.cpp:339
+#, fuzzy
+#| msgid "Set fill color to none"
+msgctxt "Undo"
 msgid "Set fill color from swatch"
-msgstr ""
+msgstr "تحديد لون الطلاﺀ إلى لا شئ"
 
 #. TRANSLATORS: An item in context menu on a colour in the swatches
 #: ../src/ui/dialog/color-item.cpp:361
@@ -25378,14 +25791,23 @@ msgstr "لون"
 msgid "Convert"
 msgstr "تحويل"
 
+#: ../src/ui/dialog/color-item.cpp:429 ../src/ui/widget/paint-attribute.cpp:238
+#, fuzzy
+msgctxt "Undo"
+msgid "Delete swatch"
+msgstr "إزالة الطبقة الحالية"
+
 #: ../src/ui/dialog/color-item.cpp:465
 #, fuzzy
+msgctxt "Undo"
 msgid "Pin swatch"
 msgstr "قطعة"
 
 #: ../src/ui/dialog/color-item.cpp:465
+#, fuzzy
+msgctxt "Undo"
 msgid "Unpin swatch"
-msgstr ""
+msgstr "قطعة"
 
 #: ../src/ui/dialog/command-palette.cpp:523
 msgid "boolean"
@@ -25725,72 +26147,98 @@ msgstr "رخصة"
 
 #: ../src/ui/dialog/document-properties.cpp:309
 #: ../src/ui/toolbar/page-toolbar.cpp:389
+#, fuzzy
+#| msgid "Set page size"
+msgctxt "Undo"
 msgid "Set page size"
 msgstr "تحديد حجم الصفحة"
 
 #: ../src/ui/dialog/document-properties.cpp:320
+#, fuzzy
+msgctxt "Undo"
 msgid "Set viewbox position"
-msgstr ""
+msgstr "تحديد حجم الصفحة"
 
 #: ../src/ui/dialog/document-properties.cpp:332
 #, fuzzy
+msgctxt "Undo"
 msgid "Set viewbox size"
 msgstr "تحديد حجم الصفحة"
 
 #: ../src/ui/dialog/document-properties.cpp:384
 #, fuzzy
+msgctxt "Undo"
 msgid "Set page scale"
 msgstr "تحديد حجم الصفحة"
 
 #: ../src/ui/dialog/document-properties.cpp:464
-#: ../src/ui/widget/page-properties.cpp:151
 #, fuzzy
+msgctxt "Undo"
 msgid "Desk color"
 msgstr "لون جديد"
 
+#: ../src/ui/dialog/document-properties.cpp:467
+#, fuzzy
+#| msgid "Background color"
+msgctxt "Undo"
+msgid "Background color"
+msgstr "لون الخلفيَّة"
+
 #: ../src/ui/dialog/document-properties.cpp:470
 #, fuzzy
+msgctxt "Undo"
 msgid "Border color"
 msgstr "لون ال_حدود:"
 
 #: ../src/ui/dialog/document-properties.cpp:513
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle checkerboard"
 msgstr "رُقعة شطرنج"
 
 #: ../src/ui/dialog/document-properties.cpp:516
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle page border"
 msgstr "حُدود الصفحة"
 
 #: ../src/ui/dialog/document-properties.cpp:519
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle border on top"
 msgstr "لون حدود الصفحة"
 
 #: ../src/ui/dialog/document-properties.cpp:522
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle page shadow"
 msgstr "بدّل شريط التقدم:"
 
 #: ../src/ui/dialog/document-properties.cpp:525
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle anti-aliasing"
 msgstr "استعمل التنعيم"
 
 #: ../src/ui/dialog/document-properties.cpp:528
+#, fuzzy
+msgctxt "Undo"
 msgid "Toggle clip to page mode"
-msgstr ""
+msgstr "لون حدود الصفحة"
 
 #: ../src/ui/dialog/document-properties.cpp:531
+#, fuzzy
+msgctxt "Undo"
 msgid "Toggle page label style"
-msgstr ""
+msgstr "حُدود الصفحة"
 
 #: ../src/ui/dialog/document-properties.cpp:534
+msgctxt "Undo"
 msgid "Toggle system coordinate Y axis orientation"
 msgstr ""
 
 #: ../src/ui/dialog/document-properties.cpp:537
+msgctxt "Undo"
 msgid "Toggle system coordinate origin correction"
 msgstr ""
 
@@ -25799,10 +26247,16 @@ msgid "<b>Guides</b>"
 msgstr "<b>المعالم</b>"
 
 #: ../src/ui/dialog/document-properties.cpp:685
+#, fuzzy
+#| msgid "Link Color Profile"
+msgctxt "Undo"
 msgid "Link Color Profile"
 msgstr "وصلة إلى شاكلة اللون"
 
 #: ../src/ui/dialog/document-properties.cpp:735
+#, fuzzy
+#| msgid "Remove linked color profile"
+msgctxt "Undo"
 msgid "Remove linked color profile"
 msgstr "إزالة شاكلة اللون الموصولة"
 
@@ -25881,6 +26335,9 @@ msgid "<b>License</b>"
 msgstr "<b>رُخص</b>"
 
 #: ../src/ui/dialog/document-properties.cpp:1087
+#, fuzzy
+#| msgid "Add external script..."
+msgctxt "Undo"
 msgid "Add external script..."
 msgstr "إضافة برنامج نصّي خارجي"
 
@@ -25894,20 +26351,30 @@ msgid "Select a script to load"
 msgstr ""
 
 #: ../src/ui/dialog/document-properties.cpp:1128
+#, fuzzy
+#| msgid "Add external script..."
+msgctxt "Undo"
 msgid "Add embedded script..."
-msgstr ""
+msgstr "إضافة برنامج نصّي خارجي"
 
 #: ../src/ui/dialog/document-properties.cpp:1160
+#, fuzzy
+#| msgid "Remove external script"
+msgctxt "Undo"
 msgid "Remove external script"
 msgstr "إزالة البرنامج النصّي الخاجي"
 
 #: ../src/ui/dialog/document-properties.cpp:1188
+#, fuzzy
+msgctxt "Undo"
 msgid "Remove embedded script"
-msgstr ""
+msgstr "إزالة الشبكة"
 
 #: ../src/ui/dialog/document-properties.cpp:1285
+#, fuzzy
+msgctxt "Undo"
 msgid "Edit embedded script"
-msgstr ""
+msgstr "إزالة الشبكة"
 
 #: ../src/ui/dialog/document-properties.cpp:1397
 #, fuzzy
@@ -25922,6 +26389,9 @@ msgid "There are no grids defined."
 msgstr "لم يُعثر على اسم معرّف لها."
 
 #: ../src/ui/dialog/document-properties.cpp:1622
+#, fuzzy
+#| msgid "Create new grid"
+msgctxt "Undo"
 msgid "Create new grid"
 msgstr "إنشاء شبكة جديدة"
 
@@ -26130,6 +26600,7 @@ msgstr "عدد الشرائح"
 #: ../src/ui/dialog/document-properties.cpp:1827
 #, fuzzy
 #| msgid "Change ignoring cusp nodes"
+msgctxt "Undo"
 msgid "Change grid units"
 msgstr "تغيير تجاهل العقد الناتئة"
 
@@ -26138,18 +26609,21 @@ msgstr "تغيير تجاهل العقد الناتئة"
 #: ../src/ui/dialog/document-properties.cpp:1833
 #, fuzzy
 #| msgid "Page dimensions"
+msgctxt "Undo"
 msgid "Change grid dimensions"
 msgstr "أبعاد الصفحة"
 
 #: ../src/ui/dialog/document-properties.cpp:1830
 #, fuzzy
 #| msgid "Change gradient stop color"
+msgctxt "Undo"
 msgid "Change grid color"
 msgstr "تغيير نهاية لون النهاية للتدرّج"
 
 #: ../src/ui/dialog/document-properties.cpp:1831
 #, fuzzy
 #| msgid "Change number of simplify steps "
+msgctxt "Undo"
 msgid "Change grid number of lines"
 msgstr "تغيير عدد خطوات التبسيط"
 
@@ -26160,6 +26634,9 @@ msgid "Delete this grid"
 msgstr "حذف الدليل"
 
 #: ../src/ui/dialog/document-properties.cpp:1864
+#, fuzzy
+#| msgid "Remove grid"
+msgctxt "Undo"
 msgid "Remove grid"
 msgstr "إزالة الشبكة"
 
@@ -26208,11 +26685,13 @@ msgstr "ألغي التصدير"
 
 #: ../src/ui/dialog/document-resources.cpp:190
 #, fuzzy
+msgctxt "Undo"
 msgid "Delete pattern"
 msgstr "حذف الطبقة"
 
 #: ../src/ui/dialog/document-resources.cpp:195
 #, fuzzy
+msgctxt "Undo"
 msgid "Delete gradient"
 msgstr "إزالة وقفة التدرّج"
 
@@ -26318,6 +26797,7 @@ msgstr "النمط"
 
 #: ../src/ui/dialog/document-resources.cpp:1204
 #, fuzzy
+msgctxt "Undo"
 msgid "Edit object title"
 msgstr "حدد عنوان الكائن"
 
@@ -26386,6 +26866,7 @@ msgstr "أداة الاختيار"
 
 #: ../src/ui/dialog/export-batch.cpp:875
 #, fuzzy
+msgctxt "Undo"
 msgid "Set Batch Export Options"
 msgstr "اتجاه النص:"
 
@@ -26400,6 +26881,7 @@ msgstr "تصدير %1 (%2 x %3)"
 
 #: ../src/ui/dialog/export-single.cpp:781
 #, fuzzy
+msgctxt "Undo"
 msgid "Set Export Options"
 msgstr "اتجاه النص:"
 
@@ -26653,8 +27135,10 @@ msgid "List of discrete values for a step function"
 msgstr ""
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1259
+#, fuzzy
+msgctxt "Undo"
 msgid "New transfer function type"
-msgstr ""
+msgstr "خلطة الرّسم:"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1300
 msgid "Light Source:"
@@ -26715,6 +27199,9 @@ msgstr ""
 "إليها) ومخروط الضوﺀ الموّجه. لا صدور للضوﺀ من خارج هذا المخروط"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1391
+#, fuzzy
+#| msgid "New light source"
+msgctxt "Undo"
 msgid "New light source"
 msgstr "مصدر ضوﺀ جديد"
 
@@ -26742,10 +27229,16 @@ msgid "Select Filter Elements"
 msgstr "نمط التحجيم"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1584
+#, fuzzy
+#| msgid "Rename filter"
+msgctxt "Undo"
 msgid "Rename filter"
 msgstr "تغيير اسم المرشّح"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1642
+#, fuzzy
+#| msgid "Apply filter"
+msgctxt "Undo"
 msgid "Apply filter"
 msgstr "تطبيق المرشّح"
 
@@ -26755,10 +27248,16 @@ msgid "filter"
 msgstr "مرشّح"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1769
+#, fuzzy
+#| msgid "Add filter"
+msgctxt "Undo"
 msgid "Add filter"
 msgstr "أضف مرشّحا"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1824
+#, fuzzy
+#| msgid "Duplicate filter"
+msgctxt "Undo"
 msgid "Duplicate filter"
 msgstr "ضاعِف المرشّح"
 
@@ -26771,14 +27270,23 @@ msgid "Connections"
 msgstr "وصلات"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2087
+#, fuzzy
+#| msgid "Remove filter primitive"
+msgctxt "Undo"
 msgid "Remove filter primitive"
 msgstr "إزالة المصفاة البدائية"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2609
+#, fuzzy
+#| msgid "Remove merge node"
+msgctxt "Undo"
 msgid "Remove merge node"
 msgstr "إزالة دمج العقدة"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2728
+#, fuzzy
+#| msgid "Reorder filter primitive"
+msgctxt "Undo"
 msgid "Reorder filter primitive"
 msgstr "أعد ترتيب مبدئيات المرشحات"
 
@@ -27257,14 +27765,23 @@ msgid "The starting number for the pseudo random number generator."
 msgstr "رقم البداية لمولّد الأرقام شبه العشوائية"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3241
+#, fuzzy
+#| msgid "Add filter primitive"
+msgctxt "Undo"
 msgid "Add filter primitive"
 msgstr "إضافة مصفاة بدائية"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3263
+#, fuzzy
+#| msgid "Duplicate filter primitive"
+msgctxt "Undo"
 msgid "Duplicate filter primitive"
 msgstr "إنشاﺀ نسخة من المصفاة البدائية"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3316
+#, fuzzy
+#| msgid "Set filter primitive attribute"
+msgctxt "Undo"
 msgid "Set filter primitive attribute"
 msgstr "تحديد صفات المصفاة البدائية"
 
@@ -27586,8 +28103,11 @@ msgstr[4] "عُثر على %1 كائنًا"
 msgstr[5] "عُثر على %1 كائن"
 
 #: ../src/ui/dialog/find.cpp:1013
+#, fuzzy
+#| msgid "Select a property"
+msgctxt "Undo"
 msgid "Replace text or property"
-msgstr ""
+msgstr "اختر خاصية"
 
 #: ../src/ui/dialog/find.cpp:1017
 msgid "Nothing found"
@@ -27696,6 +28216,9 @@ msgid "Load color palette"
 msgstr "ألغي التصدير"
 
 #: ../src/ui/dialog/grid-arrange-tab.cpp:254
+#, fuzzy
+#| msgid "Arrange in a grid"
+msgctxt "Undo"
 msgid "Arrange in a grid"
 msgstr "ترتيب في شبكة"
 
@@ -27799,11 +28322,15 @@ msgid "Move and/or rotate the guide relative to current settings"
 msgstr "تحريك أو إدارة المعلَم بالنسبة إلى الإعدادات الحالية"
 
 #: ../src/ui/dialog/guides.cpp:96
+#, fuzzy
+#| msgid "Set guide properties"
+msgctxt "Undo"
 msgid "Set guide properties"
 msgstr "تحديد خصائص المعلَم"
 
 #: ../src/ui/dialog/guides.cpp:154
 #, fuzzy
+msgctxt "Undo"
 msgid "Duplicate guide"
 msgstr "إستخراج نسخة من العقدة"
 
@@ -31411,7 +31938,7 @@ msgid "Rendering"
 msgstr "التصيير"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:3128
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1376
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1380
 msgid "Edit"
 msgstr "تحرير"
 
@@ -31990,7 +32517,17 @@ msgstr "الموقع:"
 msgid "Layer name:"
 msgstr "اسم الطبقة:"
 
+#: ../src/ui/dialog/layer-properties.cpp:169
+#, fuzzy
+#| msgid "Move selection to layer"
+msgctxt "Undo"
+msgid "Move selection to layer"
+msgstr "نقل التحديد للطبقة"
+
 #: ../src/ui/dialog/layer-properties.cpp:189
+#, fuzzy
+#| msgid "Rename layer"
+msgctxt "Undo"
 msgid "Rename layer"
 msgstr "تغيير اسم الطبقة"
 
@@ -32029,10 +32566,16 @@ msgid "Add Live Path Effect"
 msgstr "أضِف تأثير مسار"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:326
+#, fuzzy
+#| msgid "Deactivate path effect"
+msgctxt "Undo"
 msgid "Deactivate path effect"
 msgstr "عطّل تأثير المسار"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:326
+#, fuzzy
+#| msgid "Activate path effect"
+msgctxt "Undo"
 msgid "Activate path effect"
 msgstr "شغّل تأثير المسار"
 
@@ -32144,23 +32687,34 @@ msgstr ""
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1008
 #, fuzzy
+msgctxt "Undo"
 msgid "Flatten path effect(s)"
 msgstr "عطّل تأثير المسار"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1030
+#, fuzzy
+#| msgid "Remove path effect"
+msgctxt "Undo"
 msgid "Remove path effect"
 msgstr "أزِل تأثير المسار"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1130
 #, fuzzy
+msgctxt "Undo"
 msgid "Duplicate path effect"
 msgstr "عطّل تأثير المسار"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1132
+#, fuzzy
+#| msgid "Move path effect up"
+msgctxt "Undo"
 msgid "Move path effect up"
 msgstr "ارفع تأثير المسار لفوق"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1134
+#, fuzzy
+#| msgid "Move path effect down"
+msgctxt "Undo"
 msgid "Move path effect down"
 msgstr "اخفض تأثير المسار لتحت"
 
@@ -32224,6 +32778,7 @@ msgstr "إلغاﺀ"
 
 #: ../src/ui/dialog/object-attributes.cpp:148
 #, fuzzy
+msgctxt "Undo"
 msgid "Removed live path effect"
 msgstr "إزالة تأثير المسار الحيّ"
 
@@ -32254,14 +32809,23 @@ msgid "Actuate:"
 msgstr "شغّل:"
 
 #: ../src/ui/dialog/object-attributes.cpp:488
+#, fuzzy
+#| msgid "Set object ID"
+msgctxt "Undo"
 msgid "Set object ID"
 msgstr "حدد هوية الكائن"
 
 #: ../src/ui/dialog/object-attributes.cpp:503
+#, fuzzy
+#| msgid "Set object title"
+msgctxt "Undo"
 msgid "Set object title"
 msgstr "حدد عنوان الكائن"
 
 #: ../src/ui/dialog/object-attributes.cpp:512
+#, fuzzy
+#| msgid "Set object description"
+msgctxt "Undo"
 msgid "Set object description"
 msgstr "حدد وصف الكائن"
 
@@ -32278,14 +32842,15 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/dialog/object-attributes.cpp:710
-#: ../share/ui/object-properties.ui:341 ../share/ui/paint-attribute.ui:172
 #, fuzzy
 #| msgid "Add filter"
+msgctxt "Undo"
 msgid "Add blur filter"
 msgstr "أضف مرشّحا"
 
 #: ../src/ui/dialog/object-attributes.cpp:719
 #, fuzzy
+msgctxt "Undo"
 msgid "Change blur filter"
 msgstr "تغيير التغبيش"
 
@@ -32302,20 +32867,35 @@ msgstr ""
 #: ../src/ui/dialog/object-attributes.cpp:991
 #: ../src/ui/dialog/object-attributes.cpp:1002
 #, fuzzy
+msgctxt "Undo"
 msgid "Change object attribute"
 msgstr "تحرير جميع صفات الكائن..."
 
 #: ../src/ui/dialog/object-attributes.cpp:1019
+#, fuzzy
+#| msgid "Set object label"
+msgctxt "Undo"
 msgid "Set object label"
 msgstr "حدد علامة الكائن"
 
 #: ../src/ui/dialog/object-attributes.cpp:1029
+#, fuzzy
+#| msgid "Lock object"
+msgctxt "Undo"
 msgid "Lock object"
 msgstr "إقفال الكائن"
 
 #: ../src/ui/dialog/object-attributes.cpp:1029
+#, fuzzy
+#| msgid "Unlock object"
+msgctxt "Undo"
 msgid "Unlock object"
 msgstr "فتح قفل الكائن"
+
+#: ../src/ui/dialog/object-attributes.cpp:1091
+#, fuzzy
+msgid "Anchor"
+msgstr "نقطة الإرساء:"
 
 #: ../src/ui/dialog/object-attributes.cpp:1128
 #, fuzzy
@@ -32328,17 +32908,20 @@ msgstr "الكائن المختار فقط"
 #: ../src/ui/dialog/object-attributes.cpp:1227
 #, fuzzy
 #| msgid "Add path effect"
+msgctxt "Undo"
 msgid "Add fillet/chamfer effect"
 msgstr "إضافة تأثير مسار"
 
 #: ../src/ui/dialog/object-attributes.cpp:1323
 #, fuzzy
 #| msgid "Change node type"
+msgctxt "Undo"
 msgid "Change ellipse type"
 msgstr "تغيير نوع العقدة"
 
 #: ../src/ui/dialog/object-attributes.cpp:1413
 #, fuzzy
+msgctxt "Undo"
 msgid "Change arc type"
 msgstr "تغيير نوع العقدة"
 
@@ -32370,6 +32953,7 @@ msgstr "عُقد"
 #: ../src/ui/dialog/object-attributes.cpp:1920
 #, fuzzy
 #| msgid "Change opacity"
+msgctxt "Undo"
 msgid "Change path"
 msgstr "تغيير الشفافية"
 
@@ -32407,6 +32991,7 @@ msgstr ""
 #: ../src/ui/dialog/object-attributes.cpp:1987
 #, fuzzy
 #| msgid "Remove stroke"
+msgctxt "Undo"
 msgid "Removed style"
 msgstr "إزالة الحاشية"
 
@@ -32453,6 +33038,7 @@ msgstr "وصل إلى المسار"
 #: ../src/ui/dialog/object-attributes.cpp:2093
 #, fuzzy
 #| msgid "Transfer type:"
+msgctxt "Undo"
 msgid "Transferred style"
 msgstr "نوع النقل:"
 
@@ -32474,6 +33060,13 @@ msgstr "ملﺀ"
 msgid "Stroke widths"
 msgstr "عرض الحاشية"
 
+#: ../src/ui/dialog/object-attributes.cpp:2214
+#, fuzzy
+#| msgid "Stroke width"
+msgctxt "Undo"
+msgid "stroke width"
+msgstr "عرض الحاشية"
+
 #: ../src/ui/dialog/object-attributes.cpp:2225
 #, fuzzy
 #| msgid "Object"
@@ -32490,20 +33083,23 @@ msgstr[5] "كائن"
 msgid "Defaults"
 msgstr "الافتراضيات"
 
-#: ../src/ui/dialog/objects.cpp:853
-#: ../src/ui/widget/object-composite-settings.cpp:155
-#: ../src/ui/widget/selected-style.cpp:571
+#: ../src/ui/dialog/objects.cpp:853 ../src/ui/widget/selected-style.cpp:571
 #: ../src/ui/widget/selected-style.cpp:978
+#, fuzzy
+#| msgid "Change opacity"
+msgctxt "Undo"
 msgid "Change opacity"
 msgstr "تغيير الشفافية"
 
 #: ../src/ui/dialog/objects.cpp:890
 #, fuzzy
+msgctxt "Undo"
 msgid "Change blend mode"
 msgstr "تغيير التغبيش"
 
 #: ../src/ui/dialog/objects.cpp:1289 ../src/ui/dialog/objects.cpp:1666
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle item visibility"
 msgstr "وصل عامل المسار إلى المسار"
 
@@ -32514,11 +33110,13 @@ msgstr "لون الإ_ضاﺀة"
 
 #: ../src/ui/dialog/objects.cpp:1344
 #, fuzzy
+msgctxt "Undo"
 msgid "Set item highlight color"
 msgstr "لون الإ_ضاﺀة"
 
 #: ../src/ui/dialog/objects.cpp:1383 ../src/ui/dialog/objects.cpp:1670
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle item locking"
 msgstr "نقل المسار للأسفل"
 
@@ -32529,11 +33127,14 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/dialog/objects.cpp:1878
+#, fuzzy
+msgctxt "Undo"
 msgid "Rename object"
-msgstr ""
+msgstr "إعادة الترتيب"
 
 #: ../src/ui/dialog/objects.cpp:2066
 #, fuzzy
+msgctxt "Undo"
 msgid "Move items"
 msgstr "نقل المسار للأعلى"
 
@@ -32641,8 +33242,11 @@ msgid "No objects to arrange"
 msgstr "لا كائنات موجودة"
 
 #: ../src/ui/dialog/polar-arrange-tab.cpp:373
+#, fuzzy
+#| msgid "Create ellipse"
+msgctxt "Undo"
 msgid "Arrange on ellipse"
-msgstr ""
+msgstr "إنشاﺀ الإهليلج"
 
 #: ../src/ui/dialog/print.cpp:49
 msgid "SVG Document"
@@ -32693,6 +33297,7 @@ msgstr "ال_وصف:"
 #: ../src/ui/dialog/selectorsdialog.cpp:584
 #: ../src/ui/dialog/styledialog.cpp:1029
 #, fuzzy
+msgctxt "Undo"
 msgid "Edited style element."
 msgstr "tutorial-elements.svg"
 
@@ -32736,6 +33341,9 @@ msgid "<i>Checking...</i>"
 msgstr "فحص..."
 
 #: ../src/ui/dialog/spellcheck.cpp:536
+#, fuzzy
+#| msgid "Fix spelling"
+msgctxt "Undo"
 msgid "Fix spelling"
 msgstr "تدقيق إملائي"
 
@@ -32795,355 +33403,398 @@ msgstr "الصفات السطرية"
 
 #: ../src/ui/dialog/svg-fonts-dialog.cpp:174
 #: ../src/ui/dialog/svg-fonts-dialog.cpp:244
+#, fuzzy
+#| msgid "Set SVG Font attribute"
+msgctxt "Undo"
 msgid "Set SVG Font attribute"
 msgstr "تحديد خاصيّة الخط"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:324
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:327
+#, fuzzy
+msgctxt "Undo"
 msgid "Adjust kerning value"
-msgstr ""
+msgstr "قيمة التداخل:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:774
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:778
 #: ../share/extensions/setup_typography_canvas.py:69
 #, fuzzy
 msgid "ascender"
 msgstr "بالمئة:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:775
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:779
 #: ../share/extensions/setup_typography_canvas.py:70
 msgid "caps"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:776 ../share/ui/units.xml:162
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:780 ../share/ui/units.xml:162
 #, fuzzy
 msgid "x-height"
 msgstr "إرتفاع"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:777
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:781
 #: ../share/extensions/setup_typography_canvas.py:68
 #, fuzzy
 msgid "baseline"
 msgstr "خط الأساس للنص"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:778
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:782
 #: ../share/extensions/setup_typography_canvas.py:72
 #, fuzzy
 msgid "descender"
 msgstr "بالمئة:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:799
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:803
 #, fuzzy
+msgctxt "Undo"
 msgid "Set up typography canvas"
 msgstr "لوحة فن صياغة الحروف"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:831
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:835
 #, fuzzy
 msgid "Font Attributes"
 msgstr "تعيين الصفات"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:832
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
 #, fuzzy
 msgid "Horizontal advance X:"
 msgstr "خطوط أفقية"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:832
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
 msgid "Default glyph width for horizontal text"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:833
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
 #, fuzzy
 msgid "Horizontal origin X:"
 msgstr "النقطة الأفقية:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:833
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
 msgid "Default X-coordinate of the origin of a glyph (for horizontal text)"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:834
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
 #, fuzzy
 msgid "Horizontal origin Y:"
 msgstr "النقطة الأفقية:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:834
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
 msgid "Default Y-coordinate of the origin of a glyph (for horizontal text)"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:835
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
 #, fuzzy
 msgid "Font face attributes"
 msgstr "تعيين الصفات"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
 #, fuzzy
 msgid "Family name:"
 msgstr "اسم العائلة:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
 msgid ""
 "Name of the font as it appears in font selectors and css font-family "
 "properties"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
 #: ../share/extensions/setup_typography_canvas.inx:5
 #, fuzzy
 msgid "Em-size:"
 msgstr "حجم:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
 msgid ""
 "Display units per <italic>em</italic> (nominally width of 'M' character)"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
 #: ../share/extensions/setup_typography_canvas.inx:6
 #, fuzzy
 msgid "Ascender:"
 msgstr "بالمئة:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
 msgid ""
 "Amount of space taken up by ascenders like the tall line on the letter 'h'"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
 #, fuzzy
 msgid "Caps height:"
 msgstr "طول الخط"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
 msgid ""
 "The height of a capital letter above the baseline like the letter 'H' or 'I'"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
 #, fuzzy
 msgid "x-height:"
 msgstr "إرتفاع"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
 msgid ""
 "The height of a lower-case letter above the baseline like the letter 'x'"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
 #: ../share/extensions/setup_typography_canvas.inx:9
 #, fuzzy
 msgid "Descender:"
 msgstr "بالمئة:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
 msgid "Amount of space taken up by descenders like the tail on the letter 'g'"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:875
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:879
 #, fuzzy
 msgid "Set up canvas"
 msgstr "تحديد إنحناﺀات النقش"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1029
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1033
+#, fuzzy
+#| msgid "Add glyph"
+msgctxt "Undo"
 msgid "Add glyph"
 msgstr "إضافة نقشة حرف"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1072
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1112
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1076
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1116
 msgid "Select a <b>path</b> to define the curves of a glyph"
 msgstr "اختيار <b>مسار</b> لتعريف الإنحناﺀات كنقشة حرف"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1080
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1120
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1084
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1124
 msgid "The selected object does not have a <b>path</b> description."
 msgstr "الكائن المختار لا يملك مواصفات <b>مسار</b>"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1087
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1091
 msgid "No glyph selected in the SVGFonts dialog."
 msgstr "لم يتمّ اختيار أي نقش في نافذة حوار الخط"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1097
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1132
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1101
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1136
+#, fuzzy
+#| msgid "Set glyph curves"
+msgctxt "Undo"
 msgid "Set glyph curves"
 msgstr "تحديد إنحناﺀات النقش"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1144
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1148
+#, fuzzy
+#| msgid "Reset missing-glyph"
+msgctxt "Undo"
 msgid "Reset missing-glyph"
 msgstr "إعادة نقش الخط المفقود"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1176
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1180
+#, fuzzy
+#| msgid "Edit glyph name"
+msgctxt "Undo"
 msgid "Edit glyph name"
 msgstr "تحرير اسم نقش الخط"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1191
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1195
+#, fuzzy
+#| msgid "Set glyph unicode"
+msgctxt "Undo"
 msgid "Set glyph unicode"
 msgstr "تحديد رمز يونيكود للنقش"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1210
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1214
 #, fuzzy
+msgctxt "Undo"
 msgid "Set glyph advance"
 msgstr "تحديد رمز يونيكود للنقش"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1224
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1228
+#, fuzzy
+#| msgid "Remove font"
+msgctxt "Undo"
 msgid "Remove font"
 msgstr "إزالة الخط"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1235
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1239
+#, fuzzy
+#| msgid "Remove glyph"
+msgctxt "Undo"
 msgid "Remove glyph"
 msgstr "إزالة نقش الخط"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1246
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1250
+#, fuzzy
+#| msgid "Remove kerning pair"
+msgctxt "Undo"
 msgid "Remove kerning pair"
 msgstr "إزالة التداخل بين زوج أحرف"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1296
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1300
+#, fuzzy
+msgctxt "Undo"
 msgid "Toggle layer solo"
-msgstr ""
+msgstr "مُنتَقي الصفحة"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1317
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
 #, fuzzy
 msgid "From selection"
 msgstr "من الاختيار..."
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1331
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1335
 #, fuzzy
 msgid "Missing glyph"
 msgstr "نقش الخط المفقود:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1352
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
 #, fuzzy
 msgid "Glyph"
 msgstr "_نقشات الأحرف"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1357
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1361
 #, fuzzy
 msgid "Characters"
 msgstr "متغيّرات"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1358
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1362
 msgid "Unicode"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1359
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1363
 #, fuzzy
 msgid "Advance"
 msgstr "إلغاﺀ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1368
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1372
 #, fuzzy
 msgid "Get curves"
 msgstr "تحديد إنحناﺀات النقش"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1370
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1374
 #, fuzzy
 msgid "Get curves from selection to replace current glyph"
 msgstr "تحصيل إنحناﺀات من الاختيار..."
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1378
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
 msgid "Switch to a layer with the same name as current glyph"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1381
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1385
 #, fuzzy
 msgid "Sort glyphs"
 msgstr "تحديد إنحناﺀات النقش"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1386
 #, fuzzy
 #| msgid "Set glyph unicode"
 msgid "Sort glyphs in Unicode order"
 msgstr "تحديد رمز يونيكود للنقش"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1387
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1391
 #, fuzzy
 msgid "Add new glyph"
 msgstr "إضافة نقشة حرف"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1392
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1396
 #, fuzzy
 msgid "Delete current glyph"
 msgstr "إزالة الطبقة الحالية"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1452
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1456
 msgid "Glyph list view"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1458
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1462
 msgid "Glyph grid view"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1537
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1541
+#, fuzzy
+#| msgid "Add kerning pair"
+msgctxt "Undo"
 msgid "Add kerning pair"
 msgstr "إضافة تداخل بين زوج أحرف"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1541
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1545
 msgid "Add pair"
 msgstr "إضافة زوج"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1544
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1548
 #, fuzzy
 #| msgid "Remove path"
 msgid "Remove pair"
 msgstr "حذف مسار"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1548
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1552
 #, fuzzy
 msgid "Select glyphs:"
 msgstr "اِختَر الصفحة:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1555
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1559
 #, fuzzy
 msgid "First glyph"
 msgstr "أوّل نقشة:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1556
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1560
 #, fuzzy
 msgid "Second glyph"
 msgstr "إضافة نقشة حرف"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1566
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1570
 #, fuzzy
 msgid "Kerning value:"
 msgstr "قيمة التداخل:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1633
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1637
+#, fuzzy
+#| msgid "Set font family"
+msgctxt "Undo"
 msgid "Set font family"
 msgstr "تحديد عائلة الخط"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1642
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1646
 msgid "font"
 msgstr "خط"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1656
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1660
+#, fuzzy
+#| msgid "Add font"
+msgctxt "Undo"
 msgid "Add font"
 msgstr "إضافة خط"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1677
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1681
 #, fuzzy
 msgid "_Fonts"
 msgstr "_خط"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1687
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1691
 #, fuzzy
+msgctxt "Undo"
 msgid "Set SVG font name"
 msgstr "تحديد خاصيّة الخط"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1695
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1699
 #, fuzzy
 msgid "_Global settings"
 msgstr "إ_عدادات عامة"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1696
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1700
 msgid "_Glyphs"
 msgstr "_نقشات الأحرف"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1697
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1701
 msgid "_Kerning"
 msgstr "_تداخل"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1713
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1714
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1717
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1718
 #, fuzzy
 msgid "Sample text"
 msgstr "مثال نص"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1718
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1722
 #, fuzzy
 msgid "Preview text:"
 msgstr "عرض مسبق للنص:"
@@ -33184,8 +33835,10 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/dialog/symbols.cpp:696
+#, fuzzy
+msgctxt "Undo"
 msgid "Group from symbol"
-msgstr ""
+msgstr "بحث الخطوط"
 
 #: ../src/ui/dialog/symbols.cpp:967 ../src/ui/dialog/symbols.cpp:986
 msgid "Unnamed Symbols"
@@ -33201,6 +33854,9 @@ msgstr ""
 
 #: ../src/ui/dialog/text-edit.cpp:522 ../src/ui/dialog/text-edit.cpp:525
 #: ../src/ui/tools/text-tool.cpp:1431
+#, fuzzy
+#| msgid "Set text style"
+msgctxt "Undo"
 msgid "Set text style"
 msgstr "حدد أسلوب النص"
 
@@ -33411,6 +34067,9 @@ msgid "Transform matrix is singular, <b>not used</b>."
 msgstr ""
 
 #: ../src/ui/dialog/transformation.cpp:959
+#, fuzzy
+#| msgid "Edit transformation matrix"
+msgctxt "Undo"
 msgid "Edit transformation matrix"
 msgstr "تحرير مصفوفة التحويلات"
 
@@ -33440,57 +34099,69 @@ msgstr "النقطة العامودية:"
 
 #: ../src/ui/dialog/xml-tree.cpp:592
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+msgctxt "Undo/XML Editor"
 msgid "Create new element node"
 msgstr "إنشاﺀ عقدة عنصر جديدة"
 
 #: ../src/ui/dialog/xml-tree.cpp:607
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+msgctxt "Undo/XML Editor"
 msgid "Create new text node"
 msgstr "إنشاﺀ عقدة نص جديدة"
 
 #: ../src/ui/dialog/xml-tree.cpp:625
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+#| msgid "Duplicate node"
+msgctxt "Undo/XML Editor"
 msgid "Duplicate node"
 msgstr "إستخراج نسخة من العقدة"
 
 #: ../src/ui/dialog/xml-tree.cpp:652
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+#| msgid "Delete node"
+msgctxt "Undo/XML Editor"
 msgid "Delete node"
 msgstr "إزالة العقدة"
 
 #: ../src/ui/dialog/xml-tree.cpp:676
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+#| msgid "Raise node"
+msgctxt "Undo/XML Editor"
 msgid "Raise node"
 msgstr "اِرفع العقدة"
 
 #: ../src/ui/dialog/xml-tree.cpp:697
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+#| msgid "Lower node"
+msgctxt "Undo/XML Editor"
 msgid "Lower node"
 msgstr "اِخفِض العقدة"
 
 #: ../src/ui/dialog/xml-tree.cpp:731
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+#| msgid "Indent node"
+msgctxt "Undo/XML Editor"
 msgid "Indent node"
 msgstr "تهميش العقدة"
 
 #: ../src/ui/dialog/xml-tree.cpp:758
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+#| msgid "Unindent node"
+msgctxt "Undo/XML Editor"
 msgid "Unindent node"
 msgstr "إزالة تهميش العقدة"
 
 #: ../src/ui/drag-and-drop.cpp:238
+#, fuzzy
+#| msgid "Drop color on gradient"
+msgctxt "Undo"
 msgid "Drop color on gradient"
 msgstr "إسقاط اللون على مجموعة الألوان"
 
 #: ../src/ui/drag-and-drop.cpp:278 ../src/ui/widget/selected-style.cpp:182
+#, fuzzy
+#| msgid "Drop color"
+msgctxt "Undo"
 msgid "Drop color"
 msgstr "إسقاط اللون"
 
@@ -33499,14 +34170,21 @@ msgid "Could not parse SVG data"
 msgstr "لا يمكن تحليل معلومات الملف"
 
 #: ../src/ui/drag-and-drop.cpp:319
+#, fuzzy
+#| msgid "Drop SVG"
+msgctxt "Undo"
 msgid "Drop SVG"
 msgstr "إسقاط SVG"
 
 #: ../src/ui/drag-and-drop.cpp:334
+#, fuzzy
+#| msgid "Symbol"
+msgctxt "Undo"
 msgid "Drop Symbol"
-msgstr ""
+msgstr "رمز"
 
 #: ../src/ui/drag-and-drop.cpp:351
+msgctxt "Undo"
 msgid "Drop bitmap image"
 msgstr ""
 
@@ -33524,6 +34202,9 @@ msgid "Replace"
 msgstr "تبديل"
 
 #: ../src/ui/knot/knot-holder.cpp:197
+#, fuzzy
+#| msgid "Change handle"
+msgctxt "Undo"
 msgid "Change handle"
 msgstr "تغيير المقبض"
 
@@ -34023,13 +34704,14 @@ msgid "Adjust the <b>offset distance</b>"
 msgstr ""
 
 #: ../src/ui/shape-editor-knotholders.cpp:2440
+msgctxt "Undo"
 msgid "Modify textpath startOffset"
 msgstr ""
 
 #: ../src/ui/shape-editor-knotholders.cpp:2461
-#: ../src/ui/widget/textpath-popover.cpp:78
 #, fuzzy
 #| msgid "Change text parameter"
+msgctxt "Undo"
 msgid "Change textpath side"
 msgstr "تغيير عامل النص"
 
@@ -34080,18 +34762,24 @@ msgid "Select a filename for export"
 msgstr "اختر اسم ملف للتصدير"
 
 #: ../src/ui/tool/curve-drag-point.cpp:133
+#, fuzzy
+#| msgid "Drag curve"
+msgctxt "Undo"
 msgid "Drag curve"
 msgstr "جرّ المنحنى"
 
 #: ../src/ui/tool/curve-drag-point.cpp:177
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove segment"
 msgstr "إزالة الاخضر"
 
 #: ../src/ui/tool/curve-drag-point.cpp:181
-#: ../src/ui/tool/multi-path-manipulator.cpp:318
+#, fuzzy
+#| msgid "Straighten Segments"
+msgctxt "Undo"
 msgid "Straighten segments"
-msgstr ""
+msgstr "إستقامة الأضلاع"
 
 #: ../src/ui/tool/curve-drag-point.cpp:206
 #, fuzzy
@@ -34138,99 +34826,6 @@ msgid ""
 "node, click to select (more: Alt, Shift, Ctrl+Alt)"
 msgstr "اُنقر للتبديل بين مقابض التحجيم/الدوران"
 
-#: ../src/ui/tool/multi-path-manipulator.cpp:310
-msgid "Retract handles"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:310 ../src/ui/tool/node.cpp:374
-#: ../src/ui/tool/node.cpp:397
-msgid "Change node type"
-msgstr "تغيير نوع العقدة"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:320
-msgid "Make segments curves"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:328
-#: ../src/ui/tool/multi-path-manipulator.cpp:342
-msgid "Add nodes"
-msgstr "إضافة عقد"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:334
-msgid "Add extremum nodes"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:349
-msgid "Duplicate nodes"
-msgstr "استنساخ العقد"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:357
-#, fuzzy
-msgid "Copy nodes"
-msgstr "إلى العقد"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:420
-msgid "Join nodes"
-msgstr "جمع العقد"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:427
-msgid "Break nodes"
-msgstr "اِكسر عقدًا"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:442
-msgid "Delete nodes"
-msgstr "إزالة العقد"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:807
-msgid "Move nodes"
-msgstr "انقل عقدًا"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:810
-msgid "Move nodes horizontally"
-msgstr "اُنقل عقدا أفقيا"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:814
-msgid "Move nodes vertically"
-msgstr "اُنقل عقدا عموديا"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:818
-#: ../src/ui/tool/multi-path-manipulator.cpp:821
-msgid "Rotate nodes"
-msgstr "إدارة العقد"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:825
-#: ../src/ui/tool/multi-path-manipulator.cpp:831
-msgid "Scale nodes uniformly"
-msgstr "تحجيم العقد بشكل موحد"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:828
-msgid "Scale nodes"
-msgstr "تحجيم العقد"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:835
-msgid "Scale nodes horizontally"
-msgstr "تحجيم العقد أفقيًا"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:839
-msgid "Scale nodes vertically"
-msgstr "تحجيم العقد عموديا"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:843
-msgid "Skew nodes horizontally"
-msgstr "إحراف العقد أفقيًا"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:847
-msgid "Skew nodes vertically"
-msgstr "إحراف العقد عموديا"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:851
-msgid "Flip nodes horizontally"
-msgstr "اعكاس العقد أفقيًا"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:854
-msgid "Flip nodes vertically"
-msgstr "اعكاس العقد عموديا"
-
 #: ../src/ui/tool/node.cpp:336
 #, fuzzy
 msgid "Corner node handle"
@@ -34247,6 +34842,13 @@ msgstr "مقبض العقدة المتناظرة"
 #: ../src/ui/tool/node.cpp:342
 msgid "Auto-smooth node handle"
 msgstr ""
+
+#: ../src/ui/tool/node.cpp:374 ../src/ui/tool/node.cpp:397
+#, fuzzy
+#| msgid "Change node type"
+msgctxt "Undo"
+msgid "Change node type"
+msgstr "تغيير نوع العقدة"
 
 #: ../src/ui/tool/node.cpp:623
 #, fuzzy
@@ -34470,34 +35072,6 @@ msgstr "عقدة متناظرة"
 msgid "Auto-smooth node"
 msgstr ""
 
-#: ../src/ui/tool/path-manipulator.cpp:277
-msgid "Add node"
-msgstr "إضافة عقدة"
-
-#: ../src/ui/tool/path-manipulator.cpp:951
-msgid "Scale handle"
-msgstr "مقبض التحجيم"
-
-#: ../src/ui/tool/path-manipulator.cpp:975
-msgid "Rotate handle"
-msgstr "مقبض الدوران"
-
-#: ../src/ui/tool/path-manipulator.cpp:1657 ../share/ui/dialog-xml.glade:61
-msgid "Delete node"
-msgstr "إزالة العقدة"
-
-#: ../src/ui/tool/path-manipulator.cpp:1665
-msgid "Cycle node type"
-msgstr ""
-
-#: ../src/ui/tool/path-manipulator.cpp:1680
-msgid "Drag handle"
-msgstr "مقبض السحب"
-
-#: ../src/ui/tool/path-manipulator.cpp:1689
-msgid "Retract handle"
-msgstr "سحب المقبض"
-
 #: ../src/ui/tool/transform-handle-set.cpp:188
 msgctxt "Transform handle tip"
 msgid "<b>Shift+Ctrl</b>: scale uniformly about the rotation center"
@@ -34610,21 +35184,25 @@ msgid "<b>Rotation center</b>: drag to change the origin of transforms"
 msgstr ""
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:233
+msgctxt "Undo"
 msgid "Ellipse: Change radius"
 msgstr ""
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:270
+#, fuzzy
+msgctxt "Undo"
 msgid "Arc: Change start/end"
-msgstr ""
+msgstr "تغيير نوع العقدة"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:318
 #, fuzzy
+msgctxt "Undo"
 msgid "Arc: Change arc type"
 msgstr "تغيير نوع العقدة"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:365 ../src/ui/toolbar/rect-toolbar.cpp:275
 #: ../src/ui/toolbar/spiral-toolbar.cpp:204
-#: ../src/ui/toolbar/star-toolbar.cpp:438 ../share/ui/toolbar-arc.ui:32
+#: ../src/ui/toolbar/star-toolbar.cpp:441 ../share/ui/toolbar-arc.ui:32
 #: ../share/ui/toolbar-gradient.ui:16 ../share/ui/toolbar-mesh.ui:22
 #: ../share/ui/toolbar-rect.ui:30 ../share/ui/toolbar-spiral.ui:26
 #: ../share/ui/toolbar-star.ui:44
@@ -34633,13 +35211,9 @@ msgstr "<b>جديد:</b>"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:365 ../src/ui/toolbar/rect-toolbar.cpp:275
 #: ../src/ui/toolbar/spiral-toolbar.cpp:204
-#: ../src/ui/toolbar/star-toolbar.cpp:438
+#: ../src/ui/toolbar/star-toolbar.cpp:441
 msgid "<b>Change:</b>"
 msgstr "<b>تغيير:</b>"
-
-#: ../src/ui/toolbar/box3d-toolbar.cpp:181
-msgid "3D Box: Change perspective (angle of infinite axis)"
-msgstr ""
 
 #: ../src/ui/toolbar/calligraphy-toolbar.cpp:93
 #: ../src/ui/toolbar/eraser-toolbar.cpp:73
@@ -34794,26 +35368,6 @@ msgstr ""
 msgid "No preset"
 msgstr ""
 
-#: ../src/ui/toolbar/connector-toolbar.cpp:177
-msgid "Set connector type: orthogonal"
-msgstr ""
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:177
-msgid "Set connector type: polyline"
-msgstr ""
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:213
-msgid "Change connector curvature"
-msgstr ""
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:254
-msgid "Change connector spacing"
-msgstr ""
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:272
-msgid "Arrange connector network"
-msgstr "ترتيب شبكة الموصلات"
-
 #: ../src/ui/toolbar/eraser-toolbar.cpp:72
 #, fuzzy
 msgid "(no width)"
@@ -34844,18 +35398,26 @@ msgid "No stops in gradient"
 msgstr "لا نهايات في التدرّج"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:481
+#, fuzzy
+msgctxt "Undo"
 msgid "Assign gradient to object"
-msgstr ""
+msgstr "ابحث في الكائنات النصّية"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:519
 #: ../src/ui/widget/gradient-editor.cpp:325
+#, fuzzy
+#| msgid "Set gradient on stroke"
+msgctxt "Undo"
 msgid "Set gradient repeat"
-msgstr ""
+msgstr "وضع تدرّج على الحاشية"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:616
 #: ../src/ui/widget/gradient-editor.cpp:448
+#, fuzzy
+#| msgid "Change gradient stop color"
+msgctxt "Undo"
 msgid "Change gradient stop offset"
-msgstr ""
+msgstr "تغيير نهاية لون النهاية للتدرّج"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:884
 msgid "Multiple stops"
@@ -34927,6 +35489,7 @@ msgstr ""
 
 #: ../src/ui/toolbar/mesh-toolbar.cpp:381
 #, fuzzy
+msgctxt "Undo"
 msgid "Set mesh type"
 msgstr "حدد أسلوب النص"
 
@@ -34943,6 +35506,7 @@ msgstr ""
 #: ../src/ui/toolbar/page-toolbar.cpp:160
 #: ../src/ui/toolbar/page-toolbar.cpp:319
 #, fuzzy
+msgctxt "Undo"
 msgid "Resize Page"
 msgstr "يمكن تغيير الحجم"
 
@@ -34954,17 +35518,20 @@ msgstr "النص: تغيير الاتجاه"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:249
 #, fuzzy
+msgctxt "Undo"
 msgid "Relabel Page"
 msgstr "التغييرات الن_سبية"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:263
 #, fuzzy
+msgctxt "Undo"
 msgid "Edit page bleed"
 msgstr "تحديد حجم الصفحة"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:278
 #: ../src/ui/toolbar/page-toolbar.cpp:296
 #, fuzzy
+msgctxt "Undo"
 msgid "Edit page margin"
 msgstr "هوامش الصفحة"
 
@@ -35033,10 +35600,16 @@ msgid "not rounded"
 msgstr "غير مستدير"
 
 #: ../src/ui/toolbar/rect-toolbar.cpp:231
+#, fuzzy
+#| msgid "Change rectangle"
+msgctxt "Undo"
 msgid "Change rectangle"
 msgstr "غيّر المستطيل"
 
 #: ../src/ui/toolbar/select-toolbar.cpp:279
+#, fuzzy
+#| msgid "Transform by toolbar"
+msgctxt "Undo"
 msgid "Transform by toolbar"
 msgstr "تحويل بِصندوق الادوات"
 
@@ -35129,8 +35702,11 @@ msgid "starts near edge"
 msgstr "يبدأ بقرب الحافة"
 
 #: ../src/ui/toolbar/spiral-toolbar.cpp:174
+#, fuzzy
+#| msgid "Create spiral"
+msgctxt "Undo"
 msgid "Change spiral"
-msgstr ""
+msgstr "إنشاﺀ شكل حلزوني"
 
 #: ../src/ui/toolbar/spray-toolbar.cpp:93
 msgid "(narrow spray)"
@@ -35271,32 +35847,51 @@ msgstr ""
 msgid "strongly randomized"
 msgstr ""
 
-#: ../src/ui/toolbar/star-toolbar.cpp:237
+#: ../src/ui/toolbar/star-toolbar.cpp:239
+#, fuzzy
+#| msgid "Make polygon"
+msgctxt "Undo"
 msgid "Make polygon"
 msgstr "اصنع مضلّعا"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:237
+#: ../src/ui/toolbar/star-toolbar.cpp:239
+#, fuzzy
+#| msgid "Make star"
+msgctxt "Undo"
 msgid "Make star"
 msgstr "اصنع نجمة"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:270
+#: ../src/ui/toolbar/star-toolbar.cpp:273
+#, fuzzy
+#| msgid "Change number of simplify steps "
+msgctxt "Undo"
 msgid "Star: Change number of corners"
-msgstr ""
+msgstr "تغيير عدد خطوات التبسيط"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:310
+#: ../src/ui/toolbar/star-toolbar.cpp:313
+#, fuzzy
+#| msgid "Star: Change randomization"
+msgctxt "Undo"
 msgid "Star: Change spoke ratio"
-msgstr ""
+msgstr "نجمة: تغيير العشوائية"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:339
+#: ../src/ui/toolbar/star-toolbar.cpp:342
+#, fuzzy
+#| msgid "Star: Change rounding"
+msgctxt "Undo"
 msgid "Star: Change rounding"
 msgstr "نجمة: تغيير الاستدارة"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:368
+#: ../src/ui/toolbar/star-toolbar.cpp:371
+#, fuzzy
+#| msgid "Star: Change randomization"
+msgctxt "Undo"
 msgid "Star: Change randomization"
 msgstr "نجمة: تغيير العشوائية"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:416
+#: ../src/ui/toolbar/star-toolbar.cpp:419
 #, fuzzy
+msgctxt "Undo"
 msgid "Star: Reset to defaults"
 msgstr "حدّد كافتراضي:"
 
@@ -35342,7 +35937,7 @@ msgid "Font style"
 msgstr "طراز الخط"
 
 #: ../src/ui/toolbar/text-toolbar.cpp:303
-#: ../src/ui/toolbar/text-toolbar.cpp:1575
+#: ../src/ui/toolbar/text-toolbar.cpp:1569
 #: ../src/ui/widget/font-selector.cpp:38 ../src/ui/widget/font-selector.cpp:232
 #: ../share/ui/font-list.glade:418 ../share/ui/font-list.glade:620
 #: ../share/ui/object-attributes.glade:768
@@ -35353,66 +35948,103 @@ msgstr "حجم الخط"
 msgid "Font Size"
 msgstr "حجم الخط"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:507
+#: ../src/ui/toolbar/text-toolbar.cpp:503
+#, fuzzy
+#| msgid "Text: Change font family"
+msgctxt "Undo"
 msgid "Text: Change font family"
 msgstr "النص: تغيير عائلة الخط"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:571
+#: ../src/ui/toolbar/text-toolbar.cpp:567
+#, fuzzy
+#| msgid "Text: Change font size"
+msgctxt "Undo"
 msgid "Text: Change font size"
 msgstr "النص: تغيير حجم الخط"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:602
+#: ../src/ui/toolbar/text-toolbar.cpp:596
+#, fuzzy
+#| msgid "Text: Change font style"
+msgctxt "Undo"
 msgid "Text: Change font style"
 msgstr "النص: تغيير طراز النص"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:680
+#: ../src/ui/toolbar/text-toolbar.cpp:674
+#, fuzzy
+msgctxt "Undo"
 msgid "Text: Change superscript or subscript"
-msgstr ""
+msgstr "النص: تغيير ارتفاع السطر"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:842
+#: ../src/ui/toolbar/text-toolbar.cpp:836
+#, fuzzy
+#| msgid "Text: Change alignment"
+msgctxt "Undo"
 msgid "Text: Change alignment"
 msgstr "النص: تغيير المحاذاة"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:876
+#: ../src/ui/toolbar/text-toolbar.cpp:870
 #, fuzzy
+msgctxt "Undo"
 msgid "Text: Change writing mode"
 msgstr "النص: تغيير الاتجاه"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:911
+#: ../src/ui/toolbar/text-toolbar.cpp:905
+#, fuzzy
+#| msgid "Text: Change orientation"
+msgctxt "Undo"
 msgid "Text: Change orientation"
 msgstr "النص: تغيير الاتجاه"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:942
+#: ../src/ui/toolbar/text-toolbar.cpp:936
 #, fuzzy
+msgctxt "Undo"
 msgid "Text: Change direction"
 msgstr "النص: تغيير الاتجاه"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1036
+#: ../src/ui/toolbar/text-toolbar.cpp:1030
+#, fuzzy
+#| msgid "Text: Change line-height"
+msgctxt "Undo"
 msgid "Text: Change line-height"
 msgstr "النص: تغيير ارتفاع السطر"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1254
+#: ../src/ui/toolbar/text-toolbar.cpp:1248
 #, fuzzy
+msgctxt "Undo"
 msgid "Text: Change line-height unit"
 msgstr "النص: تغيير ارتفاع السطر"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1294
+#: ../src/ui/toolbar/text-toolbar.cpp:1288
+#, fuzzy
+#| msgid "Text: Change word-spacing"
+msgctxt "Undo"
 msgid "Text: Change word-spacing"
 msgstr "النص: تغيير المسافة بين الكلمات"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1319
+#: ../src/ui/toolbar/text-toolbar.cpp:1313
+#, fuzzy
+#| msgid "Text: Change letter-spacing"
+msgctxt "Undo"
 msgid "Text: Change letter-spacing"
 msgstr "النص: تغيير المسافة بين الحروف"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1349
+#: ../src/ui/toolbar/text-toolbar.cpp:1343
+#, fuzzy
+msgctxt "Undo"
 msgid "Text: Change dx (kern)"
-msgstr ""
+msgstr "النص: تغيير الاتجاه"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1377
+#: ../src/ui/toolbar/text-toolbar.cpp:1371
+#, fuzzy
+#| msgid "Text: Change rotate"
+msgctxt "Undo"
 msgid "Text: Change dy"
-msgstr ""
+msgstr "النص: تغيير الدوارن"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1405
+#: ../src/ui/toolbar/text-toolbar.cpp:1399
+#, fuzzy
+#| msgid "Text: Change rotate"
+msgctxt "Undo"
 msgid "Text: Change rotate"
 msgstr "النص: تغيير الدوارن"
 
@@ -35496,8 +36128,18 @@ msgstr ""
 "rectangle; مع <b>Shift</b> للرسم حول نقطة البداية"
 
 #: ../src/ui/tools/arc-tool.cpp:391
+#, fuzzy
+#| msgid "Create ellipse"
+msgctxt "Undo"
 msgid "Create ellipse"
 msgstr "إنشاﺀ الإهليلج"
+
+#: ../src/ui/tools/booleans-tool.cpp:107
+#, fuzzy
+#| msgid "Shapes"
+msgctxt "Undo"
+msgid "Built Shapes"
+msgstr "الأشكال"
 
 #: ../src/ui/tools/booleans-tool.cpp:116
 #, fuzzy
@@ -35511,6 +36153,9 @@ msgstr ""
 #: ../src/ui/tools/box3d-tool.cpp:296 ../src/ui/tools/box3d-tool.cpp:302
 #: ../src/ui/tools/box3d-tool.cpp:308 ../src/ui/tools/box3d-tool.cpp:314
 #: ../src/ui/tools/box3d-tool.cpp:320 ../src/ui/tools/box3d-tool.cpp:326
+#, fuzzy
+#| msgid "Change perspective (angle of PLs)"
+msgctxt "Undo"
 msgid "Change perspective (angle of PLs)"
 msgstr "تغيير المنظور (زاوية الرؤيا)"
 
@@ -35519,6 +36164,9 @@ msgid "<b>3D Box</b>; with <b>Shift</b> to extrude along the Z axis"
 msgstr "<b>صندوق ثلاثي الأبعاد</b>; مع <b>Shift</b> للقذف مع المحور ع"
 
 #: ../src/ui/tools/box3d-tool.cpp:506
+#, fuzzy
+#| msgid "Create 3D box"
+msgctxt "Undo"
 msgid "Create 3D box"
 msgstr "إنشاﺀ صندوق ثلاثي الأبعاد"
 
@@ -35544,6 +36192,9 @@ msgid "<b>Drawing</b> a calligraphic stroke"
 msgstr "<b>رسم</b> خط زخرفي"
 
 #: ../src/ui/tools/calligraphic-tool.cpp:883
+#, fuzzy
+#| msgid "Draw calligraphic stroke"
+msgctxt "Undo"
 msgid "Draw calligraphic stroke"
 msgstr "رسم حاشية تخطيط زغرفي"
 
@@ -35556,10 +36207,16 @@ msgid "Connector endpoint drag cancelled."
 msgstr ""
 
 #: ../src/ui/tools/connector-tool.cpp:712
+#, fuzzy
+#| msgid "Create connector"
+msgctxt "Undo"
 msgid "Reroute connector"
-msgstr ""
+msgstr "أنشئ موصلا"
 
 #: ../src/ui/tools/connector-tool.cpp:856
+#, fuzzy
+#| msgid "Create connector"
+msgctxt "Undo"
 msgid "Create connector"
 msgstr "أنشئ موصلا"
 
@@ -35579,15 +36236,22 @@ msgstr ""
 msgid "Select <b>at least one non-connector object</b>."
 msgstr ""
 
-#: ../src/ui/tools/connector-tool.cpp:1232 ../share/ui/toolbar-connector.ui:30
+#: ../src/ui/tools/connector-tool.cpp:1232
+#, fuzzy
+msgctxt "Undo"
 msgid "Make connectors avoid selected objects"
-msgstr ""
+msgstr "إضافة ضجيج عشوائي إلى الصور(ة) النُقطيَّة المُحَدَّدَة"
 
-#: ../src/ui/tools/connector-tool.cpp:1233 ../share/ui/toolbar-connector.ui:45
+#: ../src/ui/tools/connector-tool.cpp:1233
+#, fuzzy
+msgctxt "Undo"
 msgid "Make connectors ignore selected objects"
-msgstr ""
+msgstr "إضافة ضجيج عشوائي إلى الصور(ة) النُقطيَّة المُحَدَّدَة"
 
 #: ../src/ui/tools/dropper-tool.cpp:271
+#, fuzzy
+#| msgid "Set picked color"
+msgctxt "Undo"
 msgid "Set picked color"
 msgstr "حدد اللون المختار"
 
@@ -35621,6 +36285,9 @@ msgid "<b>Drawing</b> an eraser stroke"
 msgstr ""
 
 #: ../src/ui/tools/eraser-tool.cpp:426
+#, fuzzy
+#| msgid "Draw eraser stroke"
+msgctxt "Undo"
 msgid "Draw eraser stroke"
 msgstr "رسم حاشية الممحاة"
 
@@ -35701,10 +36368,16 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/tools/flood-tool.cpp:1004 ../src/ui/tools/flood-tool.cpp:1131
+#, fuzzy
+#| msgid "Fill bounded area"
+msgctxt "Undo"
 msgid "Fill bounded area"
 msgstr "ملﺀ المنطقة المحدودة"
 
 #: ../src/ui/tools/flood-tool.cpp:1021
+#, fuzzy
+#| msgid "Set style on object"
+msgctxt "Undo"
 msgid "Set style on object"
 msgstr "حدد الطراز على الكائن"
 
@@ -35721,6 +36394,9 @@ msgid "Closing path."
 msgstr "إغلاق المسار"
 
 #: ../src/ui/tools/freehand-base.cpp:797
+#, fuzzy
+#| msgid "Draw path"
+msgctxt "Undo"
 msgid "Draw path"
 msgstr "رسم مسار"
 
@@ -35729,6 +36405,9 @@ msgid "Creating single dot"
 msgstr "إنشاﺀ نقطة واحدة"
 
 #: ../src/ui/tools/freehand-base.cpp:930
+#, fuzzy
+#| msgid "Create single dot"
+msgctxt "Undo"
 msgid "Create single dot"
 msgstr "أنشئ نقطة واحدة"
 
@@ -35803,10 +36482,16 @@ msgstr[4] "<b>لا</b> مقابض تدرّج محددة من مجموع %d في 
 msgstr[5] "<b>لا</b> مقابض تدرّج محددة من مجموع %d في %d كائن محدد"
 
 #: ../src/ui/tools/gradient-tool.cpp:387
+#, fuzzy
+#| msgid "Simplify gradient"
+msgctxt "Undo"
 msgid "Simplify gradient"
 msgstr "تبسيط التدرّج"
 
 #: ../src/ui/tools/gradient-tool.cpp:437
+#, fuzzy
+#| msgid "Create default gradient"
+msgctxt "Undo"
 msgid "Create default gradient"
 msgstr "إنشاﺀ التدّرج الافتراضي"
 
@@ -35858,19 +36543,23 @@ msgid "Base"
 msgstr ""
 
 #: ../src/ui/tools/measure-tool.cpp:675
+msgctxt "Undo"
 msgid "Add guides from measure tool"
 msgstr ""
 
 #: ../src/ui/tools/measure-tool.cpp:690
+msgctxt "Undo"
 msgid "Keep last measure on the canvas, for reference"
 msgstr ""
 
 #: ../src/ui/tools/measure-tool.cpp:709
 #, fuzzy
+msgctxt "Undo"
 msgid "Convert measure to items"
 msgstr "تحويل الحاشية إلى مسار"
 
 #: ../src/ui/tools/measure-tool.cpp:752
+msgctxt "Undo"
 msgid "Add global measure line"
 msgstr ""
 
@@ -36001,41 +36690,54 @@ msgstr[4] ""
 msgstr[5] ""
 
 #: ../src/ui/tools/mesh-tool.cpp:225
+msgctxt "Undo"
 msgid "Split mesh row/column"
 msgstr ""
 
 #: ../src/ui/tools/mesh-tool.cpp:312
+#, fuzzy
+msgctxt "Undo"
 msgid "Toggled mesh path type."
-msgstr ""
+msgstr "حدد أسلوب النص"
 
 #: ../src/ui/tools/mesh-tool.cpp:317
+msgctxt "Undo"
 msgid "Approximated arc for mesh side."
 msgstr ""
 
 #: ../src/ui/tools/mesh-tool.cpp:322
+msgctxt "Undo"
 msgid "Toggled mesh tensors."
 msgstr ""
 
 #: ../src/ui/tools/mesh-tool.cpp:327
+#, fuzzy
+msgctxt "Undo"
 msgid "Smoothed mesh corner color."
-msgstr ""
+msgstr "_زوايا ناعمة"
 
 #: ../src/ui/tools/mesh-tool.cpp:332
+#, fuzzy
+#| msgid "Pick the hue of the color"
+msgctxt "Undo"
 msgid "Picked mesh corner color."
-msgstr ""
+msgstr "التقاط درجة اللون "
 
 #: ../src/ui/tools/mesh-tool.cpp:337
 #, fuzzy
+msgctxt "Undo"
 msgid "Inserted new row or column."
 msgstr "صفّ وعمود المسار المُضاف"
 
 #: ../src/ui/tools/mesh-tool.cpp:399
 #, fuzzy
+msgctxt "Undo"
 msgid "Fit mesh inside bounding box"
 msgstr "علبة إحاطة هندسية"
 
 #: ../src/ui/tools/mesh-tool.cpp:879
 #, fuzzy
+msgctxt "Undo"
 msgid "Create mesh"
 msgstr "إنشاﺀ التدّرج الافتراضي"
 
@@ -36116,7 +36818,7 @@ msgctxt "Node tool tip"
 msgid "Drag to select objects to edit"
 msgstr "اسحب لتحديد الكائنات للتحرير"
 
-#: ../src/ui/tools/pages-tool.cpp:54 ../src/ui/tools/pages-tool.cpp:260
+#: ../src/ui/tools/pages-tool.cpp:54
 #, fuzzy
 msgid "Resize page"
 msgstr "يمكن تغيير الحجم"
@@ -36135,8 +36837,34 @@ msgstr "أوفست اللون السماوي"
 #: ../src/ui/tools/pages-tool.cpp:234
 #, fuzzy
 #| msgid "Magenta offset"
+msgctxt "Undo"
 msgid "Move page offset"
 msgstr "أوفست اللون الأرجواني"
+
+#: ../src/ui/tools/pages-tool.cpp:260
+#, fuzzy
+msgctxt "Undo"
+msgid "Resize page"
+msgstr "يمكن تغيير الحجم"
+
+#: ../src/ui/tools/pages-tool.cpp:295
+#, fuzzy
+msgctxt "Undo"
+msgid "Adjust page margin"
+msgstr "هوامش الصفحة"
+
+#: ../src/ui/tools/pages-tool.cpp:412
+#, fuzzy
+#| msgid "Magenta offset"
+msgctxt "Undo"
+msgid "Move page position"
+msgstr "أوفست اللون الأرجواني"
+
+#: ../src/ui/tools/pages-tool.cpp:416
+#, fuzzy
+msgctxt "Undo"
+msgid "Create new drawn page"
+msgstr "إنشاء طبقة جديدة"
 
 #: ../src/ui/tools/pen-tool.cpp:146 ../src/ui/tools/pencil-tool.cpp:482
 msgid "Drawing cancelled"
@@ -36297,6 +37025,9 @@ msgstr ""
 "rectangle; مع <b>Shift</b> للرسم حول نقطة البداية"
 
 #: ../src/ui/tools/rect-tool.cpp:391
+#, fuzzy
+#| msgid "Create rectangle"
+msgctxt "Undo"
 msgid "Create rectangle"
 msgstr "إنشاﺀ مستطيل"
 
@@ -36429,6 +37160,9 @@ msgstr ""
 "<b>شكل حلزوني</b>: شعاع %s, زاوية %5g&#176;; مع <b>Ctrl</b> زاوية الجذب"
 
 #: ../src/ui/tools/spiral-tool.cpp:344
+#, fuzzy
+#| msgid "Create spiral"
+msgctxt "Undo"
 msgid "Create spiral"
 msgstr "إنشاﺀ شكل حلزوني"
 
@@ -36473,14 +37207,23 @@ msgid "<b>Nothing selected!</b> Select objects to spray."
 msgstr "<b>لا شيء محدد!</b> حدد كائنات للرش."
 
 #: ../src/ui/tools/spray-tool.cpp:1300
+#, fuzzy
+#| msgid "Spray with copies"
+msgctxt "Undo"
 msgid "Spray with copies"
 msgstr "رشّ بالنُسخ"
 
 #: ../src/ui/tools/spray-tool.cpp:1303
+#, fuzzy
+#| msgid "Spray with clones"
+msgctxt "Undo"
 msgid "Spray with clones"
 msgstr "رشّ بالمستنسخات"
 
 #: ../src/ui/tools/spray-tool.cpp:1306
+#, fuzzy
+#| msgid "Spray in single path"
+msgctxt "Undo"
 msgid "Spray in single path"
 msgstr "رشّ في مسار واحد"
 
@@ -36501,10 +37244,23 @@ msgid ""
 msgstr "<b>نجمة</b>: شعاع %s, زاوية %5g&#176;; مع <b>Ctrl</b> لزاوية الجذب"
 
 #: ../src/ui/tools/star-tool.cpp:357
+#, fuzzy
+#| msgid "Create star"
+msgctxt "Undo"
 msgid "Create star"
 msgstr "إنشاﺀ نجمة"
 
+#: ../src/ui/tools/text-tool.cpp:165
+#, fuzzy
+#| msgid "Delete text"
+msgctxt "Undo"
+msgid "Delete text"
+msgstr "إزالة النص"
+
 #: ../src/ui/tools/text-tool.cpp:277
+#, fuzzy
+#| msgid "Create text"
+msgctxt "Undo"
 msgid "Create text"
 msgstr "إنشاﺀ نص"
 
@@ -36513,6 +37269,9 @@ msgid "Non-printable character"
 msgstr "حرف لا يمكن طباعته"
 
 #: ../src/ui/tools/text-tool.cpp:317
+#, fuzzy
+#| msgid "Insert Unicode character"
+msgctxt "Undo"
 msgid "Insert Unicode character"
 msgstr "أدخل حرف يونيكود"
 
@@ -36547,6 +37306,9 @@ msgid "Flowed text is created."
 msgstr "تم إنشاﺀ النص المنساب"
 
 #: ../src/ui/tools/text-tool.cpp:571
+#, fuzzy
+#| msgid "Create flowed text"
+msgctxt "Undo"
 msgid "Create flowed text"
 msgstr "إنشاﺀ النص المنساب"
 
@@ -36565,66 +37327,111 @@ msgid "No-break space"
 msgstr ""
 
 #: ../src/ui/tools/text-tool.cpp:710
+#, fuzzy
+#| msgid "Insert new stop"
+msgctxt "Undo"
 msgid "Insert no-break space"
-msgstr ""
+msgstr "أضف نهاية جديدة"
 
 #: ../src/ui/tools/text-tool.cpp:759
+#, fuzzy
+#| msgid "Make bold"
+msgctxt "Undo"
 msgid "Make bold"
 msgstr "غليظ"
 
 #: ../src/ui/tools/text-tool.cpp:789
+#, fuzzy
+#| msgid "Make italic"
+msgctxt "Undo"
 msgid "Make italic"
 msgstr "مائل"
 
 #: ../src/ui/tools/text-tool.cpp:832
+#, fuzzy
+#| msgid "New line"
+msgctxt "Undo"
 msgid "New line"
 msgstr "سطر جديد"
 
 #: ../src/ui/tools/text-tool.cpp:874
+#, fuzzy
+#| msgid "Backspace"
+msgctxt "Undo"
 msgid "Backspace"
 msgstr "فراغ إلى الوراﺀ"
 
 #: ../src/ui/tools/text-tool.cpp:927
+#, fuzzy
+msgctxt "Undo"
 msgid "Kern to the left"
-msgstr ""
+msgstr "وحدة الطول:"
 
 #: ../src/ui/tools/text-tool.cpp:954
+#, fuzzy
+#| msgid "Left to right"
+msgctxt "Undo"
 msgid "Kern to the right"
-msgstr ""
+msgstr "من اليسار إلى اليمين"
 
 #: ../src/ui/tools/text-tool.cpp:981
+msgctxt "Undo"
 msgid "Kern up"
 msgstr ""
 
 #: ../src/ui/tools/text-tool.cpp:1008
+#, fuzzy
+#| msgid "_Kerning"
+msgctxt "Undo"
 msgid "Kern down"
-msgstr ""
+msgstr "_تداخل"
 
 #: ../src/ui/tools/text-tool.cpp:1092
-msgid "Rotate counterclockwise"
+#, fuzzy
+#| msgid "Rotate counterclockwise"
+msgctxt "Undo"
+msgid "Rotate counter-clockwise"
 msgstr "إدارة عكس عقارب الساعة"
 
 #: ../src/ui/tools/text-tool.cpp:1113
+#, fuzzy
+#| msgid "Rotate clockwise"
+msgctxt "Undo"
 msgid "Rotate clockwise"
 msgstr "إدارة مع عقارب الساعة"
 
 #: ../src/ui/tools/text-tool.cpp:1131
+#, fuzzy
+#| msgid "Contract line spacing"
+msgctxt "Undo"
 msgid "Contract line spacing"
 msgstr "تقليص تباعد الأسطر"
 
 #: ../src/ui/tools/text-tool.cpp:1138
+#, fuzzy
+#| msgid "Contract letter spacing"
+msgctxt "Undo"
 msgid "Contract letter spacing"
 msgstr "تقليص تباعد الأسطر"
 
 #: ../src/ui/tools/text-tool.cpp:1157
+#, fuzzy
+#| msgid "Expand line spacing"
+msgctxt "Undo"
 msgid "Expand line spacing"
 msgstr "توسيع تباعد الأسطر"
 
 #: ../src/ui/tools/text-tool.cpp:1164
+#, fuzzy
+#| msgid "Expand letter spacing"
+msgctxt "Undo"
 msgid "Expand letter spacing"
 msgstr "توسيع تباعد الأسطر"
 
 #: ../src/ui/tools/text-tool.cpp:1299
+#, fuzzy
+#| msgid "Paste text"
+msgctxt "Undo"
 msgid "Paste text"
 msgstr "لصق النص"
 
@@ -36884,54 +37691,80 @@ msgid "<b>Nothing selected!</b> Select objects to tweak."
 msgstr ""
 
 #: ../src/ui/tools/tweak-tool.cpp:1102
+#, fuzzy
+msgctxt "Undo"
 msgid "Move tweak"
-msgstr ""
+msgstr "نقل المسار للأعلى"
 
 #: ../src/ui/tools/tweak-tool.cpp:1105
+#, fuzzy
+msgctxt "Undo"
 msgid "Move in/out tweak"
-msgstr ""
+msgstr "نقل المسار للأعلى"
 
 #: ../src/ui/tools/tweak-tool.cpp:1108
+#, fuzzy
+msgctxt "Undo"
 msgid "Move jitter tweak"
-msgstr ""
+msgstr "نقل المسار للأعلى"
 
 #: ../src/ui/tools/tweak-tool.cpp:1111
+#, fuzzy
+msgctxt "Undo"
 msgid "Scale tweak"
-msgstr ""
+msgstr "تحجيم"
 
 #: ../src/ui/tools/tweak-tool.cpp:1114
+#, fuzzy
+#| msgid "Rotate mode"
+msgctxt "Undo"
 msgid "Rotate tweak"
-msgstr ""
+msgstr "نمط التدوير"
 
 #: ../src/ui/tools/tweak-tool.cpp:1117
+#, fuzzy
+#| msgid "Duplicate/delete mode"
+msgctxt "Undo"
 msgid "Duplicate/delete tweak"
-msgstr ""
+msgstr "نمط النسخ/ الحذف"
 
 #: ../src/ui/tools/tweak-tool.cpp:1120
+msgctxt "Undo"
 msgid "Push path tweak"
 msgstr ""
 
 #: ../src/ui/tools/tweak-tool.cpp:1123
+msgctxt "Undo"
 msgid "Shrink/grow path tweak"
 msgstr ""
 
 #: ../src/ui/tools/tweak-tool.cpp:1126
+msgctxt "Undo"
 msgid "Attract/repel path tweak"
 msgstr ""
 
 #: ../src/ui/tools/tweak-tool.cpp:1129
+msgctxt "Undo"
 msgid "Roughen path tweak"
 msgstr ""
 
 #: ../src/ui/tools/tweak-tool.cpp:1132
+#, fuzzy
+#| msgid "Color and alpha"
+msgctxt "Undo"
 msgid "Color paint tweak"
-msgstr ""
+msgstr "لون وألفا"
 
 #: ../src/ui/tools/tweak-tool.cpp:1135
+#, fuzzy
+msgctxt "Undo"
 msgid "Color jitter tweak"
-msgstr ""
+msgstr "الأ_لوان:"
 
 #: ../src/ui/tools/tweak-tool.cpp:1138
+#, fuzzy
+#| msgid "Blur tweak"
+msgctxt "Undo"
 msgid "Blur tweak"
 msgstr "تطويع التغبيش"
 
@@ -36956,6 +37789,9 @@ msgid "Display options"
 msgstr "_وحدات العَرض:"
 
 #: ../src/ui/widget/canvas-grid.cpp:657
+#, fuzzy
+#| msgid "Create guide"
+msgctxt "Undo"
 msgid "Create guide"
 msgstr "إنشاﺀ معلًم"
 
@@ -37054,6 +37890,12 @@ msgstr "ملاحظة:"
 msgid "Select a template"
 msgstr "اختر ملفا لاستيراده"
 
+#: ../src/ui/widget/entity-entry.cpp:129 ../src/ui/widget/entity-entry.cpp:203
+#, fuzzy
+msgctxt "Undo"
+msgid "Document metadata updated"
+msgstr "تنظيف المستند"
+
 #: ../src/ui/widget/export-lists.cpp:156
 #, fuzzy
 msgid "Add Export"
@@ -37067,84 +37909,6 @@ msgstr ""
 #, fuzzy
 msgid "Format"
 msgstr "الصيغة:"
-
-#: ../src/ui/widget/fill-style.cpp:306 ../src/ui/widget/paint-attribute.cpp:316
-msgid "Change fill rule"
-msgstr "تغيير قاعدة الملء"
-
-#: ../src/ui/widget/fill-style.cpp:379 ../src/ui/widget/fill-style.cpp:458
-#: ../src/ui/widget/paint-attribute.cpp:352
-msgid "Set fill color"
-msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:379 ../src/ui/widget/fill-style.cpp:458
-#: ../src/ui/widget/paint-attribute.cpp:352
-msgid "Set stroke color"
-msgstr "ضبط لون الحاشية"
-
-#: ../src/ui/widget/fill-style.cpp:449 ../src/ui/widget/paint-attribute.cpp:304
-#: ../src/ui/widget/selected-style.cpp:282
-msgid "Remove fill"
-msgstr "إزالة الملﺀ"
-
-#: ../src/ui/widget/fill-style.cpp:449 ../src/ui/widget/paint-attribute.cpp:304
-#: ../src/ui/widget/selected-style.cpp:290
-msgid "Remove stroke"
-msgstr "إزالة الحاشية"
-
-#: ../src/ui/widget/fill-style.cpp:532 ../src/ui/widget/paint-attribute.cpp:394
-msgid "Set gradient on fill"
-msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:532 ../src/ui/widget/paint-attribute.cpp:394
-msgid "Set gradient on stroke"
-msgstr "وضع تدرّج على الحاشية"
-
-#: ../src/ui/widget/fill-style.cpp:628 ../src/ui/widget/paint-attribute.cpp:406
-#, fuzzy
-msgid "Set mesh on fill"
-msgstr "صورة التّعبئة"
-
-#: ../src/ui/widget/fill-style.cpp:628 ../src/ui/widget/paint-attribute.cpp:406
-#, fuzzy
-msgid "Set mesh on stroke"
-msgstr "وضع نموذج على الحاشية"
-
-#: ../src/ui/widget/fill-style.cpp:748 ../src/ui/widget/paint-attribute.cpp:370
-#: ../src/ui/widget/paint-attribute.cpp:382
-msgid "Set pattern on fill"
-msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:748 ../src/ui/widget/paint-attribute.cpp:370
-#: ../src/ui/widget/paint-attribute.cpp:382
-msgid "Set pattern on stroke"
-msgstr "وضع نموذج على الحاشية"
-
-#: ../src/ui/widget/fill-style.cpp:781 ../src/ui/widget/paint-attribute.cpp:467
-#: ../src/ui/widget/selected-style.cpp:67
-#: ../src/ui/widget/selected-style.cpp:298
-#: ../src/ui/widget/style-swatch.cpp:250
-msgid "Unset fill"
-msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:781 ../src/ui/widget/paint-attribute.cpp:467
-#: ../src/ui/widget/selected-style.cpp:68
-#: ../src/ui/widget/selected-style.cpp:314
-#: ../src/ui/widget/style-swatch.cpp:250
-msgid "Unset stroke"
-msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:790
-#, fuzzy
-#| msgid "Set fill"
-msgid "Set fill"
-msgstr "تحديد الطلاﺀ"
-
-#: ../src/ui/widget/fill-style.cpp:790
-#, fuzzy
-#| msgid "Set stroke"
-msgid "Set stroke"
-msgstr "تحديد الحاشية"
 
 #: ../src/ui/widget/filter-effect-chooser.cpp:26
 #, fuzzy
@@ -38408,8 +39172,16 @@ msgstr "منعكس"
 #: ../src/ui/widget/gradient-editor.cpp:301
 #, fuzzy
 #| msgid "Rename gradient"
+msgctxt "Undo"
 msgid "Rotate gradient"
 msgstr "أعِد تسمية التدرّج"
+
+#: ../src/ui/widget/gradient-editor.cpp:310
+#, fuzzy
+#| msgid "Reverse gradient"
+msgctxt "Undo"
+msgid "Reverse gradient"
+msgstr "تدرّج معكوس"
 
 #: ../src/ui/widget/gradient-selector.cpp:63
 #: ../src/ui/widget/gradient-selector.cpp:187
@@ -38429,12 +39201,20 @@ msgstr "إزالة قطعة مستقيمة"
 msgid "Edit gradient"
 msgstr "حرّر التدرّج"
 
+#: ../src/ui/widget/gradient-selector.cpp:152
+#: ../share/ui/dialog-swatches.glade:129
+msgid "Delete swatch"
+msgstr ""
+
 #: ../src/ui/widget/gradient-selector.cpp:176
 #: ../src/ui/widget/paint-selector.cpp:154
 msgid "Swatch"
 msgstr "قطعة"
 
 #: ../src/ui/widget/gradient-selector.cpp:210
+#, fuzzy
+#| msgid "Rename gradient"
+msgctxt "Undo"
 msgid "Rename gradient"
 msgstr "أعِد تسمية التدرّج"
 
@@ -38458,26 +39238,31 @@ msgstr "بدّل الحالة"
 
 #: ../src/ui/widget/image-properties.cpp:74
 #, fuzzy
+msgctxt "Undo"
 msgid "Change image"
 msgstr "بدّل الحالة"
 
 #: ../src/ui/widget/image-properties.cpp:88
 #, fuzzy
+msgctxt "Undo"
 msgid "Set image rendering option"
 msgstr "نمط تجسيد الصّورة:"
 
 #: ../src/ui/widget/image-properties.cpp:96
 #, fuzzy
+msgctxt "Undo"
 msgid "Preserve image aspect ratio"
 msgstr "تبسيط الصورة"
 
 #: ../src/ui/widget/image-properties.cpp:145
 #, fuzzy
+msgctxt "Undo"
 msgid "Embed image"
 msgstr "تضمين الصور"
 
 #: ../src/ui/widget/image-properties.cpp:159
 #, fuzzy
+msgctxt "Undo"
 msgid "Set image DPI"
 msgstr "اعكس الصورة"
 
@@ -38514,18 +39299,30 @@ msgid "Lock or unlock current layer"
 msgstr "قفل أو إلغاء قفل الطبقة الحالية"
 
 #: ../src/ui/widget/layer-selector.cpp:208
+#, fuzzy
+#| msgid "Lock layer"
+msgctxt "Undo"
 msgid "Lock layer"
 msgstr "إقفال الطبقة"
 
 #: ../src/ui/widget/layer-selector.cpp:208
+#, fuzzy
+#| msgid "Unlock layer"
+msgctxt "Undo"
 msgid "Unlock layer"
 msgstr "فتح قفل الطبقة"
 
 #: ../src/ui/widget/layer-selector.cpp:217
+#, fuzzy
+#| msgid "Hide layer"
+msgctxt "Undo"
 msgid "Hide layer"
 msgstr "إخفاﺀ الطبقة"
 
 #: ../src/ui/widget/layer-selector.cpp:217
+#, fuzzy
+#| msgid "Unhide layer"
+msgctxt "Undo"
 msgid "Unhide layer"
 msgstr "إظهار الطبقة"
 
@@ -38541,6 +39338,7 @@ msgstr "أخرى"
 
 #: ../src/ui/widget/licensor.cpp:71
 #, fuzzy
+msgctxt "Undo"
 msgid "Document license updated"
 msgstr "تنظيف المستند"
 
@@ -38616,16 +39414,6 @@ msgstr "التقاط درجة تشبع اللون"
 msgid "lock hue angles for colors set"
 msgstr ""
 
-#: ../src/ui/widget/object-composite-settings.cpp:124
-#, fuzzy
-msgid "Change blur/blend filter"
-msgstr "تغيير التغبيش"
-
-#: ../src/ui/widget/object-composite-settings.cpp:185
-#, fuzzy
-msgid "Change isolation"
-msgstr "تغيير تعريف اللون"
-
 #. TRANSLATORS: "US" is an abbreviation for United States.
 #: ../src/ui/widget/page-properties.cpp:55
 msgid "US"
@@ -38647,6 +39435,11 @@ msgstr "أخرى"
 #, fuzzy
 msgid "Border and shadow color"
 msgstr "لون ال_حدود:"
+
+#: ../src/ui/widget/page-properties.cpp:151
+#, fuzzy
+msgid "Desk color"
+msgstr "لون جديد"
 
 #: ../src/ui/widget/page-selector.cpp:32
 #, fuzzy
@@ -38678,118 +39471,234 @@ msgid "Stroke"
 msgstr "حاشية"
 
 #: ../src/ui/widget/paint-attribute.cpp:98
+#, fuzzy
+#| msgid "Hide object"
+msgctxt "Undo"
 msgid "Hide object"
 msgstr "إخفاﺀ الكائن"
 
 #: ../src/ui/widget/paint-attribute.cpp:98
+#, fuzzy
+#| msgid "Unhide object"
+msgctxt "Undo"
 msgid "Unhide object"
 msgstr "إظهار الكائن"
 
 #: ../src/ui/widget/paint-attribute.cpp:219
-#: ../src/ui/widget/paint-attribute.cpp:228
+#: ../src/ui/widget/paint-attribute.cpp:231
 #, fuzzy
+msgctxt "Undo"
 msgid "Set swatch on fill"
 msgstr "صورة التّعبئة"
 
 #: ../src/ui/widget/paint-attribute.cpp:219
-#: ../src/ui/widget/paint-attribute.cpp:228
+#: ../src/ui/widget/paint-attribute.cpp:231
 #, fuzzy
+msgctxt "Undo"
 msgid "Set swatch on stroke"
 msgstr "وضع نموذج على الحاشية"
 
 #: ../src/ui/widget/paint-attribute.cpp:224
 #: ../src/ui/widget/swatch-selector.cpp:64
-msgid "Change swatch color"
-msgstr ""
-
-#: ../src/ui/widget/paint-attribute.cpp:237
 #, fuzzy
+#| msgid "Change gradient stop color"
+msgctxt "Undo"
+msgid "Change swatch color"
+msgstr "تغيير نهاية لون النهاية للتدرّج"
+
+#: ../src/ui/widget/paint-attribute.cpp:242
+#, fuzzy
+msgctxt "Undo"
 msgid "Rename swatch"
 msgstr "قطعة"
 
-#: ../src/ui/widget/paint-attribute.cpp:269 ../share/ui/paint-inherit.ui:57
+#: ../src/ui/widget/paint-attribute.cpp:274 ../share/ui/paint-inherit.ui:57
 #, fuzzy
 #| msgid "Fill Paint"
 msgid "Fill paint"
 msgstr "ملﺀ بالطلاﺀ"
 
-#: ../src/ui/widget/paint-attribute.cpp:269 ../share/ui/paint-inherit.ui:66
+#: ../src/ui/widget/paint-attribute.cpp:274 ../share/ui/paint-inherit.ui:66
 #, fuzzy
 #| msgid "Stroke _paint"
 msgid "Stroke paint"
 msgstr "_طلاﺀ الحاشية"
 
-#: ../src/ui/widget/paint-attribute.cpp:280
+#: ../src/ui/widget/paint-attribute.cpp:285
 #, fuzzy
 #| msgid "Add filter"
 msgid "Add fill"
 msgstr "أضف مرشّحا"
 
-#: ../src/ui/widget/paint-attribute.cpp:280
+#: ../src/ui/widget/paint-attribute.cpp:285
 #, fuzzy
 #| msgid "Add stop"
 msgid "Add stroke"
 msgstr "أضف نهاية"
 
-#: ../src/ui/widget/paint-attribute.cpp:281
+#: ../src/ui/widget/paint-attribute.cpp:286
 #, fuzzy
 #| msgctxt "Fill and stroke"
 #| msgid "No stroke"
 msgid "No stroke"
 msgstr "دون حاشية"
 
-#: ../src/ui/widget/paint-attribute.cpp:456
+#: ../src/ui/widget/paint-attribute.cpp:309
+#: ../src/ui/widget/selected-style.cpp:282
+#, fuzzy
+#| msgid "Remove fill"
+msgctxt "Undo"
+msgid "Remove fill"
+msgstr "إزالة الملﺀ"
+
+#: ../src/ui/widget/paint-attribute.cpp:309
+#: ../src/ui/widget/selected-style.cpp:290
+#, fuzzy
+#| msgid "Remove stroke"
+msgctxt "Undo"
+msgid "Remove stroke"
+msgstr "إزالة الحاشية"
+
+#: ../src/ui/widget/paint-attribute.cpp:321
+#, fuzzy
+#| msgid "Change fill rule"
+msgctxt "Undo"
+msgid "Change fill rule"
+msgstr "تغيير قاعدة الملء"
+
+#: ../src/ui/widget/paint-attribute.cpp:357
+#, fuzzy
+#| msgid "Set fill color to none"
+msgctxt "Undo"
+msgid "Set fill color"
+msgstr "تحديد لون الطلاﺀ إلى لا شئ"
+
+#: ../src/ui/widget/paint-attribute.cpp:357
+#, fuzzy
+#| msgid "Set stroke color"
+msgctxt "Undo"
+msgid "Set stroke color"
+msgstr "ضبط لون الحاشية"
+
+#: ../src/ui/widget/paint-attribute.cpp:375
+#: ../src/ui/widget/paint-attribute.cpp:387
+#, fuzzy
+msgctxt "Undo"
+msgid "Set pattern on fill"
+msgstr "صورة التّعبئة"
+
+#: ../src/ui/widget/paint-attribute.cpp:375
+#: ../src/ui/widget/paint-attribute.cpp:387
+#, fuzzy
+#| msgid "Set pattern on stroke"
+msgctxt "Undo"
+msgid "Set pattern on stroke"
+msgstr "وضع نموذج على الحاشية"
+
+#: ../src/ui/widget/paint-attribute.cpp:399
+#, fuzzy
+#| msgid "Set gradient on stroke"
+msgctxt "Undo"
+msgid "Set gradient on fill"
+msgstr "وضع تدرّج على الحاشية"
+
+#: ../src/ui/widget/paint-attribute.cpp:399
+#, fuzzy
+#| msgid "Set gradient on stroke"
+msgctxt "Undo"
+msgid "Set gradient on stroke"
+msgstr "وضع تدرّج على الحاشية"
+
+#: ../src/ui/widget/paint-attribute.cpp:411
+#, fuzzy
+msgctxt "Undo"
+msgid "Set mesh on fill"
+msgstr "صورة التّعبئة"
+
+#: ../src/ui/widget/paint-attribute.cpp:411
+#, fuzzy
+msgctxt "Undo"
+msgid "Set mesh on stroke"
+msgstr "وضع نموذج على الحاشية"
+
+#: ../src/ui/widget/paint-attribute.cpp:461
 #, fuzzy
 #| msgid "Invert fill"
+msgctxt "Undo"
 msgid "Inherit fill"
 msgstr "عكس الملﺀ"
 
-#: ../src/ui/widget/paint-attribute.cpp:456
+#: ../src/ui/widget/paint-attribute.cpp:461
 #, fuzzy
 #| msgid "Invert stroke"
+msgctxt "Undo"
 msgid "Inherit stroke"
 msgstr "عكس الحاشية"
 
-#: ../src/ui/widget/paint-attribute.cpp:492
+#: ../src/ui/widget/paint-attribute.cpp:472
+#: ../src/ui/widget/selected-style.cpp:298
+#, fuzzy
+msgctxt "Undo"
+msgid "Unset fill"
+msgstr "إدراج مسار"
+
+#: ../src/ui/widget/paint-attribute.cpp:472
+#: ../src/ui/widget/selected-style.cpp:314
+#, fuzzy
+#| msgid "Set stroke"
+msgctxt "Undo"
+msgid "Unset stroke"
+msgstr "تحديد الحاشية"
+
+#: ../src/ui/widget/paint-attribute.cpp:497
 #, fuzzy
 #| msgid "Fill opacity:"
+msgctxt "Undo"
 msgid "Set fill opacity"
 msgstr "تعبئة العتامة:"
 
-#: ../src/ui/widget/paint-attribute.cpp:492
+#: ../src/ui/widget/paint-attribute.cpp:497
 #, fuzzy
 #| msgid "Stroke opacity:"
+msgctxt "Undo"
 msgid "Set stroke opacity"
 msgstr "عتامة الحاشية:"
 
-#: ../src/ui/widget/paint-attribute.cpp:628
+#: ../src/ui/widget/paint-attribute.cpp:633
 #, fuzzy
+msgctxt "Undo"
 msgid "Set marker"
 msgstr "تحديد حجم الصفحة"
 
-#: ../src/ui/widget/paint-attribute.cpp:660
+#: ../src/ui/widget/paint-attribute.cpp:665
 #: ../src/ui/widget/stroke-style.cpp:985
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke width"
 msgstr "تحجيم عرض الحاشية"
 
-#: ../src/ui/widget/paint-attribute.cpp:674
+#: ../src/ui/widget/paint-attribute.cpp:679
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke unit"
 msgstr "تحجيم عرض الحاشية"
 
-#: ../src/ui/widget/paint-attribute.cpp:696
+#: ../src/ui/widget/paint-attribute.cpp:701
 #: ../src/ui/widget/stroke-style.cpp:1098
+#, fuzzy
+#| msgid "Set stroke style"
+msgctxt "Undo"
 msgid "Set stroke style"
 msgstr "ضبط طراز الحاشية"
 
-#: ../src/ui/widget/paint-attribute.cpp:704
+#: ../src/ui/widget/paint-attribute.cpp:709
 #: ../src/ui/widget/stroke-style.cpp:1049
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke miter"
 msgstr "ضبط طراز الحاشية"
 
-#: ../src/ui/widget/paint-attribute.cpp:710
+#: ../src/ui/widget/paint-attribute.cpp:715
 #: ../src/ui/widget/selected-style.cpp:903
 #: ../src/ui/widget/stroke-style.cpp:257 ../src/ui/widget/style-swatch.cpp:259
 #: ../src/ui/widget/style-swatch.cpp:262
@@ -38797,30 +39706,35 @@ msgstr "ضبط طراز الحاشية"
 msgid "Hairline"
 msgstr "(خط رفيع)"
 
-#: ../src/ui/widget/paint-attribute.cpp:758
+#: ../src/ui/widget/paint-attribute.cpp:763
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke dash pattern"
 msgstr "تحديد الحاشية"
 
-#: ../src/ui/widget/paint-attribute.cpp:787
+#: ../src/ui/widget/paint-attribute.cpp:792
 #, fuzzy
 #| msgid "Global opacity"
+msgctxt "Undo"
 msgid "Clear opacity"
 msgstr "العتامة العامة"
 
-#: ../src/ui/widget/paint-attribute.cpp:787
+#: ../src/ui/widget/paint-attribute.cpp:792
 #, fuzzy
 #| msgid "Stroke opacity:"
+msgctxt "Undo"
 msgid "Set opacity"
 msgstr "عتامة الحاشية:"
 
-#: ../src/ui/widget/paint-attribute.cpp:804
+#: ../src/ui/widget/paint-attribute.cpp:809
 #, fuzzy
+msgctxt "Undo"
 msgid "Clear blending mode"
 msgstr "تغيير التغبيش"
 
-#: ../src/ui/widget/paint-attribute.cpp:804
+#: ../src/ui/widget/paint-attribute.cpp:809
 #, fuzzy
+msgctxt "Undo"
 msgid "Set blending mode"
 msgstr "تغيير التغبيش"
 
@@ -39079,6 +39993,7 @@ msgstr ""
 #: ../src/ui/widget/recolor-art.cpp:247
 #, fuzzy
 #| msgid "Change gradient stop color"
+msgctxt "Undo"
 msgid "Change item color"
 msgstr "تغيير نهاية لون النهاية للتدرّج"
 
@@ -39090,14 +40005,17 @@ msgstr "اللون اﻷخير المختار"
 
 #: ../src/ui/widget/recolor-art.cpp:429
 #, fuzzy
-#| msgid "Change gradient stop color"
-msgid "changed Item color"
-msgstr "تغيير نهاية لون النهاية للتدرّج"
-
-#: ../src/ui/widget/recolor-art.cpp:429
-#, fuzzy
+msgctxt "Undo"
 msgid "Recolor items"
 msgstr "إزالة المرشّح"
+
+#: ../src/ui/widget/registered-widget.cpp:452
+#: ../src/ui/widget/registered-widget.cpp:463
+#, fuzzy
+#| msgid "Document cleanup"
+msgctxt "Undo"
+msgid "Document color changed"
+msgstr "تنظيف المستند"
 
 #: ../src/ui/widget/registered-widget.cpp:615
 #, fuzzy
@@ -39161,6 +40079,14 @@ msgstr ""
 #: ../src/ui/widget/selected-style.cpp:67
 #: ../src/ui/widget/selected-style.cpp:68 ../src/ui/widget/style-swatch.cpp:248
 msgid "<b>Unset</b>"
+msgstr ""
+
+#: ../src/ui/widget/selected-style.cpp:67 ../src/ui/widget/style-swatch.cpp:250
+msgid "Unset fill"
+msgstr ""
+
+#: ../src/ui/widget/selected-style.cpp:68 ../src/ui/widget/style-swatch.cpp:250
+msgid "Unset stroke"
 msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:69
@@ -39262,54 +40188,89 @@ msgstr "الملﺀ:"
 
 #: ../src/ui/widget/selected-style.cpp:322
 #: ../src/ui/widget/selected-style.cpp:330
+#, fuzzy
+#| msgid "Make fill opaque"
+msgctxt "Undo"
 msgid "Make fill opaque"
 msgstr "جعل الملﺀ غير شفاف"
 
 #: ../src/ui/widget/selected-style.cpp:339
+#, fuzzy
+msgctxt "Undo"
 msgid "Apply last set color to fill"
-msgstr ""
+msgstr "حدد اللون المختار"
 
 #: ../src/ui/widget/selected-style.cpp:348
+#, fuzzy
+msgctxt "Undo"
 msgid "Apply last set color to stroke"
-msgstr ""
+msgstr "لون حاشية مسطّح"
 
 #: ../src/ui/widget/selected-style.cpp:356
+#, fuzzy
+msgctxt "Undo"
 msgid "Apply last selected color to fill"
-msgstr ""
+msgstr "حدد اللون المختار"
 
 #: ../src/ui/widget/selected-style.cpp:364
+#, fuzzy
+msgctxt "Undo"
 msgid "Apply last selected color to stroke"
-msgstr ""
+msgstr "لون حاشية مسطّح"
 
 #: ../src/ui/widget/selected-style.cpp:381
+#, fuzzy
+#| msgid "Invert fill"
+msgctxt "Undo"
 msgid "Invert fill"
 msgstr "عكس الملﺀ"
 
 #: ../src/ui/widget/selected-style.cpp:396
+#, fuzzy
+#| msgid "Invert stroke"
+msgctxt "Undo"
 msgid "Invert stroke"
 msgstr "عكس الحاشية"
 
 #: ../src/ui/widget/selected-style.cpp:405
+#, fuzzy
+#| msgid "White fill"
+msgctxt "Undo"
 msgid "White fill"
 msgstr "ملﺀ أبيض"
 
 #: ../src/ui/widget/selected-style.cpp:414
+#, fuzzy
+#| msgid "White stroke"
+msgctxt "Undo"
 msgid "White stroke"
 msgstr "حاشية بيضاﺀ"
 
 #: ../src/ui/widget/selected-style.cpp:423
+#, fuzzy
+#| msgid "Black fill"
+msgctxt "Undo"
 msgid "Black fill"
 msgstr "ملﺀ أسود"
 
 #: ../src/ui/widget/selected-style.cpp:432
+#, fuzzy
+#| msgid "Black stroke"
+msgctxt "Undo"
 msgid "Black stroke"
 msgstr "حاشية سوداﺀ"
 
 #: ../src/ui/widget/selected-style.cpp:472
+#, fuzzy
+#| msgid "Paste fill"
+msgctxt "Undo"
 msgid "Paste fill"
 msgstr "لصق الملﺀ"
 
 #: ../src/ui/widget/selected-style.cpp:472
+#, fuzzy
+#| msgid "Paste stroke"
+msgctxt "Undo"
 msgid "Paste stroke"
 msgstr "لصق حاشية"
 
@@ -39399,6 +40360,9 @@ msgid "<b>Stroke Width</b>"
 msgstr "عرض الحاشية"
 
 #: ../src/ui/widget/selected-style.cpp:706
+#, fuzzy
+#| msgid "Change stroke width"
+msgctxt "Undo"
 msgid "Change stroke width"
 msgstr "تغيير عرض الحاشية"
 
@@ -39460,8 +40424,12 @@ msgid "100% (Opaque)"
 msgstr "100% (داكن)"
 
 #: ../src/ui/widget/selected-style.cpp:1043
+#: ../src/ui/widget/selected-style.cpp:1093
+#, fuzzy
+#| msgid "Adjust hue"
+msgctxt "Undo"
 msgid "Adjust alpha"
-msgstr ""
+msgstr "ضبط تدرّج الألوان"
 
 #: ../src/ui/widget/selected-style.cpp:1046
 #, c-format
@@ -39472,6 +40440,10 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:1050
+#: ../src/ui/widget/selected-style.cpp:1096
+#, fuzzy
+#| msgid "Adjust saturation"
+msgctxt "Undo"
 msgid "Adjust saturation"
 msgstr "ضبط حدّة الألوان"
 
@@ -39484,6 +40456,10 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:1057
+#: ../src/ui/widget/selected-style.cpp:1099
+#, fuzzy
+#| msgid "Adjust lightness"
+msgctxt "Undo"
 msgid "Adjust lightness"
 msgstr "ضبط السطوع"
 
@@ -39496,6 +40472,10 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:1064
+#: ../src/ui/widget/selected-style.cpp:1102
+#, fuzzy
+#| msgid "Adjust hue"
+msgctxt "Undo"
 msgid "Adjust hue"
 msgstr "ضبط تدرّج الألوان"
 
@@ -39509,6 +40489,9 @@ msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:1167
 #: ../src/ui/widget/selected-style.cpp:1179
+#, fuzzy
+#| msgid "Adjust stroke width"
+msgctxt "Undo"
 msgid "Adjust stroke width"
 msgstr "تعديل عرض الحاشية"
 
@@ -39604,16 +40587,20 @@ msgid "End Markers are drawn on the last node of a path or shape"
 msgstr ""
 
 #: ../src/ui/widget/stroke-style.cpp:589
+#, fuzzy
+msgctxt "Undo"
 msgid "Set markers"
-msgstr ""
+msgstr "تحديد حجم الصفحة"
 
 #: ../src/ui/widget/stroke-style.cpp:637
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove hairline stroke"
 msgstr "إزالة الحاشية"
 
 #: ../src/ui/widget/stroke-style.cpp:1027
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke dash"
 msgstr "تحديد الحاشية"
 
@@ -39720,11 +40707,13 @@ msgstr "اتّجاه المسطرة"
 
 #: ../src/ui/widget/swatch-editor.cpp:53
 #, fuzzy
+msgctxt "Undo"
 msgid "Removed unused swatches"
 msgstr "إزالة الأحمر"
 
-#: ../src/ui/widget/swatch-editor.cpp:417 ../share/ui/dialog-swatches.glade:138
+#: ../src/ui/widget/swatch-editor.cpp:417
 #, fuzzy
+msgctxt "Undo"
 msgid "Import swatches"
 msgstr "دمج صور"
 
@@ -39758,10 +40747,6 @@ msgstr "مستند جديد %d"
 #, fuzzy
 msgid "<new template>"
 msgstr "_قوالب..."
-
-#: ../src/ui/widget/textpath-popover.cpp:61
-msgid "Update textpath startOffset"
-msgstr ""
 
 #: ../src/util/font-collections.h:35
 msgid "Recently Used Fonts"
@@ -40464,14 +41449,23 @@ msgid "Symbols and Pictographs Extended-A"
 msgstr ""
 
 #: ../src/vanishing-point.cpp:113
+#, fuzzy
+#| msgid "Split vanishing points"
+msgctxt "Undo"
 msgid "Split vanishing points"
 msgstr "فصل نقاط التلاشي"
 
 #: ../src/vanishing-point.cpp:159
+#, fuzzy
+#| msgid "Merge vanishing points"
+msgctxt "Undo"
 msgid "Merge vanishing points"
 msgstr "دمج نقاط التلاشي"
 
 #: ../src/vanishing-point.cpp:226
+#, fuzzy
+#| msgid "3D box: Move vanishing point"
+msgctxt "Undo"
 msgid "3D box: Move vanishing point"
 msgstr "علبة ثلاثية الأبعاد: تحريك نقطة التلاشي"
 
@@ -40519,6 +41513,9 @@ msgstr[4] "نقطة التدرّج مشتركة بين <b>%d</b> تدرّجًا;
 msgstr[5] "نقطة التدرّج مشتركة بين <b>%d</b> تدرّج; اسحب مع <b>Shift</b> للفصل"
 
 #: ../src/widgets/sp-attribute-widget.cpp:222
+#, fuzzy
+#| msgid "Set attribute"
+msgctxt "Undo"
 msgid "Set attribute"
 msgstr "حدد الصّفة"
 
@@ -41040,6 +42037,11 @@ msgstr ""
 msgid "New swatch"
 msgstr "قطعة"
 
+#: ../share/ui/dialog-swatches.glade:138
+#, fuzzy
+msgid "Import swatches"
+msgstr "دمج صور"
+
 #: ../share/ui/dialog-swatches.glade:151
 #, fuzzy
 msgid "Show colors with names"
@@ -41466,6 +42468,10 @@ msgstr "عقدة نص جديدة"
 #: ../share/ui/dialog-xml.glade:52
 msgid "Duplicate node"
 msgstr "إستخراج نسخة من العقدة"
+
+#: ../share/ui/dialog-xml.glade:61
+msgid "Delete node"
+msgstr "إزالة العقدة"
 
 #: ../share/ui/dialog-xml.glade:70
 msgid "Unindent node"
@@ -42161,6 +43167,11 @@ msgstr "عرض المسار"
 msgid "Fixed specified angle"
 msgstr "تدقيق إملائي"
 
+#: ../share/ui/marker-popup.glade:290
+#, fuzzy
+msgid "Flip marker horizontally"
+msgstr "انعكاس أفقي"
+
 #: ../share/ui/marker-popup.glade:300
 #, fuzzy
 msgid "Fixed angle"
@@ -42612,6 +43623,11 @@ msgstr "أظهِر _حدود الصفحة"
 msgid "Show the big page labels below the page border."
 msgstr ""
 
+#: ../share/ui/page-properties.glade:876
+#, fuzzy
+msgid "Clip to page"
+msgstr "مُحاذاة للصفحة:"
+
 #: ../share/ui/page-properties.glade:878
 msgid "Anything that is not on a page will not be displayed"
 msgstr ""
@@ -42785,6 +43801,18 @@ msgstr "تراصف الأطراف العليا للأجسام على الطرف 
 #, fuzzy
 msgid "Align text anchors vertically"
 msgstr "توزيع العقد المختارة عاموديا"
+
+#: ../share/ui/align-and-distribute.ui:413
+msgid "Align"
+msgstr "تراصف"
+
+#: ../share/ui/align-and-distribute.ui:635
+msgid "Distribute"
+msgstr "توزيع"
+
+#: ../share/ui/align-and-distribute.ui:777
+msgid "Rearrange"
+msgstr "إعادة الترتيب"
 
 #: ../share/ui/align-and-distribute.ui:801
 #, fuzzy
@@ -43491,6 +44519,14 @@ msgstr "ا_خفض"
 msgid "Lower to _Bottom"
 msgstr "خفض إلى الأ_سفل"
 
+#: ../share/ui/menus.ui:904
+msgid "Rotate 90° CW"
+msgstr "دوّر 90° مع عقارب الساعة"
+
+#: ../share/ui/menus.ui:910
+msgid "Rotate 90° CCW"
+msgstr "دوّر 90° عكس عقارب الساعة"
+
 #: ../share/ui/menus.ui:916
 msgid "Flip _Horizontal"
 msgstr "قلب أف_قي"
@@ -43810,6 +44846,16 @@ msgstr "مرشّح"
 #, fuzzy
 #| msgid "Add filter"
 msgid "Edit filter"
+msgstr "أضف مرشّحا"
+
+#: ../share/ui/object-properties.ui:333 ../share/ui/paint-attribute.ui:164
+msgid "Remove filter"
+msgstr "إزالة المرشّح"
+
+#: ../share/ui/object-properties.ui:341 ../share/ui/paint-attribute.ui:172
+#, fuzzy
+#| msgid "Add filter"
+msgid "Add blur filter"
 msgstr "أضف مرشّحا"
 
 #. Title for "Live path effects". It should be kept short or else it will push content.
@@ -44237,6 +45283,14 @@ msgstr "ال_محاذاة والتوزيع..."
 #| msgid "P_references..."
 msgid "Preferences..."
 msgstr "الت_فضيلات..."
+
+#: ../share/ui/toolbar-connector.ui:30
+msgid "Make connectors avoid selected objects"
+msgstr ""
+
+#: ../share/ui/toolbar-connector.ui:45
+msgid "Make connectors ignore selected objects"
+msgstr ""
 
 #: ../share/ui/toolbar-connector.ui:60
 msgid "Make connector orthogonal or polyline"
@@ -55581,6 +56635,198 @@ msgstr "نصف ارتفاع الخط"
 msgid "Percentage"
 msgstr "بالمئة:"
 
+#~ msgid "Invert gradient colors"
+#~ msgstr "عكس ألوان التدرّج"
+
+#~ msgid "Change bool parameter"
+#~ msgstr "تغيير العامل البولي"
+
+#, fuzzy
+#~ msgid "Change color button parameter"
+#~ msgstr "تغيير عامل النقطة"
+
+#~ msgid "Change enumeration parameter"
+#~ msgstr "تغيير العامل التعديدي"
+
+#, fuzzy
+#~ msgid "Change font button parameter"
+#~ msgstr "تغيير عامل النقطة"
+
+#~ msgid "Change point parameter"
+#~ msgstr "تغيير عامل النقطة"
+
+#~ msgid "Change random parameter"
+#~ msgstr "تغيير عشوائي للعامل"
+
+#, fuzzy
+#~ msgid "up"
+#~ msgstr "فوق"
+
+#, fuzzy
+#~ msgid "down"
+#~ msgstr "اُنقل لأسفل"
+
+#~ msgid "Change text parameter"
+#~ msgstr "تغيير عامل النص"
+
+#~ msgid "Change unit parameter"
+#~ msgstr "تغيير عامل وحدة القياس"
+
+#, fuzzy
+#~ msgid "Set marker orientation"
+#~ msgstr "النص: تغيير الاتجاه"
+
+#, fuzzy
+#~ msgid "Set marker size"
+#~ msgstr "تحديد حجم الصفحة"
+
+#, fuzzy
+#~ msgid "Set marker scale with stroke"
+#~ msgstr "شكل نهاية الحاشية"
+
+#, fuzzy
+#~ msgid "Set marker offset"
+#~ msgstr "أوفست اللون الأرجواني"
+
+#, fuzzy
+#~| msgid "Stroke opacity:"
+#~ msgid "Set marker opacity"
+#~ msgstr "عتامة الحاشية:"
+
+#~ msgctxt "Undo action"
+#~ msgid "Raise"
+#~ msgstr "رفع"
+
+#~ msgctxt "Action"
+#~ msgid "Clone"
+#~ msgstr "استنسخ"
+
+#, fuzzy
+#~ msgid "Grow"
+#~ msgstr "_جمّع"
+
+#, fuzzy
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Duplicate node"
+#~ msgstr "إستخراج نسخة من العقدة"
+
+#, fuzzy
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Delete node"
+#~ msgstr "إزالة العقدة"
+
+#, fuzzy
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Raise node"
+#~ msgstr "اِرفع العقدة"
+
+#, fuzzy
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Lower node"
+#~ msgstr "اِخفِض العقدة"
+
+#, fuzzy
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Indent node"
+#~ msgstr "تهميش العقدة"
+
+#, fuzzy
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Unindent node"
+#~ msgstr "إزالة تهميش العقدة"
+
+#~ msgid "Add nodes"
+#~ msgstr "إضافة عقد"
+
+#~ msgid "Duplicate nodes"
+#~ msgstr "استنساخ العقد"
+
+#, fuzzy
+#~ msgid "Copy nodes"
+#~ msgstr "إلى العقد"
+
+#~ msgid "Join nodes"
+#~ msgstr "جمع العقد"
+
+#~ msgid "Break nodes"
+#~ msgstr "اِكسر عقدًا"
+
+#~ msgid "Delete nodes"
+#~ msgstr "إزالة العقد"
+
+#~ msgid "Move nodes"
+#~ msgstr "انقل عقدًا"
+
+#~ msgid "Move nodes horizontally"
+#~ msgstr "اُنقل عقدا أفقيا"
+
+#~ msgid "Move nodes vertically"
+#~ msgstr "اُنقل عقدا عموديا"
+
+#~ msgid "Rotate nodes"
+#~ msgstr "إدارة العقد"
+
+#~ msgid "Scale nodes uniformly"
+#~ msgstr "تحجيم العقد بشكل موحد"
+
+#~ msgid "Scale nodes"
+#~ msgstr "تحجيم العقد"
+
+#~ msgid "Scale nodes horizontally"
+#~ msgstr "تحجيم العقد أفقيًا"
+
+#~ msgid "Scale nodes vertically"
+#~ msgstr "تحجيم العقد عموديا"
+
+#~ msgid "Skew nodes horizontally"
+#~ msgstr "إحراف العقد أفقيًا"
+
+#~ msgid "Skew nodes vertically"
+#~ msgstr "إحراف العقد عموديا"
+
+#~ msgid "Flip nodes horizontally"
+#~ msgstr "اعكاس العقد أفقيًا"
+
+#~ msgid "Flip nodes vertically"
+#~ msgstr "اعكاس العقد عموديا"
+
+#~ msgid "Add node"
+#~ msgstr "إضافة عقدة"
+
+#~ msgid "Scale handle"
+#~ msgstr "مقبض التحجيم"
+
+#~ msgid "Rotate handle"
+#~ msgstr "مقبض الدوران"
+
+#~ msgid "Drag handle"
+#~ msgstr "مقبض السحب"
+
+#~ msgid "Retract handle"
+#~ msgstr "سحب المقبض"
+
+#~ msgid "Arrange connector network"
+#~ msgstr "ترتيب شبكة الموصلات"
+
+#, fuzzy
+#~| msgid "Set fill"
+#~ msgid "Set fill"
+#~ msgstr "تحديد الطلاﺀ"
+
+#, fuzzy
+#~| msgid "Set stroke"
+#~ msgid "Set stroke"
+#~ msgstr "تحديد الحاشية"
+
+#, fuzzy
+#~ msgid "Change blur/blend filter"
+#~ msgstr "تغيير التغبيش"
+
+#, fuzzy
+#~| msgid "Change gradient stop color"
+#~ msgid "changed Item color"
+#~ msgstr "تغيير نهاية لون النهاية للتدرّج"
+
 #, fuzzy
 #~| msgid "Effects"
 #~ msgid "All Effects"
@@ -56297,10 +57543,6 @@ msgstr "بالمئة:"
 #~ msgid "Portable Network Graphic (*.png)"
 #~ msgstr "الرسوميات المتجهية القياسية (*.svg)"
 
-#, fuzzy
-#~ msgid "Move item down"
-#~ msgstr "نقل المسار للأسفل"
-
 #~ msgid "(invalid UTF-8 string)"
 #~ msgstr "(سلسلة الأحرف UTF-8 غير مقبولة)"
 
@@ -56651,9 +57893,6 @@ msgstr "بالمئة:"
 
 #~ msgid "Move mode"
 #~ msgstr "نمط التحريك"
-
-#~ msgid "Duplicate/delete mode"
-#~ msgstr "نمط النسخ/ الحذف"
 
 #~ msgid "Push mode"
 #~ msgstr "نمط التحريك"

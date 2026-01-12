@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 잉크스케이프 한국어 번역\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-01-05 01:26+0000\n"
+"POT-Creation-Date: 2026-01-12 01:26+0000\n"
 "PO-Revision-Date: 2025-07-30 00:12+0900\n"
 "Last-Translator: Junghee Lee <daemul72@gmail.com>\n"
 "Language-Team: 이정희 <daemul72@gmail.com>\n"
@@ -7195,17 +7195,24 @@ msgid "Show or hide all dialogs"
 msgstr "모든 대화상자 표시하기 또는 숨기기"
 
 #: ../src/actions/actions-edit-document.cpp:59
-#: ../src/actions/actions-edit-document.cpp:96
 #: ../src/selection-chemistry.cpp:4230
+#, fuzzy
+#| msgid "Fit Page to Drawing"
+msgctxt "Undo"
 msgid "Fit Page to Drawing"
 msgstr "페이지를 그림에 맞추기"
 
 #: ../src/actions/actions-edit-document.cpp:70
+#, fuzzy
+#| msgid "Changed default display unit"
+msgctxt "Undo"
 msgid "Changed default display unit"
 msgstr "기본 표시 단위 변경됨"
 
 #: ../src/actions/actions-edit-document.cpp:79
-#: ../share/ui/page-properties.glade:876
+#, fuzzy
+#| msgid "Clip to page"
+msgctxt "Undo"
 msgid "Clip to page"
 msgstr "페이지에 클립"
 
@@ -7217,7 +7224,7 @@ msgctxt "Action Section"
 msgid "Edit Document"
 msgstr "문서 업데이트"
 
-#: ../src/actions/actions-edit-document.cpp:92 ../src/object/sp-guide.cpp:289
+#: ../src/actions/actions-edit-document.cpp:92
 msgid "Create Guides Around the Current Page"
 msgstr "현재 페이지 주변에 가이드 만들기"
 
@@ -7243,14 +7250,17 @@ msgstr "모든 가이드 표시하기"
 msgid "Toggle visibility of all guides in the document"
 msgstr "문서의 모든 가이드 표시 여부 전환하기"
 
-#: ../src/actions/actions-edit-document.cpp:95 ../src/object/sp-guide.cpp:301
-#: ../share/ui/menus.ui:345
+#: ../src/actions/actions-edit-document.cpp:95 ../share/ui/menus.ui:345
 msgid "Delete All Guides"
 msgstr "모든 안내선 삭제하기"
 
 #: ../src/actions/actions-edit-document.cpp:95
 msgid "Delete all the guides in the document"
 msgstr "문서의 모든 안내선 삭제하기"
+
+#: ../src/actions/actions-edit-document.cpp:96
+msgid "Fit Page to Drawing"
+msgstr "페이지를 그림에 맞추기"
 
 #: ../src/actions/actions-edit-document.cpp:96
 msgid "Fit the page to the drawing"
@@ -7281,7 +7291,7 @@ msgid "Edit"
 msgstr "편집"
 
 #: ../src/actions/actions-edit-window.cpp:65
-#: ../src/selection-chemistry.cpp:1297 ../share/ui/toolbar-commands.ui:223
+#: ../share/ui/toolbar-commands.ui:223
 msgid "Paste"
 msgstr "붙여넣기"
 
@@ -7306,7 +7316,10 @@ msgstr "다음 경로 효과 매개변수"
 msgid "Show next editable path effect parameter"
 msgstr "다음 편집 가능한 경로 효과 매개변수 표시"
 
-#: ../src/actions/actions-edit.cpp:164 ../src/actions/actions-edit.cpp:313
+#: ../src/actions/actions-edit.cpp:164
+#, fuzzy
+#| msgid "Duplicate and Transform"
+msgctxt "Undo"
 msgid "Duplicate and Transform"
 msgstr "사본 만들고 변환하기"
 
@@ -7421,7 +7434,6 @@ msgid ""
 msgstr "복사된 객체의 높이와 일치하도록 선택한 각 객체의 크기를 세로로 조정"
 
 #: ../src/actions/actions-edit.cpp:312 ../src/filter-enums.cpp:96
-#: ../src/selection-chemistry.cpp:597 ../src/selection-chemistry.cpp:601
 #: ../share/ui/dialog-livepatheffect-item.glade:7
 #: ../share/ui/toolbar-commands.ui:327
 msgid "Duplicate"
@@ -7430,6 +7442,10 @@ msgstr "사본 만들기"
 #: ../src/actions/actions-edit.cpp:312
 msgid "Duplicate Selected Objects"
 msgstr "선택한 객체 사본 만들기"
+
+#: ../src/actions/actions-edit.cpp:313
+msgid "Duplicate and Transform"
+msgstr "사본 만들고 변환하기"
 
 #: ../src/actions/actions-edit.cpp:313
 msgid "Duplicate selected objects and reapply last transformation"
@@ -7487,8 +7503,7 @@ msgid ""
 "selected path"
 msgstr "새 경로를 만들고, 복제 원본 LPE를 적용하고, 선택한 경로를 참조합니다"
 
-#: ../src/actions/actions-edit.cpp:320 ../src/selection-chemistry.cpp:379
-#: ../src/ui/dialog/color-item.cpp:369 ../src/ui/tools/text-tool.cpp:912
+#: ../src/actions/actions-edit.cpp:320 ../src/ui/dialog/color-item.cpp:369
 msgid "Delete"
 msgstr "삭제하기"
 
@@ -7524,11 +7539,11 @@ msgstr "선택한 객체에서 경로 효과 제거하기"
 msgid "Swap fill and stroke"
 msgstr "채움과 자획 맞교환"
 
-#: ../src/actions/actions-edit.cpp:324 ../src/selection-chemistry.cpp:4076
+#: ../src/actions/actions-edit.cpp:324
 msgid "Swap fill and stroke of an object"
 msgstr "한 객체의 채움 및 자획 맞교환"
 
-#: ../src/actions/actions-edit.cpp:325 ../src/selection-chemistry.cpp:4005
+#: ../src/actions/actions-edit.cpp:325
 msgid "Fit Page to Selection"
 msgstr "페이지를 선택 영역에 맞추기"
 
@@ -7536,8 +7551,7 @@ msgstr "페이지를 선택 영역에 맞추기"
 msgid "Fit the page to the current selection"
 msgstr "페이지를 현재 선택 영역에 맞추기"
 
-#: ../src/actions/actions-edit.cpp:326 ../src/selection-chemistry.cpp:3695
-#: ../src/ui/widget/color-notebook.cpp:175
+#: ../src/actions/actions-edit.cpp:326 ../src/ui/widget/color-notebook.cpp:175
 #, fuzzy
 #| msgctxt "Palette"
 #| msgid "Chameleon 1"
@@ -7644,6 +7658,13 @@ msgid "%s byte added!"
 msgid_plural "%s bytes added!"
 msgstr[0] "%s바이트 추가됨!"
 
+#: ../src/actions/actions-element-image.cpp:193
+#, fuzzy
+#| msgid "Images"
+msgctxt "Undo"
+msgid "Crop Images"
+msgstr "이미지"
+
 #: ../src/actions/actions-element-image.cpp:195
 msgid "No images cropped!"
 msgstr "잘라낸 이미지가 없습니다!"
@@ -7692,13 +7713,16 @@ msgid "Select file(s) to import"
 msgstr "가져올 파일 선택"
 
 #: ../src/actions/actions-file-window.cpp:97
-#: ../src/actions/actions-file-window.cpp:154 ../src/file.cpp:705
+#: ../src/actions/actions-file-window.cpp:154
 #: ../src/ui/dialog/command-palette.cpp:215
 #: ../src/ui/dialog/inkscape-preferences.cpp:3146
 msgid "Import"
 msgstr "가져오기"
 
 #: ../src/actions/actions-file-window.cpp:120
+#, fuzzy
+#| msgid "Clean up document"
+msgctxt "Undo"
 msgid "Clean up document"
 msgstr "문서 정리"
 
@@ -7824,6 +7848,9 @@ msgid "Close document (unless last document)"
 msgstr "창 닫기 (마지막 창 제외)"
 
 #: ../src/actions/actions-file.cpp:90
+#, fuzzy
+#| msgid "Replace file contents"
+msgctxt "Undo"
 msgid "Replace file contents"
 msgstr "파일 내용 바꾸기"
 
@@ -7950,34 +7977,58 @@ msgid "en"
 msgstr "영어 (en)"
 
 #: ../src/actions/actions-hide-lock.cpp:82
+#, fuzzy
+#| msgid "Unhid all objects in the current layer"
+msgctxt "Undo"
 msgid "Unhid all objects in the current layer"
 msgstr "현재 레이어의 모든 객체 숨김해제됨"
 
 #: ../src/actions/actions-hide-lock.cpp:96
+#, fuzzy
+#| msgid "Unlocked all objects in the current layer"
+msgctxt "Undo"
 msgid "Unlocked all objects in the current layer"
 msgstr "현재 레이어의 모든 객체 잠김해제됨"
 
 #: ../src/actions/actions-hide-lock.cpp:119
+#, fuzzy
+#| msgid "Unhid selected items and their descendents."
+msgctxt "Undo"
 msgid "Unhid selected items and their descendents."
 msgstr "선택된 항목과 해당 하위항목을 숨김해제했습니다."
 
 #: ../src/actions/actions-hide-lock.cpp:142
+#, fuzzy
+#| msgid "Unlocked selected items and their descendents."
+msgctxt "Undo"
 msgid "Unlocked selected items and their descendents."
 msgstr "선택된 항목과 해당 하위항목을 잠금해제했습니다."
 
 #: ../src/actions/actions-hide-lock.cpp:165
+#, fuzzy
+#| msgid "Hid selected items."
+msgctxt "Undo"
 msgid "Hid selected items."
 msgstr "선택된 항목을 숨겼습니다."
 
 #: ../src/actions/actions-hide-lock.cpp:165
+#, fuzzy
+#| msgid "Unhid selected items."
+msgctxt "Undo"
 msgid "Unhid selected items."
 msgstr "선택된 항목을 숨김 해제했습니다."
 
 #: ../src/actions/actions-hide-lock.cpp:189
+#, fuzzy
+#| msgid "Locked selected items."
+msgctxt "Undo"
 msgid "Locked selected items."
 msgstr "선택된 항목을 잠갔습니다."
 
 #: ../src/actions/actions-hide-lock.cpp:189
+#, fuzzy
+#| msgid "Unlocked selected items."
+msgctxt "Undo"
 msgid "Unlocked selected items."
 msgstr "선택된 항목을 잠금 해제했습니다."
 
@@ -8054,7 +8105,10 @@ msgstr "인사이드 선택된 객체 모든 항목 잠금해제"
 
 #: ../src/actions/actions-layer.cpp:64
 #: ../src/ui/dialog/layer-properties.cpp:160
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:500
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:502
+#, fuzzy
+#| msgid "Add layer"
+msgctxt "Undo"
 msgid "Add layer"
 msgstr "레이어 추가"
 
@@ -8064,6 +8118,9 @@ msgid "New layer created."
 msgstr "새 레이어가 생성되었습니다."
 
 #: ../src/actions/actions-layer.cpp:76
+#, fuzzy
+#| msgid "Duplicate layer"
+msgctxt "Undo"
 msgid "Duplicate layer"
 msgstr "레이어 사본 만들기"
 
@@ -8081,6 +8138,9 @@ msgid "No current layer."
 msgstr "현재 레이어 없음."
 
 #: ../src/actions/actions-layer.cpp:128
+#, fuzzy
+#| msgid "Delete layer"
+msgctxt "Undo"
 msgid "Delete layer"
 msgstr "레이어 삭제하기"
 
@@ -8089,30 +8149,51 @@ msgid "Deleted layer."
 msgstr "레이어를 삭제했습니다."
 
 #: ../src/actions/actions-layer.cpp:150
+#, fuzzy
+#| msgid "Hide all layers"
+msgctxt "Undo"
 msgid "Hide all layers"
 msgstr "모든 레이어 숨김"
 
 #: ../src/actions/actions-layer.cpp:158
+#, fuzzy
+#| msgid "Show all layers"
+msgctxt "Undo"
 msgid "Show all layers"
 msgstr "모든 레이어 표시"
 
 #: ../src/actions/actions-layer.cpp:184 ../src/ui/dialog/objects.cpp:1274
+#, fuzzy
+#| msgid "Hide other layers"
+msgctxt "Undo"
 msgid "Hide other layers"
 msgstr "다른 레이어 숨김"
 
 #: ../src/actions/actions-layer.cpp:193
+#, fuzzy
+#| msgid "Lock all layers"
+msgctxt "Undo"
 msgid "Lock all layers"
 msgstr "모든 레이어 잠금"
 
 #: ../src/actions/actions-layer.cpp:201
+#, fuzzy
+#| msgid "Unlock all layers"
+msgctxt "Undo"
 msgid "Unlock all layers"
 msgstr "모든 레이어 잠금 해제"
 
 #: ../src/actions/actions-layer.cpp:227 ../src/ui/dialog/objects.cpp:1368
+#, fuzzy
+#| msgid "Lock other layers"
+msgctxt "Undo"
 msgid "Lock other layers"
 msgstr "다른 레이어 잠금"
 
 #: ../src/actions/actions-layer.cpp:239
+#, fuzzy
+#| msgid "Switch to next layer"
+msgctxt "Undo"
 msgid "Switch to next layer"
 msgstr "다음 레이어로 전환"
 
@@ -8125,6 +8206,9 @@ msgid "Cannot go past last layer."
 msgstr "마지막 레이어 뒤로 갈 수 없음."
 
 #: ../src/actions/actions-layer.cpp:254
+#, fuzzy
+#| msgid "Switch to previous layer"
+msgctxt "Undo"
 msgid "Switch to previous layer"
 msgstr "이전 레이어로 전환"
 
@@ -8142,6 +8226,9 @@ msgid "Raised layer <b>%s</b>."
 msgstr "위로 올린 레이어 <b>%s</b>."
 
 #: ../src/actions/actions-layer.cpp:306
+#, fuzzy
+#| msgid "Layer to top"
+msgctxt "Undo"
 msgid "Layer to top"
 msgstr "레이어 맨 위로"
 
@@ -8151,6 +8238,9 @@ msgid "Cannot move layer any further."
 msgstr "레이어를 더 이상 이동할 수 없습니다."
 
 #: ../src/actions/actions-layer.cpp:337
+#, fuzzy
+#| msgid "Raise layer"
+msgctxt "Undo"
 msgid "Raise layer"
 msgstr "레이어 올리기"
 
@@ -8160,18 +8250,30 @@ msgid "Lowered layer <b>%s</b>."
 msgstr "아래로 내린 레이어 <b>%s</b>."
 
 #: ../src/actions/actions-layer.cpp:364
+#, fuzzy
+#| msgid "Lower layer"
+msgctxt "Undo"
 msgid "Lower layer"
 msgstr "레이어 내리기"
 
 #: ../src/actions/actions-layer.cpp:391
+#, fuzzy
+#| msgid "Layer to bottom"
+msgctxt "Undo"
 msgid "Layer to bottom"
 msgstr "레이어 맨 밑으로"
 
 #: ../src/actions/actions-layer.cpp:414
+#, fuzzy
+#| msgid "Layer to group"
+msgctxt "Undo"
 msgid "Layer to group"
 msgstr "그룹화할 레이어"
 
 #: ../src/actions/actions-layer.cpp:433
+#, fuzzy
+#| msgid "Group to layer"
+msgctxt "Undo"
 msgid "Group to layer"
 msgstr "레이어로 그룹화"
 
@@ -8295,7 +8397,6 @@ msgid "Move Selection to Layer..."
 msgstr "선택 항목을 레이어로 이동..."
 
 #: ../src/actions/actions-layer.cpp:494
-#: ../src/ui/dialog/layer-properties.cpp:169
 msgid "Move selection to layer"
 msgstr "선택 영역을 레이어로 이동"
 
@@ -8409,24 +8510,31 @@ msgstr "선택한 노드를 수직으로 분산"
 
 #: ../src/actions/actions-object-align.cpp:267
 #: ../src/actions/actions-object-align.cpp:569
-#: ../share/ui/align-and-distribute.ui:413
+#, fuzzy
+#| msgid "Align"
+msgctxt "Undo"
 msgid "Align"
 msgstr "정렬"
 
 #: ../src/actions/actions-object-align.cpp:386
 #: ../src/actions/actions-object-align.cpp:462
-#: ../share/ui/align-and-distribute.ui:635
+#, fuzzy
+#| msgid "Distribute"
+msgctxt "Undo"
 msgid "Distribute"
 msgstr "분산"
 
 #: ../src/actions/actions-object-align.cpp:730
-#: ../share/ui/align-and-distribute.ui:777
+#, fuzzy
+#| msgid "Rearrange"
+msgctxt "Undo"
 msgid "Rearrange"
 msgstr "재배열"
 
 #: ../src/actions/actions-object-align.cpp:765
-#: ../src/actions/actions-object-align.cpp:808
-#: ../share/ui/align-and-distribute.ui:845
+#, fuzzy
+#| msgid "Remove overlaps"
+msgctxt "Undo"
 msgid "Remove overlaps"
 msgstr "겹침 제거하기"
 
@@ -8700,6 +8808,11 @@ msgid "Unclump objects: try to equalize edge-to-edge distances"
 msgstr "객체 응집 제거: 가장자리 간 거리 균등화 시도"
 
 #: ../src/actions/actions-object-align.cpp:808
+#: ../share/ui/align-and-distribute.ui:845
+msgid "Remove overlaps"
+msgstr "겹침 제거하기"
+
+#: ../src/actions/actions-object-align.cpp:808
 msgid ""
 "Remove overlaps between objects: requires two comma separated numbers "
 "(horizontal and vertical gaps)"
@@ -8740,48 +8853,77 @@ msgstr "쉼표로 분리된 두 개의 숫자 입력하기: 가로, 세로"
 #: ../src/actions/actions-object.cpp:156
 #, fuzzy
 #| msgid "Align and distribute objects"
+msgctxt "Undo"
 msgid "Action remove attribute from objects"
 msgstr "객체 정렬 및 분산"
 
 #: ../src/actions/actions-object.cpp:176
 #, fuzzy
 #| msgid "Remove transformations from object"
+msgctxt "Undo"
 msgid "Action remove property from objects"
 msgstr "객체에서 변형을 제거합니다"
 
 #: ../src/actions/actions-object.cpp:266
+#, fuzzy
+#| msgid "Set clipping path"
+msgctxt "Undo"
 msgid "Set clipping path"
 msgstr "오려내기 경로 지정"
 
 #: ../src/actions/actions-object.cpp:277
+#, fuzzy
+#| msgid "Set Inverse Clip(LPE)"
+msgctxt "Undo"
 msgid "Set Inverse Clip(LPE)"
 msgstr "역방향 클립 지정하기 (LPE)"
 
 #: ../src/actions/actions-object.cpp:288
+#, fuzzy
+#| msgid "Release clipping path"
+msgctxt "Undo"
 msgid "Release clipping path"
 msgstr "오려내기 경로 해제"
 
 #: ../src/actions/actions-object.cpp:306
+#, fuzzy
+#| msgid "Set mask"
+msgctxt "Undo"
 msgid "Set mask"
 msgstr "마스크 지정"
 
 #: ../src/actions/actions-object.cpp:317
+#, fuzzy
+#| msgid "Set Inverse Mask (LPE)"
+msgctxt "Undo"
 msgid "Set Inverse Mask (LPE)"
 msgstr "역방향 마스크 지정하기 (LPE)"
 
 #: ../src/actions/actions-object.cpp:328
+#, fuzzy
+#| msgid "Release mask"
+msgctxt "Undo"
 msgid "Release mask"
 msgstr "마스크 해제"
 
 #: ../src/actions/actions-object.cpp:371
+#, fuzzy
+#| msgid "Flip horizontally"
+msgctxt "Undo"
 msgid "Flip horizontally"
 msgstr "가로로 뒤집기"
 
 #: ../src/actions/actions-object.cpp:394
+#, fuzzy
+#| msgid "Flip vertically"
+msgctxt "Undo"
 msgid "Flip vertically"
 msgstr "세로로 뒤집기"
 
 #: ../src/actions/actions-object.cpp:422
+#, fuzzy
+#| msgid "Remove Live Path Effect"
+msgctxt "Undo"
 msgid "Remove Live Path Effect"
 msgstr "실시간 경로 효과 제거하기"
 
@@ -8789,6 +8931,9 @@ msgstr "실시간 경로 효과 제거하기"
 #: ../src/ui/dialog/livepatheffect-editor.cpp:490
 #: ../src/ui/dialog/livepatheffect-editor.cpp:498
 #: ../src/ui/dialog/object-attributes.cpp:135
+#, fuzzy
+#| msgid "Create and apply path effect"
+msgctxt "Undo"
 msgid "Create and apply path effect"
 msgstr "경로 효과 만들기 및 적용"
 
@@ -9350,6 +9495,34 @@ msgstr "PNG 압축 레벨에 대한 정수를 입력합니다 (0 (없음) ~ 9 (�
 msgid "Enter integer for PNG antialiasing level (0 (none) to 3 (best))"
 msgstr "PNG 앤티에일리어스 레벨을 정수로 입력합니다 (0 (없음) ~ 3 (최고))"
 
+#: ../src/actions/actions-pages.cpp:30
+#, fuzzy
+#| msgid "Automatic"
+msgctxt "Undo"
+msgid "New Automatic Page"
+msgstr "자동"
+
+#: ../src/actions/actions-pages.cpp:47 ../src/ui/tools/pages-tool.cpp:433
+#, fuzzy
+#| msgid "Delete Page"
+msgctxt "Undo"
+msgid "Delete Page"
+msgstr "페이지 삭제하기"
+
+#: ../src/actions/actions-pages.cpp:65
+#, fuzzy
+#| msgid "Move Page _Backward"
+msgctxt "Undo"
+msgid "Shift Page Backwards"
+msgstr "페이지 뒤로 이동(_F)"
+
+#: ../src/actions/actions-pages.cpp:75
+#, fuzzy
+#| msgid "Move Page _Forward"
+msgctxt "Undo"
+msgid "Shift Page Forwards"
+msgstr "페이지 앞으로 이동(_F)"
+
 #: ../src/actions/actions-pages.cpp:95
 #: ../src/actions/actions-selection-object.cpp:145
 #, fuzzy
@@ -9406,6 +9579,20 @@ msgstr "새 페이지를 만들고 그 위에 중앙 보기를 만듭니다"
 msgid "Delete the selected page and center view on next page"
 msgstr "선택한 페이지를 삭제하고 다음 페이지에서 보기를 중앙에 배치합니다"
 
+#: ../src/actions/actions-paths.cpp:112
+#, fuzzy
+#| msgid "Fracture"
+msgctxt "Undo"
+msgid "Fracture"
+msgstr "분열시키기"
+
+#: ../src/actions/actions-paths.cpp:121
+#, fuzzy
+#| msgid "Flatten"
+msgctxt "Undo"
+msgid "Flatten"
+msgstr "병합하기"
+
 #: ../src/actions/actions-paths.cpp:244
 #, fuzzy
 #| msgid "Path"
@@ -9413,7 +9600,7 @@ msgctxt "Action Section"
 msgid "Path"
 msgstr "경로"
 
-#: ../src/actions/actions-paths.cpp:249 ../src/path/path-boolop.cpp:48
+#: ../src/actions/actions-paths.cpp:249
 msgid "Union"
 msgstr "연합"
 
@@ -9422,7 +9609,7 @@ msgid "Create union of selected paths"
 msgstr "선택한 경로의 연합 만들기"
 
 #: ../src/actions/actions-paths.cpp:250
-#: ../src/extension/internal/filter/color.h:1592 ../src/path/path-boolop.cpp:58
+#: ../src/extension/internal/filter/color.h:1592
 msgid "Difference"
 msgstr "차이"
 
@@ -9430,7 +9617,7 @@ msgstr "차이"
 msgid "Create difference of selected paths (bottom minus top)"
 msgstr "선택한 경로의 차이 만들기 (아래쪽에서 위쪽)"
 
-#: ../src/actions/actions-paths.cpp:251 ../src/path/path-boolop.cpp:53
+#: ../src/actions/actions-paths.cpp:251
 msgid "Intersection"
 msgstr "교차"
 
@@ -9439,7 +9626,7 @@ msgid "Create intersection of selected paths"
 msgstr "선택한 경로의 교차 만들기"
 
 #: ../src/actions/actions-paths.cpp:252
-#: ../src/extension/internal/filter/color.h:1601 ../src/path/path-boolop.cpp:63
+#: ../src/extension/internal/filter/color.h:1601
 msgid "Exclusion"
 msgstr "제외"
 
@@ -9449,7 +9636,7 @@ msgid ""
 "path)"
 msgstr "선택한 경로의 배타적 OR(논리합) 만들기 (하나의 경로에만 속한 부분)"
 
-#: ../src/actions/actions-paths.cpp:253 ../src/path/path-boolop.cpp:68
+#: ../src/actions/actions-paths.cpp:253
 msgid "Division"
 msgstr "분할"
 
@@ -9465,7 +9652,7 @@ msgstr "경로 잘라내기"
 msgid "Cut the bottom path's stroke into pieces, removing fill"
 msgstr "아래 경로 자획을 각 부분으로 잘라내고 채움을 제거합니다"
 
-#: ../src/actions/actions-paths.cpp:255 ../src/path-chemistry.cpp:189
+#: ../src/actions/actions-paths.cpp:255
 msgid "Combine"
 msgstr "합치기"
 
@@ -9519,7 +9706,6 @@ msgstr "선택한 경로를 사용하여 채움 객체를 만듭니다"
 #: ../src/extension/internal/filter/paint.h:494
 #: ../src/extension/internal/filter/paint.h:592
 #: ../src/extension/internal/filter/paint.h:973
-#: ../src/path/path-object-set.cpp:129
 msgid "Simplify"
 msgstr "단순화"
 
@@ -9615,31 +9801,48 @@ msgid "Remove selected objects when shape building is completed"
 msgstr "도형 제작이 완료되면 선택된 객체들 제거하기"
 
 #: ../src/actions/actions-selection-object.cpp:37
+#, fuzzy
+msgctxt "Undo"
+msgid "Group"
+msgstr "그룹"
+
+#: ../src/actions/actions-selection-object.cpp:46
+#: ../src/selection-chemistry.cpp:942
+#, fuzzy
+#| msgid "Ungroup"
+msgctxt "Undo"
+msgid "Ungroup"
+msgstr "그룹 해제"
+
+#: ../src/actions/actions-selection-object.cpp:69
+#, fuzzy
+#| msgid "Anchor"
+msgctxt "Undo"
+msgid "Anchor"
+msgstr "앵커"
+
+#: ../src/actions/actions-selection-object.cpp:141
+#: ../src/ui/dialog/document-properties.cpp:563
+#, fuzzy
+#| msgid "Resize page to fit"
+msgctxt "Undo"
+msgid "Resize page to fit"
+msgstr "페이지에 맞게 크기 조절하기"
+
 #: ../src/actions/actions-selection-object.cpp:150
 #: ../share/ui/toolbar-commands.ui:388
 msgctxt "Verb"
 msgid "Group"
 msgstr "그룹"
 
-#: ../src/actions/actions-selection-object.cpp:46
-#: ../src/actions/actions-selection-object.cpp:151
-#: ../src/selection-chemistry.cpp:942 ../share/ui/toolbar-commands.ui:406
-msgid "Ungroup"
-msgstr "그룹 해제"
-
-#: ../src/actions/actions-selection-object.cpp:69
-#: ../src/ui/dialog/object-attributes.cpp:1091
-msgid "Anchor"
-msgstr "앵커"
-
-#: ../src/actions/actions-selection-object.cpp:141
-#: ../src/ui/dialog/document-properties.cpp:563
-msgid "Resize page to fit"
-msgstr "페이지에 맞게 크기 조절하기"
-
 #: ../src/actions/actions-selection-object.cpp:150
 msgid "Group selected objects"
 msgstr "선택한 객체 그룹화"
+
+#: ../src/actions/actions-selection-object.cpp:151
+#: ../share/ui/toolbar-commands.ui:406
+msgid "Ungroup"
+msgstr "그룹 해제"
 
 #: ../src/actions/actions-selection-object.cpp:151
 msgid "Ungroup selected objects"
@@ -10073,7 +10276,7 @@ msgstr "텍스트"
 msgid "Put on Path"
 msgstr "경로에 놓기"
 
-#: ../src/actions/actions-text.cpp:75 ../src/text-chemistry.cpp:170
+#: ../src/actions/actions-text.cpp:75
 msgid "Put text on path"
 msgstr "경로에 텍스트 넣기"
 
@@ -10081,7 +10284,7 @@ msgstr "경로에 텍스트 넣기"
 msgid "Remove from Path"
 msgstr "경로에서 제거하기"
 
-#: ../src/actions/actions-text.cpp:76 ../src/text-chemistry.cpp:200
+#: ../src/actions/actions-text.cpp:76
 msgid "Remove text from path"
 msgstr "경로에서 텍스트 제거하기"
 
@@ -10363,9 +10566,18 @@ msgid "Toggle between Dropper tool and last used tool"
 msgstr "스포이드 도구와 마지막으로 사용한 도구 간 전환하기"
 
 #: ../src/actions/actions-transform.cpp:126
-#: ../src/actions/actions-transform.cpp:156
+#, fuzzy
+#| msgid "Reapply Transforms"
+msgctxt "Undo"
 msgid "Reapply Transforms"
 msgstr "변형 다시 적용하기"
+
+#: ../src/actions/actions-transform.cpp:135
+#, fuzzy
+#| msgid "Rotate Page 90°"
+msgctxt "Undo"
+msgid "Rotate Page"
+msgstr "페이지 90° 회전하기"
 
 #: ../src/actions/actions-transform.cpp:138
 #, fuzzy
@@ -10383,8 +10595,7 @@ msgid "Translate selected objects (dx,dy)"
 msgstr "선택한 객체 변환 (dx,dy)"
 
 #: ../src/actions/actions-transform.cpp:144
-#: ../src/actions/actions-transform.cpp:149 ../src/selection.cpp:269
-#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
+#: ../src/actions/actions-transform.cpp:149
 msgid "Rotate"
 msgstr "회전"
 
@@ -10394,11 +10605,10 @@ msgstr "선택한 객체를 각도별로 회전"
 
 #: ../src/actions/actions-transform.cpp:145
 #: ../src/live_effects/lpe-measure-segments.cpp:84
-#: ../src/live_effects/lpe-sketch.cpp:55 ../src/seltrans.cpp:488
-#: ../src/ui/dialog/transformation.cpp:816
-#: ../share/ui/page-properties.glade:404 ../share/ui/pattern-edit.glade:272
-#: ../share/ui/toolbar-measure.ui:82 ../share/ui/toolbar-pencil.ui:244
-#: ../share/ui/toolbar-spray.ui:197 ../share/extensions/interp_att_g.inx:10
+#: ../src/live_effects/lpe-sketch.cpp:55 ../share/ui/page-properties.glade:404
+#: ../share/ui/pattern-edit.glade:272 ../share/ui/toolbar-measure.ui:82
+#: ../share/ui/toolbar-pencil.ui:244 ../share/ui/toolbar-spray.ui:197
+#: ../share/extensions/interp_att_g.inx:10
 msgid "Scale"
 msgstr "배율조정"
 
@@ -10491,6 +10701,10 @@ msgstr "변형 제거하기"
 #: ../src/actions/actions-transform.cpp:155
 msgid "Remove any transforms from selected objects"
 msgstr "선택한 객체에서 모든 변형 제거하기"
+
+#: ../src/actions/actions-transform.cpp:156
+msgid "Reapply Transforms"
+msgstr "변형 다시 적용하기"
 
 #: ../src/actions/actions-transform.cpp:156
 msgid "Reapply the last transformation to the selection"
@@ -11248,11 +11462,17 @@ msgstr ""
 "<b>현재 레이어가 잠겨 있습니다</b>. 그 위에 그릴 수 있도록 잠금을 해제합니다."
 
 #: ../src/desktop-events.cpp:244
+#, fuzzy
+#| msgid "Move guide"
+msgctxt "Undo"
 msgid "Move guide"
 msgstr "안내선 이동"
 
 #: ../src/desktop-events.cpp:253 ../src/desktop-events.cpp:310
 #: ../src/ui/dialog/guides.cpp:147
+#, fuzzy
+#| msgid "Delete guide"
+msgctxt "Undo"
 msgid "Delete guide"
 msgstr "안내선 삭제하기"
 
@@ -11671,12 +11891,16 @@ msgid "OK"
 msgstr "확인"
 
 #: ../src/document-update.cpp:633
+#, fuzzy
+#| msgid "Update Document"
+msgctxt "Undo"
 msgid "Update Document"
 msgstr "문서 업데이트"
 
 #: ../src/document-update.cpp:761
 #, fuzzy
 #| msgid "Convert Dashes to Path"
+msgctxt "Undo"
 msgid "Convert Pages to SVG2"
 msgstr "파선을 경로로 전환시키기"
 
@@ -12943,7 +13167,6 @@ msgstr "침식"
 #: ../src/extension/internal/filter/blurs.h:354
 #: ../src/extension/internal/filter/color.h:1303
 #: ../src/extension/internal/filter/color.h:1410
-#: ../src/ui/dialog/document-properties.cpp:467
 #: ../src/ui/dialog/export-batch.cpp:361 ../src/ui/dialog/export-single.cpp:72
 #: ../src/ui/widget/page-properties.cpp:149
 msgid "Background color"
@@ -13698,7 +13921,7 @@ msgid "Narrow"
 msgstr "좁게"
 
 #: ../src/extension/internal/filter/distort.h:83
-#: ../src/ui/widget/paint-attribute.cpp:281
+#: ../src/ui/widget/paint-attribute.cpp:286
 msgid "No fill"
 msgstr "채움 없음"
 
@@ -14665,18 +14888,18 @@ msgstr "OpenDocument 도면 (*.odg)"
 msgid "OpenDocument drawing file"
 msgstr "OpenDocument 도면 파일"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:166
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:167
 #: ../src/extension/internal/rvng-import-dialog.cpp:68
 #: ../src/extension/prefdialog/prefdialog.cpp:66
 #: ../src/ui/dialog/guides.cpp:297
 msgid "_OK"
 msgstr "확인(_O)"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:172
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:173
 msgid "PDF Import Settings"
 msgstr "PDF 가져오기 설정"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:178
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:179
 #: ../src/extension/internal/rvng-import-dialog.cpp:67
 #: ../src/extension/prefdialog/prefdialog.cpp:65
 #: ../src/ui/desktop/document-check.cpp:49
@@ -14688,64 +14911,63 @@ msgstr "PDF 가져오기 설정"
 msgid "_Cancel"
 msgstr "취소(_C)"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:235
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
 msgctxt "PDF input precision"
 msgid "rough"
 msgstr "거칢"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:235
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
 msgctxt "PDF input precision"
 msgid "medium"
 msgstr "중간"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:237
 msgctxt "PDF input precision"
 msgid "fine"
 msgstr "미세"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:237
 msgctxt "PDF input precision"
 msgid "very fine"
 msgstr "아주 미세"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:392
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:393
 msgid "Convert to paths"
 msgstr "경로로 전환시키기"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:395
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:396
 msgid "Keep original font name"
 msgstr "원래 글꼴 이름 유지하기"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:398
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:399
 msgid "Replace by closest-named installed font"
 msgstr "가장 가까운 이름의 설치된 글꼴로 바꾸기"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:401
-#: ../src/ui/tools/text-tool.cpp:165
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:402
 msgid "Delete text"
 msgstr "텍스트 삭제하기"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:869
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:870
 msgid "PDF Input"
 msgstr "PDF 입력"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:875
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:876
 msgid "Portable Document Format (*.pdf)"
 msgstr "PDF(이식 가능한 문서 형식) (*.pdf)"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:876
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:877
 msgid "Portable Document Format"
 msgstr "PDF(이식 가능한 문서 형식)"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:885
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:886
 msgid "AI Input"
 msgstr "AI 입력"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:891
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:892
 msgid "Adobe Illustrator 9.0 and above (*.ai)"
 msgstr "Adobe Illustrator 9.0이나 그 이상 (*.ai)"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:892
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:893
 msgid "Open files saved in Adobe Illustrator 9.0 and newer versions"
 msgstr "Adobe Illustrator 9.0 이상 버전에 저장된 파일 열기"
 
@@ -14762,7 +14984,7 @@ msgstr "이미지 끼워넣기"
 msgid "Convert Colors to sRGB"
 msgstr "자획을 경로로 변환"
 
-#: ../src/extension/internal/pdfinput/pdf-input.h:31 ../src/file.cpp:666
+#: ../src/extension/internal/pdfinput/pdf-input.h:31
 #: ../share/ui/extension-pdfinput.glade:323
 msgid "Import Pages"
 msgstr "페이지 가져오기"
@@ -15885,6 +16107,20 @@ msgstr "문서 저장 중..."
 msgid "Failed to load the requested file %s"
 msgstr "요청한 %s 파일을 불러오지 못했습니다"
 
+#: ../src/file.cpp:666
+#, fuzzy
+#| msgid "Import Pages"
+msgctxt "Undo"
+msgid "Import Pages"
+msgstr "페이지 가져오기"
+
+#: ../src/file.cpp:705
+#, fuzzy
+#| msgid "Import"
+msgctxt "Undo"
+msgid "Import"
+msgstr "가져오기"
+
 #: ../src/filter-enums.cpp:24
 msgid "Color Matrix"
 msgstr "색상 행렬"
@@ -16019,36 +16255,6 @@ msgstr "점 광선"
 msgid "Spot Light"
 msgstr "집중 광선"
 
-#: ../src/gradient-chemistry.cpp:771 ../src/gradient-drag.cpp:1217
-msgid "Delete gradient stop"
-msgstr "그레이디언트 조절점 삭제하기"
-
-#: ../src/gradient-chemistry.cpp:856 ../src/gradient-chemistry.cpp:873
-#: ../src/gradient-drag.cpp:1265 ../src/ui/dialog/color-item.cpp:484
-#: ../src/ui/tools/gradient-tool.cpp:272 ../src/ui/tools/gradient-tool.cpp:325
-#: ../src/ui/tools/gradient-tool.cpp:399
-msgid "Add gradient stop"
-msgstr "그레이디언트 조절점 추가"
-
-#: ../src/gradient-chemistry.cpp:885
-msgid "Change gradient stop color"
-msgstr "그레이디언트 조절점 색상 변경하기"
-
-#: ../src/gradient-chemistry.cpp:1804
-msgid "Invert gradient colors"
-msgstr "그레이디언트 색상 반전"
-
-#: ../src/gradient-chemistry.cpp:1830 ../src/ui/widget/gradient-editor.cpp:310
-msgid "Reverse gradient"
-msgstr "역방향 그라데이션"
-
-#: ../src/gradient-chemistry.cpp:1843 ../src/ui/dialog/color-item.cpp:429
-#: ../src/ui/widget/gradient-selector.cpp:152
-#: ../src/ui/widget/paint-attribute.cpp:233
-#: ../share/ui/dialog-swatches.glade:129
-msgid "Delete swatch"
-msgstr "색상견본 삭제하기"
-
 #: ../src/gradient-drag.cpp:78 ../src/ui/tools/gradient-tool.cpp:78
 #: ../src/ui/tools/mesh-tool.cpp:94
 msgid "Linear gradient <b>start</b>"
@@ -16102,16 +16308,41 @@ msgid "Mesh gradient <b>tensor</b>"
 msgstr "선형 그레이디언트 <b>텐서</b>"
 
 #: ../src/gradient-drag.cpp:542
+#, fuzzy
+#| msgid "Added patch row or column"
+msgctxt "Undo"
 msgid "Added patch row or column"
 msgstr "추가된 패치 행 또는 열"
 
 #: ../src/gradient-drag.cpp:848
+#, fuzzy
+#| msgid "Merge gradient handles"
+msgctxt "Undo"
 msgid "Merge gradient handles"
 msgstr "그레이디언트 핸들 병합"
 
 #: ../src/gradient-drag.cpp:1159
+#, fuzzy
+#| msgid "Move gradient handle"
+msgctxt "Undo"
 msgid "Move gradient handle"
 msgstr "그레이디언트 핸들 이동"
+
+#: ../src/gradient-drag.cpp:1217
+#, fuzzy
+#| msgid "Delete gradient stop"
+msgctxt "Undo"
+msgid "Delete gradient stop"
+msgstr "그레이디언트 조절점 삭제하기"
+
+#: ../src/gradient-drag.cpp:1265 ../src/ui/dialog/color-item.cpp:484
+#: ../src/ui/tools/gradient-tool.cpp:272 ../src/ui/tools/gradient-tool.cpp:325
+#: ../src/ui/tools/gradient-tool.cpp:399
+#, fuzzy
+#| msgid "Add gradient stop"
+msgctxt "Undo"
+msgid "Add gradient stop"
+msgstr "그레이디언트 조절점 추가"
 
 #: ../src/gradient-drag.cpp:1497
 #, c-format
@@ -16162,14 +16393,23 @@ msgstr[0] ""
 "사용하여 드래그하여 분리"
 
 #: ../src/gradient-drag.cpp:2807
+#, fuzzy
+#| msgid "Move gradient handle(s)"
+msgctxt "Undo"
 msgid "Move gradient handle(s)"
 msgstr "그레이디언트 핸들 이동"
 
 #: ../src/gradient-drag.cpp:2839
+#, fuzzy
+#| msgid "Move gradient mid stop(s)"
+msgctxt "Undo"
 msgid "Move gradient mid stop(s)"
 msgstr "그레이디언트 중간 조절점 이동"
 
 #: ../src/gradient-drag.cpp:3192
+#, fuzzy
+#| msgid "Delete gradient stop(s)"
+msgctxt "Undo"
 msgid "Delete gradient stop(s)"
 msgstr "그레이디언트 조절점 삭제하기"
 
@@ -16698,10 +16938,6 @@ msgstr "오류"
 #: ../src/inkview-application.cpp:136
 msgid "No (valid) files to open."
 msgstr "열 수 있는 (유효한) 파일이 없습니다."
-
-#: ../src/io/fix-broken-links.cpp:356
-msgid "Fixup broken links"
-msgstr "끊어진 링크 수정"
 
 #: ../src/libnrtype/font-factory.cpp:669
 msgid "Ignoring font without family that will crash Pango"
@@ -17658,16 +17894,23 @@ msgid "Make cusp"
 msgstr "커스프 만들기"
 
 #: ../src/live_effects/lpe-bspline.cpp:140
+#, fuzzy
+#| msgid "Change to default weight"
+msgctxt "Undo"
 msgid "Change to default weight"
 msgstr "기본 가중치로 변경"
 
 #: ../src/live_effects/lpe-bspline.cpp:147
+#, fuzzy
+#| msgid "Change to 0 weight"
+msgctxt "Undo"
 msgid "Change to 0 weight"
 msgstr "0 가중치로 변경"
 
 #: ../src/live_effects/lpe-bspline.cpp:154
-#: ../src/live_effects/parameter/parameter.cpp:343
-#: ../src/live_effects/parameter/scalararray.cpp:68
+#, fuzzy
+#| msgid "Change scalar parameter"
+msgctxt "Undo"
 msgid "Change scalar parameter"
 msgstr "스칼라 매개변수 변경"
 
@@ -18596,6 +18839,9 @@ msgstr ""
 "변경, Ctrl + 클릭하여 모든 교차점 재설정 및 변경"
 
 #: ../src/live_effects/lpe-knot.cpp:699
+#, fuzzy
+#| msgid "Change knot crossing"
+msgctxt "Undo"
 msgid "Change knot crossing"
 msgstr "매듭 교차점 변경"
 
@@ -19402,11 +19648,17 @@ msgstr "가로 중심"
 
 #: ../src/live_effects/lpe-mirror_symmetry.cpp:197
 #: ../src/live_effects/lpe-slice.cpp:156
+#, fuzzy
+#| msgid "Center Vertical"
+msgctxt "Undo"
 msgid "Center Vertical"
 msgstr "중앙 수직"
 
 #: ../src/live_effects/lpe-mirror_symmetry.cpp:204
 #: ../src/live_effects/lpe-slice.cpp:163
+#, fuzzy
+#| msgid "Center Horizontal"
+msgctxt "Undo"
 msgid "Center Horizontal"
 msgstr "중앙 수평"
 
@@ -19424,12 +19676,11 @@ msgstr "오프셋 점"
 
 #: ../src/live_effects/lpe-offset.cpp:352
 #: ../src/live_effects/parameter/nodesatellitesarray.cpp:362
-#: ../src/live_effects/parameter/point.cpp:226
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:292
-#: ../src/live_effects/parameter/transformedpoint.cpp:167
-#: ../src/live_effects/parameter/vector.cpp:170
-#: ../src/live_effects/parameter/vector.cpp:197
-#: ../src/ui/knot/knot-holder-entity.h:91 ../src/ui/knot/knot-holder.cpp:318
+#: ../src/ui/knot/knot-holder.cpp:318
+#, fuzzy
+#| msgid "Move handle"
+msgctxt "Undo"
 msgid "Move handle"
 msgstr "핸들 이동"
 
@@ -21120,7 +21371,7 @@ msgstr "회전 도우미 크기"
 #: ../src/live_effects/lpe-transform_2pts.cpp:336
 #: ../src/ui/dialog/inkscape-preferences.cpp:3336
 #: ../src/ui/dialog/inkscape-preferences.cpp:3791
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1325
 #: ../src/ui/widget/preferences-widget.cpp:693
 #: ../share/ui/dialog-trace.glade:1173
 msgid "Reset"
@@ -21177,23 +21428,6 @@ msgstr "최대 복잡성(_M):"
 #: ../src/live_effects/lpe-vonkoch.cpp:57
 msgid "Disable effect if the output is too complex"
 msgstr "출력이 너무 복잡한 경우, 효과 비활성화"
-
-#: ../src/live_effects/parameter/bool.cpp:81
-msgid "Change bool parameter"
-msgstr "불(bool) 매개변수 변경"
-
-#: ../src/live_effects/parameter/colorpicker.cpp:87
-msgid "Change color button parameter"
-msgstr "색상 버튼 매개변수 변경"
-
-#: ../src/live_effects/parameter/enum.h:49
-#: ../src/live_effects/parameter/enumarray.h:53
-msgid "Change enumeration parameter"
-msgstr "열거 매개변수 변경"
-
-#: ../src/live_effects/parameter/fontbutton.cpp:77
-msgid "Change font button parameter"
-msgstr "글꼴 버튼 매개변수 변경"
 
 #: ../src/live_effects/parameter/nodesatellitesarray.cpp:211
 msgid ""
@@ -21271,7 +21505,7 @@ msgid "Select original"
 msgstr "원본 선택"
 
 #: ../src/live_effects/parameter/originalsatellite.cpp:54
-#: ../src/live_effects/parameter/satellitearray.cpp:355
+#: ../src/live_effects/parameter/satellitearray.cpp:352
 msgid "Link to item"
 msgstr "항목에 대한 링크"
 
@@ -21288,11 +21522,17 @@ msgid "Paste path"
 msgstr "경로 붙여넣기"
 
 #: ../src/live_effects/parameter/path.cpp:563
+#, fuzzy
+#| msgid "Paste path parameter"
+msgctxt "Undo"
 msgid "Paste path parameter"
 msgstr "경로 매개변수 붙여넣기"
 
 #: ../src/live_effects/parameter/path.cpp:590
 #: ../src/live_effects/parameter/patharray.cpp:135
+#, fuzzy
+#| msgid "Link path parameter to path"
+msgctxt "Undo"
 msgid "Link path parameter to path"
 msgstr "경로 매개변수를 경로에 링크"
 
@@ -21305,13 +21545,16 @@ msgstr "보이기"
 #: ../src/ui/dialog/attrdialog.cpp:162
 #: ../src/ui/dialog/inkscape-preferences.cpp:3235
 #: ../src/ui/dialog/inkscape-preferences.cpp:3284
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1360
 #: ../src/ui/widget/gradient-selector.cpp:69
 #: ../share/ui/dialog-save-template.glade:18
 msgid "Name"
 msgstr "이름"
 
 #: ../src/live_effects/parameter/patharray.cpp:146
+#, fuzzy
+#| msgid "Toggle path parameter visibility"
+msgctxt "Undo"
 msgid "Toggle path parameter visibility"
 msgstr "경로 매개변수 가시성 전환"
 
@@ -21320,36 +21563,44 @@ msgid "Remove Path"
 msgstr "경로 제거하기"
 
 #: ../src/live_effects/parameter/patharray.cpp:193
-#: ../src/live_effects/parameter/satellitearray.cpp:375
+#: ../src/live_effects/parameter/satellitearray.cpp:372
 #: ../share/ui/dialog-livepatheffect-item.glade:16
 msgid "Move Down"
 msgstr "아래로 이동"
 
 #: ../src/live_effects/parameter/patharray.cpp:203
-#: ../src/live_effects/parameter/satellitearray.cpp:385
+#: ../src/live_effects/parameter/satellitearray.cpp:382
 #: ../share/ui/dialog-livepatheffect-item.glade:11
 msgid "Move Up"
 msgstr "위로 이동"
 
 #: ../src/live_effects/parameter/patharray.cpp:250
+#, fuzzy
+#| msgid "Move path up"
+msgctxt "Undo"
 msgid "Move path up"
 msgstr "위로 경로 이동"
 
 #: ../src/live_effects/parameter/patharray.cpp:274
+#, fuzzy
+#| msgid "Move path down"
+msgctxt "Undo"
 msgid "Move path down"
 msgstr "아래로 경로 이동"
 
 #: ../src/live_effects/parameter/patharray.cpp:286
+#, fuzzy
+#| msgid "Remove path"
+msgctxt "Undo"
 msgid "Remove path"
 msgstr "경로 제거하기"
 
 #: ../src/live_effects/parameter/patharray.cpp:326
+#, fuzzy
+#| msgid "Link patharray parameter to path"
+msgctxt "Undo"
 msgid "Link patharray parameter to path"
 msgstr "경로배열 매개변수를 경로에 링크"
-
-#: ../src/live_effects/parameter/point.cpp:165
-msgid "Change point parameter"
-msgstr "점 매개변수 변경"
 
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:342
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:358
@@ -21362,11 +21613,10 @@ msgstr ""
 "하여 조절점 추가, <b>Ctrl+Alt+클릭</b> 키를 사용하여 조절점 삭제하기, "
 "<b>Shift+클릭</b> 키를 사용하여 두께 대화상자 시작."
 
-#: ../src/live_effects/parameter/random.cpp:177
-msgid "Change random parameter"
-msgstr "무작위 매개변수 변경"
-
 #: ../src/live_effects/parameter/satellite.cpp:161
+#, fuzzy
+#| msgid "Link item parameter to path"
+msgctxt "Undo"
 msgid "Link item parameter to path"
 msgstr "항목 매개변수를 경로에 링크"
 
@@ -21380,64 +21630,47 @@ msgid "Active"
 msgstr "활성"
 
 #: ../src/live_effects/parameter/satellitearray.cpp:176
+#, fuzzy
+#| msgid "Active switched"
+msgctxt "Undo"
 msgid "Active switched"
 msgstr "활성 전환됨"
 
-#. TRANSLATORS: %1 is the translated version of "up" or "down".
-#: ../src/live_effects/parameter/satellitearray.cpp:255
-msgid "Move item %1"
+#: ../src/live_effects/parameter/satellitearray.cpp:254
+#, fuzzy
+#| msgid "Move item %1"
+msgctxt "Undo"
+msgid "Move item up"
 msgstr "%1 항목 이동하기"
 
-#. TRANSLATORS: This belongs into the sentence 'Move item up'
-#: ../src/live_effects/parameter/satellitearray.cpp:262
-msgid "up"
-msgstr "위로"
+#: ../src/live_effects/parameter/satellitearray.cpp:254
+#, fuzzy
+#| msgid "Move item down"
+msgctxt "Undo"
+msgid "Move item down"
+msgstr "아래로 항목 이동"
 
-#. TRANSLATORS: This belongs into the sentence 'Move item down'
-#: ../src/live_effects/parameter/satellitearray.cpp:268
-msgid "down"
-msgstr "아래로"
-
-#: ../src/live_effects/parameter/satellitearray.cpp:277
+#: ../src/live_effects/parameter/satellitearray.cpp:274
+#, fuzzy
+#| msgid "Remove item"
+msgctxt "Undo"
 msgid "Remove item"
 msgstr "항목 제거하기"
 
-#: ../src/live_effects/parameter/satellitearray.cpp:328
+#: ../src/live_effects/parameter/satellitearray.cpp:325
+#, fuzzy
+#| msgid "Link itemarray parameter to item"
+msgctxt "Undo"
 msgid "Link itemarray parameter to item"
 msgstr "항목배열 매개변수를 항목에 링크"
 
-#: ../src/live_effects/parameter/satellitearray.cpp:365
+#: ../src/live_effects/parameter/satellitearray.cpp:362
 msgid "Remove Item"
 msgstr "항목 제거하기"
-
-#: ../src/live_effects/parameter/text.cpp:133
-msgid "Change text parameter"
-msgstr "텍스트 매개변수 변경"
-
-#: ../src/live_effects/parameter/togglebutton.cpp:136
-msgid "Change togglebutton parameter"
-msgstr "토글버튼 매개변수 변경"
-
-#: ../src/live_effects/parameter/transformedpoint.cpp:119
-#: ../src/live_effects/parameter/vector.cpp:116
-msgid "Change vector parameter"
-msgstr "벡터 매개변수 변경"
-
-#: ../src/live_effects/parameter/unit.cpp:92
-msgid "Change unit parameter"
-msgstr "단위 매개변수 변경"
 
 #: ../src/object/box3d.cpp:238 ../src/object/box3d.cpp:1304
 msgid "3D Box"
 msgstr "3D 상자"
-
-#: ../src/object/persp3d.cpp:360
-msgid "Toggle vanishing point"
-msgstr "소실점 전환"
-
-#: ../src/object/persp3d.cpp:370
-msgid "Toggle multiple vanishing points"
-msgstr "여러 소실점 전환"
 
 #: ../src/object/sp-anchor.cpp:142
 msgctxt "Hyperlink|Noun"
@@ -21513,6 +21746,20 @@ msgstr "엑소노메트릭 그리드"
 #: ../src/object/sp-grid.cpp:610 ../src/ui/dialog/inkscape-preferences.cpp:2213
 msgid "Modular Grid"
 msgstr "모듈러 그리드"
+
+#: ../src/object/sp-guide.cpp:289
+#, fuzzy
+#| msgid "Create Guides Around the Current Page"
+msgctxt "Undo"
+msgid "Create Guides Around the Current Page"
+msgstr "현재 페이지 주변에 가이드 만들기"
+
+#: ../src/object/sp-guide.cpp:301
+#, fuzzy
+#| msgid "Delete All Guides"
+msgctxt "Undo"
+msgid "Delete All Guides"
+msgstr "모든 안내선 삭제하기"
 
 #: ../src/object/sp-guide.cpp:492
 msgid "Deleted"
@@ -21615,36 +21862,6 @@ msgstr "선"
 #: ../src/object/sp-lpe-item.cpp:285 ../src/object/sp-lpe-item.cpp:1261
 msgid "An exception occurred during execution of the Path Effect."
 msgstr "경로 효과를 실행하는 동안 예외가 발생했습니다."
-
-#: ../src/object/sp-marker.cpp:580
-msgid "Set marker orientation"
-msgstr "마커 방향 지정하기"
-
-#: ../src/object/sp-marker.cpp:591
-msgid "Set marker size"
-msgstr "마커 크기 지정하기"
-
-#: ../src/object/sp-marker.cpp:601
-msgid "Set marker scale with stroke"
-msgstr "자획으로 마커 크기조정 지정하기"
-
-#: ../src/object/sp-marker.cpp:612
-msgid "Set marker offset"
-msgstr "마커 오프셋 지정하기"
-
-#: ../src/object/sp-marker.cpp:622
-msgid "Set marker uniform scaling"
-msgstr "균일한 크기조정 마커 지정하기"
-
-#: ../src/object/sp-marker.cpp:635 ../share/ui/marker-popup.glade:290
-msgid "Flip marker horizontally"
-msgstr "가로로 마커 뒤집기"
-
-#: ../src/object/sp-marker.cpp:651
-#, fuzzy
-#| msgid "Stroke opacity:"
-msgid "Set marker opacity"
-msgstr "자획 불투명도:"
 
 #. TRANSLATORS COMMENT: %s is either "outset" or "inset" depending on sign
 #: ../src/object/sp-offset.cpp:335
@@ -21815,6 +22032,13 @@ msgstr "합칠 <b>객체</b>를 선택합니다."
 msgid "Combining paths..."
 msgstr "경로를 합치는 중..."
 
+#: ../src/path-chemistry.cpp:189
+#, fuzzy
+#| msgid "Combine"
+msgctxt "Undo"
+msgid "Combine"
+msgstr "합치기"
+
 #: ../src/path-chemistry.cpp:196
 msgid "<b>No path(s)</b> to combine in the selection."
 msgstr "선택 항목에 합칠 <b>경로가 없습니다</b>."
@@ -21828,6 +22052,9 @@ msgid "Breaking apart paths..."
 msgstr "경로를 쪼개는 중..."
 
 #: ../src/path-chemistry.cpp:295
+#, fuzzy
+#| msgid "Break apart"
+msgctxt "Undo"
 msgid "Break apart"
 msgstr "나누기"
 
@@ -21844,6 +22071,9 @@ msgid "Converting objects to paths..."
 msgstr "객체를 경로로 변환하는 중..."
 
 #: ../src/path-chemistry.cpp:336
+#, fuzzy
+#| msgid "Object to path"
+msgctxt "Undo"
 msgid "Object to path"
 msgstr "객체를 경로로"
 
@@ -21860,6 +22090,9 @@ msgid "Reversing paths..."
 msgstr "경로를 반대로 도는 중..."
 
 #: ../src/path-chemistry.cpp:721
+#, fuzzy
+#| msgid "Reverse path"
+msgctxt "Undo"
 msgid "Reverse path"
 msgstr "역방향 경로"
 
@@ -21867,7 +22100,45 @@ msgstr "역방향 경로"
 msgid "<b>No paths</b> to reverse in the selection."
 msgstr "선택 항목에서 반전할 <b>경로가 없습니다</b>."
 
+#: ../src/path/path-boolop.cpp:48
+#, fuzzy
+#| msgid "Union"
+msgctxt "Undo"
+msgid "Union"
+msgstr "연합"
+
+#: ../src/path/path-boolop.cpp:53
+#, fuzzy
+#| msgid "Intersection"
+msgctxt "Undo"
+msgid "Intersection"
+msgstr "교차"
+
+#: ../src/path/path-boolop.cpp:58
+#, fuzzy
+#| msgid "Difference"
+msgctxt "Undo"
+msgid "Difference"
+msgstr "차이"
+
+#: ../src/path/path-boolop.cpp:63
+#, fuzzy
+#| msgid "Exclusion"
+msgctxt "Undo"
+msgid "Exclusion"
+msgstr "제외"
+
+#: ../src/path/path-boolop.cpp:68
+#, fuzzy
+#| msgid "Division"
+msgctxt "Undo"
+msgid "Division"
+msgstr "분할"
+
 #: ../src/path/path-boolop.cpp:73
+#, fuzzy
+#| msgid "Cut path"
+msgctxt "Undo"
 msgid "Cut path"
 msgstr "경로 잘라내기"
 
@@ -21897,12 +22168,22 @@ msgid "<b>No stroked paths</b> in the selection."
 msgstr "선택 영역에는 <b>자획 경로가 없습니다</b>."
 
 #: ../src/path/path-object-set.cpp:69
+#, fuzzy
+#| msgid "Convert stroke to path"
+msgctxt "Undo"
 msgid "Convert stroke to path"
 msgstr "자획을 경로로 변환"
 
 #: ../src/path/path-object-set.cpp:81
 msgid "Select <b>path(s)</b> to simplify."
 msgstr "단순화하려면 <b>경로</b>를 선택하십시오."
+
+#: ../src/path/path-object-set.cpp:129
+#, fuzzy
+#| msgid "Simplify"
+msgctxt "Undo"
+msgid "Simplify"
+msgstr "단순화"
 
 #: ../src/path/path-object-set.cpp:135
 #, c-format
@@ -21918,10 +22199,16 @@ msgid "Selected object is <b>not a path</b>, cannot inset/outset."
 msgstr "선택한 객체는 <b>경로가 아니며</b>, 좁히기/넓히기 할 수 없습니다."
 
 #: ../src/path/path-offset.cpp:188 ../src/path/path-offset.cpp:253
+#, fuzzy
+#| msgid "Create linked offset"
+msgctxt "Undo"
 msgid "Create linked offset"
 msgstr "링크된 오프셋 만들기"
 
 #: ../src/path/path-offset.cpp:189 ../src/path/path-offset.cpp:254
+#, fuzzy
+#| msgid "Create dynamic offset"
+msgctxt "Undo"
 msgid "Create dynamic offset"
 msgstr "동적 오프셋 만들기"
 
@@ -21930,10 +22217,16 @@ msgid "Select <b>path(s)</b> to inset/outset."
 msgstr "좁히기/넓히기할 <b>경로</b>를 선택합니다."
 
 #: ../src/path/path-offset.cpp:443
+#, fuzzy
+#| msgid "Outset path"
+msgctxt "Undo"
 msgid "Outset path"
 msgstr "넓히기 경로"
 
 #: ../src/path/path-offset.cpp:443
+#, fuzzy
+#| msgid "Inset path"
+msgctxt "Undo"
 msgid "Inset path"
 msgstr "좁히기 경로"
 
@@ -22197,9 +22490,23 @@ msgstr "RDF ‘라이선스’ 섹션의 XML 프래그먼트"
 msgid "<b>Nothing</b> was deleted."
 msgstr "<b>아무것도</b> 삭제되지 않았습니다."
 
+#: ../src/selection-chemistry.cpp:379 ../src/ui/tools/text-tool.cpp:912
+#, fuzzy
+#| msgid "Delete"
+msgctxt "Undo"
+msgid "Delete"
+msgstr "삭제하기"
+
 #: ../src/selection-chemistry.cpp:414
 msgid "Select <b>object(s)</b> to duplicate."
 msgstr "사본 만들기할 <b>객체</b>를 선택하십시오."
+
+#: ../src/selection-chemistry.cpp:597 ../src/selection-chemistry.cpp:601
+#, fuzzy
+#| msgid "Duplicate"
+msgctxt "Undo"
+msgid "Duplicate"
+msgstr "사본 만들기"
 
 #: ../src/selection-chemistry.cpp:607
 #, c-format
@@ -22207,6 +22514,9 @@ msgid "%s copy"
 msgstr "%s 복사"
 
 #: ../src/selection-chemistry.cpp:633
+#, fuzzy
+#| msgid "Delete all"
+msgctxt "Undo"
 msgid "Delete all"
 msgstr "모두 삭제하기"
 
@@ -22227,6 +22537,9 @@ msgid "Objects in selection must have the same grandparents."
 msgstr "선택한 객체에는 동일한 상위항목이 있어야 합니다."
 
 #: ../src/selection-chemistry.cpp:863
+#, fuzzy
+#| msgid "Pop selection from group"
+msgctxt "Undo"
 msgid "Pop selection from group"
 msgstr "그룹에서 선택항목 꺼내기"
 
@@ -22250,11 +22563,16 @@ msgstr ""
 "<b>다른 그룹</b> 또는 <b>레이어</b>의 객체를 올리기/내리기 할 수 없습니다."
 
 #: ../src/selection-chemistry.cpp:1051
-msgctxt "Undo action"
+#, fuzzy
+#| msgid "Raise"
+msgctxt "Undo"
 msgid "Raise"
 msgstr "올리기"
 
 #: ../src/selection-chemistry.cpp:1075
+#, fuzzy
+#| msgid "Raise to top"
+msgctxt "Undo"
 msgid "Raise to top"
 msgstr "맨 위로 올리기"
 
@@ -22263,7 +22581,9 @@ msgid "Select <b>object(s)</b> to lower."
 msgstr "내릴 <b>객체</b>를 선택하십시오."
 
 #: ../src/selection-chemistry.cpp:1127
-msgctxt "Undo action"
+#, fuzzy
+#| msgid "Lower"
+msgctxt "Undo"
 msgid "Lower"
 msgstr "내리기"
 
@@ -22272,6 +22592,9 @@ msgid "Select <b>object(s)</b> to lower to bottom."
 msgstr "맨 밑으로 내릴 <b>객체</b>를 선택하십시오."
 
 #: ../src/selection-chemistry.cpp:1162
+#, fuzzy
+#| msgid "Lower to bottom"
+msgctxt "Undo"
 msgid "Lower to bottom"
 msgstr "맨 밑으로 내리기"
 
@@ -22284,7 +22607,10 @@ msgid "We hit top."
 msgstr "맨 위에 왔습니다."
 
 #: ../src/selection-chemistry.cpp:1186
-msgctxt "Undo action"
+#, fuzzy
+#| msgctxt "Undo action"
+#| msgid "stack up"
+msgctxt "Undo"
 msgid "stack up"
 msgstr "위에 쌓기"
 
@@ -22297,19 +22623,38 @@ msgid "We hit bottom."
 msgstr "맨 밑에 왔습니다."
 
 #: ../src/selection-chemistry.cpp:1210
-msgctxt "Undo action"
+#, fuzzy
+#| msgctxt "Undo action"
+#| msgid "stack down"
+msgctxt "Undo"
 msgid "stack down"
 msgstr "아래에 쌓기"
 
 #: ../src/selection-chemistry.cpp:1221
+#, fuzzy
+#| msgid "Cut text"
+msgctxt "Undo"
 msgid "Cut text"
 msgstr "텍스트 잘라내기"
 
+#: ../src/selection-chemistry.cpp:1297
+#, fuzzy
+#| msgid "Paste"
+msgctxt "Undo"
+msgid "Paste"
+msgstr "붙여넣기"
+
 #: ../src/selection-chemistry.cpp:1305
+#, fuzzy
+#| msgid "Paste style"
+msgctxt "Undo"
 msgid "Paste style"
 msgstr "스타일 붙여넣기"
 
 #: ../src/selection-chemistry.cpp:1313
+#, fuzzy
+#| msgid "Paste live path effect"
+msgctxt "Undo"
 msgid "Paste live path effect"
 msgstr "실시간 경로 효과 붙여넣기"
 
@@ -22319,6 +22664,9 @@ msgstr "실시간 경로 효과를 제거할 <b>객체</b>를 선택하십시오
 
 #: ../src/selection-chemistry.cpp:1343
 #: ../src/ui/dialog/object-attributes.cpp:313
+#, fuzzy
+#| msgid "Remove live path effect"
+msgctxt "Undo"
 msgid "Remove live path effect"
 msgstr "실시간 경로 효과 제거하기"
 
@@ -22329,15 +22677,23 @@ msgstr "필터를 제거할 <b>객체</b>를 선택하십시오."
 #: ../src/selection-chemistry.cpp:1372
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1802
 #: ../src/ui/dialog/object-attributes.cpp:702
-#: ../share/ui/object-properties.ui:333 ../share/ui/paint-attribute.ui:164
+#, fuzzy
+#| msgid "Remove filter"
+msgctxt "Undo"
 msgid "Remove filter"
 msgstr "필터 제거하기"
 
 #: ../src/selection-chemistry.cpp:1381
+#, fuzzy
+#| msgid "Paste size"
+msgctxt "Undo"
 msgid "Paste size"
 msgstr "크기 붙여넣기"
 
 #: ../src/selection-chemistry.cpp:1389
+#, fuzzy
+#| msgid "Paste size separately"
+msgctxt "Undo"
 msgid "Paste size separately"
 msgstr "따로따로 크기 붙여넣기"
 
@@ -22346,6 +22702,9 @@ msgid "Select <b>object(s)</b> to move to the layer above."
 msgstr "<b>객체</b>를 선택하여 위의 레이어로 이동합니다."
 
 #: ../src/selection-chemistry.cpp:1444
+#, fuzzy
+#| msgid "Raise to next layer"
+msgctxt "Undo"
 msgid "Raise to next layer"
 msgstr "다음 레이어로 올리기"
 
@@ -22358,6 +22717,9 @@ msgid "Select <b>object(s)</b> to move to the layer below."
 msgstr "<b>객체</b>를 선택하여 아래 레이어로 이동하십시오."
 
 #: ../src/selection-chemistry.cpp:1490
+#, fuzzy
+#| msgid "Lower to previous layer"
+msgctxt "Undo"
 msgid "Lower to previous layer"
 msgstr "이전 레이어로 내리기"
 
@@ -22374,27 +22736,45 @@ msgid "Cannot transform an embedded SVG."
 msgstr "포함된 SVG를 변형할 수 없습니다."
 
 #: ../src/selection-chemistry.cpp:1829
+#, fuzzy
+#| msgid "Remove transform"
+msgctxt "Undo"
 msgid "Remove transform"
 msgstr "변형 제거하기"
 
 #: ../src/selection-chemistry.cpp:2233
+#, fuzzy
+#| msgid "Move vertically"
+msgctxt "Undo"
 msgid "Move vertically"
 msgstr "세로로 이동"
 
 #: ../src/selection-chemistry.cpp:2235
+#, fuzzy
+#| msgid "Move horizontally"
+msgctxt "Undo"
 msgid "Move horizontally"
 msgstr "가로로 이동"
 
 #: ../src/selection-chemistry.cpp:2237 ../src/selection-chemistry.cpp:2282
 #: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:755
+#, fuzzy
+#| msgid "Move"
+msgctxt "Undo"
 msgid "Move"
 msgstr "이동"
 
 #: ../src/selection-chemistry.cpp:2278
+#, fuzzy
+#| msgid "Move vertically by pixels"
+msgctxt "Undo"
 msgid "Move vertically by pixels"
 msgstr "픽셀 단위로 세로로 이동"
 
 #: ../src/selection-chemistry.cpp:2280
+#, fuzzy
+#| msgid "Move horizontally by pixels"
+msgctxt "Undo"
 msgid "Move horizontally by pixels"
 msgstr "픽셀 단위로 가로로 이동"
 
@@ -22407,7 +22787,9 @@ msgid "Select an <b>object</b> to clone."
 msgstr "복제할 <b>객체</b>를 선택하십시오."
 
 #: ../src/selection-chemistry.cpp:2577
-msgctxt "Action"
+#, fuzzy
+#| msgid "Clone"
+msgctxt "Undo"
 msgid "Clone"
 msgstr "복제하기"
 
@@ -22424,6 +22806,9 @@ msgid "<b>No clones to relink</b> in the selection."
 msgstr "선택 항목에 <b>다시 연결할 복제가 없습니다</b>."
 
 #: ../src/selection-chemistry.cpp:2654
+#, fuzzy
+#| msgid "Relink clone"
+msgctxt "Undo"
 msgid "Relink clone"
 msgstr "복제 다시 연결"
 
@@ -22436,6 +22821,9 @@ msgid "<b>No clones to unlink</b> in the selection."
 msgstr "선택 항목에 <b>연결 해제할 복제가 없습니다</b>."
 
 #: ../src/selection-chemistry.cpp:2744
+#, fuzzy
+#| msgid "Unlink clone"
+msgctxt "Undo"
 msgid "Unlink clone"
 msgstr "복제 연결 해제"
 
@@ -22448,6 +22836,9 @@ msgstr ""
 "오."
 
 #: ../src/selection-chemistry.cpp:2781
+#, fuzzy
+#| msgid "Unlink clone recursively"
+msgctxt "Undo"
 msgid "Unlink clone recursively"
 msgstr "재귀적으로 복제 연결 해제"
 
@@ -22476,10 +22867,16 @@ msgid ""
 msgstr "선택하려는 객체가 <b>보이지 않습니다</b> (&lt;defs&gt; 안에 있음)"
 
 #: ../src/selection-chemistry.cpp:2975
+#, fuzzy
+#| msgid "Fill between many"
+msgctxt "Undo"
 msgid "Fill between many"
 msgstr "여러 항목 사이에 채움"
 
 #: ../src/selection-chemistry.cpp:2977
+#, fuzzy
+#| msgid "Clone original"
+msgctxt "Undo"
 msgid "Clone original"
 msgstr "원본 복제하기"
 
@@ -22492,6 +22889,9 @@ msgid "Select <b>object(s)</b> to convert to marker."
 msgstr "표시자로 변환할 <b>객체</b>를 선택하세요."
 
 #: ../src/selection-chemistry.cpp:3059
+#, fuzzy
+#| msgid "Objects to marker"
+msgctxt "Undo"
 msgid "Objects to marker"
 msgstr "객체를 표시자로"
 
@@ -22500,6 +22900,9 @@ msgid "Select <b>object(s)</b> to convert to guides."
 msgstr "안내선으로 변환할 <b>객체</b>를 선택합니다."
 
 #: ../src/selection-chemistry.cpp:3103
+#, fuzzy
+#| msgid "Objects to guides"
+msgctxt "Undo"
 msgid "Objects to guides"
 msgstr "객체를 안내선으로"
 
@@ -22508,10 +22911,16 @@ msgid "Select <b>objects</b> to convert to symbol."
 msgstr "기호로 변환할 <b>객체</b>를 선택하십시오."
 
 #: ../src/selection-chemistry.cpp:3251
+#, fuzzy
+#| msgid "Group to symbol"
+msgctxt "Undo"
 msgid "Group to symbol"
 msgstr "그룹을 기호로"
 
 #: ../src/selection-chemistry.cpp:3268
+#, fuzzy
+#| msgid "unSymbol all selected symbols"
+msgctxt "Undo"
 msgid "unSymbol all selected symbols"
 msgstr "선택된 모든 기호들 기호표시 해제"
 
@@ -22520,6 +22929,9 @@ msgid "Select <b>object(s)</b> to convert to pattern."
 msgstr "패턴으로 변환할 <b>객체</b>를 선택하십시오."
 
 #: ../src/selection-chemistry.cpp:3364
+#, fuzzy
+#| msgid "Objects to pattern"
+msgctxt "Undo"
 msgid "Objects to pattern"
 msgstr "객체를 패턴으로"
 
@@ -22532,6 +22944,9 @@ msgid "<b>No pattern fills</b> in the selection."
 msgstr "선택 항목에 <b>패턴 채움가 없습니다</b>."
 
 #: ../src/selection-chemistry.cpp:3436
+#, fuzzy
+#| msgid "Pattern to objects"
+msgctxt "Undo"
 msgid "Pattern to objects"
 msgstr "패턴을 객체로"
 
@@ -22544,6 +22959,9 @@ msgid "Rendering bitmap..."
 msgstr "비트맵 렌더링 중..."
 
 #: ../src/selection-chemistry.cpp:3552
+#, fuzzy
+#| msgid "Create bitmap"
+msgctxt "Undo"
 msgid "Create bitmap"
 msgstr "비트맵 만들기"
 
@@ -22552,8 +22970,19 @@ msgid "Select <b>object(s)</b> to create clippath or mask from."
 msgstr "클립 경로 또는 마스크를 만들 <b>객체</b>를 선택하십시오."
 
 #: ../src/selection-chemistry.cpp:3656
+#, fuzzy
+#| msgid "Create Clip Group"
+msgctxt "Undo"
 msgid "Create Clip Group"
 msgstr "클립 그룹 만들기"
+
+#: ../src/selection-chemistry.cpp:3695
+#, fuzzy
+#| msgctxt "Palette"
+#| msgid "Chameleon 1"
+msgctxt "Undo"
+msgid "Chameleon Fill"
+msgstr "카멜레온 1"
 
 #: ../src/selection-chemistry.cpp:3723
 msgid "Select mask object and <b>object(s)</b> to apply clippath or mask to."
@@ -22568,17 +22997,35 @@ msgstr "클립 경로 또는 마스크를 제거할 <b>객체</b>를 선택하�
 msgid "Select <b>object(s)</b> to fit canvas to."
 msgstr "캔버스를 맞출 <b>객체</b>를 선택하십시오."
 
+#: ../src/selection-chemistry.cpp:4005
+#, fuzzy
+#| msgid "Fit Page to Selection"
+msgctxt "Undo"
+msgid "Fit Page to Selection"
+msgstr "페이지를 선택 영역에 맞추기"
+
+#: ../src/selection-chemistry.cpp:4076
+#, fuzzy
+#| msgid "Swap fill and stroke of an object"
+msgctxt "Undo"
+msgid "Swap fill and stroke of an object"
+msgstr "한 객체의 채움 및 자획 맞교환"
+
 #: ../src/selection-chemistry.cpp:4095
 msgid "Select <b>path(s)</b> to create fill between."
 msgstr "<b>경로</b>를 선택하여 사이를 채우십시오."
 
 #: ../src/selection-chemistry.cpp:4149
+#, fuzzy
+#| msgid "Create linked fill object between paths"
+msgctxt "Undo"
 msgid "Create linked fill object between paths"
 msgstr "경로 간에 연결된 채움 객체 만들기"
 
 #: ../src/selection-chemistry.cpp:4418
 #, fuzzy
 #| msgid "Unhid selected items."
+msgctxt "Undo"
 msgid "Transform selected items"
 msgstr "선택된 항목을 숨김 해제했습니다."
 
@@ -22668,31 +23115,38 @@ msgid "; <i>%d filtered object</i> "
 msgid_plural "; <i>%d filtered objects</i> "
 msgstr[0] "; <i>%d개의 필터링된 객체</i> "
 
-#: ../src/selection.cpp:222
-msgid "Grow"
-msgstr "키우기"
+#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:816
+#, fuzzy
+#| msgid "Scale"
+msgctxt "Undo"
+msgid "Scale"
+msgstr "배율조정"
 
-#: ../src/selection.cpp:222
-msgid "Shrink"
-msgstr "줄이기"
-
-#: ../src/selection.cpp:263 ../share/ui/menus.ui:904
-msgid "Rotate 90° CW"
-msgstr "시계방향으로 90° 회전"
-
-#: ../src/selection.cpp:265 ../share/ui/menus.ui:910
-msgid "Rotate 90° CCW"
-msgstr "시계반대방향으로 90° 회전"
+#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
+#, fuzzy
+#| msgid "Rotate"
+msgctxt "Undo"
+msgid "Rotate"
+msgstr "회전"
 
 #: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:934
+#, fuzzy
+#| msgid "Skew"
+msgctxt "Undo"
 msgid "Skew"
 msgstr "기울이기"
 
 #: ../src/seltrans.cpp:509
+#, fuzzy
+#| msgid "Set center"
+msgctxt "Undo"
 msgid "Set center"
 msgstr "중심 지정"
 
 #: ../src/seltrans.cpp:661
+#, fuzzy
+#| msgid "Stamp"
+msgctxt "Undo"
 msgid "Stamp"
 msgstr "도장"
 
@@ -22753,6 +23207,9 @@ msgstr ""
 "이동."
 
 #: ../src/seltrans.cpp:878
+#, fuzzy
+#| msgid "Reset center"
+msgctxt "Undo"
 msgid "Reset center"
 msgstr "중심 재설정"
 
@@ -22805,6 +23262,13 @@ msgstr ""
 msgid "The flowed text(s) must be <b>visible</b> in order to be put on a path."
 msgstr "흐름 텍스트는 경로에 놓이기 위해 <b>보이도록</b>해야 합니다."
 
+#: ../src/text-chemistry.cpp:170
+#, fuzzy
+#| msgid "Put text on path"
+msgctxt "Undo"
+msgid "Put text on path"
+msgstr "경로에 텍스트 넣기"
+
 #: ../src/text-chemistry.cpp:181
 msgid "Select <b>a text on path</b> to remove it from path."
 msgstr "<b>경로 위의 텍스트</b>를 선택하여 경로에서 제거합니다."
@@ -22813,15 +23277,28 @@ msgstr "<b>경로 위의 텍스트</b>를 선택하여 경로에서 제거합니
 msgid "<b>No texts-on-paths</b> in the selection."
 msgstr "선택 항목에 <b>경로 위의 텍스트가 없습니다</b>."
 
+#: ../src/text-chemistry.cpp:200
+#, fuzzy
+#| msgid "Remove text from path"
+msgctxt "Undo"
+msgid "Remove text from path"
+msgstr "경로에서 텍스트 제거하기"
+
 #: ../src/text-chemistry.cpp:240 ../src/text-chemistry.cpp:258
 msgid "Select <b>text(s)</b> to remove kerns from."
 msgstr "글자이동을 제거할 <b>텍스트</b>를 선택합니다."
 
 #: ../src/text-chemistry.cpp:260
+#, fuzzy
+#| msgid "Remove manual kerns"
+msgctxt "Undo"
 msgid "Remove manual kerns"
 msgstr "수동 글자이동 제거하기"
 
 #: ../src/text-chemistry.cpp:290
+#, fuzzy
+#| msgid "Flow text subtract shape"
+msgctxt "Undo"
 msgid "Flow text subtract shape"
 msgstr "플로우 텍스트 도형 빼기"
 
@@ -22837,6 +23314,9 @@ msgstr ""
 "합니다."
 
 #: ../src/text-chemistry.cpp:347 ../src/text-chemistry.cpp:414
+#, fuzzy
+#| msgid "Flow text into shape"
+msgctxt "Undo"
 msgid "Flow text into shape"
 msgstr "모양 안에 텍스트 흐름"
 
@@ -22845,6 +23325,9 @@ msgid "Select <b>a flowed text</b> to unflow it."
 msgstr "흐름 해제하려면 <b>흐름 텍스트</b>를 선택합니다."
 
 #: ../src/text-chemistry.cpp:555
+#, fuzzy
+#| msgid "Unflow flowed text"
+msgctxt "Undo"
 msgid "Unflow flowed text"
 msgstr "흐름 텍스트 흐름해제"
 
@@ -22853,6 +23336,9 @@ msgid "Select <b>text(s)</b> to convert to glyphs."
 msgstr "글리프로 변환할 <b>텍스트</b>를 선택합니다."
 
 #: ../src/text-chemistry.cpp:678
+#, fuzzy
+#| msgid "Convert text to glyphs"
+msgctxt "Undo"
 msgid "Convert text to glyphs"
 msgstr "텍스트를 글리프로 전환시키기"
 
@@ -22861,6 +23347,9 @@ msgid "Select <b>flowed text(s)</b> to convert."
 msgstr "변환할 <b>흐름 텍스트</b>를 선택합니다."
 
 #: ../src/text-chemistry.cpp:731
+#, fuzzy
+#| msgid "Convert flowed text to text"
+msgctxt "Undo"
 msgid "Convert flowed text to text"
 msgstr "흐름 텍스트를 텍스트로 변환"
 
@@ -22912,6 +23401,9 @@ msgid "Trace: Starting trace..."
 msgstr "따라 그리기: 따라 그리기 시작..."
 
 #: ../src/trace/trace.cpp:535
+#, fuzzy
+#| msgid "Trace bitmap"
+msgctxt "Undo"
 msgid "Trace bitmap"
 msgstr "비트맵 따라 그리기"
 
@@ -23239,10 +23731,16 @@ msgid "_Unlock All Layers"
 msgstr "모든 레이어 잠금해제(_U)"
 
 #: ../src/ui/contextmenu.cpp:415
+#, fuzzy
+#| msgid "Unhid objects"
+msgctxt "Undo"
 msgid "Unhid objects"
 msgstr "객체 숨김해제됨"
 
 #: ../src/ui/contextmenu.cpp:415
+#, fuzzy
+#| msgid "Unlocked objects"
+msgctxt "Undo"
 msgid "Unlocked objects"
 msgstr "객체 잠금해제됨"
 
@@ -23294,6 +23792,9 @@ msgid "No items found"
 msgstr "항목을 찾을 수 없음"
 
 #: ../src/ui/dialog/attrdialog.cpp:130 ../src/ui/tools/text-tool.cpp:1807
+#, fuzzy
+#| msgid "Type text"
+msgctxt "Undo"
 msgid "Type text"
 msgstr "텍스트 입력"
 
@@ -23310,6 +23811,9 @@ msgid "Attribute Value"
 msgstr "속성 값"
 
 #: ../src/ui/dialog/attrdialog.cpp:508
+#, fuzzy
+#| msgid "Delete attribute"
+msgctxt "Undo"
 msgid "Delete attribute"
 msgstr "속성 삭제하기"
 
@@ -23327,10 +23831,16 @@ msgstr ""
 "변경사항을 커밋합니다."
 
 #: ../src/ui/dialog/attrdialog.cpp:726
+#, fuzzy
+#| msgid "Rename attribute"
+msgctxt "Undo"
 msgid "Rename attribute"
 msgstr "속성 이름 변경"
 
 #: ../src/ui/dialog/attrdialog.cpp:764
+#, fuzzy
+#| msgid "Change attribute value"
+msgctxt "Undo"
 msgid "Change attribute value"
 msgstr "속성 값 변경"
 
@@ -24049,6 +24559,9 @@ msgid "Select <b>one object</b> whose tiled clones to unclump."
 msgstr "응집을 제거할 타일된 복제가 있는 <b>객체 하나</b>를 선택하십시오."
 
 #: ../src/ui/dialog/clonetiler.cpp:1970
+#, fuzzy
+#| msgid "Unclump tiled clones"
+msgctxt "Undo"
 msgid "Unclump tiled clones"
 msgstr "타일된 복제 응집 제거"
 
@@ -24057,6 +24570,9 @@ msgid "Select <b>one object</b> whose tiled clones to remove."
 msgstr "제거할 타일된 복제가 있는 <b>객체 하나</b>를 선택하십시오."
 
 #: ../src/ui/dialog/clonetiler.cpp:2016
+#, fuzzy
+#| msgid "Delete tiled clones"
+msgctxt "Undo"
 msgid "Delete tiled clones"
 msgstr "타일된 복제 삭제하기"
 
@@ -24073,6 +24589,9 @@ msgid "<small>Creating tiled clones...</small>"
 msgstr "<small>타일된 복제 만드는 중...</small>"
 
 #: ../src/ui/dialog/clonetiler.cpp:2458
+#, fuzzy
+#| msgid "Create tiled clones"
+msgctxt "Undo"
 msgid "Create tiled clones"
 msgstr "타일된 복제 만들기"
 
@@ -24100,18 +24619,30 @@ msgstr ""
 "색상: <b>%1</b>; <b>클릭</b>: 채움 지정하기, <b>Shift+클릭</b>: 자획 지정하기"
 
 #: ../src/ui/dialog/color-item.cpp:330
+#, fuzzy
+#| msgid "Set stroke color to none"
+msgctxt "Undo"
 msgid "Set stroke color to none"
 msgstr "자획 색상을 없음으로 지정"
 
 #: ../src/ui/dialog/color-item.cpp:330
+#, fuzzy
+#| msgid "Set fill color to none"
+msgctxt "Undo"
 msgid "Set fill color to none"
 msgstr "색상 채움를 없음으로 지정"
 
 #: ../src/ui/dialog/color-item.cpp:333 ../src/ui/dialog/color-item.cpp:339
+#, fuzzy
+#| msgid "Set stroke color from swatch"
+msgctxt "Undo"
 msgid "Set stroke color from swatch"
 msgstr "색상견본에서 자획 색상 지정"
 
 #: ../src/ui/dialog/color-item.cpp:333 ../src/ui/dialog/color-item.cpp:339
+#, fuzzy
+#| msgid "Set fill color from swatch"
+msgctxt "Undo"
 msgid "Set fill color from swatch"
 msgstr "색상견본에서 색상 채움 설정"
 
@@ -24141,11 +24672,24 @@ msgstr "색상 고정시키기"
 msgid "Convert"
 msgstr "변환"
 
+#: ../src/ui/dialog/color-item.cpp:429 ../src/ui/widget/paint-attribute.cpp:238
+#, fuzzy
+#| msgid "Delete swatch"
+msgctxt "Undo"
+msgid "Delete swatch"
+msgstr "색상견본 삭제하기"
+
 #: ../src/ui/dialog/color-item.cpp:465
+#, fuzzy
+#| msgid "Pin swatch"
+msgctxt "Undo"
 msgid "Pin swatch"
 msgstr "스와치 고정시키기"
 
 #: ../src/ui/dialog/color-item.cpp:465
+#, fuzzy
+#| msgid "Unpin swatch"
+msgctxt "Undo"
 msgid "Unpin swatch"
 msgstr "스와치 고정해제"
 
@@ -24449,63 +24993,110 @@ msgstr "라이선스"
 
 #: ../src/ui/dialog/document-properties.cpp:309
 #: ../src/ui/toolbar/page-toolbar.cpp:389
+#, fuzzy
+#| msgid "Set page size"
+msgctxt "Undo"
 msgid "Set page size"
 msgstr "페이지 크기 지정"
 
 #: ../src/ui/dialog/document-properties.cpp:320
+#, fuzzy
+#| msgid "Set viewbox position"
+msgctxt "Undo"
 msgid "Set viewbox position"
 msgstr "보기상자 위치 지정하기"
 
 #: ../src/ui/dialog/document-properties.cpp:332
+#, fuzzy
+#| msgid "Set viewbox size"
+msgctxt "Undo"
 msgid "Set viewbox size"
 msgstr "보기상자 크기 지정하기"
 
 #: ../src/ui/dialog/document-properties.cpp:384
+#, fuzzy
+#| msgid "Set page scale"
+msgctxt "Undo"
 msgid "Set page scale"
 msgstr "페이지 배율 지정"
 
 #: ../src/ui/dialog/document-properties.cpp:464
-#: ../src/ui/widget/page-properties.cpp:151
+#, fuzzy
+#| msgid "Desk color"
+msgctxt "Undo"
 msgid "Desk color"
 msgstr "데스크 색상"
 
+#: ../src/ui/dialog/document-properties.cpp:467
+#, fuzzy
+#| msgid "Background color"
+msgctxt "Undo"
+msgid "Background color"
+msgstr "배경색"
+
 #: ../src/ui/dialog/document-properties.cpp:470
+#, fuzzy
+#| msgid "Border color"
+msgctxt "Undo"
 msgid "Border color"
 msgstr "테두리 색상"
 
 #: ../src/ui/dialog/document-properties.cpp:513
+#, fuzzy
+#| msgid "Toggle checkerboard"
+msgctxt "Undo"
 msgid "Toggle checkerboard"
 msgstr "체커보드 전환하기"
 
 #: ../src/ui/dialog/document-properties.cpp:516
+#, fuzzy
+#| msgid "Toggle page border"
+msgctxt "Undo"
 msgid "Toggle page border"
 msgstr "페이지 테두리 전환하기"
 
 #: ../src/ui/dialog/document-properties.cpp:519
+#, fuzzy
+#| msgid "Toggle border on top"
+msgctxt "Undo"
 msgid "Toggle border on top"
 msgstr "상단에 테두리 전환하기"
 
 #: ../src/ui/dialog/document-properties.cpp:522
+#, fuzzy
+#| msgid "Toggle page shadow"
+msgctxt "Undo"
 msgid "Toggle page shadow"
 msgstr "페이지 그림자 전환하기"
 
 #: ../src/ui/dialog/document-properties.cpp:525
+#, fuzzy
+#| msgid "Toggle anti-aliasing"
+msgctxt "Undo"
 msgid "Toggle anti-aliasing"
 msgstr "앤티앨리어싱 전환하기"
 
 #: ../src/ui/dialog/document-properties.cpp:528
+#, fuzzy
+#| msgid "Toggle clip to page mode"
+msgctxt "Undo"
 msgid "Toggle clip to page mode"
 msgstr "페이지 모드로 클립 전환하기"
 
 #: ../src/ui/dialog/document-properties.cpp:531
+#, fuzzy
+#| msgid "Toggle page label style"
+msgctxt "Undo"
 msgid "Toggle page label style"
 msgstr "페이지 레이블 스타일 전환하기"
 
 #: ../src/ui/dialog/document-properties.cpp:534
+msgctxt "Undo"
 msgid "Toggle system coordinate Y axis orientation"
 msgstr ""
 
 #: ../src/ui/dialog/document-properties.cpp:537
+msgctxt "Undo"
 msgid "Toggle system coordinate origin correction"
 msgstr ""
 
@@ -24514,10 +25105,16 @@ msgid "<b>Guides</b>"
 msgstr "<b>안내선</b>"
 
 #: ../src/ui/dialog/document-properties.cpp:685
+#, fuzzy
+#| msgid "Link Color Profile"
+msgctxt "Undo"
 msgid "Link Color Profile"
 msgstr "링크 색상 프로필"
 
 #: ../src/ui/dialog/document-properties.cpp:735
+#, fuzzy
+#| msgid "Remove linked color profile"
+msgctxt "Undo"
 msgid "Remove linked color profile"
 msgstr "링크된 색상 프로필 제거하기"
 
@@ -24595,6 +25192,9 @@ msgid "<b>License</b>"
 msgstr "<b>라이선스</b>"
 
 #: ../src/ui/dialog/document-properties.cpp:1087
+#, fuzzy
+#| msgid "Add external script..."
+msgctxt "Undo"
 msgid "Add external script..."
 msgstr "외부 스크립트 추가..."
 
@@ -24607,18 +25207,30 @@ msgid "Select a script to load"
 msgstr "불러올 스크립트 선택"
 
 #: ../src/ui/dialog/document-properties.cpp:1128
+#, fuzzy
+#| msgid "Add embedded script..."
+msgctxt "Undo"
 msgid "Add embedded script..."
 msgstr "포함된 스크립트 추가..."
 
 #: ../src/ui/dialog/document-properties.cpp:1160
+#, fuzzy
+#| msgid "Remove external script"
+msgctxt "Undo"
 msgid "Remove external script"
 msgstr "외부 스크립트 제거하기"
 
 #: ../src/ui/dialog/document-properties.cpp:1188
+#, fuzzy
+#| msgid "Remove embedded script"
+msgctxt "Undo"
 msgid "Remove embedded script"
 msgstr "포함된 스크립트 제거하기"
 
 #: ../src/ui/dialog/document-properties.cpp:1285
+#, fuzzy
+#| msgid "Edit embedded script"
+msgctxt "Undo"
 msgid "Edit embedded script"
 msgstr "포함된 스크립트 편집"
 
@@ -24631,6 +25243,9 @@ msgid "There are no grids defined."
 msgstr "정의된 그리드가 없습니다."
 
 #: ../src/ui/dialog/document-properties.cpp:1622
+#, fuzzy
+#| msgid "Create new grid"
+msgctxt "Undo"
 msgid "Create new grid"
 msgstr "새 격자 만들기"
 
@@ -24809,20 +25424,32 @@ msgid "Number of lines"
 msgstr "선 개수"
 
 #: ../src/ui/dialog/document-properties.cpp:1827
+#, fuzzy
+#| msgid "Change grid units"
+msgctxt "Undo"
 msgid "Change grid units"
 msgstr "그리드 단위 변경"
 
 #: ../src/ui/dialog/document-properties.cpp:1828
 #: ../src/ui/dialog/document-properties.cpp:1829
 #: ../src/ui/dialog/document-properties.cpp:1833
+#, fuzzy
+#| msgid "Change grid dimensions"
+msgctxt "Undo"
 msgid "Change grid dimensions"
 msgstr "그리드 치수 변경하기"
 
 #: ../src/ui/dialog/document-properties.cpp:1830
+#, fuzzy
+#| msgid "Change grid color"
+msgctxt "Undo"
 msgid "Change grid color"
 msgstr "그리드 색상 변경하기"
 
 #: ../src/ui/dialog/document-properties.cpp:1831
+#, fuzzy
+#| msgid "Change grid number of lines"
+msgctxt "Undo"
 msgid "Change grid number of lines"
 msgstr "라인의 그리드 개수 변경하기"
 
@@ -24831,6 +25458,9 @@ msgid "Delete this grid"
 msgstr "이 그리드 삭제하기"
 
 #: ../src/ui/dialog/document-properties.cpp:1864
+#, fuzzy
+#| msgid "Remove grid"
+msgctxt "Undo"
 msgid "Remove grid"
 msgstr "격자 제거하기"
 
@@ -24869,10 +25499,16 @@ msgid "Export Color Palette"
 msgstr "컬러 팔레트 내보내기"
 
 #: ../src/ui/dialog/document-resources.cpp:190
+#, fuzzy
+#| msgid "Delete pattern"
+msgctxt "Undo"
 msgid "Delete pattern"
 msgstr "패턴 삭제하기"
 
 #: ../src/ui/dialog/document-resources.cpp:195
+#, fuzzy
+#| msgid "Delete gradient"
+msgctxt "Undo"
 msgid "Delete gradient"
 msgstr "그레이디언트 삭제하기"
 
@@ -24965,6 +25601,9 @@ msgid "Style "
 msgstr "스타일 "
 
 #: ../src/ui/dialog/document-resources.cpp:1204
+#, fuzzy
+#| msgid "Edit object title"
+msgctxt "Undo"
 msgid "Edit object title"
 msgstr "객체 제목 편집하기"
 
@@ -25018,6 +25657,9 @@ msgid "Format %1, Selection %2"
 msgstr "형식 %1, 선택항목 %2"
 
 #: ../src/ui/dialog/export-batch.cpp:875
+#, fuzzy
+#| msgid "Set Batch Export Options"
+msgctxt "Undo"
 msgid "Set Batch Export Options"
 msgstr "일괄 내보내기 옵션 지정하기"
 
@@ -25030,6 +25672,9 @@ msgid "Exporting %1 (%2 x %3)"
 msgstr "%1 (%2 x %3) 내보내는 중"
 
 #: ../src/ui/dialog/export-single.cpp:781
+#, fuzzy
+#| msgid "Set Export Options"
+msgctxt "Undo"
 msgid "Set Export Options"
 msgstr "내보내기 옵션 지정하기"
 
@@ -25268,6 +25913,9 @@ msgid "List of discrete values for a step function"
 msgstr "단계 함수에 대한 불연속형 값 목록"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1259
+#, fuzzy
+#| msgid "New transfer function type"
+msgctxt "Undo"
 msgid "New transfer function type"
 msgstr "새 이전 함수 유형"
 
@@ -25327,6 +25975,9 @@ msgstr ""
 "뿔 사이의 각도입니다. 이 원뿔 외부에는 어떠한 광선도 투영되지 않습니다."
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1391
+#, fuzzy
+#| msgid "New light source"
+msgctxt "Undo"
 msgid "New light source"
 msgstr "새 광원"
 
@@ -25353,10 +26004,16 @@ msgid "Select Filter Elements"
 msgstr "필터 엘리먼트 선택하기"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1584
+#, fuzzy
+#| msgid "Rename filter"
+msgctxt "Undo"
 msgid "Rename filter"
 msgstr "필터 이름변경"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1642
+#, fuzzy
+#| msgid "Apply filter"
+msgctxt "Undo"
 msgid "Apply filter"
 msgstr "필터 적용"
 
@@ -25366,10 +26023,16 @@ msgid "filter"
 msgstr "필터"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1769
+#, fuzzy
+#| msgid "Add filter"
+msgctxt "Undo"
 msgid "Add filter"
 msgstr "필터 추가"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1824
+#, fuzzy
+#| msgid "Duplicate filter"
+msgctxt "Undo"
 msgid "Duplicate filter"
 msgstr "필터 사본 만들기"
 
@@ -25382,14 +26045,23 @@ msgid "Connections"
 msgstr "연결"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2087
+#, fuzzy
+#| msgid "Remove filter primitive"
+msgctxt "Undo"
 msgid "Remove filter primitive"
 msgstr "필터 기본 기능 제거하기"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2609
+#, fuzzy
+#| msgid "Remove merge node"
+msgctxt "Undo"
 msgid "Remove merge node"
 msgstr "병합 노드 제거하기"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2728
+#, fuzzy
+#| msgid "Reorder filter primitive"
+msgctxt "Undo"
 msgid "Reorder filter primitive"
 msgstr "필터 기본 기능 재정렬"
 
@@ -25883,14 +26555,23 @@ msgid "The starting number for the pseudo random number generator."
 msgstr "가짜 난수 생성기의 시작 번호입니다."
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3241
+#, fuzzy
+#| msgid "Add filter primitive"
+msgctxt "Undo"
 msgid "Add filter primitive"
 msgstr "필터 기본 기능 추가"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3263
+#, fuzzy
+#| msgid "Duplicate filter primitive"
+msgctxt "Undo"
 msgid "Duplicate filter primitive"
 msgstr "필터 기본 기능 사본 만들기"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3316
+#, fuzzy
+#| msgid "Set filter primitive attribute"
+msgctxt "Undo"
 msgid "Set filter primitive attribute"
 msgstr "필터 기본 기능 속성 지정"
 
@@ -26189,6 +26870,9 @@ msgid_plural "%1 objects found"
 msgstr[0] "%1개의 객체 찾음"
 
 #: ../src/ui/dialog/find.cpp:1013
+#, fuzzy
+#| msgid "Replace text or property"
+msgctxt "Undo"
 msgid "Replace text or property"
 msgstr "텍스트 또는 특성 바꾸기"
 
@@ -26291,6 +26975,9 @@ msgid "Load color palette"
 msgstr "컬러 팔레트 불러오기"
 
 #: ../src/ui/dialog/grid-arrange-tab.cpp:254
+#, fuzzy
+#| msgid "Arrange in a grid"
+msgctxt "Undo"
 msgid "Arrange in a grid"
 msgstr "격자에 배열"
 
@@ -26387,10 +27074,16 @@ msgid "Move and/or rotate the guide relative to current settings"
 msgstr "현재 설정을 기준으로 안내선 이동 및/또는 회전"
 
 #: ../src/ui/dialog/guides.cpp:96
+#, fuzzy
+#| msgid "Set guide properties"
+msgctxt "Undo"
 msgid "Set guide properties"
 msgstr "안내선 특성 지정"
 
 #: ../src/ui/dialog/guides.cpp:154
+#, fuzzy
+#| msgid "Duplicate guide"
+msgctxt "Undo"
 msgid "Duplicate guide"
 msgstr "안내선 사본 만들기"
 
@@ -30024,7 +30717,7 @@ msgid "Rendering"
 msgstr "렌더링"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:3128
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1376
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1380
 msgid "Edit"
 msgstr "편집"
 
@@ -30563,7 +31256,17 @@ msgstr "위치 Y (%s):"
 msgid "Layer name:"
 msgstr "레이어 이름:"
 
+#: ../src/ui/dialog/layer-properties.cpp:169
+#, fuzzy
+#| msgid "Move selection to layer"
+msgctxt "Undo"
+msgid "Move selection to layer"
+msgstr "선택 영역을 레이어로 이동"
+
 #: ../src/ui/dialog/layer-properties.cpp:189
+#, fuzzy
+#| msgid "Rename layer"
+msgctxt "Undo"
 msgid "Rename layer"
 msgstr "레이어 이름변경"
 
@@ -30601,10 +31304,16 @@ msgid "Add Live Path Effect"
 msgstr "실시간 경로 효과 추가하기"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:326
+#, fuzzy
+#| msgid "Deactivate path effect"
+msgctxt "Undo"
 msgid "Deactivate path effect"
 msgstr "경로 효과 비활성화"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:326
+#, fuzzy
+#| msgid "Activate path effect"
+msgctxt "Undo"
 msgid "Activate path effect"
 msgstr "경로 효과 활성화"
 
@@ -30722,22 +31431,37 @@ msgid "Drag to change position in path effects stack"
 msgstr "드래그하여 경로 효과 스택의 위치 변경하기"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1008
+#, fuzzy
+#| msgid "Flatten path effect(s)"
+msgctxt "Undo"
 msgid "Flatten path effect(s)"
 msgstr "경로 효과 병합하기"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1030
+#, fuzzy
+#| msgid "Remove path effect"
+msgctxt "Undo"
 msgid "Remove path effect"
 msgstr "경로 효과 제거하기"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1130
+#, fuzzy
+#| msgid "Duplicate path effect"
+msgctxt "Undo"
 msgid "Duplicate path effect"
 msgstr "경로 효과 사본 만들기"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1132
+#, fuzzy
+#| msgid "Move path effect up"
+msgctxt "Undo"
 msgid "Move path effect up"
 msgstr "경로 효과를 위로 이동"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1134
+#, fuzzy
+#| msgid "Move path effect down"
+msgctxt "Undo"
 msgid "Move path effect down"
 msgstr "경로 효과를 아래로 이동"
 
@@ -30798,6 +31522,9 @@ msgid "Cancel"
 msgstr "취소"
 
 #: ../src/ui/dialog/object-attributes.cpp:148
+#, fuzzy
+#| msgid "Removed live path effect"
+msgctxt "Undo"
 msgid "Removed live path effect"
 msgstr "실시간 경로 효과 제거됨"
 
@@ -30828,14 +31555,23 @@ msgid "Actuate:"
 msgstr "작동:"
 
 #: ../src/ui/dialog/object-attributes.cpp:488
+#, fuzzy
+#| msgid "Set object ID"
+msgctxt "Undo"
 msgid "Set object ID"
 msgstr "객체 ID 지정"
 
 #: ../src/ui/dialog/object-attributes.cpp:503
+#, fuzzy
+#| msgid "Set object title"
+msgctxt "Undo"
 msgid "Set object title"
 msgstr "객체 제목 지정"
 
 #: ../src/ui/dialog/object-attributes.cpp:512
+#, fuzzy
+#| msgid "Set object description"
+msgctxt "Undo"
 msgid "Set object description"
 msgstr "객체 설명 지정"
 
@@ -30854,15 +31590,16 @@ msgstr ""
 "</i></small>"
 
 #: ../src/ui/dialog/object-attributes.cpp:710
-#: ../share/ui/object-properties.ui:341 ../share/ui/paint-attribute.ui:172
 #, fuzzy
 #| msgid "Add filter"
+msgctxt "Undo"
 msgid "Add blur filter"
 msgstr "필터 추가"
 
 #: ../src/ui/dialog/object-attributes.cpp:719
 #, fuzzy
 #| msgid "Change blur/blend filter"
+msgctxt "Undo"
 msgid "Change blur filter"
 msgstr "흐림/혼합 효과 변경"
 
@@ -30880,20 +31617,36 @@ msgstr ""
 #: ../src/ui/dialog/object-attributes.cpp:980
 #: ../src/ui/dialog/object-attributes.cpp:991
 #: ../src/ui/dialog/object-attributes.cpp:1002
+#, fuzzy
+#| msgid "Change object attribute"
+msgctxt "Undo"
 msgid "Change object attribute"
 msgstr "객체 특성 변경하기"
 
 #: ../src/ui/dialog/object-attributes.cpp:1019
+#, fuzzy
+#| msgid "Set object label"
+msgctxt "Undo"
 msgid "Set object label"
 msgstr "객체 레이블 지정"
 
 #: ../src/ui/dialog/object-attributes.cpp:1029
+#, fuzzy
+#| msgid "Lock object"
+msgctxt "Undo"
 msgid "Lock object"
 msgstr "객체 잠금"
 
 #: ../src/ui/dialog/object-attributes.cpp:1029
+#, fuzzy
+#| msgid "Unlock object"
+msgctxt "Undo"
 msgid "Unlock object"
 msgstr "객체 잠금 해제"
+
+#: ../src/ui/dialog/object-attributes.cpp:1091
+msgid "Anchor"
+msgstr "앵커"
 
 #: ../src/ui/dialog/object-attributes.cpp:1128
 #, fuzzy
@@ -30904,16 +31657,23 @@ msgid ""
 msgstr "캔버스에서 객체 선택하기"
 
 #: ../src/ui/dialog/object-attributes.cpp:1227
+#, fuzzy
+#| msgid "Add fillet/chamfer effect"
+msgctxt "Undo"
 msgid "Add fillet/chamfer effect"
 msgstr "모깎기/모따기 효과 추가하기"
 
 #: ../src/ui/dialog/object-attributes.cpp:1323
 #, fuzzy
 #| msgid "Change node type"
+msgctxt "Undo"
 msgid "Change ellipse type"
 msgstr "노드 유형 변경"
 
 #: ../src/ui/dialog/object-attributes.cpp:1413
+#, fuzzy
+#| msgid "Change arc type"
+msgctxt "Undo"
 msgid "Change arc type"
 msgstr "호 유형 변경하기"
 
@@ -30942,6 +31702,9 @@ msgid "Nodes: "
 msgstr "노드: "
 
 #: ../src/ui/dialog/object-attributes.cpp:1920
+#, fuzzy
+#| msgid "Change path"
+msgctxt "Undo"
 msgid "Change path"
 msgstr "경로 변경하기"
 
@@ -30980,6 +31743,7 @@ msgstr ""
 #: ../src/ui/dialog/object-attributes.cpp:1987
 #, fuzzy
 #| msgid "Remove stroke"
+msgctxt "Undo"
 msgid "Removed style"
 msgstr "자획 제거하기"
 
@@ -31028,6 +31792,7 @@ msgstr "항목에 대한 링크"
 #: ../src/ui/dialog/object-attributes.cpp:2093
 #, fuzzy
 #| msgid "Transfer type:"
+msgctxt "Undo"
 msgid "Transferred style"
 msgstr "전송 유형:"
 
@@ -31049,6 +31814,13 @@ msgstr "채움"
 msgid "Stroke widths"
 msgstr "자획 두께"
 
+#: ../src/ui/dialog/object-attributes.cpp:2214
+#, fuzzy
+#| msgid "Stroke width"
+msgctxt "Undo"
+msgid "stroke width"
+msgstr "자획 두께"
+
 #: ../src/ui/dialog/object-attributes.cpp:2225
 #, fuzzy
 #| msgid "Object"
@@ -31060,18 +31832,25 @@ msgstr[0] "객체"
 msgid "Defaults"
 msgstr "기본"
 
-#: ../src/ui/dialog/objects.cpp:853
-#: ../src/ui/widget/object-composite-settings.cpp:155
-#: ../src/ui/widget/selected-style.cpp:571
+#: ../src/ui/dialog/objects.cpp:853 ../src/ui/widget/selected-style.cpp:571
 #: ../src/ui/widget/selected-style.cpp:978
+#, fuzzy
+#| msgid "Change opacity"
+msgctxt "Undo"
 msgid "Change opacity"
 msgstr "불투명도 변경"
 
 #: ../src/ui/dialog/objects.cpp:890
+#, fuzzy
+#| msgid "Change blend mode"
+msgctxt "Undo"
 msgid "Change blend mode"
 msgstr "혼합 모드 변경하기"
 
 #: ../src/ui/dialog/objects.cpp:1289 ../src/ui/dialog/objects.cpp:1666
+#, fuzzy
+#| msgid "Toggle item visibility"
+msgctxt "Undo"
 msgid "Toggle item visibility"
 msgstr "항목 표시 여부 전환하기"
 
@@ -31080,10 +31859,16 @@ msgid "Highlight Color"
 msgstr "강조 색상"
 
 #: ../src/ui/dialog/objects.cpp:1344
+#, fuzzy
+#| msgid "Set item highlight color"
+msgctxt "Undo"
 msgid "Set item highlight color"
 msgstr "아이템 강조 색상 지정하기"
 
 #: ../src/ui/dialog/objects.cpp:1383 ../src/ui/dialog/objects.cpp:1670
+#, fuzzy
+#| msgid "Toggle item locking"
+msgctxt "Undo"
 msgid "Toggle item locking"
 msgstr "아이템 잠금 전환하기"
 
@@ -31096,10 +31881,16 @@ msgstr ""
 "<b>SHIFT 키를 누른 상태</b>에서 클릭: 모두 숨기거나 잠급니다."
 
 #: ../src/ui/dialog/objects.cpp:1878
+#, fuzzy
+#| msgid "Rename object"
+msgctxt "Undo"
 msgid "Rename object"
 msgstr "객체 이름변경"
 
 #: ../src/ui/dialog/objects.cpp:2066
+#, fuzzy
+#| msgid "Move items"
+msgctxt "Undo"
 msgid "Move items"
 msgstr "항목 이동하기"
 
@@ -31199,6 +31990,9 @@ msgid "No objects to arrange"
 msgstr "객체를 찾을 수 없음"
 
 #: ../src/ui/dialog/polar-arrange-tab.cpp:373
+#, fuzzy
+#| msgid "Arrange on ellipse"
+msgctxt "Undo"
 msgid "Arrange on ellipse"
 msgstr "타원에 배열"
 
@@ -31252,6 +32046,9 @@ msgstr "설명(_D):"
 
 #: ../src/ui/dialog/selectorsdialog.cpp:584
 #: ../src/ui/dialog/styledialog.cpp:1029
+#, fuzzy
+#| msgid "Edited style element."
+msgctxt "Undo"
 msgid "Edited style element."
 msgstr "편집된 스타일 요소입니다."
 
@@ -31288,6 +32085,9 @@ msgid "<i>Checking...</i>"
 msgstr "<i>검사 중...</i>"
 
 #: ../src/ui/dialog/spellcheck.cpp:536
+#, fuzzy
+#| msgid "Fix spelling"
+msgctxt "Undo"
 msgid "Fix spelling"
 msgstr "맞춤법 수정"
 
@@ -31337,315 +32137,366 @@ msgstr "인라인 특성에 사용됨"
 
 #: ../src/ui/dialog/svg-fonts-dialog.cpp:174
 #: ../src/ui/dialog/svg-fonts-dialog.cpp:244
+#, fuzzy
+#| msgid "Set SVG Font attribute"
+msgctxt "Undo"
 msgid "Set SVG Font attribute"
 msgstr "SVG 글꼴 속성 지정"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:324
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:327
+#, fuzzy
+#| msgid "Adjust kerning value"
+msgctxt "Undo"
 msgid "Adjust kerning value"
 msgstr "커닝 값 조절"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:774
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:778
 #: ../share/extensions/setup_typography_canvas.py:69
 msgid "ascender"
 msgstr "어센더"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:775
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:779
 #: ../share/extensions/setup_typography_canvas.py:70
 msgid "caps"
 msgstr "대문자"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:776 ../share/ui/units.xml:162
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:780 ../share/ui/units.xml:162
 msgid "x-height"
 msgstr "x-높이"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:777
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:781
 #: ../share/extensions/setup_typography_canvas.py:68
 msgid "baseline"
 msgstr "기준선"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:778
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:782
 #: ../share/extensions/setup_typography_canvas.py:72
 msgid "descender"
 msgstr "디센더"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:799
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:803
+#, fuzzy
+#| msgid "Set up typography canvas"
+msgctxt "Undo"
 msgid "Set up typography canvas"
 msgstr "타이포그래피 캔버스 설정"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:831
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:835
 msgid "Font Attributes"
 msgstr "글꼴 속성"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:832
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
 msgid "Horizontal advance X:"
 msgstr "수평 진행 X:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:832
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
 msgid "Default glyph width for horizontal text"
 msgstr "수평 텍스트의 기본 글리프 너비"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:833
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
 msgid "Horizontal origin X:"
 msgstr "수평 원점 X:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:833
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
 msgid "Default X-coordinate of the origin of a glyph (for horizontal text)"
 msgstr "글리프 원점의 기본 X 좌표(가로 텍스트의 경우)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:834
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
 msgid "Horizontal origin Y:"
 msgstr "수평 원점 Y:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:834
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
 msgid "Default Y-coordinate of the origin of a glyph (for horizontal text)"
 msgstr "글리프 원점의 기본 Y 좌표(가로 텍스트의 경우)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:835
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
 msgid "Font face attributes"
 msgstr "웹글꼴 특성"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
 msgid "Family name:"
 msgstr "집합 이름:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
 msgid ""
 "Name of the font as it appears in font selectors and css font-family "
 "properties"
 msgstr "글꼴 선택기 및 CSS 글꼴 패밀리 속성에 표시되는 글꼴 이름"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
 #: ../share/extensions/setup_typography_canvas.inx:5
 msgid "Em-size:"
 msgstr "Em-크기:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
 msgid ""
 "Display units per <italic>em</italic> (nominally width of 'M' character)"
 msgstr "<italic>em</italic>당 표시 단위(명목상 'M' 문자 너비)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
 #: ../share/extensions/setup_typography_canvas.inx:6
 msgid "Ascender:"
 msgstr "오름:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
 msgid ""
 "Amount of space taken up by ascenders like the tall line on the letter 'h'"
 msgstr "글자 'h'의 긴 줄과 같이 어센더가 차지하는 공간의 양"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
 msgid "Caps height:"
 msgstr "끝부분 높이:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
 msgid ""
 "The height of a capital letter above the baseline like the letter 'H' or 'I'"
 msgstr "글자 'H' 또는 'I'와 같은 기준선 위의 대문자 높이"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
 msgid "x-height:"
 msgstr "x-높이:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
 msgid ""
 "The height of a lower-case letter above the baseline like the letter 'x'"
 msgstr "글자 'x'와 같이 기준선 위의 소문자 높이"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
 #: ../share/extensions/setup_typography_canvas.inx:9
 msgid "Descender:"
 msgstr "내림:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
 msgid "Amount of space taken up by descenders like the tail on the letter 'g'"
 msgstr "글자 'g'의 꼬리처럼 디센더가 차지하는 공간의 양"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:875
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:879
 msgid "Set up canvas"
 msgstr "캔버스 설정"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1029
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1033
+#, fuzzy
+#| msgid "Add glyph"
+msgctxt "Undo"
 msgid "Add glyph"
 msgstr "글리프 추가"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1072
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1112
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1076
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1116
 msgid "Select a <b>path</b> to define the curves of a glyph"
 msgstr "글리프의 곡선을 정의할 <b>경로</b> 선택"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1080
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1120
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1084
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1124
 msgid "The selected object does not have a <b>path</b> description."
 msgstr "선택한 객체에 <b>경로</b> 설명이 없습니다."
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1087
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1091
 msgid "No glyph selected in the SVGFonts dialog."
 msgstr "SVGFonts 대화상자에서 선택한 글리프가 없습니다."
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1097
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1132
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1101
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1136
+#, fuzzy
+#| msgid "Set glyph curves"
+msgctxt "Undo"
 msgid "Set glyph curves"
 msgstr "글리프 곡선 지정"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1144
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1148
+#, fuzzy
+#| msgid "Reset missing-glyph"
+msgctxt "Undo"
 msgid "Reset missing-glyph"
 msgstr "누락된 글리프 재설정"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1176
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1180
+#, fuzzy
+#| msgid "Edit glyph name"
+msgctxt "Undo"
 msgid "Edit glyph name"
 msgstr "글리프 이름 편집"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1191
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1195
+#, fuzzy
+#| msgid "Set glyph unicode"
+msgctxt "Undo"
 msgid "Set glyph unicode"
 msgstr "글리프 유니코드 지정"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1210
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1214
+#, fuzzy
+#| msgid "Set glyph advance"
+msgctxt "Undo"
 msgid "Set glyph advance"
 msgstr "글리프 미리 지정"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1224
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1228
+#, fuzzy
+#| msgid "Remove font"
+msgctxt "Undo"
 msgid "Remove font"
 msgstr "글꼴 제거하기"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1235
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1239
+#, fuzzy
+#| msgid "Remove glyph"
+msgctxt "Undo"
 msgid "Remove glyph"
 msgstr "글리프 제거하기"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1246
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1250
+#, fuzzy
+#| msgid "Remove kerning pair"
+msgctxt "Undo"
 msgid "Remove kerning pair"
 msgstr "커닝 짝맞춤 제거하기"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1296
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1300
+#, fuzzy
+#| msgid "Toggle layer solo"
+msgctxt "Undo"
 msgid "Toggle layer solo"
 msgstr "레이어 단독 전환"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1317
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
 msgid "From selection"
 msgstr "선택항목에서"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1331
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1335
 msgid "Missing glyph"
 msgstr "누락된 글리프"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1352
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
 msgid "Glyph"
 msgstr "글리프"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1357
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1361
 msgid "Characters"
 msgstr "문자"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1358
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1362
 msgid "Unicode"
 msgstr "유니코드"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1359
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1363
 msgid "Advance"
 msgstr "고급"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1368
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1372
 msgid "Get curves"
 msgstr "곡선 받기"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1370
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1374
 msgid "Get curves from selection to replace current glyph"
 msgstr "현재 글리프를 바꾸기 위해 선택 항목에서 곡선 받기"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1378
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
 msgid "Switch to a layer with the same name as current glyph"
 msgstr "현재 글리프와 이름이 같은 레이어로 전환하기"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1381
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1385
 msgid "Sort glyphs"
 msgstr "글리프 분류하기"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1386
 msgid "Sort glyphs in Unicode order"
 msgstr "유니코드 순으로 글리프 분류하기"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1387
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1391
 msgid "Add new glyph"
 msgstr "새 글리프 추가하기"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1392
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1396
 msgid "Delete current glyph"
 msgstr "현재 글리프 삭제하기"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1452
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1456
 msgid "Glyph list view"
 msgstr "글리프 목록 보기"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1458
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1462
 msgid "Glyph grid view"
 msgstr "글리프 그리드 보기"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1537
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1541
+#, fuzzy
+#| msgid "Add kerning pair"
+msgctxt "Undo"
 msgid "Add kerning pair"
 msgstr "커닝 짝맞춤 추가"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1541
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1545
 msgid "Add pair"
 msgstr "쌍 추가"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1544
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1548
 msgid "Remove pair"
 msgstr "페어 제거하기"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1548
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1552
 msgid "Select glyphs:"
 msgstr "글리프 선택하기:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1555
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1559
 msgid "First glyph"
 msgstr "1번째 글리프"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1556
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1560
 msgid "Second glyph"
 msgstr "2번째 글리프"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1566
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1570
 msgid "Kerning value:"
 msgstr "커닝 값:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1633
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1637
+#, fuzzy
+#| msgid "Set font family"
+msgctxt "Undo"
 msgid "Set font family"
 msgstr "글꼴 모음 지정"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1642
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1646
 msgid "font"
 msgstr "글꼴"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1656
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1660
+#, fuzzy
+#| msgid "Add font"
+msgctxt "Undo"
 msgid "Add font"
 msgstr "글꼴 추가"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1677
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1681
 msgid "_Fonts"
 msgstr "글꼴(_F)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1687
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1691
+#, fuzzy
+#| msgid "Set SVG font name"
+msgctxt "Undo"
 msgid "Set SVG font name"
 msgstr "SVG 글꼴 이름 지정하기"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1695
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1699
 msgid "_Global settings"
 msgstr "전역 설정(_G)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1696
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1700
 msgid "_Glyphs"
 msgstr "글리프(_G)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1697
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1701
 msgid "_Kerning"
 msgstr "커닝(_K)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1713
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1714
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1717
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1718
 msgid "Sample text"
 msgstr "샘플 텍스트"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1718
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1722
 msgid "Preview text:"
 msgstr "텍스트 미리보기:"
 
@@ -31685,6 +32536,9 @@ msgstr ""
 "새 기호를 추가합니다."
 
 #: ../src/ui/dialog/symbols.cpp:696
+#, fuzzy
+#| msgid "Group from symbol"
+msgctxt "Undo"
 msgid "Group from symbol"
 msgstr "기호에서 그룹화"
 
@@ -31702,6 +32556,9 @@ msgstr "AaBbCcIiPpQq12369$€¢?.;/()"
 
 #: ../src/ui/dialog/text-edit.cpp:522 ../src/ui/dialog/text-edit.cpp:525
 #: ../src/ui/tools/text-tool.cpp:1431
+#, fuzzy
+#| msgid "Set text style"
+msgctxt "Undo"
 msgid "Set text style"
 msgstr "텍스트 스타일 지정"
 
@@ -31918,6 +32775,9 @@ msgid "Transform matrix is singular, <b>not used</b>."
 msgstr "변형 행렬은 단수이며, <b>사용되지 않습니다</b>."
 
 #: ../src/ui/dialog/transformation.cpp:959
+#, fuzzy
+#| msgid "Edit transformation matrix"
+msgctxt "Undo"
 msgid "Edit transformation matrix"
 msgstr "변형 행렬 편집"
 
@@ -31946,50 +32806,74 @@ msgid "Vertical panel layout"
 msgstr "수직 패널 레이아웃"
 
 #: ../src/ui/dialog/xml-tree.cpp:592
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgctxt "Undo History / XML Editor"
+#| msgid "Create new element node"
+msgctxt "Undo/XML Editor"
 msgid "Create new element node"
 msgstr "새 엘리먼트 노드 만들기"
 
 #: ../src/ui/dialog/xml-tree.cpp:607
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgctxt "Undo History / XML Editor"
+#| msgid "Create new text node"
+msgctxt "Undo/XML Editor"
 msgid "Create new text node"
 msgstr "새 텍스트 노드 만들기"
 
 #: ../src/ui/dialog/xml-tree.cpp:625
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Duplicate node"
+msgctxt "Undo/XML Editor"
 msgid "Duplicate node"
 msgstr "노드 사본 만들기"
 
 #: ../src/ui/dialog/xml-tree.cpp:652
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Delete node"
+msgctxt "Undo/XML Editor"
 msgid "Delete node"
 msgstr "노드 삭제하기"
 
 #: ../src/ui/dialog/xml-tree.cpp:676
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Raise node"
+msgctxt "Undo/XML Editor"
 msgid "Raise node"
 msgstr "노드 올리기"
 
 #: ../src/ui/dialog/xml-tree.cpp:697
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Lower node"
+msgctxt "Undo/XML Editor"
 msgid "Lower node"
 msgstr "노드 내리기"
 
 #: ../src/ui/dialog/xml-tree.cpp:731
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Indent node"
+msgctxt "Undo/XML Editor"
 msgid "Indent node"
 msgstr "노드 들여놓기"
 
 #: ../src/ui/dialog/xml-tree.cpp:758
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Unindent node"
+msgctxt "Undo/XML Editor"
 msgid "Unindent node"
 msgstr "노드 내어놓기"
 
 #: ../src/ui/drag-and-drop.cpp:238
+#, fuzzy
+#| msgid "Drop color on gradient"
+msgctxt "Undo"
 msgid "Drop color on gradient"
 msgstr "그레이디언트에 색상 내려놓기"
 
 #: ../src/ui/drag-and-drop.cpp:278 ../src/ui/widget/selected-style.cpp:182
+#, fuzzy
+#| msgid "Drop color"
+msgctxt "Undo"
 msgid "Drop color"
 msgstr "색상 내려놓기"
 
@@ -31998,14 +32882,23 @@ msgid "Could not parse SVG data"
 msgstr "SVG 데이터를 구문분석할 수 없음"
 
 #: ../src/ui/drag-and-drop.cpp:319
+#, fuzzy
+#| msgid "Drop SVG"
+msgctxt "Undo"
 msgid "Drop SVG"
 msgstr "SVG 내려놓기"
 
 #: ../src/ui/drag-and-drop.cpp:334
+#, fuzzy
+#| msgid "Drop Symbol"
+msgctxt "Undo"
 msgid "Drop Symbol"
 msgstr "기호 내려놓기"
 
 #: ../src/ui/drag-and-drop.cpp:351
+#, fuzzy
+#| msgid "Drop bitmap image"
+msgctxt "Undo"
 msgid "Drop bitmap image"
 msgstr "비트맵 이미지 내려놓기"
 
@@ -32027,6 +32920,9 @@ msgid "Replace"
 msgstr "바꾸기"
 
 #: ../src/ui/knot/knot-holder.cpp:197
+#, fuzzy
+#| msgid "Change handle"
+msgctxt "Undo"
 msgid "Change handle"
 msgstr "핸들 변경"
 
@@ -32526,13 +33422,14 @@ msgid "Adjust the <b>offset distance</b>"
 msgstr "<b>오프셋 거리</b> 조정"
 
 #: ../src/ui/shape-editor-knotholders.cpp:2440
+msgctxt "Undo"
 msgid "Modify textpath startOffset"
 msgstr ""
 
 #: ../src/ui/shape-editor-knotholders.cpp:2461
-#: ../src/ui/widget/textpath-popover.cpp:78
 #, fuzzy
 #| msgid "Change text parameter"
+msgctxt "Undo"
 msgid "Change textpath side"
 msgstr "텍스트 매개변수 변경"
 
@@ -32581,15 +33478,23 @@ msgid "Select a filename for export"
 msgstr "내보낼 파일이름 선택"
 
 #: ../src/ui/tool/curve-drag-point.cpp:133
+#, fuzzy
+#| msgid "Drag curve"
+msgctxt "Undo"
 msgid "Drag curve"
 msgstr "곡선 드래그"
 
 #: ../src/ui/tool/curve-drag-point.cpp:177
+#, fuzzy
+#| msgid "Remove segment"
+msgctxt "Undo"
 msgid "Remove segment"
 msgstr "세그먼트 제거하기"
 
 #: ../src/ui/tool/curve-drag-point.cpp:181
-#: ../src/ui/tool/multi-path-manipulator.cpp:318
+#, fuzzy
+#| msgid "Straighten segments"
+msgctxt "Undo"
 msgid "Straighten segments"
 msgstr "선분 바로 세우기"
 
@@ -32640,98 +33545,6 @@ msgstr ""
 "<b>Bezier 세그먼트</b>: 드래그하여 세그먼트 도형을 만들고, 두 번 클릭하여 노"
 "드를 삽입하고, 클릭하여 선택합니다 (추가: Shift, Ctrl+Alt)"
 
-#: ../src/ui/tool/multi-path-manipulator.cpp:310
-msgid "Retract handles"
-msgstr "핸들 집어넣기"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:310 ../src/ui/tool/node.cpp:374
-#: ../src/ui/tool/node.cpp:397
-msgid "Change node type"
-msgstr "노드 유형 변경"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:320
-msgid "Make segments curves"
-msgstr "선분 곡선 만들기"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:328
-#: ../src/ui/tool/multi-path-manipulator.cpp:342
-msgid "Add nodes"
-msgstr "노드 추가"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:334
-msgid "Add extremum nodes"
-msgstr "극단적인 노드 추가"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:349
-msgid "Duplicate nodes"
-msgstr "노드 사본 만들기"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:357
-msgid "Copy nodes"
-msgstr "노드 복사"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:420
-msgid "Join nodes"
-msgstr "노드 이음"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:427
-msgid "Break nodes"
-msgstr "노드 쪼개기"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:442
-msgid "Delete nodes"
-msgstr "노드 삭제하기"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:807
-msgid "Move nodes"
-msgstr "노드 이동"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:810
-msgid "Move nodes horizontally"
-msgstr "수평으로 노드 이동"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:814
-msgid "Move nodes vertically"
-msgstr "수직으로 노드 이동"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:818
-#: ../src/ui/tool/multi-path-manipulator.cpp:821
-msgid "Rotate nodes"
-msgstr "노드 회전"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:825
-#: ../src/ui/tool/multi-path-manipulator.cpp:831
-msgid "Scale nodes uniformly"
-msgstr "균일하게 노드 배율조정"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:828
-msgid "Scale nodes"
-msgstr "노드 배율조정"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:835
-msgid "Scale nodes horizontally"
-msgstr "수평으로 노드 배율조정"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:839
-msgid "Scale nodes vertically"
-msgstr "수직으로 노드 배율조정"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:843
-msgid "Skew nodes horizontally"
-msgstr "수평으로 노드 기울이기"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:847
-msgid "Skew nodes vertically"
-msgstr "수직으로 노드 기울이기"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:851
-msgid "Flip nodes horizontally"
-msgstr "수평으로 노드 뒤집기"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:854
-msgid "Flip nodes vertically"
-msgstr "수직으로 노드 뒤집기"
-
 #: ../src/ui/tool/node.cpp:336
 msgid "Corner node handle"
 msgstr "모퉁이 노드 핸들"
@@ -32747,6 +33560,13 @@ msgstr "대칭적인 노드 핸들"
 #: ../src/ui/tool/node.cpp:342
 msgid "Auto-smooth node handle"
 msgstr "자동-매끄러움 노드 핸들"
+
+#: ../src/ui/tool/node.cpp:374 ../src/ui/tool/node.cpp:397
+#, fuzzy
+#| msgid "Change node type"
+msgctxt "Undo"
+msgid "Change node type"
+msgstr "노드 유형 변경"
 
 #: ../src/ui/tool/node.cpp:623
 msgctxt "Status line hint"
@@ -32979,34 +33799,6 @@ msgstr "대칭적 노드"
 msgid "Auto-smooth node"
 msgstr "자동-매끄러움 노드"
 
-#: ../src/ui/tool/path-manipulator.cpp:277
-msgid "Add node"
-msgstr "노드 추가"
-
-#: ../src/ui/tool/path-manipulator.cpp:951
-msgid "Scale handle"
-msgstr "핸들 배율조정"
-
-#: ../src/ui/tool/path-manipulator.cpp:975
-msgid "Rotate handle"
-msgstr "핸들 회전"
-
-#: ../src/ui/tool/path-manipulator.cpp:1657 ../share/ui/dialog-xml.glade:61
-msgid "Delete node"
-msgstr "노드 삭제하기"
-
-#: ../src/ui/tool/path-manipulator.cpp:1665
-msgid "Cycle node type"
-msgstr "노드 유형 순환"
-
-#: ../src/ui/tool/path-manipulator.cpp:1680
-msgid "Drag handle"
-msgstr "드래그 핸들"
-
-#: ../src/ui/tool/path-manipulator.cpp:1689
-msgid "Retract handle"
-msgstr "핸들 집어넣기"
-
 #: ../src/ui/tool/transform-handle-set.cpp:188
 msgctxt "Transform handle tip"
 msgid "<b>Shift+Ctrl</b>: scale uniformly about the rotation center"
@@ -33122,20 +33914,29 @@ msgid "<b>Rotation center</b>: drag to change the origin of transforms"
 msgstr "<b>회전 중심</b>: 드래그하여 변형의 원점 변경"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:233
+#, fuzzy
+#| msgid "Ellipse: Change radius"
+msgctxt "Undo"
 msgid "Ellipse: Change radius"
 msgstr "타원: 반지름 변경"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:270
+#, fuzzy
+#| msgid "Arc: Change start/end"
+msgctxt "Undo"
 msgid "Arc: Change start/end"
 msgstr "원호: 시작/끝 변경"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:318
+#, fuzzy
+#| msgid "Arc: Change arc type"
+msgctxt "Undo"
 msgid "Arc: Change arc type"
 msgstr "호: 호 유형 변경하기"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:365 ../src/ui/toolbar/rect-toolbar.cpp:275
 #: ../src/ui/toolbar/spiral-toolbar.cpp:204
-#: ../src/ui/toolbar/star-toolbar.cpp:438 ../share/ui/toolbar-arc.ui:32
+#: ../src/ui/toolbar/star-toolbar.cpp:441 ../share/ui/toolbar-arc.ui:32
 #: ../share/ui/toolbar-gradient.ui:16 ../share/ui/toolbar-mesh.ui:22
 #: ../share/ui/toolbar-rect.ui:30 ../share/ui/toolbar-spiral.ui:26
 #: ../share/ui/toolbar-star.ui:44
@@ -33144,13 +33945,9 @@ msgstr "<b>새로 만들기:</b>"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:365 ../src/ui/toolbar/rect-toolbar.cpp:275
 #: ../src/ui/toolbar/spiral-toolbar.cpp:204
-#: ../src/ui/toolbar/star-toolbar.cpp:438
+#: ../src/ui/toolbar/star-toolbar.cpp:441
 msgid "<b>Change:</b>"
 msgstr "<b>변경:</b>"
-
-#: ../src/ui/toolbar/box3d-toolbar.cpp:181
-msgid "3D Box: Change perspective (angle of infinite axis)"
-msgstr "3D 상자: 원근법 변경 (무한 축의 각도)"
 
 #: ../src/ui/toolbar/calligraphy-toolbar.cpp:93
 #: ../src/ui/toolbar/eraser-toolbar.cpp:73
@@ -33305,26 +34102,6 @@ msgstr "(거친 파동과 굴곡)"
 msgid "No preset"
 msgstr "사전설정 없음"
 
-#: ../src/ui/toolbar/connector-toolbar.cpp:177
-msgid "Set connector type: orthogonal"
-msgstr "연결자 유형 지정: 직교"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:177
-msgid "Set connector type: polyline"
-msgstr "연결자 유형 지정: 폴리라인"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:213
-msgid "Change connector curvature"
-msgstr "연결자 곡률 변경"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:254
-msgid "Change connector spacing"
-msgstr "연결자 간격두기 변경"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:272
-msgid "Arrange connector network"
-msgstr "연결자 네트워크 배열"
-
 #: ../src/ui/toolbar/eraser-toolbar.cpp:72
 msgid "(no width)"
 msgstr "(너비 없음)"
@@ -33354,16 +34131,25 @@ msgid "No stops in gradient"
 msgstr "그레이디언트에 조절점 없음"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:481
+#, fuzzy
+#| msgid "Assign gradient to object"
+msgctxt "Undo"
 msgid "Assign gradient to object"
 msgstr "객체에 그레이디언트 할당"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:519
 #: ../src/ui/widget/gradient-editor.cpp:325
+#, fuzzy
+#| msgid "Set gradient repeat"
+msgctxt "Undo"
 msgid "Set gradient repeat"
 msgstr "그레이디언트 반복 지정"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:616
 #: ../src/ui/widget/gradient-editor.cpp:448
+#, fuzzy
+#| msgid "Change gradient stop offset"
+msgctxt "Undo"
 msgid "Change gradient stop offset"
 msgstr "그레이디언트 조절점 오프셋 변경"
 
@@ -33437,6 +34223,9 @@ msgstr ""
 "인쇄용: PDF로 내보내기."
 
 #: ../src/ui/toolbar/mesh-toolbar.cpp:381
+#, fuzzy
+#| msgid "Set mesh type"
+msgctxt "Undo"
 msgid "Set mesh type"
 msgstr "메시 유형 지정"
 
@@ -33454,6 +34243,9 @@ msgstr ""
 
 #: ../src/ui/toolbar/page-toolbar.cpp:160
 #: ../src/ui/toolbar/page-toolbar.cpp:319
+#, fuzzy
+#| msgid "Resize Page"
+msgctxt "Undo"
 msgid "Resize Page"
 msgstr "페이지 크기 조절하기"
 
@@ -33464,15 +34256,24 @@ msgid "Change page orientation"
 msgstr "텍스트: 방향 변경"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:249
+#, fuzzy
+#| msgid "Relabel Page"
+msgctxt "Undo"
 msgid "Relabel Page"
 msgstr "페이지 레이블 바꾸기"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:263
+#, fuzzy
+#| msgid "Edit page bleed"
+msgctxt "Undo"
 msgid "Edit page bleed"
 msgstr "페이지 블리드 편집하기"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:278
 #: ../src/ui/toolbar/page-toolbar.cpp:296
+#, fuzzy
+#| msgid "Edit page margin"
+msgctxt "Undo"
 msgid "Edit page margin"
 msgstr "페이지 여백 편집하기"
 
@@ -33537,10 +34338,16 @@ msgid "not rounded"
 msgstr "둥글지 않음"
 
 #: ../src/ui/toolbar/rect-toolbar.cpp:231
+#, fuzzy
+#| msgid "Change rectangle"
+msgctxt "Undo"
 msgid "Change rectangle"
 msgstr "사각형 변경"
 
 #: ../src/ui/toolbar/select-toolbar.cpp:279
+#, fuzzy
+#| msgid "Transform by toolbar"
+msgctxt "Undo"
 msgid "Transform by toolbar"
 msgstr "도구모음으로 변형"
 
@@ -33648,6 +34455,9 @@ msgid "starts near edge"
 msgstr "가장자리 근처에서 시작"
 
 #: ../src/ui/toolbar/spiral-toolbar.cpp:174
+#, fuzzy
+#| msgid "Change spiral"
+msgctxt "Undo"
 msgid "Change spiral"
 msgstr "나선형 변경"
 
@@ -33788,31 +34598,52 @@ msgstr "눈에 띄게 무작위화됨"
 msgid "strongly randomized"
 msgstr "강하게 무작위화됨"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:237
+#: ../src/ui/toolbar/star-toolbar.cpp:239
+#, fuzzy
+#| msgid "Make polygon"
+msgctxt "Undo"
 msgid "Make polygon"
 msgstr "다각형 만들기"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:237
+#: ../src/ui/toolbar/star-toolbar.cpp:239
+#, fuzzy
+#| msgid "Make star"
+msgctxt "Undo"
 msgid "Make star"
 msgstr "별 만들기"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:270
+#: ../src/ui/toolbar/star-toolbar.cpp:273
+#, fuzzy
+#| msgid "Star: Change number of corners"
+msgctxt "Undo"
 msgid "Star: Change number of corners"
 msgstr "별: 모퉁이 수 변경"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:310
+#: ../src/ui/toolbar/star-toolbar.cpp:313
+#, fuzzy
+#| msgid "Star: Change spoke ratio"
+msgctxt "Undo"
 msgid "Star: Change spoke ratio"
 msgstr "별: 스포크 비율 변경"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:339
+#: ../src/ui/toolbar/star-toolbar.cpp:342
+#, fuzzy
+#| msgid "Star: Change rounding"
+msgctxt "Undo"
 msgid "Star: Change rounding"
 msgstr "별: 둥근 정도 변경"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:368
+#: ../src/ui/toolbar/star-toolbar.cpp:371
+#, fuzzy
+#| msgid "Star: Change randomization"
+msgctxt "Undo"
 msgid "Star: Change randomization"
 msgstr "별: 무작위화 변경"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:416
+#: ../src/ui/toolbar/star-toolbar.cpp:419
+#, fuzzy
+#| msgid "Star: Reset to defaults"
+msgctxt "Undo"
 msgid "Star: Reset to defaults"
 msgstr "별: 기본값으로 재지정"
 
@@ -33856,7 +34687,7 @@ msgid "Font style"
 msgstr "글꼴 모양"
 
 #: ../src/ui/toolbar/text-toolbar.cpp:303
-#: ../src/ui/toolbar/text-toolbar.cpp:1575
+#: ../src/ui/toolbar/text-toolbar.cpp:1569
 #: ../src/ui/widget/font-selector.cpp:38 ../src/ui/widget/font-selector.cpp:232
 #: ../share/ui/font-list.glade:418 ../share/ui/font-list.glade:620
 #: ../share/ui/object-attributes.glade:768
@@ -33867,63 +34698,108 @@ msgstr "글꼴 크기"
 msgid "Font Size"
 msgstr "글꼴 크기"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:507
+#: ../src/ui/toolbar/text-toolbar.cpp:503
+#, fuzzy
+#| msgid "Text: Change font family"
+msgctxt "Undo"
 msgid "Text: Change font family"
 msgstr "텍스트: 글꼴 집합 변경"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:571
+#: ../src/ui/toolbar/text-toolbar.cpp:567
+#, fuzzy
+#| msgid "Text: Change font size"
+msgctxt "Undo"
 msgid "Text: Change font size"
 msgstr "텍스트: 글꼴 크기 변경"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:602
+#: ../src/ui/toolbar/text-toolbar.cpp:596
+#, fuzzy
+#| msgid "Text: Change font style"
+msgctxt "Undo"
 msgid "Text: Change font style"
 msgstr "텍스트: 글꼴 모양 변경"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:680
+#: ../src/ui/toolbar/text-toolbar.cpp:674
+#, fuzzy
+#| msgid "Text: Change superscript or subscript"
+msgctxt "Undo"
 msgid "Text: Change superscript or subscript"
 msgstr "텍스트: 위첨자 또는 아래첨자 변경"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:842
+#: ../src/ui/toolbar/text-toolbar.cpp:836
+#, fuzzy
+#| msgid "Text: Change alignment"
+msgctxt "Undo"
 msgid "Text: Change alignment"
 msgstr "텍스트: 정렬 변경"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:876
+#: ../src/ui/toolbar/text-toolbar.cpp:870
+#, fuzzy
+#| msgid "Text: Change writing mode"
+msgctxt "Undo"
 msgid "Text: Change writing mode"
 msgstr "텍스트: 쓰기 모드 변경"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:911
+#: ../src/ui/toolbar/text-toolbar.cpp:905
+#, fuzzy
+#| msgid "Text: Change orientation"
+msgctxt "Undo"
 msgid "Text: Change orientation"
 msgstr "텍스트: 방향 변경"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:942
+#: ../src/ui/toolbar/text-toolbar.cpp:936
+#, fuzzy
+#| msgid "Text: Change direction"
+msgctxt "Undo"
 msgid "Text: Change direction"
 msgstr "텍스트: 시작방향 변경"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1036
+#: ../src/ui/toolbar/text-toolbar.cpp:1030
+#, fuzzy
+#| msgid "Text: Change line-height"
+msgctxt "Undo"
 msgid "Text: Change line-height"
 msgstr "텍스트: 선-높이 변경"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1254
+#: ../src/ui/toolbar/text-toolbar.cpp:1248
+#, fuzzy
+#| msgid "Text: Change line-height unit"
+msgctxt "Undo"
 msgid "Text: Change line-height unit"
 msgstr "텍스트: 선 높이 단위 변경"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1294
+#: ../src/ui/toolbar/text-toolbar.cpp:1288
+#, fuzzy
+#| msgid "Text: Change word-spacing"
+msgctxt "Undo"
 msgid "Text: Change word-spacing"
 msgstr "텍스트: 단어-간격두기 변경"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1319
+#: ../src/ui/toolbar/text-toolbar.cpp:1313
+#, fuzzy
+#| msgid "Text: Change letter-spacing"
+msgctxt "Undo"
 msgid "Text: Change letter-spacing"
 msgstr "텍스트: 글자-간격두기 변경"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1349
+#: ../src/ui/toolbar/text-toolbar.cpp:1343
+#, fuzzy
+#| msgid "Text: Change dx (kern)"
+msgctxt "Undo"
 msgid "Text: Change dx (kern)"
 msgstr "텍스트: dx 변경(글자이동)"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1377
+#: ../src/ui/toolbar/text-toolbar.cpp:1371
+#, fuzzy
+#| msgid "Text: Change dy"
+msgctxt "Undo"
 msgid "Text: Change dy"
 msgstr "텍스트: 변경 사항"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1405
+#: ../src/ui/toolbar/text-toolbar.cpp:1399
+#, fuzzy
+#| msgid "Text: Change rotate"
+msgctxt "Undo"
 msgid "Text: Change rotate"
 msgstr "텍스트: 회전 변경"
 
@@ -34006,8 +34882,18 @@ msgstr ""
 "비율 타원 만들기; <b>Shift</b>키를 사용하여 시작점을 중심으로 해서 그리기"
 
 #: ../src/ui/tools/arc-tool.cpp:391
+#, fuzzy
+#| msgid "Create ellipse"
+msgctxt "Undo"
 msgid "Create ellipse"
 msgstr "타원 만들기"
+
+#: ../src/ui/tools/booleans-tool.cpp:107
+#, fuzzy
+#| msgid "Shapes"
+msgctxt "Undo"
+msgid "Built Shapes"
+msgstr "모양"
 
 #: ../src/ui/tools/booleans-tool.cpp:116
 msgid "You must select some objects to use the Shape Builder tool."
@@ -34020,6 +34906,9 @@ msgstr "도형 빌더를 사용하려면 일반적인 도형을 선택해야 합
 #: ../src/ui/tools/box3d-tool.cpp:296 ../src/ui/tools/box3d-tool.cpp:302
 #: ../src/ui/tools/box3d-tool.cpp:308 ../src/ui/tools/box3d-tool.cpp:314
 #: ../src/ui/tools/box3d-tool.cpp:320 ../src/ui/tools/box3d-tool.cpp:326
+#, fuzzy
+#| msgid "Change perspective (angle of PLs)"
+msgctxt "Undo"
 msgid "Change perspective (angle of PLs)"
 msgstr "원근법 변경 (PL(원근선)의 각도)"
 
@@ -34028,6 +34917,9 @@ msgid "<b>3D Box</b>; with <b>Shift</b> to extrude along the Z axis"
 msgstr "<b>3D 상자</b>; <b>Shift</b> 키를 사용하여 Z축을 따라 돌출"
 
 #: ../src/ui/tools/box3d-tool.cpp:506
+#, fuzzy
+#| msgid "Create 3D box"
+msgctxt "Undo"
 msgid "Create 3D box"
 msgstr "3D 상자 만들기"
 
@@ -34055,6 +34947,9 @@ msgid "<b>Drawing</b> a calligraphic stroke"
 msgstr "멋글씨의 자획 <b>그리기</b>"
 
 #: ../src/ui/tools/calligraphic-tool.cpp:883
+#, fuzzy
+#| msgid "Draw calligraphic stroke"
+msgctxt "Undo"
 msgid "Draw calligraphic stroke"
 msgstr "멋글씨의 자획 그리기"
 
@@ -34067,10 +34962,16 @@ msgid "Connector endpoint drag cancelled."
 msgstr "연결자 끝점 드래그가 취소되었습니다."
 
 #: ../src/ui/tools/connector-tool.cpp:712
+#, fuzzy
+#| msgid "Reroute connector"
+msgctxt "Undo"
 msgid "Reroute connector"
 msgstr "연결자 다시 경로정하기"
 
 #: ../src/ui/tools/connector-tool.cpp:856
+#, fuzzy
+#| msgid "Create connector"
+msgctxt "Undo"
 msgid "Create connector"
 msgstr "연결자 만들기"
 
@@ -34090,15 +34991,24 @@ msgstr "<b>연결자 끝점</b>: 드래그하여 다시 경로를 정하거나 �
 msgid "Select <b>at least one non-connector object</b>."
 msgstr "<b>연결자가 아닌 객체를 하나 이상</b> 선택하십시오."
 
-#: ../src/ui/tools/connector-tool.cpp:1232 ../share/ui/toolbar-connector.ui:30
+#: ../src/ui/tools/connector-tool.cpp:1232
+#, fuzzy
+#| msgid "Make connectors avoid selected objects"
+msgctxt "Undo"
 msgid "Make connectors avoid selected objects"
 msgstr "선택한 객체를 피하는 연결자 만들기"
 
-#: ../src/ui/tools/connector-tool.cpp:1233 ../share/ui/toolbar-connector.ui:45
+#: ../src/ui/tools/connector-tool.cpp:1233
+#, fuzzy
+#| msgid "Make connectors ignore selected objects"
+msgctxt "Undo"
 msgid "Make connectors ignore selected objects"
 msgstr "연결자가 선택한 객체를 무시하도록 합니다"
 
 #: ../src/ui/tools/dropper-tool.cpp:271
+#, fuzzy
+#| msgid "Set picked color"
+msgctxt "Undo"
 msgid "Set picked color"
 msgstr "추출한 색상 지정"
 
@@ -34135,6 +35045,9 @@ msgid "<b>Drawing</b> an eraser stroke"
 msgstr "지우개 자획 <b>그리기</b>"
 
 #: ../src/ui/tools/eraser-tool.cpp:426
+#, fuzzy
+#| msgid "Draw eraser stroke"
+msgctxt "Undo"
 msgid "Draw eraser stroke"
 msgstr "지우개 자획 그리기"
 
@@ -34208,10 +35121,16 @@ msgstr ""
 "소, 축소 및 다시 채움 하십시오."
 
 #: ../src/ui/tools/flood-tool.cpp:1004 ../src/ui/tools/flood-tool.cpp:1131
+#, fuzzy
+#| msgid "Fill bounded area"
+msgctxt "Undo"
 msgid "Fill bounded area"
 msgstr "경계 영역 채움"
 
 #: ../src/ui/tools/flood-tool.cpp:1021
+#, fuzzy
+#| msgid "Set style on object"
+msgctxt "Undo"
 msgid "Set style on object"
 msgstr "객체에 스타일 지정"
 
@@ -34229,6 +35148,9 @@ msgid "Closing path."
 msgstr "닫는 경로입니다."
 
 #: ../src/ui/tools/freehand-base.cpp:797
+#, fuzzy
+#| msgid "Draw path"
+msgctxt "Undo"
 msgid "Draw path"
 msgstr "경로 그리기"
 
@@ -34237,6 +35159,9 @@ msgid "Creating single dot"
 msgstr "단일 점 만들기"
 
 #: ../src/ui/tools/freehand-base.cpp:930
+#, fuzzy
+#| msgid "Create single dot"
+msgctxt "Undo"
 msgid "Create single dot"
 msgstr "단일 점 만들기"
 
@@ -34288,10 +35213,16 @@ msgid_plural ""
 msgstr[0] "선택한 %d개의 객체 중 %d개에는 그레이디언트 핸들이 <b>없습니다</b>"
 
 #: ../src/ui/tools/gradient-tool.cpp:387
+#, fuzzy
+#| msgid "Simplify gradient"
+msgctxt "Undo"
 msgid "Simplify gradient"
 msgstr "그레이디언트 단순화"
 
 #: ../src/ui/tools/gradient-tool.cpp:437
+#, fuzzy
+#| msgid "Create default gradient"
+msgctxt "Undo"
 msgid "Create default gradient"
 msgstr "기본 그레이디언트 만들기"
 
@@ -34339,18 +35270,30 @@ msgid "Base"
 msgstr "기본"
 
 #: ../src/ui/tools/measure-tool.cpp:675
+#, fuzzy
+#| msgid "Add guides from measure tool"
+msgctxt "Undo"
 msgid "Add guides from measure tool"
 msgstr "측정 도구에서 안내선 추가"
 
 #: ../src/ui/tools/measure-tool.cpp:690
+#, fuzzy
+#| msgid "Keep last measure on the canvas, for reference"
+msgctxt "Undo"
 msgid "Keep last measure on the canvas, for reference"
 msgstr "참조용으로, 캔버스의 마지막 측정값 유지"
 
 #: ../src/ui/tools/measure-tool.cpp:709
+#, fuzzy
+#| msgid "Convert measure to items"
+msgctxt "Undo"
 msgid "Convert measure to items"
 msgstr "측정값을 항목으로 변환"
 
 #: ../src/ui/tools/measure-tool.cpp:752
+#, fuzzy
+#| msgid "Add global measure line"
+msgctxt "Undo"
 msgid "Add global measure line"
 msgstr "전역 측정 선 추가"
 
@@ -34472,38 +35415,65 @@ msgid_plural "<b>No</b> mesh handles selected out of %d on %d selected objects"
 msgstr[0] "선택한 %d개의 객체 중 %d개에는 메시 핸들이 <b>없습니다</b>"
 
 #: ../src/ui/tools/mesh-tool.cpp:225
+#, fuzzy
+#| msgid "Split mesh row/column"
+msgctxt "Undo"
 msgid "Split mesh row/column"
 msgstr "메시 행/열 분할"
 
 #: ../src/ui/tools/mesh-tool.cpp:312
+#, fuzzy
+#| msgid "Toggled mesh path type."
+msgctxt "Undo"
 msgid "Toggled mesh path type."
 msgstr "전환된 메시 경로 유형입니다."
 
 #: ../src/ui/tools/mesh-tool.cpp:317
+#, fuzzy
+#| msgid "Approximated arc for mesh side."
+msgctxt "Undo"
 msgid "Approximated arc for mesh side."
 msgstr "메시 변의 대략적인 원호입니다."
 
 #: ../src/ui/tools/mesh-tool.cpp:322
+#, fuzzy
+#| msgid "Toggled mesh tensors."
+msgctxt "Undo"
 msgid "Toggled mesh tensors."
 msgstr "전환된 메시 텐서입니다."
 
 #: ../src/ui/tools/mesh-tool.cpp:327
+#, fuzzy
+#| msgid "Smoothed mesh corner color."
+msgctxt "Undo"
 msgid "Smoothed mesh corner color."
 msgstr "매끄러운 메시 모퉁이 색상입니다."
 
 #: ../src/ui/tools/mesh-tool.cpp:332
+#, fuzzy
+#| msgid "Picked mesh corner color."
+msgctxt "Undo"
 msgid "Picked mesh corner color."
 msgstr "메시 모퉁이 색상을 추출했습니다."
 
 #: ../src/ui/tools/mesh-tool.cpp:337
+#, fuzzy
+#| msgid "Inserted new row or column."
+msgctxt "Undo"
 msgid "Inserted new row or column."
 msgstr "새 행 또는 열을 삽입했습니다."
 
 #: ../src/ui/tools/mesh-tool.cpp:399
+#, fuzzy
+#| msgid "Fit mesh inside bounding box"
+msgctxt "Undo"
 msgid "Fit mesh inside bounding box"
 msgstr "경계 상자 안에 메시 맞추기"
 
 #: ../src/ui/tools/mesh-tool.cpp:879
+#, fuzzy
+#| msgid "Create mesh"
+msgctxt "Undo"
 msgid "Create mesh"
 msgstr "메시 만들기"
 
@@ -34580,7 +35550,7 @@ msgctxt "Node tool tip"
 msgid "Drag to select objects to edit"
 msgstr "드래그하여 편집할 객체 선택"
 
-#: ../src/ui/tools/pages-tool.cpp:54 ../src/ui/tools/pages-tool.cpp:260
+#: ../src/ui/tools/pages-tool.cpp:54
 msgid "Resize page"
 msgstr "페이지 크기 조절하기"
 
@@ -34597,8 +35567,37 @@ msgstr "시안 오프셋"
 #: ../src/ui/tools/pages-tool.cpp:234
 #, fuzzy
 #| msgid "Average offset:"
+msgctxt "Undo"
 msgid "Move page offset"
 msgstr "평균 오프셋:"
+
+#: ../src/ui/tools/pages-tool.cpp:260
+#, fuzzy
+#| msgid "Resize page"
+msgctxt "Undo"
+msgid "Resize page"
+msgstr "페이지 크기 조절하기"
+
+#: ../src/ui/tools/pages-tool.cpp:295
+#, fuzzy
+#| msgid "Edit page margin"
+msgctxt "Undo"
+msgid "Adjust page margin"
+msgstr "페이지 여백 편집하기"
+
+#: ../src/ui/tools/pages-tool.cpp:412
+#, fuzzy
+#| msgid "Average offset:"
+msgctxt "Undo"
+msgid "Move page position"
+msgstr "평균 오프셋:"
+
+#: ../src/ui/tools/pages-tool.cpp:416
+#, fuzzy
+#| msgid "Create a new page"
+msgctxt "Undo"
+msgid "Create new drawn page"
+msgstr "새 페이지 만들기"
 
 #: ../src/ui/tools/pen-tool.cpp:146 ../src/ui/tools/pencil-tool.cpp:482
 msgid "Drawing cancelled"
@@ -34789,6 +35788,9 @@ msgstr ""
 "니다"
 
 #: ../src/ui/tools/rect-tool.cpp:391
+#, fuzzy
+#| msgid "Create rectangle"
+msgctxt "Undo"
 msgid "Create rectangle"
 msgstr "사각형 만들기"
 
@@ -34928,6 +35930,9 @@ msgstr ""
 "추기"
 
 #: ../src/ui/tools/spiral-tool.cpp:344
+#, fuzzy
+#| msgid "Create spiral"
+msgctxt "Undo"
 msgid "Create spiral"
 msgstr "나선형 만들기"
 
@@ -34979,14 +35984,23 @@ msgid "<b>Nothing selected!</b> Select objects to spray."
 msgstr "<b>선택된 것이 없습니다!</b> 스프레이할 객체를 선택하십시오."
 
 #: ../src/ui/tools/spray-tool.cpp:1300
+#, fuzzy
+#| msgid "Spray with copies"
+msgctxt "Undo"
 msgid "Spray with copies"
 msgstr "사본으로 스프레이"
 
 #: ../src/ui/tools/spray-tool.cpp:1303
+#, fuzzy
+#| msgid "Spray with clones"
+msgctxt "Undo"
 msgid "Spray with clones"
 msgstr "복제으로 스프레이"
 
 #: ../src/ui/tools/spray-tool.cpp:1306
+#, fuzzy
+#| msgid "Spray in single path"
+msgctxt "Undo"
 msgid "Spray in single path"
 msgstr "단일 경로로 스프레이"
 
@@ -35010,10 +36024,23 @@ msgstr ""
 "<b>별</b>: 반지름 %s, 각도 %.2f&#176;; <b>Ctrl</b> 키를 사용하여 각도 스냅"
 
 #: ../src/ui/tools/star-tool.cpp:357
+#, fuzzy
+#| msgid "Create star"
+msgctxt "Undo"
 msgid "Create star"
 msgstr "별 만들기"
 
+#: ../src/ui/tools/text-tool.cpp:165
+#, fuzzy
+#| msgid "Delete text"
+msgctxt "Undo"
+msgid "Delete text"
+msgstr "텍스트 삭제하기"
+
 #: ../src/ui/tools/text-tool.cpp:277
+#, fuzzy
+#| msgid "Create text"
+msgctxt "Undo"
 msgid "Create text"
 msgstr "텍스트 만들기"
 
@@ -35022,6 +36049,9 @@ msgid "Non-printable character"
 msgstr "인쇄할 수 없는 문자"
 
 #: ../src/ui/tools/text-tool.cpp:317
+#, fuzzy
+#| msgid "Insert Unicode character"
+msgctxt "Undo"
 msgid "Insert Unicode character"
 msgstr "유니코드 문자 삽입"
 
@@ -35058,6 +36088,9 @@ msgid "Flowed text is created."
 msgstr "흐름 텍스트가 생성됩니다."
 
 #: ../src/ui/tools/text-tool.cpp:571
+#, fuzzy
+#| msgid "Create flowed text"
+msgctxt "Undo"
 msgid "Create flowed text"
 msgstr "흐름 텍스트 만들기"
 
@@ -35078,66 +36111,114 @@ msgid "No-break space"
 msgstr "줄바꿈 없는 공백"
 
 #: ../src/ui/tools/text-tool.cpp:710
+#, fuzzy
+#| msgid "Insert no-break space"
+msgctxt "Undo"
 msgid "Insert no-break space"
 msgstr "줄바꿈 없는 공백 삽입"
 
 #: ../src/ui/tools/text-tool.cpp:759
+#, fuzzy
+#| msgid "Make bold"
+msgctxt "Undo"
 msgid "Make bold"
 msgstr "굵게 표시"
 
 #: ../src/ui/tools/text-tool.cpp:789
+#, fuzzy
+#| msgid "Make italic"
+msgctxt "Undo"
 msgid "Make italic"
 msgstr "기울임꼴 표시"
 
 #: ../src/ui/tools/text-tool.cpp:832
+#, fuzzy
+#| msgid "New line"
+msgctxt "Undo"
 msgid "New line"
 msgstr "새 줄"
 
 #: ../src/ui/tools/text-tool.cpp:874
+#, fuzzy
+#| msgid "Backspace"
+msgctxt "Undo"
 msgid "Backspace"
 msgstr "백스페이스"
 
 #: ../src/ui/tools/text-tool.cpp:927
+#, fuzzy
+#| msgid "Kern to the left"
+msgctxt "Undo"
 msgid "Kern to the left"
 msgstr "왼쪽으로 글자이동"
 
 #: ../src/ui/tools/text-tool.cpp:954
+#, fuzzy
+#| msgid "Kern to the right"
+msgctxt "Undo"
 msgid "Kern to the right"
 msgstr "오른쪽으로 글자이동"
 
 #: ../src/ui/tools/text-tool.cpp:981
+#, fuzzy
+#| msgid "Kern up"
+msgctxt "Undo"
 msgid "Kern up"
 msgstr "위쪽으로 글자이동"
 
 #: ../src/ui/tools/text-tool.cpp:1008
+#, fuzzy
+#| msgid "Kern down"
+msgctxt "Undo"
 msgid "Kern down"
 msgstr "아래쪽으로 글자이동"
 
 #: ../src/ui/tools/text-tool.cpp:1092
-msgid "Rotate counterclockwise"
+#, fuzzy
+#| msgid "Rotate counterclockwise"
+msgctxt "Undo"
+msgid "Rotate counter-clockwise"
 msgstr "시계반대방향으로 회전"
 
 #: ../src/ui/tools/text-tool.cpp:1113
+#, fuzzy
+#| msgid "Rotate clockwise"
+msgctxt "Undo"
 msgid "Rotate clockwise"
 msgstr "시계방향으로 회전"
 
 #: ../src/ui/tools/text-tool.cpp:1131
+#, fuzzy
+#| msgid "Contract line spacing"
+msgctxt "Undo"
 msgid "Contract line spacing"
 msgstr "줄 간격두기 축소"
 
 #: ../src/ui/tools/text-tool.cpp:1138
+#, fuzzy
+#| msgid "Contract letter spacing"
+msgctxt "Undo"
 msgid "Contract letter spacing"
 msgstr "글자 간격두기 축소"
 
 #: ../src/ui/tools/text-tool.cpp:1157
+#, fuzzy
+#| msgid "Expand line spacing"
+msgctxt "Undo"
 msgid "Expand line spacing"
 msgstr "줄 간격두기 확대"
 
 #: ../src/ui/tools/text-tool.cpp:1164
+#, fuzzy
+#| msgid "Expand letter spacing"
+msgctxt "Undo"
 msgid "Expand letter spacing"
 msgstr "글자 간격두기 확대"
 
 #: ../src/ui/tools/text-tool.cpp:1299
+#, fuzzy
+#| msgid "Paste text"
+msgctxt "Undo"
 msgid "Paste text"
 msgstr "텍스트 붙여넣기"
 
@@ -35422,54 +36503,93 @@ msgid "<b>Nothing selected!</b> Select objects to tweak."
 msgstr "<b>선택한 항목 없음!</b> 잡아당기기할 객체를 선택하십시오."
 
 #: ../src/ui/tools/tweak-tool.cpp:1102
+#, fuzzy
+#| msgid "Move tweak"
+msgctxt "Undo"
 msgid "Move tweak"
 msgstr "잡아당기기 이동"
 
 #: ../src/ui/tools/tweak-tool.cpp:1105
+#, fuzzy
+#| msgid "Move in/out tweak"
+msgctxt "Undo"
 msgid "Move in/out tweak"
 msgstr "안/밖으로 잡아당기기 이동"
 
 #: ../src/ui/tools/tweak-tool.cpp:1108
+#, fuzzy
+#| msgid "Move jitter tweak"
+msgctxt "Undo"
 msgid "Move jitter tweak"
 msgstr "흩트림 잡아당기기 이동"
 
 #: ../src/ui/tools/tweak-tool.cpp:1111
+#, fuzzy
+#| msgid "Scale tweak"
+msgctxt "Undo"
 msgid "Scale tweak"
 msgstr "잡아당기기 배율조정"
 
 #: ../src/ui/tools/tweak-tool.cpp:1114
+#, fuzzy
+#| msgid "Rotate tweak"
+msgctxt "Undo"
 msgid "Rotate tweak"
 msgstr "잡아당기기 회전"
 
 #: ../src/ui/tools/tweak-tool.cpp:1117
+#, fuzzy
+#| msgid "Duplicate/delete tweak"
+msgctxt "Undo"
 msgid "Duplicate/delete tweak"
 msgstr "사본 만들기/삭제하기 잡아당기기"
 
 #: ../src/ui/tools/tweak-tool.cpp:1120
+#, fuzzy
+#| msgid "Push path tweak"
+msgctxt "Undo"
 msgid "Push path tweak"
 msgstr "경로 잡아당기기 밀기"
 
 #: ../src/ui/tools/tweak-tool.cpp:1123
+#, fuzzy
+#| msgid "Shrink/grow path tweak"
+msgctxt "Undo"
 msgid "Shrink/grow path tweak"
 msgstr "경로 잡아당기기 줄이기/키우기"
 
 #: ../src/ui/tools/tweak-tool.cpp:1126
+#, fuzzy
+#| msgid "Attract/repel path tweak"
+msgctxt "Undo"
 msgid "Attract/repel path tweak"
 msgstr "경로 잡아당기기 끌어당기기/밀어내기"
 
 #: ../src/ui/tools/tweak-tool.cpp:1129
+#, fuzzy
+#| msgid "Roughen path tweak"
+msgctxt "Undo"
 msgid "Roughen path tweak"
 msgstr "경로 잡아당기기 거칠게 하기"
 
 #: ../src/ui/tools/tweak-tool.cpp:1132
+#, fuzzy
+#| msgid "Color paint tweak"
+msgctxt "Undo"
 msgid "Color paint tweak"
 msgstr "색상 칠하기 잡아당기기"
 
 #: ../src/ui/tools/tweak-tool.cpp:1135
+#, fuzzy
+#| msgid "Color jitter tweak"
+msgctxt "Undo"
 msgid "Color jitter tweak"
 msgstr "색상 흩트림 잡아당기기"
 
 #: ../src/ui/tools/tweak-tool.cpp:1138
+#, fuzzy
+#| msgid "Blur tweak"
+msgctxt "Undo"
 msgid "Blur tweak"
 msgstr "흐림 잡아당기기"
 
@@ -35491,6 +36611,9 @@ msgid "Display options"
 msgstr "화면표시 옵션"
 
 #: ../src/ui/widget/canvas-grid.cpp:657
+#, fuzzy
+#| msgid "Create guide"
+msgctxt "Undo"
 msgid "Create guide"
 msgstr "안내선 만들기"
 
@@ -35585,6 +36708,13 @@ msgstr "참고:"
 msgid "Select a template"
 msgstr "필터 선택하기"
 
+#: ../src/ui/widget/entity-entry.cpp:129 ../src/ui/widget/entity-entry.cpp:203
+#, fuzzy
+#| msgid "Document license updated"
+msgctxt "Undo"
+msgid "Document metadata updated"
+msgstr "문서 라이선스 업데이트됨"
+
 #: ../src/ui/widget/export-lists.cpp:156
 msgid "Add Export"
 msgstr "내보내기 추가하기"
@@ -35596,82 +36726,6 @@ msgstr "접미사"
 #: ../src/ui/widget/export-lists.cpp:166 ../share/ui/page-properties.glade:78
 msgid "Format"
 msgstr "형식"
-
-#: ../src/ui/widget/fill-style.cpp:306 ../src/ui/widget/paint-attribute.cpp:316
-msgid "Change fill rule"
-msgstr "채움 규칙 변경"
-
-#: ../src/ui/widget/fill-style.cpp:379 ../src/ui/widget/fill-style.cpp:458
-#: ../src/ui/widget/paint-attribute.cpp:352
-msgid "Set fill color"
-msgstr "색상 채움 지정"
-
-#: ../src/ui/widget/fill-style.cpp:379 ../src/ui/widget/fill-style.cpp:458
-#: ../src/ui/widget/paint-attribute.cpp:352
-msgid "Set stroke color"
-msgstr "자획 색상 지정"
-
-#: ../src/ui/widget/fill-style.cpp:449 ../src/ui/widget/paint-attribute.cpp:304
-#: ../src/ui/widget/selected-style.cpp:282
-msgid "Remove fill"
-msgstr "채움 제거하기"
-
-#: ../src/ui/widget/fill-style.cpp:449 ../src/ui/widget/paint-attribute.cpp:304
-#: ../src/ui/widget/selected-style.cpp:290
-msgid "Remove stroke"
-msgstr "자획 제거하기"
-
-#: ../src/ui/widget/fill-style.cpp:532 ../src/ui/widget/paint-attribute.cpp:394
-msgid "Set gradient on fill"
-msgstr "채움에 그레이디언트 지정"
-
-#: ../src/ui/widget/fill-style.cpp:532 ../src/ui/widget/paint-attribute.cpp:394
-msgid "Set gradient on stroke"
-msgstr "자획에 그레이디언트 지정"
-
-#: ../src/ui/widget/fill-style.cpp:628 ../src/ui/widget/paint-attribute.cpp:406
-msgid "Set mesh on fill"
-msgstr "채움에 메시 지정"
-
-#: ../src/ui/widget/fill-style.cpp:628 ../src/ui/widget/paint-attribute.cpp:406
-msgid "Set mesh on stroke"
-msgstr "자획에 메시 지정"
-
-#: ../src/ui/widget/fill-style.cpp:748 ../src/ui/widget/paint-attribute.cpp:370
-#: ../src/ui/widget/paint-attribute.cpp:382
-msgid "Set pattern on fill"
-msgstr "채움에 패턴 지정"
-
-#: ../src/ui/widget/fill-style.cpp:748 ../src/ui/widget/paint-attribute.cpp:370
-#: ../src/ui/widget/paint-attribute.cpp:382
-msgid "Set pattern on stroke"
-msgstr "자획에 패턴 지정"
-
-#: ../src/ui/widget/fill-style.cpp:781 ../src/ui/widget/paint-attribute.cpp:467
-#: ../src/ui/widget/selected-style.cpp:67
-#: ../src/ui/widget/selected-style.cpp:298
-#: ../src/ui/widget/style-swatch.cpp:250
-msgid "Unset fill"
-msgstr "채움 미지정"
-
-#: ../src/ui/widget/fill-style.cpp:781 ../src/ui/widget/paint-attribute.cpp:467
-#: ../src/ui/widget/selected-style.cpp:68
-#: ../src/ui/widget/selected-style.cpp:314
-#: ../src/ui/widget/style-swatch.cpp:250
-msgid "Unset stroke"
-msgstr "자획 미지정"
-
-#: ../src/ui/widget/fill-style.cpp:790
-#, fuzzy
-#| msgid "Set Fill"
-msgid "Set fill"
-msgstr "채움 지정하기"
-
-#: ../src/ui/widget/fill-style.cpp:790
-#, fuzzy
-#| msgid "Set Stroke"
-msgid "Set stroke"
-msgstr "자획 지정하기"
 
 #: ../src/ui/widget/filter-effect-chooser.cpp:26
 msgctxt "BlendMode"
@@ -36818,8 +37872,18 @@ msgid "Reflected"
 msgstr "반사됨"
 
 #: ../src/ui/widget/gradient-editor.cpp:301
+#, fuzzy
+#| msgid "Rotate gradient"
+msgctxt "Undo"
 msgid "Rotate gradient"
 msgstr "그레이디언트 회전하기"
+
+#: ../src/ui/widget/gradient-editor.cpp:310
+#, fuzzy
+#| msgid "Reverse gradient"
+msgctxt "Undo"
+msgid "Reverse gradient"
+msgstr "역방향 그라데이션"
 
 #: ../src/ui/widget/gradient-selector.cpp:63
 #: ../src/ui/widget/gradient-selector.cpp:187
@@ -36838,12 +37902,20 @@ msgstr "사용하지 않는 그레이디언트 삭제하기"
 msgid "Edit gradient"
 msgstr "그레이디언트 편집"
 
+#: ../src/ui/widget/gradient-selector.cpp:152
+#: ../share/ui/dialog-swatches.glade:129
+msgid "Delete swatch"
+msgstr "색상견본 삭제하기"
+
 #: ../src/ui/widget/gradient-selector.cpp:176
 #: ../src/ui/widget/paint-selector.cpp:154
 msgid "Swatch"
 msgstr "색상견본"
 
 #: ../src/ui/widget/gradient-selector.cpp:210
+#, fuzzy
+#| msgid "Rename gradient"
+msgctxt "Undo"
 msgid "Rename gradient"
 msgstr "그레이디언트 이름변경"
 
@@ -36865,22 +37937,37 @@ msgid "Change Image"
 msgstr "이미지 변경하기"
 
 #: ../src/ui/widget/image-properties.cpp:74
+#, fuzzy
+#| msgid "Change image"
+msgctxt "Undo"
 msgid "Change image"
 msgstr "이미지 변경하기"
 
 #: ../src/ui/widget/image-properties.cpp:88
+#, fuzzy
+#| msgid "Set image rendering option"
+msgctxt "Undo"
 msgid "Set image rendering option"
 msgstr "이미지 렌더링 옵션 지정"
 
 #: ../src/ui/widget/image-properties.cpp:96
+#, fuzzy
+#| msgid "Preserve image aspect ratio"
+msgctxt "Undo"
 msgid "Preserve image aspect ratio"
 msgstr "이미지 가로/세로 비율 보존하기"
 
 #: ../src/ui/widget/image-properties.cpp:145
+#, fuzzy
+#| msgid "Embed image"
+msgctxt "Undo"
 msgid "Embed image"
 msgstr "이미지 삽입하기"
 
 #: ../src/ui/widget/image-properties.cpp:159
+#, fuzzy
+#| msgid "Set image DPI"
+msgctxt "Undo"
 msgid "Set image DPI"
 msgstr "이미지 DPI 지정"
 
@@ -36913,18 +38000,30 @@ msgid "Lock or unlock current layer"
 msgstr "현재 레이어 잠금 또는 잠금 해제"
 
 #: ../src/ui/widget/layer-selector.cpp:208
+#, fuzzy
+#| msgid "Lock layer"
+msgctxt "Undo"
 msgid "Lock layer"
 msgstr "레이어 잠금"
 
 #: ../src/ui/widget/layer-selector.cpp:208
+#, fuzzy
+#| msgid "Unlock layer"
+msgctxt "Undo"
 msgid "Unlock layer"
 msgstr "레이어 잠금 해제"
 
 #: ../src/ui/widget/layer-selector.cpp:217
+#, fuzzy
+#| msgid "Hide layer"
+msgctxt "Undo"
 msgid "Hide layer"
 msgstr "레이어 숨김"
 
 #: ../src/ui/widget/layer-selector.cpp:217
+#, fuzzy
+#| msgid "Unhide layer"
+msgctxt "Undo"
 msgid "Unhide layer"
 msgstr "레이어 숨김 해제"
 
@@ -36938,6 +38037,9 @@ msgid "Other"
 msgstr "기타"
 
 #: ../src/ui/widget/licensor.cpp:71
+#, fuzzy
+#| msgid "Document license updated"
+msgctxt "Undo"
 msgid "Document license updated"
 msgstr "문서 라이선스 업데이트됨"
 
@@ -37013,14 +38115,6 @@ msgstr "색상의 채도 추출"
 msgid "lock hue angles for colors set"
 msgstr ""
 
-#: ../src/ui/widget/object-composite-settings.cpp:124
-msgid "Change blur/blend filter"
-msgstr "흐림/혼합 효과 변경"
-
-#: ../src/ui/widget/object-composite-settings.cpp:185
-msgid "Change isolation"
-msgstr "격리 변경"
-
 #. TRANSLATORS: "US" is an abbreviation for United States.
 #: ../src/ui/widget/page-properties.cpp:55
 msgid "US"
@@ -37039,6 +38133,10 @@ msgstr "기타"
 #: ../src/ui/widget/page-properties.cpp:150
 msgid "Border and shadow color"
 msgstr "테두리 및 그림자 색상"
+
+#: ../src/ui/widget/page-properties.cpp:151
+msgid "Desk color"
+msgstr "데스크 색상"
 
 #: ../src/ui/widget/page-selector.cpp:32
 msgid "Move to previous page"
@@ -37067,154 +38165,283 @@ msgid "Stroke"
 msgstr "자획"
 
 #: ../src/ui/widget/paint-attribute.cpp:98
+#, fuzzy
+#| msgid "Hide object"
+msgctxt "Undo"
 msgid "Hide object"
 msgstr "객체 숨김"
 
 #: ../src/ui/widget/paint-attribute.cpp:98
+#, fuzzy
+#| msgid "Unhide object"
+msgctxt "Undo"
 msgid "Unhide object"
 msgstr "객체 숨김 해제"
 
 #: ../src/ui/widget/paint-attribute.cpp:219
-#: ../src/ui/widget/paint-attribute.cpp:228
+#: ../src/ui/widget/paint-attribute.cpp:231
 #, fuzzy
 #| msgid "Set mesh on fill"
+msgctxt "Undo"
 msgid "Set swatch on fill"
 msgstr "채움에 메시 지정"
 
 #: ../src/ui/widget/paint-attribute.cpp:219
-#: ../src/ui/widget/paint-attribute.cpp:228
+#: ../src/ui/widget/paint-attribute.cpp:231
 #, fuzzy
 #| msgid "Set mesh on stroke"
+msgctxt "Undo"
 msgid "Set swatch on stroke"
 msgstr "자획에 메시 지정"
 
 #: ../src/ui/widget/paint-attribute.cpp:224
 #: ../src/ui/widget/swatch-selector.cpp:64
+#, fuzzy
+#| msgid "Change swatch color"
+msgctxt "Undo"
 msgid "Change swatch color"
 msgstr "색상견본 색상 변경"
 
-#: ../src/ui/widget/paint-attribute.cpp:237
+#: ../src/ui/widget/paint-attribute.cpp:242
 #, fuzzy
 #| msgid "Pin swatch"
+msgctxt "Undo"
 msgid "Rename swatch"
 msgstr "스와치 고정시키기"
 
-#: ../src/ui/widget/paint-attribute.cpp:269 ../share/ui/paint-inherit.ui:57
+#: ../src/ui/widget/paint-attribute.cpp:274 ../share/ui/paint-inherit.ui:57
 #, fuzzy
 #| msgid "Fill Paint"
 msgid "Fill paint"
 msgstr "채움 칠하기"
 
-#: ../src/ui/widget/paint-attribute.cpp:269 ../share/ui/paint-inherit.ui:66
+#: ../src/ui/widget/paint-attribute.cpp:274 ../share/ui/paint-inherit.ui:66
 #, fuzzy
 #| msgid "Stroke _paint"
 msgid "Stroke paint"
 msgstr "자획 칠하기(_P)"
 
-#: ../src/ui/widget/paint-attribute.cpp:280
+#: ../src/ui/widget/paint-attribute.cpp:285
 #, fuzzy
 #| msgid "Add filter"
 msgid "Add fill"
 msgstr "필터 추가"
 
-#: ../src/ui/widget/paint-attribute.cpp:280
+#: ../src/ui/widget/paint-attribute.cpp:285
 #, fuzzy
 #| msgid "stroke"
 msgid "Add stroke"
 msgstr "자획"
 
-#: ../src/ui/widget/paint-attribute.cpp:281
+#: ../src/ui/widget/paint-attribute.cpp:286
 #, fuzzy
 #| msgctxt "Fill and stroke"
 #| msgid "No stroke"
 msgid "No stroke"
 msgstr "자획 없음"
 
-#: ../src/ui/widget/paint-attribute.cpp:456
+#: ../src/ui/widget/paint-attribute.cpp:309
+#: ../src/ui/widget/selected-style.cpp:282
+#, fuzzy
+#| msgid "Remove fill"
+msgctxt "Undo"
+msgid "Remove fill"
+msgstr "채움 제거하기"
+
+#: ../src/ui/widget/paint-attribute.cpp:309
+#: ../src/ui/widget/selected-style.cpp:290
+#, fuzzy
+#| msgid "Remove stroke"
+msgctxt "Undo"
+msgid "Remove stroke"
+msgstr "자획 제거하기"
+
+#: ../src/ui/widget/paint-attribute.cpp:321
+#, fuzzy
+#| msgid "Change fill rule"
+msgctxt "Undo"
+msgid "Change fill rule"
+msgstr "채움 규칙 변경"
+
+#: ../src/ui/widget/paint-attribute.cpp:357
+#, fuzzy
+#| msgid "Set fill color"
+msgctxt "Undo"
+msgid "Set fill color"
+msgstr "색상 채움 지정"
+
+#: ../src/ui/widget/paint-attribute.cpp:357
+#, fuzzy
+#| msgid "Set stroke color"
+msgctxt "Undo"
+msgid "Set stroke color"
+msgstr "자획 색상 지정"
+
+#: ../src/ui/widget/paint-attribute.cpp:375
+#: ../src/ui/widget/paint-attribute.cpp:387
+#, fuzzy
+#| msgid "Set pattern on fill"
+msgctxt "Undo"
+msgid "Set pattern on fill"
+msgstr "채움에 패턴 지정"
+
+#: ../src/ui/widget/paint-attribute.cpp:375
+#: ../src/ui/widget/paint-attribute.cpp:387
+#, fuzzy
+#| msgid "Set pattern on stroke"
+msgctxt "Undo"
+msgid "Set pattern on stroke"
+msgstr "자획에 패턴 지정"
+
+#: ../src/ui/widget/paint-attribute.cpp:399
+#, fuzzy
+#| msgid "Set gradient on fill"
+msgctxt "Undo"
+msgid "Set gradient on fill"
+msgstr "채움에 그레이디언트 지정"
+
+#: ../src/ui/widget/paint-attribute.cpp:399
+#, fuzzy
+#| msgid "Set gradient on stroke"
+msgctxt "Undo"
+msgid "Set gradient on stroke"
+msgstr "자획에 그레이디언트 지정"
+
+#: ../src/ui/widget/paint-attribute.cpp:411
+#, fuzzy
+#| msgid "Set mesh on fill"
+msgctxt "Undo"
+msgid "Set mesh on fill"
+msgstr "채움에 메시 지정"
+
+#: ../src/ui/widget/paint-attribute.cpp:411
+#, fuzzy
+#| msgid "Set mesh on stroke"
+msgctxt "Undo"
+msgid "Set mesh on stroke"
+msgstr "자획에 메시 지정"
+
+#: ../src/ui/widget/paint-attribute.cpp:461
 #, fuzzy
 #| msgid "Invert fill"
+msgctxt "Undo"
 msgid "Inherit fill"
 msgstr "채움 반전"
 
-#: ../src/ui/widget/paint-attribute.cpp:456
+#: ../src/ui/widget/paint-attribute.cpp:461
 #, fuzzy
 #| msgid "Invert stroke"
+msgctxt "Undo"
 msgid "Inherit stroke"
 msgstr "자획 반전"
 
-#: ../src/ui/widget/paint-attribute.cpp:492
+#: ../src/ui/widget/paint-attribute.cpp:472
+#: ../src/ui/widget/selected-style.cpp:298
+#, fuzzy
+#| msgid "Unset fill"
+msgctxt "Undo"
+msgid "Unset fill"
+msgstr "채움 미지정"
+
+#: ../src/ui/widget/paint-attribute.cpp:472
+#: ../src/ui/widget/selected-style.cpp:314
+#, fuzzy
+#| msgid "Unset stroke"
+msgctxt "Undo"
+msgid "Unset stroke"
+msgstr "자획 미지정"
+
+#: ../src/ui/widget/paint-attribute.cpp:497
 #, fuzzy
 #| msgid "Fill opacity:"
+msgctxt "Undo"
 msgid "Set fill opacity"
 msgstr "채움 불투명도:"
 
-#: ../src/ui/widget/paint-attribute.cpp:492
+#: ../src/ui/widget/paint-attribute.cpp:497
 #, fuzzy
 #| msgid "Stroke opacity:"
+msgctxt "Undo"
 msgid "Set stroke opacity"
 msgstr "자획 불투명도:"
 
-#: ../src/ui/widget/paint-attribute.cpp:628
+#: ../src/ui/widget/paint-attribute.cpp:633
 #, fuzzy
 #| msgid "Set markers"
+msgctxt "Undo"
 msgid "Set marker"
 msgstr "표시자 지정"
 
-#: ../src/ui/widget/paint-attribute.cpp:660
+#: ../src/ui/widget/paint-attribute.cpp:665
 #: ../src/ui/widget/stroke-style.cpp:985
+#, fuzzy
+#| msgid "Set stroke width"
+msgctxt "Undo"
 msgid "Set stroke width"
 msgstr "자획 두께 지정하기"
 
-#: ../src/ui/widget/paint-attribute.cpp:674
+#: ../src/ui/widget/paint-attribute.cpp:679
 #, fuzzy
 #| msgid "Set stroke width"
+msgctxt "Undo"
 msgid "Set stroke unit"
 msgstr "자획 두께 지정하기"
 
-#: ../src/ui/widget/paint-attribute.cpp:696
+#: ../src/ui/widget/paint-attribute.cpp:701
 #: ../src/ui/widget/stroke-style.cpp:1098
+#, fuzzy
+#| msgid "Set stroke style"
+msgctxt "Undo"
 msgid "Set stroke style"
 msgstr "자획 스타일 지정"
 
-#: ../src/ui/widget/paint-attribute.cpp:704
+#: ../src/ui/widget/paint-attribute.cpp:709
 #: ../src/ui/widget/stroke-style.cpp:1049
+#, fuzzy
+#| msgid "Set stroke miter"
+msgctxt "Undo"
 msgid "Set stroke miter"
 msgstr "자획 연귀 지정하기"
 
-#: ../src/ui/widget/paint-attribute.cpp:710
+#: ../src/ui/widget/paint-attribute.cpp:715
 #: ../src/ui/widget/selected-style.cpp:903
 #: ../src/ui/widget/stroke-style.cpp:257 ../src/ui/widget/style-swatch.cpp:259
 #: ../src/ui/widget/style-swatch.cpp:262
 msgid "Hairline"
 msgstr "헤어라인"
 
-#: ../src/ui/widget/paint-attribute.cpp:758
+#: ../src/ui/widget/paint-attribute.cpp:763
 #, fuzzy
 #| msgid "Set stroke dash"
+msgctxt "Undo"
 msgid "Set stroke dash pattern"
 msgstr "자획 파선 지정하기"
 
-#: ../src/ui/widget/paint-attribute.cpp:787
+#: ../src/ui/widget/paint-attribute.cpp:792
 #, fuzzy
 #| msgid "Global opacity"
+msgctxt "Undo"
 msgid "Clear opacity"
 msgstr "전역 불투명도"
 
-#: ../src/ui/widget/paint-attribute.cpp:787
+#: ../src/ui/widget/paint-attribute.cpp:792
 #, fuzzy
 #| msgid "Stroke opacity:"
+msgctxt "Undo"
 msgid "Set opacity"
 msgstr "자획 불투명도:"
 
-#: ../src/ui/widget/paint-attribute.cpp:804
+#: ../src/ui/widget/paint-attribute.cpp:809
 #, fuzzy
 #| msgid "Change blend mode"
+msgctxt "Undo"
 msgid "Clear blending mode"
 msgstr "혼합 모드 변경하기"
 
-#: ../src/ui/widget/paint-attribute.cpp:804
+#: ../src/ui/widget/paint-attribute.cpp:809
 #, fuzzy
 #| msgid "Change blend mode"
+msgctxt "Undo"
 msgid "Set blending mode"
 msgstr "혼합 모드 변경하기"
 
@@ -37491,6 +38718,7 @@ msgstr "난수 생성기를 다시 시드합니다; 이것은 다른 난수 시�
 #: ../src/ui/widget/recolor-art.cpp:247
 #, fuzzy
 #| msgid "Change grid color"
+msgctxt "Undo"
 msgid "Change item color"
 msgstr "그리드 색상 변경하기"
 
@@ -37502,15 +38730,18 @@ msgstr "<b>평면 색상</b>"
 
 #: ../src/ui/widget/recolor-art.cpp:429
 #, fuzzy
-#| msgid "Change swatch color"
-msgid "changed Item color"
-msgstr "색상견본 색상 변경"
-
-#: ../src/ui/widget/recolor-art.cpp:429
-#, fuzzy
 #| msgid "Remove item"
+msgctxt "Undo"
 msgid "Recolor items"
 msgstr "항목 제거하기"
+
+#: ../src/ui/widget/registered-widget.cpp:452
+#: ../src/ui/widget/registered-widget.cpp:463
+#, fuzzy
+#| msgid "Document cleanup"
+msgctxt "Undo"
+msgid "Document color changed"
+msgstr "문서 정리"
 
 #: ../src/ui/widget/registered-widget.cpp:615
 msgid "Distance:"
@@ -37578,6 +38809,14 @@ msgstr "자획 없음, 가운데 클릭하여 검은색 자획"
 #: ../src/ui/widget/selected-style.cpp:68 ../src/ui/widget/style-swatch.cpp:248
 msgid "<b>Unset</b>"
 msgstr "<b>지정 해제</b>"
+
+#: ../src/ui/widget/selected-style.cpp:67 ../src/ui/widget/style-swatch.cpp:250
+msgid "Unset fill"
+msgstr "채움 미지정"
+
+#: ../src/ui/widget/selected-style.cpp:68 ../src/ui/widget/style-swatch.cpp:250
+msgid "Unset stroke"
+msgstr "자획 미지정"
 
 #: ../src/ui/widget/selected-style.cpp:69
 #: ../src/ui/widget/selected-style.cpp:70
@@ -37665,54 +38904,93 @@ msgstr "채움:"
 
 #: ../src/ui/widget/selected-style.cpp:322
 #: ../src/ui/widget/selected-style.cpp:330
+#, fuzzy
+#| msgid "Make fill opaque"
+msgctxt "Undo"
 msgid "Make fill opaque"
 msgstr "채움 불투명하게 만들기"
 
 #: ../src/ui/widget/selected-style.cpp:339
+#, fuzzy
+#| msgid "Apply last set color to fill"
+msgctxt "Undo"
 msgid "Apply last set color to fill"
 msgstr "마지막 지정 색상을 채움에 적용"
 
 #: ../src/ui/widget/selected-style.cpp:348
+#, fuzzy
+#| msgid "Apply last set color to stroke"
+msgctxt "Undo"
 msgid "Apply last set color to stroke"
 msgstr "마지막 지정 색상을 자획에 적용"
 
 #: ../src/ui/widget/selected-style.cpp:356
+#, fuzzy
+#| msgid "Apply last selected color to fill"
+msgctxt "Undo"
 msgid "Apply last selected color to fill"
 msgstr "마지막 선택 색상을 채움에 적용"
 
 #: ../src/ui/widget/selected-style.cpp:364
+#, fuzzy
+#| msgid "Apply last selected color to stroke"
+msgctxt "Undo"
 msgid "Apply last selected color to stroke"
 msgstr "마지막 선택 색상을 자획에 적용"
 
 #: ../src/ui/widget/selected-style.cpp:381
+#, fuzzy
+#| msgid "Invert fill"
+msgctxt "Undo"
 msgid "Invert fill"
 msgstr "채움 반전"
 
 #: ../src/ui/widget/selected-style.cpp:396
+#, fuzzy
+#| msgid "Invert stroke"
+msgctxt "Undo"
 msgid "Invert stroke"
 msgstr "자획 반전"
 
 #: ../src/ui/widget/selected-style.cpp:405
+#, fuzzy
+#| msgid "White fill"
+msgctxt "Undo"
 msgid "White fill"
 msgstr "흰색 채움"
 
 #: ../src/ui/widget/selected-style.cpp:414
+#, fuzzy
+#| msgid "White stroke"
+msgctxt "Undo"
 msgid "White stroke"
 msgstr "흰색 자획"
 
 #: ../src/ui/widget/selected-style.cpp:423
+#, fuzzy
+#| msgid "Black fill"
+msgctxt "Undo"
 msgid "Black fill"
 msgstr "검정 채움"
 
 #: ../src/ui/widget/selected-style.cpp:432
+#, fuzzy
+#| msgid "Black stroke"
+msgctxt "Undo"
 msgid "Black stroke"
 msgstr "검정 자획"
 
 #: ../src/ui/widget/selected-style.cpp:472
+#, fuzzy
+#| msgid "Paste fill"
+msgctxt "Undo"
 msgid "Paste fill"
 msgstr "채움 붙여넣기"
 
 #: ../src/ui/widget/selected-style.cpp:472
+#, fuzzy
+#| msgid "Paste stroke"
+msgctxt "Undo"
 msgid "Paste stroke"
 msgstr "자획 붙여넣기"
 
@@ -37775,6 +39053,9 @@ msgid "<b>Stroke Width</b>"
 msgstr "<b>자획 너비</b>"
 
 #: ../src/ui/widget/selected-style.cpp:706
+#, fuzzy
+#| msgid "Change stroke width"
+msgctxt "Undo"
 msgid "Change stroke width"
 msgstr "자획 두께 변경"
 
@@ -37828,6 +39109,10 @@ msgid "100% (Opaque)"
 msgstr "100% (불투명)"
 
 #: ../src/ui/widget/selected-style.cpp:1043
+#: ../src/ui/widget/selected-style.cpp:1093
+#, fuzzy
+#| msgid "Adjust alpha"
+msgctxt "Undo"
 msgid "Adjust alpha"
 msgstr "알파 조정하기"
 
@@ -37843,6 +39128,10 @@ msgstr ""
 "정"
 
 #: ../src/ui/widget/selected-style.cpp:1050
+#: ../src/ui/widget/selected-style.cpp:1096
+#, fuzzy
+#| msgid "Adjust saturation"
+msgctxt "Undo"
 msgid "Adjust saturation"
 msgstr "채도 조정하기"
 
@@ -37858,6 +39147,10 @@ msgstr ""
 "정"
 
 #: ../src/ui/widget/selected-style.cpp:1057
+#: ../src/ui/widget/selected-style.cpp:1099
+#, fuzzy
+#| msgid "Adjust lightness"
+msgctxt "Undo"
 msgid "Adjust lightness"
 msgstr "명도 조정"
 
@@ -37872,6 +39165,10 @@ msgstr ""
 "사용하여 채도 조정, <b>Alt</b> 키를 사용하여 알파 조정, 수정자 없이 색조 조정"
 
 #: ../src/ui/widget/selected-style.cpp:1064
+#: ../src/ui/widget/selected-style.cpp:1102
+#, fuzzy
+#| msgid "Adjust hue"
+msgctxt "Undo"
 msgid "Adjust hue"
 msgstr "색조 조정하기"
 
@@ -37888,6 +39185,9 @@ msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:1167
 #: ../src/ui/widget/selected-style.cpp:1179
+#, fuzzy
+#| msgid "Adjust stroke width"
+msgctxt "Undo"
 msgid "Adjust stroke width"
 msgstr "자획 두께 조정하기"
 
@@ -37987,14 +39287,23 @@ msgid "End Markers are drawn on the last node of a path or shape"
 msgstr "끝 표시자는 경로 또는 모양의 마지막 노드에 그려집니다"
 
 #: ../src/ui/widget/stroke-style.cpp:589
+#, fuzzy
+#| msgid "Set markers"
+msgctxt "Undo"
 msgid "Set markers"
 msgstr "표시자 지정"
 
 #: ../src/ui/widget/stroke-style.cpp:637
+#, fuzzy
+#| msgid "Remove hairline stroke"
+msgctxt "Undo"
 msgid "Remove hairline stroke"
 msgstr "헤어라인 자획 제거하기"
 
 #: ../src/ui/widget/stroke-style.cpp:1027
+#, fuzzy
+#| msgid "Set stroke dash"
+msgctxt "Undo"
 msgid "Set stroke dash"
 msgstr "자획 파선 지정하기"
 
@@ -38111,12 +39420,14 @@ msgstr "가늘어짐의 끝 위치"
 #: ../src/ui/widget/swatch-editor.cpp:53
 #, fuzzy
 #| msgid "Remove unused IDs"
+msgctxt "Undo"
 msgid "Removed unused swatches"
 msgstr "사용하지 않는 ID 제거하기"
 
-#: ../src/ui/widget/swatch-editor.cpp:417 ../share/ui/dialog-swatches.glade:138
+#: ../src/ui/widget/swatch-editor.cpp:417
 #, fuzzy
 #| msgid "Import Pages"
+msgctxt "Undo"
 msgid "Import swatches"
 msgstr "페이지 가져오기"
 
@@ -38155,10 +39466,6 @@ msgstr "새 문서"
 #| msgid "User templates:"
 msgid "<new template>"
 msgstr "사용자 템플릿:"
-
-#: ../src/ui/widget/textpath-popover.cpp:61
-msgid "Update textpath startOffset"
-msgstr ""
 
 #: ../src/util/font-collections.h:35
 msgid "Recently Used Fonts"
@@ -38848,14 +40155,23 @@ msgid "Symbols and Pictographs Extended-A"
 msgstr "기호 및 그림문자 확장-A"
 
 #: ../src/vanishing-point.cpp:113
+#, fuzzy
+#| msgid "Split vanishing points"
+msgctxt "Undo"
 msgid "Split vanishing points"
 msgstr "소실점 분할"
 
 #: ../src/vanishing-point.cpp:159
+#, fuzzy
+#| msgid "Merge vanishing points"
+msgctxt "Undo"
 msgid "Merge vanishing points"
 msgstr "소실점 병합"
 
 #: ../src/vanishing-point.cpp:226
+#, fuzzy
+#| msgid "3D box: Move vanishing point"
+msgctxt "Undo"
 msgid "3D box: Move vanishing point"
 msgstr "3D 상자: 소실점 이동"
 
@@ -38892,6 +40208,9 @@ msgstr[0] ""
 "그하여 분리"
 
 #: ../src/widgets/sp-attribute-widget.cpp:222
+#, fuzzy
+#| msgid "Set attribute"
+msgctxt "Undo"
 msgid "Set attribute"
 msgstr "속성 지정"
 
@@ -39358,6 +40677,12 @@ msgstr "컬러 팔레트 또는 스와치 팔레트 불러오기"
 msgid "New swatch"
 msgstr "새 스와치"
 
+#: ../share/ui/dialog-swatches.glade:138
+#, fuzzy
+#| msgid "Import Pages"
+msgid "Import swatches"
+msgstr "페이지 가져오기"
+
 #: ../share/ui/dialog-swatches.glade:151
 msgid "Show colors with names"
 msgstr "이름과 함께 색상 표시하기"
@@ -39774,6 +41099,10 @@ msgstr "새 텍스트 노드"
 #: ../share/ui/dialog-xml.glade:52
 msgid "Duplicate node"
 msgstr "노드 사본 만들기"
+
+#: ../share/ui/dialog-xml.glade:61
+msgid "Delete node"
+msgstr "노드 삭제하기"
 
 #: ../share/ui/dialog-xml.glade:70
 msgid "Unindent node"
@@ -40439,6 +41768,10 @@ msgstr "경로에 따른 방향"
 msgid "Fixed specified angle"
 msgstr "지정된 각도로 고정됨"
 
+#: ../share/ui/marker-popup.glade:290
+msgid "Flip marker horizontally"
+msgstr "가로로 마커 뒤집기"
+
 #: ../share/ui/marker-popup.glade:300
 #, fuzzy
 #| msgid "Fixed angle:"
@@ -40905,6 +42238,10 @@ msgstr "큰 페이지 레이블 표시하기"
 msgid "Show the big page labels below the page border."
 msgstr "페이지 테두리 아래에 큰 페이지 레이블을 표시합니다."
 
+#: ../share/ui/page-properties.glade:876
+msgid "Clip to page"
+msgstr "페이지에 클립"
+
 #: ../share/ui/page-properties.glade:878
 msgid "Anything that is not on a page will not be displayed"
 msgstr "페이지에 없는 항목은 표시되지 않습니다"
@@ -41065,6 +42402,18 @@ msgstr "앵커의 하단 가장자리에서 객체의 상단 가장자리 줄맞
 #: ../share/ui/align-and-distribute.ui:392
 msgid "Align text anchors vertically"
 msgstr "텍스트 앵커를 세로로 줄맞추기"
+
+#: ../share/ui/align-and-distribute.ui:413
+msgid "Align"
+msgstr "정렬"
+
+#: ../share/ui/align-and-distribute.ui:635
+msgid "Distribute"
+msgstr "분산"
+
+#: ../share/ui/align-and-distribute.ui:777
+msgid "Rearrange"
+msgstr "재배열"
 
 #: ../share/ui/align-and-distribute.ui:801
 #, fuzzy
@@ -41756,6 +43105,14 @@ msgstr "내리기(_L)"
 msgid "Lower to _Bottom"
 msgstr "맨 아래로 내리기(_B)"
 
+#: ../share/ui/menus.ui:904
+msgid "Rotate 90° CW"
+msgstr "시계방향으로 90° 회전"
+
+#: ../share/ui/menus.ui:910
+msgid "Rotate 90° CCW"
+msgstr "시계반대방향으로 90° 회전"
+
 #: ../share/ui/menus.ui:916
 msgid "Flip _Horizontal"
 msgstr "가로로 뒤집기(_H)"
@@ -42069,6 +43426,16 @@ msgstr "필터"
 #| msgid "Edit profile"
 msgid "Edit filter"
 msgstr "프로필 편집"
+
+#: ../share/ui/object-properties.ui:333 ../share/ui/paint-attribute.ui:164
+msgid "Remove filter"
+msgstr "필터 제거하기"
+
+#: ../share/ui/object-properties.ui:341 ../share/ui/paint-attribute.ui:172
+#, fuzzy
+#| msgid "Add filter"
+msgid "Add blur filter"
+msgstr "필터 추가"
 
 #. Title for "Live path effects". It should be kept short or else it will push content.
 #: ../share/ui/object-properties.ui:355
@@ -42498,6 +43865,14 @@ msgstr "줄맞추고 배열하기..."
 #: ../share/ui/toolbar-commands.ui:571
 msgid "Preferences..."
 msgstr "환경설정..."
+
+#: ../share/ui/toolbar-connector.ui:30
+msgid "Make connectors avoid selected objects"
+msgstr "선택한 객체를 피하는 연결자 만들기"
+
+#: ../share/ui/toolbar-connector.ui:45
+msgid "Make connectors ignore selected objects"
+msgstr "연결자가 선택한 객체를 무시하도록 합니다"
 
 #: ../share/ui/toolbar-connector.ui:60
 msgid "Make connector orthogonal or polyline"
@@ -53506,6 +54881,239 @@ msgstr "글꼴 높이의 절반"
 msgid "Percentage"
 msgstr "백분율"
 
+#~ msgid "Change gradient stop color"
+#~ msgstr "그레이디언트 조절점 색상 변경하기"
+
+#~ msgid "Invert gradient colors"
+#~ msgstr "그레이디언트 색상 반전"
+
+#~ msgid "Fixup broken links"
+#~ msgstr "끊어진 링크 수정"
+
+#~ msgid "Change bool parameter"
+#~ msgstr "불(bool) 매개변수 변경"
+
+#~ msgid "Change color button parameter"
+#~ msgstr "색상 버튼 매개변수 변경"
+
+#~ msgid "Change enumeration parameter"
+#~ msgstr "열거 매개변수 변경"
+
+#~ msgid "Change font button parameter"
+#~ msgstr "글꼴 버튼 매개변수 변경"
+
+#~ msgid "Change point parameter"
+#~ msgstr "점 매개변수 변경"
+
+#~ msgid "Change random parameter"
+#~ msgstr "무작위 매개변수 변경"
+
+#~ msgid "up"
+#~ msgstr "위로"
+
+#~ msgid "down"
+#~ msgstr "아래로"
+
+#~ msgid "Change text parameter"
+#~ msgstr "텍스트 매개변수 변경"
+
+#~ msgid "Change togglebutton parameter"
+#~ msgstr "토글버튼 매개변수 변경"
+
+#~ msgid "Change vector parameter"
+#~ msgstr "벡터 매개변수 변경"
+
+#~ msgid "Change unit parameter"
+#~ msgstr "단위 매개변수 변경"
+
+#~ msgid "Toggle vanishing point"
+#~ msgstr "소실점 전환"
+
+#~ msgid "Toggle multiple vanishing points"
+#~ msgstr "여러 소실점 전환"
+
+#~ msgid "Set marker orientation"
+#~ msgstr "마커 방향 지정하기"
+
+#~ msgid "Set marker size"
+#~ msgstr "마커 크기 지정하기"
+
+#~ msgid "Set marker scale with stroke"
+#~ msgstr "자획으로 마커 크기조정 지정하기"
+
+#~ msgid "Set marker offset"
+#~ msgstr "마커 오프셋 지정하기"
+
+#~ msgid "Set marker uniform scaling"
+#~ msgstr "균일한 크기조정 마커 지정하기"
+
+#, fuzzy
+#~| msgid "Stroke opacity:"
+#~ msgid "Set marker opacity"
+#~ msgstr "자획 불투명도:"
+
+#~ msgctxt "Undo action"
+#~ msgid "Raise"
+#~ msgstr "올리기"
+
+#~ msgctxt "Undo action"
+#~ msgid "Lower"
+#~ msgstr "내리기"
+
+#~ msgctxt "Action"
+#~ msgid "Clone"
+#~ msgstr "복제하기"
+
+#~ msgid "Grow"
+#~ msgstr "키우기"
+
+#~ msgid "Shrink"
+#~ msgstr "줄이기"
+
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Duplicate node"
+#~ msgstr "노드 사본 만들기"
+
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Delete node"
+#~ msgstr "노드 삭제하기"
+
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Raise node"
+#~ msgstr "노드 올리기"
+
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Lower node"
+#~ msgstr "노드 내리기"
+
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Indent node"
+#~ msgstr "노드 들여놓기"
+
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Unindent node"
+#~ msgstr "노드 내어놓기"
+
+#~ msgid "Retract handles"
+#~ msgstr "핸들 집어넣기"
+
+#~ msgid "Make segments curves"
+#~ msgstr "선분 곡선 만들기"
+
+#~ msgid "Add nodes"
+#~ msgstr "노드 추가"
+
+#~ msgid "Add extremum nodes"
+#~ msgstr "극단적인 노드 추가"
+
+#~ msgid "Duplicate nodes"
+#~ msgstr "노드 사본 만들기"
+
+#~ msgid "Copy nodes"
+#~ msgstr "노드 복사"
+
+#~ msgid "Join nodes"
+#~ msgstr "노드 이음"
+
+#~ msgid "Break nodes"
+#~ msgstr "노드 쪼개기"
+
+#~ msgid "Delete nodes"
+#~ msgstr "노드 삭제하기"
+
+#~ msgid "Move nodes"
+#~ msgstr "노드 이동"
+
+#~ msgid "Move nodes horizontally"
+#~ msgstr "수평으로 노드 이동"
+
+#~ msgid "Move nodes vertically"
+#~ msgstr "수직으로 노드 이동"
+
+#~ msgid "Rotate nodes"
+#~ msgstr "노드 회전"
+
+#~ msgid "Scale nodes uniformly"
+#~ msgstr "균일하게 노드 배율조정"
+
+#~ msgid "Scale nodes"
+#~ msgstr "노드 배율조정"
+
+#~ msgid "Scale nodes horizontally"
+#~ msgstr "수평으로 노드 배율조정"
+
+#~ msgid "Scale nodes vertically"
+#~ msgstr "수직으로 노드 배율조정"
+
+#~ msgid "Skew nodes horizontally"
+#~ msgstr "수평으로 노드 기울이기"
+
+#~ msgid "Skew nodes vertically"
+#~ msgstr "수직으로 노드 기울이기"
+
+#~ msgid "Flip nodes horizontally"
+#~ msgstr "수평으로 노드 뒤집기"
+
+#~ msgid "Flip nodes vertically"
+#~ msgstr "수직으로 노드 뒤집기"
+
+#~ msgid "Add node"
+#~ msgstr "노드 추가"
+
+#~ msgid "Scale handle"
+#~ msgstr "핸들 배율조정"
+
+#~ msgid "Rotate handle"
+#~ msgstr "핸들 회전"
+
+#~ msgid "Cycle node type"
+#~ msgstr "노드 유형 순환"
+
+#~ msgid "Drag handle"
+#~ msgstr "드래그 핸들"
+
+#~ msgid "Retract handle"
+#~ msgstr "핸들 집어넣기"
+
+#~ msgid "3D Box: Change perspective (angle of infinite axis)"
+#~ msgstr "3D 상자: 원근법 변경 (무한 축의 각도)"
+
+#~ msgid "Set connector type: orthogonal"
+#~ msgstr "연결자 유형 지정: 직교"
+
+#~ msgid "Set connector type: polyline"
+#~ msgstr "연결자 유형 지정: 폴리라인"
+
+#~ msgid "Change connector curvature"
+#~ msgstr "연결자 곡률 변경"
+
+#~ msgid "Change connector spacing"
+#~ msgstr "연결자 간격두기 변경"
+
+#~ msgid "Arrange connector network"
+#~ msgstr "연결자 네트워크 배열"
+
+#, fuzzy
+#~| msgid "Set Fill"
+#~ msgid "Set fill"
+#~ msgstr "채움 지정하기"
+
+#, fuzzy
+#~| msgid "Set Stroke"
+#~ msgid "Set stroke"
+#~ msgstr "자획 지정하기"
+
+#~ msgid "Change blur/blend filter"
+#~ msgstr "흐림/혼합 효과 변경"
+
+#~ msgid "Change isolation"
+#~ msgstr "격리 변경"
+
+#, fuzzy
+#~| msgid "Change swatch color"
+#~ msgid "changed Item color"
+#~ msgstr "색상견본 색상 변경"
+
 #~ msgid "All Effects"
 #~ msgstr "모든 효과"
 
@@ -54811,9 +56419,6 @@ msgstr "백분율"
 #~ msgstr ""
 #~ "“핸들 표시” 경로 효과는 경로 효과를 적용하는 객체의 사용자 지정 스타일을 "
 #~ "제거합니다. 원하는 항목이 아닌 경우, 취소를 누르십시오."
-
-#~ msgid "Move item down"
-#~ msgstr "아래로 항목 이동"
 
 #~ msgid "(invalid UTF-8 string)"
 #~ msgstr "(잘못된 UTF-8 문자열)"

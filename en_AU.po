@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-01-05 01:26+0000\n"
+"POT-Creation-Date: 2026-01-12 01:26+0000\n"
 "PO-Revision-Date: 2024-10-04 23:49+1000\n"
 "Last-Translator: jt15s <jhxuan15s@gmail.com>\n"
 "Language-Team: English (Australia)\n"
@@ -7211,17 +7211,24 @@ msgid "Show or hide all dialogs"
 msgstr "Show or hide all dialogues"
 
 #: ../src/actions/actions-edit-document.cpp:59
-#: ../src/actions/actions-edit-document.cpp:96
 #: ../src/selection-chemistry.cpp:4230
+#, fuzzy
+#| msgid "Fit Page to Drawing"
+msgctxt "Undo"
 msgid "Fit Page to Drawing"
 msgstr "Fit Page to Drawing"
 
 #: ../src/actions/actions-edit-document.cpp:70
+#, fuzzy
+#| msgid "Changed default display unit"
+msgctxt "Undo"
 msgid "Changed default display unit"
 msgstr "Changed default display unit"
 
 #: ../src/actions/actions-edit-document.cpp:79
-#: ../share/ui/page-properties.glade:876
+#, fuzzy
+#| msgid "Clip to page"
+msgctxt "Undo"
 msgid "Clip to page"
 msgstr "Clip to page"
 
@@ -7233,7 +7240,7 @@ msgctxt "Action Section"
 msgid "Edit Document"
 msgstr "Update Document"
 
-#: ../src/actions/actions-edit-document.cpp:92 ../src/object/sp-guide.cpp:289
+#: ../src/actions/actions-edit-document.cpp:92
 msgid "Create Guides Around the Current Page"
 msgstr "Create Guides Around the Current Page"
 
@@ -7259,14 +7266,17 @@ msgstr "Show All Guides"
 msgid "Toggle visibility of all guides in the document"
 msgstr "Toggle visibility of all guides in the document"
 
-#: ../src/actions/actions-edit-document.cpp:95 ../src/object/sp-guide.cpp:301
-#: ../share/ui/menus.ui:345
+#: ../src/actions/actions-edit-document.cpp:95 ../share/ui/menus.ui:345
 msgid "Delete All Guides"
 msgstr "Delete All Guides"
 
 #: ../src/actions/actions-edit-document.cpp:95
 msgid "Delete all the guides in the document"
 msgstr "Delete all the guides in the document"
+
+#: ../src/actions/actions-edit-document.cpp:96
+msgid "Fit Page to Drawing"
+msgstr "Fit Page to Drawing"
 
 #: ../src/actions/actions-edit-document.cpp:96
 msgid "Fit the page to the drawing"
@@ -7297,7 +7307,7 @@ msgid "Edit"
 msgstr "Edit"
 
 #: ../src/actions/actions-edit-window.cpp:65
-#: ../src/selection-chemistry.cpp:1297 ../share/ui/toolbar-commands.ui:223
+#: ../share/ui/toolbar-commands.ui:223
 msgid "Paste"
 msgstr "Paste"
 
@@ -7323,7 +7333,10 @@ msgstr "Next path effect parameter"
 msgid "Show next editable path effect parameter"
 msgstr "Show next editable path effect parameter"
 
-#: ../src/actions/actions-edit.cpp:164 ../src/actions/actions-edit.cpp:313
+#: ../src/actions/actions-edit.cpp:164
+#, fuzzy
+#| msgid "Duplicate and Transform"
+msgctxt "Undo"
 msgid "Duplicate and Transform"
 msgstr "Duplicate and Transform"
 
@@ -7444,7 +7457,6 @@ msgstr ""
 "object"
 
 #: ../src/actions/actions-edit.cpp:312 ../src/filter-enums.cpp:96
-#: ../src/selection-chemistry.cpp:597 ../src/selection-chemistry.cpp:601
 #: ../share/ui/dialog-livepatheffect-item.glade:7
 #: ../share/ui/toolbar-commands.ui:327
 msgid "Duplicate"
@@ -7453,6 +7465,10 @@ msgstr "Duplicate"
 #: ../src/actions/actions-edit.cpp:312
 msgid "Duplicate Selected Objects"
 msgstr "Duplicate Selected Objects"
+
+#: ../src/actions/actions-edit.cpp:313
+msgid "Duplicate and Transform"
+msgstr "Duplicate and Transform"
 
 #: ../src/actions/actions-edit.cpp:313
 msgid "Duplicate selected objects and reapply last transformation"
@@ -7514,8 +7530,7 @@ msgstr ""
 "Creates a new path, applies the Clone original LPE, and refers it to the "
 "selected path"
 
-#: ../src/actions/actions-edit.cpp:320 ../src/selection-chemistry.cpp:379
-#: ../src/ui/dialog/color-item.cpp:369 ../src/ui/tools/text-tool.cpp:912
+#: ../src/actions/actions-edit.cpp:320 ../src/ui/dialog/color-item.cpp:369
 msgid "Delete"
 msgstr "Delete"
 
@@ -7551,11 +7566,11 @@ msgstr "Remove any path effects from selected objects"
 msgid "Swap fill and stroke"
 msgstr "Swap fill and stroke"
 
-#: ../src/actions/actions-edit.cpp:324 ../src/selection-chemistry.cpp:4076
+#: ../src/actions/actions-edit.cpp:324
 msgid "Swap fill and stroke of an object"
 msgstr "Swap fill and stroke of an object"
 
-#: ../src/actions/actions-edit.cpp:325 ../src/selection-chemistry.cpp:4005
+#: ../src/actions/actions-edit.cpp:325
 msgid "Fit Page to Selection"
 msgstr "Fit Page to Selection"
 
@@ -7563,8 +7578,7 @@ msgstr "Fit Page to Selection"
 msgid "Fit the page to the current selection"
 msgstr "Fit the page to the current selection"
 
-#: ../src/actions/actions-edit.cpp:326 ../src/selection-chemistry.cpp:3695
-#: ../src/ui/widget/color-notebook.cpp:175
+#: ../src/actions/actions-edit.cpp:326 ../src/ui/widget/color-notebook.cpp:175
 #, fuzzy
 #| msgctxt "Palette"
 #| msgid "Chameleon 1"
@@ -7672,6 +7686,13 @@ msgid_plural "%s bytes added!"
 msgstr[0] "%s byte added!"
 msgstr[1] "%s bytes added!"
 
+#: ../src/actions/actions-element-image.cpp:193
+#, fuzzy
+#| msgid "Images"
+msgctxt "Undo"
+msgid "Crop Images"
+msgstr "Images"
+
 #: ../src/actions/actions-element-image.cpp:195
 msgid "No images cropped!"
 msgstr "No images cropped!"
@@ -7720,13 +7741,16 @@ msgid "Select file(s) to import"
 msgstr "Select file to import"
 
 #: ../src/actions/actions-file-window.cpp:97
-#: ../src/actions/actions-file-window.cpp:154 ../src/file.cpp:705
+#: ../src/actions/actions-file-window.cpp:154
 #: ../src/ui/dialog/command-palette.cpp:215
 #: ../src/ui/dialog/inkscape-preferences.cpp:3146
 msgid "Import"
 msgstr "Import"
 
 #: ../src/actions/actions-file-window.cpp:120
+#, fuzzy
+#| msgid "Clean up document"
+msgctxt "Undo"
 msgid "Clean up document"
 msgstr "Clean up document"
 
@@ -7854,6 +7878,9 @@ msgid "Close document (unless last document)"
 msgstr "Close window (unless last window)"
 
 #: ../src/actions/actions-file.cpp:90
+#, fuzzy
+#| msgid "Replace file contents"
+msgctxt "Undo"
 msgid "Replace file contents"
 msgstr "Replace file contents"
 
@@ -7980,34 +8007,58 @@ msgid "en"
 msgstr "en_AU"
 
 #: ../src/actions/actions-hide-lock.cpp:82
+#, fuzzy
+#| msgid "Unhid all objects in the current layer"
+msgctxt "Undo"
 msgid "Unhid all objects in the current layer"
 msgstr "Unhid all objects in the current layer"
 
 #: ../src/actions/actions-hide-lock.cpp:96
+#, fuzzy
+#| msgid "Unlocked all objects in the current layer"
+msgctxt "Undo"
 msgid "Unlocked all objects in the current layer"
 msgstr "Unlocked all objects in the current layer"
 
 #: ../src/actions/actions-hide-lock.cpp:119
+#, fuzzy
+#| msgid "Unlocked selected items and their descendents."
+msgctxt "Undo"
 msgid "Unhid selected items and their descendents."
-msgstr ""
+msgstr "Unlocked selected items and their descendents."
 
 #: ../src/actions/actions-hide-lock.cpp:142
+#, fuzzy
+#| msgid "Unlocked selected items and their descendents."
+msgctxt "Undo"
 msgid "Unlocked selected items and their descendents."
 msgstr "Unlocked selected items and their descendents."
 
 #: ../src/actions/actions-hide-lock.cpp:165
+#, fuzzy
+#| msgid "Hid selected items."
+msgctxt "Undo"
 msgid "Hid selected items."
 msgstr "Hid selected items."
 
 #: ../src/actions/actions-hide-lock.cpp:165
+#, fuzzy
+#| msgid "Unhid selected items."
+msgctxt "Undo"
 msgid "Unhid selected items."
 msgstr "Unhid selected items."
 
 #: ../src/actions/actions-hide-lock.cpp:189
+#, fuzzy
+#| msgid "Locked selected items."
+msgctxt "Undo"
 msgid "Locked selected items."
 msgstr "Locked selected items."
 
 #: ../src/actions/actions-hide-lock.cpp:189
+#, fuzzy
+#| msgid "Unlocked selected items."
+msgctxt "Undo"
 msgid "Unlocked selected items."
 msgstr "Unlocked selected items."
 
@@ -8084,7 +8135,10 @@ msgstr "Unlock all items inside selected objects"
 
 #: ../src/actions/actions-layer.cpp:64
 #: ../src/ui/dialog/layer-properties.cpp:160
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:500
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:502
+#, fuzzy
+#| msgid "Add layer"
+msgctxt "Undo"
 msgid "Add layer"
 msgstr "Add layer"
 
@@ -8094,6 +8148,9 @@ msgid "New layer created."
 msgstr "New layer created."
 
 #: ../src/actions/actions-layer.cpp:76
+#, fuzzy
+#| msgid "Duplicate layer"
+msgctxt "Undo"
 msgid "Duplicate layer"
 msgstr "Duplicate layer"
 
@@ -8111,6 +8168,9 @@ msgid "No current layer."
 msgstr "No current layer."
 
 #: ../src/actions/actions-layer.cpp:128
+#, fuzzy
+#| msgid "Delete layer"
+msgctxt "Undo"
 msgid "Delete layer"
 msgstr "Delete layer"
 
@@ -8119,30 +8179,51 @@ msgid "Deleted layer."
 msgstr "Deleted layer."
 
 #: ../src/actions/actions-layer.cpp:150
+#, fuzzy
+#| msgid "Hide all layers"
+msgctxt "Undo"
 msgid "Hide all layers"
 msgstr "Hide all layers"
 
 #: ../src/actions/actions-layer.cpp:158
+#, fuzzy
+#| msgid "Show all layers"
+msgctxt "Undo"
 msgid "Show all layers"
 msgstr "Show all layers"
 
 #: ../src/actions/actions-layer.cpp:184 ../src/ui/dialog/objects.cpp:1274
+#, fuzzy
+#| msgid "Hide other layers"
+msgctxt "Undo"
 msgid "Hide other layers"
 msgstr "Hide other layers"
 
 #: ../src/actions/actions-layer.cpp:193
+#, fuzzy
+#| msgid "Lock all layers"
+msgctxt "Undo"
 msgid "Lock all layers"
 msgstr "Lock all layers"
 
 #: ../src/actions/actions-layer.cpp:201
+#, fuzzy
+#| msgid "Unlock all layers"
+msgctxt "Undo"
 msgid "Unlock all layers"
 msgstr "Unlock all layers"
 
 #: ../src/actions/actions-layer.cpp:227 ../src/ui/dialog/objects.cpp:1368
+#, fuzzy
+#| msgid "Lock other layers"
+msgctxt "Undo"
 msgid "Lock other layers"
 msgstr "Lock other layers"
 
 #: ../src/actions/actions-layer.cpp:239
+#, fuzzy
+#| msgid "Switch to next layer"
+msgctxt "Undo"
 msgid "Switch to next layer"
 msgstr "Switch to next layer"
 
@@ -8155,6 +8236,9 @@ msgid "Cannot go past last layer."
 msgstr "Cannot go past last layer."
 
 #: ../src/actions/actions-layer.cpp:254
+#, fuzzy
+#| msgid "Switch to previous layer"
+msgctxt "Undo"
 msgid "Switch to previous layer"
 msgstr "Switch to previous layer"
 
@@ -8172,6 +8256,9 @@ msgid "Raised layer <b>%s</b>."
 msgstr "Raised layer <b>%s</b>."
 
 #: ../src/actions/actions-layer.cpp:306
+#, fuzzy
+#| msgid "Layer to top"
+msgctxt "Undo"
 msgid "Layer to top"
 msgstr "Layer to top"
 
@@ -8181,6 +8268,9 @@ msgid "Cannot move layer any further."
 msgstr "Cannot move layer any further."
 
 #: ../src/actions/actions-layer.cpp:337
+#, fuzzy
+#| msgid "Raise layer"
+msgctxt "Undo"
 msgid "Raise layer"
 msgstr "Raise layer"
 
@@ -8190,18 +8280,30 @@ msgid "Lowered layer <b>%s</b>."
 msgstr "Lowered layer <b>%s</b>."
 
 #: ../src/actions/actions-layer.cpp:364
+#, fuzzy
+#| msgid "Lower layer"
+msgctxt "Undo"
 msgid "Lower layer"
 msgstr "Lower layer"
 
 #: ../src/actions/actions-layer.cpp:391
+#, fuzzy
+#| msgid "Layer to bottom"
+msgctxt "Undo"
 msgid "Layer to bottom"
 msgstr "Layer to bottom"
 
 #: ../src/actions/actions-layer.cpp:414
+#, fuzzy
+#| msgid "Layer to group"
+msgctxt "Undo"
 msgid "Layer to group"
 msgstr "Layer to group"
 
 #: ../src/actions/actions-layer.cpp:433
+#, fuzzy
+#| msgid "Group to layer"
+msgctxt "Undo"
 msgid "Group to layer"
 msgstr "Group to layer"
 
@@ -8325,7 +8427,6 @@ msgid "Move Selection to Layer..."
 msgstr "Move Selection to Layer..."
 
 #: ../src/actions/actions-layer.cpp:494
-#: ../src/ui/dialog/layer-properties.cpp:169
 msgid "Move selection to layer"
 msgstr "Move selection to layer"
 
@@ -8441,24 +8542,31 @@ msgstr "Distribute selected nodes vertically"
 
 #: ../src/actions/actions-object-align.cpp:267
 #: ../src/actions/actions-object-align.cpp:569
-#: ../share/ui/align-and-distribute.ui:413
+#, fuzzy
+#| msgid "Align"
+msgctxt "Undo"
 msgid "Align"
 msgstr "Align"
 
 #: ../src/actions/actions-object-align.cpp:386
 #: ../src/actions/actions-object-align.cpp:462
-#: ../share/ui/align-and-distribute.ui:635
+#, fuzzy
+#| msgid "Distribute"
+msgctxt "Undo"
 msgid "Distribute"
 msgstr "Distribute"
 
 #: ../src/actions/actions-object-align.cpp:730
-#: ../share/ui/align-and-distribute.ui:777
+#, fuzzy
+#| msgid "Rearrange"
+msgctxt "Undo"
 msgid "Rearrange"
 msgstr "Rearrange"
 
 #: ../src/actions/actions-object-align.cpp:765
-#: ../src/actions/actions-object-align.cpp:808
-#: ../share/ui/align-and-distribute.ui:845
+#, fuzzy
+#| msgid "Remove overlaps"
+msgctxt "Undo"
 msgid "Remove overlaps"
 msgstr "Remove overlaps"
 
@@ -8732,6 +8840,11 @@ msgid "Unclump objects: try to equalize edge-to-edge distances"
 msgstr "Unclump objects: try to equalise edge-to-edge distances"
 
 #: ../src/actions/actions-object-align.cpp:808
+#: ../share/ui/align-and-distribute.ui:845
+msgid "Remove overlaps"
+msgstr "Remove overlaps"
+
+#: ../src/actions/actions-object-align.cpp:808
 msgid ""
 "Remove overlaps between objects: requires two comma separated numbers "
 "(horizontal and vertical gaps)"
@@ -8772,48 +8885,77 @@ msgstr "Enter two comma-separated numbers: horizontal,vertical"
 #: ../src/actions/actions-object.cpp:156
 #, fuzzy
 #| msgid "Align and distribute objects"
+msgctxt "Undo"
 msgid "Action remove attribute from objects"
 msgstr "Align and distribute objects"
 
 #: ../src/actions/actions-object.cpp:176
 #, fuzzy
 #| msgid "move cursor out of object"
+msgctxt "Undo"
 msgid "Action remove property from objects"
 msgstr "move cursor out of object"
 
 #: ../src/actions/actions-object.cpp:266
+#, fuzzy
+#| msgid "Set clipping path"
+msgctxt "Undo"
 msgid "Set clipping path"
 msgstr "Set clipping path"
 
 #: ../src/actions/actions-object.cpp:277
+#, fuzzy
+#| msgid "Set Inverse Clip(LPE)"
+msgctxt "Undo"
 msgid "Set Inverse Clip(LPE)"
 msgstr "Set Inverse Clip(LPE)"
 
 #: ../src/actions/actions-object.cpp:288
+#, fuzzy
+#| msgid "Release clipping path"
+msgctxt "Undo"
 msgid "Release clipping path"
 msgstr "Release clipping path"
 
 #: ../src/actions/actions-object.cpp:306
+#, fuzzy
+#| msgid "Set mask"
+msgctxt "Undo"
 msgid "Set mask"
 msgstr "Set mask"
 
 #: ../src/actions/actions-object.cpp:317
+#, fuzzy
+#| msgid "Set Inverse Mask (LPE)"
+msgctxt "Undo"
 msgid "Set Inverse Mask (LPE)"
 msgstr "Set Inverse Mask (LPE)"
 
 #: ../src/actions/actions-object.cpp:328
+#, fuzzy
+#| msgid "Release mask"
+msgctxt "Undo"
 msgid "Release mask"
 msgstr "Release mask"
 
 #: ../src/actions/actions-object.cpp:371
+#, fuzzy
+#| msgid "Flip horizontally"
+msgctxt "Undo"
 msgid "Flip horizontally"
 msgstr "Flip horizontally"
 
 #: ../src/actions/actions-object.cpp:394
+#, fuzzy
+#| msgid "Flip vertically"
+msgctxt "Undo"
 msgid "Flip vertically"
 msgstr "Flip vertically"
 
 #: ../src/actions/actions-object.cpp:422
+#, fuzzy
+#| msgid "Remove Live Path Effect"
+msgctxt "Undo"
 msgid "Remove Live Path Effect"
 msgstr "Remove Live Path Effect"
 
@@ -8821,6 +8963,9 @@ msgstr "Remove Live Path Effect"
 #: ../src/ui/dialog/livepatheffect-editor.cpp:490
 #: ../src/ui/dialog/livepatheffect-editor.cpp:498
 #: ../src/ui/dialog/object-attributes.cpp:135
+#, fuzzy
+#| msgid "Create and apply path effect"
+msgctxt "Undo"
 msgid "Create and apply path effect"
 msgstr "Create and apply path effect"
 
@@ -9385,6 +9530,34 @@ msgstr "Enter integer for PNG compression level (0 (none) to 9 (max))"
 msgid "Enter integer for PNG antialiasing level (0 (none) to 3 (best))"
 msgstr "Enter integer for PNG antialiasing level (0 (none) to 3 (best))"
 
+#: ../src/actions/actions-pages.cpp:30
+#, fuzzy
+#| msgid "Automatic"
+msgctxt "Undo"
+msgid "New Automatic Page"
+msgstr "Automatic"
+
+#: ../src/actions/actions-pages.cpp:47 ../src/ui/tools/pages-tool.cpp:433
+#, fuzzy
+#| msgid "Delete Page"
+msgctxt "Undo"
+msgid "Delete Page"
+msgstr "Delete Page"
+
+#: ../src/actions/actions-pages.cpp:65
+#, fuzzy
+#| msgid "Move Page _Backward"
+msgctxt "Undo"
+msgid "Shift Page Backwards"
+msgstr "Move Page _Backward"
+
+#: ../src/actions/actions-pages.cpp:75
+#, fuzzy
+#| msgid "Move Page _Forward"
+msgctxt "Undo"
+msgid "Shift Page Forwards"
+msgstr "Move Page _Forward"
+
 #: ../src/actions/actions-pages.cpp:95
 #: ../src/actions/actions-selection-object.cpp:145
 #, fuzzy
@@ -9441,6 +9614,20 @@ msgstr "Create a new page and centre view on it"
 msgid "Delete the selected page and center view on next page"
 msgstr "Delete the selected page and centre view on next page"
 
+#: ../src/actions/actions-paths.cpp:112
+#, fuzzy
+#| msgid "Fracture"
+msgctxt "Undo"
+msgid "Fracture"
+msgstr "Fracture"
+
+#: ../src/actions/actions-paths.cpp:121
+#, fuzzy
+#| msgid "Flatten"
+msgctxt "Undo"
+msgid "Flatten"
+msgstr "Flatten"
+
 #: ../src/actions/actions-paths.cpp:244
 #, fuzzy
 #| msgid "Path"
@@ -9448,7 +9635,7 @@ msgctxt "Action Section"
 msgid "Path"
 msgstr "Path"
 
-#: ../src/actions/actions-paths.cpp:249 ../src/path/path-boolop.cpp:48
+#: ../src/actions/actions-paths.cpp:249
 msgid "Union"
 msgstr "Union"
 
@@ -9457,7 +9644,7 @@ msgid "Create union of selected paths"
 msgstr "Create union of selected paths"
 
 #: ../src/actions/actions-paths.cpp:250
-#: ../src/extension/internal/filter/color.h:1592 ../src/path/path-boolop.cpp:58
+#: ../src/extension/internal/filter/color.h:1592
 msgid "Difference"
 msgstr "Difference"
 
@@ -9465,7 +9652,7 @@ msgstr "Difference"
 msgid "Create difference of selected paths (bottom minus top)"
 msgstr "Create difference of selected paths (bottom minus top)"
 
-#: ../src/actions/actions-paths.cpp:251 ../src/path/path-boolop.cpp:53
+#: ../src/actions/actions-paths.cpp:251
 msgid "Intersection"
 msgstr "Intersection"
 
@@ -9474,7 +9661,7 @@ msgid "Create intersection of selected paths"
 msgstr "Create intersection of selected paths"
 
 #: ../src/actions/actions-paths.cpp:252
-#: ../src/extension/internal/filter/color.h:1601 ../src/path/path-boolop.cpp:63
+#: ../src/extension/internal/filter/color.h:1601
 msgid "Exclusion"
 msgstr "Exclusion"
 
@@ -9486,7 +9673,7 @@ msgstr ""
 "Create exclusive OR of selected paths (those parts that belong to only one "
 "path)"
 
-#: ../src/actions/actions-paths.cpp:253 ../src/path/path-boolop.cpp:68
+#: ../src/actions/actions-paths.cpp:253
 msgid "Division"
 msgstr "Division"
 
@@ -9502,7 +9689,7 @@ msgstr "Cut Path"
 msgid "Cut the bottom path's stroke into pieces, removing fill"
 msgstr "Cut the bottom path's stroke into pieces, removing fill"
 
-#: ../src/actions/actions-paths.cpp:255 ../src/path-chemistry.cpp:189
+#: ../src/actions/actions-paths.cpp:255
 msgid "Combine"
 msgstr "Combine"
 
@@ -9556,7 +9743,6 @@ msgstr "Create a fill object using the selected paths"
 #: ../src/extension/internal/filter/paint.h:494
 #: ../src/extension/internal/filter/paint.h:592
 #: ../src/extension/internal/filter/paint.h:973
-#: ../src/path/path-object-set.cpp:129
 msgid "Simplify"
 msgstr "Simplify"
 
@@ -9652,31 +9838,50 @@ msgid "Remove selected objects when shape building is completed"
 msgstr "Remove selected objects when shape building is completed"
 
 #: ../src/actions/actions-selection-object.cpp:37
+#, fuzzy
+#| msgctxt "Verb"
+#| msgid "Group"
+msgctxt "Undo"
+msgid "Group"
+msgstr "Group"
+
+#: ../src/actions/actions-selection-object.cpp:46
+#: ../src/selection-chemistry.cpp:942
+#, fuzzy
+#| msgid "Ungroup"
+msgctxt "Undo"
+msgid "Ungroup"
+msgstr "Ungroup"
+
+#: ../src/actions/actions-selection-object.cpp:69
+#, fuzzy
+#| msgid "Anchor"
+msgctxt "Undo"
+msgid "Anchor"
+msgstr "Anchor"
+
+#: ../src/actions/actions-selection-object.cpp:141
+#: ../src/ui/dialog/document-properties.cpp:563
+#, fuzzy
+#| msgid "Resize page to fit"
+msgctxt "Undo"
+msgid "Resize page to fit"
+msgstr "Resize page to fit"
+
 #: ../src/actions/actions-selection-object.cpp:150
 #: ../share/ui/toolbar-commands.ui:388
 msgctxt "Verb"
 msgid "Group"
 msgstr "Group"
 
-#: ../src/actions/actions-selection-object.cpp:46
-#: ../src/actions/actions-selection-object.cpp:151
-#: ../src/selection-chemistry.cpp:942 ../share/ui/toolbar-commands.ui:406
-msgid "Ungroup"
-msgstr "Ungroup"
-
-#: ../src/actions/actions-selection-object.cpp:69
-#: ../src/ui/dialog/object-attributes.cpp:1091
-msgid "Anchor"
-msgstr "Anchor"
-
-#: ../src/actions/actions-selection-object.cpp:141
-#: ../src/ui/dialog/document-properties.cpp:563
-msgid "Resize page to fit"
-msgstr "Resize page to fit"
-
 #: ../src/actions/actions-selection-object.cpp:150
 msgid "Group selected objects"
 msgstr "Group selected objects"
+
+#: ../src/actions/actions-selection-object.cpp:151
+#: ../share/ui/toolbar-commands.ui:406
+msgid "Ungroup"
+msgstr "Ungroup"
 
 #: ../src/actions/actions-selection-object.cpp:151
 msgid "Ungroup selected objects"
@@ -10118,7 +10323,7 @@ msgstr "Text"
 msgid "Put on Path"
 msgstr "Put on Path"
 
-#: ../src/actions/actions-text.cpp:75 ../src/text-chemistry.cpp:170
+#: ../src/actions/actions-text.cpp:75
 msgid "Put text on path"
 msgstr "Put text on path"
 
@@ -10126,7 +10331,7 @@ msgstr "Put text on path"
 msgid "Remove from Path"
 msgstr "Remove from Path"
 
-#: ../src/actions/actions-text.cpp:76 ../src/text-chemistry.cpp:200
+#: ../src/actions/actions-text.cpp:76
 msgid "Remove text from path"
 msgstr "Remove text from path"
 
@@ -10408,9 +10613,18 @@ msgid "Toggle between Dropper tool and last used tool"
 msgstr "Toggle between Dropper tool and last used tool"
 
 #: ../src/actions/actions-transform.cpp:126
-#: ../src/actions/actions-transform.cpp:156
+#, fuzzy
+#| msgid "Reapply Transforms"
+msgctxt "Undo"
 msgid "Reapply Transforms"
 msgstr "Reapply Transforms"
+
+#: ../src/actions/actions-transform.cpp:135
+#, fuzzy
+#| msgid "Rotate Page 90°"
+msgctxt "Undo"
+msgid "Rotate Page"
+msgstr "Rotate Page 90°"
 
 #: ../src/actions/actions-transform.cpp:138
 #, fuzzy
@@ -10428,8 +10642,7 @@ msgid "Translate selected objects (dx,dy)"
 msgstr "Translate selected objects (dx,dy)"
 
 #: ../src/actions/actions-transform.cpp:144
-#: ../src/actions/actions-transform.cpp:149 ../src/selection.cpp:269
-#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
+#: ../src/actions/actions-transform.cpp:149
 msgid "Rotate"
 msgstr "Rotate"
 
@@ -10439,11 +10652,10 @@ msgstr "Rotate selected objects by degrees"
 
 #: ../src/actions/actions-transform.cpp:145
 #: ../src/live_effects/lpe-measure-segments.cpp:84
-#: ../src/live_effects/lpe-sketch.cpp:55 ../src/seltrans.cpp:488
-#: ../src/ui/dialog/transformation.cpp:816
-#: ../share/ui/page-properties.glade:404 ../share/ui/pattern-edit.glade:272
-#: ../share/ui/toolbar-measure.ui:82 ../share/ui/toolbar-pencil.ui:244
-#: ../share/ui/toolbar-spray.ui:197 ../share/extensions/interp_att_g.inx:10
+#: ../src/live_effects/lpe-sketch.cpp:55 ../share/ui/page-properties.glade:404
+#: ../share/ui/pattern-edit.glade:272 ../share/ui/toolbar-measure.ui:82
+#: ../share/ui/toolbar-pencil.ui:244 ../share/ui/toolbar-spray.ui:197
+#: ../share/extensions/interp_att_g.inx:10
 msgid "Scale"
 msgstr "Scale"
 
@@ -10536,6 +10748,10 @@ msgstr "Remove Transforms"
 #: ../src/actions/actions-transform.cpp:155
 msgid "Remove any transforms from selected objects"
 msgstr "Remove any transforms from selected objects"
+
+#: ../src/actions/actions-transform.cpp:156
+msgid "Reapply Transforms"
+msgstr "Reapply Transforms"
 
 #: ../src/actions/actions-transform.cpp:156
 msgid "Reapply the last transformation to the selection"
@@ -11289,11 +11505,17 @@ msgid "<b>Current layer is locked</b>. Unlock it to be able to draw on it."
 msgstr "<b>Current layer is locked</b>. Unlock it to be able to draw on it."
 
 #: ../src/desktop-events.cpp:244
+#, fuzzy
+#| msgid "Move guide"
+msgctxt "Undo"
 msgid "Move guide"
 msgstr "Move guide"
 
 #: ../src/desktop-events.cpp:253 ../src/desktop-events.cpp:310
 #: ../src/ui/dialog/guides.cpp:147
+#, fuzzy
+#| msgid "Delete guide"
+msgctxt "Undo"
 msgid "Delete guide"
 msgstr "Delete guide"
 
@@ -11714,12 +11936,16 @@ msgid "OK"
 msgstr "OK"
 
 #: ../src/document-update.cpp:633
+#, fuzzy
+#| msgid "Update Document"
+msgctxt "Undo"
 msgid "Update Document"
 msgstr "Update Document"
 
 #: ../src/document-update.cpp:761
 #, fuzzy
 #| msgid "Convert Dashes to Path"
+msgctxt "Undo"
 msgid "Convert Pages to SVG2"
 msgstr "Convert Dashes to Path"
 
@@ -12997,7 +13223,6 @@ msgstr "Erosion"
 #: ../src/extension/internal/filter/blurs.h:354
 #: ../src/extension/internal/filter/color.h:1303
 #: ../src/extension/internal/filter/color.h:1410
-#: ../src/ui/dialog/document-properties.cpp:467
 #: ../src/ui/dialog/export-batch.cpp:361 ../src/ui/dialog/export-single.cpp:72
 #: ../src/ui/widget/page-properties.cpp:149
 msgid "Background color"
@@ -13756,7 +13981,7 @@ msgid "Narrow"
 msgstr "Narrow"
 
 #: ../src/extension/internal/filter/distort.h:83
-#: ../src/ui/widget/paint-attribute.cpp:281
+#: ../src/ui/widget/paint-attribute.cpp:286
 msgid "No fill"
 msgstr "No fill"
 
@@ -14723,18 +14948,18 @@ msgstr "OpenDocument drawing (*.odg)"
 msgid "OpenDocument drawing file"
 msgstr "OpenDocument drawing file"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:166
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:167
 #: ../src/extension/internal/rvng-import-dialog.cpp:68
 #: ../src/extension/prefdialog/prefdialog.cpp:66
 #: ../src/ui/dialog/guides.cpp:297
 msgid "_OK"
 msgstr "_OK"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:172
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:173
 msgid "PDF Import Settings"
 msgstr "PDF Import Settings"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:178
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:179
 #: ../src/extension/internal/rvng-import-dialog.cpp:67
 #: ../src/extension/prefdialog/prefdialog.cpp:65
 #: ../src/ui/desktop/document-check.cpp:49
@@ -14746,64 +14971,63 @@ msgstr "PDF Import Settings"
 msgid "_Cancel"
 msgstr "_Cancel"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:235
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
 msgctxt "PDF input precision"
 msgid "rough"
 msgstr "rough"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:235
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
 msgctxt "PDF input precision"
 msgid "medium"
 msgstr "medium"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:237
 msgctxt "PDF input precision"
 msgid "fine"
 msgstr "fine"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:237
 msgctxt "PDF input precision"
 msgid "very fine"
 msgstr "very fine"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:392
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:393
 msgid "Convert to paths"
 msgstr "Convert to paths"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:395
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:396
 msgid "Keep original font name"
 msgstr "Keep original font name"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:398
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:399
 msgid "Replace by closest-named installed font"
 msgstr "Replace by closest-named installed font"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:401
-#: ../src/ui/tools/text-tool.cpp:165
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:402
 msgid "Delete text"
 msgstr "Delete text"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:869
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:870
 msgid "PDF Input"
 msgstr "PDF Input"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:875
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:876
 msgid "Portable Document Format (*.pdf)"
 msgstr "Portable Document Format (*.pdf)"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:876
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:877
 msgid "Portable Document Format"
 msgstr "Portable Document Format"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:885
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:886
 msgid "AI Input"
 msgstr "AI Input"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:891
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:892
 msgid "Adobe Illustrator 9.0 and above (*.ai)"
 msgstr "Adobe Illustrator 9.0 and above (*.ai)"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:892
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:893
 msgid "Open files saved in Adobe Illustrator 9.0 and newer versions"
 msgstr "Open files saved in Adobe Illustrator 9.0 and newer versions"
 
@@ -14820,7 +15044,7 @@ msgstr "Embed Images"
 msgid "Convert Colors to sRGB"
 msgstr "Convert strokes to paths"
 
-#: ../src/extension/internal/pdfinput/pdf-input.h:31 ../src/file.cpp:666
+#: ../src/extension/internal/pdfinput/pdf-input.h:31
 #: ../share/ui/extension-pdfinput.glade:323
 msgid "Import Pages"
 msgstr "Import Pages"
@@ -15943,6 +16167,20 @@ msgstr "Saving document..."
 msgid "Failed to load the requested file %s"
 msgstr "Failed to load the requested file %s"
 
+#: ../src/file.cpp:666
+#, fuzzy
+#| msgid "Import Pages"
+msgctxt "Undo"
+msgid "Import Pages"
+msgstr "Import Pages"
+
+#: ../src/file.cpp:705
+#, fuzzy
+#| msgid "Import"
+msgctxt "Undo"
+msgid "Import"
+msgstr "Import"
+
 #: ../src/filter-enums.cpp:24
 msgid "Color Matrix"
 msgstr "Colour Matrix"
@@ -16077,36 +16315,6 @@ msgstr "Point Light"
 msgid "Spot Light"
 msgstr "Spot Light"
 
-#: ../src/gradient-chemistry.cpp:771 ../src/gradient-drag.cpp:1217
-msgid "Delete gradient stop"
-msgstr "Delete gradient stop"
-
-#: ../src/gradient-chemistry.cpp:856 ../src/gradient-chemistry.cpp:873
-#: ../src/gradient-drag.cpp:1265 ../src/ui/dialog/color-item.cpp:484
-#: ../src/ui/tools/gradient-tool.cpp:272 ../src/ui/tools/gradient-tool.cpp:325
-#: ../src/ui/tools/gradient-tool.cpp:399
-msgid "Add gradient stop"
-msgstr "Add gradient stop"
-
-#: ../src/gradient-chemistry.cpp:885
-msgid "Change gradient stop color"
-msgstr "Change gradient stop colour"
-
-#: ../src/gradient-chemistry.cpp:1804
-msgid "Invert gradient colors"
-msgstr "Invert gradient colours"
-
-#: ../src/gradient-chemistry.cpp:1830 ../src/ui/widget/gradient-editor.cpp:310
-msgid "Reverse gradient"
-msgstr "Reverse gradient"
-
-#: ../src/gradient-chemistry.cpp:1843 ../src/ui/dialog/color-item.cpp:429
-#: ../src/ui/widget/gradient-selector.cpp:152
-#: ../src/ui/widget/paint-attribute.cpp:233
-#: ../share/ui/dialog-swatches.glade:129
-msgid "Delete swatch"
-msgstr "Delete swatch"
-
 #: ../src/gradient-drag.cpp:78 ../src/ui/tools/gradient-tool.cpp:78
 #: ../src/ui/tools/mesh-tool.cpp:94
 msgid "Linear gradient <b>start</b>"
@@ -16160,16 +16368,41 @@ msgid "Mesh gradient <b>tensor</b>"
 msgstr "Mesh gradient <b>tensor</b>"
 
 #: ../src/gradient-drag.cpp:542
+#, fuzzy
+#| msgid "Added patch row or column"
+msgctxt "Undo"
 msgid "Added patch row or column"
 msgstr "Added patch row or column"
 
 #: ../src/gradient-drag.cpp:848
+#, fuzzy
+#| msgid "Merge gradient handles"
+msgctxt "Undo"
 msgid "Merge gradient handles"
 msgstr "Merge gradient handles"
 
 #: ../src/gradient-drag.cpp:1159
+#, fuzzy
+#| msgid "Move gradient handle"
+msgctxt "Undo"
 msgid "Move gradient handle"
 msgstr "Move gradient handle"
+
+#: ../src/gradient-drag.cpp:1217
+#, fuzzy
+#| msgid "Delete gradient stop"
+msgctxt "Undo"
+msgid "Delete gradient stop"
+msgstr "Delete gradient stop"
+
+#: ../src/gradient-drag.cpp:1265 ../src/ui/dialog/color-item.cpp:484
+#: ../src/ui/tools/gradient-tool.cpp:272 ../src/ui/tools/gradient-tool.cpp:325
+#: ../src/ui/tools/gradient-tool.cpp:399
+#, fuzzy
+#| msgid "Add gradient stop"
+msgctxt "Undo"
+msgid "Add gradient stop"
+msgstr "Add gradient stop"
 
 #: ../src/gradient-drag.cpp:1497
 #, c-format
@@ -16223,14 +16456,23 @@ msgstr[1] ""
 "separate"
 
 #: ../src/gradient-drag.cpp:2807
+#, fuzzy
+#| msgid "Move gradient handle(s)"
+msgctxt "Undo"
 msgid "Move gradient handle(s)"
 msgstr "Move gradient handle(s)"
 
 #: ../src/gradient-drag.cpp:2839
+#, fuzzy
+#| msgid "Move gradient mid stop(s)"
+msgctxt "Undo"
 msgid "Move gradient mid stop(s)"
 msgstr "Move gradient mid stop(s)"
 
 #: ../src/gradient-drag.cpp:3192
+#, fuzzy
+#| msgid "Delete gradient stop(s)"
+msgctxt "Undo"
 msgid "Delete gradient stop(s)"
 msgstr "Delete gradient stop(s)"
 
@@ -16812,10 +17054,6 @@ msgstr "Error"
 #: ../src/inkview-application.cpp:136
 msgid "No (valid) files to open."
 msgstr "No (valid) files to open."
-
-#: ../src/io/fix-broken-links.cpp:356
-msgid "Fixup broken links"
-msgstr "Fixup broken links"
 
 #: ../src/libnrtype/font-factory.cpp:669
 msgid "Ignoring font without family that will crash Pango"
@@ -17793,16 +18031,23 @@ msgid "Make cusp"
 msgstr "Make cusp"
 
 #: ../src/live_effects/lpe-bspline.cpp:140
+#, fuzzy
+#| msgid "Change to default weight"
+msgctxt "Undo"
 msgid "Change to default weight"
 msgstr "Change to default weight"
 
 #: ../src/live_effects/lpe-bspline.cpp:147
+#, fuzzy
+#| msgid "Change to 0 weight"
+msgctxt "Undo"
 msgid "Change to 0 weight"
 msgstr "Change to 0 weight"
 
 #: ../src/live_effects/lpe-bspline.cpp:154
-#: ../src/live_effects/parameter/parameter.cpp:343
-#: ../src/live_effects/parameter/scalararray.cpp:68
+#, fuzzy
+#| msgid "Change scalar parameter"
+msgctxt "Undo"
 msgid "Change scalar parameter"
 msgstr "Change scalar parameter"
 
@@ -18752,6 +18997,9 @@ msgstr ""
 "crossings, Ctrl + click to reset and change all crossings"
 
 #: ../src/live_effects/lpe-knot.cpp:699
+#, fuzzy
+#| msgid "Change knot crossing"
+msgctxt "Undo"
 msgid "Change knot crossing"
 msgstr "Change knot crossing"
 
@@ -19628,11 +19876,17 @@ msgstr "Horizontal centre"
 
 #: ../src/live_effects/lpe-mirror_symmetry.cpp:197
 #: ../src/live_effects/lpe-slice.cpp:156
+#, fuzzy
+#| msgid "Center Vertical"
+msgctxt "Undo"
 msgid "Center Vertical"
 msgstr "Centre Vertical"
 
 #: ../src/live_effects/lpe-mirror_symmetry.cpp:204
 #: ../src/live_effects/lpe-slice.cpp:163
+#, fuzzy
+#| msgid "Center Horizontal"
+msgctxt "Undo"
 msgid "Center Horizontal"
 msgstr "Centre Horizontal"
 
@@ -19650,12 +19904,11 @@ msgstr "Offset point"
 
 #: ../src/live_effects/lpe-offset.cpp:352
 #: ../src/live_effects/parameter/nodesatellitesarray.cpp:362
-#: ../src/live_effects/parameter/point.cpp:226
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:292
-#: ../src/live_effects/parameter/transformedpoint.cpp:167
-#: ../src/live_effects/parameter/vector.cpp:170
-#: ../src/live_effects/parameter/vector.cpp:197
-#: ../src/ui/knot/knot-holder-entity.h:91 ../src/ui/knot/knot-holder.cpp:318
+#: ../src/ui/knot/knot-holder.cpp:318
+#, fuzzy
+#| msgid "Move handle"
+msgctxt "Undo"
 msgid "Move handle"
 msgstr "Move handle"
 
@@ -21372,7 +21625,7 @@ msgstr "Rotation helper size"
 #: ../src/live_effects/lpe-transform_2pts.cpp:336
 #: ../src/ui/dialog/inkscape-preferences.cpp:3336
 #: ../src/ui/dialog/inkscape-preferences.cpp:3791
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1325
 #: ../src/ui/widget/preferences-widget.cpp:693
 #: ../share/ui/dialog-trace.glade:1173
 msgid "Reset"
@@ -21429,23 +21682,6 @@ msgstr "_Max complexity:"
 #: ../src/live_effects/lpe-vonkoch.cpp:57
 msgid "Disable effect if the output is too complex"
 msgstr "Disable effect if the output is too complex"
-
-#: ../src/live_effects/parameter/bool.cpp:81
-msgid "Change bool parameter"
-msgstr "Change bool parameter"
-
-#: ../src/live_effects/parameter/colorpicker.cpp:87
-msgid "Change color button parameter"
-msgstr "Change colour button parameter"
-
-#: ../src/live_effects/parameter/enum.h:49
-#: ../src/live_effects/parameter/enumarray.h:53
-msgid "Change enumeration parameter"
-msgstr "Change enumeration parameter"
-
-#: ../src/live_effects/parameter/fontbutton.cpp:77
-msgid "Change font button parameter"
-msgstr "Change font button parameter"
 
 #: ../src/live_effects/parameter/nodesatellitesarray.cpp:211
 msgid ""
@@ -21523,7 +21759,7 @@ msgid "Select original"
 msgstr "Select original"
 
 #: ../src/live_effects/parameter/originalsatellite.cpp:54
-#: ../src/live_effects/parameter/satellitearray.cpp:355
+#: ../src/live_effects/parameter/satellitearray.cpp:352
 msgid "Link to item"
 msgstr "Link to item"
 
@@ -21540,11 +21776,17 @@ msgid "Paste path"
 msgstr "Paste path"
 
 #: ../src/live_effects/parameter/path.cpp:563
+#, fuzzy
+#| msgid "Paste path parameter"
+msgctxt "Undo"
 msgid "Paste path parameter"
 msgstr "Paste path parameter"
 
 #: ../src/live_effects/parameter/path.cpp:590
 #: ../src/live_effects/parameter/patharray.cpp:135
+#, fuzzy
+#| msgid "Link path parameter to path"
+msgctxt "Undo"
 msgid "Link path parameter to path"
 msgstr "Link path parameter to path"
 
@@ -21557,13 +21799,16 @@ msgstr "Visible"
 #: ../src/ui/dialog/attrdialog.cpp:162
 #: ../src/ui/dialog/inkscape-preferences.cpp:3235
 #: ../src/ui/dialog/inkscape-preferences.cpp:3284
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1360
 #: ../src/ui/widget/gradient-selector.cpp:69
 #: ../share/ui/dialog-save-template.glade:18
 msgid "Name"
 msgstr "Name"
 
 #: ../src/live_effects/parameter/patharray.cpp:146
+#, fuzzy
+#| msgid "Toggle path parameter visibility"
+msgctxt "Undo"
 msgid "Toggle path parameter visibility"
 msgstr "Toggle path parameter visibility"
 
@@ -21572,36 +21817,44 @@ msgid "Remove Path"
 msgstr "Remove Path"
 
 #: ../src/live_effects/parameter/patharray.cpp:193
-#: ../src/live_effects/parameter/satellitearray.cpp:375
+#: ../src/live_effects/parameter/satellitearray.cpp:372
 #: ../share/ui/dialog-livepatheffect-item.glade:16
 msgid "Move Down"
 msgstr "Move Down"
 
 #: ../src/live_effects/parameter/patharray.cpp:203
-#: ../src/live_effects/parameter/satellitearray.cpp:385
+#: ../src/live_effects/parameter/satellitearray.cpp:382
 #: ../share/ui/dialog-livepatheffect-item.glade:11
 msgid "Move Up"
 msgstr "Move Up"
 
 #: ../src/live_effects/parameter/patharray.cpp:250
+#, fuzzy
+#| msgid "Move path up"
+msgctxt "Undo"
 msgid "Move path up"
 msgstr "Move path up"
 
 #: ../src/live_effects/parameter/patharray.cpp:274
+#, fuzzy
+#| msgid "Move path down"
+msgctxt "Undo"
 msgid "Move path down"
 msgstr "Move path down"
 
 #: ../src/live_effects/parameter/patharray.cpp:286
+#, fuzzy
+#| msgid "Remove path"
+msgctxt "Undo"
 msgid "Remove path"
 msgstr "Remove path"
 
 #: ../src/live_effects/parameter/patharray.cpp:326
+#, fuzzy
+#| msgid "Link patharray parameter to path"
+msgctxt "Undo"
 msgid "Link patharray parameter to path"
 msgstr "Link patharray parameter to path"
-
-#: ../src/live_effects/parameter/point.cpp:165
-msgid "Change point parameter"
-msgstr "Change point parameter"
 
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:342
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:358
@@ -21614,11 +21867,10 @@ msgstr ""
 "<b>Ctrl+click</b> adds a control point, <b>Ctrl+Alt+click</b> deletes it, "
 "<b>Shift+click</b> launches width dialogue."
 
-#: ../src/live_effects/parameter/random.cpp:177
-msgid "Change random parameter"
-msgstr "Change random parameter"
-
 #: ../src/live_effects/parameter/satellite.cpp:161
+#, fuzzy
+#| msgid "Link item parameter to path"
+msgctxt "Undo"
 msgid "Link item parameter to path"
 msgstr "Link item parameter to path"
 
@@ -21632,64 +21884,47 @@ msgid "Active"
 msgstr "Active"
 
 #: ../src/live_effects/parameter/satellitearray.cpp:176
+#, fuzzy
+#| msgid "Active switched"
+msgctxt "Undo"
 msgid "Active switched"
 msgstr "Active switched"
 
-#. TRANSLATORS: %1 is the translated version of "up" or "down".
-#: ../src/live_effects/parameter/satellitearray.cpp:255
-msgid "Move item %1"
+#: ../src/live_effects/parameter/satellitearray.cpp:254
+#, fuzzy
+#| msgid "Move item %1"
+msgctxt "Undo"
+msgid "Move item up"
 msgstr "Move item %1"
 
-#. TRANSLATORS: This belongs into the sentence 'Move item up'
-#: ../src/live_effects/parameter/satellitearray.cpp:262
-msgid "up"
-msgstr "up"
+#: ../src/live_effects/parameter/satellitearray.cpp:254
+#, fuzzy
+#| msgid "Move item down"
+msgctxt "Undo"
+msgid "Move item down"
+msgstr "Move item down"
 
-#. TRANSLATORS: This belongs into the sentence 'Move item down'
-#: ../src/live_effects/parameter/satellitearray.cpp:268
-msgid "down"
-msgstr "down"
-
-#: ../src/live_effects/parameter/satellitearray.cpp:277
+#: ../src/live_effects/parameter/satellitearray.cpp:274
+#, fuzzy
+#| msgid "Remove item"
+msgctxt "Undo"
 msgid "Remove item"
 msgstr "Remove item"
 
-#: ../src/live_effects/parameter/satellitearray.cpp:328
+#: ../src/live_effects/parameter/satellitearray.cpp:325
+#, fuzzy
+#| msgid "Link itemarray parameter to item"
+msgctxt "Undo"
 msgid "Link itemarray parameter to item"
 msgstr "Link itemarray parameter to item"
 
-#: ../src/live_effects/parameter/satellitearray.cpp:365
+#: ../src/live_effects/parameter/satellitearray.cpp:362
 msgid "Remove Item"
 msgstr "Remove Item"
-
-#: ../src/live_effects/parameter/text.cpp:133
-msgid "Change text parameter"
-msgstr "Change text parameter"
-
-#: ../src/live_effects/parameter/togglebutton.cpp:136
-msgid "Change togglebutton parameter"
-msgstr "Change togglebutton parameter"
-
-#: ../src/live_effects/parameter/transformedpoint.cpp:119
-#: ../src/live_effects/parameter/vector.cpp:116
-msgid "Change vector parameter"
-msgstr "Change vector parameter"
-
-#: ../src/live_effects/parameter/unit.cpp:92
-msgid "Change unit parameter"
-msgstr "Change unit parameter"
 
 #: ../src/object/box3d.cpp:238 ../src/object/box3d.cpp:1304
 msgid "3D Box"
 msgstr "3D Box"
-
-#: ../src/object/persp3d.cpp:360
-msgid "Toggle vanishing point"
-msgstr "Toggle vanishing point"
-
-#: ../src/object/persp3d.cpp:370
-msgid "Toggle multiple vanishing points"
-msgstr "Toggle multiple vanishing points"
 
 #: ../src/object/sp-anchor.cpp:142
 msgctxt "Hyperlink|Noun"
@@ -21766,6 +22001,20 @@ msgstr "Axonometric Grid"
 #: ../src/object/sp-grid.cpp:610 ../src/ui/dialog/inkscape-preferences.cpp:2213
 msgid "Modular Grid"
 msgstr "Modular Grid"
+
+#: ../src/object/sp-guide.cpp:289
+#, fuzzy
+#| msgid "Create Guides Around the Current Page"
+msgctxt "Undo"
+msgid "Create Guides Around the Current Page"
+msgstr "Create Guides Around the Current Page"
+
+#: ../src/object/sp-guide.cpp:301
+#, fuzzy
+#| msgid "Delete All Guides"
+msgctxt "Undo"
+msgid "Delete All Guides"
+msgstr "Delete All Guides"
 
 #: ../src/object/sp-guide.cpp:492
 msgid "Deleted"
@@ -21869,36 +22118,6 @@ msgstr "Line"
 #: ../src/object/sp-lpe-item.cpp:285 ../src/object/sp-lpe-item.cpp:1261
 msgid "An exception occurred during execution of the Path Effect."
 msgstr "An exception occurred during execution of the Path Effect."
-
-#: ../src/object/sp-marker.cpp:580
-msgid "Set marker orientation"
-msgstr "Set marker orientation"
-
-#: ../src/object/sp-marker.cpp:591
-msgid "Set marker size"
-msgstr "Set marker size"
-
-#: ../src/object/sp-marker.cpp:601
-msgid "Set marker scale with stroke"
-msgstr "Set marker scale with stroke"
-
-#: ../src/object/sp-marker.cpp:612
-msgid "Set marker offset"
-msgstr "Set marker offset"
-
-#: ../src/object/sp-marker.cpp:622
-msgid "Set marker uniform scaling"
-msgstr "Set marker uniform scaling"
-
-#: ../src/object/sp-marker.cpp:635 ../share/ui/marker-popup.glade:290
-msgid "Flip marker horizontally"
-msgstr "Flip marker horizontally"
-
-#: ../src/object/sp-marker.cpp:651
-#, fuzzy
-#| msgid "Stroke opacity:"
-msgid "Set marker opacity"
-msgstr "Stroke opacity:"
 
 #. TRANSLATORS COMMENT: %s is either "outset" or "inset" depending on sign
 #: ../src/object/sp-offset.cpp:335
@@ -22071,6 +22290,13 @@ msgstr "Select <b>object(s)</b> to combine."
 msgid "Combining paths..."
 msgstr "Combining paths..."
 
+#: ../src/path-chemistry.cpp:189
+#, fuzzy
+#| msgid "Combine"
+msgctxt "Undo"
+msgid "Combine"
+msgstr "Combine"
+
 #: ../src/path-chemistry.cpp:196
 msgid "<b>No path(s)</b> to combine in the selection."
 msgstr "<b>No path(s)</b> to combine in the selection."
@@ -22084,6 +22310,9 @@ msgid "Breaking apart paths..."
 msgstr "Breaking apart paths..."
 
 #: ../src/path-chemistry.cpp:295
+#, fuzzy
+#| msgid "Break apart"
+msgctxt "Undo"
 msgid "Break apart"
 msgstr "Break apart"
 
@@ -22100,6 +22329,9 @@ msgid "Converting objects to paths..."
 msgstr "Converting objects to paths..."
 
 #: ../src/path-chemistry.cpp:336
+#, fuzzy
+#| msgid "Object to path"
+msgctxt "Undo"
 msgid "Object to path"
 msgstr "Object to path"
 
@@ -22116,6 +22348,9 @@ msgid "Reversing paths..."
 msgstr "Reversing paths..."
 
 #: ../src/path-chemistry.cpp:721
+#, fuzzy
+#| msgid "Reverse path"
+msgctxt "Undo"
 msgid "Reverse path"
 msgstr "Reverse path"
 
@@ -22123,7 +22358,45 @@ msgstr "Reverse path"
 msgid "<b>No paths</b> to reverse in the selection."
 msgstr "<b>No paths</b> to reverse in the selection."
 
+#: ../src/path/path-boolop.cpp:48
+#, fuzzy
+#| msgid "Union"
+msgctxt "Undo"
+msgid "Union"
+msgstr "Union"
+
+#: ../src/path/path-boolop.cpp:53
+#, fuzzy
+#| msgid "Intersection"
+msgctxt "Undo"
+msgid "Intersection"
+msgstr "Intersection"
+
+#: ../src/path/path-boolop.cpp:58
+#, fuzzy
+#| msgid "Difference"
+msgctxt "Undo"
+msgid "Difference"
+msgstr "Difference"
+
+#: ../src/path/path-boolop.cpp:63
+#, fuzzy
+#| msgid "Exclusion"
+msgctxt "Undo"
+msgid "Exclusion"
+msgstr "Exclusion"
+
+#: ../src/path/path-boolop.cpp:68
+#, fuzzy
+#| msgid "Division"
+msgctxt "Undo"
+msgid "Division"
+msgstr "Division"
+
 #: ../src/path/path-boolop.cpp:73
+#, fuzzy
+#| msgid "Cut path"
+msgctxt "Undo"
 msgid "Cut path"
 msgstr "Cut path"
 
@@ -22154,12 +22427,22 @@ msgid "<b>No stroked paths</b> in the selection."
 msgstr "<b>No stroked paths</b> in the selection."
 
 #: ../src/path/path-object-set.cpp:69
+#, fuzzy
+#| msgid "Convert stroke to path"
+msgctxt "Undo"
 msgid "Convert stroke to path"
 msgstr "Convert stroke to path"
 
 #: ../src/path/path-object-set.cpp:81
 msgid "Select <b>path(s)</b> to simplify."
 msgstr "Select <b>path(s)</b> to simplify."
+
+#: ../src/path/path-object-set.cpp:129
+#, fuzzy
+#| msgid "Simplify"
+msgctxt "Undo"
+msgid "Simplify"
+msgstr "Simplify"
 
 #: ../src/path/path-object-set.cpp:135
 #, c-format
@@ -22175,10 +22458,16 @@ msgid "Selected object is <b>not a path</b>, cannot inset/outset."
 msgstr "Selected object is <b>not a path</b>, cannot inset/outset."
 
 #: ../src/path/path-offset.cpp:188 ../src/path/path-offset.cpp:253
+#, fuzzy
+#| msgid "Create linked offset"
+msgctxt "Undo"
 msgid "Create linked offset"
 msgstr "Create linked offset"
 
 #: ../src/path/path-offset.cpp:189 ../src/path/path-offset.cpp:254
+#, fuzzy
+#| msgid "Create dynamic offset"
+msgctxt "Undo"
 msgid "Create dynamic offset"
 msgstr "Create dynamic offset"
 
@@ -22187,10 +22476,16 @@ msgid "Select <b>path(s)</b> to inset/outset."
 msgstr "Select <b>path(s)</b> to inset/outset."
 
 #: ../src/path/path-offset.cpp:443
+#, fuzzy
+#| msgid "Outset path"
+msgctxt "Undo"
 msgid "Outset path"
 msgstr "Outset path"
 
 #: ../src/path/path-offset.cpp:443
+#, fuzzy
+#| msgid "Inset path"
+msgctxt "Undo"
 msgid "Inset path"
 msgstr "Inset path"
 
@@ -22457,9 +22752,23 @@ msgstr "XML fragment for the RDF 'License' section"
 msgid "<b>Nothing</b> was deleted."
 msgstr "<b>Nothing</b> was deleted."
 
+#: ../src/selection-chemistry.cpp:379 ../src/ui/tools/text-tool.cpp:912
+#, fuzzy
+#| msgid "Delete"
+msgctxt "Undo"
+msgid "Delete"
+msgstr "Delete"
+
 #: ../src/selection-chemistry.cpp:414
 msgid "Select <b>object(s)</b> to duplicate."
 msgstr "Select <b>object(s)</b> to duplicate."
+
+#: ../src/selection-chemistry.cpp:597 ../src/selection-chemistry.cpp:601
+#, fuzzy
+#| msgid "Duplicate"
+msgctxt "Undo"
+msgid "Duplicate"
+msgstr "Duplicate"
 
 #: ../src/selection-chemistry.cpp:607
 #, c-format
@@ -22467,6 +22776,9 @@ msgid "%s copy"
 msgstr "%s copy"
 
 #: ../src/selection-chemistry.cpp:633
+#, fuzzy
+#| msgid "Delete all"
+msgctxt "Undo"
 msgid "Delete all"
 msgstr "Delete all"
 
@@ -22487,6 +22799,9 @@ msgid "Objects in selection must have the same grandparents."
 msgstr "Objects in selection must have the same grandparents."
 
 #: ../src/selection-chemistry.cpp:863
+#, fuzzy
+#| msgid "Pop selection from group"
+msgctxt "Undo"
 msgid "Pop selection from group"
 msgstr "Pop selection from group"
 
@@ -22510,11 +22825,16 @@ msgstr ""
 "You cannot raise/lower objects from <b>different groups</b> or <b>layers</b>."
 
 #: ../src/selection-chemistry.cpp:1051
-msgctxt "Undo action"
+#, fuzzy
+#| msgid "Raise"
+msgctxt "Undo"
 msgid "Raise"
 msgstr "Raise"
 
 #: ../src/selection-chemistry.cpp:1075
+#, fuzzy
+#| msgid "Raise to top"
+msgctxt "Undo"
 msgid "Raise to top"
 msgstr "Raise to top"
 
@@ -22523,7 +22843,9 @@ msgid "Select <b>object(s)</b> to lower."
 msgstr "Select <b>object(s)</b> to lower."
 
 #: ../src/selection-chemistry.cpp:1127
-msgctxt "Undo action"
+#, fuzzy
+#| msgid "Lower"
+msgctxt "Undo"
 msgid "Lower"
 msgstr "Lower"
 
@@ -22532,6 +22854,9 @@ msgid "Select <b>object(s)</b> to lower to bottom."
 msgstr "Select <b>object(s)</b> to lower to bottom."
 
 #: ../src/selection-chemistry.cpp:1162
+#, fuzzy
+#| msgid "Lower to bottom"
+msgctxt "Undo"
 msgid "Lower to bottom"
 msgstr "Lower to bottom"
 
@@ -22544,7 +22869,10 @@ msgid "We hit top."
 msgstr "We hit top."
 
 #: ../src/selection-chemistry.cpp:1186
-msgctxt "Undo action"
+#, fuzzy
+#| msgctxt "Undo action"
+#| msgid "stack up"
+msgctxt "Undo"
 msgid "stack up"
 msgstr "stack up"
 
@@ -22557,19 +22885,38 @@ msgid "We hit bottom."
 msgstr "We hit bottom."
 
 #: ../src/selection-chemistry.cpp:1210
-msgctxt "Undo action"
+#, fuzzy
+#| msgctxt "Undo action"
+#| msgid "stack down"
+msgctxt "Undo"
 msgid "stack down"
 msgstr "stack down"
 
 #: ../src/selection-chemistry.cpp:1221
+#, fuzzy
+#| msgid "Cut text"
+msgctxt "Undo"
 msgid "Cut text"
 msgstr "Cut text"
 
+#: ../src/selection-chemistry.cpp:1297
+#, fuzzy
+#| msgid "Paste"
+msgctxt "Undo"
+msgid "Paste"
+msgstr "Paste"
+
 #: ../src/selection-chemistry.cpp:1305
+#, fuzzy
+#| msgid "Paste style"
+msgctxt "Undo"
 msgid "Paste style"
 msgstr "Paste style"
 
 #: ../src/selection-chemistry.cpp:1313
+#, fuzzy
+#| msgid "Paste live path effect"
+msgctxt "Undo"
 msgid "Paste live path effect"
 msgstr "Paste live path effect"
 
@@ -22579,6 +22926,9 @@ msgstr "Select <b>object(s)</b> to remove live path effects from."
 
 #: ../src/selection-chemistry.cpp:1343
 #: ../src/ui/dialog/object-attributes.cpp:313
+#, fuzzy
+#| msgid "Remove live path effect"
+msgctxt "Undo"
 msgid "Remove live path effect"
 msgstr "Remove live path effect"
 
@@ -22589,15 +22939,23 @@ msgstr "Select <b>object(s)</b> to remove filters from."
 #: ../src/selection-chemistry.cpp:1372
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1802
 #: ../src/ui/dialog/object-attributes.cpp:702
-#: ../share/ui/object-properties.ui:333 ../share/ui/paint-attribute.ui:164
+#, fuzzy
+#| msgid "Remove filter"
+msgctxt "Undo"
 msgid "Remove filter"
 msgstr "Remove filter"
 
 #: ../src/selection-chemistry.cpp:1381
+#, fuzzy
+#| msgid "Paste size"
+msgctxt "Undo"
 msgid "Paste size"
 msgstr "Paste size"
 
 #: ../src/selection-chemistry.cpp:1389
+#, fuzzy
+#| msgid "Paste size separately"
+msgctxt "Undo"
 msgid "Paste size separately"
 msgstr "Paste size separately"
 
@@ -22606,6 +22964,9 @@ msgid "Select <b>object(s)</b> to move to the layer above."
 msgstr "Select <b>object(s)</b> to move to the layer above."
 
 #: ../src/selection-chemistry.cpp:1444
+#, fuzzy
+#| msgid "Raise to next layer"
+msgctxt "Undo"
 msgid "Raise to next layer"
 msgstr "Raise to next layer"
 
@@ -22618,6 +22979,9 @@ msgid "Select <b>object(s)</b> to move to the layer below."
 msgstr "Select <b>object(s)</b> to move to the layer below."
 
 #: ../src/selection-chemistry.cpp:1490
+#, fuzzy
+#| msgid "Lower to previous layer"
+msgctxt "Undo"
 msgid "Lower to previous layer"
 msgstr "Lower to previous layer"
 
@@ -22634,27 +22998,45 @@ msgid "Cannot transform an embedded SVG."
 msgstr "Cannot transform an embedded SVG."
 
 #: ../src/selection-chemistry.cpp:1829
+#, fuzzy
+#| msgid "Remove transform"
+msgctxt "Undo"
 msgid "Remove transform"
 msgstr "Remove transform"
 
 #: ../src/selection-chemistry.cpp:2233
+#, fuzzy
+#| msgid "Move vertically"
+msgctxt "Undo"
 msgid "Move vertically"
 msgstr "Move vertically"
 
 #: ../src/selection-chemistry.cpp:2235
+#, fuzzy
+#| msgid "Move horizontally"
+msgctxt "Undo"
 msgid "Move horizontally"
 msgstr "Move horizontally"
 
 #: ../src/selection-chemistry.cpp:2237 ../src/selection-chemistry.cpp:2282
 #: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:755
+#, fuzzy
+#| msgid "Move"
+msgctxt "Undo"
 msgid "Move"
 msgstr "Move"
 
 #: ../src/selection-chemistry.cpp:2278
+#, fuzzy
+#| msgid "Move vertically by pixels"
+msgctxt "Undo"
 msgid "Move vertically by pixels"
 msgstr "Move vertically by pixels"
 
 #: ../src/selection-chemistry.cpp:2280
+#, fuzzy
+#| msgid "Move horizontally by pixels"
+msgctxt "Undo"
 msgid "Move horizontally by pixels"
 msgstr "Move horizontally by pixels"
 
@@ -22667,7 +23049,9 @@ msgid "Select an <b>object</b> to clone."
 msgstr "Select an <b>object</b> to clone."
 
 #: ../src/selection-chemistry.cpp:2577
-msgctxt "Action"
+#, fuzzy
+#| msgid "Clone"
+msgctxt "Undo"
 msgid "Clone"
 msgstr "Clone"
 
@@ -22684,6 +23068,9 @@ msgid "<b>No clones to relink</b> in the selection."
 msgstr "<b>No clones to relink</b> in the selection."
 
 #: ../src/selection-chemistry.cpp:2654
+#, fuzzy
+#| msgid "Relink clone"
+msgctxt "Undo"
 msgid "Relink clone"
 msgstr "Relink clone"
 
@@ -22696,6 +23083,9 @@ msgid "<b>No clones to unlink</b> in the selection."
 msgstr "<b>No clones to unlink</b> in the selection."
 
 #: ../src/selection-chemistry.cpp:2744
+#, fuzzy
+#| msgid "Unlink clone"
+msgctxt "Undo"
 msgid "Unlink clone"
 msgstr "Unlink clone"
 
@@ -22708,6 +23098,9 @@ msgstr ""
 "preferences."
 
 #: ../src/selection-chemistry.cpp:2781
+#, fuzzy
+#| msgid "Unlink clone recursively"
+msgctxt "Undo"
 msgid "Unlink clone recursively"
 msgstr "Unlink clone recursively"
 
@@ -22738,10 +23131,16 @@ msgstr ""
 "&lt;defs&gt;)"
 
 #: ../src/selection-chemistry.cpp:2975
+#, fuzzy
+#| msgid "Fill between many"
+msgctxt "Undo"
 msgid "Fill between many"
 msgstr "Fill between many"
 
 #: ../src/selection-chemistry.cpp:2977
+#, fuzzy
+#| msgid "Clone original"
+msgctxt "Undo"
 msgid "Clone original"
 msgstr "Clone original"
 
@@ -22754,6 +23153,9 @@ msgid "Select <b>object(s)</b> to convert to marker."
 msgstr "Select <b>object(s)</b> to convert to marker."
 
 #: ../src/selection-chemistry.cpp:3059
+#, fuzzy
+#| msgid "Objects to marker"
+msgctxt "Undo"
 msgid "Objects to marker"
 msgstr "Objects to marker"
 
@@ -22762,6 +23164,9 @@ msgid "Select <b>object(s)</b> to convert to guides."
 msgstr "Select <b>object(s)</b> to convert to guides."
 
 #: ../src/selection-chemistry.cpp:3103
+#, fuzzy
+#| msgid "Objects to guides"
+msgctxt "Undo"
 msgid "Objects to guides"
 msgstr "Objects to guides"
 
@@ -22770,10 +23175,16 @@ msgid "Select <b>objects</b> to convert to symbol."
 msgstr "Select <b>objects</b> to convert to symbol."
 
 #: ../src/selection-chemistry.cpp:3251
+#, fuzzy
+#| msgid "Group to symbol"
+msgctxt "Undo"
 msgid "Group to symbol"
 msgstr "Group to symbol"
 
 #: ../src/selection-chemistry.cpp:3268
+#, fuzzy
+#| msgid "unSymbol all selected symbols"
+msgctxt "Undo"
 msgid "unSymbol all selected symbols"
 msgstr "unSymbol all selected symbols"
 
@@ -22782,6 +23193,9 @@ msgid "Select <b>object(s)</b> to convert to pattern."
 msgstr "Select <b>object(s)</b> to convert to pattern."
 
 #: ../src/selection-chemistry.cpp:3364
+#, fuzzy
+#| msgid "Objects to pattern"
+msgctxt "Undo"
 msgid "Objects to pattern"
 msgstr "Objects to pattern"
 
@@ -22794,6 +23208,9 @@ msgid "<b>No pattern fills</b> in the selection."
 msgstr "<b>No pattern fills</b> in the selection."
 
 #: ../src/selection-chemistry.cpp:3436
+#, fuzzy
+#| msgid "Pattern to objects"
+msgctxt "Undo"
 msgid "Pattern to objects"
 msgstr "Pattern to objects"
 
@@ -22806,6 +23223,9 @@ msgid "Rendering bitmap..."
 msgstr "Rendering bitmap..."
 
 #: ../src/selection-chemistry.cpp:3552
+#, fuzzy
+#| msgid "Create bitmap"
+msgctxt "Undo"
 msgid "Create bitmap"
 msgstr "Create bitmap"
 
@@ -22814,8 +23234,19 @@ msgid "Select <b>object(s)</b> to create clippath or mask from."
 msgstr "Select <b>object(s)</b> to create clippath or mask from."
 
 #: ../src/selection-chemistry.cpp:3656
+#, fuzzy
+#| msgid "Create Clip Group"
+msgctxt "Undo"
 msgid "Create Clip Group"
 msgstr "Create Clip Group"
+
+#: ../src/selection-chemistry.cpp:3695
+#, fuzzy
+#| msgctxt "Palette"
+#| msgid "Chameleon 1"
+msgctxt "Undo"
+msgid "Chameleon Fill"
+msgstr "Chameleon 1"
 
 #: ../src/selection-chemistry.cpp:3723
 msgid "Select mask object and <b>object(s)</b> to apply clippath or mask to."
@@ -22829,17 +23260,35 @@ msgstr "Select <b>object(s)</b> to remove clippath or mask from."
 msgid "Select <b>object(s)</b> to fit canvas to."
 msgstr "Select <b>object(s)</b> to fit canvas to."
 
+#: ../src/selection-chemistry.cpp:4005
+#, fuzzy
+#| msgid "Fit Page to Selection"
+msgctxt "Undo"
+msgid "Fit Page to Selection"
+msgstr "Fit Page to Selection"
+
+#: ../src/selection-chemistry.cpp:4076
+#, fuzzy
+#| msgid "Swap fill and stroke of an object"
+msgctxt "Undo"
+msgid "Swap fill and stroke of an object"
+msgstr "Swap fill and stroke of an object"
+
 #: ../src/selection-chemistry.cpp:4095
 msgid "Select <b>path(s)</b> to create fill between."
 msgstr "Select <b>path(s)</b> to create fill between."
 
 #: ../src/selection-chemistry.cpp:4149
+#, fuzzy
+#| msgid "Create linked fill object between paths"
+msgctxt "Undo"
 msgid "Create linked fill object between paths"
 msgstr "Create linked fill object between paths"
 
 #: ../src/selection-chemistry.cpp:4418
 #, fuzzy
 #| msgid "Unhid selected items."
+msgctxt "Undo"
 msgid "Transform selected items"
 msgstr "Unhid selected items."
 
@@ -22933,31 +23382,38 @@ msgid_plural "; <i>%d filtered objects</i> "
 msgstr[0] "; <i>%d filtered object</i> "
 msgstr[1] "; <i>%d filtered objects</i> "
 
-#: ../src/selection.cpp:222
-msgid "Grow"
-msgstr "Grow"
+#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:816
+#, fuzzy
+#| msgid "Scale"
+msgctxt "Undo"
+msgid "Scale"
+msgstr "Scale"
 
-#: ../src/selection.cpp:222
-msgid "Shrink"
-msgstr "Shrink"
-
-#: ../src/selection.cpp:263 ../share/ui/menus.ui:904
-msgid "Rotate 90° CW"
-msgstr "Rotate 90° CW"
-
-#: ../src/selection.cpp:265 ../share/ui/menus.ui:910
-msgid "Rotate 90° CCW"
-msgstr "Rotate 90° CCW"
+#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
+#, fuzzy
+#| msgid "Rotate"
+msgctxt "Undo"
+msgid "Rotate"
+msgstr "Rotate"
 
 #: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:934
+#, fuzzy
+#| msgid "Skew"
+msgctxt "Undo"
 msgid "Skew"
 msgstr "Skew"
 
 #: ../src/seltrans.cpp:509
+#, fuzzy
+#| msgid "Set center"
+msgctxt "Undo"
 msgid "Set center"
 msgstr "Set centre"
 
 #: ../src/seltrans.cpp:661
+#, fuzzy
+#| msgid "Stamp"
+msgctxt "Undo"
 msgid "Stamp"
 msgstr "Stamp"
 
@@ -23022,6 +23478,9 @@ msgstr ""
 "instead of horizontally."
 
 #: ../src/seltrans.cpp:878
+#, fuzzy
+#| msgid "Reset center"
+msgctxt "Undo"
 msgid "Reset center"
 msgstr "Reset centre"
 
@@ -23075,6 +23534,13 @@ msgid "The flowed text(s) must be <b>visible</b> in order to be put on a path."
 msgstr ""
 "The flowed text(s) must be <b>visible</b> in order to be put on a path."
 
+#: ../src/text-chemistry.cpp:170
+#, fuzzy
+#| msgid "Put text on path"
+msgctxt "Undo"
+msgid "Put text on path"
+msgstr "Put text on path"
+
 #: ../src/text-chemistry.cpp:181
 msgid "Select <b>a text on path</b> to remove it from path."
 msgstr "Select <b>a text on path</b> to remove it from path."
@@ -23083,15 +23549,28 @@ msgstr "Select <b>a text on path</b> to remove it from path."
 msgid "<b>No texts-on-paths</b> in the selection."
 msgstr "<b>No texts-on-paths</b> in the selection."
 
+#: ../src/text-chemistry.cpp:200
+#, fuzzy
+#| msgid "Remove text from path"
+msgctxt "Undo"
+msgid "Remove text from path"
+msgstr "Remove text from path"
+
 #: ../src/text-chemistry.cpp:240 ../src/text-chemistry.cpp:258
 msgid "Select <b>text(s)</b> to remove kerns from."
 msgstr "Select <b>text(s)</b> to remove kerns from."
 
 #: ../src/text-chemistry.cpp:260
+#, fuzzy
+#| msgid "Remove manual kerns"
+msgctxt "Undo"
 msgid "Remove manual kerns"
 msgstr "Remove manual kerns"
 
 #: ../src/text-chemistry.cpp:290
+#, fuzzy
+#| msgid "Flow text subtract shape"
+msgctxt "Undo"
 msgid "Flow text subtract shape"
 msgstr "Flow text subtract shape"
 
@@ -23106,6 +23585,9 @@ msgstr ""
 "Select <b>a text</b> and one or more <b>paths or shapes</b> to flow text."
 
 #: ../src/text-chemistry.cpp:347 ../src/text-chemistry.cpp:414
+#, fuzzy
+#| msgid "Flow text into shape"
+msgctxt "Undo"
 msgid "Flow text into shape"
 msgstr "Flow text into shape"
 
@@ -23114,6 +23596,9 @@ msgid "Select <b>a flowed text</b> to unflow it."
 msgstr "Select <b>a flowed text</b> to unflow it."
 
 #: ../src/text-chemistry.cpp:555
+#, fuzzy
+#| msgid "Unflow flowed text"
+msgctxt "Undo"
 msgid "Unflow flowed text"
 msgstr "Unflow flowed text"
 
@@ -23122,6 +23607,9 @@ msgid "Select <b>text(s)</b> to convert to glyphs."
 msgstr "Select <b>text(s)</b> to convert to glyphs."
 
 #: ../src/text-chemistry.cpp:678
+#, fuzzy
+#| msgid "Convert text to glyphs"
+msgctxt "Undo"
 msgid "Convert text to glyphs"
 msgstr "Convert text to glyphs"
 
@@ -23130,6 +23618,9 @@ msgid "Select <b>flowed text(s)</b> to convert."
 msgstr "Select <b>flowed text(s)</b> to convert."
 
 #: ../src/text-chemistry.cpp:731
+#, fuzzy
+#| msgid "Convert flowed text to text"
+msgctxt "Undo"
 msgid "Convert flowed text to text"
 msgstr "Convert flowed text to text"
 
@@ -23184,6 +23675,9 @@ msgid "Trace: Starting trace..."
 msgstr "Trace: Starting trace..."
 
 #: ../src/trace/trace.cpp:535
+#, fuzzy
+#| msgid "Trace bitmap"
+msgctxt "Undo"
 msgid "Trace bitmap"
 msgstr "Trace bitmap"
 
@@ -23511,10 +24005,16 @@ msgid "_Unlock All Layers"
 msgstr "_Unlock All Layers"
 
 #: ../src/ui/contextmenu.cpp:415
+#, fuzzy
+#| msgid "Unhid objects"
+msgctxt "Undo"
 msgid "Unhid objects"
 msgstr "Unhid objects"
 
 #: ../src/ui/contextmenu.cpp:415
+#, fuzzy
+#| msgid "Unlocked objects"
+msgctxt "Undo"
 msgid "Unlocked objects"
 msgstr "Unlocked objects"
 
@@ -23562,6 +24062,9 @@ msgid "No items found"
 msgstr "No items found"
 
 #: ../src/ui/dialog/attrdialog.cpp:130 ../src/ui/tools/text-tool.cpp:1807
+#, fuzzy
+#| msgid "Type text"
+msgctxt "Undo"
 msgid "Type text"
 msgstr "Type text"
 
@@ -23578,6 +24081,9 @@ msgid "Attribute Value"
 msgstr "Attribute Value"
 
 #: ../src/ui/dialog/attrdialog.cpp:508
+#, fuzzy
+#| msgid "Delete attribute"
+msgctxt "Undo"
 msgid "Delete attribute"
 msgstr "Delete attribute"
 
@@ -23595,10 +24101,16 @@ msgstr ""
 "commit changes."
 
 #: ../src/ui/dialog/attrdialog.cpp:726
+#, fuzzy
+#| msgid "Rename attribute"
+msgctxt "Undo"
 msgid "Rename attribute"
 msgstr "Rename attribute"
 
 #: ../src/ui/dialog/attrdialog.cpp:764
+#, fuzzy
+#| msgid "Change attribute value"
+msgctxt "Undo"
 msgid "Change attribute value"
 msgstr "Change attribute value"
 
@@ -24319,6 +24831,9 @@ msgid "Select <b>one object</b> whose tiled clones to unclump."
 msgstr "Select <b>one object</b> whose tiled clones to unclump."
 
 #: ../src/ui/dialog/clonetiler.cpp:1970
+#, fuzzy
+#| msgid "Unclump tiled clones"
+msgctxt "Undo"
 msgid "Unclump tiled clones"
 msgstr "Unclump tiled clones"
 
@@ -24327,6 +24842,9 @@ msgid "Select <b>one object</b> whose tiled clones to remove."
 msgstr "Select <b>one object</b> whose tiled clones to remove."
 
 #: ../src/ui/dialog/clonetiler.cpp:2016
+#, fuzzy
+#| msgid "Delete tiled clones"
+msgctxt "Undo"
 msgid "Delete tiled clones"
 msgstr "Delete tiled clones"
 
@@ -24343,6 +24861,9 @@ msgid "<small>Creating tiled clones...</small>"
 msgstr "<small>Creating tiled clones...</small>"
 
 #: ../src/ui/dialog/clonetiler.cpp:2458
+#, fuzzy
+#| msgid "Create tiled clones"
+msgctxt "Undo"
 msgid "Create tiled clones"
 msgstr "Create tiled clones"
 
@@ -24370,18 +24891,30 @@ msgstr ""
 "Colour: <b>%1</b>; <b>Click</b> to set fill, <b>Shift+click</b> to set stroke"
 
 #: ../src/ui/dialog/color-item.cpp:330
+#, fuzzy
+#| msgid "Set stroke color to none"
+msgctxt "Undo"
 msgid "Set stroke color to none"
 msgstr "Set stroke colour to none"
 
 #: ../src/ui/dialog/color-item.cpp:330
+#, fuzzy
+#| msgid "Set fill color to none"
+msgctxt "Undo"
 msgid "Set fill color to none"
 msgstr "Set fill colour to none"
 
 #: ../src/ui/dialog/color-item.cpp:333 ../src/ui/dialog/color-item.cpp:339
+#, fuzzy
+#| msgid "Set stroke color from swatch"
+msgctxt "Undo"
 msgid "Set stroke color from swatch"
 msgstr "Set stroke colour from swatch"
 
 #: ../src/ui/dialog/color-item.cpp:333 ../src/ui/dialog/color-item.cpp:339
+#, fuzzy
+#| msgid "Set fill color from swatch"
+msgctxt "Undo"
 msgid "Set fill color from swatch"
 msgstr "Set fill colour from swatch"
 
@@ -24411,11 +24944,24 @@ msgstr "Pin Colour"
 msgid "Convert"
 msgstr "Convert"
 
+#: ../src/ui/dialog/color-item.cpp:429 ../src/ui/widget/paint-attribute.cpp:238
+#, fuzzy
+#| msgid "Delete swatch"
+msgctxt "Undo"
+msgid "Delete swatch"
+msgstr "Delete swatch"
+
 #: ../src/ui/dialog/color-item.cpp:465
+#, fuzzy
+#| msgid "Pin swatch"
+msgctxt "Undo"
 msgid "Pin swatch"
 msgstr "Pin swatch"
 
 #: ../src/ui/dialog/color-item.cpp:465
+#, fuzzy
+#| msgid "Unpin swatch"
+msgctxt "Undo"
 msgid "Unpin swatch"
 msgstr "Unpin swatch"
 
@@ -24720,63 +25266,110 @@ msgstr "License"
 
 #: ../src/ui/dialog/document-properties.cpp:309
 #: ../src/ui/toolbar/page-toolbar.cpp:389
+#, fuzzy
+#| msgid "Set page size"
+msgctxt "Undo"
 msgid "Set page size"
 msgstr "Set page size"
 
 #: ../src/ui/dialog/document-properties.cpp:320
+#, fuzzy
+#| msgid "Set viewbox position"
+msgctxt "Undo"
 msgid "Set viewbox position"
 msgstr "Set viewbox position"
 
 #: ../src/ui/dialog/document-properties.cpp:332
+#, fuzzy
+#| msgid "Set viewbox size"
+msgctxt "Undo"
 msgid "Set viewbox size"
 msgstr "Set viewbox size"
 
 #: ../src/ui/dialog/document-properties.cpp:384
+#, fuzzy
+#| msgid "Set page scale"
+msgctxt "Undo"
 msgid "Set page scale"
 msgstr "Set page scale"
 
 #: ../src/ui/dialog/document-properties.cpp:464
-#: ../src/ui/widget/page-properties.cpp:151
+#, fuzzy
+#| msgid "Desk color"
+msgctxt "Undo"
 msgid "Desk color"
 msgstr "Desk colour"
 
+#: ../src/ui/dialog/document-properties.cpp:467
+#, fuzzy
+#| msgid "Background color"
+msgctxt "Undo"
+msgid "Background color"
+msgstr "Background colour"
+
 #: ../src/ui/dialog/document-properties.cpp:470
+#, fuzzy
+#| msgid "Border color"
+msgctxt "Undo"
 msgid "Border color"
 msgstr "Border colour"
 
 #: ../src/ui/dialog/document-properties.cpp:513
+#, fuzzy
+#| msgid "Toggle checkerboard"
+msgctxt "Undo"
 msgid "Toggle checkerboard"
 msgstr "Toggle checkerboard"
 
 #: ../src/ui/dialog/document-properties.cpp:516
+#, fuzzy
+#| msgid "Toggle page border"
+msgctxt "Undo"
 msgid "Toggle page border"
 msgstr "Toggle page border"
 
 #: ../src/ui/dialog/document-properties.cpp:519
+#, fuzzy
+#| msgid "Toggle border on top"
+msgctxt "Undo"
 msgid "Toggle border on top"
 msgstr "Toggle border on top"
 
 #: ../src/ui/dialog/document-properties.cpp:522
+#, fuzzy
+#| msgid "Toggle page shadow"
+msgctxt "Undo"
 msgid "Toggle page shadow"
 msgstr "Toggle page shadow"
 
 #: ../src/ui/dialog/document-properties.cpp:525
+#, fuzzy
+#| msgid "Toggle anti-aliasing"
+msgctxt "Undo"
 msgid "Toggle anti-aliasing"
 msgstr "Toggle anti-aliasing"
 
 #: ../src/ui/dialog/document-properties.cpp:528
+#, fuzzy
+#| msgid "Toggle clip to page mode"
+msgctxt "Undo"
 msgid "Toggle clip to page mode"
 msgstr "Toggle clip to page mode"
 
 #: ../src/ui/dialog/document-properties.cpp:531
+#, fuzzy
+#| msgid "Toggle page label style"
+msgctxt "Undo"
 msgid "Toggle page label style"
 msgstr "Toggle page label style"
 
 #: ../src/ui/dialog/document-properties.cpp:534
+msgctxt "Undo"
 msgid "Toggle system coordinate Y axis orientation"
 msgstr ""
 
 #: ../src/ui/dialog/document-properties.cpp:537
+msgctxt "Undo"
 msgid "Toggle system coordinate origin correction"
 msgstr ""
 
@@ -24785,10 +25378,16 @@ msgid "<b>Guides</b>"
 msgstr "<b>Guides</b>"
 
 #: ../src/ui/dialog/document-properties.cpp:685
+#, fuzzy
+#| msgid "Link Color Profile"
+msgctxt "Undo"
 msgid "Link Color Profile"
 msgstr "Link Colour Profile"
 
 #: ../src/ui/dialog/document-properties.cpp:735
+#, fuzzy
+#| msgid "Remove linked color profile"
+msgctxt "Undo"
 msgid "Remove linked color profile"
 msgstr "Remove linked colour profile"
 
@@ -24866,6 +25465,9 @@ msgid "<b>License</b>"
 msgstr "<b>Licence</b>"
 
 #: ../src/ui/dialog/document-properties.cpp:1087
+#, fuzzy
+#| msgid "Add external script..."
+msgctxt "Undo"
 msgid "Add external script..."
 msgstr "Add external script..."
 
@@ -24878,18 +25480,30 @@ msgid "Select a script to load"
 msgstr "Select a script to load"
 
 #: ../src/ui/dialog/document-properties.cpp:1128
+#, fuzzy
+#| msgid "Add embedded script..."
+msgctxt "Undo"
 msgid "Add embedded script..."
 msgstr "Add embedded script..."
 
 #: ../src/ui/dialog/document-properties.cpp:1160
+#, fuzzy
+#| msgid "Remove external script"
+msgctxt "Undo"
 msgid "Remove external script"
 msgstr "Remove external script"
 
 #: ../src/ui/dialog/document-properties.cpp:1188
+#, fuzzy
+#| msgid "Remove embedded script"
+msgctxt "Undo"
 msgid "Remove embedded script"
 msgstr "Remove embedded script"
 
 #: ../src/ui/dialog/document-properties.cpp:1285
+#, fuzzy
+#| msgid "Edit embedded script"
+msgctxt "Undo"
 msgid "Edit embedded script"
 msgstr "Edit embedded script"
 
@@ -24902,6 +25516,9 @@ msgid "There are no grids defined."
 msgstr "There are no grids defined."
 
 #: ../src/ui/dialog/document-properties.cpp:1622
+#, fuzzy
+#| msgid "Create new grid"
+msgctxt "Undo"
 msgid "Create new grid"
 msgstr "Create new grid"
 
@@ -25085,20 +25702,32 @@ msgid "Number of lines"
 msgstr "Number of lines"
 
 #: ../src/ui/dialog/document-properties.cpp:1827
+#, fuzzy
+#| msgid "Change grid units"
+msgctxt "Undo"
 msgid "Change grid units"
 msgstr "Change grid units"
 
 #: ../src/ui/dialog/document-properties.cpp:1828
 #: ../src/ui/dialog/document-properties.cpp:1829
 #: ../src/ui/dialog/document-properties.cpp:1833
+#, fuzzy
+#| msgid "Change grid dimensions"
+msgctxt "Undo"
 msgid "Change grid dimensions"
 msgstr "Change grid dimensions"
 
 #: ../src/ui/dialog/document-properties.cpp:1830
+#, fuzzy
+#| msgid "Change grid color"
+msgctxt "Undo"
 msgid "Change grid color"
 msgstr "Change grid colour"
 
 #: ../src/ui/dialog/document-properties.cpp:1831
+#, fuzzy
+#| msgid "Change grid number of lines"
+msgctxt "Undo"
 msgid "Change grid number of lines"
 msgstr "Change grid number of lines"
 
@@ -25107,6 +25736,9 @@ msgid "Delete this grid"
 msgstr "Delete this grid"
 
 #: ../src/ui/dialog/document-properties.cpp:1864
+#, fuzzy
+#| msgid "Remove grid"
+msgctxt "Undo"
 msgid "Remove grid"
 msgstr "Remove grid"
 
@@ -25145,10 +25777,16 @@ msgid "Export Color Palette"
 msgstr "Export Colour Palette"
 
 #: ../src/ui/dialog/document-resources.cpp:190
+#, fuzzy
+#| msgid "Delete pattern"
+msgctxt "Undo"
 msgid "Delete pattern"
 msgstr "Delete pattern"
 
 #: ../src/ui/dialog/document-resources.cpp:195
+#, fuzzy
+#| msgid "Delete gradient"
+msgctxt "Undo"
 msgid "Delete gradient"
 msgstr "Delete gradient"
 
@@ -25241,6 +25879,9 @@ msgid "Style "
 msgstr "Style "
 
 #: ../src/ui/dialog/document-resources.cpp:1204
+#, fuzzy
+#| msgid "Edit object title"
+msgctxt "Undo"
 msgid "Edit object title"
 msgstr "Edit object title"
 
@@ -25297,6 +25938,9 @@ msgid "Format %1, Selection %2"
 msgstr "Format %1, Selection %2"
 
 #: ../src/ui/dialog/export-batch.cpp:875
+#, fuzzy
+#| msgid "Set Batch Export Options"
+msgctxt "Undo"
 msgid "Set Batch Export Options"
 msgstr "Set Batch Export Options"
 
@@ -25309,6 +25953,9 @@ msgid "Exporting %1 (%2 x %3)"
 msgstr "Exporting %1 (%2 x %3)"
 
 #: ../src/ui/dialog/export-single.cpp:781
+#, fuzzy
+#| msgid "Set Export Options"
+msgctxt "Undo"
 msgid "Set Export Options"
 msgstr "Set Export Options"
 
@@ -25547,6 +26194,9 @@ msgid "List of discrete values for a step function"
 msgstr "List of discrete values for a step function"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1259
+#, fuzzy
+#| msgid "New transfer function type"
+msgctxt "Undo"
 msgid "New transfer function type"
 msgstr "New transfer function type"
 
@@ -25607,6 +26257,9 @@ msgstr ""
 "cone. No light is projected outside this cone."
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1391
+#, fuzzy
+#| msgid "New light source"
+msgctxt "Undo"
 msgid "New light source"
 msgstr "New light source"
 
@@ -25633,10 +26286,16 @@ msgid "Select Filter Elements"
 msgstr "Select Filter Elements"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1584
+#, fuzzy
+#| msgid "Rename filter"
+msgctxt "Undo"
 msgid "Rename filter"
 msgstr "Rename filter"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1642
+#, fuzzy
+#| msgid "Apply filter"
+msgctxt "Undo"
 msgid "Apply filter"
 msgstr "Apply filter"
 
@@ -25646,10 +26305,16 @@ msgid "filter"
 msgstr "filter"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1769
+#, fuzzy
+#| msgid "Add filter"
+msgctxt "Undo"
 msgid "Add filter"
 msgstr "Add filter"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1824
+#, fuzzy
+#| msgid "Duplicate filter"
+msgctxt "Undo"
 msgid "Duplicate filter"
 msgstr "Duplicate filter"
 
@@ -25662,14 +26327,23 @@ msgid "Connections"
 msgstr "Connections"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2087
+#, fuzzy
+#| msgid "Remove filter primitive"
+msgctxt "Undo"
 msgid "Remove filter primitive"
 msgstr "Remove filter primitive"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2609
+#, fuzzy
+#| msgid "Remove merge node"
+msgctxt "Undo"
 msgid "Remove merge node"
 msgstr "Remove merge node"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2728
+#, fuzzy
+#| msgid "Reorder filter primitive"
+msgctxt "Undo"
 msgid "Reorder filter primitive"
 msgstr "Reorder filter primitive"
 
@@ -26171,14 +26845,23 @@ msgid "The starting number for the pseudo random number generator."
 msgstr "The starting number for the pseudo random number generator."
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3241
+#, fuzzy
+#| msgid "Add filter primitive"
+msgctxt "Undo"
 msgid "Add filter primitive"
 msgstr "Add filter primitive"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3263
+#, fuzzy
+#| msgid "Duplicate filter primitive"
+msgctxt "Undo"
 msgid "Duplicate filter primitive"
 msgstr "Duplicate filter primitive"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3316
+#, fuzzy
+#| msgid "Set filter primitive attribute"
+msgctxt "Undo"
 msgid "Set filter primitive attribute"
 msgstr "Set filter primitive attribute"
 
@@ -26480,6 +27163,9 @@ msgstr[0] "%1 object found"
 msgstr[1] "%1 objects found"
 
 #: ../src/ui/dialog/find.cpp:1013
+#, fuzzy
+#| msgid "Replace text or property"
+msgctxt "Undo"
 msgid "Replace text or property"
 msgstr "Replace text or property"
 
@@ -26584,6 +27270,9 @@ msgid "Load color palette"
 msgstr "Load colour palette"
 
 #: ../src/ui/dialog/grid-arrange-tab.cpp:254
+#, fuzzy
+#| msgid "Arrange in a grid"
+msgctxt "Undo"
 msgid "Arrange in a grid"
 msgstr "Arrange in a grid"
 
@@ -26680,10 +27369,16 @@ msgid "Move and/or rotate the guide relative to current settings"
 msgstr "Move and/or rotate the guide relative to current settings"
 
 #: ../src/ui/dialog/guides.cpp:96
+#, fuzzy
+#| msgid "Set guide properties"
+msgctxt "Undo"
 msgid "Set guide properties"
 msgstr "Set guide properties"
 
 #: ../src/ui/dialog/guides.cpp:154
+#, fuzzy
+#| msgid "Duplicate guide"
+msgctxt "Undo"
 msgid "Duplicate guide"
 msgstr "Duplicate guide"
 
@@ -30356,7 +31051,7 @@ msgid "Rendering"
 msgstr "Rendering"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:3128
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1376
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1380
 msgid "Edit"
 msgstr "Edit"
 
@@ -30901,7 +31596,17 @@ msgstr "Position Y (%s):"
 msgid "Layer name:"
 msgstr "Layer name:"
 
+#: ../src/ui/dialog/layer-properties.cpp:169
+#, fuzzy
+#| msgid "Move selection to layer"
+msgctxt "Undo"
+msgid "Move selection to layer"
+msgstr "Move selection to layer"
+
 #: ../src/ui/dialog/layer-properties.cpp:189
+#, fuzzy
+#| msgid "Rename layer"
+msgctxt "Undo"
 msgid "Rename layer"
 msgstr "Rename layer"
 
@@ -30939,10 +31644,16 @@ msgid "Add Live Path Effect"
 msgstr "Add Live Path Effect"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:326
+#, fuzzy
+#| msgid "Deactivate path effect"
+msgctxt "Undo"
 msgid "Deactivate path effect"
 msgstr "Deactivate path effect"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:326
+#, fuzzy
+#| msgid "Activate path effect"
+msgctxt "Undo"
 msgid "Activate path effect"
 msgstr "Activate path effect"
 
@@ -31060,22 +31771,37 @@ msgid "Drag to change position in path effects stack"
 msgstr "Drag to change position in path effects stack"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1008
+#, fuzzy
+#| msgid "Flatten path effect(s)"
+msgctxt "Undo"
 msgid "Flatten path effect(s)"
 msgstr "Flatten path effect(s)"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1030
+#, fuzzy
+#| msgid "Remove path effect"
+msgctxt "Undo"
 msgid "Remove path effect"
 msgstr "Remove path effect"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1130
+#, fuzzy
+#| msgid "Duplicate path effect"
+msgctxt "Undo"
 msgid "Duplicate path effect"
 msgstr "Duplicate path effect"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1132
+#, fuzzy
+#| msgid "Move path effect up"
+msgctxt "Undo"
 msgid "Move path effect up"
 msgstr "Move path effect up"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1134
+#, fuzzy
+#| msgid "Move path effect down"
+msgctxt "Undo"
 msgid "Move path effect down"
 msgstr "Move path effect down"
 
@@ -31136,6 +31862,9 @@ msgid "Cancel"
 msgstr "Cancel"
 
 #: ../src/ui/dialog/object-attributes.cpp:148
+#, fuzzy
+#| msgid "Removed live path effect"
+msgctxt "Undo"
 msgid "Removed live path effect"
 msgstr "Removed live path effect"
 
@@ -31166,14 +31895,23 @@ msgid "Actuate:"
 msgstr "Actuate:"
 
 #: ../src/ui/dialog/object-attributes.cpp:488
+#, fuzzy
+#| msgid "Set object ID"
+msgctxt "Undo"
 msgid "Set object ID"
 msgstr "Set object ID"
 
 #: ../src/ui/dialog/object-attributes.cpp:503
+#, fuzzy
+#| msgid "Set object title"
+msgctxt "Undo"
 msgid "Set object title"
 msgstr "Set object title"
 
 #: ../src/ui/dialog/object-attributes.cpp:512
+#, fuzzy
+#| msgid "Set object description"
+msgctxt "Undo"
 msgid "Set object description"
 msgstr "Set object description"
 
@@ -31192,15 +31930,16 @@ msgstr ""
 "small>"
 
 #: ../src/ui/dialog/object-attributes.cpp:710
-#: ../share/ui/object-properties.ui:341 ../share/ui/paint-attribute.ui:172
 #, fuzzy
 #| msgid "Add filter"
+msgctxt "Undo"
 msgid "Add blur filter"
 msgstr "Add filter"
 
 #: ../src/ui/dialog/object-attributes.cpp:719
 #, fuzzy
 #| msgid "Change blur/blend filter"
+msgctxt "Undo"
 msgid "Change blur filter"
 msgstr "Change blur/blend filter"
 
@@ -31218,20 +31957,36 @@ msgstr ""
 #: ../src/ui/dialog/object-attributes.cpp:980
 #: ../src/ui/dialog/object-attributes.cpp:991
 #: ../src/ui/dialog/object-attributes.cpp:1002
+#, fuzzy
+#| msgid "Change object attribute"
+msgctxt "Undo"
 msgid "Change object attribute"
 msgstr "Change object attribute"
 
 #: ../src/ui/dialog/object-attributes.cpp:1019
+#, fuzzy
+#| msgid "Set object label"
+msgctxt "Undo"
 msgid "Set object label"
 msgstr "Set object label"
 
 #: ../src/ui/dialog/object-attributes.cpp:1029
+#, fuzzy
+#| msgid "Lock object"
+msgctxt "Undo"
 msgid "Lock object"
 msgstr "Lock object"
 
 #: ../src/ui/dialog/object-attributes.cpp:1029
+#, fuzzy
+#| msgid "Unlock object"
+msgctxt "Undo"
 msgid "Unlock object"
 msgstr "Unlock object"
+
+#: ../src/ui/dialog/object-attributes.cpp:1091
+msgid "Anchor"
+msgstr "Anchor"
 
 #: ../src/ui/dialog/object-attributes.cpp:1128
 #, fuzzy
@@ -31242,16 +31997,23 @@ msgid ""
 msgstr "Selected objects only"
 
 #: ../src/ui/dialog/object-attributes.cpp:1227
+#, fuzzy
+#| msgid "Add fillet/chamfer effect"
+msgctxt "Undo"
 msgid "Add fillet/chamfer effect"
 msgstr "Add fillet/chamfer effect"
 
 #: ../src/ui/dialog/object-attributes.cpp:1323
 #, fuzzy
 #| msgid "Change node type"
+msgctxt "Undo"
 msgid "Change ellipse type"
 msgstr "Change node type"
 
 #: ../src/ui/dialog/object-attributes.cpp:1413
+#, fuzzy
+#| msgid "Change arc type"
+msgctxt "Undo"
 msgid "Change arc type"
 msgstr "Change arc type"
 
@@ -31279,6 +32041,9 @@ msgid "Nodes: "
 msgstr "Nodes: "
 
 #: ../src/ui/dialog/object-attributes.cpp:1920
+#, fuzzy
+#| msgid "Change path"
+msgctxt "Undo"
 msgid "Change path"
 msgstr "Change path"
 
@@ -31319,6 +32084,7 @@ msgstr ""
 #: ../src/ui/dialog/object-attributes.cpp:1987
 #, fuzzy
 #| msgid "Remove stroke"
+msgctxt "Undo"
 msgid "Removed style"
 msgstr "Remove stroke"
 
@@ -31367,6 +32133,7 @@ msgstr "Link to item"
 #: ../src/ui/dialog/object-attributes.cpp:2093
 #, fuzzy
 #| msgid "Transfer type:"
+msgctxt "Undo"
 msgid "Transferred style"
 msgstr "Transfer type:"
 
@@ -31388,6 +32155,13 @@ msgstr "Fill"
 msgid "Stroke widths"
 msgstr "Stroke width"
 
+#: ../src/ui/dialog/object-attributes.cpp:2214
+#, fuzzy
+#| msgid "Stroke width"
+msgctxt "Undo"
+msgid "stroke width"
+msgstr "Stroke width"
+
 #: ../src/ui/dialog/object-attributes.cpp:2225
 #, fuzzy
 #| msgid "Object"
@@ -31400,18 +32174,25 @@ msgstr[1] "Object"
 msgid "Defaults"
 msgstr "Defaults"
 
-#: ../src/ui/dialog/objects.cpp:853
-#: ../src/ui/widget/object-composite-settings.cpp:155
-#: ../src/ui/widget/selected-style.cpp:571
+#: ../src/ui/dialog/objects.cpp:853 ../src/ui/widget/selected-style.cpp:571
 #: ../src/ui/widget/selected-style.cpp:978
+#, fuzzy
+#| msgid "Change opacity"
+msgctxt "Undo"
 msgid "Change opacity"
 msgstr "Change opacity"
 
 #: ../src/ui/dialog/objects.cpp:890
+#, fuzzy
+#| msgid "Change blend mode"
+msgctxt "Undo"
 msgid "Change blend mode"
 msgstr "Change blend mode"
 
 #: ../src/ui/dialog/objects.cpp:1289 ../src/ui/dialog/objects.cpp:1666
+#, fuzzy
+#| msgid "Toggle item visibility"
+msgctxt "Undo"
 msgid "Toggle item visibility"
 msgstr "Toggle item visibility"
 
@@ -31420,10 +32201,16 @@ msgid "Highlight Color"
 msgstr "Highlight Colour"
 
 #: ../src/ui/dialog/objects.cpp:1344
+#, fuzzy
+#| msgid "Set item highlight color"
+msgctxt "Undo"
 msgid "Set item highlight color"
 msgstr "Set item highlight colour"
 
 #: ../src/ui/dialog/objects.cpp:1383 ../src/ui/dialog/objects.cpp:1670
+#, fuzzy
+#| msgid "Toggle item locking"
+msgctxt "Undo"
 msgid "Toggle item locking"
 msgstr "Toggle item locking"
 
@@ -31436,10 +32223,16 @@ msgstr ""
 "click to hide/lock all."
 
 #: ../src/ui/dialog/objects.cpp:1878
+#, fuzzy
+#| msgid "Rename object"
+msgctxt "Undo"
 msgid "Rename object"
 msgstr "Rename object"
 
 #: ../src/ui/dialog/objects.cpp:2066
+#, fuzzy
+#| msgid "Move items"
+msgctxt "Undo"
 msgid "Move items"
 msgstr "Move items"
 
@@ -31539,6 +32332,9 @@ msgid "No objects to arrange"
 msgstr "No objects found"
 
 #: ../src/ui/dialog/polar-arrange-tab.cpp:373
+#, fuzzy
+#| msgid "Arrange on ellipse"
+msgctxt "Undo"
 msgid "Arrange on ellipse"
 msgstr "Arrange on ellipse"
 
@@ -31591,6 +32387,9 @@ msgstr "Description"
 
 #: ../src/ui/dialog/selectorsdialog.cpp:584
 #: ../src/ui/dialog/styledialog.cpp:1029
+#, fuzzy
+#| msgid "Edited style element."
+msgctxt "Undo"
 msgid "Edited style element."
 msgstr "Edited style element."
 
@@ -31629,6 +32428,9 @@ msgid "<i>Checking...</i>"
 msgstr "<i>Checking...</i>"
 
 #: ../src/ui/dialog/spellcheck.cpp:536
+#, fuzzy
+#| msgid "Fix spelling"
+msgctxt "Undo"
 msgid "Fix spelling"
 msgstr "Fix spelling"
 
@@ -31678,78 +32480,87 @@ msgstr "Used in inline attributes"
 
 #: ../src/ui/dialog/svg-fonts-dialog.cpp:174
 #: ../src/ui/dialog/svg-fonts-dialog.cpp:244
+#, fuzzy
+#| msgid "Set SVG Font attribute"
+msgctxt "Undo"
 msgid "Set SVG Font attribute"
 msgstr "Set SVG Font attribute"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:324
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:327
+#, fuzzy
+#| msgid "Adjust kerning value"
+msgctxt "Undo"
 msgid "Adjust kerning value"
 msgstr "Adjust kerning value"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:774
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:778
 #: ../share/extensions/setup_typography_canvas.py:69
 msgid "ascender"
 msgstr "ascender"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:775
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:779
 #: ../share/extensions/setup_typography_canvas.py:70
 msgid "caps"
 msgstr "caps"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:776 ../share/ui/units.xml:162
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:780 ../share/ui/units.xml:162
 msgid "x-height"
 msgstr "x-height"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:777
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:781
 #: ../share/extensions/setup_typography_canvas.py:68
 msgid "baseline"
 msgstr "baseline"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:778
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:782
 #: ../share/extensions/setup_typography_canvas.py:72
 msgid "descender"
 msgstr "descender"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:799
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:803
+#, fuzzy
+#| msgid "Set up typography canvas"
+msgctxt "Undo"
 msgid "Set up typography canvas"
 msgstr "Set up typography canvas"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:831
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:835
 msgid "Font Attributes"
 msgstr "Font Attributes"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:832
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
 msgid "Horizontal advance X:"
 msgstr "Horizontal advance X:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:832
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
 msgid "Default glyph width for horizontal text"
 msgstr "Default glyph width for horizontal text"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:833
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
 msgid "Horizontal origin X:"
 msgstr "Horizontal origin X:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:833
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
 msgid "Default X-coordinate of the origin of a glyph (for horizontal text)"
 msgstr "Default X-coordinate of the origin of a glyph (for horizontal text)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:834
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
 msgid "Horizontal origin Y:"
 msgstr "Horizontal origin Y:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:834
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
 msgid "Default Y-coordinate of the origin of a glyph (for horizontal text)"
 msgstr "Default Y-coordinate of the origin of a glyph (for horizontal text)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:835
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
 msgid "Font face attributes"
 msgstr "Font face attributes"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
 msgid "Family name:"
 msgstr "Family name:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
 msgid ""
 "Name of the font as it appears in font selectors and css font-family "
 "properties"
@@ -31757,242 +32568,284 @@ msgstr ""
 "Name of the font as it appears in font selectors and css font-family "
 "properties"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
 #: ../share/extensions/setup_typography_canvas.inx:5
 msgid "Em-size:"
 msgstr "Em-size:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
 msgid ""
 "Display units per <italic>em</italic> (nominally width of 'M' character)"
 msgstr ""
 "Display units per <italic>em</italic> (nominally width of 'M' character)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
 #: ../share/extensions/setup_typography_canvas.inx:6
 msgid "Ascender:"
 msgstr "Ascender:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
 msgid ""
 "Amount of space taken up by ascenders like the tall line on the letter 'h'"
 msgstr ""
 "Amount of space taken up by ascenders like the tall line on the letter 'h'"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
 msgid "Caps height:"
 msgstr "Caps height:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
 msgid ""
 "The height of a capital letter above the baseline like the letter 'H' or 'I'"
 msgstr ""
 "The height of a capital letter above the baseline like the letter 'H' or 'I'"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
 msgid "x-height:"
 msgstr "x-height:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
 msgid ""
 "The height of a lower-case letter above the baseline like the letter 'x'"
 msgstr ""
 "The height of a lower-case letter above the baseline like the letter 'x'"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
 #: ../share/extensions/setup_typography_canvas.inx:9
 msgid "Descender:"
 msgstr "Descender:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
 msgid "Amount of space taken up by descenders like the tail on the letter 'g'"
 msgstr "Amount of space taken up by descenders like the tail on the letter 'g'"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:875
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:879
 msgid "Set up canvas"
 msgstr "Set up canvas"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1029
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1033
+#, fuzzy
+#| msgid "Add glyph"
+msgctxt "Undo"
 msgid "Add glyph"
 msgstr "Add glyph"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1072
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1112
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1076
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1116
 msgid "Select a <b>path</b> to define the curves of a glyph"
 msgstr "Select a <b>path</b> to define the curves of a glyph"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1080
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1120
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1084
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1124
 msgid "The selected object does not have a <b>path</b> description."
 msgstr "The selected object does not have a <b>path</b> description."
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1087
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1091
 msgid "No glyph selected in the SVGFonts dialog."
 msgstr "No glyph selected in the SVGFonts dialogue."
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1097
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1132
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1101
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1136
+#, fuzzy
+#| msgid "Set glyph curves"
+msgctxt "Undo"
 msgid "Set glyph curves"
 msgstr "Set glyph curves"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1144
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1148
+#, fuzzy
+#| msgid "Reset missing-glyph"
+msgctxt "Undo"
 msgid "Reset missing-glyph"
 msgstr "Reset missing-glyph"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1176
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1180
+#, fuzzy
+#| msgid "Edit glyph name"
+msgctxt "Undo"
 msgid "Edit glyph name"
 msgstr "Edit glyph name"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1191
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1195
+#, fuzzy
+#| msgid "Set glyph unicode"
+msgctxt "Undo"
 msgid "Set glyph unicode"
 msgstr "Set glyph unicode"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1210
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1214
+#, fuzzy
+#| msgid "Set glyph advance"
+msgctxt "Undo"
 msgid "Set glyph advance"
 msgstr "Set glyph advance"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1224
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1228
+#, fuzzy
+#| msgid "Remove font"
+msgctxt "Undo"
 msgid "Remove font"
 msgstr "Remove font"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1235
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1239
+#, fuzzy
+#| msgid "Remove glyph"
+msgctxt "Undo"
 msgid "Remove glyph"
 msgstr "Remove glyph"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1246
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1250
+#, fuzzy
+#| msgid "Remove kerning pair"
+msgctxt "Undo"
 msgid "Remove kerning pair"
 msgstr "Remove kerning pair"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1296
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1300
+#, fuzzy
+#| msgid "Toggle layer solo"
+msgctxt "Undo"
 msgid "Toggle layer solo"
 msgstr "Toggle layer solo"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1317
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
 msgid "From selection"
 msgstr "From selection"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1331
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1335
 msgid "Missing glyph"
 msgstr "Missing glyph"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1352
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
 msgid "Glyph"
 msgstr "Glyph"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1357
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1361
 msgid "Characters"
 msgstr "Characters"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1358
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1362
 msgid "Unicode"
 msgstr "Unicode"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1359
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1363
 msgid "Advance"
 msgstr "Advance"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1368
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1372
 msgid "Get curves"
 msgstr "Get curves"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1370
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1374
 msgid "Get curves from selection to replace current glyph"
 msgstr "Get curves from selection to replace current glyph"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1378
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
 msgid "Switch to a layer with the same name as current glyph"
 msgstr "Switch to a layer with the same name as current glyph"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1381
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1385
 msgid "Sort glyphs"
 msgstr "Sort glyphs"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1386
 msgid "Sort glyphs in Unicode order"
 msgstr "Sort glyphs in Unicode order"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1387
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1391
 msgid "Add new glyph"
 msgstr "Add new glyph"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1392
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1396
 msgid "Delete current glyph"
 msgstr "Delete current glyph"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1452
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1456
 msgid "Glyph list view"
 msgstr "Glyph list view"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1458
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1462
 msgid "Glyph grid view"
 msgstr "Glyph grid view"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1537
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1541
+#, fuzzy
+#| msgid "Add kerning pair"
+msgctxt "Undo"
 msgid "Add kerning pair"
 msgstr "Add kerning pair"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1541
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1545
 msgid "Add pair"
 msgstr "Add pair"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1544
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1548
 msgid "Remove pair"
 msgstr "Remove pair"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1548
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1552
 msgid "Select glyphs:"
 msgstr "Select glyphs:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1555
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1559
 msgid "First glyph"
 msgstr "First glyph"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1556
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1560
 msgid "Second glyph"
 msgstr "Second glyph"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1566
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1570
 msgid "Kerning value:"
 msgstr "Kerning value:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1633
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1637
+#, fuzzy
+#| msgid "Set font family"
+msgctxt "Undo"
 msgid "Set font family"
 msgstr "Set font family"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1642
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1646
 msgid "font"
 msgstr "font"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1656
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1660
+#, fuzzy
+#| msgid "Add font"
+msgctxt "Undo"
 msgid "Add font"
 msgstr "Add font"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1677
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1681
 msgid "_Fonts"
 msgstr "_Fonts"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1687
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1691
+#, fuzzy
+#| msgid "Set SVG font name"
+msgctxt "Undo"
 msgid "Set SVG font name"
 msgstr "Set SVG font name"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1695
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1699
 msgid "_Global settings"
 msgstr "_Global settings"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1696
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1700
 msgid "_Glyphs"
 msgstr "_Glyphs"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1697
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1701
 msgid "_Kerning"
 msgstr "_Kerning"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1713
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1714
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1717
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1718
 msgid "Sample text"
 msgstr "Sample text"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1718
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1722
 msgid "Preview text:"
 msgstr "Preview text:"
 
@@ -32032,6 +32885,9 @@ msgstr ""
 "or add a new symbol."
 
 #: ../src/ui/dialog/symbols.cpp:696
+#, fuzzy
+#| msgid "Group from symbol"
+msgctxt "Undo"
 msgid "Group from symbol"
 msgstr "Group from symbol"
 
@@ -32049,6 +32905,9 @@ msgstr "AaBbCcIiPpQq12369$€¢?.;/()"
 
 #: ../src/ui/dialog/text-edit.cpp:522 ../src/ui/dialog/text-edit.cpp:525
 #: ../src/ui/tools/text-tool.cpp:1431
+#, fuzzy
+#| msgid "Set text style"
+msgctxt "Undo"
 msgid "Set text style"
 msgstr "Set text style"
 
@@ -32268,6 +33127,9 @@ msgid "Transform matrix is singular, <b>not used</b>."
 msgstr "Transform matrix is singular, <b>not used</b>."
 
 #: ../src/ui/dialog/transformation.cpp:959
+#, fuzzy
+#| msgid "Edit transformation matrix"
+msgctxt "Undo"
 msgid "Edit transformation matrix"
 msgstr "Edit transformation matrix"
 
@@ -32296,50 +33158,74 @@ msgid "Vertical panel layout"
 msgstr "Vertical panel layout"
 
 #: ../src/ui/dialog/xml-tree.cpp:592
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgctxt "Undo History / XML Editor"
+#| msgid "Create new element node"
+msgctxt "Undo/XML Editor"
 msgid "Create new element node"
 msgstr "Create new element node"
 
 #: ../src/ui/dialog/xml-tree.cpp:607
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgctxt "Undo History / XML Editor"
+#| msgid "Create new text node"
+msgctxt "Undo/XML Editor"
 msgid "Create new text node"
 msgstr "Create new text node"
 
 #: ../src/ui/dialog/xml-tree.cpp:625
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Duplicate node"
+msgctxt "Undo/XML Editor"
 msgid "Duplicate node"
 msgstr "Duplicate node"
 
 #: ../src/ui/dialog/xml-tree.cpp:652
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Delete node"
+msgctxt "Undo/XML Editor"
 msgid "Delete node"
 msgstr "Delete node"
 
 #: ../src/ui/dialog/xml-tree.cpp:676
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Raise node"
+msgctxt "Undo/XML Editor"
 msgid "Raise node"
 msgstr "Raise node"
 
 #: ../src/ui/dialog/xml-tree.cpp:697
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Lower node"
+msgctxt "Undo/XML Editor"
 msgid "Lower node"
 msgstr "Lower node"
 
 #: ../src/ui/dialog/xml-tree.cpp:731
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Indent node"
+msgctxt "Undo/XML Editor"
 msgid "Indent node"
 msgstr "Indent node"
 
 #: ../src/ui/dialog/xml-tree.cpp:758
-msgctxt "Undo History / XML Editor"
+#, fuzzy
+#| msgid "Unindent node"
+msgctxt "Undo/XML Editor"
 msgid "Unindent node"
 msgstr "Unindent node"
 
 #: ../src/ui/drag-and-drop.cpp:238
+#, fuzzy
+#| msgid "Drop color on gradient"
+msgctxt "Undo"
 msgid "Drop color on gradient"
 msgstr "Drop colour on gradient"
 
 #: ../src/ui/drag-and-drop.cpp:278 ../src/ui/widget/selected-style.cpp:182
+#, fuzzy
+#| msgid "Drop color"
+msgctxt "Undo"
 msgid "Drop color"
 msgstr "Drop colour"
 
@@ -32348,14 +33234,23 @@ msgid "Could not parse SVG data"
 msgstr "Could not parse SVG data"
 
 #: ../src/ui/drag-and-drop.cpp:319
+#, fuzzy
+#| msgid "Drop SVG"
+msgctxt "Undo"
 msgid "Drop SVG"
 msgstr "Drop SVG"
 
 #: ../src/ui/drag-and-drop.cpp:334
+#, fuzzy
+#| msgid "Drop Symbol"
+msgctxt "Undo"
 msgid "Drop Symbol"
 msgstr "Drop Symbol"
 
 #: ../src/ui/drag-and-drop.cpp:351
+#, fuzzy
+#| msgid "Drop bitmap image"
+msgctxt "Undo"
 msgid "Drop bitmap image"
 msgstr "Drop bitmap image"
 
@@ -32377,6 +33272,9 @@ msgid "Replace"
 msgstr "Replace"
 
 #: ../src/ui/knot/knot-holder.cpp:197
+#, fuzzy
+#| msgid "Change handle"
+msgctxt "Undo"
 msgid "Change handle"
 msgstr "Change handle"
 
@@ -32874,13 +33772,14 @@ msgstr "Adjust the <b>offset distance</b>"
 
 #: ../src/ui/shape-editor-knotholders.cpp:2440
 #, fuzzy
+msgctxt "Undo"
 msgid "Modify textpath startOffset"
 msgstr "Adjust the <b>offset distance</b>"
 
 #: ../src/ui/shape-editor-knotholders.cpp:2461
-#: ../src/ui/widget/textpath-popover.cpp:78
 #, fuzzy
 #| msgid "Change text parameter"
+msgctxt "Undo"
 msgid "Change textpath side"
 msgstr "Change text parameter"
 
@@ -32929,15 +33828,23 @@ msgid "Select a filename for export"
 msgstr "Select a filename for export"
 
 #: ../src/ui/tool/curve-drag-point.cpp:133
+#, fuzzy
+#| msgid "Drag curve"
+msgctxt "Undo"
 msgid "Drag curve"
 msgstr "Drag curve"
 
 #: ../src/ui/tool/curve-drag-point.cpp:177
+#, fuzzy
+#| msgid "Remove segment"
+msgctxt "Undo"
 msgid "Remove segment"
 msgstr "Remove segment"
 
 #: ../src/ui/tool/curve-drag-point.cpp:181
-#: ../src/ui/tool/multi-path-manipulator.cpp:318
+#, fuzzy
+#| msgid "Straighten segments"
+msgctxt "Undo"
 msgid "Straighten segments"
 msgstr "Straighten segments"
 
@@ -33006,98 +33913,6 @@ msgstr ""
 "<b>Bezier segment</b>: drag to shape the segment, doubleclick to insert "
 "node, click to select (more: Alt, Shift, Ctrl+Alt)"
 
-#: ../src/ui/tool/multi-path-manipulator.cpp:310
-msgid "Retract handles"
-msgstr "Retract handles"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:310 ../src/ui/tool/node.cpp:374
-#: ../src/ui/tool/node.cpp:397
-msgid "Change node type"
-msgstr "Change node type"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:320
-msgid "Make segments curves"
-msgstr "Make segments curves"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:328
-#: ../src/ui/tool/multi-path-manipulator.cpp:342
-msgid "Add nodes"
-msgstr "Add nodes"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:334
-msgid "Add extremum nodes"
-msgstr "Add extremum nodes"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:349
-msgid "Duplicate nodes"
-msgstr "Duplicate nodes"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:357
-msgid "Copy nodes"
-msgstr "Copy nodes"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:420
-msgid "Join nodes"
-msgstr "Join nodes"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:427
-msgid "Break nodes"
-msgstr "Break nodes"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:442
-msgid "Delete nodes"
-msgstr "Delete nodes"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:807
-msgid "Move nodes"
-msgstr "Move nodes"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:810
-msgid "Move nodes horizontally"
-msgstr "Move nodes horizontally"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:814
-msgid "Move nodes vertically"
-msgstr "Move nodes vertically"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:818
-#: ../src/ui/tool/multi-path-manipulator.cpp:821
-msgid "Rotate nodes"
-msgstr "Rotate nodes"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:825
-#: ../src/ui/tool/multi-path-manipulator.cpp:831
-msgid "Scale nodes uniformly"
-msgstr "Scale nodes uniformly"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:828
-msgid "Scale nodes"
-msgstr "Scale nodes"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:835
-msgid "Scale nodes horizontally"
-msgstr "Scale nodes horizontally"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:839
-msgid "Scale nodes vertically"
-msgstr "Scale nodes vertically"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:843
-msgid "Skew nodes horizontally"
-msgstr "Skew nodes horizontally"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:847
-msgid "Skew nodes vertically"
-msgstr "Skew nodes vertically"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:851
-msgid "Flip nodes horizontally"
-msgstr "Flip nodes horizontally"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:854
-msgid "Flip nodes vertically"
-msgstr "Flip nodes vertically"
-
 #: ../src/ui/tool/node.cpp:336
 msgid "Corner node handle"
 msgstr "Corner node handle"
@@ -33113,6 +33928,13 @@ msgstr "Symmetric node handle"
 #: ../src/ui/tool/node.cpp:342
 msgid "Auto-smooth node handle"
 msgstr "Auto-smooth node handle"
+
+#: ../src/ui/tool/node.cpp:374 ../src/ui/tool/node.cpp:397
+#, fuzzy
+#| msgid "Change node type"
+msgctxt "Undo"
+msgid "Change node type"
+msgstr "Change node type"
 
 #: ../src/ui/tool/node.cpp:623
 msgctxt "Status line hint"
@@ -33348,34 +34170,6 @@ msgstr "Symmetric node"
 msgid "Auto-smooth node"
 msgstr "Auto-smooth node"
 
-#: ../src/ui/tool/path-manipulator.cpp:277
-msgid "Add node"
-msgstr "Add node"
-
-#: ../src/ui/tool/path-manipulator.cpp:951
-msgid "Scale handle"
-msgstr "Scale handle"
-
-#: ../src/ui/tool/path-manipulator.cpp:975
-msgid "Rotate handle"
-msgstr "Rotate handle"
-
-#: ../src/ui/tool/path-manipulator.cpp:1657 ../share/ui/dialog-xml.glade:61
-msgid "Delete node"
-msgstr "Delete node"
-
-#: ../src/ui/tool/path-manipulator.cpp:1665
-msgid "Cycle node type"
-msgstr "Cycle node type"
-
-#: ../src/ui/tool/path-manipulator.cpp:1680
-msgid "Drag handle"
-msgstr "Drag handle"
-
-#: ../src/ui/tool/path-manipulator.cpp:1689
-msgid "Retract handle"
-msgstr "Retract handle"
-
 #: ../src/ui/tool/transform-handle-set.cpp:188
 msgctxt "Transform handle tip"
 msgid "<b>Shift+Ctrl</b>: scale uniformly about the rotation center"
@@ -33496,20 +34290,29 @@ msgid "<b>Rotation center</b>: drag to change the origin of transforms"
 msgstr "<b>Rotation centre</b>: drag to change the origin of transforms"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:233
+#, fuzzy
+#| msgid "Ellipse: Change radius"
+msgctxt "Undo"
 msgid "Ellipse: Change radius"
 msgstr "Ellipse: Change radius"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:270
+#, fuzzy
+#| msgid "Arc: Change start/end"
+msgctxt "Undo"
 msgid "Arc: Change start/end"
 msgstr "Arc: Change start/end"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:318
+#, fuzzy
+#| msgid "Arc: Change arc type"
+msgctxt "Undo"
 msgid "Arc: Change arc type"
 msgstr "Arc: Change arc type"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:365 ../src/ui/toolbar/rect-toolbar.cpp:275
 #: ../src/ui/toolbar/spiral-toolbar.cpp:204
-#: ../src/ui/toolbar/star-toolbar.cpp:438 ../share/ui/toolbar-arc.ui:32
+#: ../src/ui/toolbar/star-toolbar.cpp:441 ../share/ui/toolbar-arc.ui:32
 #: ../share/ui/toolbar-gradient.ui:16 ../share/ui/toolbar-mesh.ui:22
 #: ../share/ui/toolbar-rect.ui:30 ../share/ui/toolbar-spiral.ui:26
 #: ../share/ui/toolbar-star.ui:44
@@ -33518,13 +34321,9 @@ msgstr "<b>New:</b>"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:365 ../src/ui/toolbar/rect-toolbar.cpp:275
 #: ../src/ui/toolbar/spiral-toolbar.cpp:204
-#: ../src/ui/toolbar/star-toolbar.cpp:438
+#: ../src/ui/toolbar/star-toolbar.cpp:441
 msgid "<b>Change:</b>"
 msgstr "<b>Change:</b>"
-
-#: ../src/ui/toolbar/box3d-toolbar.cpp:181
-msgid "3D Box: Change perspective (angle of infinite axis)"
-msgstr "3D Box: Change perspective (angle of infinite axis)"
 
 #: ../src/ui/toolbar/calligraphy-toolbar.cpp:93
 #: ../src/ui/toolbar/eraser-toolbar.cpp:73
@@ -33679,26 +34478,6 @@ msgstr "(wild waves and curls)"
 msgid "No preset"
 msgstr "No preset"
 
-#: ../src/ui/toolbar/connector-toolbar.cpp:177
-msgid "Set connector type: orthogonal"
-msgstr "Set connector type: orthogonal"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:177
-msgid "Set connector type: polyline"
-msgstr "Set connector type: polyline"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:213
-msgid "Change connector curvature"
-msgstr "Change connector curvature"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:254
-msgid "Change connector spacing"
-msgstr "Change connector spacing"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:272
-msgid "Arrange connector network"
-msgstr "Arrange connector network"
-
 #: ../src/ui/toolbar/eraser-toolbar.cpp:72
 msgid "(no width)"
 msgstr "(no width)"
@@ -33728,16 +34507,25 @@ msgid "No stops in gradient"
 msgstr "No stops in gradient"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:481
+#, fuzzy
+#| msgid "Assign gradient to object"
+msgctxt "Undo"
 msgid "Assign gradient to object"
 msgstr "Assign gradient to object"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:519
 #: ../src/ui/widget/gradient-editor.cpp:325
+#, fuzzy
+#| msgid "Set gradient repeat"
+msgctxt "Undo"
 msgid "Set gradient repeat"
 msgstr "Set gradient repeat"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:616
 #: ../src/ui/widget/gradient-editor.cpp:448
+#, fuzzy
+#| msgid "Change gradient stop offset"
+msgctxt "Undo"
 msgid "Change gradient stop offset"
 msgstr "Change gradient stop offset"
 
@@ -33811,6 +34599,9 @@ msgstr ""
 "For print: export to PDF."
 
 #: ../src/ui/toolbar/mesh-toolbar.cpp:381
+#, fuzzy
+#| msgid "Set mesh type"
+msgctxt "Undo"
 msgid "Set mesh type"
 msgstr "Set mesh type"
 
@@ -33828,6 +34619,9 @@ msgstr ""
 
 #: ../src/ui/toolbar/page-toolbar.cpp:160
 #: ../src/ui/toolbar/page-toolbar.cpp:319
+#, fuzzy
+#| msgid "Resize Page"
+msgctxt "Undo"
 msgid "Resize Page"
 msgstr "Resize Page"
 
@@ -33838,15 +34632,24 @@ msgid "Change page orientation"
 msgstr "Text: Change orientation"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:249
+#, fuzzy
+#| msgid "Relabel Page"
+msgctxt "Undo"
 msgid "Relabel Page"
 msgstr "Relabel Page"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:263
+#, fuzzy
+#| msgid "Edit page bleed"
+msgctxt "Undo"
 msgid "Edit page bleed"
 msgstr "Edit page bleed"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:278
 #: ../src/ui/toolbar/page-toolbar.cpp:296
+#, fuzzy
+#| msgid "Edit page margin"
+msgctxt "Undo"
 msgid "Edit page margin"
 msgstr "Edit page margin"
 
@@ -33911,10 +34714,16 @@ msgid "not rounded"
 msgstr "not rounded"
 
 #: ../src/ui/toolbar/rect-toolbar.cpp:231
+#, fuzzy
+#| msgid "Change rectangle"
+msgctxt "Undo"
 msgid "Change rectangle"
 msgstr "Change rectangle"
 
 #: ../src/ui/toolbar/select-toolbar.cpp:279
+#, fuzzy
+#| msgid "Transform by toolbar"
+msgctxt "Undo"
 msgid "Transform by toolbar"
 msgstr "Transform by toolbar"
 
@@ -34019,6 +34828,9 @@ msgid "starts near edge"
 msgstr "starts near edge"
 
 #: ../src/ui/toolbar/spiral-toolbar.cpp:174
+#, fuzzy
+#| msgid "Change spiral"
+msgctxt "Undo"
 msgid "Change spiral"
 msgstr "Change spiral"
 
@@ -34159,31 +34971,52 @@ msgstr "visibly randomised"
 msgid "strongly randomized"
 msgstr "strongly randomised"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:237
+#: ../src/ui/toolbar/star-toolbar.cpp:239
+#, fuzzy
+#| msgid "Make polygon"
+msgctxt "Undo"
 msgid "Make polygon"
 msgstr "Make polygon"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:237
+#: ../src/ui/toolbar/star-toolbar.cpp:239
+#, fuzzy
+#| msgid "Make star"
+msgctxt "Undo"
 msgid "Make star"
 msgstr "Make star"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:270
+#: ../src/ui/toolbar/star-toolbar.cpp:273
+#, fuzzy
+#| msgid "Star: Change number of corners"
+msgctxt "Undo"
 msgid "Star: Change number of corners"
 msgstr "Star: Change number of corners"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:310
+#: ../src/ui/toolbar/star-toolbar.cpp:313
+#, fuzzy
+#| msgid "Star: Change spoke ratio"
+msgctxt "Undo"
 msgid "Star: Change spoke ratio"
 msgstr "Star: Change spoke ratio"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:339
+#: ../src/ui/toolbar/star-toolbar.cpp:342
+#, fuzzy
+#| msgid "Star: Change rounding"
+msgctxt "Undo"
 msgid "Star: Change rounding"
 msgstr "Star: Change rounding"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:368
+#: ../src/ui/toolbar/star-toolbar.cpp:371
+#, fuzzy
+#| msgid "Star: Change randomization"
+msgctxt "Undo"
 msgid "Star: Change randomization"
 msgstr "Star: Change randomisation"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:416
+#: ../src/ui/toolbar/star-toolbar.cpp:419
+#, fuzzy
+#| msgid "Star: Reset to defaults"
+msgctxt "Undo"
 msgid "Star: Reset to defaults"
 msgstr "Star: Reset to defaults"
 
@@ -34227,7 +35060,7 @@ msgid "Font style"
 msgstr "Font style"
 
 #: ../src/ui/toolbar/text-toolbar.cpp:303
-#: ../src/ui/toolbar/text-toolbar.cpp:1575
+#: ../src/ui/toolbar/text-toolbar.cpp:1569
 #: ../src/ui/widget/font-selector.cpp:38 ../src/ui/widget/font-selector.cpp:232
 #: ../share/ui/font-list.glade:418 ../share/ui/font-list.glade:620
 #: ../share/ui/object-attributes.glade:768
@@ -34238,63 +35071,108 @@ msgstr "Font size"
 msgid "Font Size"
 msgstr "Font Size"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:507
+#: ../src/ui/toolbar/text-toolbar.cpp:503
+#, fuzzy
+#| msgid "Text: Change font family"
+msgctxt "Undo"
 msgid "Text: Change font family"
 msgstr "Text: Change font family"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:571
+#: ../src/ui/toolbar/text-toolbar.cpp:567
+#, fuzzy
+#| msgid "Text: Change font size"
+msgctxt "Undo"
 msgid "Text: Change font size"
 msgstr "Text: Change font size"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:602
+#: ../src/ui/toolbar/text-toolbar.cpp:596
+#, fuzzy
+#| msgid "Text: Change font style"
+msgctxt "Undo"
 msgid "Text: Change font style"
 msgstr "Text: Change font style"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:680
+#: ../src/ui/toolbar/text-toolbar.cpp:674
+#, fuzzy
+#| msgid "Text: Change superscript or subscript"
+msgctxt "Undo"
 msgid "Text: Change superscript or subscript"
 msgstr "Text: Change superscript or subscript"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:842
+#: ../src/ui/toolbar/text-toolbar.cpp:836
+#, fuzzy
+#| msgid "Text: Change alignment"
+msgctxt "Undo"
 msgid "Text: Change alignment"
 msgstr "Text: Change alignment"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:876
+#: ../src/ui/toolbar/text-toolbar.cpp:870
+#, fuzzy
+#| msgid "Text: Change writing mode"
+msgctxt "Undo"
 msgid "Text: Change writing mode"
 msgstr "Text: Change writing mode"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:911
+#: ../src/ui/toolbar/text-toolbar.cpp:905
+#, fuzzy
+#| msgid "Text: Change orientation"
+msgctxt "Undo"
 msgid "Text: Change orientation"
 msgstr "Text: Change orientation"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:942
+#: ../src/ui/toolbar/text-toolbar.cpp:936
+#, fuzzy
+#| msgid "Text: Change direction"
+msgctxt "Undo"
 msgid "Text: Change direction"
 msgstr "Text: Change direction"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1036
+#: ../src/ui/toolbar/text-toolbar.cpp:1030
+#, fuzzy
+#| msgid "Text: Change line-height"
+msgctxt "Undo"
 msgid "Text: Change line-height"
 msgstr "Text: Change line-height"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1254
+#: ../src/ui/toolbar/text-toolbar.cpp:1248
+#, fuzzy
+#| msgid "Text: Change line-height unit"
+msgctxt "Undo"
 msgid "Text: Change line-height unit"
 msgstr "Text: Change line-height unit"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1294
+#: ../src/ui/toolbar/text-toolbar.cpp:1288
+#, fuzzy
+#| msgid "Text: Change word-spacing"
+msgctxt "Undo"
 msgid "Text: Change word-spacing"
 msgstr "Text: Change word-spacing"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1319
+#: ../src/ui/toolbar/text-toolbar.cpp:1313
+#, fuzzy
+#| msgid "Text: Change letter-spacing"
+msgctxt "Undo"
 msgid "Text: Change letter-spacing"
 msgstr "Text: Change letter-spacing"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1349
+#: ../src/ui/toolbar/text-toolbar.cpp:1343
+#, fuzzy
+#| msgid "Text: Change dx (kern)"
+msgctxt "Undo"
 msgid "Text: Change dx (kern)"
 msgstr "Text: Change dx (kern)"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1377
+#: ../src/ui/toolbar/text-toolbar.cpp:1371
+#, fuzzy
+#| msgid "Text: Change dy"
+msgctxt "Undo"
 msgid "Text: Change dy"
 msgstr "Text: Change dy"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1405
+#: ../src/ui/toolbar/text-toolbar.cpp:1399
+#, fuzzy
+#| msgid "Text: Change rotate"
+msgctxt "Undo"
 msgid "Text: Change rotate"
 msgstr "Text: Change rotate"
 
@@ -34379,8 +35257,17 @@ msgstr ""
 "starting point"
 
 #: ../src/ui/tools/arc-tool.cpp:391
+#, fuzzy
+#| msgid "Create ellipse"
+msgctxt "Undo"
 msgid "Create ellipse"
 msgstr "Create ellipse"
+
+#: ../src/ui/tools/booleans-tool.cpp:107
+#, fuzzy
+msgctxt "Undo"
+msgid "Built Shapes"
+msgstr "All shapes"
 
 #: ../src/ui/tools/booleans-tool.cpp:116
 msgid "You must select some objects to use the Shape Builder tool."
@@ -34393,6 +35280,9 @@ msgstr "The Shape Builder requires regular shapes to be selected."
 #: ../src/ui/tools/box3d-tool.cpp:296 ../src/ui/tools/box3d-tool.cpp:302
 #: ../src/ui/tools/box3d-tool.cpp:308 ../src/ui/tools/box3d-tool.cpp:314
 #: ../src/ui/tools/box3d-tool.cpp:320 ../src/ui/tools/box3d-tool.cpp:326
+#, fuzzy
+#| msgid "Change perspective (angle of PLs)"
+msgctxt "Undo"
 msgid "Change perspective (angle of PLs)"
 msgstr "Change perspective (angle of PLs)"
 
@@ -34401,6 +35291,9 @@ msgid "<b>3D Box</b>; with <b>Shift</b> to extrude along the Z axis"
 msgstr "<b>3D Box</b>; with <b>Shift</b> to extrude along the Z axis"
 
 #: ../src/ui/tools/box3d-tool.cpp:506
+#, fuzzy
+#| msgid "Create 3D box"
+msgctxt "Undo"
 msgid "Create 3D box"
 msgstr "Create 3D box"
 
@@ -34427,6 +35320,9 @@ msgid "<b>Drawing</b> a calligraphic stroke"
 msgstr "<b>Drawing</b> a calligraphic stroke"
 
 #: ../src/ui/tools/calligraphic-tool.cpp:883
+#, fuzzy
+#| msgid "Draw calligraphic stroke"
+msgctxt "Undo"
 msgid "Draw calligraphic stroke"
 msgstr "Draw calligraphic stroke"
 
@@ -34439,10 +35335,16 @@ msgid "Connector endpoint drag cancelled."
 msgstr "Connector endpoint drag cancelled."
 
 #: ../src/ui/tools/connector-tool.cpp:712
+#, fuzzy
+#| msgid "Reroute connector"
+msgctxt "Undo"
 msgid "Reroute connector"
 msgstr "Reroute connector"
 
 #: ../src/ui/tools/connector-tool.cpp:856
+#, fuzzy
+#| msgid "Create connector"
+msgctxt "Undo"
 msgid "Create connector"
 msgstr "Create connector"
 
@@ -34462,15 +35364,24 @@ msgstr "<b>Connector endpoint</b>: drag to reroute or connect to new shapes"
 msgid "Select <b>at least one non-connector object</b>."
 msgstr "Select <b>at least one non-connector object</b>."
 
-#: ../src/ui/tools/connector-tool.cpp:1232 ../share/ui/toolbar-connector.ui:30
+#: ../src/ui/tools/connector-tool.cpp:1232
+#, fuzzy
+#| msgid "Make connectors avoid selected objects"
+msgctxt "Undo"
 msgid "Make connectors avoid selected objects"
 msgstr "Make connectors avoid selected objects"
 
-#: ../src/ui/tools/connector-tool.cpp:1233 ../share/ui/toolbar-connector.ui:45
+#: ../src/ui/tools/connector-tool.cpp:1233
+#, fuzzy
+#| msgid "Make connectors ignore selected objects"
+msgctxt "Undo"
 msgid "Make connectors ignore selected objects"
 msgstr "Make connectors ignore selected objects"
 
 #: ../src/ui/tools/dropper-tool.cpp:271
+#, fuzzy
+#| msgid "Set picked color"
+msgctxt "Undo"
 msgid "Set picked color"
 msgstr "Set picked colour"
 
@@ -34507,6 +35418,9 @@ msgid "<b>Drawing</b> an eraser stroke"
 msgstr "<b>Drawing</b> an eraser stroke"
 
 #: ../src/ui/tools/eraser-tool.cpp:426
+#, fuzzy
+#| msgid "Draw eraser stroke"
+msgctxt "Undo"
 msgid "Draw eraser stroke"
 msgstr "Draw eraser stroke"
 
@@ -34583,10 +35497,16 @@ msgstr ""
 "fill all of the area, undo, zoom out, and fill again."
 
 #: ../src/ui/tools/flood-tool.cpp:1004 ../src/ui/tools/flood-tool.cpp:1131
+#, fuzzy
+#| msgid "Fill bounded area"
+msgctxt "Undo"
 msgid "Fill bounded area"
 msgstr "Fill bounded area"
 
 #: ../src/ui/tools/flood-tool.cpp:1021
+#, fuzzy
+#| msgid "Set style on object"
+msgctxt "Undo"
 msgid "Set style on object"
 msgstr "Set style on object"
 
@@ -34603,6 +35523,9 @@ msgid "Closing path."
 msgstr "Closing path."
 
 #: ../src/ui/tools/freehand-base.cpp:797
+#, fuzzy
+#| msgid "Draw path"
+msgctxt "Undo"
 msgid "Draw path"
 msgstr "Draw path"
 
@@ -34611,6 +35534,9 @@ msgid "Creating single dot"
 msgstr "Creating single dot"
 
 #: ../src/ui/tools/freehand-base.cpp:930
+#, fuzzy
+#| msgid "Create single dot"
+msgctxt "Undo"
 msgid "Create single dot"
 msgstr "Create single dot"
 
@@ -34668,10 +35594,16 @@ msgstr[1] ""
 "<b>No</b> gradient handles selected out of %d on %d selected objects"
 
 #: ../src/ui/tools/gradient-tool.cpp:387
+#, fuzzy
+#| msgid "Simplify gradient"
+msgctxt "Undo"
 msgid "Simplify gradient"
 msgstr "Simplify gradient"
 
 #: ../src/ui/tools/gradient-tool.cpp:437
+#, fuzzy
+#| msgid "Create default gradient"
+msgctxt "Undo"
 msgid "Create default gradient"
 msgstr "Create default gradient"
 
@@ -34719,18 +35651,30 @@ msgid "Base"
 msgstr "Base"
 
 #: ../src/ui/tools/measure-tool.cpp:675
+#, fuzzy
+#| msgid "Add guides from measure tool"
+msgctxt "Undo"
 msgid "Add guides from measure tool"
 msgstr "Add guides from measure tool"
 
 #: ../src/ui/tools/measure-tool.cpp:690
+#, fuzzy
+#| msgid "Keep last measure on the canvas, for reference"
+msgctxt "Undo"
 msgid "Keep last measure on the canvas, for reference"
 msgstr "Keep last measure on the canvas, for reference"
 
 #: ../src/ui/tools/measure-tool.cpp:709
+#, fuzzy
+#| msgid "Convert measure to items"
+msgctxt "Undo"
 msgid "Convert measure to items"
 msgstr "Convert measure to items"
 
 #: ../src/ui/tools/measure-tool.cpp:752
+#, fuzzy
+#| msgid "Add global measure line"
+msgctxt "Undo"
 msgid "Add global measure line"
 msgstr "Add global measure line"
 
@@ -34853,38 +35797,65 @@ msgstr[0] "<b>No</b> mesh handles selected out of %d on %d selected object"
 msgstr[1] "<b>No</b> mesh handles selected out of %d on %d selected objects"
 
 #: ../src/ui/tools/mesh-tool.cpp:225
+#, fuzzy
+#| msgid "Split mesh row/column"
+msgctxt "Undo"
 msgid "Split mesh row/column"
 msgstr "Split mesh row/column"
 
 #: ../src/ui/tools/mesh-tool.cpp:312
+#, fuzzy
+#| msgid "Toggled mesh path type."
+msgctxt "Undo"
 msgid "Toggled mesh path type."
 msgstr "Toggled mesh path type."
 
 #: ../src/ui/tools/mesh-tool.cpp:317
+#, fuzzy
+#| msgid "Approximated arc for mesh side."
+msgctxt "Undo"
 msgid "Approximated arc for mesh side."
 msgstr "Approximated arc for mesh side."
 
 #: ../src/ui/tools/mesh-tool.cpp:322
+#, fuzzy
+#| msgid "Toggled mesh tensors."
+msgctxt "Undo"
 msgid "Toggled mesh tensors."
 msgstr "Toggled mesh tensors."
 
 #: ../src/ui/tools/mesh-tool.cpp:327
+#, fuzzy
+#| msgid "Smoothed mesh corner color."
+msgctxt "Undo"
 msgid "Smoothed mesh corner color."
 msgstr "Smoothed mesh corner colour."
 
 #: ../src/ui/tools/mesh-tool.cpp:332
+#, fuzzy
+#| msgid "Picked mesh corner color."
+msgctxt "Undo"
 msgid "Picked mesh corner color."
 msgstr "Picked mesh corner colour."
 
 #: ../src/ui/tools/mesh-tool.cpp:337
+#, fuzzy
+#| msgid "Inserted new row or column."
+msgctxt "Undo"
 msgid "Inserted new row or column."
 msgstr "Inserted new row or column."
 
 #: ../src/ui/tools/mesh-tool.cpp:399
+#, fuzzy
+#| msgid "Fit mesh inside bounding box"
+msgctxt "Undo"
 msgid "Fit mesh inside bounding box"
 msgstr "Fit mesh inside bounding box"
 
 #: ../src/ui/tools/mesh-tool.cpp:879
+#, fuzzy
+#| msgid "Create mesh"
+msgctxt "Undo"
 msgid "Create mesh"
 msgstr "Create mesh"
 
@@ -34962,7 +35933,7 @@ msgctxt "Node tool tip"
 msgid "Drag to select objects to edit"
 msgstr "Drag to select objects to edit"
 
-#: ../src/ui/tools/pages-tool.cpp:54 ../src/ui/tools/pages-tool.cpp:260
+#: ../src/ui/tools/pages-tool.cpp:54
 msgid "Resize page"
 msgstr "Resize page"
 
@@ -34978,8 +35949,36 @@ msgstr "Cyan offset"
 
 #: ../src/ui/tools/pages-tool.cpp:234
 #, fuzzy
+msgctxt "Undo"
 msgid "Move page offset"
 msgstr "Horizontal Offset"
+
+#: ../src/ui/tools/pages-tool.cpp:260
+#, fuzzy
+#| msgid "Resize page"
+msgctxt "Undo"
+msgid "Resize page"
+msgstr "Resize page"
+
+#: ../src/ui/tools/pages-tool.cpp:295
+#, fuzzy
+#| msgid "Edit page margin"
+msgctxt "Undo"
+msgid "Adjust page margin"
+msgstr "Edit page margin"
+
+#: ../src/ui/tools/pages-tool.cpp:412
+#, fuzzy
+msgctxt "Undo"
+msgid "Move page position"
+msgstr "Horizontal Offset"
+
+#: ../src/ui/tools/pages-tool.cpp:416
+#, fuzzy
+#| msgid "Create a new page"
+msgctxt "Undo"
+msgid "Create new drawn page"
+msgstr "Create a new page"
 
 #: ../src/ui/tools/pen-tool.cpp:146 ../src/ui/tools/pencil-tool.cpp:482
 msgid "Drawing cancelled"
@@ -35166,6 +36165,9 @@ msgstr ""
 "starting point"
 
 #: ../src/ui/tools/rect-tool.cpp:391
+#, fuzzy
+#| msgid "Create rectangle"
+msgctxt "Undo"
 msgid "Create rectangle"
 msgstr "Create rectangle"
 
@@ -35304,6 +36306,9 @@ msgstr ""
 "<b>Spiral</b>: radius %s, angle %.2f&#176;; with <b>Ctrl</b> to snap angle"
 
 #: ../src/ui/tools/spiral-tool.cpp:344
+#, fuzzy
+#| msgid "Create spiral"
+msgctxt "Undo"
 msgid "Create spiral"
 msgstr "Create spiral"
 
@@ -35353,14 +36358,23 @@ msgid "<b>Nothing selected!</b> Select objects to spray."
 msgstr "<b>Nothing selected!</b> Select objects to spray."
 
 #: ../src/ui/tools/spray-tool.cpp:1300
+#, fuzzy
+#| msgid "Spray with copies"
+msgctxt "Undo"
 msgid "Spray with copies"
 msgstr "Spray with copies"
 
 #: ../src/ui/tools/spray-tool.cpp:1303
+#, fuzzy
+#| msgid "Spray with clones"
+msgctxt "Undo"
 msgid "Spray with clones"
 msgstr "Spray with clones"
 
 #: ../src/ui/tools/spray-tool.cpp:1306
+#, fuzzy
+#| msgid "Spray in single path"
+msgctxt "Undo"
 msgid "Spray in single path"
 msgstr "Spray in single path"
 
@@ -35383,10 +36397,23 @@ msgstr ""
 "<b>Star</b>: radius %s, angle %.2f&#176;; with <b>Ctrl</b> to snap angle"
 
 #: ../src/ui/tools/star-tool.cpp:357
+#, fuzzy
+#| msgid "Create star"
+msgctxt "Undo"
 msgid "Create star"
 msgstr "Create star"
 
+#: ../src/ui/tools/text-tool.cpp:165
+#, fuzzy
+#| msgid "Delete text"
+msgctxt "Undo"
+msgid "Delete text"
+msgstr "Delete text"
+
 #: ../src/ui/tools/text-tool.cpp:277
+#, fuzzy
+#| msgid "Create text"
+msgctxt "Undo"
 msgid "Create text"
 msgstr "Create text"
 
@@ -35395,6 +36422,9 @@ msgid "Non-printable character"
 msgstr "Non-printable character"
 
 #: ../src/ui/tools/text-tool.cpp:317
+#, fuzzy
+#| msgid "Insert Unicode character"
+msgctxt "Undo"
 msgid "Insert Unicode character"
 msgstr "Insert Unicode character"
 
@@ -35429,6 +36459,9 @@ msgid "Flowed text is created."
 msgstr "Flowed text is created."
 
 #: ../src/ui/tools/text-tool.cpp:571
+#, fuzzy
+#| msgid "Create flowed text"
+msgctxt "Undo"
 msgid "Create flowed text"
 msgstr "Create flowed text"
 
@@ -35449,66 +36482,114 @@ msgid "No-break space"
 msgstr "No-break space"
 
 #: ../src/ui/tools/text-tool.cpp:710
+#, fuzzy
+#| msgid "Insert no-break space"
+msgctxt "Undo"
 msgid "Insert no-break space"
 msgstr "Insert no-break space"
 
 #: ../src/ui/tools/text-tool.cpp:759
+#, fuzzy
+#| msgid "Make bold"
+msgctxt "Undo"
 msgid "Make bold"
 msgstr "Make bold"
 
 #: ../src/ui/tools/text-tool.cpp:789
+#, fuzzy
+#| msgid "Make italic"
+msgctxt "Undo"
 msgid "Make italic"
 msgstr "Make italic"
 
 #: ../src/ui/tools/text-tool.cpp:832
+#, fuzzy
+#| msgid "New line"
+msgctxt "Undo"
 msgid "New line"
 msgstr "New line"
 
 #: ../src/ui/tools/text-tool.cpp:874
+#, fuzzy
+#| msgid "Backspace"
+msgctxt "Undo"
 msgid "Backspace"
 msgstr "Backspace"
 
 #: ../src/ui/tools/text-tool.cpp:927
+#, fuzzy
+#| msgid "Kern to the left"
+msgctxt "Undo"
 msgid "Kern to the left"
 msgstr "Kern to the left"
 
 #: ../src/ui/tools/text-tool.cpp:954
+#, fuzzy
+#| msgid "Kern to the right"
+msgctxt "Undo"
 msgid "Kern to the right"
 msgstr "Kern to the right"
 
 #: ../src/ui/tools/text-tool.cpp:981
+#, fuzzy
+#| msgid "Kern up"
+msgctxt "Undo"
 msgid "Kern up"
 msgstr "Kern up"
 
 #: ../src/ui/tools/text-tool.cpp:1008
+#, fuzzy
+#| msgid "Kern down"
+msgctxt "Undo"
 msgid "Kern down"
 msgstr "Kern down"
 
 #: ../src/ui/tools/text-tool.cpp:1092
-msgid "Rotate counterclockwise"
+#, fuzzy
+#| msgid "Rotate counterclockwise"
+msgctxt "Undo"
+msgid "Rotate counter-clockwise"
 msgstr "Rotate counterclockwise"
 
 #: ../src/ui/tools/text-tool.cpp:1113
+#, fuzzy
+#| msgid "Rotate clockwise"
+msgctxt "Undo"
 msgid "Rotate clockwise"
 msgstr "Rotate clockwise"
 
 #: ../src/ui/tools/text-tool.cpp:1131
+#, fuzzy
+#| msgid "Contract line spacing"
+msgctxt "Undo"
 msgid "Contract line spacing"
 msgstr "Contract line spacing"
 
 #: ../src/ui/tools/text-tool.cpp:1138
+#, fuzzy
+#| msgid "Contract letter spacing"
+msgctxt "Undo"
 msgid "Contract letter spacing"
 msgstr "Contract letter spacing"
 
 #: ../src/ui/tools/text-tool.cpp:1157
+#, fuzzy
+#| msgid "Expand line spacing"
+msgctxt "Undo"
 msgid "Expand line spacing"
 msgstr "Expand line spacing"
 
 #: ../src/ui/tools/text-tool.cpp:1164
+#, fuzzy
+#| msgid "Expand letter spacing"
+msgctxt "Undo"
 msgid "Expand letter spacing"
 msgstr "Expand letter spacing"
 
 #: ../src/ui/tools/text-tool.cpp:1299
+#, fuzzy
+#| msgid "Paste text"
+msgctxt "Undo"
 msgid "Paste text"
 msgstr "Paste text"
 
@@ -35788,54 +36869,93 @@ msgid "<b>Nothing selected!</b> Select objects to tweak."
 msgstr "<b>Nothing selected!</b> Select objects to tweak."
 
 #: ../src/ui/tools/tweak-tool.cpp:1102
+#, fuzzy
+#| msgid "Move tweak"
+msgctxt "Undo"
 msgid "Move tweak"
 msgstr "Move tweak"
 
 #: ../src/ui/tools/tweak-tool.cpp:1105
+#, fuzzy
+#| msgid "Move in/out tweak"
+msgctxt "Undo"
 msgid "Move in/out tweak"
 msgstr "Move in/out tweak"
 
 #: ../src/ui/tools/tweak-tool.cpp:1108
+#, fuzzy
+#| msgid "Move jitter tweak"
+msgctxt "Undo"
 msgid "Move jitter tweak"
 msgstr "Move jitter tweak"
 
 #: ../src/ui/tools/tweak-tool.cpp:1111
+#, fuzzy
+#| msgid "Scale tweak"
+msgctxt "Undo"
 msgid "Scale tweak"
 msgstr "Scale tweak"
 
 #: ../src/ui/tools/tweak-tool.cpp:1114
+#, fuzzy
+#| msgid "Rotate tweak"
+msgctxt "Undo"
 msgid "Rotate tweak"
 msgstr "Rotate tweak"
 
 #: ../src/ui/tools/tweak-tool.cpp:1117
+#, fuzzy
+#| msgid "Duplicate/delete tweak"
+msgctxt "Undo"
 msgid "Duplicate/delete tweak"
 msgstr "Duplicate/delete tweak"
 
 #: ../src/ui/tools/tweak-tool.cpp:1120
+#, fuzzy
+#| msgid "Push path tweak"
+msgctxt "Undo"
 msgid "Push path tweak"
 msgstr "Push path tweak"
 
 #: ../src/ui/tools/tweak-tool.cpp:1123
+#, fuzzy
+#| msgid "Shrink/grow path tweak"
+msgctxt "Undo"
 msgid "Shrink/grow path tweak"
 msgstr "Shrink/grow path tweak"
 
 #: ../src/ui/tools/tweak-tool.cpp:1126
+#, fuzzy
+#| msgid "Attract/repel path tweak"
+msgctxt "Undo"
 msgid "Attract/repel path tweak"
 msgstr "Attract/repel path tweak"
 
 #: ../src/ui/tools/tweak-tool.cpp:1129
+#, fuzzy
+#| msgid "Roughen path tweak"
+msgctxt "Undo"
 msgid "Roughen path tweak"
 msgstr "Roughen path tweak"
 
 #: ../src/ui/tools/tweak-tool.cpp:1132
+#, fuzzy
+#| msgid "Color paint tweak"
+msgctxt "Undo"
 msgid "Color paint tweak"
 msgstr "Colour paint tweak"
 
 #: ../src/ui/tools/tweak-tool.cpp:1135
+#, fuzzy
+#| msgid "Color jitter tweak"
+msgctxt "Undo"
 msgid "Color jitter tweak"
 msgstr "Colour jitter tweak"
 
 #: ../src/ui/tools/tweak-tool.cpp:1138
+#, fuzzy
+#| msgid "Blur tweak"
+msgctxt "Undo"
 msgid "Blur tweak"
 msgstr "Blur tweak"
 
@@ -35857,6 +36977,9 @@ msgid "Display options"
 msgstr "Display options"
 
 #: ../src/ui/widget/canvas-grid.cpp:657
+#, fuzzy
+#| msgid "Create guide"
+msgctxt "Undo"
 msgid "Create guide"
 msgstr "Create guide"
 
@@ -35952,6 +37075,13 @@ msgstr "Note:"
 msgid "Select a template"
 msgstr "Select a filter"
 
+#: ../src/ui/widget/entity-entry.cpp:129 ../src/ui/widget/entity-entry.cpp:203
+#, fuzzy
+#| msgid "Document license updated"
+msgctxt "Undo"
+msgid "Document metadata updated"
+msgstr "Document licence updated"
+
 #: ../src/ui/widget/export-lists.cpp:156
 msgid "Add Export"
 msgstr "Add Export"
@@ -35963,82 +37093,6 @@ msgstr "Suffix"
 #: ../src/ui/widget/export-lists.cpp:166 ../share/ui/page-properties.glade:78
 msgid "Format"
 msgstr "Format"
-
-#: ../src/ui/widget/fill-style.cpp:306 ../src/ui/widget/paint-attribute.cpp:316
-msgid "Change fill rule"
-msgstr "Change fill rule"
-
-#: ../src/ui/widget/fill-style.cpp:379 ../src/ui/widget/fill-style.cpp:458
-#: ../src/ui/widget/paint-attribute.cpp:352
-msgid "Set fill color"
-msgstr "Set fill colour"
-
-#: ../src/ui/widget/fill-style.cpp:379 ../src/ui/widget/fill-style.cpp:458
-#: ../src/ui/widget/paint-attribute.cpp:352
-msgid "Set stroke color"
-msgstr "Set stroke colour"
-
-#: ../src/ui/widget/fill-style.cpp:449 ../src/ui/widget/paint-attribute.cpp:304
-#: ../src/ui/widget/selected-style.cpp:282
-msgid "Remove fill"
-msgstr "Remove fill"
-
-#: ../src/ui/widget/fill-style.cpp:449 ../src/ui/widget/paint-attribute.cpp:304
-#: ../src/ui/widget/selected-style.cpp:290
-msgid "Remove stroke"
-msgstr "Remove stroke"
-
-#: ../src/ui/widget/fill-style.cpp:532 ../src/ui/widget/paint-attribute.cpp:394
-msgid "Set gradient on fill"
-msgstr "Set gradient on fill"
-
-#: ../src/ui/widget/fill-style.cpp:532 ../src/ui/widget/paint-attribute.cpp:394
-msgid "Set gradient on stroke"
-msgstr "Set gradient on stroke"
-
-#: ../src/ui/widget/fill-style.cpp:628 ../src/ui/widget/paint-attribute.cpp:406
-msgid "Set mesh on fill"
-msgstr "Set mesh on fill"
-
-#: ../src/ui/widget/fill-style.cpp:628 ../src/ui/widget/paint-attribute.cpp:406
-msgid "Set mesh on stroke"
-msgstr "Set mesh on stroke"
-
-#: ../src/ui/widget/fill-style.cpp:748 ../src/ui/widget/paint-attribute.cpp:370
-#: ../src/ui/widget/paint-attribute.cpp:382
-msgid "Set pattern on fill"
-msgstr "Set pattern on fill"
-
-#: ../src/ui/widget/fill-style.cpp:748 ../src/ui/widget/paint-attribute.cpp:370
-#: ../src/ui/widget/paint-attribute.cpp:382
-msgid "Set pattern on stroke"
-msgstr "Set pattern on stroke"
-
-#: ../src/ui/widget/fill-style.cpp:781 ../src/ui/widget/paint-attribute.cpp:467
-#: ../src/ui/widget/selected-style.cpp:67
-#: ../src/ui/widget/selected-style.cpp:298
-#: ../src/ui/widget/style-swatch.cpp:250
-msgid "Unset fill"
-msgstr "Unset fill"
-
-#: ../src/ui/widget/fill-style.cpp:781 ../src/ui/widget/paint-attribute.cpp:467
-#: ../src/ui/widget/selected-style.cpp:68
-#: ../src/ui/widget/selected-style.cpp:314
-#: ../src/ui/widget/style-swatch.cpp:250
-msgid "Unset stroke"
-msgstr "Unset stroke"
-
-#: ../src/ui/widget/fill-style.cpp:790
-#, fuzzy
-#| msgid "Set Fill"
-msgid "Set fill"
-msgstr "Set Fill"
-
-#: ../src/ui/widget/fill-style.cpp:790
-#, fuzzy
-#| msgid "Set Stroke"
-msgid "Set stroke"
-msgstr "Set Stroke"
 
 #: ../src/ui/widget/filter-effect-chooser.cpp:26
 msgctxt "BlendMode"
@@ -37199,8 +38253,18 @@ msgid "Reflected"
 msgstr "Reflected"
 
 #: ../src/ui/widget/gradient-editor.cpp:301
+#, fuzzy
+#| msgid "Rotate gradient"
+msgctxt "Undo"
 msgid "Rotate gradient"
 msgstr "Rotate gradient"
+
+#: ../src/ui/widget/gradient-editor.cpp:310
+#, fuzzy
+#| msgid "Reverse gradient"
+msgctxt "Undo"
+msgid "Reverse gradient"
+msgstr "Reverse gradient"
 
 #: ../src/ui/widget/gradient-selector.cpp:63
 #: ../src/ui/widget/gradient-selector.cpp:187
@@ -37219,12 +38283,20 @@ msgstr "Delete unused gradient"
 msgid "Edit gradient"
 msgstr "Edit gradient"
 
+#: ../src/ui/widget/gradient-selector.cpp:152
+#: ../share/ui/dialog-swatches.glade:129
+msgid "Delete swatch"
+msgstr "Delete swatch"
+
 #: ../src/ui/widget/gradient-selector.cpp:176
 #: ../src/ui/widget/paint-selector.cpp:154
 msgid "Swatch"
 msgstr "Swatch"
 
 #: ../src/ui/widget/gradient-selector.cpp:210
+#, fuzzy
+#| msgid "Rename gradient"
+msgctxt "Undo"
 msgid "Rename gradient"
 msgstr "Rename gradient"
 
@@ -37246,22 +38318,37 @@ msgid "Change Image"
 msgstr "Change Image"
 
 #: ../src/ui/widget/image-properties.cpp:74
+#, fuzzy
+#| msgid "Change image"
+msgctxt "Undo"
 msgid "Change image"
 msgstr "Change image"
 
 #: ../src/ui/widget/image-properties.cpp:88
+#, fuzzy
+#| msgid "Set image rendering option"
+msgctxt "Undo"
 msgid "Set image rendering option"
 msgstr "Set image rendering option"
 
 #: ../src/ui/widget/image-properties.cpp:96
+#, fuzzy
+#| msgid "Preserve image aspect ratio"
+msgctxt "Undo"
 msgid "Preserve image aspect ratio"
 msgstr "Preserve image aspect ratio"
 
 #: ../src/ui/widget/image-properties.cpp:145
+#, fuzzy
+#| msgid "Embed image"
+msgctxt "Undo"
 msgid "Embed image"
 msgstr "Embed image"
 
 #: ../src/ui/widget/image-properties.cpp:159
+#, fuzzy
+#| msgid "Set image DPI"
+msgctxt "Undo"
 msgid "Set image DPI"
 msgstr "Set image DPI"
 
@@ -37294,18 +38381,30 @@ msgid "Lock or unlock current layer"
 msgstr "Lock or unlock current layer"
 
 #: ../src/ui/widget/layer-selector.cpp:208
+#, fuzzy
+#| msgid "Lock layer"
+msgctxt "Undo"
 msgid "Lock layer"
 msgstr "Lock layer"
 
 #: ../src/ui/widget/layer-selector.cpp:208
+#, fuzzy
+#| msgid "Unlock layer"
+msgctxt "Undo"
 msgid "Unlock layer"
 msgstr "Unlock layer"
 
 #: ../src/ui/widget/layer-selector.cpp:217
+#, fuzzy
+#| msgid "Hide layer"
+msgctxt "Undo"
 msgid "Hide layer"
 msgstr "Hide layer"
 
 #: ../src/ui/widget/layer-selector.cpp:217
+#, fuzzy
+#| msgid "Unhide layer"
+msgctxt "Undo"
 msgid "Unhide layer"
 msgstr "Unhide layer"
 
@@ -37319,6 +38418,9 @@ msgid "Other"
 msgstr "Other"
 
 #: ../src/ui/widget/licensor.cpp:71
+#, fuzzy
+#| msgid "Document license updated"
+msgctxt "Undo"
 msgid "Document license updated"
 msgstr "Document licence updated"
 
@@ -37394,14 +38496,6 @@ msgstr "Pick the saturation of the colour"
 msgid "lock hue angles for colors set"
 msgstr ""
 
-#: ../src/ui/widget/object-composite-settings.cpp:124
-msgid "Change blur/blend filter"
-msgstr "Change blur/blend filter"
-
-#: ../src/ui/widget/object-composite-settings.cpp:185
-msgid "Change isolation"
-msgstr "Change isolation"
-
 #. TRANSLATORS: "US" is an abbreviation for United States.
 #: ../src/ui/widget/page-properties.cpp:55
 msgid "US"
@@ -37420,6 +38514,10 @@ msgstr "Others"
 #: ../src/ui/widget/page-properties.cpp:150
 msgid "Border and shadow color"
 msgstr "Border and shadow colour"
+
+#: ../src/ui/widget/page-properties.cpp:151
+msgid "Desk color"
+msgstr "Desk colour"
 
 #: ../src/ui/widget/page-selector.cpp:32
 msgid "Move to previous page"
@@ -37448,154 +38546,283 @@ msgid "Stroke"
 msgstr "Stroke"
 
 #: ../src/ui/widget/paint-attribute.cpp:98
+#, fuzzy
+#| msgid "Hide object"
+msgctxt "Undo"
 msgid "Hide object"
 msgstr "Hide object"
 
 #: ../src/ui/widget/paint-attribute.cpp:98
+#, fuzzy
+#| msgid "Unhide object"
+msgctxt "Undo"
 msgid "Unhide object"
 msgstr "Unhide object"
 
 #: ../src/ui/widget/paint-attribute.cpp:219
-#: ../src/ui/widget/paint-attribute.cpp:228
+#: ../src/ui/widget/paint-attribute.cpp:231
 #, fuzzy
 #| msgid "Set mesh on fill"
+msgctxt "Undo"
 msgid "Set swatch on fill"
 msgstr "Set mesh on fill"
 
 #: ../src/ui/widget/paint-attribute.cpp:219
-#: ../src/ui/widget/paint-attribute.cpp:228
+#: ../src/ui/widget/paint-attribute.cpp:231
 #, fuzzy
 #| msgid "Set mesh on stroke"
+msgctxt "Undo"
 msgid "Set swatch on stroke"
 msgstr "Set mesh on stroke"
 
 #: ../src/ui/widget/paint-attribute.cpp:224
 #: ../src/ui/widget/swatch-selector.cpp:64
+#, fuzzy
+#| msgid "Change swatch color"
+msgctxt "Undo"
 msgid "Change swatch color"
 msgstr "Change swatch colour"
 
-#: ../src/ui/widget/paint-attribute.cpp:237
+#: ../src/ui/widget/paint-attribute.cpp:242
 #, fuzzy
 #| msgid "Pin swatch"
+msgctxt "Undo"
 msgid "Rename swatch"
 msgstr "Pin swatch"
 
-#: ../src/ui/widget/paint-attribute.cpp:269 ../share/ui/paint-inherit.ui:57
+#: ../src/ui/widget/paint-attribute.cpp:274 ../share/ui/paint-inherit.ui:57
 #, fuzzy
 #| msgid "Fill Paint"
 msgid "Fill paint"
 msgstr "Fill Paint"
 
-#: ../src/ui/widget/paint-attribute.cpp:269 ../share/ui/paint-inherit.ui:66
+#: ../src/ui/widget/paint-attribute.cpp:274 ../share/ui/paint-inherit.ui:66
 #, fuzzy
 #| msgid "Stroke _paint"
 msgid "Stroke paint"
 msgstr "Stroke _paint"
 
-#: ../src/ui/widget/paint-attribute.cpp:280
+#: ../src/ui/widget/paint-attribute.cpp:285
 #, fuzzy
 #| msgid "Add filter"
 msgid "Add fill"
 msgstr "Add filter"
 
-#: ../src/ui/widget/paint-attribute.cpp:280
+#: ../src/ui/widget/paint-attribute.cpp:285
 #, fuzzy
 #| msgid "Add stop"
 msgid "Add stroke"
 msgstr "Add stop"
 
-#: ../src/ui/widget/paint-attribute.cpp:281
+#: ../src/ui/widget/paint-attribute.cpp:286
 #, fuzzy
 #| msgctxt "Fill and stroke"
 #| msgid "No stroke"
 msgid "No stroke"
 msgstr "No stroke"
 
-#: ../src/ui/widget/paint-attribute.cpp:456
+#: ../src/ui/widget/paint-attribute.cpp:309
+#: ../src/ui/widget/selected-style.cpp:282
+#, fuzzy
+#| msgid "Remove fill"
+msgctxt "Undo"
+msgid "Remove fill"
+msgstr "Remove fill"
+
+#: ../src/ui/widget/paint-attribute.cpp:309
+#: ../src/ui/widget/selected-style.cpp:290
+#, fuzzy
+#| msgid "Remove stroke"
+msgctxt "Undo"
+msgid "Remove stroke"
+msgstr "Remove stroke"
+
+#: ../src/ui/widget/paint-attribute.cpp:321
+#, fuzzy
+#| msgid "Change fill rule"
+msgctxt "Undo"
+msgid "Change fill rule"
+msgstr "Change fill rule"
+
+#: ../src/ui/widget/paint-attribute.cpp:357
+#, fuzzy
+#| msgid "Set fill color"
+msgctxt "Undo"
+msgid "Set fill color"
+msgstr "Set fill colour"
+
+#: ../src/ui/widget/paint-attribute.cpp:357
+#, fuzzy
+#| msgid "Set stroke color"
+msgctxt "Undo"
+msgid "Set stroke color"
+msgstr "Set stroke colour"
+
+#: ../src/ui/widget/paint-attribute.cpp:375
+#: ../src/ui/widget/paint-attribute.cpp:387
+#, fuzzy
+#| msgid "Set pattern on fill"
+msgctxt "Undo"
+msgid "Set pattern on fill"
+msgstr "Set pattern on fill"
+
+#: ../src/ui/widget/paint-attribute.cpp:375
+#: ../src/ui/widget/paint-attribute.cpp:387
+#, fuzzy
+#| msgid "Set pattern on stroke"
+msgctxt "Undo"
+msgid "Set pattern on stroke"
+msgstr "Set pattern on stroke"
+
+#: ../src/ui/widget/paint-attribute.cpp:399
+#, fuzzy
+#| msgid "Set gradient on fill"
+msgctxt "Undo"
+msgid "Set gradient on fill"
+msgstr "Set gradient on fill"
+
+#: ../src/ui/widget/paint-attribute.cpp:399
+#, fuzzy
+#| msgid "Set gradient on stroke"
+msgctxt "Undo"
+msgid "Set gradient on stroke"
+msgstr "Set gradient on stroke"
+
+#: ../src/ui/widget/paint-attribute.cpp:411
+#, fuzzy
+#| msgid "Set mesh on fill"
+msgctxt "Undo"
+msgid "Set mesh on fill"
+msgstr "Set mesh on fill"
+
+#: ../src/ui/widget/paint-attribute.cpp:411
+#, fuzzy
+#| msgid "Set mesh on stroke"
+msgctxt "Undo"
+msgid "Set mesh on stroke"
+msgstr "Set mesh on stroke"
+
+#: ../src/ui/widget/paint-attribute.cpp:461
 #, fuzzy
 #| msgid "Invert fill"
+msgctxt "Undo"
 msgid "Inherit fill"
 msgstr "Invert fill"
 
-#: ../src/ui/widget/paint-attribute.cpp:456
+#: ../src/ui/widget/paint-attribute.cpp:461
 #, fuzzy
 #| msgid "Invert stroke"
+msgctxt "Undo"
 msgid "Inherit stroke"
 msgstr "Invert stroke"
 
-#: ../src/ui/widget/paint-attribute.cpp:492
+#: ../src/ui/widget/paint-attribute.cpp:472
+#: ../src/ui/widget/selected-style.cpp:298
+#, fuzzy
+#| msgid "Unset fill"
+msgctxt "Undo"
+msgid "Unset fill"
+msgstr "Unset fill"
+
+#: ../src/ui/widget/paint-attribute.cpp:472
+#: ../src/ui/widget/selected-style.cpp:314
+#, fuzzy
+#| msgid "Unset stroke"
+msgctxt "Undo"
+msgid "Unset stroke"
+msgstr "Unset stroke"
+
+#: ../src/ui/widget/paint-attribute.cpp:497
 #, fuzzy
 #| msgid "Fill opacity:"
+msgctxt "Undo"
 msgid "Set fill opacity"
 msgstr "Fill opacity:"
 
-#: ../src/ui/widget/paint-attribute.cpp:492
+#: ../src/ui/widget/paint-attribute.cpp:497
 #, fuzzy
 #| msgid "Stroke opacity:"
+msgctxt "Undo"
 msgid "Set stroke opacity"
 msgstr "Stroke opacity:"
 
-#: ../src/ui/widget/paint-attribute.cpp:628
+#: ../src/ui/widget/paint-attribute.cpp:633
 #, fuzzy
 #| msgid "Set markers"
+msgctxt "Undo"
 msgid "Set marker"
 msgstr "Set markers"
 
-#: ../src/ui/widget/paint-attribute.cpp:660
+#: ../src/ui/widget/paint-attribute.cpp:665
 #: ../src/ui/widget/stroke-style.cpp:985
+#, fuzzy
+#| msgid "Set stroke width"
+msgctxt "Undo"
 msgid "Set stroke width"
 msgstr "Set stroke width"
 
-#: ../src/ui/widget/paint-attribute.cpp:674
+#: ../src/ui/widget/paint-attribute.cpp:679
 #, fuzzy
 #| msgid "Set stroke width"
+msgctxt "Undo"
 msgid "Set stroke unit"
 msgstr "Set stroke width"
 
-#: ../src/ui/widget/paint-attribute.cpp:696
+#: ../src/ui/widget/paint-attribute.cpp:701
 #: ../src/ui/widget/stroke-style.cpp:1098
+#, fuzzy
+#| msgid "Set stroke style"
+msgctxt "Undo"
 msgid "Set stroke style"
 msgstr "Set stroke style"
 
-#: ../src/ui/widget/paint-attribute.cpp:704
+#: ../src/ui/widget/paint-attribute.cpp:709
 #: ../src/ui/widget/stroke-style.cpp:1049
+#, fuzzy
+#| msgid "Set stroke miter"
+msgctxt "Undo"
 msgid "Set stroke miter"
 msgstr "Set stroke miter"
 
-#: ../src/ui/widget/paint-attribute.cpp:710
+#: ../src/ui/widget/paint-attribute.cpp:715
 #: ../src/ui/widget/selected-style.cpp:903
 #: ../src/ui/widget/stroke-style.cpp:257 ../src/ui/widget/style-swatch.cpp:259
 #: ../src/ui/widget/style-swatch.cpp:262
 msgid "Hairline"
 msgstr "Hairline"
 
-#: ../src/ui/widget/paint-attribute.cpp:758
+#: ../src/ui/widget/paint-attribute.cpp:763
 #, fuzzy
 #| msgid "Set stroke dash"
+msgctxt "Undo"
 msgid "Set stroke dash pattern"
 msgstr "Set stroke dash"
 
-#: ../src/ui/widget/paint-attribute.cpp:787
+#: ../src/ui/widget/paint-attribute.cpp:792
 #, fuzzy
 #| msgid "Global opacity"
+msgctxt "Undo"
 msgid "Clear opacity"
 msgstr "Global opacity"
 
-#: ../src/ui/widget/paint-attribute.cpp:787
+#: ../src/ui/widget/paint-attribute.cpp:792
 #, fuzzy
 #| msgid "Stroke opacity:"
+msgctxt "Undo"
 msgid "Set opacity"
 msgstr "Stroke opacity:"
 
-#: ../src/ui/widget/paint-attribute.cpp:804
+#: ../src/ui/widget/paint-attribute.cpp:809
 #, fuzzy
 #| msgid "Change blend mode"
+msgctxt "Undo"
 msgid "Clear blending mode"
 msgstr "Change blend mode"
 
-#: ../src/ui/widget/paint-attribute.cpp:804
+#: ../src/ui/widget/paint-attribute.cpp:809
 #, fuzzy
 #| msgid "Change blend mode"
+msgctxt "Undo"
 msgid "Set blending mode"
 msgstr "Change blend mode"
 
@@ -37876,6 +39103,7 @@ msgstr ""
 #: ../src/ui/widget/recolor-art.cpp:247
 #, fuzzy
 #| msgid "Change grid color"
+msgctxt "Undo"
 msgid "Change item color"
 msgstr "Change grid colour"
 
@@ -37887,15 +39115,18 @@ msgstr "<b>Flat colour</b>"
 
 #: ../src/ui/widget/recolor-art.cpp:429
 #, fuzzy
-#| msgid "Change swatch color"
-msgid "changed Item color"
-msgstr "Change swatch colour"
-
-#: ../src/ui/widget/recolor-art.cpp:429
-#, fuzzy
 #| msgid "Remove item"
+msgctxt "Undo"
 msgid "Recolor items"
 msgstr "Remove item"
+
+#: ../src/ui/widget/registered-widget.cpp:452
+#: ../src/ui/widget/registered-widget.cpp:463
+#, fuzzy
+#| msgid "Document cleanup"
+msgctxt "Undo"
+msgid "Document color changed"
+msgstr "Document cleanup"
 
 #: ../src/ui/widget/registered-widget.cpp:615
 msgid "Distance:"
@@ -37963,6 +39194,14 @@ msgstr "No stroke, middle-click for black stroke"
 #: ../src/ui/widget/selected-style.cpp:68 ../src/ui/widget/style-swatch.cpp:248
 msgid "<b>Unset</b>"
 msgstr "<b>Unset</b>"
+
+#: ../src/ui/widget/selected-style.cpp:67 ../src/ui/widget/style-swatch.cpp:250
+msgid "Unset fill"
+msgstr "Unset fill"
+
+#: ../src/ui/widget/selected-style.cpp:68 ../src/ui/widget/style-swatch.cpp:250
+msgid "Unset stroke"
+msgstr "Unset stroke"
 
 #: ../src/ui/widget/selected-style.cpp:69
 #: ../src/ui/widget/selected-style.cpp:70
@@ -38050,54 +39289,93 @@ msgstr "Fill:"
 
 #: ../src/ui/widget/selected-style.cpp:322
 #: ../src/ui/widget/selected-style.cpp:330
+#, fuzzy
+#| msgid "Make fill opaque"
+msgctxt "Undo"
 msgid "Make fill opaque"
 msgstr "Make fill opaque"
 
 #: ../src/ui/widget/selected-style.cpp:339
+#, fuzzy
+#| msgid "Apply last set color to fill"
+msgctxt "Undo"
 msgid "Apply last set color to fill"
 msgstr "Apply last set colour to fill"
 
 #: ../src/ui/widget/selected-style.cpp:348
+#, fuzzy
+#| msgid "Apply last set color to stroke"
+msgctxt "Undo"
 msgid "Apply last set color to stroke"
 msgstr "Apply last set colour to stroke"
 
 #: ../src/ui/widget/selected-style.cpp:356
+#, fuzzy
+#| msgid "Apply last selected color to fill"
+msgctxt "Undo"
 msgid "Apply last selected color to fill"
 msgstr "Apply last selected colour to fill"
 
 #: ../src/ui/widget/selected-style.cpp:364
+#, fuzzy
+#| msgid "Apply last selected color to stroke"
+msgctxt "Undo"
 msgid "Apply last selected color to stroke"
 msgstr "Apply last selected colour to stroke"
 
 #: ../src/ui/widget/selected-style.cpp:381
+#, fuzzy
+#| msgid "Invert fill"
+msgctxt "Undo"
 msgid "Invert fill"
 msgstr "Invert fill"
 
 #: ../src/ui/widget/selected-style.cpp:396
+#, fuzzy
+#| msgid "Invert stroke"
+msgctxt "Undo"
 msgid "Invert stroke"
 msgstr "Invert stroke"
 
 #: ../src/ui/widget/selected-style.cpp:405
+#, fuzzy
+#| msgid "White fill"
+msgctxt "Undo"
 msgid "White fill"
 msgstr "White fill"
 
 #: ../src/ui/widget/selected-style.cpp:414
+#, fuzzy
+#| msgid "White stroke"
+msgctxt "Undo"
 msgid "White stroke"
 msgstr "White stroke"
 
 #: ../src/ui/widget/selected-style.cpp:423
+#, fuzzy
+#| msgid "Black fill"
+msgctxt "Undo"
 msgid "Black fill"
 msgstr "Black fill"
 
 #: ../src/ui/widget/selected-style.cpp:432
+#, fuzzy
+#| msgid "Black stroke"
+msgctxt "Undo"
 msgid "Black stroke"
 msgstr "Black stroke"
 
 #: ../src/ui/widget/selected-style.cpp:472
+#, fuzzy
+#| msgid "Paste fill"
+msgctxt "Undo"
 msgid "Paste fill"
 msgstr "Paste fill"
 
 #: ../src/ui/widget/selected-style.cpp:472
+#, fuzzy
+#| msgid "Paste stroke"
+msgctxt "Undo"
 msgid "Paste stroke"
 msgstr "Paste stroke"
 
@@ -38160,6 +39438,9 @@ msgid "<b>Stroke Width</b>"
 msgstr "<b>Stroke Width</b>"
 
 #: ../src/ui/widget/selected-style.cpp:706
+#, fuzzy
+#| msgid "Change stroke width"
+msgctxt "Undo"
 msgid "Change stroke width"
 msgstr "Change stroke width"
 
@@ -38213,6 +39494,10 @@ msgid "100% (Opaque)"
 msgstr "100% (Opaque)"
 
 #: ../src/ui/widget/selected-style.cpp:1043
+#: ../src/ui/widget/selected-style.cpp:1093
+#, fuzzy
+#| msgid "Adjust alpha"
+msgctxt "Undo"
 msgid "Adjust alpha"
 msgstr "Adjust alpha"
 
@@ -38228,6 +39513,10 @@ msgstr ""
 "modifiers to adjust hue"
 
 #: ../src/ui/widget/selected-style.cpp:1050
+#: ../src/ui/widget/selected-style.cpp:1096
+#, fuzzy
+#| msgid "Adjust saturation"
+msgctxt "Undo"
 msgid "Adjust saturation"
 msgstr "Adjust saturation"
 
@@ -38243,6 +39532,10 @@ msgstr ""
 "modifiers to adjust hue"
 
 #: ../src/ui/widget/selected-style.cpp:1057
+#: ../src/ui/widget/selected-style.cpp:1099
+#, fuzzy
+#| msgid "Adjust lightness"
+msgctxt "Undo"
 msgid "Adjust lightness"
 msgstr "Adjust lightness"
 
@@ -38258,6 +39551,10 @@ msgstr ""
 "modifiers to adjust hue"
 
 #: ../src/ui/widget/selected-style.cpp:1064
+#: ../src/ui/widget/selected-style.cpp:1102
+#, fuzzy
+#| msgid "Adjust hue"
+msgctxt "Undo"
 msgid "Adjust hue"
 msgstr "Adjust hue"
 
@@ -38274,6 +39571,9 @@ msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:1167
 #: ../src/ui/widget/selected-style.cpp:1179
+#, fuzzy
+#| msgid "Adjust stroke width"
+msgctxt "Undo"
 msgid "Adjust stroke width"
 msgstr "Adjust stroke width"
 
@@ -38374,14 +39674,23 @@ msgid "End Markers are drawn on the last node of a path or shape"
 msgstr "End Markers are drawn on the last node of a path or shape"
 
 #: ../src/ui/widget/stroke-style.cpp:589
+#, fuzzy
+#| msgid "Set markers"
+msgctxt "Undo"
 msgid "Set markers"
 msgstr "Set markers"
 
 #: ../src/ui/widget/stroke-style.cpp:637
+#, fuzzy
+#| msgid "Remove hairline stroke"
+msgctxt "Undo"
 msgid "Remove hairline stroke"
 msgstr "Remove hairline stroke"
 
 #: ../src/ui/widget/stroke-style.cpp:1027
+#, fuzzy
+#| msgid "Set stroke dash"
+msgctxt "Undo"
 msgid "Set stroke dash"
 msgstr "Set stroke dash"
 
@@ -38497,12 +39806,14 @@ msgstr "Canvas orientation:"
 #: ../src/ui/widget/swatch-editor.cpp:53
 #, fuzzy
 #| msgid "Remove unused IDs"
+msgctxt "Undo"
 msgid "Removed unused swatches"
 msgstr "Remove unused IDs"
 
-#: ../src/ui/widget/swatch-editor.cpp:417 ../share/ui/dialog-swatches.glade:138
+#: ../src/ui/widget/swatch-editor.cpp:417
 #, fuzzy
 #| msgid "Import Pages"
+msgctxt "Undo"
 msgid "Import swatches"
 msgstr "Import Pages"
 
@@ -38540,11 +39851,6 @@ msgstr "New Document"
 #| msgid "User templates:"
 msgid "<new template>"
 msgstr "User templates:"
-
-#: ../src/ui/widget/textpath-popover.cpp:61
-#, fuzzy
-msgid "Update textpath startOffset"
-msgstr "Adjust the <b>offset distance</b>"
 
 #: ../src/util/font-collections.h:35
 msgid "Recently Used Fonts"
@@ -39234,14 +40540,23 @@ msgid "Symbols and Pictographs Extended-A"
 msgstr "Symbols and Pictographs Extended-A"
 
 #: ../src/vanishing-point.cpp:113
+#, fuzzy
+#| msgid "Split vanishing points"
+msgctxt "Undo"
 msgid "Split vanishing points"
 msgstr "Split vanishing points"
 
 #: ../src/vanishing-point.cpp:159
+#, fuzzy
+#| msgid "Merge vanishing points"
+msgctxt "Undo"
 msgid "Merge vanishing points"
 msgstr "Merge vanishing points"
 
 #: ../src/vanishing-point.cpp:226
+#, fuzzy
+#| msgid "3D box: Move vanishing point"
+msgctxt "Undo"
 msgid "3D box: Move vanishing point"
 msgstr "3D box: Move vanishing point"
 
@@ -39283,6 +40598,9 @@ msgstr[1] ""
 "with <b>Shift</b> to separate"
 
 #: ../src/widgets/sp-attribute-widget.cpp:222
+#, fuzzy
+#| msgid "Set attribute"
+msgctxt "Undo"
 msgid "Set attribute"
 msgstr "Set attribute"
 
@@ -39754,6 +41072,12 @@ msgstr "Load palette of colours or swatches"
 msgid "New swatch"
 msgstr "New swatch"
 
+#: ../share/ui/dialog-swatches.glade:138
+#, fuzzy
+#| msgid "Import Pages"
+msgid "Import swatches"
+msgstr "Import Pages"
+
 #: ../share/ui/dialog-swatches.glade:151
 msgid "Show colors with names"
 msgstr "Show colours with names"
@@ -40172,6 +41496,10 @@ msgstr "New text node"
 #: ../share/ui/dialog-xml.glade:52
 msgid "Duplicate node"
 msgstr "Duplicate node"
+
+#: ../share/ui/dialog-xml.glade:61
+msgid "Delete node"
+msgstr "Delete node"
 
 #: ../share/ui/dialog-xml.glade:70
 msgid "Unindent node"
@@ -40840,6 +42168,10 @@ msgstr "Orient along the path"
 msgid "Fixed specified angle"
 msgstr "Fixed specified angle"
 
+#: ../share/ui/marker-popup.glade:290
+msgid "Flip marker horizontally"
+msgstr "Flip marker horizontally"
+
 #: ../share/ui/marker-popup.glade:300
 #, fuzzy
 #| msgid "Fixed angle:"
@@ -41298,6 +42630,10 @@ msgstr "Show big page labels"
 msgid "Show the big page labels below the page border."
 msgstr "Show the big page labels below the page border."
 
+#: ../share/ui/page-properties.glade:876
+msgid "Clip to page"
+msgstr "Clip to page"
+
 #: ../share/ui/page-properties.glade:878
 msgid "Anything that is not on a page will not be displayed"
 msgstr "Anything that is not on a page will not be displayed"
@@ -41458,6 +42794,18 @@ msgstr "Align top edges of objects to bottom edge of anchor"
 #: ../share/ui/align-and-distribute.ui:392
 msgid "Align text anchors vertically"
 msgstr "Align text anchors vertically"
+
+#: ../share/ui/align-and-distribute.ui:413
+msgid "Align"
+msgstr "Align"
+
+#: ../share/ui/align-and-distribute.ui:635
+msgid "Distribute"
+msgstr "Distribute"
+
+#: ../share/ui/align-and-distribute.ui:777
+msgid "Rearrange"
+msgstr "Rearrange"
 
 #: ../share/ui/align-and-distribute.ui:801
 #, fuzzy
@@ -42151,6 +43499,14 @@ msgstr "_Lower"
 msgid "Lower to _Bottom"
 msgstr "Lower to _Bottom"
 
+#: ../share/ui/menus.ui:904
+msgid "Rotate 90° CW"
+msgstr "Rotate 90° CW"
+
+#: ../share/ui/menus.ui:910
+msgid "Rotate 90° CCW"
+msgstr "Rotate 90° CCW"
+
 #: ../share/ui/menus.ui:916
 msgid "Flip _Horizontal"
 msgstr "Flip _Horizontal"
@@ -42466,6 +43822,16 @@ msgstr "filter"
 #| msgid "Edit profile"
 msgid "Edit filter"
 msgstr "Edit profile"
+
+#: ../share/ui/object-properties.ui:333 ../share/ui/paint-attribute.ui:164
+msgid "Remove filter"
+msgstr "Remove filter"
+
+#: ../share/ui/object-properties.ui:341 ../share/ui/paint-attribute.ui:172
+#, fuzzy
+#| msgid "Add filter"
+msgid "Add blur filter"
+msgstr "Add filter"
 
 #. Title for "Live path effects". It should be kept short or else it will push content.
 #: ../share/ui/object-properties.ui:355
@@ -42905,6 +44271,14 @@ msgstr "Align and Distribute..."
 #: ../share/ui/toolbar-commands.ui:571
 msgid "Preferences..."
 msgstr "Preferences..."
+
+#: ../share/ui/toolbar-connector.ui:30
+msgid "Make connectors avoid selected objects"
+msgstr "Make connectors avoid selected objects"
+
+#: ../share/ui/toolbar-connector.ui:45
+msgid "Make connectors ignore selected objects"
+msgstr "Make connectors ignore selected objects"
 
 #: ../share/ui/toolbar-connector.ui:60
 msgid "Make connector orthogonal or polyline"
@@ -54484,6 +55858,243 @@ msgstr "Half of font height"
 msgid "Percentage"
 msgstr "Percentage"
 
+#~ msgid "Change gradient stop color"
+#~ msgstr "Change gradient stop colour"
+
+#~ msgid "Invert gradient colors"
+#~ msgstr "Invert gradient colours"
+
+#~ msgid "Fixup broken links"
+#~ msgstr "Fixup broken links"
+
+#~ msgid "Change bool parameter"
+#~ msgstr "Change bool parameter"
+
+#~ msgid "Change color button parameter"
+#~ msgstr "Change colour button parameter"
+
+#~ msgid "Change enumeration parameter"
+#~ msgstr "Change enumeration parameter"
+
+#~ msgid "Change font button parameter"
+#~ msgstr "Change font button parameter"
+
+#~ msgid "Change point parameter"
+#~ msgstr "Change point parameter"
+
+#~ msgid "Change random parameter"
+#~ msgstr "Change random parameter"
+
+#~ msgid "up"
+#~ msgstr "up"
+
+#~ msgid "down"
+#~ msgstr "down"
+
+#~ msgid "Change text parameter"
+#~ msgstr "Change text parameter"
+
+#~ msgid "Change togglebutton parameter"
+#~ msgstr "Change togglebutton parameter"
+
+#~ msgid "Change vector parameter"
+#~ msgstr "Change vector parameter"
+
+#~ msgid "Change unit parameter"
+#~ msgstr "Change unit parameter"
+
+#~ msgid "Toggle vanishing point"
+#~ msgstr "Toggle vanishing point"
+
+#~ msgid "Toggle multiple vanishing points"
+#~ msgstr "Toggle multiple vanishing points"
+
+#~ msgid "Set marker orientation"
+#~ msgstr "Set marker orientation"
+
+#~ msgid "Set marker size"
+#~ msgstr "Set marker size"
+
+#~ msgid "Set marker scale with stroke"
+#~ msgstr "Set marker scale with stroke"
+
+#~ msgid "Set marker offset"
+#~ msgstr "Set marker offset"
+
+#~ msgid "Set marker uniform scaling"
+#~ msgstr "Set marker uniform scaling"
+
+#, fuzzy
+#~| msgid "Stroke opacity:"
+#~ msgid "Set marker opacity"
+#~ msgstr "Stroke opacity:"
+
+#~ msgctxt "Undo action"
+#~ msgid "Raise"
+#~ msgstr "Raise"
+
+#~ msgctxt "Undo action"
+#~ msgid "Lower"
+#~ msgstr "Lower"
+
+#~ msgctxt "Action"
+#~ msgid "Clone"
+#~ msgstr "Clone"
+
+#~ msgid "Grow"
+#~ msgstr "Grow"
+
+#~ msgid "Shrink"
+#~ msgstr "Shrink"
+
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Duplicate node"
+#~ msgstr "Duplicate node"
+
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Delete node"
+#~ msgstr "Delete node"
+
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Raise node"
+#~ msgstr "Raise node"
+
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Lower node"
+#~ msgstr "Lower node"
+
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Indent node"
+#~ msgstr "Indent node"
+
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Unindent node"
+#~ msgstr "Unindent node"
+
+#~ msgid "Retract handles"
+#~ msgstr "Retract handles"
+
+#~ msgid "Make segments curves"
+#~ msgstr "Make segments curves"
+
+#~ msgid "Add nodes"
+#~ msgstr "Add nodes"
+
+#~ msgid "Add extremum nodes"
+#~ msgstr "Add extremum nodes"
+
+#~ msgid "Duplicate nodes"
+#~ msgstr "Duplicate nodes"
+
+#~ msgid "Copy nodes"
+#~ msgstr "Copy nodes"
+
+#~ msgid "Join nodes"
+#~ msgstr "Join nodes"
+
+#~ msgid "Break nodes"
+#~ msgstr "Break nodes"
+
+#~ msgid "Delete nodes"
+#~ msgstr "Delete nodes"
+
+#~ msgid "Move nodes"
+#~ msgstr "Move nodes"
+
+#~ msgid "Move nodes horizontally"
+#~ msgstr "Move nodes horizontally"
+
+#~ msgid "Move nodes vertically"
+#~ msgstr "Move nodes vertically"
+
+#~ msgid "Rotate nodes"
+#~ msgstr "Rotate nodes"
+
+#~ msgid "Scale nodes uniformly"
+#~ msgstr "Scale nodes uniformly"
+
+#~ msgid "Scale nodes"
+#~ msgstr "Scale nodes"
+
+#~ msgid "Scale nodes horizontally"
+#~ msgstr "Scale nodes horizontally"
+
+#~ msgid "Scale nodes vertically"
+#~ msgstr "Scale nodes vertically"
+
+#~ msgid "Skew nodes horizontally"
+#~ msgstr "Skew nodes horizontally"
+
+#~ msgid "Skew nodes vertically"
+#~ msgstr "Skew nodes vertically"
+
+#~ msgid "Flip nodes horizontally"
+#~ msgstr "Flip nodes horizontally"
+
+#~ msgid "Flip nodes vertically"
+#~ msgstr "Flip nodes vertically"
+
+#~ msgid "Add node"
+#~ msgstr "Add node"
+
+#~ msgid "Scale handle"
+#~ msgstr "Scale handle"
+
+#~ msgid "Rotate handle"
+#~ msgstr "Rotate handle"
+
+#~ msgid "Cycle node type"
+#~ msgstr "Cycle node type"
+
+#~ msgid "Drag handle"
+#~ msgstr "Drag handle"
+
+#~ msgid "Retract handle"
+#~ msgstr "Retract handle"
+
+#~ msgid "3D Box: Change perspective (angle of infinite axis)"
+#~ msgstr "3D Box: Change perspective (angle of infinite axis)"
+
+#~ msgid "Set connector type: orthogonal"
+#~ msgstr "Set connector type: orthogonal"
+
+#~ msgid "Set connector type: polyline"
+#~ msgstr "Set connector type: polyline"
+
+#~ msgid "Change connector curvature"
+#~ msgstr "Change connector curvature"
+
+#~ msgid "Change connector spacing"
+#~ msgstr "Change connector spacing"
+
+#~ msgid "Arrange connector network"
+#~ msgstr "Arrange connector network"
+
+#, fuzzy
+#~| msgid "Set Fill"
+#~ msgid "Set fill"
+#~ msgstr "Set Fill"
+
+#, fuzzy
+#~| msgid "Set Stroke"
+#~ msgid "Set stroke"
+#~ msgstr "Set Stroke"
+
+#~ msgid "Change blur/blend filter"
+#~ msgstr "Change blur/blend filter"
+
+#~ msgid "Change isolation"
+#~ msgstr "Change isolation"
+
+#, fuzzy
+#~| msgid "Change swatch color"
+#~ msgid "changed Item color"
+#~ msgstr "Change swatch colour"
+
+#, fuzzy
+#~ msgid "Update textpath startOffset"
+#~ msgstr "Adjust the <b>offset distance</b>"
+
 #~ msgid "All Effects"
 #~ msgstr "All Effects"
 
@@ -55810,9 +57421,6 @@ msgstr "Percentage"
 #~ msgid "Portable Network Graphic (*.png)"
 #~ msgstr "Portable Network Graphic (*.png)"
 
-#~ msgid "Move item down"
-#~ msgstr "Move item down"
-
 #~ msgid "(invalid UTF-8 string)"
 #~ msgstr "(invalid UTF-8 string)"
 
@@ -56689,10 +58297,6 @@ msgstr "Percentage"
 #, fuzzy
 #~ msgid "Align baselines of texts"
 #~ msgstr "Align baseline anchors of texts vertically"
-
-#, fuzzy
-#~ msgid "Commit Shape"
-#~ msgstr "All shapes"
 
 #, fuzzy
 #~ msgid "Cancel Shape"

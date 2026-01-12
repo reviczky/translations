@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-01-05 01:26+0000\n"
+"POT-Creation-Date: 2026-01-12 01:26+0000\n"
 "PO-Revision-Date: 2013-03-12 13:36+0530\n"
 "Last-Translator: \n"
 "Language-Team: gist\n"
@@ -7972,19 +7972,22 @@ msgid "Show or hide all dialogs"
 msgstr "হাংদোক্লবা দাইলোগ পুম্নমক উৎলো নত্রগা লোৎলো"
 
 #: ../src/actions/actions-edit-document.cpp:59
-#: ../src/actions/actions-edit-document.cpp:96
 #: ../src/selection-chemistry.cpp:4230
+#, fuzzy
+#| msgid "Fit Page to Drawing"
+msgctxt "Undo"
 msgid "Fit Page to Drawing"
 msgstr "দ্রোইংদা লামায় চাশিন্নহল্লো"
 
 #: ../src/actions/actions-edit-document.cpp:70
 #, fuzzy
+msgctxt "Undo"
 msgid "Changed default display unit"
 msgstr "দিফোল্ত গ্রেদিয়েন্ত শেমগৎলো"
 
 #: ../src/actions/actions-edit-document.cpp:79
-#: ../share/ui/page-properties.glade:876
 #, fuzzy
+msgctxt "Undo"
 msgid "Clip to page"
 msgstr "মথক্কী চিদাইশিং পরেং চান্নহল্লো"
 
@@ -7995,7 +7998,7 @@ msgctxt "Action Section"
 msgid "Edit Document"
 msgstr "দোকুমেন্ত সেভ তৌরো"
 
-#: ../src/actions/actions-edit-document.cpp:92 ../src/object/sp-guide.cpp:289
+#: ../src/actions/actions-edit-document.cpp:92
 #, fuzzy
 msgid "Create Guides Around the Current Page"
 msgstr "লামায়গী ময়াদা গাইদ পীরি"
@@ -8027,8 +8030,7 @@ msgstr "পুম্নমক্কী লোক হাংদোকউ"
 msgid "Toggle visibility of all guides in the document"
 msgstr "দোকুমেন্তদগী ওবজেক্ত পুম্নমক মুত্থৎলো"
 
-#: ../src/actions/actions-edit-document.cpp:95 ../src/object/sp-guide.cpp:301
-#: ../share/ui/menus.ui:345
+#: ../src/actions/actions-edit-document.cpp:95 ../share/ui/menus.ui:345
 #, fuzzy
 msgid "Delete All Guides"
 msgstr "গাইদ মুত্থৎলো"
@@ -8037,6 +8039,10 @@ msgstr "গাইদ মুত্থৎলো"
 #, fuzzy
 msgid "Delete all the guides in the document"
 msgstr "দোকুমেন্তদগী ওবজেক্ত পুম্নমক মুত্থৎলো"
+
+#: ../src/actions/actions-edit-document.cpp:96
+msgid "Fit Page to Drawing"
+msgstr "দ্রোইংদা লামায় চাশিন্নহল্লো"
 
 #: ../src/actions/actions-edit-document.cpp:96
 msgid "Fit the page to the drawing"
@@ -8068,7 +8074,7 @@ msgid "Edit"
 msgstr "_শেমদোকপা"
 
 #: ../src/actions/actions-edit-window.cpp:65
-#: ../src/selection-chemistry.cpp:1297 ../share/ui/toolbar-commands.ui:223
+#: ../share/ui/toolbar-commands.ui:223
 msgid "Paste"
 msgstr "নপশিনবা"
 
@@ -8095,8 +8101,9 @@ msgstr "মথংগী পাথ ইফেক্তকী পেরামিত
 msgid "Show next editable path effect parameter"
 msgstr "মথংগী শেমদোকপা য়াবা পাথ ইফেক্তকী পেরামিতর উৎলো"
 
-#: ../src/actions/actions-edit.cpp:164 ../src/actions/actions-edit.cpp:313
+#: ../src/actions/actions-edit.cpp:164
 #, fuzzy
+msgctxt "Undo"
 msgid "Duplicate and Transform"
 msgstr "নোদশিং দুপ্লিকেত শেম্মো"
 
@@ -8222,7 +8229,6 @@ msgid ""
 msgstr "শিল্লবা ওবজেক্তকী অৱাংবগা চান্ননবা খল্লবা ওবজেক্ত খুদিংমক ময়ুং ওইনা স্কেল তৌরো"
 
 #: ../src/actions/actions-edit.cpp:312 ../src/filter-enums.cpp:96
-#: ../src/selection-chemistry.cpp:597 ../src/selection-chemistry.cpp:601
 #: ../share/ui/dialog-livepatheffect-item.glade:7
 #: ../share/ui/toolbar-commands.ui:327
 msgid "Duplicate"
@@ -8231,6 +8237,11 @@ msgstr "দুপ্লিকেত"
 #: ../src/actions/actions-edit.cpp:312
 msgid "Duplicate Selected Objects"
 msgstr "খল্লবা ওবজেক্তশিং দুপ্লিকেত শেম্মো"
+
+#: ../src/actions/actions-edit.cpp:313
+#, fuzzy
+msgid "Duplicate and Transform"
+msgstr "নোদশিং দুপ্লিকেত শেম্মো"
 
 #: ../src/actions/actions-edit.cpp:313
 #, fuzzy
@@ -8293,8 +8304,7 @@ msgid ""
 "selected path"
 msgstr ""
 
-#: ../src/actions/actions-edit.cpp:320 ../src/selection-chemistry.cpp:379
-#: ../src/ui/dialog/color-item.cpp:369 ../src/ui/tools/text-tool.cpp:912
+#: ../src/actions/actions-edit.cpp:320 ../src/ui/dialog/color-item.cpp:369
 msgid "Delete"
 msgstr "মুত্থৎলো"
 
@@ -8335,12 +8345,12 @@ msgstr "খল্লবা ওবজেক্তশিংদগী পাথ _�
 msgid "Swap fill and stroke"
 msgstr "ফিল অমসুং স্ত্রোক হোংদোক-হোংজিন তৌরো"
 
-#: ../src/actions/actions-edit.cpp:324 ../src/selection-chemistry.cpp:4076
+#: ../src/actions/actions-edit.cpp:324
 #, fuzzy
 msgid "Swap fill and stroke of an object"
 msgstr "ফিল অমসুং স্ত্রোক হোংদোক-হোংজিন তৌরো"
 
-#: ../src/actions/actions-edit.cpp:325 ../src/selection-chemistry.cpp:4005
+#: ../src/actions/actions-edit.cpp:325
 msgid "Fit Page to Selection"
 msgstr "অখনবদা লামায় চাশিন্নহল্লো"
 
@@ -8348,8 +8358,7 @@ msgstr "অখনবদা লামায় চাশিন্নহল্লো"
 msgid "Fit the page to the current selection"
 msgstr "হৌজিক্কী অখনবা অসিদা লামায় চান্নহল্লো"
 
-#: ../src/actions/actions-edit.cpp:326 ../src/selection-chemistry.cpp:3695
-#: ../src/ui/widget/color-notebook.cpp:175
+#: ../src/actions/actions-edit.cpp:326 ../src/ui/widget/color-notebook.cpp:175
 #, fuzzy
 msgid "Chameleon Fill"
 msgstr "কেমিলিয়ন 1 "
@@ -8458,6 +8467,13 @@ msgid_plural "%s bytes added!"
 msgstr[0] ""
 msgstr[1] ""
 
+#: ../src/actions/actions-element-image.cpp:193
+#, fuzzy
+#| msgid "Images"
+msgctxt "Undo"
+msgid "Crop Images"
+msgstr "ইমেজশিং"
+
 #: ../src/actions/actions-element-image.cpp:195
 msgid "No images cropped!"
 msgstr ""
@@ -8508,7 +8524,7 @@ msgid "Select file(s) to import"
 msgstr "পুশিল্লক্কদবা ফাইল খল্লো"
 
 #: ../src/actions/actions-file-window.cpp:97
-#: ../src/actions/actions-file-window.cpp:154 ../src/file.cpp:705
+#: ../src/actions/actions-file-window.cpp:154
 #: ../src/ui/dialog/command-palette.cpp:215
 #: ../src/ui/dialog/inkscape-preferences.cpp:3146
 msgid "Import"
@@ -8516,6 +8532,7 @@ msgstr "পুশিল্লকপা"
 
 #: ../src/actions/actions-file-window.cpp:120
 #, fuzzy
+msgctxt "Undo"
 msgid "Clean up document"
 msgstr "দোকুমেন্ত সেভ তৌরো"
 
@@ -8653,6 +8670,7 @@ msgstr "দোকুমেন্ত ৱিন্দো অসি লোইশি
 
 #: ../src/actions/actions-file.cpp:90
 #, fuzzy
+msgctxt "Undo"
 msgid "Replace file contents"
 msgstr "ফোন্ত মহুৎ শিন্দোকউ"
 
@@ -8790,39 +8808,49 @@ msgstr "mni@beng"
 
 #: ../src/actions/actions-hide-lock.cpp:82
 #, fuzzy
+msgctxt "Undo"
 msgid "Unhid all objects in the current layer"
 msgstr "হৌজিক্কী লেয়রদা ওবজেক্ত পুম্নমক লোৎশিল্লনু"
 
 #: ../src/actions/actions-hide-lock.cpp:96
 #, fuzzy
+msgctxt "Undo"
 msgid "Unlocked all objects in the current layer"
 msgstr "হৌজিক্কী লেয়রদা ওবজেক্ত পুম্নমক্কী লোক হাংদোকউ"
 
 #: ../src/actions/actions-hide-lock.cpp:119
+#, fuzzy
+msgctxt "Undo"
 msgid "Unhid selected items and their descendents."
-msgstr ""
+msgstr "খল্লবা বিতমেপ(শিং) থ্রেসহোল্দ শেম্মো"
 
 #: ../src/actions/actions-hide-lock.cpp:142
+#, fuzzy
+msgctxt "Undo"
 msgid "Unlocked selected items and their descendents."
-msgstr ""
+msgstr "খল্লবা বিতমেপ(শিং) অসি মনুংদা শন্দোকই"
 
 #: ../src/actions/actions-hide-lock.cpp:165
 #, fuzzy
+msgctxt "Undo"
 msgid "Hid selected items."
 msgstr "খল্লবা ওবজেক্তশিং দুপ্লিকেত শেম্মো"
 
 #: ../src/actions/actions-hide-lock.cpp:165
 #, fuzzy
+msgctxt "Undo"
 msgid "Unhid selected items."
 msgstr "খল্লবা বিতমেপ(শিং) থ্রেসহোল্দ শেম্মো"
 
 #: ../src/actions/actions-hide-lock.cpp:189
 #, fuzzy
+msgctxt "Undo"
 msgid "Locked selected items."
 msgstr "খল্লবা ওবজেক্তশিং কাংলুপ শেম্মো"
 
 #: ../src/actions/actions-hide-lock.cpp:189
 #, fuzzy
+msgctxt "Undo"
 msgid "Unlocked selected items."
 msgstr "খল্লবা বিতমেপ(শিং) অসি মনুংদা শন্দোকই"
 
@@ -8913,7 +8941,10 @@ msgstr "খল্লবা ওবজেক্তশিংসি তেবল অ
 
 #: ../src/actions/actions-layer.cpp:64
 #: ../src/ui/dialog/layer-properties.cpp:160
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:500
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:502
+#, fuzzy
+#| msgid "Add layer"
+msgctxt "Undo"
 msgid "Add layer"
 msgstr "লেয়র হাপচিল্লো"
 
@@ -8923,6 +8954,9 @@ msgid "New layer created."
 msgstr "অনৌবা লেয়র শেমগৎলে."
 
 #: ../src/actions/actions-layer.cpp:76
+#, fuzzy
+#| msgid "Duplicate layer"
+msgctxt "Undo"
 msgid "Duplicate layer"
 msgstr "লেয়র দুপ্লিকেত শেম্মো"
 
@@ -8940,6 +8974,9 @@ msgid "No current layer."
 msgstr "করেন্ত লেয়র অমত্তা লৈতে"
 
 #: ../src/actions/actions-layer.cpp:128
+#, fuzzy
+#| msgid "Delete layer"
+msgctxt "Undo"
 msgid "Delete layer"
 msgstr "লেয়র মুত্থৎলো"
 
@@ -8949,35 +8986,44 @@ msgstr "মুত্থৎলবা লেয়র"
 
 #: ../src/actions/actions-layer.cpp:150
 #, fuzzy
+msgctxt "Undo"
 msgid "Hide all layers"
 msgstr "লেয়র লোৎশিল্লো"
 
 #: ../src/actions/actions-layer.cpp:158
 #, fuzzy
+msgctxt "Undo"
 msgid "Show all layers"
 msgstr "লেয়র পুম্নমক্তা খল্লো"
 
 #: ../src/actions/actions-layer.cpp:184 ../src/ui/dialog/objects.cpp:1274
 #, fuzzy
+msgctxt "Undo"
 msgid "Hide other layers"
 msgstr "লেয়র লোৎশিল্লো"
 
 #: ../src/actions/actions-layer.cpp:193
 #, fuzzy
+msgctxt "Undo"
 msgid "Lock all layers"
 msgstr "লেয়র লোক তৌরো"
 
 #: ../src/actions/actions-layer.cpp:201
 #, fuzzy
+msgctxt "Undo"
 msgid "Unlock all layers"
 msgstr "লেয়রগী লোক হাংদোকউ"
 
 #: ../src/actions/actions-layer.cpp:227 ../src/ui/dialog/objects.cpp:1368
 #, fuzzy
+msgctxt "Undo"
 msgid "Lock other layers"
 msgstr "লেয়র লোক তৌরো"
 
 #: ../src/actions/actions-layer.cpp:239
+#, fuzzy
+#| msgid "Switch to next layer"
+msgctxt "Undo"
 msgid "Switch to next layer"
 msgstr "মথংগী লেয়রদা চৎলো"
 
@@ -8990,6 +9036,9 @@ msgid "Cannot go past last layer."
 msgstr "অরোইবা লেয়রদগী চৎপা য়াদ্রে"
 
 #: ../src/actions/actions-layer.cpp:254
+#, fuzzy
+#| msgid "Switch to previous layer"
+msgctxt "Undo"
 msgid "Switch to previous layer"
 msgstr "মমাংগী লেয়রদা চৎলো"
 
@@ -9007,6 +9056,9 @@ msgid "Raised layer <b>%s</b>."
 msgstr "ৱাংখৎলবা লেয়র %s. "
 
 #: ../src/actions/actions-layer.cpp:306
+#, fuzzy
+#| msgid "Layer to top"
+msgctxt "Undo"
 msgid "Layer to top"
 msgstr "মথক্কী লেয়র"
 
@@ -9016,6 +9068,9 @@ msgid "Cannot move layer any further."
 msgstr "লেয়র মখাতানা মফম হোংলরোই.  "
 
 #: ../src/actions/actions-layer.cpp:337
+#, fuzzy
+#| msgid "Raise layer"
+msgctxt "Undo"
 msgid "Raise layer"
 msgstr "লেয়র থাংগৎলো"
 
@@ -9025,20 +9080,28 @@ msgid "Lowered layer <b>%s</b>."
 msgstr "নেমথরবা লেয়র %s. "
 
 #: ../src/actions/actions-layer.cpp:364
+#, fuzzy
+#| msgid "Lower layer"
+msgctxt "Undo"
 msgid "Lower layer"
 msgstr "লেয়র নেমথরো"
 
 #: ../src/actions/actions-layer.cpp:391
+#, fuzzy
+#| msgid "Layer to bottom"
+msgctxt "Undo"
 msgid "Layer to bottom"
 msgstr "মখাগী লেয়র"
 
 #: ../src/actions/actions-layer.cpp:414
 #, fuzzy
+msgctxt "Undo"
 msgid "Layer to group"
 msgstr "মথক্কী লেয়র"
 
 #: ../src/actions/actions-layer.cpp:433
 #, fuzzy
+msgctxt "Undo"
 msgid "Group to layer"
 msgstr "লেয়র দুপ্লিকেত শেম্মো"
 
@@ -9180,7 +9243,6 @@ msgid "Move Selection to Layer..."
 msgstr "খল্লবা অদু মথ_ক্কী লেয়রদা চৎলো"
 
 #: ../src/actions/actions-layer.cpp:494
-#: ../src/ui/dialog/layer-properties.cpp:169
 #, fuzzy
 msgid "Move selection to layer"
 msgstr "খল্লবা অদু মথ_ক্কী লেয়রদা চৎলো"
@@ -9311,24 +9373,31 @@ msgstr "খল্লবা নোদশিং ময়ুং ওইনা য়ে�
 
 #: ../src/actions/actions-object-align.cpp:267
 #: ../src/actions/actions-object-align.cpp:569
-#: ../share/ui/align-and-distribute.ui:413
+#, fuzzy
+#| msgid "Align"
+msgctxt "Undo"
 msgid "Align"
 msgstr "পরেং চান্নহনবা"
 
 #: ../src/actions/actions-object-align.cpp:386
 #: ../src/actions/actions-object-align.cpp:462
-#: ../share/ui/align-and-distribute.ui:635
+#, fuzzy
+#| msgid "Distribute"
+msgctxt "Undo"
 msgid "Distribute"
 msgstr "য়েন্থোকপা"
 
 #: ../src/actions/actions-object-align.cpp:730
-#: ../share/ui/align-and-distribute.ui:777
+#, fuzzy
+#| msgid "Rearrange"
+msgctxt "Undo"
 msgid "Rearrange"
 msgstr "অমুক হন্না শীন্দোকউ"
 
 #: ../src/actions/actions-object-align.cpp:765
-#: ../src/actions/actions-object-align.cpp:808
-#: ../share/ui/align-and-distribute.ui:845
+#, fuzzy
+#| msgid "Remove overlaps"
+msgctxt "Undo"
 msgid "Remove overlaps"
 msgstr "অমগা অমগা ননশিন্নবা লৌথোকউ"
 
@@ -9633,6 +9702,11 @@ msgstr ""
 "ওবজেক্তশিং অনক্লমপ তৌরো: চিদাই-অমদগী-চিদাই অমা ফাওবগী অরাপ্পা মান্নহন্নবা হোৎনরো"
 
 #: ../src/actions/actions-object-align.cpp:808
+#: ../share/ui/align-and-distribute.ui:845
+msgid "Remove overlaps"
+msgstr "অমগা অমগা ননশিন্নবা লৌথোকউ"
+
+#: ../src/actions/actions-object-align.cpp:808
 msgid ""
 "Remove overlaps between objects: requires two comma separated numbers "
 "(horizontal and vertical gaps)"
@@ -9664,49 +9738,73 @@ msgstr ""
 #: ../src/actions/actions-object.cpp:156
 #, fuzzy
 #| msgid "Align and distribute objects"
+msgctxt "Undo"
 msgid "Action remove attribute from objects"
 msgstr "ওবজেক্তশিং পরেং চান্নহল্লো অমসুং য়েংন্থোকউ"
 
 #: ../src/actions/actions-object.cpp:176
 #, fuzzy
+msgctxt "Undo"
 msgid "Action remove property from objects"
 msgstr "ওবজেক্ততগী ত্রান্সফোর্মেসনশিং লৌথোকউ"
 
 #: ../src/actions/actions-object.cpp:266
+#, fuzzy
+#| msgid "Set clipping path"
+msgctxt "Undo"
 msgid "Set clipping path"
 msgstr "ক্লিপিং পাথ সেত তৌরো"
 
 #: ../src/actions/actions-object.cpp:277
 #, fuzzy
+msgctxt "Undo"
 msgid "Set Inverse Clip(LPE)"
 msgstr "ফিল মথক মখা ওন্থোকউ"
 
 #: ../src/actions/actions-object.cpp:288
+#, fuzzy
+#| msgid "Release clipping path"
+msgctxt "Undo"
 msgid "Release clipping path"
 msgstr "ক্লিপিং পাথ থাদোকউ"
 
 #: ../src/actions/actions-object.cpp:306
+#, fuzzy
+#| msgid "Set mask"
+msgctxt "Undo"
 msgid "Set mask"
 msgstr "মাস্ক সেত তৌরো"
 
 #: ../src/actions/actions-object.cpp:317
+#, fuzzy
+msgctxt "Undo"
 msgid "Set Inverse Mask (LPE)"
-msgstr ""
+msgstr "ফিল মথক মখা ওন্থোকউ"
 
 #: ../src/actions/actions-object.cpp:328
+#, fuzzy
+#| msgid "Release mask"
+msgctxt "Undo"
 msgid "Release mask"
 msgstr "মাস্ক থাদোকউ"
 
 #: ../src/actions/actions-object.cpp:371
+#, fuzzy
+#| msgid "Flip horizontally"
+msgctxt "Undo"
 msgid "Flip horizontally"
 msgstr "মফৈ ওইনা ফ্লিপ তৌরো"
 
 #: ../src/actions/actions-object.cpp:394
+#, fuzzy
+#| msgid "Flip vertically"
+msgctxt "Undo"
 msgid "Flip vertically"
 msgstr "ময়ুং ওইনা ফ্লিপ তৌরো"
 
 #: ../src/actions/actions-object.cpp:422
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove Live Path Effect"
 msgstr "লাইভ পাথ ইফেক্ত লৌথোকউ"
 
@@ -9714,6 +9812,9 @@ msgstr "লাইভ পাথ ইফেক্ত লৌথোকউ"
 #: ../src/ui/dialog/livepatheffect-editor.cpp:490
 #: ../src/ui/dialog/livepatheffect-editor.cpp:498
 #: ../src/ui/dialog/object-attributes.cpp:135
+#, fuzzy
+#| msgid "Create and apply path effect"
+msgctxt "Undo"
 msgid "Create and apply path effect"
 msgstr "পাথকী ইফেক্ত শেমগৎলো অমসুং শিজিন্নরো"
 
@@ -10319,6 +10420,30 @@ msgstr ""
 msgid "Enter integer for PNG antialiasing level (0 (none) to 3 (best))"
 msgstr ""
 
+#: ../src/actions/actions-pages.cpp:30
+#, fuzzy
+msgctxt "Undo"
+msgid "New Automatic Page"
+msgstr "মথন্তা"
+
+#: ../src/actions/actions-pages.cpp:47 ../src/ui/tools/pages-tool.cpp:433
+#, fuzzy
+msgctxt "Undo"
+msgid "Delete Page"
+msgstr "গাইদ মুত্থৎলো"
+
+#: ../src/actions/actions-pages.cpp:65
+msgctxt "Undo"
+msgid "Shift Page Backwards"
+msgstr ""
+
+#: ../src/actions/actions-pages.cpp:75
+#, fuzzy
+#| msgid "Shift nodes"
+msgctxt "Undo"
+msgid "Shift Page Forwards"
+msgstr "নোদশিং মফম হোংদোকউ"
+
 #: ../src/actions/actions-pages.cpp:95
 #: ../src/actions/actions-selection-object.cpp:145
 #, fuzzy
@@ -10385,6 +10510,18 @@ msgstr "অনৌবা এলিমেন্তগী নোদ শেমগৎ
 msgid "Delete the selected page and center view on next page"
 msgstr ""
 
+#: ../src/actions/actions-paths.cpp:112
+#, fuzzy
+msgctxt "Undo"
+msgid "Fracture"
+msgstr "তেকচরশিং"
+
+#: ../src/actions/actions-paths.cpp:121
+#, fuzzy
+msgctxt "Undo"
+msgid "Flatten"
+msgstr "বেজিয়রশিং ইপাক পাকহল্লো"
+
 #: ../src/actions/actions-paths.cpp:244
 #, fuzzy
 #| msgid "Path"
@@ -10392,7 +10529,7 @@ msgctxt "Action Section"
 msgid "Path"
 msgstr "পাথ"
 
-#: ../src/actions/actions-paths.cpp:249 ../src/path/path-boolop.cpp:48
+#: ../src/actions/actions-paths.cpp:249
 msgid "Union"
 msgstr "য়ুনিয়ন"
 
@@ -10401,7 +10538,7 @@ msgid "Create union of selected paths"
 msgstr "খল্লবা পাথশিংগী য়ুনিয়ন শেমগৎলো"
 
 #: ../src/actions/actions-paths.cpp:250
-#: ../src/extension/internal/filter/color.h:1592 ../src/path/path-boolop.cpp:58
+#: ../src/extension/internal/filter/color.h:1592
 msgid "Difference"
 msgstr "খেন্নবা"
 
@@ -10409,7 +10546,7 @@ msgstr "খেন্নবা"
 msgid "Create difference of selected paths (bottom minus top)"
 msgstr "খল্লবা পাথশিংগী খেন্নবা শেমগৎলো (মখানা মতোন্দগী খাইদোকই)"
 
-#: ../src/actions/actions-paths.cpp:251 ../src/path/path-boolop.cpp:53
+#: ../src/actions/actions-paths.cpp:251
 msgid "Intersection"
 msgstr "ইন্তরসেক্সন"
 
@@ -10418,7 +10555,7 @@ msgid "Create intersection of selected paths"
 msgstr "খল্লবা পাথশিংগী ইন্তরসেক্সন শেমগৎলো"
 
 #: ../src/actions/actions-paths.cpp:252
-#: ../src/extension/internal/filter/color.h:1601 ../src/path/path-boolop.cpp:63
+#: ../src/extension/internal/filter/color.h:1601
 msgid "Exclusion"
 msgstr "য়াওদবা"
 
@@ -10428,7 +10565,7 @@ msgid ""
 "path)"
 msgstr "এক্সক্লুসিভ OR খল্লবা পাথশিং শেমগৎলো (পাথ অমখক্তা মরি লৈনবা শরুকশিং)"
 
-#: ../src/actions/actions-paths.cpp:253 ../src/path/path-boolop.cpp:68
+#: ../src/actions/actions-paths.cpp:253
 msgid "Division"
 msgstr "দিভিজন"
 
@@ -10445,7 +10582,7 @@ msgstr "পাথ _ককউ"
 msgid "Cut the bottom path's stroke into pieces, removing fill"
 msgstr "মখাগী পাথকী স্ত্রোক মচেৎ মচেৎ থোক্না ককউ, ফিল লৌথোক্লি"
 
-#: ../src/actions/actions-paths.cpp:255 ../src/path-chemistry.cpp:189
+#: ../src/actions/actions-paths.cpp:255
 msgid "Combine"
 msgstr "পুনশিল্লো"
 
@@ -10506,7 +10643,6 @@ msgstr "খল্লবা পাথশিংগী ইন্তরসেক্�
 #: ../src/extension/internal/filter/paint.h:494
 #: ../src/extension/internal/filter/paint.h:592
 #: ../src/extension/internal/filter/paint.h:973
-#: ../src/path/path-object-set.cpp:129
 msgid "Simplify"
 msgstr "লাইথোকহল্লো"
 
@@ -10612,6 +10748,31 @@ msgid "Remove selected objects when shape building is completed"
 msgstr ""
 
 #: ../src/actions/actions-selection-object.cpp:37
+#, fuzzy
+msgctxt "Undo"
+msgid "Group"
+msgstr "কাংলুপ"
+
+#: ../src/actions/actions-selection-object.cpp:46
+#: ../src/selection-chemistry.cpp:942
+#, fuzzy
+#| msgid "Ungroup"
+msgctxt "Undo"
+msgid "Ungroup"
+msgstr "অনগ্রুপ তৌরো"
+
+#: ../src/actions/actions-selection-object.cpp:69
+msgctxt "Undo"
+msgid "Anchor"
+msgstr ""
+
+#: ../src/actions/actions-selection-object.cpp:141
+#: ../src/ui/dialog/document-properties.cpp:563
+#, fuzzy
+msgctxt "Undo"
+msgid "Resize page to fit"
+msgstr "হীরম মতুংইন্না লামায় মচাউ-মরাক অমুক হন্না শেমদোকপা..."
+
 #: ../src/actions/actions-selection-object.cpp:150
 #: ../share/ui/toolbar-commands.ui:388
 #, fuzzy
@@ -10619,26 +10780,14 @@ msgctxt "Verb"
 msgid "Group"
 msgstr "কাংলুপ"
 
-#: ../src/actions/actions-selection-object.cpp:46
-#: ../src/actions/actions-selection-object.cpp:151
-#: ../src/selection-chemistry.cpp:942 ../share/ui/toolbar-commands.ui:406
-msgid "Ungroup"
-msgstr "অনগ্রুপ তৌরো"
-
-#: ../src/actions/actions-selection-object.cpp:69
-#: ../src/ui/dialog/object-attributes.cpp:1091
-msgid "Anchor"
-msgstr ""
-
-#: ../src/actions/actions-selection-object.cpp:141
-#: ../src/ui/dialog/document-properties.cpp:563
-#, fuzzy
-msgid "Resize page to fit"
-msgstr "হীরম মতুংইন্না লামায় মচাউ-মরাক অমুক হন্না শেমদোকপা..."
-
 #: ../src/actions/actions-selection-object.cpp:150
 msgid "Group selected objects"
 msgstr "খল্লবা ওবজেক্তশিং কাংলুপ শেম্মো"
+
+#: ../src/actions/actions-selection-object.cpp:151
+#: ../share/ui/toolbar-commands.ui:406
+msgid "Ungroup"
+msgstr "অনগ্রুপ তৌরো"
 
 #: ../src/actions/actions-selection-object.cpp:151
 #, fuzzy
@@ -11129,7 +11278,7 @@ msgstr "তেক্স"
 msgid "Put on Path"
 msgstr "_পাথতা থম্বিয়ু"
 
-#: ../src/actions/actions-text.cpp:75 ../src/text-chemistry.cpp:170
+#: ../src/actions/actions-text.cpp:75
 msgid "Put text on path"
 msgstr "তেক্স পাথতা থম্মো"
 
@@ -11138,7 +11287,7 @@ msgstr "তেক্স পাথতা থম্মো"
 msgid "Remove from Path"
 msgstr "_পাথতগী লৌথোকউ"
 
-#: ../src/actions/actions-text.cpp:76 ../src/text-chemistry.cpp:200
+#: ../src/actions/actions-text.cpp:76
 msgid "Remove text from path"
 msgstr "তেক্স পাথতগী লৌথোকউ"
 
@@ -11458,10 +11607,16 @@ msgid "Toggle between Dropper tool and last used tool"
 msgstr "নোর্মেল ওইবা অমসুং আউতলাইন দিসপ্লে মোদশিংগী মরক্তা তোগল তৌরো"
 
 #: ../src/actions/actions-transform.cpp:126
-#: ../src/actions/actions-transform.cpp:156
 #, fuzzy
+msgctxt "Undo"
 msgid "Reapply Transforms"
 msgstr "ত্রান্সফোর্মস"
+
+#: ../src/actions/actions-transform.cpp:135
+#, fuzzy
+msgctxt "Undo"
+msgid "Rotate Page"
+msgstr "90° CW দা লৈথোকউ"
 
 #: ../src/actions/actions-transform.cpp:138
 #, fuzzy
@@ -11481,8 +11636,7 @@ msgid "Translate selected objects (dx,dy)"
 msgstr "খল্লবা ওবজেক্তশিং শীল-লাংঙো"
 
 #: ../src/actions/actions-transform.cpp:144
-#: ../src/actions/actions-transform.cpp:149 ../src/selection.cpp:269
-#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
+#: ../src/actions/actions-transform.cpp:149
 msgid "Rotate"
 msgstr "লৈথোকপা"
 
@@ -11493,11 +11647,10 @@ msgstr "খল্লবা নোদশিংগী চুথেক শেম্
 
 #: ../src/actions/actions-transform.cpp:145
 #: ../src/live_effects/lpe-measure-segments.cpp:84
-#: ../src/live_effects/lpe-sketch.cpp:55 ../src/seltrans.cpp:488
-#: ../src/ui/dialog/transformation.cpp:816
-#: ../share/ui/page-properties.glade:404 ../share/ui/pattern-edit.glade:272
-#: ../share/ui/toolbar-measure.ui:82 ../share/ui/toolbar-pencil.ui:244
-#: ../share/ui/toolbar-spray.ui:197 ../share/extensions/interp_att_g.inx:10
+#: ../src/live_effects/lpe-sketch.cpp:55 ../share/ui/page-properties.glade:404
+#: ../share/ui/pattern-edit.glade:272 ../share/ui/toolbar-measure.ui:82
+#: ../share/ui/toolbar-pencil.ui:244 ../share/ui/toolbar-spray.ui:197
+#: ../share/extensions/interp_att_g.inx:10
 msgid "Scale"
 msgstr "স্কেল"
 
@@ -11593,6 +11746,11 @@ msgstr "ত্রান্সফোর্ম লৌথোকউ"
 #, fuzzy
 msgid "Remove any transforms from selected objects"
 msgstr "খল্লবা ওবজেক্তশিংদগী ফিল্তর পুম্নমক লৌথোকউ"
+
+#: ../src/actions/actions-transform.cpp:156
+#, fuzzy
+msgid "Reapply Transforms"
+msgstr "ত্রান্সফোর্মস"
 
 #: ../src/actions/actions-transform.cpp:156
 #, fuzzy
@@ -12408,11 +12566,17 @@ msgid "<b>Current layer is locked</b>. Unlock it to be able to draw on it."
 msgstr "<b>হৌজিক্কী লেয়র অসি লোক তৌরে</b>. মসিদা য়েকপা য়ানবা লোক হাংদোকউ."
 
 #: ../src/desktop-events.cpp:244
+#, fuzzy
+#| msgid "Move guide"
+msgctxt "Undo"
 msgid "Move guide"
 msgstr "গাইদ মফম হোংদোকউ"
 
 #: ../src/desktop-events.cpp:253 ../src/desktop-events.cpp:310
 #: ../src/ui/dialog/guides.cpp:147
+#, fuzzy
+#| msgid "Delete guide"
+msgctxt "Undo"
 msgid "Delete guide"
 msgstr "গাইদ মুত্থৎলো"
 
@@ -12828,11 +12992,13 @@ msgstr "O"
 
 #: ../src/document-update.cpp:633
 #, fuzzy
+msgctxt "Undo"
 msgid "Update Document"
 msgstr "দোকুমেন্ত সেভ তৌরো"
 
 #: ../src/document-update.cpp:761
 #, fuzzy
+msgctxt "Undo"
 msgid "Convert Pages to SVG2"
 msgstr "তেক্সতগী পাথতা ওন্থোকউ"
 
@@ -14152,7 +14318,6 @@ msgstr "চাশিনবা (ইরোজন):"
 #: ../src/extension/internal/filter/blurs.h:354
 #: ../src/extension/internal/filter/color.h:1303
 #: ../src/extension/internal/filter/color.h:1410
-#: ../src/ui/dialog/document-properties.cpp:467
 #: ../src/ui/dialog/export-batch.cpp:361 ../src/ui/dialog/export-single.cpp:72
 #: ../src/ui/widget/page-properties.cpp:149
 msgid "Background color"
@@ -14997,7 +15162,7 @@ msgid "Narrow"
 msgstr "অখুবা"
 
 #: ../src/extension/internal/filter/distort.h:83
-#: ../src/ui/widget/paint-attribute.cpp:281
+#: ../src/ui/widget/paint-attribute.cpp:286
 msgid "No fill"
 msgstr "করিসু মেনশিনদে"
 
@@ -16038,7 +16203,7 @@ msgstr "ওপনদোকুমেন্ত দ্রোইং (*.odg)"
 msgid "OpenDocument drawing file"
 msgstr "ওপনদোকুমেন্ত দ্রোইং ফাইল"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:166
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:167
 #: ../src/extension/internal/rvng-import-dialog.cpp:68
 #: ../src/extension/prefdialog/prefdialog.cpp:66
 #: ../src/ui/dialog/guides.cpp:297
@@ -16046,11 +16211,11 @@ msgstr "ওপনদোকুমেন্ত দ্রোইং ফাইল"
 msgid "_OK"
 msgstr "_K:"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:172
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:173
 msgid "PDF Import Settings"
 msgstr "PDF পুশিল্লকপগী সেত্তিংস"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:178
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:179
 #: ../src/extension/internal/rvng-import-dialog.cpp:67
 #: ../src/extension/prefdialog/prefdialog.cpp:65
 #: ../src/ui/desktop/document-check.cpp:49
@@ -16063,73 +16228,72 @@ msgstr "PDF পুশিল্লকপগী সেত্তিংস"
 msgid "_Cancel"
 msgstr "ককথৎলো"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:235
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
 #, fuzzy
 msgctxt "PDF input precision"
 msgid "rough"
 msgstr "চগ্রক চগ্রকপা"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:235
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
 #, fuzzy
 msgctxt "PDF input precision"
 msgid "medium"
 msgstr "ময়াই ওইবা"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:237
 #, fuzzy
 msgctxt "PDF input precision"
 msgid "fine"
 msgstr "অফবা"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:237
 #, fuzzy
 msgctxt "PDF input precision"
 msgid "very fine"
 msgstr "য়াম্না ফবা"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:392
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:393
 #, fuzzy
 msgid "Convert to paths"
 msgstr "তেক্সতগী পাথতা ওন্থোকউ"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:395
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:396
 #, fuzzy
 msgid "Keep original font name"
 msgstr "ওরিজিনেল+ক্লোনশিং দুপ্লিকেত শেম্বা মতমদা:"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:398
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:399
 #, fuzzy
 msgid "Replace by closest-named installed font"
 msgstr "PDF ফোন্তপু খ্বাইদগী নক্নবা মমিংগী ইনস্তোল তৌরবা ফোন্তনা মহুৎ শিন্দোকউ"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:401
-#: ../src/ui/tools/text-tool.cpp:165
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:402
 msgid "Delete text"
 msgstr "তেক্স মুত্থৎলো"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:869
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:870
 msgid "PDF Input"
 msgstr "PDF ইনপুত"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:875
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:876
 #, fuzzy
 msgid "Portable Document Format (*.pdf)"
 msgstr "এদোবি পোর্তেবল দোকুমেন্ত ফোর্মেত"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:876
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:877
 #, fuzzy
 msgid "Portable Document Format"
 msgstr "এদোবি পোর্তেবল দোকুমেন্ত ফোর্মেত"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:885
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:886
 msgid "AI Input"
 msgstr "AI ইনপুত"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:891
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:892
 msgid "Adobe Illustrator 9.0 and above (*.ai)"
 msgstr "এদোবি ইলুস্ত্রেতর 9.0 অমসুং মসিগী মথক (*.ai)"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:892
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:893
 msgid "Open files saved in Adobe Illustrator 9.0 and newer versions"
 msgstr "হাংদোকইবা ফাইলশিং এদোবি ইলুস্ত্রেতর 9.0 অমসুং হেন্না নৌবা ভর্সনদা সেভ তৌরে"
 
@@ -16145,7 +16309,7 @@ msgstr "ইমেজশিং হাপচিল্লো"
 msgid "Convert Colors to sRGB"
 msgstr "স্ত্রোক পাথতা ওন্থোকউ"
 
-#: ../src/extension/internal/pdfinput/pdf-input.h:31 ../src/file.cpp:666
+#: ../src/extension/internal/pdfinput/pdf-input.h:31
 #: ../share/ui/extension-pdfinput.glade:323
 #, fuzzy
 msgid "Import Pages"
@@ -17377,6 +17541,19 @@ msgstr "দোকুমেন্ত সেভ তৌরি..."
 msgid "Failed to load the requested file %s"
 msgstr "হায়জরিবা ফাইল %s লোদ তৌবদা মায় পাক্ত্রে"
 
+#: ../src/file.cpp:666
+#, fuzzy
+msgctxt "Undo"
+msgid "Import Pages"
+msgstr "ইমেজশিং হাপচিল্লো"
+
+#: ../src/file.cpp:705
+#, fuzzy
+#| msgid "Import"
+msgctxt "Undo"
+msgid "Import"
+msgstr "পুশিল্লকপা"
+
 #: ../src/filter-enums.cpp:24
 msgid "Color Matrix"
 msgstr "কলর মেত্রিক্স"
@@ -17514,39 +17691,6 @@ msgstr "পোইন্তগী মঙাল"
 msgid "Spot Light"
 msgstr "স্পোত লাইত"
 
-#: ../src/gradient-chemistry.cpp:771 ../src/gradient-drag.cpp:1217
-msgid "Delete gradient stop"
-msgstr "গ্রেদিয়েন্ত স্তোপ মুত্থৎলো"
-
-#: ../src/gradient-chemistry.cpp:856 ../src/gradient-chemistry.cpp:873
-#: ../src/gradient-drag.cpp:1265 ../src/ui/dialog/color-item.cpp:484
-#: ../src/ui/tools/gradient-tool.cpp:272 ../src/ui/tools/gradient-tool.cpp:325
-#: ../src/ui/tools/gradient-tool.cpp:399
-msgid "Add gradient stop"
-msgstr "গ্রেদিয়েন্ত স্তোপ হাপচিল্লো"
-
-#: ../src/gradient-chemistry.cpp:885
-msgid "Change gradient stop color"
-msgstr "গ্রেদিয়েন্ত লেপফমগী মচু হোংদোকউ"
-
-#: ../src/gradient-chemistry.cpp:1804
-#, fuzzy
-msgid "Invert gradient colors"
-msgstr "গ্রেদিয়েন্ত মথক মখা ওন্থোকউ"
-
-#: ../src/gradient-chemistry.cpp:1830 ../src/ui/widget/gradient-editor.cpp:310
-#, fuzzy
-msgid "Reverse gradient"
-msgstr "গ্রেদিয়েন্ত মথক মখা ওন্থোকউ"
-
-#: ../src/gradient-chemistry.cpp:1843 ../src/ui/dialog/color-item.cpp:429
-#: ../src/ui/widget/gradient-selector.cpp:152
-#: ../src/ui/widget/paint-attribute.cpp:233
-#: ../share/ui/dialog-swatches.glade:129
-#, fuzzy
-msgid "Delete swatch"
-msgstr "লেপফম মত্থৎলো"
-
 #: ../src/gradient-drag.cpp:78 ../src/ui/tools/gradient-tool.cpp:78
 #: ../src/ui/tools/mesh-tool.cpp:94
 msgid "Linear gradient <b>start</b>"
@@ -17603,16 +17747,40 @@ msgid "Mesh gradient <b>tensor</b>"
 msgstr "লিনিয়র গ্রেদিয়েন্ত <b>লোইবা</b>"
 
 #: ../src/gradient-drag.cpp:542
+#, fuzzy
+msgctxt "Undo"
 msgid "Added patch row or column"
-msgstr ""
+msgstr "কলমগী মশিং হেনগৎহনবা: "
 
 #: ../src/gradient-drag.cpp:848
+#, fuzzy
+#| msgid "Merge gradient handles"
+msgctxt "Undo"
 msgid "Merge gradient handles"
 msgstr "গ্রেদিয়েন্ত হেন্দলশিং পুনশিল্লো"
 
 #: ../src/gradient-drag.cpp:1159
+#, fuzzy
+#| msgid "Move gradient handle"
+msgctxt "Undo"
 msgid "Move gradient handle"
 msgstr "গ্রেদিয়েন্ত হেন্দল লৈরো"
+
+#: ../src/gradient-drag.cpp:1217
+#, fuzzy
+#| msgid "Delete gradient stop"
+msgctxt "Undo"
+msgid "Delete gradient stop"
+msgstr "গ্রেদিয়েন্ত স্তোপ মুত্থৎলো"
+
+#: ../src/gradient-drag.cpp:1265 ../src/ui/dialog/color-item.cpp:484
+#: ../src/ui/tools/gradient-tool.cpp:272 ../src/ui/tools/gradient-tool.cpp:325
+#: ../src/ui/tools/gradient-tool.cpp:399
+#, fuzzy
+#| msgid "Add gradient stop"
+msgctxt "Undo"
+msgid "Add gradient stop"
+msgstr "গ্রেদিয়েন্ত স্তোপ হাপচিল্লো"
 
 #: ../src/gradient-drag.cpp:1497
 #, c-format
@@ -17667,14 +17835,23 @@ msgstr[1] ""
 "b> কা লোযননা চিংঙো"
 
 #: ../src/gradient-drag.cpp:2807
+#, fuzzy
+#| msgid "Move gradient handle(s)"
+msgctxt "Undo"
 msgid "Move gradient handle(s)"
 msgstr "গ্রেদিয়েন্ত হেন্দল(শিং) লৈরো"
 
 #: ../src/gradient-drag.cpp:2839
+#, fuzzy
+#| msgid "Move gradient mid stop(s)"
+msgctxt "Undo"
 msgid "Move gradient mid stop(s)"
 msgstr "গ্রেদিয়েন্ত মিদ স্তোপ(শিং) লৈরো"
 
 #: ../src/gradient-drag.cpp:3192
+#, fuzzy
+#| msgid "Delete gradient stop(s)"
+msgctxt "Undo"
 msgid "Delete gradient stop(s)"
 msgstr "গ্রেদিয়েন্ত স্তোপ(শিং) মুত্থৎলো"
 
@@ -18278,10 +18455,6 @@ msgstr "অশোয়বা"
 #, fuzzy
 msgid "No (valid) files to open."
 msgstr "ফাইল হাংদোক্নবা খল্লো"
-
-#: ../src/io/fix-broken-links.cpp:356
-msgid "Fixup broken links"
-msgstr ""
 
 #: ../src/libnrtype/font-factory.cpp:669
 msgid "Ignoring font without family that will crash Pango"
@@ -19324,17 +19497,20 @@ msgstr "স্তার শেম্মো"
 
 #: ../src/live_effects/lpe-bspline.cpp:140
 #, fuzzy
+msgctxt "Undo"
 msgid "Change to default weight"
 msgstr "দিফোল্ত মমিং"
 
 #: ../src/live_effects/lpe-bspline.cpp:147
 #, fuzzy
+msgctxt "Undo"
 msgid "Change to 0 weight"
 msgstr "নুং-পান ফাওনা উদবা হোংদোকউ"
 
 #: ../src/live_effects/lpe-bspline.cpp:154
-#: ../src/live_effects/parameter/parameter.cpp:343
-#: ../src/live_effects/parameter/scalararray.cpp:68
+#, fuzzy
+#| msgid "Change scalar parameter"
+msgctxt "Undo"
 msgid "Change scalar parameter"
 msgstr "স্কেলর পেরামিতর হোংদোকউ"
 
@@ -20346,6 +20522,9 @@ msgid ""
 msgstr ""
 
 #: ../src/live_effects/lpe-knot.cpp:699
+#, fuzzy
+#| msgid "Change knot crossing"
+msgctxt "Undo"
 msgid "Change knot crossing"
 msgstr "নোত ক্রোসিং হোংদোকউ"
 
@@ -21236,12 +21415,14 @@ msgstr "মফৈ ওইবা চিদাই থিদোকউ"
 #: ../src/live_effects/lpe-mirror_symmetry.cpp:197
 #: ../src/live_effects/lpe-slice.cpp:156
 #, fuzzy
+msgctxt "Undo"
 msgid "Center Vertical"
 msgstr "ময়ুং ওইবা এক্সিসতা ময়াই"
 
 #: ../src/live_effects/lpe-mirror_symmetry.cpp:204
 #: ../src/live_effects/lpe-slice.cpp:163
 #, fuzzy
+msgctxt "Undo"
 msgid "Center Horizontal"
 msgstr "মফৈ ওইবা এক্সিসতা ময়াই"
 
@@ -21262,12 +21443,11 @@ msgstr "ওফসেত পাথ"
 
 #: ../src/live_effects/lpe-offset.cpp:352
 #: ../src/live_effects/parameter/nodesatellitesarray.cpp:362
-#: ../src/live_effects/parameter/point.cpp:226
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:292
-#: ../src/live_effects/parameter/transformedpoint.cpp:167
-#: ../src/live_effects/parameter/vector.cpp:170
-#: ../src/live_effects/parameter/vector.cpp:197
-#: ../src/ui/knot/knot-holder-entity.h:91 ../src/ui/knot/knot-holder.cpp:318
+#: ../src/ui/knot/knot-holder.cpp:318
+#, fuzzy
+#| msgid "Move handle"
+msgctxt "Undo"
 msgid "Move handle"
 msgstr "হেন্দল লেঙঙো"
 
@@ -23150,7 +23330,7 @@ msgstr "কোয়না লৈবগী ময়াই "
 #: ../src/live_effects/lpe-transform_2pts.cpp:336
 #: ../src/ui/dialog/inkscape-preferences.cpp:3336
 #: ../src/ui/dialog/inkscape-preferences.cpp:3791
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1325
 #: ../src/ui/widget/preferences-widget.cpp:693
 #: ../share/ui/dialog-trace.glade:1173
 msgid "Reset"
@@ -23211,25 +23391,6 @@ msgstr "খ্বাইদগী য়াম্বা কমপ্লেক্স�
 #: ../src/live_effects/lpe-vonkoch.cpp:57
 msgid "Disable effect if the output is too complex"
 msgstr "আউপুত অসি য়াম্না কমপ্লেক্স ওইরবদি ইফেক্ত ঙমহল্লনু"
-
-#: ../src/live_effects/parameter/bool.cpp:81
-msgid "Change bool parameter"
-msgstr "বুল পেরামিতর হোংদোকউ"
-
-#: ../src/live_effects/parameter/colorpicker.cpp:87
-#, fuzzy
-msgid "Change color button parameter"
-msgstr "তেক্স পেরামিতর হোংদোকউ"
-
-#: ../src/live_effects/parameter/enum.h:49
-#: ../src/live_effects/parameter/enumarray.h:53
-msgid "Change enumeration parameter"
-msgstr "মশিং থীবগী পেরামিতর হোংদোকউ"
-
-#: ../src/live_effects/parameter/fontbutton.cpp:77
-#, fuzzy
-msgid "Change font button parameter"
-msgstr "তেক্স পেরামিতর হোংদোকউ"
 
 #: ../src/live_effects/parameter/nodesatellitesarray.cpp:211
 msgid ""
@@ -23293,7 +23454,7 @@ msgid "Select original"
 msgstr "ওরিজিনেল _খল্লো"
 
 #: ../src/live_effects/parameter/originalsatellite.cpp:54
-#: ../src/live_effects/parameter/satellitearray.cpp:355
+#: ../src/live_effects/parameter/satellitearray.cpp:352
 #, fuzzy
 msgid "Link to item"
 msgstr "পাথতা লিঙ্ক তৌরো"
@@ -23311,11 +23472,17 @@ msgid "Paste path"
 msgstr "পাথ নপশিল্লো"
 
 #: ../src/live_effects/parameter/path.cpp:563
+#, fuzzy
+#| msgid "Paste path parameter"
+msgctxt "Undo"
 msgid "Paste path parameter"
 msgstr "পাথ পেরামিতর নপশিল্লো"
 
 #: ../src/live_effects/parameter/path.cpp:590
 #: ../src/live_effects/parameter/patharray.cpp:135
+#, fuzzy
+#| msgid "Link path parameter to path"
+msgctxt "Undo"
 msgid "Link path parameter to path"
 msgstr "পাথ পেরামিতর পাথতা লিঙ্ক তৌরো"
 
@@ -23329,7 +23496,7 @@ msgstr "_উবা ঙম্বা"
 #: ../src/ui/dialog/attrdialog.cpp:162
 #: ../src/ui/dialog/inkscape-preferences.cpp:3235
 #: ../src/ui/dialog/inkscape-preferences.cpp:3284
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1360
 #: ../src/ui/widget/gradient-selector.cpp:69
 #: ../share/ui/dialog-save-template.glade:18
 msgid "Name"
@@ -23337,6 +23504,7 @@ msgstr "মমিং"
 
 #: ../src/live_effects/parameter/patharray.cpp:146
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle path parameter visibility"
 msgstr "পাথ পেরামিতর পাথতা লিঙ্ক তৌরো"
 
@@ -23346,14 +23514,14 @@ msgid "Remove Path"
 msgstr "_পাথতগী লৌথোকউ"
 
 #: ../src/live_effects/parameter/patharray.cpp:193
-#: ../src/live_effects/parameter/satellitearray.cpp:375
+#: ../src/live_effects/parameter/satellitearray.cpp:372
 #: ../share/ui/dialog-livepatheffect-item.glade:16
 #, fuzzy
 msgid "Move Down"
 msgstr "চৎপগী মোদ"
 
 #: ../src/live_effects/parameter/patharray.cpp:203
-#: ../src/live_effects/parameter/satellitearray.cpp:385
+#: ../src/live_effects/parameter/satellitearray.cpp:382
 #: ../share/ui/dialog-livepatheffect-item.glade:11
 #, fuzzy
 msgid "Move Up"
@@ -23361,27 +23529,27 @@ msgstr "চৎলো"
 
 #: ../src/live_effects/parameter/patharray.cpp:250
 #, fuzzy
+msgctxt "Undo"
 msgid "Move path up"
 msgstr "পাথকী ইফেক্ত ৱাংখৎহল্লো"
 
 #: ../src/live_effects/parameter/patharray.cpp:274
 #, fuzzy
+msgctxt "Undo"
 msgid "Move path down"
 msgstr "পাথকী ইফেক্ত নেমথহল্লো"
 
 #: ../src/live_effects/parameter/patharray.cpp:286
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove path"
 msgstr "গ্লিফ লৌথোকউ"
 
 #: ../src/live_effects/parameter/patharray.cpp:326
 #, fuzzy
+msgctxt "Undo"
 msgid "Link patharray parameter to path"
 msgstr "পাথ পেরামিতর পাথতা লিঙ্ক তৌরো"
-
-#: ../src/live_effects/parameter/point.cpp:165
-msgid "Change point parameter"
-msgstr "পোইন্ত পেরামিতর হোংদোকউ"
 
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:342
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:358
@@ -23391,12 +23559,9 @@ msgid ""
 "<b>Shift+click</b> launches width dialog."
 msgstr ""
 
-#: ../src/live_effects/parameter/random.cpp:177
-msgid "Change random parameter"
-msgstr "রেন্দম পেরামিতর হোংদোকউ"
-
 #: ../src/live_effects/parameter/satellite.cpp:161
 #, fuzzy
+msgctxt "Undo"
 msgid "Link item parameter to path"
 msgstr "পাথ পেরামিতর পাথতা লিঙ্ক তৌরো"
 
@@ -23412,72 +23577,42 @@ msgid "Active"
 msgstr "পুম্নমক ইনএক্তিভ ওইবা"
 
 #: ../src/live_effects/parameter/satellitearray.cpp:176
+msgctxt "Undo"
 msgid "Active switched"
 msgstr ""
 
-#. TRANSLATORS: %1 is the translated version of "up" or "down".
-#: ../src/live_effects/parameter/satellitearray.cpp:255
+#: ../src/live_effects/parameter/satellitearray.cpp:254
 #, fuzzy
-msgid "Move item %1"
+msgctxt "Undo"
+msgid "Move item up"
 msgstr "পাথকী ইফেক্ত ৱাংখৎহল্লো"
 
-#. TRANSLATORS: This belongs into the sentence 'Move item up'
-#: ../src/live_effects/parameter/satellitearray.cpp:262
+#: ../src/live_effects/parameter/satellitearray.cpp:254
 #, fuzzy
-msgid "up"
-msgstr "মথক"
+msgctxt "Undo"
+msgid "Move item down"
+msgstr "পাথকী ইফেক্ত নেমথহল্লো"
 
-#. TRANSLATORS: This belongs into the sentence 'Move item down'
-#: ../src/live_effects/parameter/satellitearray.cpp:268
+#: ../src/live_effects/parameter/satellitearray.cpp:274
 #, fuzzy
-#| msgid "Kern down"
-msgid "down"
-msgstr "মখাদা কর্ন তৌরো"
-
-#: ../src/live_effects/parameter/satellitearray.cpp:277
-#, fuzzy
+msgctxt "Undo"
 msgid "Remove item"
 msgstr "ফিল্তর লৌথোকউ"
 
-#: ../src/live_effects/parameter/satellitearray.cpp:328
+#: ../src/live_effects/parameter/satellitearray.cpp:325
 #, fuzzy
+msgctxt "Undo"
 msgid "Link itemarray parameter to item"
 msgstr "পাথ পেরামিতর পাথতা লিঙ্ক তৌরো"
 
-#: ../src/live_effects/parameter/satellitearray.cpp:365
+#: ../src/live_effects/parameter/satellitearray.cpp:362
 #, fuzzy
 msgid "Remove Item"
 msgstr "ইফেক্ত লৌথোকউ"
 
-#: ../src/live_effects/parameter/text.cpp:133
-msgid "Change text parameter"
-msgstr "তেক্স পেরামিতর হোংদোকউ"
-
-#: ../src/live_effects/parameter/togglebutton.cpp:136
-#, fuzzy
-msgid "Change togglebutton parameter"
-msgstr "তেক্স পেরামিতর হোংদোকউ"
-
-#: ../src/live_effects/parameter/transformedpoint.cpp:119
-#: ../src/live_effects/parameter/vector.cpp:116
-msgid "Change vector parameter"
-msgstr "ভেক্তর পেরামিতর হোংদোকউ"
-
-#: ../src/live_effects/parameter/unit.cpp:92
-msgid "Change unit parameter"
-msgstr "য়ুনিত পেরামিতর হোংদোকউ"
-
 #: ../src/object/box3d.cpp:238 ../src/object/box3d.cpp:1304
 msgid "3D Box"
 msgstr "3D বোক্স"
-
-#: ../src/object/persp3d.cpp:360
-msgid "Toggle vanishing point"
-msgstr "মাংখ্রবা পোইন্ত তোগল তৌরো"
-
-#: ../src/object/persp3d.cpp:370
-msgid "Toggle multiple vanishing points"
-msgstr "মাংখ্রবা পোইন্ত কয়ামরুম তোগল তৌরো"
 
 #: ../src/object/sp-anchor.cpp:142
 #, fuzzy
@@ -23566,6 +23701,18 @@ msgstr "এক্সোনোমেত্রিক গ্রিদ"
 #| msgid "Polar Grid"
 msgid "Modular Grid"
 msgstr "পোলার গ্রিদ"
+
+#: ../src/object/sp-guide.cpp:289
+#, fuzzy
+msgctxt "Undo"
+msgid "Create Guides Around the Current Page"
+msgstr "লামায়গী ময়াদা গাইদ পীরি"
+
+#: ../src/object/sp-guide.cpp:301
+#, fuzzy
+msgctxt "Undo"
+msgid "Delete All Guides"
+msgstr "গাইদ মুত্থৎলো"
 
 #: ../src/object/sp-guide.cpp:492
 #, fuzzy
@@ -23672,41 +23819,6 @@ msgstr "লাইন"
 #: ../src/object/sp-lpe-item.cpp:285 ../src/object/sp-lpe-item.cpp:1261
 msgid "An exception occurred during execution of the Path Effect."
 msgstr "পাথ ইফেক্ত থবক পাংথোক্লিঙৈদা থাজদবা অমা থোক্লে."
-
-#: ../src/object/sp-marker.cpp:580
-#, fuzzy
-msgid "Set marker orientation"
-msgstr "তেক্স: ওরিয়েন্তেসন হোংদোকউ"
-
-#: ../src/object/sp-marker.cpp:591
-#, fuzzy
-msgid "Set marker size"
-msgstr "মার্কর সেত তৌরো"
-
-#: ../src/object/sp-marker.cpp:601
-#, fuzzy
-msgid "Set marker scale with stroke"
-msgstr "স্ত্রোক্তা গ্রেদিয়েন্ত শেমগৎলো"
-
-#: ../src/object/sp-marker.cpp:612
-#, fuzzy
-msgid "Set marker offset"
-msgstr "মার্কর সেত তৌরো"
-
-#: ../src/object/sp-marker.cpp:622
-#, fuzzy
-msgid "Set marker uniform scaling"
-msgstr "স্ত্রোক্কী মচু সেত তৌরো"
-
-#: ../src/object/sp-marker.cpp:635 ../share/ui/marker-popup.glade:290
-#, fuzzy
-msgid "Flip marker horizontally"
-msgstr "মফৈ ওইনা ফ্লিপ তৌরো"
-
-#: ../src/object/sp-marker.cpp:651
-#, fuzzy
-msgid "Set marker opacity"
-msgstr "স্ত্রোক্কী নুং-পান ফাওনা উদবা (%):"
 
 #. TRANSLATORS COMMENT: %s is either "outset" or "inset" depending on sign
 #: ../src/object/sp-offset.cpp:335
@@ -23885,6 +23997,13 @@ msgstr "পুনশিন্নবা <b>ওবজেক্ত(শিং)</b> �
 msgid "Combining paths..."
 msgstr "পাথশিং পুনশিল্লি..."
 
+#: ../src/path-chemistry.cpp:189
+#, fuzzy
+#| msgid "Combine"
+msgctxt "Undo"
+msgid "Combine"
+msgstr "পুনশিল্লো"
+
 #: ../src/path-chemistry.cpp:196
 msgid "<b>No path(s)</b> to combine in the selection."
 msgstr "অখনবা অসিদা পুনশিন্নবা <b>পাথ অমত্তা লৈতে</b>"
@@ -23898,6 +24017,9 @@ msgid "Breaking apart paths..."
 msgstr "পাথশিং তোঙান তোঙান্না খায়দোক্লি..."
 
 #: ../src/path-chemistry.cpp:295
+#, fuzzy
+#| msgid "Break apart"
+msgctxt "Undo"
 msgid "Break apart"
 msgstr "তোঙান তোঙান্না খায়দোকপা"
 
@@ -23914,6 +24036,9 @@ msgid "Converting objects to paths..."
 msgstr "ওবজেক্তশিং পাথশিংদা ওন্থোক্লি..."
 
 #: ../src/path-chemistry.cpp:336
+#, fuzzy
+#| msgid "Object to path"
+msgctxt "Undo"
 msgid "Object to path"
 msgstr "ওবজেক্ততগী পাথতা"
 
@@ -23930,6 +24055,9 @@ msgid "Reversing paths..."
 msgstr "পাথশিং ওন্থোক্নরি... "
 
 #: ../src/path-chemistry.cpp:721
+#, fuzzy
+#| msgid "Reverse path"
+msgctxt "Undo"
 msgid "Reverse path"
 msgstr "পাথ ওন্থোক্নরো"
 
@@ -23937,7 +24065,45 @@ msgstr "পাথ ওন্থোক্নরো"
 msgid "<b>No paths</b> to reverse in the selection."
 msgstr "অখনবা অসিদা ওন্থোক্নবা <b>পাথ অমত্তা লৈতে</b>"
 
+#: ../src/path/path-boolop.cpp:48
+#, fuzzy
+#| msgid "Union"
+msgctxt "Undo"
+msgid "Union"
+msgstr "য়ুনিয়ন"
+
+#: ../src/path/path-boolop.cpp:53
+#, fuzzy
+#| msgid "Intersection"
+msgctxt "Undo"
+msgid "Intersection"
+msgstr "ইন্তরসেক্সন"
+
+#: ../src/path/path-boolop.cpp:58
+#, fuzzy
+#| msgid "Difference"
+msgctxt "Undo"
+msgid "Difference"
+msgstr "খেন্নবা"
+
+#: ../src/path/path-boolop.cpp:63
+#, fuzzy
+#| msgid "Exclusion"
+msgctxt "Undo"
+msgid "Exclusion"
+msgstr "য়াওদবা"
+
+#: ../src/path/path-boolop.cpp:68
+#, fuzzy
+#| msgid "Division"
+msgctxt "Undo"
+msgid "Division"
+msgstr "দিভিজন"
+
 #: ../src/path/path-boolop.cpp:73
+#, fuzzy
+#| msgid "Cut path"
+msgctxt "Undo"
 msgid "Cut path"
 msgstr "পাথ ককউ"
 
@@ -23967,12 +24133,22 @@ msgid "<b>No stroked paths</b> in the selection."
 msgstr "অখনবা অসিদা <b>স্ত্রোক তৌরবা পাথ লৈতে</b>."
 
 #: ../src/path/path-object-set.cpp:69
+#, fuzzy
+#| msgid "Convert stroke to path"
+msgctxt "Undo"
 msgid "Convert stroke to path"
 msgstr "স্ত্রোক পাথতা ওন্থোকউ"
 
 #: ../src/path/path-object-set.cpp:81
 msgid "Select <b>path(s)</b> to simplify."
 msgstr "লাইথোকহন্নবা <b>পাথ(শিং)</b> খল্লো"
+
+#: ../src/path/path-object-set.cpp:129
+#, fuzzy
+#| msgid "Simplify"
+msgctxt "Undo"
+msgid "Simplify"
+msgstr "লাইথোকহল্লো"
 
 #: ../src/path/path-object-set.cpp:135
 #, c-format
@@ -23988,10 +24164,16 @@ msgid "Selected object is <b>not a path</b>, cannot inset/outset."
 msgstr "খল্লবা ওবজেক্ত অসি <b>পাথ অমা নত্তে</b>, ইনসেত/আউতসেত তৌবা য়ারোই. "
 
 #: ../src/path/path-offset.cpp:188 ../src/path/path-offset.cpp:253
+#, fuzzy
+#| msgid "Create linked offset"
+msgctxt "Undo"
 msgid "Create linked offset"
 msgstr "লিঙ্ক তৌরবা ওফসেত শেমগৎলো"
 
 #: ../src/path/path-offset.cpp:189 ../src/path/path-offset.cpp:254
+#, fuzzy
+#| msgid "Create dynamic offset"
+msgctxt "Undo"
 msgid "Create dynamic offset"
 msgstr "দাইনামিক ওফসেত শেমগৎলো "
 
@@ -24000,10 +24182,16 @@ msgid "Select <b>path(s)</b> to inset/outset."
 msgstr "ইনসেত/আউসেত তৌনবা <b>পাথ(শিং)</b> খল্লো"
 
 #: ../src/path/path-offset.cpp:443
+#, fuzzy
+#| msgid "Outset path"
+msgctxt "Undo"
 msgid "Outset path"
 msgstr "আউতসেত পাথ"
 
 #: ../src/path/path-offset.cpp:443
+#, fuzzy
+#| msgid "Inset path"
+msgctxt "Undo"
 msgid "Inset path"
 msgstr "ইনসেত পাথ"
 
@@ -24276,9 +24464,23 @@ msgstr "RDF ‘লাইসেন্স’ সেক্সনগী XML ফ্�
 msgid "<b>Nothing</b> was deleted."
 msgstr "<b>করিগুম্বা অমত্তা</b> মুত্থৎতে."
 
+#: ../src/selection-chemistry.cpp:379 ../src/ui/tools/text-tool.cpp:912
+#, fuzzy
+#| msgid "Delete"
+msgctxt "Undo"
+msgid "Delete"
+msgstr "মুত্থৎলো"
+
 #: ../src/selection-chemistry.cpp:414
 msgid "Select <b>object(s)</b> to duplicate."
 msgstr "দুপ্লিকেত শেম্নবা <b>ওবজেক্ত(শিং)</b> খল্লো"
+
+#: ../src/selection-chemistry.cpp:597 ../src/selection-chemistry.cpp:601
+#, fuzzy
+#| msgid "Duplicate"
+msgctxt "Undo"
+msgid "Duplicate"
+msgstr "দুপ্লিকেত"
 
 #: ../src/selection-chemistry.cpp:607
 #, c-format
@@ -24286,6 +24488,9 @@ msgid "%s copy"
 msgstr "%s কোপি"
 
 #: ../src/selection-chemistry.cpp:633
+#, fuzzy
+#| msgid "Delete all"
+msgctxt "Undo"
 msgid "Delete all"
 msgstr "পুম্নমক মুত্থৎলো"
 
@@ -24309,6 +24514,7 @@ msgstr ""
 
 #: ../src/selection-chemistry.cpp:863
 #, fuzzy
+msgctxt "Undo"
 msgid "Pop selection from group"
 msgstr "_অখনবা অসি কাংলুপ ওইনা লৌরো: "
 
@@ -24334,7 +24540,7 @@ msgstr ""
 
 #: ../src/selection-chemistry.cpp:1051
 #, fuzzy
-msgctxt "Undo action"
+msgctxt "Undo"
 msgid "Raise"
 msgstr ""
 "#-#-#-#-#  mni@beng.po (1)  #-#-#-#-#\n"
@@ -24343,6 +24549,9 @@ msgstr ""
 "থাংগৎলো"
 
 #: ../src/selection-chemistry.cpp:1075
+#, fuzzy
+#| msgid "Raise to top"
+msgctxt "Undo"
 msgid "Raise to top"
 msgstr "মথক্তা থাংগৎলো"
 
@@ -24352,7 +24561,8 @@ msgstr "হেন্না নেম্বা মফমদা ওবজেক্
 
 #: ../src/selection-chemistry.cpp:1127
 #, fuzzy
-msgctxt "Undo action"
+#| msgid "Lower"
+msgctxt "Undo"
 msgid "Lower"
 msgstr "হেন্না নেম্বা"
 
@@ -24361,6 +24571,9 @@ msgid "Select <b>object(s)</b> to lower to bottom."
 msgstr "হেন্না নেম্বা মফমদগী মখাদা <b>ওবজেক্ত(শিং)</b> খল্লো."
 
 #: ../src/selection-chemistry.cpp:1162
+#, fuzzy
+#| msgid "Lower to bottom"
+msgctxt "Undo"
 msgid "Lower to bottom"
 msgstr "হেন্না নেম্বা মফমদগী মখাদা"
 
@@ -24376,7 +24589,7 @@ msgstr "মথক্তা থাংগৎলো"
 
 #: ../src/selection-chemistry.cpp:1186
 #, fuzzy
-msgctxt "Undo action"
+msgctxt "Undo"
 msgid "stack up"
 msgstr "রিস্তেক তৌবা"
 
@@ -24392,20 +24605,34 @@ msgstr "হেন্না নেম্বা মফমদগী মখাদা
 
 #: ../src/selection-chemistry.cpp:1210
 #, fuzzy
-msgctxt "Undo action"
+msgctxt "Undo"
 msgid "stack down"
 msgstr "রিস্তেক তৌবা"
 
 #: ../src/selection-chemistry.cpp:1221
 #, fuzzy
+msgctxt "Undo"
 msgid "Cut text"
 msgstr "তেক্স শেমগৎলো "
 
+#: ../src/selection-chemistry.cpp:1297
+#, fuzzy
+#| msgid "Paste"
+msgctxt "Undo"
+msgid "Paste"
+msgstr "নপশিনবা"
+
 #: ../src/selection-chemistry.cpp:1305
+#, fuzzy
+#| msgid "Paste style"
+msgctxt "Undo"
 msgid "Paste style"
 msgstr "নপশিনবগী স্তাইল"
 
 #: ../src/selection-chemistry.cpp:1313
+#, fuzzy
+#| msgid "Paste live path effect"
+msgctxt "Undo"
 msgid "Paste live path effect"
 msgstr "লাইভ পাথ ইফেক্ত নপশিল্লো"
 
@@ -24415,6 +24642,9 @@ msgstr "লাইভ পাথ ইফেক্তশিং লৌথোক্ন
 
 #: ../src/selection-chemistry.cpp:1343
 #: ../src/ui/dialog/object-attributes.cpp:313
+#, fuzzy
+#| msgid "Remove live path effect"
+msgctxt "Undo"
 msgid "Remove live path effect"
 msgstr "লাইভ পাথ ইফেক্ত লৌথোকউ"
 
@@ -24425,15 +24655,23 @@ msgstr "ফিল্তরশিং লৌথোক্নবা <b>ওবজে�
 #: ../src/selection-chemistry.cpp:1372
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1802
 #: ../src/ui/dialog/object-attributes.cpp:702
-#: ../share/ui/object-properties.ui:333 ../share/ui/paint-attribute.ui:164
+#, fuzzy
+#| msgid "Remove filter"
+msgctxt "Undo"
 msgid "Remove filter"
 msgstr "ফিল্তর লৌথোকউ"
 
 #: ../src/selection-chemistry.cpp:1381
+#, fuzzy
+#| msgid "Paste size"
+msgctxt "Undo"
 msgid "Paste size"
 msgstr "মচাউ-মরাক নপশিল্লো"
 
 #: ../src/selection-chemistry.cpp:1389
+#, fuzzy
+#| msgid "Paste size separately"
+msgctxt "Undo"
 msgid "Paste size separately"
 msgstr "মচাউ-মরাক তোঙান্না নপশিল্লো"
 
@@ -24442,6 +24680,9 @@ msgid "Select <b>object(s)</b> to move to the layer above."
 msgstr "মথক্কী লেয়রদা চৎনবা <b>ওবজেক্ত(শিং)</b> খল্লো."
 
 #: ../src/selection-chemistry.cpp:1444
+#, fuzzy
+#| msgid "Raise to next layer"
+msgctxt "Undo"
 msgid "Raise to next layer"
 msgstr "মথংগী লেয়রদা থাংগৎলো"
 
@@ -24454,6 +24695,9 @@ msgid "Select <b>object(s)</b> to move to the layer below."
 msgstr "মখাগী লেয়রদা চৎনবা <b>ওবজেক্ত(শিং)</b> খল্লো."
 
 #: ../src/selection-chemistry.cpp:1490
+#, fuzzy
+#| msgid "Lower to previous layer"
+msgctxt "Undo"
 msgid "Lower to previous layer"
 msgstr "মমাংগী লেয়রদগী মখা"
 
@@ -24471,27 +24715,45 @@ msgid "Cannot transform an embedded SVG."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:1829
+#, fuzzy
+#| msgid "Remove transform"
+msgctxt "Undo"
 msgid "Remove transform"
 msgstr "ত্রান্সফোর্ম লৌথোকউ"
 
 #: ../src/selection-chemistry.cpp:2233
+#, fuzzy
+#| msgid "Move vertically"
+msgctxt "Undo"
 msgid "Move vertically"
 msgstr "ময়ুং ওইনা চৎলো"
 
 #: ../src/selection-chemistry.cpp:2235
+#, fuzzy
+#| msgid "Move horizontally"
+msgctxt "Undo"
 msgid "Move horizontally"
 msgstr "মফৈ ওইনা চৎলো"
 
 #: ../src/selection-chemistry.cpp:2237 ../src/selection-chemistry.cpp:2282
 #: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:755
+#, fuzzy
+#| msgid "Move"
+msgctxt "Undo"
 msgid "Move"
 msgstr "চৎলো"
 
 #: ../src/selection-chemistry.cpp:2278
+#, fuzzy
+#| msgid "Move vertically by pixels"
+msgctxt "Undo"
 msgid "Move vertically by pixels"
 msgstr "পিক্সেলগী মতুংইন্না ময়ুং ওইনা চৎলো"
 
 #: ../src/selection-chemistry.cpp:2280
+#, fuzzy
+#| msgid "Move horizontally by pixels"
+msgctxt "Undo"
 msgid "Move horizontally by pixels"
 msgstr "পিক্সেলগী মতুংইন্না মফৈ ওইনা চৎলো"
 
@@ -24505,7 +24767,8 @@ msgstr "ক্লোন তৌনবা ওবজেক্ত অমা খল�
 
 #: ../src/selection-chemistry.cpp:2577
 #, fuzzy
-msgctxt "Action"
+#| msgid "Clone"
+msgctxt "Undo"
 msgid "Clone"
 msgstr "ক্লোন"
 
@@ -24522,6 +24785,9 @@ msgid "<b>No clones to relink</b> in the selection."
 msgstr "অখনবা অসিদা <b>অমুক হন্না লিঙ্ক তৌনবা ক্লোন অমত্তা লৈতে</b>."
 
 #: ../src/selection-chemistry.cpp:2654
+#, fuzzy
+#| msgid "Relink clone"
+msgctxt "Undo"
 msgid "Relink clone"
 msgstr "ক্লোন অমুক হন্না লিঙ্ক তৌরো"
 
@@ -24534,6 +24800,9 @@ msgid "<b>No clones to unlink</b> in the selection."
 msgstr "অখনবা অসিদা <b>অনলিঙ্ক তৌনবা ক্লোন অমত্তা লৈতে</b>."
 
 #: ../src/selection-chemistry.cpp:2744
+#, fuzzy
+#| msgid "Unlink clone"
+msgctxt "Undo"
 msgid "Unlink clone"
 msgstr "ক্লোন অনলিঙ্ক তৌরো"
 
@@ -24545,6 +24814,7 @@ msgstr ""
 
 #: ../src/selection-chemistry.cpp:2781
 #, fuzzy
+msgctxt "Undo"
 msgid "Unlink clone recursively"
 msgstr "ক্লোন অনলিঙ্ক তৌরো"
 
@@ -24574,11 +24844,14 @@ msgstr ""
 "অদোম্না খন্নবা হোৎনরিবা ওবজেক্ত অসি <b>উবা ঙমদে</b> (মসি &lt;defs&gt; দা লৈ)"
 
 #: ../src/selection-chemistry.cpp:2975
+#, fuzzy
+msgctxt "Undo"
 msgid "Fill between many"
-msgstr ""
+msgstr "খেন্নবা স্ত্রোকশিং"
 
 #: ../src/selection-chemistry.cpp:2977
 #, fuzzy
+msgctxt "Undo"
 msgid "Clone original"
 msgstr "পাথ থিংজিল্লি. "
 
@@ -24592,6 +24865,9 @@ msgid "Select <b>object(s)</b> to convert to marker."
 msgstr "মার্করদা ওন্থোক্নবা <b>ওবজেক্ত(শিং)</b> খল্লো"
 
 #: ../src/selection-chemistry.cpp:3059
+#, fuzzy
+#| msgid "Objects to marker"
+msgctxt "Undo"
 msgid "Objects to marker"
 msgstr "ওবজেক্ততগী মার্করদা"
 
@@ -24600,6 +24876,9 @@ msgid "Select <b>object(s)</b> to convert to guides."
 msgstr "গাইদতা ওন্থোক্নবা <b>ওবজেক্ত(শিং)</b> খল্লো."
 
 #: ../src/selection-chemistry.cpp:3103
+#, fuzzy
+#| msgid "Objects to guides"
+msgctxt "Undo"
 msgid "Objects to guides"
 msgstr "ওবজেক্ততগী গাইদতা"
 
@@ -24609,18 +24888,25 @@ msgid "Select <b>objects</b> to convert to symbol."
 msgstr "মার্করদা ওন্থোক্নবা <b>ওবজেক্ত(শিং)</b> খল্লো"
 
 #: ../src/selection-chemistry.cpp:3251
+#, fuzzy
+msgctxt "Undo"
 msgid "Group to symbol"
-msgstr ""
+msgstr "খমের সিম্বল"
 
 #: ../src/selection-chemistry.cpp:3268
+#, fuzzy
+msgctxt "Undo"
 msgid "unSymbol all selected symbols"
-msgstr ""
+msgstr "খল্লবা ওবজেক্তশিং কাংলুপ শেম্মো"
 
 #: ../src/selection-chemistry.cpp:3282
 msgid "Select <b>object(s)</b> to convert to pattern."
 msgstr "পেতর্নদা ওন্থোক্নবা <b>ওবজেক্ত(শিং)</b> খল্লো"
 
 #: ../src/selection-chemistry.cpp:3364
+#, fuzzy
+#| msgid "Objects to pattern"
+msgctxt "Undo"
 msgid "Objects to pattern"
 msgstr "ওবজেক্ততগী পেতর্নদা"
 
@@ -24633,6 +24919,9 @@ msgid "<b>No pattern fills</b> in the selection."
 msgstr "অখনবা অসিদা <b>পেতর্ন ফিল অমত্তা লৈতে</b>"
 
 #: ../src/selection-chemistry.cpp:3436
+#, fuzzy
+#| msgid "Pattern to objects"
+msgctxt "Undo"
 msgid "Pattern to objects"
 msgstr "পেতর্নদগী ওবজেক্ততা"
 
@@ -24645,6 +24934,9 @@ msgid "Rendering bitmap..."
 msgstr "বিতমেপ শিজিন্নরি...  "
 
 #: ../src/selection-chemistry.cpp:3552
+#, fuzzy
+#| msgid "Create bitmap"
+msgctxt "Undo"
 msgid "Create bitmap"
 msgstr "বিতমেপ শেমগৎলো"
 
@@ -24654,8 +24946,15 @@ msgstr "ক্লিপপাথ নত্রগা মাস্ক শেমগ
 
 #: ../src/selection-chemistry.cpp:3656
 #, fuzzy
+msgctxt "Undo"
 msgid "Create Clip Group"
 msgstr "ক্লো_ন শেমগৎলো"
+
+#: ../src/selection-chemistry.cpp:3695
+#, fuzzy
+msgctxt "Undo"
+msgid "Chameleon Fill"
+msgstr "কেমিলিয়ন 1 "
 
 #: ../src/selection-chemistry.cpp:3723
 msgid "Select mask object and <b>object(s)</b> to apply clippath or mask to."
@@ -24670,6 +24969,19 @@ msgstr "ক্লিপপাথ নত্রগা মাস্ক লৌথো
 msgid "Select <b>object(s)</b> to fit canvas to."
 msgstr "কেনভাসতা চাশিহন্নবা <b>ওবজেক্ত(শিং)</b> খল্লো"
 
+#: ../src/selection-chemistry.cpp:4005
+#, fuzzy
+#| msgid "Fit Page to Selection"
+msgctxt "Undo"
+msgid "Fit Page to Selection"
+msgstr "অখনবদা লামায় চাশিন্নহল্লো"
+
+#: ../src/selection-chemistry.cpp:4076
+#, fuzzy
+msgctxt "Undo"
+msgid "Swap fill and stroke of an object"
+msgstr "ফিল অমসুং স্ত্রোক হোংদোক-হোংজিন তৌরো"
+
 #: ../src/selection-chemistry.cpp:4095
 #, fuzzy
 msgid "Select <b>path(s)</b> to create fill between."
@@ -24677,11 +24989,13 @@ msgstr "ওন্থোক্নবা <b>পাথ(শিং)</b> খল্ল�
 
 #: ../src/selection-chemistry.cpp:4149
 #, fuzzy
+msgctxt "Undo"
 msgid "Create linked fill object between paths"
 msgstr "খল্লবা পাথশিংগী য়ুনিয়ন শেমগৎলো"
 
 #: ../src/selection-chemistry.cpp:4418
 #, fuzzy
+msgctxt "Undo"
 msgid "Transform selected items"
 msgstr "খল্লবা বিতমেপ(শিং) থ্রেসহোল্দ শেম্মো"
 
@@ -24777,34 +25091,38 @@ msgid_plural "; <i>%d filtered objects</i> "
 msgstr[0] "%s; <i>ফিল্তর তৌরে<i>"
 msgstr[1] "%s; <i>ফিল্তর তৌরে<i>"
 
-#: ../src/selection.cpp:222
+#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:816
 #, fuzzy
-msgid "Grow"
-msgstr "_কাংলুপ"
+#| msgid "Scale"
+msgctxt "Undo"
+msgid "Scale"
+msgstr "স্কেল"
 
-#: ../src/selection.cpp:222
-msgid "Shrink"
-msgstr ""
-
-#: ../src/selection.cpp:263 ../share/ui/menus.ui:904
+#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
 #, fuzzy
-msgid "Rotate 90° CW"
-msgstr "90° CW দা লৈথোকউ"
-
-#: ../src/selection.cpp:265 ../share/ui/menus.ui:910
-#, fuzzy
-msgid "Rotate 90° CCW"
-msgstr "90° CCW দা লৈথোকউ"
+#| msgid "Rotate"
+msgctxt "Undo"
+msgid "Rotate"
+msgstr "লৈথোকপা"
 
 #: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:934
+#, fuzzy
+#| msgid "Skew"
+msgctxt "Undo"
 msgid "Skew"
 msgstr "স্কিউ"
 
 #: ../src/seltrans.cpp:509
+#, fuzzy
+#| msgid "Set center"
+msgctxt "Undo"
 msgid "Set center"
 msgstr "ময়াই সেত তৌরো"
 
 #: ../src/seltrans.cpp:661
+#, fuzzy
+#| msgid "Stamp"
+msgctxt "Undo"
 msgid "Stamp"
 msgstr "স্তাম্প"
 
@@ -24867,6 +25185,9 @@ msgid ""
 msgstr ""
 
 #: ../src/seltrans.cpp:878
+#, fuzzy
+#| msgid "Reset center"
+msgctxt "Undo"
 msgid "Reset center"
 msgstr "সেন্তর রিসেত তৌরো"
 
@@ -24919,6 +25240,13 @@ msgstr ""
 msgid "The flowed text(s) must be <b>visible</b> in order to be put on a path."
 msgstr "ফ্লো তৌরবা তেক্স(শিং) পাথ অমদা থম্নবগীদমক <b>উবা ঙম্বা</b> ওইগদবনি"
 
+#: ../src/text-chemistry.cpp:170
+#, fuzzy
+#| msgid "Put text on path"
+msgctxt "Undo"
+msgid "Put text on path"
+msgstr "তেক্স পাথতা থম্মো"
+
 #: ../src/text-chemistry.cpp:181
 msgid "Select <b>a text on path</b> to remove it from path."
 msgstr "পাথতগী মসি লৌথোক্নবা <b>পাথতা তেক্স অমা</b> খল্লো."
@@ -24927,16 +25255,27 @@ msgstr "পাথতগী মসি লৌথোক্নবা <b>পাথত
 msgid "<b>No texts-on-paths</b> in the selection."
 msgstr "অখনবা অসিদা <b>পাথশিংদা তেক্স লৈতে</b>"
 
+#: ../src/text-chemistry.cpp:200
+#, fuzzy
+#| msgid "Remove text from path"
+msgctxt "Undo"
+msgid "Remove text from path"
+msgstr "তেক্স পাথতগী লৌথোকউ"
+
 #: ../src/text-chemistry.cpp:240 ../src/text-chemistry.cpp:258
 msgid "Select <b>text(s)</b> to remove kerns from."
 msgstr "কর্নশিং লৌথোক্নবা <b>তেক্স(শিং)</b> খল্লো."
 
 #: ../src/text-chemistry.cpp:260
+#, fuzzy
+#| msgid "Remove manual kerns"
+msgctxt "Undo"
 msgid "Remove manual kerns"
 msgstr "মেনুয়ল কর্নশিং লৌথোকউ"
 
 #: ../src/text-chemistry.cpp:290
 #, fuzzy
+msgctxt "Undo"
 msgid "Flow text subtract shape"
 msgstr "তেক্সপু শেপ অমদা ফ্লোত তৌরো"
 
@@ -24953,6 +25292,9 @@ msgstr ""
 "<b>পাথশিং নত্রগা শেপশিং</b> খল্লো"
 
 #: ../src/text-chemistry.cpp:347 ../src/text-chemistry.cpp:414
+#, fuzzy
+#| msgid "Flow text into shape"
+msgctxt "Undo"
 msgid "Flow text into shape"
 msgstr "তেক্সপু শেপ অমদা ফ্লোত তৌরো"
 
@@ -24961,6 +25303,9 @@ msgid "Select <b>a flowed text</b> to unflow it."
 msgstr "মসি অনফ্লো তৌনবা <b>ফ্লো তৌরবা তেক্স অমা</b> খল্লো"
 
 #: ../src/text-chemistry.cpp:555
+#, fuzzy
+#| msgid "Unflow flowed text"
+msgctxt "Undo"
 msgid "Unflow flowed text"
 msgstr "ফ্লো তৌরবা তেক্স অনফ্লো ওইহল্লো"
 
@@ -24972,6 +25317,7 @@ msgstr "পাথতা ওন্থোক্নবা <b>ওবজেক্ত(
 
 #: ../src/text-chemistry.cpp:678
 #, fuzzy
+msgctxt "Undo"
 msgid "Convert text to glyphs"
 msgstr "তেক্সতগী পাথতা ওন্থোকউ"
 
@@ -24980,6 +25326,9 @@ msgid "Select <b>flowed text(s)</b> to convert."
 msgstr "ওন্থোক্নবা <b>ফ্লো তৌরবা তেক্স(শিং)</b> খনগদবনি."
 
 #: ../src/text-chemistry.cpp:731
+#, fuzzy
+#| msgid "Convert flowed text to text"
+msgctxt "Undo"
 msgid "Convert flowed text to text"
 msgstr "ফ্লো তৌরবা তেক্স তেক্সতা ওন্থোকউ"
 
@@ -25029,6 +25378,9 @@ msgid "Trace: Starting trace..."
 msgstr "থিদোকপা: থিদোকপা হৌরি... "
 
 #: ../src/trace/trace.cpp:535
+#, fuzzy
+#| msgid "Trace bitmap"
+msgctxt "Undo"
 msgid "Trace bitmap"
 msgstr "বিতমেপকী লৈফম থিদোকউ"
 
@@ -25404,11 +25756,13 @@ msgstr "লেয়রগী লোক হাংদোকউ"
 
 #: ../src/ui/contextmenu.cpp:415
 #, fuzzy
+msgctxt "Undo"
 msgid "Unhid objects"
 msgstr "ওবজেক্ত লোৎলনু"
 
 #: ../src/ui/contextmenu.cpp:415
 #, fuzzy
+msgctxt "Undo"
 msgid "Unlocked objects"
 msgstr "ওবজেক্তকী লোক হাংদোকউ"
 
@@ -25464,6 +25818,9 @@ msgid "No items found"
 msgstr "ওবজেক্ত অমত্তা ফংদে"
 
 #: ../src/ui/dialog/attrdialog.cpp:130 ../src/ui/tools/text-tool.cpp:1807
+#, fuzzy
+#| msgid "Type text"
+msgctxt "Undo"
 msgid "Type text"
 msgstr "তেক্স তাইপ তৌরো"
 
@@ -25483,6 +25840,9 @@ msgid "Attribute Value"
 msgstr "এত্রিবিউত ভেল্যু"
 
 #: ../src/ui/dialog/attrdialog.cpp:508
+#, fuzzy
+#| msgid "Delete attribute"
+msgctxt "Undo"
 msgid "Delete attribute"
 msgstr "এত্রিবিউত মুত্থৎলো"
 
@@ -25501,11 +25861,13 @@ msgstr ""
 
 #: ../src/ui/dialog/attrdialog.cpp:726
 #, fuzzy
+msgctxt "Undo"
 msgid "Rename attribute"
 msgstr "এত্রিবিউত সেত তৌরো"
 
 #: ../src/ui/dialog/attrdialog.cpp:764
 #, fuzzy
+msgctxt "Undo"
 msgid "Change attribute value"
 msgstr "এত্রিবিউত হোংদোকউ"
 
@@ -26234,6 +26596,9 @@ msgid "Select <b>one object</b> whose tiled clones to unclump."
 msgstr "অনক্লমপ তৌগদবা তাইল ক্লোন ওইবা ওবজেক্ত অমা খল্লো."
 
 #: ../src/ui/dialog/clonetiler.cpp:1970
+#, fuzzy
+#| msgid "Unclump tiled clones"
+msgctxt "Undo"
 msgid "Unclump tiled clones"
 msgstr "তাইল ওইবা ক্লোনশিং অনক্লমপ তৌরো"
 
@@ -26242,6 +26607,9 @@ msgid "Select <b>one object</b> whose tiled clones to remove."
 msgstr "লৌথোক্কদবা তাইল ক্লোন ওইবা ওবজেক্ত অমা খল্লো."
 
 #: ../src/ui/dialog/clonetiler.cpp:2016
+#, fuzzy
+#| msgid "Delete tiled clones"
+msgctxt "Undo"
 msgid "Delete tiled clones"
 msgstr "তাইল ওইবা ক্লোনশিং মুত্থৎলো"
 
@@ -26257,6 +26625,9 @@ msgid "<small>Creating tiled clones...</small>"
 msgstr "<small>লাইল ওইবা ক্লোন শেমগৎলি...</small>"
 
 #: ../src/ui/dialog/clonetiler.cpp:2458
+#, fuzzy
+#| msgid "Create tiled clones"
+msgctxt "Undo"
 msgid "Create tiled clones"
 msgstr "লাইল ওইবা ক্লোন শেমগৎলো"
 
@@ -26288,18 +26659,30 @@ msgstr ""
 "<b>শিফ+ক্লিক</b> তৌরো"
 
 #: ../src/ui/dialog/color-item.cpp:330
+#, fuzzy
+#| msgid "Set stroke color to none"
+msgctxt "Undo"
 msgid "Set stroke color to none"
 msgstr "স্ত্রোক্কী মচু করিমত্তা য়াওদবদা সেত তৌরো"
 
 #: ../src/ui/dialog/color-item.cpp:330
+#, fuzzy
+#| msgid "Set fill color to none"
+msgctxt "Undo"
 msgid "Set fill color to none"
 msgstr "মেনশিনবা মচু করিমত্তা য়াওদবদা সেত তৌরো"
 
 #: ../src/ui/dialog/color-item.cpp:333 ../src/ui/dialog/color-item.cpp:339
+#, fuzzy
+#| msgid "Set stroke color from swatch"
+msgctxt "Undo"
 msgid "Set stroke color from swatch"
 msgstr "স্ত্রোক্কী মচু নমুনাদগী সেত তৌরো"
 
 #: ../src/ui/dialog/color-item.cpp:333 ../src/ui/dialog/color-item.cpp:339
+#, fuzzy
+#| msgid "Set fill color from swatch"
+msgctxt "Undo"
 msgid "Set fill color from swatch"
 msgstr "মেনশিনবা মচু নমুনাদগী সেত তৌরো"
 
@@ -26335,14 +26718,23 @@ msgstr "মচু মেনশিল্লো"
 msgid "Convert"
 msgstr "ওন্থোকপা"
 
+#: ../src/ui/dialog/color-item.cpp:429 ../src/ui/widget/paint-attribute.cpp:238
+#, fuzzy
+msgctxt "Undo"
+msgid "Delete swatch"
+msgstr "লেপফম মত্থৎলো"
+
 #: ../src/ui/dialog/color-item.cpp:465
 #, fuzzy
+msgctxt "Undo"
 msgid "Pin swatch"
 msgstr "নমুনা"
 
 #: ../src/ui/dialog/color-item.cpp:465
+#, fuzzy
+msgctxt "Undo"
 msgid "Unpin swatch"
-msgstr ""
+msgstr "নমুনা"
 
 #: ../src/ui/dialog/command-palette.cpp:523
 msgid "boolean"
@@ -26685,74 +27077,98 @@ msgstr "লাইসেন্স"
 
 #: ../src/ui/dialog/document-properties.cpp:309
 #: ../src/ui/toolbar/page-toolbar.cpp:389
+#, fuzzy
+#| msgid "Set page size"
+msgctxt "Undo"
 msgid "Set page size"
 msgstr "লামায়গী মচাউ-মরাক সেত তৌরো"
 
 #: ../src/ui/dialog/document-properties.cpp:320
 #, fuzzy
+msgctxt "Undo"
 msgid "Set viewbox position"
 msgstr "লেআউতকী শকওং:"
 
 #: ../src/ui/dialog/document-properties.cpp:332
 #, fuzzy
+msgctxt "Undo"
 msgid "Set viewbox size"
 msgstr "লামায়গী মচাউ-মরাক সেত তৌরো"
 
 #: ../src/ui/dialog/document-properties.cpp:384
 #, fuzzy
+msgctxt "Undo"
 msgid "Set page scale"
 msgstr "লামায়গী মচাউ-মরাক সেত তৌরো"
 
 #: ../src/ui/dialog/document-properties.cpp:464
-#: ../src/ui/widget/page-properties.cpp:151
 #, fuzzy
+msgctxt "Undo"
 msgid "Desk color"
 msgstr "অনৌবা মচু"
 
+#: ../src/ui/dialog/document-properties.cpp:467
+#, fuzzy
+#| msgid "Background color"
+msgctxt "Undo"
+msgid "Background color"
+msgstr "বেকগ্রাউন্দ মচু"
+
 #: ../src/ui/dialog/document-properties.cpp:470
 #, fuzzy
+msgctxt "Undo"
 msgid "Border color"
 msgstr "মপানগী ম_চু:"
 
 #: ../src/ui/dialog/document-properties.cpp:513
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle checkerboard"
 msgstr "চেকরবোর্দ"
 
 #: ../src/ui/dialog/document-properties.cpp:516
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle page border"
 msgstr "লামায়গী মপান"
 
 #: ../src/ui/dialog/document-properties.cpp:519
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle border on top"
 msgstr "লামায় মপানগী মচু"
 
 #: ../src/ui/dialog/document-properties.cpp:522
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle page shadow"
 msgstr "লেয়র মথন্তা তোগল তৌরো"
 
 #: ../src/ui/dialog/document-properties.cpp:525
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle anti-aliasing"
 msgstr "এন্তিএলিয়েজিং মান্না পুথোকউ"
 
 #: ../src/ui/dialog/document-properties.cpp:528
+#, fuzzy
+msgctxt "Undo"
 msgid "Toggle clip to page mode"
-msgstr ""
+msgstr "লামায়গী চিদাই ফাওবা ককথৎলো"
 
 #: ../src/ui/dialog/document-properties.cpp:531
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle page label style"
 msgstr "ইতালিক/অপৈবা স্তাইল তোগল তৌরো"
 
 #: ../src/ui/dialog/document-properties.cpp:534
+msgctxt "Undo"
 msgid "Toggle system coordinate Y axis orientation"
 msgstr ""
 
 #: ../src/ui/dialog/document-properties.cpp:537
+msgctxt "Undo"
 msgid "Toggle system coordinate origin correction"
 msgstr ""
 
@@ -26761,10 +27177,16 @@ msgid "<b>Guides</b>"
 msgstr "<b>লমজিং-লমতাক</b>"
 
 #: ../src/ui/dialog/document-properties.cpp:685
+#, fuzzy
+#| msgid "Link Color Profile"
+msgctxt "Undo"
 msgid "Link Color Profile"
 msgstr "মচুগী প্রোফাইল লিঙ্ক তৌরো"
 
 #: ../src/ui/dialog/document-properties.cpp:735
+#, fuzzy
+#| msgid "Remove linked color profile"
+msgctxt "Undo"
 msgid "Remove linked color profile"
 msgstr "লিঙ্ক তৌরবা মচুগী প্রোফাইল লৌথোকউ"
 
@@ -26850,6 +27272,9 @@ msgid "<b>License</b>"
 msgstr "<b>লাইসেন্স</b>"
 
 #: ../src/ui/dialog/document-properties.cpp:1087
+#, fuzzy
+#| msgid "Add external script..."
+msgctxt "Undo"
 msgid "Add external script..."
 msgstr "মপানগী ওইবা স্ক্রিপ্ত হাপচিল্লি..."
 
@@ -26865,20 +27290,26 @@ msgstr "ওবজেক্ত পুম্নমক নত্রগা নোদ
 
 #: ../src/ui/dialog/document-properties.cpp:1128
 #, fuzzy
+msgctxt "Undo"
 msgid "Add embedded script..."
 msgstr "মপানগী ওইবা স্ক্রিপ্ত হাপচিল্লি..."
 
 #: ../src/ui/dialog/document-properties.cpp:1160
+#, fuzzy
+#| msgid "Remove external script"
+msgctxt "Undo"
 msgid "Remove external script"
 msgstr "মপানগী ওইবা স্ক্রিপ্ত লৌথোকউ"
 
 #: ../src/ui/dialog/document-properties.cpp:1188
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove embedded script"
 msgstr "স্ক্রিপ্ত লৌথোকউ"
 
 #: ../src/ui/dialog/document-properties.cpp:1285
 #, fuzzy
+msgctxt "Undo"
 msgid "Edit embedded script"
 msgstr "স্ক্রিপ্ত লৌথোকউ"
 
@@ -26895,6 +27326,9 @@ msgid "There are no grids defined."
 msgstr "মসিগী মমিং অমত্তা পীদ্রে."
 
 #: ../src/ui/dialog/document-properties.cpp:1622
+#, fuzzy
+#| msgid "Create new grid"
+msgctxt "Undo"
 msgid "Create new grid"
 msgstr "অনৌবা গ্রিদ শেমগৎলো"
 
@@ -27101,6 +27535,7 @@ msgstr "স্লাইদকী মশিং"
 
 #: ../src/ui/dialog/document-properties.cpp:1827
 #, fuzzy
+msgctxt "Undo"
 msgid "Change grid units"
 msgstr "গ্রেদিয়েন্ত লেপফমগী ওফসেত হোংদোকউ"
 
@@ -27108,17 +27543,20 @@ msgstr "গ্রেদিয়েন্ত লেপফমগী ওফসেত 
 #: ../src/ui/dialog/document-properties.cpp:1829
 #: ../src/ui/dialog/document-properties.cpp:1833
 #, fuzzy
+msgctxt "Undo"
 msgid "Change grid dimensions"
 msgstr "দাইমেন্সন"
 
 #: ../src/ui/dialog/document-properties.cpp:1830
 #, fuzzy
 #| msgid "Change gradient stop color"
+msgctxt "Undo"
 msgid "Change grid color"
 msgstr "গ্রেদিয়েন্ত লেপফমগী মচু হোংদোকউ"
 
 #: ../src/ui/dialog/document-properties.cpp:1831
 #, fuzzy
+msgctxt "Undo"
 msgid "Change grid number of lines"
 msgstr "স্তার: চুথেক্কী মশিং হোংদোকউ"
 
@@ -27129,6 +27567,9 @@ msgid "Delete this grid"
 msgstr "গাইদ মুত্থৎলো"
 
 #: ../src/ui/dialog/document-properties.cpp:1864
+#, fuzzy
+#| msgid "Remove grid"
+msgctxt "Undo"
 msgid "Remove grid"
 msgstr "গ্রিদ লৌথোকউ"
 
@@ -27177,11 +27618,13 @@ msgstr "GIMP পেলেতকুম্না থাদোকউ"
 
 #: ../src/ui/dialog/document-resources.cpp:190
 #, fuzzy
+msgctxt "Undo"
 msgid "Delete pattern"
 msgstr "লেয়র মুত্থৎলো"
 
 #: ../src/ui/dialog/document-resources.cpp:195
 #, fuzzy
+msgctxt "Undo"
 msgid "Delete gradient"
 msgstr "গ্রেদিয়েন্ত স্তোপ মুত্থৎলো"
 
@@ -27288,6 +27731,7 @@ msgstr "স্তাইল"
 
 #: ../src/ui/dialog/document-resources.cpp:1204
 #, fuzzy
+msgctxt "Undo"
 msgid "Edit object title"
 msgstr "ওবজেক্ত মমিং সেত তৌরো"
 
@@ -27345,6 +27789,7 @@ msgstr "সেলেক্তর"
 
 #: ../src/ui/dialog/export-batch.cpp:875
 #, fuzzy
+msgctxt "Undo"
 msgid "Set Batch Export Options"
 msgstr "প্রজেন্তেসন থাদোকপা:"
 
@@ -27360,6 +27805,7 @@ msgstr "%s থাদোক্লি (%lu x %lu)"
 
 #: ../src/ui/dialog/export-single.cpp:781
 #, fuzzy
+msgctxt "Undo"
 msgid "Set Export Options"
 msgstr "প্রজেন্তেসন থাদোকপা:"
 
@@ -27624,6 +28070,7 @@ msgstr ""
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1259
 #, fuzzy
+msgctxt "Undo"
 msgid "New transfer function type"
 msgstr "ত্রান্সফর মখল:"
 
@@ -27687,6 +28134,9 @@ msgstr ""
 "মপান্দা ওইগনি হায়না লৌদে."
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1391
+#, fuzzy
+#| msgid "New light source"
+msgctxt "Undo"
 msgid "New light source"
 msgstr "অনৌবা মঙালগী হৌরকফম"
 
@@ -27714,10 +28164,16 @@ msgid "Select Filter Elements"
 msgstr "স্কেল মোদ"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1584
+#, fuzzy
+#| msgid "Rename filter"
+msgctxt "Undo"
 msgid "Rename filter"
 msgstr "ফিল্তরগী মমিং ওন্থোকউ"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1642
+#, fuzzy
+#| msgid "Apply filter"
+msgctxt "Undo"
 msgid "Apply filter"
 msgstr "ফিল্তর শিজিন্নৌ"
 
@@ -27727,10 +28183,16 @@ msgid "filter"
 msgstr "ফিল্তর"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1769
+#, fuzzy
+#| msgid "Add filter"
+msgctxt "Undo"
 msgid "Add filter"
 msgstr "ফিল্তর হাপচিল্লো"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1824
+#, fuzzy
+#| msgid "Duplicate filter"
+msgctxt "Undo"
 msgid "Duplicate filter"
 msgstr "দুপ্লিকেত ওইবা ফিল্তর"
 
@@ -27743,14 +28205,23 @@ msgid "Connections"
 msgstr "কনেক্সনস"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2087
+#, fuzzy
+#| msgid "Remove filter primitive"
+msgctxt "Undo"
 msgid "Remove filter primitive"
 msgstr "ফিল্তর প্রিমিতিভ লৌথোকউ"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2609
+#, fuzzy
+#| msgid "Remove merge node"
+msgctxt "Undo"
 msgid "Remove merge node"
 msgstr "পুনশিন্নবগী নোদ লৌথোকউ"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2728
+#, fuzzy
+#| msgid "Reorder filter primitive"
+msgctxt "Undo"
 msgid "Reorder filter primitive"
 msgstr "ফিল্তর প্রিমিতিভ অমুক হন্না মথং-মনাউ শেম্মো"
 
@@ -28269,14 +28740,23 @@ msgid "The starting number for the pseudo random number generator."
 msgstr "সিউদো রেন্দম নম্বর জেনেরেতরগী অহৌবা মশিং."
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3241
+#, fuzzy
+#| msgid "Add filter primitive"
+msgctxt "Undo"
 msgid "Add filter primitive"
 msgstr "ফিল্তর প্রিমিতিভ হাপচিল্লো"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3263
+#, fuzzy
+#| msgid "Duplicate filter primitive"
+msgctxt "Undo"
 msgid "Duplicate filter primitive"
 msgstr "দুপ্লিকেত ওইবা ফিল্তর প্রিমিতিভ"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3316
+#, fuzzy
+#| msgid "Set filter primitive attribute"
+msgctxt "Undo"
 msgid "Set filter primitive attribute"
 msgstr "ফিল্তর প্রিমিতিভ এত্রিবিউত সেত তৌরো"
 
@@ -28616,6 +29096,7 @@ msgstr[1] "ওবজেক্ত অমত্তা ফংদে"
 
 #: ../src/ui/dialog/find.cpp:1013
 #, fuzzy
+msgctxt "Undo"
 msgid "Replace text or property"
 msgstr "তেক্স মহুৎ শিন্দোকউ"
 
@@ -28729,6 +29210,9 @@ msgid "Load color palette"
 msgstr "GIMP পেলেতকুম্না থাদোকউ"
 
 #: ../src/ui/dialog/grid-arrange-tab.cpp:254
+#, fuzzy
+#| msgid "Arrange in a grid"
+msgctxt "Undo"
 msgid "Arrange in a grid"
 msgstr "গ্রিদ অমদা শীল-লাংঙো"
 
@@ -28832,11 +29316,15 @@ msgid "Move and/or rotate the guide relative to current settings"
 msgstr "হৌজিক্কী সেত্তিংদা মরি লৈনবা গাইদ মফম হোদোকউ অমসুং/নত্রগা লৈথোকউ"
 
 #: ../src/ui/dialog/guides.cpp:96
+#, fuzzy
+#| msgid "Set guide properties"
+msgctxt "Undo"
 msgid "Set guide properties"
 msgstr "গাইদ প্রোপর্তিজ সেত তৌরো"
 
 #: ../src/ui/dialog/guides.cpp:154
 #, fuzzy
+msgctxt "Undo"
 msgid "Duplicate guide"
 msgstr "দুপ্লিকেত ওইবা নোদ"
 
@@ -32629,7 +33117,7 @@ msgid "Rendering"
 msgstr "রেন্দরিং"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:3128
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1376
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1380
 #, fuzzy
 msgid "Edit"
 msgstr "_শেমদোকপা"
@@ -33220,7 +33708,16 @@ msgstr "পোজিসন:"
 msgid "Layer name:"
 msgstr "লেয়র মমিং:"
 
+#: ../src/ui/dialog/layer-properties.cpp:169
+#, fuzzy
+msgctxt "Undo"
+msgid "Move selection to layer"
+msgstr "খল্লবা অদু মথ_ক্কী লেয়রদা চৎলো"
+
 #: ../src/ui/dialog/layer-properties.cpp:189
+#, fuzzy
+#| msgid "Rename layer"
+msgctxt "Undo"
 msgid "Rename layer"
 msgstr "লেয়রগী মমিং ওন্থকউ"
 
@@ -33260,10 +33757,16 @@ msgid "Add Live Path Effect"
 msgstr "ইফেক্ত হাপচিল্লো:"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:326
+#, fuzzy
+#| msgid "Deactivate path effect"
+msgctxt "Undo"
 msgid "Deactivate path effect"
 msgstr "পাথকী ইফেক্ত দিএক্তিভেত তৌরো"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:326
+#, fuzzy
+#| msgid "Activate path effect"
+msgctxt "Undo"
 msgid "Activate path effect"
 msgstr "পাথকী ইফেক্ত শিনবাংহল্লো"
 
@@ -33374,23 +33877,34 @@ msgstr ""
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1008
 #, fuzzy
+msgctxt "Undo"
 msgid "Flatten path effect(s)"
 msgstr "পাথকী ইফেক্ত দিএক্তিভেত তৌরো"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1030
+#, fuzzy
+#| msgid "Remove path effect"
+msgctxt "Undo"
 msgid "Remove path effect"
 msgstr "পাথকী ইফেক্ত লৌথোকউ"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1130
 #, fuzzy
+msgctxt "Undo"
 msgid "Duplicate path effect"
 msgstr "পাথকী ইফেক্ত দিএক্তিভেত তৌরো"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1132
+#, fuzzy
+#| msgid "Move path effect up"
+msgctxt "Undo"
 msgid "Move path effect up"
 msgstr "পাথকী ইফেক্ত ৱাংখৎহল্লো"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1134
+#, fuzzy
+#| msgid "Move path effect down"
+msgctxt "Undo"
 msgid "Move path effect down"
 msgstr "পাথকী ইফেক্ত নেমথহল্লো"
 
@@ -33461,6 +33975,7 @@ msgstr "ককথৎলো"
 
 #: ../src/ui/dialog/object-attributes.cpp:148
 #, fuzzy
+msgctxt "Undo"
 msgid "Removed live path effect"
 msgstr "লাইভ পাথ ইফেক্ত লৌথোকউ"
 
@@ -33491,14 +34006,23 @@ msgid "Actuate:"
 msgstr "থবক তৌহনবা:"
 
 #: ../src/ui/dialog/object-attributes.cpp:488
+#, fuzzy
+#| msgid "Set object ID"
+msgctxt "Undo"
 msgid "Set object ID"
 msgstr "ওবজেক্ত ID সেত তৌরো"
 
 #: ../src/ui/dialog/object-attributes.cpp:503
+#, fuzzy
+#| msgid "Set object title"
+msgctxt "Undo"
 msgid "Set object title"
 msgstr "ওবজেক্ত মমিং সেত তৌরো"
 
 #: ../src/ui/dialog/object-attributes.cpp:512
+#, fuzzy
+#| msgid "Set object description"
+msgctxt "Undo"
 msgid "Set object description"
 msgstr "ওবজেক্ত দিস্ক্রিপসন সেত তৌরো"
 
@@ -33515,14 +34039,15 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/dialog/object-attributes.cpp:710
-#: ../share/ui/object-properties.ui:341 ../share/ui/paint-attribute.ui:172
 #, fuzzy
 #| msgid "Add filter"
+msgctxt "Undo"
 msgid "Add blur filter"
 msgstr "ফিল্তর হাপচিল্লো"
 
 #: ../src/ui/dialog/object-attributes.cpp:719
 #, fuzzy
+msgctxt "Undo"
 msgid "Change blur filter"
 msgstr "ময়েক শেংদবা হোংদোকউ"
 
@@ -33539,20 +34064,34 @@ msgstr ""
 #: ../src/ui/dialog/object-attributes.cpp:991
 #: ../src/ui/dialog/object-attributes.cpp:1002
 #, fuzzy
+msgctxt "Undo"
 msgid "Change object attribute"
 msgstr "পাথ ইফেক্ত পেরামিতরশিং শেমদোকউ"
 
 #: ../src/ui/dialog/object-attributes.cpp:1019
+#, fuzzy
+#| msgid "Set object label"
+msgctxt "Undo"
 msgid "Set object label"
 msgstr "ওবজেক্ত লেবেল সেত তৌরো"
 
 #: ../src/ui/dialog/object-attributes.cpp:1029
+#, fuzzy
+#| msgid "Lock object"
+msgctxt "Undo"
 msgid "Lock object"
 msgstr "ওবজেক্ত লোক তৌরো"
 
 #: ../src/ui/dialog/object-attributes.cpp:1029
+#, fuzzy
+#| msgid "Unlock object"
+msgctxt "Undo"
 msgid "Unlock object"
 msgstr "ওবজেক্তকী লোক হাংদোকউ"
+
+#: ../src/ui/dialog/object-attributes.cpp:1091
+msgid "Anchor"
+msgstr ""
 
 #: ../src/ui/dialog/object-attributes.cpp:1128
 #, fuzzy
@@ -33564,17 +34103,20 @@ msgstr "খল্লবা ওবজেক্তশিংদমক"
 
 #: ../src/ui/dialog/object-attributes.cpp:1227
 #, fuzzy
+msgctxt "Undo"
 msgid "Add fillet/chamfer effect"
 msgstr "পাথকী ইফেক্ত শিনবাংহল্লো"
 
 #: ../src/ui/dialog/object-attributes.cpp:1323
 #, fuzzy
 #| msgid "Change node type"
+msgctxt "Undo"
 msgid "Change ellipse type"
 msgstr "নোদকী মখল হোংদোকউ"
 
 #: ../src/ui/dialog/object-attributes.cpp:1413
 #, fuzzy
+msgctxt "Undo"
 msgid "Change arc type"
 msgstr "আর্ক: অহৌবা/অরোইবা হোংদোকউ"
 
@@ -33605,6 +34147,7 @@ msgstr "নোদশিং"
 #: ../src/ui/dialog/object-attributes.cpp:1920
 #, fuzzy
 #| msgid "Change opacity"
+msgctxt "Undo"
 msgid "Change path"
 msgstr "নুং-পান ফাওনা উদবা হোংদোকউ"
 
@@ -33640,6 +34183,7 @@ msgstr ""
 #: ../src/ui/dialog/object-attributes.cpp:1987
 #, fuzzy
 #| msgid "Remove stroke"
+msgctxt "Undo"
 msgid "Removed style"
 msgstr "স্ত্রোক লৌথোকউ"
 
@@ -33684,6 +34228,7 @@ msgstr "পাথতা লিঙ্ক তৌরো"
 #: ../src/ui/dialog/object-attributes.cpp:2093
 #, fuzzy
 #| msgid "Transfer type:"
+msgctxt "Undo"
 msgid "Transferred style"
 msgstr "ত্রান্সফর মখল:"
 
@@ -33704,6 +34249,13 @@ msgstr "ফিল"
 msgid "Stroke widths"
 msgstr "স্ত্রোক্কী অপাকপা"
 
+#: ../src/ui/dialog/object-attributes.cpp:2214
+#, fuzzy
+#| msgid "Stroke width"
+msgctxt "Undo"
+msgid "stroke width"
+msgstr "স্ত্রোক্কী অপাকপা"
+
 #: ../src/ui/dialog/object-attributes.cpp:2225
 #, fuzzy
 #| msgid "Object"
@@ -33716,20 +34268,23 @@ msgstr[1] "ওবজেক্ত"
 msgid "Defaults"
 msgstr "দিফোল্ত"
 
-#: ../src/ui/dialog/objects.cpp:853
-#: ../src/ui/widget/object-composite-settings.cpp:155
-#: ../src/ui/widget/selected-style.cpp:571
+#: ../src/ui/dialog/objects.cpp:853 ../src/ui/widget/selected-style.cpp:571
 #: ../src/ui/widget/selected-style.cpp:978
+#, fuzzy
+#| msgid "Change opacity"
+msgctxt "Undo"
 msgid "Change opacity"
 msgstr "নুং-পান ফাওনা উদবা হোংদোকউ"
 
 #: ../src/ui/dialog/objects.cpp:890
 #, fuzzy
+msgctxt "Undo"
 msgid "Change blend mode"
 msgstr "ময়েক শেংদবা হোংদোকউ"
 
 #: ../src/ui/dialog/objects.cpp:1289 ../src/ui/dialog/objects.cpp:1666
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle item visibility"
 msgstr "হৌজিক্কী লেয়রগী উবা ঙম্বগী চাং তোগল তৌরো"
 
@@ -33740,11 +34295,13 @@ msgstr "_মচু হাইলাইত তৌরো:"
 
 #: ../src/ui/dialog/objects.cpp:1344
 #, fuzzy
+msgctxt "Undo"
 msgid "Set item highlight color"
 msgstr "ওবজেক্ত মমিং সেত তৌরো"
 
 #: ../src/ui/dialog/objects.cpp:1383 ../src/ui/dialog/objects.cpp:1670
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle item locking"
 msgstr "লেয়র মথন্তা তোগল তৌরো"
 
@@ -33756,11 +34313,13 @@ msgstr ""
 
 #: ../src/ui/dialog/objects.cpp:1878
 #, fuzzy
+msgctxt "Undo"
 msgid "Rename object"
 msgstr "ওবজেক্ত লোৎলনু"
 
 #: ../src/ui/dialog/objects.cpp:2066
 #, fuzzy
+msgctxt "Undo"
 msgid "Move items"
 msgstr "পাথকী ইফেক্ত ৱাংখৎহল্লো"
 
@@ -33879,6 +34438,7 @@ msgstr "ওবজেক্ত অমত্তা ফংদে"
 
 #: ../src/ui/dialog/polar-arrange-tab.cpp:373
 #, fuzzy
+msgctxt "Undo"
 msgid "Arrange on ellipse"
 msgstr "ইলিপ্স শেমগৎলো"
 
@@ -33930,6 +34490,7 @@ msgstr "_দিস্ক্রিপসন"
 #: ../src/ui/dialog/selectorsdialog.cpp:584
 #: ../src/ui/dialog/styledialog.cpp:1029
 #, fuzzy
+msgctxt "Undo"
 msgid "Edited style element."
 msgstr "tutorial-elements.svg"
 
@@ -33971,6 +34532,9 @@ msgid "<i>Checking...</i>"
 msgstr "<i>য়েংশিল্লি...</i>"
 
 #: ../src/ui/dialog/spellcheck.cpp:536
+#, fuzzy
+#| msgid "Fix spelling"
+msgctxt "Undo"
 msgid "Fix spelling"
 msgstr "অকক্নবা বানান"
 
@@ -34030,355 +34594,401 @@ msgstr "ইনলাইন এত্রিবিউতস"
 
 #: ../src/ui/dialog/svg-fonts-dialog.cpp:174
 #: ../src/ui/dialog/svg-fonts-dialog.cpp:244
+#, fuzzy
+#| msgid "Set SVG Font attribute"
+msgctxt "Undo"
 msgid "Set SVG Font attribute"
 msgstr "SVG ফোন্ত এত্রিবিউত সেত তৌরো"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:324
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:327
+#, fuzzy
+#| msgid "Adjust kerning value"
+msgctxt "Undo"
 msgid "Adjust kerning value"
 msgstr "কর্নিং ভেল্যু চাশিন্নহল্লো"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:774
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:778
 #: ../share/extensions/setup_typography_canvas.py:69
 #, fuzzy
 msgid "ascender"
 msgstr "পীবা"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:775
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:779
 #: ../share/extensions/setup_typography_canvas.py:70
 msgid "caps"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:776 ../share/ui/units.xml:162
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:780 ../share/ui/units.xml:162
 #, fuzzy
 msgid "x-height"
 msgstr "অৱাংবা"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:777
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:781
 #: ../share/extensions/setup_typography_canvas.py:68
 #, fuzzy
 msgid "baseline"
 msgstr "তেক্সকী বেজলাইন"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:778
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:782
 #: ../share/extensions/setup_typography_canvas.py:72
 #, fuzzy
 msgid "descender"
 msgstr "মখা পোনবা: "
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:799
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:803
+#, fuzzy
+msgctxt "Undo"
 msgid "Set up typography canvas"
-msgstr ""
+msgstr "গ্লিফ কর্ভশিং সেত তৌরো"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:831
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:835
 #, fuzzy
 msgid "Font Attributes"
 msgstr "এত্রিবিউত সেত তৌরো"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:832
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
 #, fuzzy
 msgid "Horizontal advance X:"
 msgstr "মফৈ ওইবা রেদিয়স"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:832
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
 msgid "Default glyph width for horizontal text"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:833
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
 #, fuzzy
 msgid "Horizontal origin X:"
 msgstr "মফৈ ওইবা পোইন্ত:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:833
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
 msgid "Default X-coordinate of the origin of a glyph (for horizontal text)"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:834
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
 #, fuzzy
 msgid "Horizontal origin Y:"
 msgstr "মফৈ ওইবা পোইন্ত:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:834
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
 msgid "Default Y-coordinate of the origin of a glyph (for horizontal text)"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:835
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
 #, fuzzy
 msgid "Font face attributes"
 msgstr "এত্রিবিউত সেত তৌরো"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
 #, fuzzy
 msgid "Family name:"
 msgstr "ফেমিলি মমিং:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
 msgid ""
 "Name of the font as it appears in font selectors and css font-family "
 "properties"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
 #: ../share/extensions/setup_typography_canvas.inx:5
 #, fuzzy
 msgid "Em-size:"
 msgstr "মচাউ-মরাক: "
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
 msgid ""
 "Display units per <italic>em</italic> (nominally width of 'M' character)"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
 #: ../share/extensions/setup_typography_canvas.inx:6
 #, fuzzy
 msgid "Ascender:"
 msgstr "পীবা"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
 msgid ""
 "Amount of space taken up by ascenders like the tall line on the letter 'h'"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
 #, fuzzy
 msgid "Caps height:"
 msgstr "বারগী অৱাংবা: "
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
 msgid ""
 "The height of a capital letter above the baseline like the letter 'H' or 'I'"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
 #, fuzzy
 msgid "x-height:"
 msgstr "অৱাংবা"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
 msgid ""
 "The height of a lower-case letter above the baseline like the letter 'x'"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
 #: ../share/extensions/setup_typography_canvas.inx:9
 #, fuzzy
 msgid "Descender:"
 msgstr "মখা পোনবা: "
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
 msgid "Amount of space taken up by descenders like the tail on the letter 'g'"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:875
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:879
 #, fuzzy
 msgid "Set up canvas"
 msgstr "গ্লিফ কর্ভশিং সেত তৌরো"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1029
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1033
+#, fuzzy
+#| msgid "Add glyph"
+msgctxt "Undo"
 msgid "Add glyph"
 msgstr "গ্লিফ হাপচিল্লো"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1072
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1112
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1076
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1116
 msgid "Select a <b>path</b> to define the curves of a glyph"
 msgstr "গ্লিপ অমগী কর্ভশিং শন্দোক্না তাক্নবা <b>পাথ</b> অমা খল্লো"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1080
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1120
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1084
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1124
 msgid "The selected object does not have a <b>path</b> description."
 msgstr "খল্লবা ওবজেক্ততা <b>পাথ</b> দিসক্রিপসন লৈতে."
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1087
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1091
 msgid "No glyph selected in the SVGFonts dialog."
 msgstr "SVGFonts দাইলোগতা গ্লিফ অমত্তা খনদ্রে"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1097
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1132
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1101
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1136
+#, fuzzy
+#| msgid "Set glyph curves"
+msgctxt "Undo"
 msgid "Set glyph curves"
 msgstr "গ্লিফ কর্ভশিং সেত তৌরো"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1144
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1148
+#, fuzzy
+#| msgid "Reset missing-glyph"
+msgctxt "Undo"
 msgid "Reset missing-glyph"
 msgstr "মাংখ্রবা-গ্লিফ রিসেত তৌরো"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1176
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1180
+#, fuzzy
+#| msgid "Edit glyph name"
+msgctxt "Undo"
 msgid "Edit glyph name"
 msgstr "গ্লিফ মমিং শেমদোকউ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1191
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1195
+#, fuzzy
+#| msgid "Set glyph unicode"
+msgctxt "Undo"
 msgid "Set glyph unicode"
 msgstr "গ্লিফ য়ুনিকোদ সেত তৌরো"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1210
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1214
 #, fuzzy
+msgctxt "Undo"
 msgid "Set glyph advance"
 msgstr "গ্লিফ য়ুনিকোদ সেত তৌরো"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1224
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1228
+#, fuzzy
+#| msgid "Remove font"
+msgctxt "Undo"
 msgid "Remove font"
 msgstr "ফোন্ত লৌথোকউ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1235
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1239
+#, fuzzy
+#| msgid "Remove glyph"
+msgctxt "Undo"
 msgid "Remove glyph"
 msgstr "গ্লিফ লৌথোকউ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1246
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1250
+#, fuzzy
+#| msgid "Remove kerning pair"
+msgctxt "Undo"
 msgid "Remove kerning pair"
 msgstr "কর্নিং পেয়র লৌথোকউ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1296
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1300
+#, fuzzy
+#| msgid "Toggle layer solo"
+msgctxt "Undo"
 msgid "Toggle layer solo"
 msgstr "লেয়র মথন্তা তোগল তৌরো"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1317
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
 #, fuzzy
 msgid "From selection"
 msgstr "অখনবদগী... "
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1331
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1335
 #, fuzzy
 msgid "Missing glyph"
 msgstr "মাংখ্রবা গ্লিফ:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1352
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
 #, fuzzy
 msgid "Glyph"
 msgstr "_গ্লিফ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1357
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1361
 #, fuzzy
 msgid "Characters"
 msgstr "পেরামিতর"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1358
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1362
 #, fuzzy
 msgid "Unicode"
 msgstr "পাইকা"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1359
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1363
 #, fuzzy
 msgid "Advance"
 msgstr "ককথৎলো"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1368
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1372
 #, fuzzy
 msgid "Get curves"
 msgstr "গ্লিফ কর্ভশিং সেত তৌরো"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1370
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1374
 #, fuzzy
 msgid "Get curves from selection to replace current glyph"
 msgstr "অখনবা অসিদগী কর্ভশিং ফংই... "
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1378
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
 #, fuzzy
 msgid "Switch to a layer with the same name as current glyph"
 msgstr "হৌজিক্কী লেয়রগী মখাদা চৎলো"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1381
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1385
 #, fuzzy
 msgid "Sort glyphs"
 msgstr "গ্লিফ কর্ভশিং সেত তৌরো"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1386
 #, fuzzy
 #| msgid "Set glyph unicode"
 msgid "Sort glyphs in Unicode order"
 msgstr "গ্লিফ য়ুনিকোদ সেত তৌরো"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1387
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1391
 #, fuzzy
 msgid "Add new glyph"
 msgstr "গ্লিফ হাপচিল্লো"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1392
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1396
 #, fuzzy
 msgid "Delete current glyph"
 msgstr "হৌজিক্কী লেয়র অসি _মুত্থৎলো"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1452
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1456
 msgid "Glyph list view"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1458
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1462
 msgid "Glyph grid view"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1537
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1541
+#, fuzzy
+#| msgid "Add kerning pair"
+msgctxt "Undo"
 msgid "Add kerning pair"
 msgstr "কর্নিং পেয়র হাপচিল্লো"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1541
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1545
 msgid "Add pair"
 msgstr "পেয়র হাপচিল্লো"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1544
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1548
 #, fuzzy
 msgid "Remove pair"
 msgstr "গ্লিফ লৌথোকউ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1548
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1552
 #, fuzzy
 msgid "Select glyphs:"
 msgstr "লামায় খল্লো:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1555
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1559
 #, fuzzy
 msgid "First glyph"
 msgstr "অহানবা গ্লিফ: "
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1556
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1560
 #, fuzzy
 msgid "Second glyph"
 msgstr "বেন্দগী পাথ:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1566
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1570
 #, fuzzy
 msgid "Kerning value:"
 msgstr "কর্নিং ভেল্যু:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1633
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1637
+#, fuzzy
+#| msgid "Set font family"
+msgctxt "Undo"
 msgid "Set font family"
 msgstr "ফোন্ত ফেমিলি সেত তৌরো"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1642
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1646
 msgid "font"
 msgstr "ফোন্ত"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1656
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1660
+#, fuzzy
+#| msgid "Add font"
+msgctxt "Undo"
 msgid "Add font"
 msgstr "ফোন্ত হাপচিল্লো"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1677
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1681
 #, fuzzy
 msgid "_Fonts"
 msgstr "_ফোন্ত"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1687
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1691
 #, fuzzy
+msgctxt "Undo"
 msgid "Set SVG font name"
 msgstr "SVG ফোন্ত এত্রিবিউত সেত তৌরো"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1695
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1699
 #, fuzzy
 msgid "_Global settings"
 msgstr "_গ্লোবেল সেত্তিংস"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1696
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1700
 msgid "_Glyphs"
 msgstr "_গ্লিফ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1697
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1701
 msgid "_Kerning"
 msgstr "_কর্নিং"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1713
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1714
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1717
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1718
 #, fuzzy
 msgid "Sample text"
 msgstr "সেমপল তেক্স"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1718
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1722
 #, fuzzy
 msgid "Preview text:"
 msgstr "প্রিভিউ তেক্স:"
@@ -34418,8 +35028,10 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/dialog/symbols.cpp:696
+#, fuzzy
+msgctxt "Undo"
 msgid "Group from symbol"
-msgstr ""
+msgstr "থিবা:"
 
 #: ../src/ui/dialog/symbols.cpp:967 ../src/ui/dialog/symbols.cpp:986
 #, fuzzy
@@ -34437,6 +35049,9 @@ msgstr "AaBbCcIiPpQq12369$€¢?.;/()"
 
 #: ../src/ui/dialog/text-edit.cpp:522 ../src/ui/dialog/text-edit.cpp:525
 #: ../src/ui/tools/text-tool.cpp:1431
+#, fuzzy
+#| msgid "Set text style"
+msgctxt "Undo"
 msgid "Set text style"
 msgstr "তেক্স স্তাইল সেত তৌরো"
 
@@ -34657,6 +35272,9 @@ msgid "Transform matrix is singular, <b>not used</b>."
 msgstr ""
 
 #: ../src/ui/dialog/transformation.cpp:959
+#, fuzzy
+#| msgid "Edit transformation matrix"
+msgctxt "Undo"
 msgid "Edit transformation matrix"
 msgstr "ত্রান্সফোর্মেসন মেত্রিক্স শেমদোকউ"
 
@@ -34687,57 +35305,69 @@ msgstr "ময়ুং ওইবা পোইন্ত "
 
 #: ../src/ui/dialog/xml-tree.cpp:592
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+msgctxt "Undo/XML Editor"
 msgid "Create new element node"
 msgstr "অনৌবা এলিমেন্তগী নোদ শেমগৎলো"
 
 #: ../src/ui/dialog/xml-tree.cpp:607
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+msgctxt "Undo/XML Editor"
 msgid "Create new text node"
 msgstr "অনৌবা তেক্সকী নোদ শেমগৎলো"
 
 #: ../src/ui/dialog/xml-tree.cpp:625
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+#| msgid "Duplicate node"
+msgctxt "Undo/XML Editor"
 msgid "Duplicate node"
 msgstr "দুপ্লিকেত ওইবা নোদ"
 
 #: ../src/ui/dialog/xml-tree.cpp:652
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+#| msgid "Delete node"
+msgctxt "Undo/XML Editor"
 msgid "Delete node"
 msgstr "নোদ মুত্থৎলো"
 
 #: ../src/ui/dialog/xml-tree.cpp:676
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+#| msgid "Raise node"
+msgctxt "Undo/XML Editor"
 msgid "Raise node"
 msgstr "ৱাংখৎপা নোদ"
 
 #: ../src/ui/dialog/xml-tree.cpp:697
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+#| msgid "Lower node"
+msgctxt "Undo/XML Editor"
 msgid "Lower node"
 msgstr "নেমথবা নোদ"
 
 #: ../src/ui/dialog/xml-tree.cpp:731
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+#| msgid "Indent node"
+msgctxt "Undo/XML Editor"
 msgid "Indent node"
 msgstr "ইন্দেন্ত তৌবা নোদ"
 
 #: ../src/ui/dialog/xml-tree.cpp:758
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+#| msgid "Unindent node"
+msgctxt "Undo/XML Editor"
 msgid "Unindent node"
 msgstr "ইন্দেন্ত তৌদবা নোদ"
 
 #: ../src/ui/drag-and-drop.cpp:238
+#, fuzzy
+#| msgid "Drop color on gradient"
+msgctxt "Undo"
 msgid "Drop color on gradient"
 msgstr "গ্রেদিয়েন্ততা দ্রোপ কলর "
 
 #: ../src/ui/drag-and-drop.cpp:278 ../src/ui/widget/selected-style.cpp:182
+#, fuzzy
+#| msgid "Drop color"
+msgctxt "Undo"
 msgid "Drop color"
 msgstr "দ্রোপ কলর"
 
@@ -34746,15 +35376,22 @@ msgid "Could not parse SVG data"
 msgstr "SVG দাতা পার্স তৌবা ঙমদে"
 
 #: ../src/ui/drag-and-drop.cpp:319
+#, fuzzy
+#| msgid "Drop SVG"
+msgctxt "Undo"
 msgid "Drop SVG"
 msgstr "দ্রোপ SVG"
 
 #: ../src/ui/drag-and-drop.cpp:334
 #, fuzzy
+msgctxt "Undo"
 msgid "Drop Symbol"
 msgstr "খমের সিম্বল"
 
 #: ../src/ui/drag-and-drop.cpp:351
+#, fuzzy
+#| msgid "Drop bitmap image"
+msgctxt "Undo"
 msgid "Drop bitmap image"
 msgstr "দ্রোপ তিপমেচ ইমেজ"
 
@@ -34784,6 +35421,9 @@ msgid "Replace"
 msgstr "মহুৎ শিন্দোকপা"
 
 #: ../src/ui/knot/knot-holder.cpp:197
+#, fuzzy
+#| msgid "Change handle"
+msgctxt "Undo"
 msgid "Change handle"
 msgstr "হেন্দল হোংদোকউ"
 
@@ -35312,13 +35952,14 @@ msgstr "<b>ওফসেতগী অরাপ্পা</b> চাশিন্ন
 
 #: ../src/ui/shape-editor-knotholders.cpp:2440
 #, fuzzy
+msgctxt "Undo"
 msgid "Modify textpath startOffset"
 msgstr "তেনজেন্তিয়ল ওফসেত:"
 
 #: ../src/ui/shape-editor-knotholders.cpp:2461
-#: ../src/ui/widget/textpath-popover.cpp:78
 #, fuzzy
 #| msgid "Change text parameter"
+msgctxt "Undo"
 msgid "Change textpath side"
 msgstr "তেক্স পেরামিতর হোংদোকউ"
 
@@ -35372,16 +36013,22 @@ msgid "Select a filename for export"
 msgstr "থাদোক্নবগীদমক ফাইমমিং অমা খল্লো"
 
 #: ../src/ui/tool/curve-drag-point.cpp:133
+#, fuzzy
+#| msgid "Drag curve"
+msgctxt "Undo"
 msgid "Drag curve"
 msgstr "কর্ভ চিংবিয়ু"
 
 #: ../src/ui/tool/curve-drag-point.cpp:177
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove segment"
 msgstr "অশংবা লৌথোকউ"
 
 #: ../src/ui/tool/curve-drag-point.cpp:181
-#: ../src/ui/tool/multi-path-manipulator.cpp:318
+#, fuzzy
+#| msgid "Straighten segments"
+msgctxt "Undo"
 msgid "Straighten segments"
 msgstr "সেগমেন্তশিং চুমহল্লো"
 
@@ -35439,100 +36086,6 @@ msgstr ""
 "<b>লিনিয়র সেগমেন্ত</b>: সেগমেন্তগী শেপ শেম্নবগীদমক চিংবিয়ু, নোদ হাপচিন্নবগীদমক "
 "দবল ক্লিক তৌরো, খন্নবগীদমক ক্লিক তৌরো (অহেনবা: শিফ, কন্ত্রোল+অল্ত)"
 
-#: ../src/ui/tool/multi-path-manipulator.cpp:310
-msgid "Retract handles"
-msgstr "হেন্দলশিং চিংথোকউ"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:310 ../src/ui/tool/node.cpp:374
-#: ../src/ui/tool/node.cpp:397
-msgid "Change node type"
-msgstr "নোদকী মখল হোংদোকউ"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:320
-msgid "Make segments curves"
-msgstr "সেগমেন্তশিং কর্ভ শেম্মো"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:328
-#: ../src/ui/tool/multi-path-manipulator.cpp:342
-msgid "Add nodes"
-msgstr "নোদ হাপচিল্লো"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:334
-#, fuzzy
-msgid "Add extremum nodes"
-msgstr "নোদ হাপচিল্লো"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:349
-msgid "Duplicate nodes"
-msgstr "নোদশিং দুপ্লিকেত শেম্মো"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:357
-#, fuzzy
-msgid "Copy nodes"
-msgstr "নোদশিং ফাওবা"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:420
-msgid "Join nodes"
-msgstr "নোদশিং য়াওশিল্লো"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:427
-msgid "Break nodes"
-msgstr "নোদশিং খায়দোকউ"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:442
-msgid "Delete nodes"
-msgstr "নোদশিং মুত্থৎলো"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:807
-msgid "Move nodes"
-msgstr "নোদশিং মফম হোংদোকউ"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:810
-msgid "Move nodes horizontally"
-msgstr "নোদশিং মফৈ ওইনা চৎলো"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:814
-msgid "Move nodes vertically"
-msgstr "নোদশিং ময়ুং ওইনা চৎলো"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:818
-#: ../src/ui/tool/multi-path-manipulator.cpp:821
-msgid "Rotate nodes"
-msgstr "নোদশিং লৈথোকউ"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:825
-#: ../src/ui/tool/multi-path-manipulator.cpp:831
-msgid "Scale nodes uniformly"
-msgstr "নোদশিং য়ুনিফোর্ম ওইনা স্কেল তৌরো"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:828
-msgid "Scale nodes"
-msgstr "নোদশিং স্কেল তৌরো"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:835
-msgid "Scale nodes horizontally"
-msgstr "নোদশিং মফৈ ওইনা স্কেল তৌরো"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:839
-msgid "Scale nodes vertically"
-msgstr "নোদশিং ময়ুং ওইনা স্কেল তৌরো"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:843
-msgid "Skew nodes horizontally"
-msgstr "নোদশিং মফৈ ওইনা পৈথরো"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:847
-msgid "Skew nodes vertically"
-msgstr "নোদশিং ময়ুং ওইনা পৈথরো"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:851
-msgid "Flip nodes horizontally"
-msgstr "নোদশিং মফৈ ওইনা ফ্লিপ তৌরো"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:854
-msgid "Flip nodes vertically"
-msgstr "নোদশিং ময়ুং ওইনা ফ্লিপ তৌরো"
-
 #: ../src/ui/tool/node.cpp:336
 #, fuzzy
 msgid "Corner node handle"
@@ -35549,6 +36102,13 @@ msgstr "মওং-মরিল তাবা নোদ হেন্দল"
 #: ../src/ui/tool/node.cpp:342
 msgid "Auto-smooth node handle"
 msgstr "আউতো-স্মুথ নোদ হেন্দল"
+
+#: ../src/ui/tool/node.cpp:374 ../src/ui/tool/node.cpp:397
+#, fuzzy
+#| msgid "Change node type"
+msgctxt "Undo"
+msgid "Change node type"
+msgstr "নোদকী মখল হোংদোকউ"
 
 #: ../src/ui/tool/node.cpp:623
 #, fuzzy
@@ -35793,34 +36353,6 @@ msgstr "মওং-মরিল তাবা নোদ"
 msgid "Auto-smooth node"
 msgstr "আউতো-স্মুথ নোদ"
 
-#: ../src/ui/tool/path-manipulator.cpp:277
-msgid "Add node"
-msgstr "নোদ হাপচিল্লো"
-
-#: ../src/ui/tool/path-manipulator.cpp:951
-msgid "Scale handle"
-msgstr "হেন্দল স্কেল তৌরো"
-
-#: ../src/ui/tool/path-manipulator.cpp:975
-msgid "Rotate handle"
-msgstr "হেন্দল লৈথোকউ"
-
-#: ../src/ui/tool/path-manipulator.cpp:1657 ../share/ui/dialog-xml.glade:61
-msgid "Delete node"
-msgstr "নোদ মুত্থৎলো"
-
-#: ../src/ui/tool/path-manipulator.cpp:1665
-msgid "Cycle node type"
-msgstr "নোদ মখল সাইকল তৌরো"
-
-#: ../src/ui/tool/path-manipulator.cpp:1680
-msgid "Drag handle"
-msgstr "হেন্দল চিঙঙো"
-
-#: ../src/ui/tool/path-manipulator.cpp:1689
-msgid "Retract handle"
-msgstr "হেন্দলশিং চিংথোকউ"
-
 #: ../src/ui/tool/transform-handle-set.cpp:188
 #, fuzzy
 msgctxt "Transform handle tip"
@@ -35948,21 +36480,26 @@ msgid "<b>Rotation center</b>: drag to change the origin of transforms"
 msgstr "<b>রোতেসন সেন্তর</b>: ত্রান্সফোর্মেসনগী ওরিজিন হোংদোক্নবা চিংঙো"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:233
+msgctxt "Undo"
 msgid "Ellipse: Change radius"
 msgstr ""
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:270
+#, fuzzy
+#| msgid "Arc: Change start/end"
+msgctxt "Undo"
 msgid "Arc: Change start/end"
 msgstr "আর্ক: অহৌবা/অরোইবা হোংদোকউ"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:318
 #, fuzzy
+msgctxt "Undo"
 msgid "Arc: Change arc type"
 msgstr "আর্ক: অহৌবা/অরোইবা হোংদোকউ"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:365 ../src/ui/toolbar/rect-toolbar.cpp:275
 #: ../src/ui/toolbar/spiral-toolbar.cpp:204
-#: ../src/ui/toolbar/star-toolbar.cpp:438 ../share/ui/toolbar-arc.ui:32
+#: ../src/ui/toolbar/star-toolbar.cpp:441 ../share/ui/toolbar-arc.ui:32
 #: ../share/ui/toolbar-gradient.ui:16 ../share/ui/toolbar-mesh.ui:22
 #: ../share/ui/toolbar-rect.ui:30 ../share/ui/toolbar-spiral.ui:26
 #: ../share/ui/toolbar-star.ui:44
@@ -35971,13 +36508,9 @@ msgstr "<b>অনৌবা:</b>"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:365 ../src/ui/toolbar/rect-toolbar.cpp:275
 #: ../src/ui/toolbar/spiral-toolbar.cpp:204
-#: ../src/ui/toolbar/star-toolbar.cpp:438
+#: ../src/ui/toolbar/star-toolbar.cpp:441
 msgid "<b>Change:</b>"
 msgstr "<b>হোংদোকপা:</b>"
-
-#: ../src/ui/toolbar/box3d-toolbar.cpp:181
-msgid "3D Box: Change perspective (angle of infinite axis)"
-msgstr "3D বোক্স: পর্সপেক্তিভ হোংদোকউ (অকক্নবা লৈতবা এক্সিসকী এঙ্গল)"
 
 #: ../src/ui/toolbar/calligraphy-toolbar.cpp:93
 #: ../src/ui/toolbar/eraser-toolbar.cpp:73
@@ -36132,26 +36665,6 @@ msgstr "(তমথিবা ঈথক অমসং হুরু হুরু ল
 msgid "No preset"
 msgstr "প্রিসেত অমত্তা লৈতে"
 
-#: ../src/ui/toolbar/connector-toolbar.cpp:177
-msgid "Set connector type: orthogonal"
-msgstr "কনেক্তরগী মখল সেত তৌরো: ওর্থোগোনল"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:177
-msgid "Set connector type: polyline"
-msgstr "কনেক্তরগী মখল সেত তৌরো: পোলিলাইন"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:213
-msgid "Change connector curvature"
-msgstr "কনেক্তরগী কর্ভেচর হোংদোকউ"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:254
-msgid "Change connector spacing"
-msgstr "কনেক্তরগী স্পেসিং হোংদোকউ"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:272
-msgid "Arrange connector network"
-msgstr "কনেক্তর নেতৱার্ক শীল-লাংঙো"
-
 #: ../src/ui/toolbar/eraser-toolbar.cpp:72
 #, fuzzy
 msgid "(no width)"
@@ -36184,17 +36697,24 @@ msgid "No stops in gradient"
 msgstr "গ্রেদিয়েন্তদা লেপফম অমত্তা লৈতে"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:481
+#, fuzzy
+#| msgid "Assign gradient to object"
+msgctxt "Undo"
 msgid "Assign gradient to object"
 msgstr "ওবজেক্ততা গ্রেদিয়েন্ত শিজিন্নরো  "
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:519
 #: ../src/ui/widget/gradient-editor.cpp:325
 #, fuzzy
+msgctxt "Undo"
 msgid "Set gradient repeat"
 msgstr "স্ত্রোক্কী গ্রেদিয়েন্ত সেত তৌরো"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:616
 #: ../src/ui/widget/gradient-editor.cpp:448
+#, fuzzy
+#| msgid "Change gradient stop offset"
+msgctxt "Undo"
 msgid "Change gradient stop offset"
 msgstr "গ্রেদিয়েন্ত লেপফমগী ওফসেত হোংদোকউ"
 
@@ -36270,6 +36790,7 @@ msgstr ""
 
 #: ../src/ui/toolbar/mesh-toolbar.cpp:381
 #, fuzzy
+msgctxt "Undo"
 msgid "Set mesh type"
 msgstr "তেক্স স্তাইল সেত তৌরো"
 
@@ -36286,6 +36807,7 @@ msgstr ""
 #: ../src/ui/toolbar/page-toolbar.cpp:160
 #: ../src/ui/toolbar/page-toolbar.cpp:319
 #, fuzzy
+msgctxt "Undo"
 msgid "Resize Page"
 msgstr "মচাউ-মরাক শেমদোকপা য়াবা"
 
@@ -36297,17 +36819,20 @@ msgstr "তেক্স: ওরিয়েন্তেসন হোংদোকউ
 
 #: ../src/ui/toolbar/page-toolbar.cpp:249
 #, fuzzy
+msgctxt "Undo"
 msgid "Relabel Page"
 msgstr "মরি_লৈনবা অহোংবা"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:263
 #, fuzzy
+msgctxt "Undo"
 msgid "Edit page bleed"
 msgstr "লামায়গী মচাউ-মরাক সেত তৌরো"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:278
 #: ../src/ui/toolbar/page-toolbar.cpp:296
 #, fuzzy
+msgctxt "Undo"
 msgid "Edit page margin"
 msgstr "ওইথংবা মার্জিন"
 
@@ -36379,10 +36904,16 @@ msgid "not rounded"
 msgstr "অকোয়বা নত্তে"
 
 #: ../src/ui/toolbar/rect-toolbar.cpp:231
+#, fuzzy
+#| msgid "Change rectangle"
+msgctxt "Undo"
 msgid "Change rectangle"
 msgstr "রেক্তেঙ্গল হোংদোকউ"
 
 #: ../src/ui/toolbar/select-toolbar.cpp:279
+#, fuzzy
+#| msgid "Transform by toolbar"
+msgctxt "Undo"
 msgid "Transform by toolbar"
 msgstr "তুলবারনা মশক ওন্থোকউ"
 
@@ -36491,6 +37022,9 @@ msgid "starts near edge"
 msgstr "চিদাই ময়াদগী হৌই"
 
 #: ../src/ui/toolbar/spiral-toolbar.cpp:174
+#, fuzzy
+#| msgid "Change spiral"
+msgctxt "Undo"
 msgid "Change spiral"
 msgstr "স্পাইরল হোংদোকউ"
 
@@ -36633,32 +37167,51 @@ msgstr "উবা ফংনা রেন্দম ওইনা তৌরে"
 msgid "strongly randomized"
 msgstr "কনশিন্না রেন্দম ওইনা তৌরে"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:237
+#: ../src/ui/toolbar/star-toolbar.cpp:239
+#, fuzzy
+#| msgid "Make polygon"
+msgctxt "Undo"
 msgid "Make polygon"
 msgstr "পোলিগোন শেম্মো"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:237
+#: ../src/ui/toolbar/star-toolbar.cpp:239
+#, fuzzy
+#| msgid "Make star"
+msgctxt "Undo"
 msgid "Make star"
 msgstr "স্তার শেম্মো"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:270
+#: ../src/ui/toolbar/star-toolbar.cpp:273
+#, fuzzy
+#| msgid "Star: Change number of corners"
+msgctxt "Undo"
 msgid "Star: Change number of corners"
 msgstr "স্তার: চুথেক্কী মশিং হোংদোকউ"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:310
+#: ../src/ui/toolbar/star-toolbar.cpp:313
+#, fuzzy
+#| msgid "Star: Change spoke ratio"
+msgctxt "Undo"
 msgid "Star: Change spoke ratio"
 msgstr "স্তার: স্পোক্কী রেসিও হোংদোকউ"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:339
+#: ../src/ui/toolbar/star-toolbar.cpp:342
+#, fuzzy
+#| msgid "Star: Change rounding"
+msgctxt "Undo"
 msgid "Star: Change rounding"
 msgstr "স্তার: রাউন্দিং হোংদোকউ"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:368
+#: ../src/ui/toolbar/star-toolbar.cpp:371
+#, fuzzy
+#| msgid "Star: Change randomization"
+msgctxt "Undo"
 msgid "Star: Change randomization"
 msgstr "স্তার: রেন্দম ওইনা তৌবা হোংদোকউ"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:416
+#: ../src/ui/toolbar/star-toolbar.cpp:419
 #, fuzzy
+msgctxt "Undo"
 msgid "Star: Reset to defaults"
 msgstr "দিফোল্ত ওইনা সেত তৌরো"
 
@@ -36707,7 +37260,7 @@ msgid "Font style"
 msgstr "ফোন্তকী মচাউ-মরাক:"
 
 #: ../src/ui/toolbar/text-toolbar.cpp:303
-#: ../src/ui/toolbar/text-toolbar.cpp:1575
+#: ../src/ui/toolbar/text-toolbar.cpp:1569
 #: ../src/ui/widget/font-selector.cpp:38 ../src/ui/widget/font-selector.cpp:232
 #: ../share/ui/font-list.glade:418 ../share/ui/font-list.glade:620
 #: ../share/ui/object-attributes.glade:768
@@ -36719,66 +37272,105 @@ msgstr "ফোন্তকী মচাউ-মরাক:"
 msgid "Font Size"
 msgstr "ফোন্তকী মচাউ-মরাক"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:507
+#: ../src/ui/toolbar/text-toolbar.cpp:503
+#, fuzzy
+#| msgid "Text: Change font family"
+msgctxt "Undo"
 msgid "Text: Change font family"
 msgstr "তেক্স: ফোন্ত ফেমিলি হোংদোকউ"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:571
+#: ../src/ui/toolbar/text-toolbar.cpp:567
+#, fuzzy
+#| msgid "Text: Change font size"
+msgctxt "Undo"
 msgid "Text: Change font size"
 msgstr "তেক্স: ফোন্তকী মচাউ-মরাক হোংদোকউ"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:602
+#: ../src/ui/toolbar/text-toolbar.cpp:596
+#, fuzzy
+#| msgid "Text: Change font style"
+msgctxt "Undo"
 msgid "Text: Change font style"
 msgstr "তেক্স: ফোন্তগী স্তাইল হোংদোকউ"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:680
+#: ../src/ui/toolbar/text-toolbar.cpp:674
+#, fuzzy
+#| msgid "Text: Change superscript or subscript"
+msgctxt "Undo"
 msgid "Text: Change superscript or subscript"
 msgstr "তেক্স: সুপরস্ক্রিপ্ত নত্রগা সবস্ক্রিপ্ত হোংদোকউ"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:842
+#: ../src/ui/toolbar/text-toolbar.cpp:836
+#, fuzzy
+#| msgid "Text: Change alignment"
+msgctxt "Undo"
 msgid "Text: Change alignment"
 msgstr "তেক্স: পরেং চান্নহনবা হোংদোকউ"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:876
+#: ../src/ui/toolbar/text-toolbar.cpp:870
 #, fuzzy
+msgctxt "Undo"
 msgid "Text: Change writing mode"
 msgstr "তেক্স: ওরিয়েন্তেসন হোংদোকউ"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:911
+#: ../src/ui/toolbar/text-toolbar.cpp:905
+#, fuzzy
+#| msgid "Text: Change orientation"
+msgctxt "Undo"
 msgid "Text: Change orientation"
 msgstr "তেক্স: ওরিয়েন্তেসন হোংদোকউ"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:942
+#: ../src/ui/toolbar/text-toolbar.cpp:936
 #, fuzzy
+msgctxt "Undo"
 msgid "Text: Change direction"
 msgstr "তেক্স: ওরিয়েন্তেসন হোংদোকউ"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1036
+#: ../src/ui/toolbar/text-toolbar.cpp:1030
+#, fuzzy
+#| msgid "Text: Change line-height"
+msgctxt "Undo"
 msgid "Text: Change line-height"
 msgstr "তেক্স: লাইনগী অৱাংবা হোংদোকউ"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1254
+#: ../src/ui/toolbar/text-toolbar.cpp:1248
 #, fuzzy
+msgctxt "Undo"
 msgid "Text: Change line-height unit"
 msgstr "তেক্স: লাইনগী অৱাংবা হোংদোকউ"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1294
+#: ../src/ui/toolbar/text-toolbar.cpp:1288
+#, fuzzy
+#| msgid "Text: Change word-spacing"
+msgctxt "Undo"
 msgid "Text: Change word-spacing"
 msgstr "তেক্স: ৱাহৈশিংগী মরক্কী অহাংবা হোংদোকউ"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1319
+#: ../src/ui/toolbar/text-toolbar.cpp:1313
+#, fuzzy
+#| msgid "Text: Change letter-spacing"
+msgctxt "Undo"
 msgid "Text: Change letter-spacing"
 msgstr "তেক্স: ময়েকশিংগী মরক্কী অহাংবা হোংদোকউ"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1349
+#: ../src/ui/toolbar/text-toolbar.cpp:1343
+#, fuzzy
+#| msgid "Text: Change dx (kern)"
+msgctxt "Undo"
 msgid "Text: Change dx (kern)"
 msgstr "তেক্স: dx (কর্ন) হোংদোকউ"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1377
+#: ../src/ui/toolbar/text-toolbar.cpp:1371
+#, fuzzy
+#| msgid "Text: Change dy"
+msgctxt "Undo"
 msgid "Text: Change dy"
 msgstr "তেক্স: dy হোংদোকউ"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1405
+#: ../src/ui/toolbar/text-toolbar.cpp:1399
+#, fuzzy
+#| msgid "Text: Change rotate"
+msgctxt "Undo"
 msgid "Text: Change rotate"
 msgstr "তেক্স: কোয়না লৈবা হোংদোকউ"
 
@@ -36865,8 +37457,18 @@ msgstr ""
 "শেম্মো; অহৌবা পোইন্তগী অকোয়বদা <b>শিফ</b> না য়েকউ"
 
 #: ../src/ui/tools/arc-tool.cpp:391
+#, fuzzy
+#| msgid "Create ellipse"
+msgctxt "Undo"
 msgid "Create ellipse"
 msgstr "ইলিপ্স শেমগৎলো"
+
+#: ../src/ui/tools/booleans-tool.cpp:107
+#, fuzzy
+#| msgid "Shapes"
+msgctxt "Undo"
+msgid "Built Shapes"
+msgstr "মওং"
 
 #: ../src/ui/tools/booleans-tool.cpp:116
 #, fuzzy
@@ -36880,6 +37482,9 @@ msgstr ""
 #: ../src/ui/tools/box3d-tool.cpp:296 ../src/ui/tools/box3d-tool.cpp:302
 #: ../src/ui/tools/box3d-tool.cpp:308 ../src/ui/tools/box3d-tool.cpp:314
 #: ../src/ui/tools/box3d-tool.cpp:320 ../src/ui/tools/box3d-tool.cpp:326
+#, fuzzy
+#| msgid "Change perspective (angle of PLs)"
+msgctxt "Undo"
 msgid "Change perspective (angle of PLs)"
 msgstr "পর্সপেক্তিভ হোংদোকউ (PL গী এঙ্গল) "
 
@@ -36888,6 +37493,9 @@ msgid "<b>3D Box</b>; with <b>Shift</b> to extrude along the Z axis"
 msgstr "3D বোক্স; Z এক্সিসগী মায়কৈদা থিন্দোরক্নবা সিফতা"
 
 #: ../src/ui/tools/box3d-tool.cpp:506
+#, fuzzy
+#| msgid "Create 3D box"
+msgctxt "Undo"
 msgid "Create 3D box"
 msgstr "3D বোক্স শেমগৎলো"
 
@@ -36913,6 +37521,9 @@ msgid "<b>Drawing</b> a calligraphic stroke"
 msgstr "কেলিগ্রাফিক স্ত্রোক অমা <b>য়েক্লি</b>"
 
 #: ../src/ui/tools/calligraphic-tool.cpp:883
+#, fuzzy
+#| msgid "Draw calligraphic stroke"
+msgctxt "Undo"
 msgid "Draw calligraphic stroke"
 msgstr "কেলিগ্রাফিক স্ত্রোক য়েকউ"
 
@@ -36925,10 +37536,16 @@ msgid "Connector endpoint drag cancelled."
 msgstr "মরি শম্নবগী অরোইবা পোইন্ত চিংবা তোকথোক্লে."
 
 #: ../src/ui/tools/connector-tool.cpp:712
+#, fuzzy
+#| msgid "Reroute connector"
+msgctxt "Undo"
 msgid "Reroute connector"
 msgstr "কনেক্তর তোঙানবা রুত অমদা থারো"
 
 #: ../src/ui/tools/connector-tool.cpp:856
+#, fuzzy
+#| msgid "Create connector"
+msgctxt "Undo"
 msgid "Create connector"
 msgstr "কনেক্তর শেমগৎলো"
 
@@ -36949,15 +37566,24 @@ msgstr ""
 msgid "Select <b>at least one non-connector object</b>."
 msgstr "<b>য়ামদ্রবদা নন-কনেক্তর ওবজেক্ত অমা</b> খল্লো."
 
-#: ../src/ui/tools/connector-tool.cpp:1232 ../share/ui/toolbar-connector.ui:30
+#: ../src/ui/tools/connector-tool.cpp:1232
+#, fuzzy
+#| msgid "Make connectors avoid selected objects"
+msgctxt "Undo"
 msgid "Make connectors avoid selected objects"
 msgstr "খল্লবা ওবজেক্তশিং কনেক্তরসতা থাদোকহল্লো"
 
-#: ../src/ui/tools/connector-tool.cpp:1233 ../share/ui/toolbar-connector.ui:45
+#: ../src/ui/tools/connector-tool.cpp:1233
+#, fuzzy
+#| msgid "Make connectors ignore selected objects"
+msgctxt "Undo"
 msgid "Make connectors ignore selected objects"
 msgstr "খল্লবা ওবজেক্তশিং কনেক্তরসতা করিসু তৌহল্লনু"
 
 #: ../src/ui/tools/dropper-tool.cpp:271
+#, fuzzy
+#| msgid "Set picked color"
+msgctxt "Undo"
 msgid "Set picked color"
 msgstr "খল্লবা মচু সেত তৌরো"
 
@@ -36994,6 +37620,9 @@ msgid "<b>Drawing</b> an eraser stroke"
 msgstr "মুত্থৎনবগী স্ত্রোক অমা <b>চিংলি</b>"
 
 #: ../src/ui/tools/eraser-tool.cpp:426
+#, fuzzy
+#| msgid "Draw eraser stroke"
+msgctxt "Undo"
 msgid "Draw eraser stroke"
 msgstr "মুত্থৎনবা স্ত্রোক য়েকউ"
 
@@ -37082,10 +37711,16 @@ msgstr ""
 "মেনশিনবা পাম্লবদি, তৌখিবদু তোকও (অনদু তৌরো), জুম আউত তৌরো অদুগা অমুক হন্না মেনশিল্লো."
 
 #: ../src/ui/tools/flood-tool.cpp:1004 ../src/ui/tools/flood-tool.cpp:1131
+#, fuzzy
+#| msgid "Fill bounded area"
+msgctxt "Undo"
 msgid "Fill bounded area"
 msgstr "ঙমখৈ লৈবা এরিয়া অসি মেনশিল্লো"
 
 #: ../src/ui/tools/flood-tool.cpp:1021
+#, fuzzy
+#| msgid "Set style on object"
+msgctxt "Undo"
 msgid "Set style on object"
 msgstr "ওবজেক্ততা স্তাইল সেত তৌরো"
 
@@ -37104,6 +37739,9 @@ msgid "Closing path."
 msgstr "পাথ থিংজিল্লি. "
 
 #: ../src/ui/tools/freehand-base.cpp:797
+#, fuzzy
+#| msgid "Draw path"
+msgctxt "Undo"
 msgid "Draw path"
 msgstr "পাথ য়েকউ"
 
@@ -37112,6 +37750,9 @@ msgid "Creating single dot"
 msgstr "দোত অমখক শেমগৎলি"
 
 #: ../src/ui/tools/freehand-base.cpp:930
+#, fuzzy
+#| msgid "Create single dot"
+msgctxt "Undo"
 msgid "Create single dot"
 msgstr "দোত অমখক শেমগৎলো"
 
@@ -37168,10 +37809,16 @@ msgstr[0] "%d খল্লবা ওবজেক্ততা %d দগী <b>No<
 msgstr[1] "%d খল্লবা ওবজেক্ততা %d দগী <b>No</b>  গ্রেদিযেন্ত হেন্দলশিং খল্লে"
 
 #: ../src/ui/tools/gradient-tool.cpp:387
+#, fuzzy
+#| msgid "Simplify gradient"
+msgctxt "Undo"
 msgid "Simplify gradient"
 msgstr "গ্রেদিয়েন্ত লাইথোকহল্লো"
 
 #: ../src/ui/tools/gradient-tool.cpp:437
+#, fuzzy
+#| msgid "Create default gradient"
+msgctxt "Undo"
 msgid "Create default gradient"
 msgstr "দিফোল্ত গ্রেদিয়েন্ত শেমগৎলো"
 
@@ -37222,19 +37869,23 @@ msgid "Base"
 msgstr ""
 
 #: ../src/ui/tools/measure-tool.cpp:675
+msgctxt "Undo"
 msgid "Add guides from measure tool"
 msgstr ""
 
 #: ../src/ui/tools/measure-tool.cpp:690
+msgctxt "Undo"
 msgid "Keep last measure on the canvas, for reference"
 msgstr ""
 
 #: ../src/ui/tools/measure-tool.cpp:709
 #, fuzzy
+msgctxt "Undo"
 msgid "Convert measure to items"
 msgstr "স্ত্রোক পাথতা ওন্থোকউ"
 
 #: ../src/ui/tools/measure-tool.cpp:752
+msgctxt "Undo"
 msgid "Add global measure line"
 msgstr ""
 
@@ -37352,43 +38003,53 @@ msgstr[0] "%d খল্লবা ওবজেক্ততা %d দগী <b>No<
 msgstr[1] "%d খল্লবা ওবজেক্ততা %d দগী <b>No</b>  গ্রেদিযেন্ত হেন্দলশিং খল্লে"
 
 #: ../src/ui/tools/mesh-tool.cpp:225
+msgctxt "Undo"
 msgid "Split mesh row/column"
 msgstr ""
 
 #: ../src/ui/tools/mesh-tool.cpp:312
+#, fuzzy
+msgctxt "Undo"
 msgid "Toggled mesh path type."
-msgstr ""
+msgstr "তেক্স স্তাইল সেত তৌরো"
 
 #: ../src/ui/tools/mesh-tool.cpp:317
+msgctxt "Undo"
 msgid "Approximated arc for mesh side."
 msgstr ""
 
 #: ../src/ui/tools/mesh-tool.cpp:322
+msgctxt "Undo"
 msgid "Toggled mesh tensors."
 msgstr ""
 
 #: ../src/ui/tools/mesh-tool.cpp:327
 #, fuzzy
+msgctxt "Undo"
 msgid "Smoothed mesh corner color."
 msgstr "অনানবা শেদর কন্তুর"
 
 #: ../src/ui/tools/mesh-tool.cpp:332
 #, fuzzy
+msgctxt "Undo"
 msgid "Picked mesh corner color."
 msgstr "মচুগী হিউ অদু খল্লো"
 
 #: ../src/ui/tools/mesh-tool.cpp:337
 #, fuzzy
+msgctxt "Undo"
 msgid "Inserted new row or column."
 msgstr "কলমগী মশিং হেনগৎহনবা: "
 
 #: ../src/ui/tools/mesh-tool.cpp:399
 #, fuzzy
+msgctxt "Undo"
 msgid "Fit mesh inside bounding box"
 msgstr "ভিজুয়ল বাউন্দিং বোক্স"
 
 #: ../src/ui/tools/mesh-tool.cpp:879
 #, fuzzy
+msgctxt "Undo"
 msgid "Create mesh"
 msgstr "দিফোল্ত গ্রেদিয়েন্ত শেমগৎলো"
 
@@ -37478,7 +38139,7 @@ msgctxt "Node tool tip"
 msgid "Drag to select objects to edit"
 msgstr "শেমদোক্নবা ওবজেক্তশিং খন্নবা চিংবিয়ু"
 
-#: ../src/ui/tools/pages-tool.cpp:54 ../src/ui/tools/pages-tool.cpp:260
+#: ../src/ui/tools/pages-tool.cpp:54
 #, fuzzy
 msgid "Resize page"
 msgstr "মচাউ-মরাক শেমদোকপা য়াবা"
@@ -37496,8 +38157,34 @@ msgstr "পেতর্ন ওফসেত"
 #: ../src/ui/tools/pages-tool.cpp:234
 #, fuzzy
 #| msgid "Average offset:"
+msgctxt "Undo"
 msgid "Move page offset"
 msgstr "চাংচৎ ওইবা ওফসেত:"
+
+#: ../src/ui/tools/pages-tool.cpp:260
+#, fuzzy
+msgctxt "Undo"
+msgid "Resize page"
+msgstr "মচাউ-মরাক শেমদোকপা য়াবা"
+
+#: ../src/ui/tools/pages-tool.cpp:295
+#, fuzzy
+msgctxt "Undo"
+msgid "Adjust page margin"
+msgstr "ওইথংবা মার্জিন"
+
+#: ../src/ui/tools/pages-tool.cpp:412
+#, fuzzy
+#| msgid "Average offset:"
+msgctxt "Undo"
+msgid "Move page position"
+msgstr "চাংচৎ ওইবা ওফসেত:"
+
+#: ../src/ui/tools/pages-tool.cpp:416
+#, fuzzy
+msgctxt "Undo"
+msgid "Create new drawn page"
+msgstr "অনৌবা লেয়র অমা শেমগৎলো"
 
 #: ../src/ui/tools/pen-tool.cpp:146 ../src/ui/tools/pencil-tool.cpp:482
 msgid "Drawing cancelled"
@@ -37689,6 +38376,9 @@ msgstr ""
 "রেক্তেঙ্গল শেম্মো; অহৌবা পোইন্তগী অকোয়বদা <b>শিফ</b> না য়েকউ"
 
 #: ../src/ui/tools/rect-tool.cpp:391
+#, fuzzy
+#| msgid "Create rectangle"
+msgctxt "Undo"
 msgid "Create rectangle"
 msgstr "রেক্তেঙ্গল শেমগৎলো"
 
@@ -37825,6 +38515,9 @@ msgid ""
 msgstr "<b>স্পাইরল</b>: রেদিয়স %s, এঙ্গল %5g°; <b>কন্ত্রোল</b> না এঙ্গল স্নেপ তৌরো"
 
 #: ../src/ui/tools/spiral-tool.cpp:344
+#, fuzzy
+#| msgid "Create spiral"
+msgctxt "Undo"
 msgid "Create spiral"
 msgstr "স্পাইরল শেমগৎলো"
 
@@ -37869,14 +38562,23 @@ msgid "<b>Nothing selected!</b> Select objects to spray."
 msgstr "<b>করিগুম্বা অমত্তা খনদ্রে!</b> স্প্রে তৌনবা ওবজেক্তশিং খল্লো."
 
 #: ../src/ui/tools/spray-tool.cpp:1300
+#, fuzzy
+#| msgid "Spray with copies"
+msgctxt "Undo"
 msgid "Spray with copies"
 msgstr "কোপিশিংগা লোয়ননা স্প্রে তৌরো"
 
 #: ../src/ui/tools/spray-tool.cpp:1303
+#, fuzzy
+#| msgid "Spray with clones"
+msgctxt "Undo"
 msgid "Spray with clones"
 msgstr "কোলোনশিংগা লোয়ননা স্প্রে তৌরো"
 
 #: ../src/ui/tools/spray-tool.cpp:1306
+#, fuzzy
+#| msgid "Spray in single path"
+msgctxt "Undo"
 msgid "Spray in single path"
 msgstr "পাথ অমখক্ততা স্প্রে তৌরো"
 
@@ -37897,10 +38599,23 @@ msgid ""
 msgstr "<b>স্তার</b>: রোদিয়স %s, এঙ্গল %5g°; <b>কন্ত্রোল</b> না এঙ্গল খায়দোক্নবা"
 
 #: ../src/ui/tools/star-tool.cpp:357
+#, fuzzy
+#| msgid "Create star"
+msgctxt "Undo"
 msgid "Create star"
 msgstr "স্তার শেমগৎলো"
 
+#: ../src/ui/tools/text-tool.cpp:165
+#, fuzzy
+#| msgid "Delete text"
+msgctxt "Undo"
+msgid "Delete text"
+msgstr "তেক্স মুত্থৎলো"
+
 #: ../src/ui/tools/text-tool.cpp:277
+#, fuzzy
+#| msgid "Create text"
+msgctxt "Undo"
 msgid "Create text"
 msgstr "তেক্স শেমগৎলো "
 
@@ -37909,6 +38624,9 @@ msgid "Non-printable character"
 msgstr "নমথোকপা য়াদবা কেরেক্তর"
 
 #: ../src/ui/tools/text-tool.cpp:317
+#, fuzzy
+#| msgid "Insert Unicode character"
+msgctxt "Undo"
 msgid "Insert Unicode character"
 msgstr "য়ুনিকোদ কেরেক্তর হাপচিল্লো"
 
@@ -37943,6 +38661,9 @@ msgid "Flowed text is created."
 msgstr "ফ্লো তৌরবা তেক্স শেমগৎলে."
 
 #: ../src/ui/tools/text-tool.cpp:571
+#, fuzzy
+#| msgid "Create flowed text"
+msgctxt "Undo"
 msgid "Create flowed text"
 msgstr "ফ্লো তৌরবা তেক্স শেমগৎলো"
 
@@ -37963,66 +38684,114 @@ msgid "No-break space"
 msgstr "নো-ব্রেক স্পেস"
 
 #: ../src/ui/tools/text-tool.cpp:710
+#, fuzzy
+#| msgid "Insert no-break space"
+msgctxt "Undo"
 msgid "Insert no-break space"
 msgstr "নো-ব্রেক স্পেস হাপচিল্লো"
 
 #: ../src/ui/tools/text-tool.cpp:759
+#, fuzzy
+#| msgid "Make bold"
+msgctxt "Undo"
 msgid "Make bold"
 msgstr "অচৌবা (বোল্দ) ওইহল্লো"
 
 #: ../src/ui/tools/text-tool.cpp:789
+#, fuzzy
+#| msgid "Make italic"
+msgctxt "Undo"
 msgid "Make italic"
 msgstr "অপৈবা (ইতালিক) ওইহল্লো"
 
 #: ../src/ui/tools/text-tool.cpp:832
+#, fuzzy
+#| msgid "New line"
+msgctxt "Undo"
 msgid "New line"
 msgstr "অনৌবা লাইন"
 
 #: ../src/ui/tools/text-tool.cpp:874
+#, fuzzy
+#| msgid "Backspace"
+msgctxt "Undo"
 msgid "Backspace"
 msgstr "বেকস্পেস"
 
 #: ../src/ui/tools/text-tool.cpp:927
+#, fuzzy
+#| msgid "Kern to the left"
+msgctxt "Undo"
 msgid "Kern to the left"
 msgstr "ওইদা কর্ন তৌরো"
 
 #: ../src/ui/tools/text-tool.cpp:954
+#, fuzzy
+#| msgid "Kern to the right"
+msgctxt "Undo"
 msgid "Kern to the right"
 msgstr "য়েৎতা কর্ন তৌরো"
 
 #: ../src/ui/tools/text-tool.cpp:981
+#, fuzzy
+#| msgid "Kern up"
+msgctxt "Undo"
 msgid "Kern up"
 msgstr "মথক্তা কর্ন তৌরো"
 
 #: ../src/ui/tools/text-tool.cpp:1008
+#, fuzzy
+#| msgid "Kern down"
+msgctxt "Undo"
 msgid "Kern down"
 msgstr "মখাদা কর্ন তৌরো"
 
 #: ../src/ui/tools/text-tool.cpp:1092
-msgid "Rotate counterclockwise"
+#, fuzzy
+#| msgid "Rotate counterclockwise"
+msgctxt "Undo"
+msgid "Rotate counter-clockwise"
 msgstr "ঘড়ীনা চৎপগী ওন্ন-তৈনবা মায়কৈদা লৈরো"
 
 #: ../src/ui/tools/text-tool.cpp:1113
+#, fuzzy
+#| msgid "Rotate clockwise"
+msgctxt "Undo"
 msgid "Rotate clockwise"
 msgstr "ঘড়ীনা চৎপা মায়কৈদা লৈরো"
 
 #: ../src/ui/tools/text-tool.cpp:1131
+#, fuzzy
+#| msgid "Contract line spacing"
+msgctxt "Undo"
 msgid "Contract line spacing"
 msgstr "লাইনগী স্পেসিং চপশিল্লো"
 
 #: ../src/ui/tools/text-tool.cpp:1138
+#, fuzzy
+#| msgid "Contract letter spacing"
+msgctxt "Undo"
 msgid "Contract letter spacing"
 msgstr "ময়েক্কী স্পেসিং চপশিল্লো"
 
 #: ../src/ui/tools/text-tool.cpp:1157
+#, fuzzy
+#| msgid "Expand line spacing"
+msgctxt "Undo"
 msgid "Expand line spacing"
 msgstr "লাইনগী স্পেসিং চাউথোকউ"
 
 #: ../src/ui/tools/text-tool.cpp:1164
+#, fuzzy
+#| msgid "Expand letter spacing"
+msgctxt "Undo"
 msgid "Expand letter spacing"
 msgstr "ময়েক্কী স্পেসিং চাউথোকউ"
 
 #: ../src/ui/tools/text-tool.cpp:1299
+#, fuzzy
+#| msgid "Paste text"
+msgctxt "Undo"
 msgid "Paste text"
 msgstr "তেক্স নপশিল্লো"
 
@@ -38319,54 +39088,93 @@ msgid "<b>Nothing selected!</b> Select objects to tweak."
 msgstr "<b>করিগুম্বা অমত্তা খনদ্রে!</b> ত্বীক তৌনবা ওবজেক্তশিং খল্লো."
 
 #: ../src/ui/tools/tweak-tool.cpp:1102
+#, fuzzy
+#| msgid "Move tweak"
+msgctxt "Undo"
 msgid "Move tweak"
 msgstr "ত্বীক তৌবিয়ু"
 
 #: ../src/ui/tools/tweak-tool.cpp:1105
+#, fuzzy
+#| msgid "Move in/out tweak"
+msgctxt "Undo"
 msgid "Move in/out tweak"
 msgstr "ত্বীক ইন/আউত তৌবিয়ু"
 
 #: ../src/ui/tools/tweak-tool.cpp:1108
+#, fuzzy
+#| msgid "Move jitter tweak"
+msgctxt "Undo"
 msgid "Move jitter tweak"
 msgstr "জিতর ত্বীক তৌবিয়ু"
 
 #: ../src/ui/tools/tweak-tool.cpp:1111
+#, fuzzy
+#| msgid "Scale tweak"
+msgctxt "Undo"
 msgid "Scale tweak"
 msgstr "ত্বীক স্কেল তৌরো"
 
 #: ../src/ui/tools/tweak-tool.cpp:1114
+#, fuzzy
+#| msgid "Rotate tweak"
+msgctxt "Undo"
 msgid "Rotate tweak"
 msgstr "ত্বীক লৈথোকউ"
 
 #: ../src/ui/tools/tweak-tool.cpp:1117
+#, fuzzy
+#| msgid "Duplicate/delete tweak"
+msgctxt "Undo"
 msgid "Duplicate/delete tweak"
 msgstr "ত্বীক দুপ্লিকেত শেম্মো/মত্থৎলো"
 
 #: ../src/ui/tools/tweak-tool.cpp:1120
+#, fuzzy
+#| msgid "Push path tweak"
+msgctxt "Undo"
 msgid "Push path tweak"
 msgstr "পাথ ত্বীক নম্মো"
 
 #: ../src/ui/tools/tweak-tool.cpp:1123
+#, fuzzy
+#| msgid "Shrink/grow path tweak"
+msgctxt "Undo"
 msgid "Shrink/grow path tweak"
 msgstr "পাথ ত্বীক পিকশিল্লো/চাউথোকউ"
 
 #: ../src/ui/tools/tweak-tool.cpp:1126
+#, fuzzy
+#| msgid "Attract/repel path tweak"
+msgctxt "Undo"
 msgid "Attract/repel path tweak"
 msgstr "পাথ ত্বীক এত্রেক তৌরো/হন্দোকউ"
 
 #: ../src/ui/tools/tweak-tool.cpp:1129
+#, fuzzy
+#| msgid "Roughen path tweak"
+msgctxt "Undo"
 msgid "Roughen path tweak"
 msgstr "পাথ ত্বীক চগ্রক চগ্রকহল্লো"
 
 #: ../src/ui/tools/tweak-tool.cpp:1132
+#, fuzzy
+#| msgid "Color paint tweak"
+msgctxt "Undo"
 msgid "Color paint tweak"
 msgstr "পেন্ত ত্বীক মচু শঙঙো"
 
 #: ../src/ui/tools/tweak-tool.cpp:1135
+#, fuzzy
+#| msgid "Color jitter tweak"
+msgctxt "Undo"
 msgid "Color jitter tweak"
 msgstr "জিতর ত্বীক মচু শঙঙো"
 
 #: ../src/ui/tools/tweak-tool.cpp:1138
+#, fuzzy
+#| msgid "Blur tweak"
+msgctxt "Undo"
 msgid "Blur tweak"
 msgstr "ময়েক শেংদবা ত্বীক"
 
@@ -38391,6 +39199,9 @@ msgid "Display options"
 msgstr "গ্রিদ _য়ুনিত:"
 
 #: ../src/ui/widget/canvas-grid.cpp:657
+#, fuzzy
+#| msgid "Create guide"
+msgctxt "Undo"
 msgid "Create guide"
 msgstr "গাইদ শেমগৎলো"
 
@@ -38493,6 +39304,12 @@ msgstr ""
 msgid "Select a template"
 msgstr "পুশিল্লক্কদবা ফাইল খল্লো"
 
+#: ../src/ui/widget/entity-entry.cpp:129 ../src/ui/widget/entity-entry.cpp:203
+#, fuzzy
+msgctxt "Undo"
+msgid "Document metadata updated"
+msgstr "দোকুমেন্ত অমুক হনগৎলে."
+
 #: ../src/ui/widget/export-lists.cpp:156
 #, fuzzy
 msgid "Add Export"
@@ -38506,84 +39323,6 @@ msgstr ""
 #, fuzzy
 msgid "Format"
 msgstr "ফোর্মেত:"
-
-#: ../src/ui/widget/fill-style.cpp:306 ../src/ui/widget/paint-attribute.cpp:316
-msgid "Change fill rule"
-msgstr "ফিলগী নিয়ম হোংদোকউ"
-
-#: ../src/ui/widget/fill-style.cpp:379 ../src/ui/widget/fill-style.cpp:458
-#: ../src/ui/widget/paint-attribute.cpp:352
-msgid "Set fill color"
-msgstr "ফিলগী মচু সেত তৌরো"
-
-#: ../src/ui/widget/fill-style.cpp:379 ../src/ui/widget/fill-style.cpp:458
-#: ../src/ui/widget/paint-attribute.cpp:352
-msgid "Set stroke color"
-msgstr "স্ত্রোক্কী মচু সেত তৌরো"
-
-#: ../src/ui/widget/fill-style.cpp:449 ../src/ui/widget/paint-attribute.cpp:304
-#: ../src/ui/widget/selected-style.cpp:282
-msgid "Remove fill"
-msgstr "ফিল লৌথোকউ"
-
-#: ../src/ui/widget/fill-style.cpp:449 ../src/ui/widget/paint-attribute.cpp:304
-#: ../src/ui/widget/selected-style.cpp:290
-msgid "Remove stroke"
-msgstr "স্ত্রোক লৌথোকউ"
-
-#: ../src/ui/widget/fill-style.cpp:532 ../src/ui/widget/paint-attribute.cpp:394
-msgid "Set gradient on fill"
-msgstr "ফিলগী গ্রেদিয়েন্ত সেত তৌরো"
-
-#: ../src/ui/widget/fill-style.cpp:532 ../src/ui/widget/paint-attribute.cpp:394
-msgid "Set gradient on stroke"
-msgstr "স্ত্রোক্কী গ্রেদিয়েন্ত সেত তৌরো"
-
-#: ../src/ui/widget/fill-style.cpp:628 ../src/ui/widget/paint-attribute.cpp:406
-#, fuzzy
-msgid "Set mesh on fill"
-msgstr "ফিলগী পেতর্ন সেত তৌরো"
-
-#: ../src/ui/widget/fill-style.cpp:628 ../src/ui/widget/paint-attribute.cpp:406
-#, fuzzy
-msgid "Set mesh on stroke"
-msgstr "স্ত্রোক্কী পেতর্ন সেত তৌরো"
-
-#: ../src/ui/widget/fill-style.cpp:748 ../src/ui/widget/paint-attribute.cpp:370
-#: ../src/ui/widget/paint-attribute.cpp:382
-msgid "Set pattern on fill"
-msgstr "ফিলগী পেতর্ন সেত তৌরো"
-
-#: ../src/ui/widget/fill-style.cpp:748 ../src/ui/widget/paint-attribute.cpp:370
-#: ../src/ui/widget/paint-attribute.cpp:382
-msgid "Set pattern on stroke"
-msgstr "স্ত্রোক্কী পেতর্ন সেত তৌরো"
-
-#: ../src/ui/widget/fill-style.cpp:781 ../src/ui/widget/paint-attribute.cpp:467
-#: ../src/ui/widget/selected-style.cpp:67
-#: ../src/ui/widget/selected-style.cpp:298
-#: ../src/ui/widget/style-swatch.cpp:250
-msgid "Unset fill"
-msgstr "ফিল অনসেত তৌরো"
-
-#: ../src/ui/widget/fill-style.cpp:781 ../src/ui/widget/paint-attribute.cpp:467
-#: ../src/ui/widget/selected-style.cpp:68
-#: ../src/ui/widget/selected-style.cpp:314
-#: ../src/ui/widget/style-swatch.cpp:250
-msgid "Unset stroke"
-msgstr "স্ত্রোক অনসেত তৌরো"
-
-#: ../src/ui/widget/fill-style.cpp:790
-#, fuzzy
-#| msgid "Set fill"
-msgid "Set fill"
-msgstr "ফিল সেত তৌরো"
-
-#: ../src/ui/widget/fill-style.cpp:790
-#, fuzzy
-#| msgid "Set stroke"
-msgid "Set stroke"
-msgstr "স্ত্রোক সেত তৌরো"
 
 #: ../src/ui/widget/filter-effect-chooser.cpp:26
 #, fuzzy
@@ -39846,7 +40585,14 @@ msgstr "থক্তোরকপা"
 
 #: ../src/ui/widget/gradient-editor.cpp:301
 #, fuzzy
+msgctxt "Undo"
 msgid "Rotate gradient"
+msgstr "গ্রেদিয়েন্ত মথক মখা ওন্থোকউ"
+
+#: ../src/ui/widget/gradient-editor.cpp:310
+#, fuzzy
+msgctxt "Undo"
+msgid "Reverse gradient"
 msgstr "গ্রেদিয়েন্ত মথক মখা ওন্থোকউ"
 
 #: ../src/ui/widget/gradient-selector.cpp:63
@@ -39869,6 +40615,12 @@ msgstr "সেগমেন্ত মুত্থৎলো"
 msgid "Edit gradient"
 msgstr "রেদিয়ল গ্রেদিয়েন্ত"
 
+#: ../src/ui/widget/gradient-selector.cpp:152
+#: ../share/ui/dialog-swatches.glade:129
+#, fuzzy
+msgid "Delete swatch"
+msgstr "লেপফম মত্থৎলো"
+
 #: ../src/ui/widget/gradient-selector.cpp:176
 #: ../src/ui/widget/paint-selector.cpp:154
 msgid "Swatch"
@@ -39876,6 +40628,7 @@ msgstr "নমুনা"
 
 #: ../src/ui/widget/gradient-selector.cpp:210
 #, fuzzy
+msgctxt "Undo"
 msgid "Rename gradient"
 msgstr "গ্রেদিয়েন্ত মথক মখা ওন্থোকউ"
 
@@ -39899,26 +40652,31 @@ msgstr "হেন্দল হোংদোকউ"
 
 #: ../src/ui/widget/image-properties.cpp:74
 #, fuzzy
+msgctxt "Undo"
 msgid "Change image"
 msgstr "হেন্দল হোংদোকউ"
 
 #: ../src/ui/widget/image-properties.cpp:88
 #, fuzzy
+msgctxt "Undo"
 msgid "Set image rendering option"
 msgstr "দিভাইস রেন্দরিং ইন্তেত: "
 
 #: ../src/ui/widget/image-properties.cpp:96
 #, fuzzy
+msgctxt "Undo"
 msgid "Preserve image aspect ratio"
 msgstr "ইমেজ: %s দা লৌথোক্লে"
 
 #: ../src/ui/widget/image-properties.cpp:145
 #, fuzzy
+msgctxt "Undo"
 msgid "Embed image"
 msgstr "ইমেজ হাপচিল্লো"
 
 #: ../src/ui/widget/image-properties.cpp:159
 #, fuzzy
+msgctxt "Undo"
 msgid "Set image DPI"
 msgstr "ইমেজ"
 
@@ -39955,18 +40713,30 @@ msgid "Lock or unlock current layer"
 msgstr "হৌজিক্কী লেয়র লোক তৌরো নত্রগা লোক হাংদোকউ"
 
 #: ../src/ui/widget/layer-selector.cpp:208
+#, fuzzy
+#| msgid "Lock layer"
+msgctxt "Undo"
 msgid "Lock layer"
 msgstr "লেয়র লোক তৌরো"
 
 #: ../src/ui/widget/layer-selector.cpp:208
+#, fuzzy
+#| msgid "Unlock layer"
+msgctxt "Undo"
 msgid "Unlock layer"
 msgstr "লেয়রগী লোক হাংদোকউ"
 
 #: ../src/ui/widget/layer-selector.cpp:217
+#, fuzzy
+#| msgid "Hide layer"
+msgctxt "Undo"
 msgid "Hide layer"
 msgstr "লেয়র লোৎশিল্লো"
 
 #: ../src/ui/widget/layer-selector.cpp:217
+#, fuzzy
+#| msgid "Unhide layer"
+msgctxt "Undo"
 msgid "Unhide layer"
 msgstr "লেয়র লোৎল্লনু"
 
@@ -39982,6 +40752,7 @@ msgstr "অতোপ্পা"
 
 #: ../src/ui/widget/licensor.cpp:71
 #, fuzzy
+msgctxt "Undo"
 msgid "Document license updated"
 msgstr "দোকুমেন্ত অমুক হনগৎলে."
 
@@ -40058,16 +40829,6 @@ msgstr "মচুগী সেচুরেসন অদু খল্লো"
 msgid "lock hue angles for colors set"
 msgstr ""
 
-#: ../src/ui/widget/object-composite-settings.cpp:124
-#, fuzzy
-msgid "Change blur/blend filter"
-msgstr "ময়েক শেংদবা হোংদোকউ"
-
-#: ../src/ui/widget/object-composite-settings.cpp:185
-#, fuzzy
-msgid "Change isolation"
-msgstr "মচুগী দিফিনিসন হোংদোকউ"
-
 #. TRANSLATORS: "US" is an abbreviation for United States.
 #: ../src/ui/widget/page-properties.cpp:55
 #, fuzzy
@@ -40090,6 +40851,11 @@ msgstr "অতোপ্পা"
 #, fuzzy
 msgid "Border and shadow color"
 msgstr "মপানগী ম_চু:"
+
+#: ../src/ui/widget/page-properties.cpp:151
+#, fuzzy
+msgid "Desk color"
+msgstr "অনৌবা মচু"
 
 #: ../src/ui/widget/page-selector.cpp:32
 #, fuzzy
@@ -40121,115 +40887,233 @@ msgid "Stroke"
 msgstr "স্ত্রোক:"
 
 #: ../src/ui/widget/paint-attribute.cpp:98
+#, fuzzy
+#| msgid "Hide object"
+msgctxt "Undo"
 msgid "Hide object"
 msgstr "ওবজেক্ত লোৎলো"
 
 #: ../src/ui/widget/paint-attribute.cpp:98
+#, fuzzy
+#| msgid "Unhide object"
+msgctxt "Undo"
 msgid "Unhide object"
 msgstr "ওবজেক্ত লোৎলনু"
 
 #: ../src/ui/widget/paint-attribute.cpp:219
-#: ../src/ui/widget/paint-attribute.cpp:228
+#: ../src/ui/widget/paint-attribute.cpp:231
 #, fuzzy
+msgctxt "Undo"
 msgid "Set swatch on fill"
 msgstr "ফিলগী পেতর্ন সেত তৌরো"
 
 #: ../src/ui/widget/paint-attribute.cpp:219
-#: ../src/ui/widget/paint-attribute.cpp:228
+#: ../src/ui/widget/paint-attribute.cpp:231
 #, fuzzy
+msgctxt "Undo"
 msgid "Set swatch on stroke"
 msgstr "স্ত্রোক্কী পেতর্ন সেত তৌরো"
 
 #: ../src/ui/widget/paint-attribute.cpp:224
 #: ../src/ui/widget/swatch-selector.cpp:64
+#, fuzzy
+#| msgid "Change swatch color"
+msgctxt "Undo"
 msgid "Change swatch color"
 msgstr "নমুনা মচু হোংদোকউ"
 
-#: ../src/ui/widget/paint-attribute.cpp:237
+#: ../src/ui/widget/paint-attribute.cpp:242
 #, fuzzy
+msgctxt "Undo"
 msgid "Rename swatch"
 msgstr "নমুনা"
 
-#: ../src/ui/widget/paint-attribute.cpp:269 ../share/ui/paint-inherit.ui:57
+#: ../src/ui/widget/paint-attribute.cpp:274 ../share/ui/paint-inherit.ui:57
 #, fuzzy
 #| msgid "Fill Paint"
 msgid "Fill paint"
 msgstr "পেন্ত মেনশিল্লো"
 
-#: ../src/ui/widget/paint-attribute.cpp:269 ../share/ui/paint-inherit.ui:66
+#: ../src/ui/widget/paint-attribute.cpp:274 ../share/ui/paint-inherit.ui:66
 #, fuzzy
 #| msgid "Stroke _paint"
 msgid "Stroke paint"
 msgstr "স্ত্রোক _পেন্ত"
 
-#: ../src/ui/widget/paint-attribute.cpp:280
+#: ../src/ui/widget/paint-attribute.cpp:285
 #, fuzzy
 #| msgid "Add filter"
 msgid "Add fill"
 msgstr "ফিল্তর হাপচিল্লো"
 
-#: ../src/ui/widget/paint-attribute.cpp:280
+#: ../src/ui/widget/paint-attribute.cpp:285
 #, fuzzy
 #| msgid "Add stop"
 msgid "Add stroke"
 msgstr "লেপফম হাপচিল্লো"
 
-#: ../src/ui/widget/paint-attribute.cpp:281
+#: ../src/ui/widget/paint-attribute.cpp:286
 #, fuzzy
 msgid "No stroke"
 msgstr "স্ত্রোক লৈতে"
 
-#: ../src/ui/widget/paint-attribute.cpp:456
+#: ../src/ui/widget/paint-attribute.cpp:309
+#: ../src/ui/widget/selected-style.cpp:282
+#, fuzzy
+#| msgid "Remove fill"
+msgctxt "Undo"
+msgid "Remove fill"
+msgstr "ফিল লৌথোকউ"
+
+#: ../src/ui/widget/paint-attribute.cpp:309
+#: ../src/ui/widget/selected-style.cpp:290
+#, fuzzy
+#| msgid "Remove stroke"
+msgctxt "Undo"
+msgid "Remove stroke"
+msgstr "স্ত্রোক লৌথোকউ"
+
+#: ../src/ui/widget/paint-attribute.cpp:321
+#, fuzzy
+#| msgid "Change fill rule"
+msgctxt "Undo"
+msgid "Change fill rule"
+msgstr "ফিলগী নিয়ম হোংদোকউ"
+
+#: ../src/ui/widget/paint-attribute.cpp:357
+#, fuzzy
+#| msgid "Set fill color"
+msgctxt "Undo"
+msgid "Set fill color"
+msgstr "ফিলগী মচু সেত তৌরো"
+
+#: ../src/ui/widget/paint-attribute.cpp:357
+#, fuzzy
+#| msgid "Set stroke color"
+msgctxt "Undo"
+msgid "Set stroke color"
+msgstr "স্ত্রোক্কী মচু সেত তৌরো"
+
+#: ../src/ui/widget/paint-attribute.cpp:375
+#: ../src/ui/widget/paint-attribute.cpp:387
+#, fuzzy
+#| msgid "Set pattern on fill"
+msgctxt "Undo"
+msgid "Set pattern on fill"
+msgstr "ফিলগী পেতর্ন সেত তৌরো"
+
+#: ../src/ui/widget/paint-attribute.cpp:375
+#: ../src/ui/widget/paint-attribute.cpp:387
+#, fuzzy
+#| msgid "Set pattern on stroke"
+msgctxt "Undo"
+msgid "Set pattern on stroke"
+msgstr "স্ত্রোক্কী পেতর্ন সেত তৌরো"
+
+#: ../src/ui/widget/paint-attribute.cpp:399
+#, fuzzy
+#| msgid "Set gradient on fill"
+msgctxt "Undo"
+msgid "Set gradient on fill"
+msgstr "ফিলগী গ্রেদিয়েন্ত সেত তৌরো"
+
+#: ../src/ui/widget/paint-attribute.cpp:399
+#, fuzzy
+#| msgid "Set gradient on stroke"
+msgctxt "Undo"
+msgid "Set gradient on stroke"
+msgstr "স্ত্রোক্কী গ্রেদিয়েন্ত সেত তৌরো"
+
+#: ../src/ui/widget/paint-attribute.cpp:411
+#, fuzzy
+msgctxt "Undo"
+msgid "Set mesh on fill"
+msgstr "ফিলগী পেতর্ন সেত তৌরো"
+
+#: ../src/ui/widget/paint-attribute.cpp:411
+#, fuzzy
+msgctxt "Undo"
+msgid "Set mesh on stroke"
+msgstr "স্ত্রোক্কী পেতর্ন সেত তৌরো"
+
+#: ../src/ui/widget/paint-attribute.cpp:461
 #, fuzzy
 #| msgid "Invert fill"
+msgctxt "Undo"
 msgid "Inherit fill"
 msgstr "ফিল মথক মখা ওন্থোকউ"
 
-#: ../src/ui/widget/paint-attribute.cpp:456
+#: ../src/ui/widget/paint-attribute.cpp:461
 #, fuzzy
 #| msgid "Invert stroke"
+msgctxt "Undo"
 msgid "Inherit stroke"
 msgstr "স্ত্রোক মথক মখা ওন্থোকউ"
 
-#: ../src/ui/widget/paint-attribute.cpp:492
+#: ../src/ui/widget/paint-attribute.cpp:472
+#: ../src/ui/widget/selected-style.cpp:298
 #, fuzzy
+#| msgid "Unset fill"
+msgctxt "Undo"
+msgid "Unset fill"
+msgstr "ফিল অনসেত তৌরো"
+
+#: ../src/ui/widget/paint-attribute.cpp:472
+#: ../src/ui/widget/selected-style.cpp:314
+#, fuzzy
+#| msgid "Unset stroke"
+msgctxt "Undo"
+msgid "Unset stroke"
+msgstr "স্ত্রোক অনসেত তৌরো"
+
+#: ../src/ui/widget/paint-attribute.cpp:497
+#, fuzzy
+msgctxt "Undo"
 msgid "Set fill opacity"
 msgstr "নুং-পান ফাওদবা মেনশিনবা (%):"
 
-#: ../src/ui/widget/paint-attribute.cpp:492
+#: ../src/ui/widget/paint-attribute.cpp:497
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke opacity"
 msgstr "স্ত্রোক্কী নুং-পান ফাওনা উদবা (%):"
 
-#: ../src/ui/widget/paint-attribute.cpp:628
+#: ../src/ui/widget/paint-attribute.cpp:633
 #, fuzzy
 #| msgid "Set markers"
+msgctxt "Undo"
 msgid "Set marker"
 msgstr "মার্কর সেত তৌরো"
 
-#: ../src/ui/widget/paint-attribute.cpp:660
+#: ../src/ui/widget/paint-attribute.cpp:665
 #: ../src/ui/widget/stroke-style.cpp:985
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke width"
 msgstr "স্ত্রোক্কী আপাকপা স্কেল তৌরো"
 
-#: ../src/ui/widget/paint-attribute.cpp:674
+#: ../src/ui/widget/paint-attribute.cpp:679
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke unit"
 msgstr "স্ত্রোক্কী আপাকপা স্কেল তৌরো"
 
-#: ../src/ui/widget/paint-attribute.cpp:696
+#: ../src/ui/widget/paint-attribute.cpp:701
 #: ../src/ui/widget/stroke-style.cpp:1098
+#, fuzzy
+#| msgid "Set stroke style"
+msgctxt "Undo"
 msgid "Set stroke style"
 msgstr "স্ত্রোক স্তাইল সেত তৌরো"
 
-#: ../src/ui/widget/paint-attribute.cpp:704
+#: ../src/ui/widget/paint-attribute.cpp:709
 #: ../src/ui/widget/stroke-style.cpp:1049
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke miter"
 msgstr "স্ত্রোক স্তাইল সেত তৌরো"
 
-#: ../src/ui/widget/paint-attribute.cpp:710
+#: ../src/ui/widget/paint-attribute.cpp:715
 #: ../src/ui/widget/selected-style.cpp:903
 #: ../src/ui/widget/stroke-style.cpp:257 ../src/ui/widget/style-swatch.cpp:259
 #: ../src/ui/widget/style-swatch.cpp:262
@@ -40237,28 +41121,33 @@ msgstr "স্ত্রোক স্তাইল সেত তৌরো"
 msgid "Hairline"
 msgstr "(হেয়রলাইন)"
 
-#: ../src/ui/widget/paint-attribute.cpp:758
+#: ../src/ui/widget/paint-attribute.cpp:763
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke dash pattern"
 msgstr "স্ত্রোক সেত তৌরো"
 
-#: ../src/ui/widget/paint-attribute.cpp:787
+#: ../src/ui/widget/paint-attribute.cpp:792
 #, fuzzy
+msgctxt "Undo"
 msgid "Clear opacity"
 msgstr "অলফা (নুং-পান ফাওনা উদবা)"
 
-#: ../src/ui/widget/paint-attribute.cpp:787
+#: ../src/ui/widget/paint-attribute.cpp:792
 #, fuzzy
+msgctxt "Undo"
 msgid "Set opacity"
 msgstr "স্ত্রোক্কী নুং-পান ফাওনা উদবা (%):"
 
-#: ../src/ui/widget/paint-attribute.cpp:804
+#: ../src/ui/widget/paint-attribute.cpp:809
 #, fuzzy
+msgctxt "Undo"
 msgid "Clear blending mode"
 msgstr "ময়েক শেংদবা হোংদোকউ"
 
-#: ../src/ui/widget/paint-attribute.cpp:804
+#: ../src/ui/widget/paint-attribute.cpp:809
 #, fuzzy
+msgctxt "Undo"
 msgid "Set blending mode"
 msgstr "ময়েক শেংদবা হোংদোকউ"
 
@@ -40528,6 +41417,7 @@ msgstr ""
 #: ../src/ui/widget/recolor-art.cpp:247
 #, fuzzy
 #| msgid "Change gradient stop color"
+msgctxt "Undo"
 msgid "Change item color"
 msgstr "গ্রেদিয়েন্ত লেপফমগী মচু হোংদোকউ"
 
@@ -40538,14 +41428,16 @@ msgstr "ফ্লেত মচু"
 
 #: ../src/ui/widget/recolor-art.cpp:429
 #, fuzzy
-#| msgid "Change swatch color"
-msgid "changed Item color"
-msgstr "নমুনা মচু হোংদোকউ"
-
-#: ../src/ui/widget/recolor-art.cpp:429
-#, fuzzy
+msgctxt "Undo"
 msgid "Recolor items"
 msgstr "ফিল্তর লৌথোকউ"
+
+#: ../src/ui/widget/registered-widget.cpp:452
+#: ../src/ui/widget/registered-widget.cpp:463
+#, fuzzy
+msgctxt "Undo"
+msgid "Document color changed"
+msgstr "দোকুমেন্ত"
 
 #: ../src/ui/widget/registered-widget.cpp:615
 #, fuzzy
@@ -40616,6 +41508,14 @@ msgstr ""
 #: ../src/ui/widget/selected-style.cpp:68 ../src/ui/widget/style-swatch.cpp:248
 msgid "<b>Unset</b>"
 msgstr "<b>অনসেত তৌরো</b>"
+
+#: ../src/ui/widget/selected-style.cpp:67 ../src/ui/widget/style-swatch.cpp:250
+msgid "Unset fill"
+msgstr "ফিল অনসেত তৌরো"
+
+#: ../src/ui/widget/selected-style.cpp:68 ../src/ui/widget/style-swatch.cpp:250
+msgid "Unset stroke"
+msgstr "স্ত্রোক অনসেত তৌরো"
 
 #: ../src/ui/widget/selected-style.cpp:69
 #: ../src/ui/widget/selected-style.cpp:70
@@ -40717,54 +41617,93 @@ msgstr "মেনশিনবা:"
 
 #: ../src/ui/widget/selected-style.cpp:322
 #: ../src/ui/widget/selected-style.cpp:330
+#, fuzzy
+#| msgid "Make fill opaque"
+msgctxt "Undo"
 msgid "Make fill opaque"
 msgstr "ফিল নুং-পান ফাওনা উদবা শেম্মো"
 
 #: ../src/ui/widget/selected-style.cpp:339
+#, fuzzy
+#| msgid "Apply last set color to fill"
+msgctxt "Undo"
 msgid "Apply last set color to fill"
 msgstr "অরোইবা সেত তৌখিবা মচু ফিলদা শিজিন্নরো"
 
 #: ../src/ui/widget/selected-style.cpp:348
+#, fuzzy
+#| msgid "Apply last set color to stroke"
+msgctxt "Undo"
 msgid "Apply last set color to stroke"
 msgstr "অরোইবা সেত তৌখিবা মচু স্ত্রোক্তা শিজিন্নরো"
 
 #: ../src/ui/widget/selected-style.cpp:356
+#, fuzzy
+#| msgid "Apply last selected color to fill"
+msgctxt "Undo"
 msgid "Apply last selected color to fill"
 msgstr "অরোইবা খনখিবা মচু ফিলদা শিজিন্নরো"
 
 #: ../src/ui/widget/selected-style.cpp:364
+#, fuzzy
+#| msgid "Apply last selected color to stroke"
+msgctxt "Undo"
 msgid "Apply last selected color to stroke"
 msgstr "অরোইবা খনখিবা মচু স্ত্রোক্তা শিজিন্নরো"
 
 #: ../src/ui/widget/selected-style.cpp:381
+#, fuzzy
+#| msgid "Invert fill"
+msgctxt "Undo"
 msgid "Invert fill"
 msgstr "ফিল মথক মখা ওন্থোকউ"
 
 #: ../src/ui/widget/selected-style.cpp:396
+#, fuzzy
+#| msgid "Invert stroke"
+msgctxt "Undo"
 msgid "Invert stroke"
 msgstr "স্ত্রোক মথক মখা ওন্থোকউ"
 
 #: ../src/ui/widget/selected-style.cpp:405
+#, fuzzy
+#| msgid "White fill"
+msgctxt "Undo"
 msgid "White fill"
 msgstr "অঙৌবা ফিল"
 
 #: ../src/ui/widget/selected-style.cpp:414
+#, fuzzy
+#| msgid "White stroke"
+msgctxt "Undo"
 msgid "White stroke"
 msgstr "অঙৌবা স্ত্রোক"
 
 #: ../src/ui/widget/selected-style.cpp:423
+#, fuzzy
+#| msgid "Black fill"
+msgctxt "Undo"
 msgid "Black fill"
 msgstr "অমুবা ফিল"
 
 #: ../src/ui/widget/selected-style.cpp:432
+#, fuzzy
+#| msgid "Black stroke"
+msgctxt "Undo"
 msgid "Black stroke"
 msgstr "অমুবা স্ত্রোক"
 
 #: ../src/ui/widget/selected-style.cpp:472
+#, fuzzy
+#| msgid "Paste fill"
+msgctxt "Undo"
 msgid "Paste fill"
 msgstr "ফিল নপশিল্লো"
 
 #: ../src/ui/widget/selected-style.cpp:472
+#, fuzzy
+#| msgid "Paste stroke"
+msgctxt "Undo"
 msgid "Paste stroke"
 msgstr "স্ত্রোক নপশিল্লো"
 
@@ -40854,6 +41793,9 @@ msgid "<b>Stroke Width</b>"
 msgstr "স্ত্রোক্কী অপাকপা"
 
 #: ../src/ui/widget/selected-style.cpp:706
+#, fuzzy
+#| msgid "Change stroke width"
+msgctxt "Undo"
 msgid "Change stroke width"
 msgstr "স্ত্রোক্কী অপাকপা হোংদোকউ"
 
@@ -40915,7 +41857,9 @@ msgid "100% (Opaque)"
 msgstr "100% (নুং-পান ফাওনা উদবা)"
 
 #: ../src/ui/widget/selected-style.cpp:1043
+#: ../src/ui/widget/selected-style.cpp:1093
 #, fuzzy
+msgctxt "Undo"
 msgid "Adjust alpha"
 msgstr "হিউ চাশিন্নহল্লো"
 
@@ -40930,6 +41874,10 @@ msgstr ""
 "মোদিফায়র য়াওদনা হিউ চাশিন্নহনবা <b>শিফ</b> গা লোয়ননা সেচুরেসন চাশিন্নহনবা  "
 
 #: ../src/ui/widget/selected-style.cpp:1050
+#: ../src/ui/widget/selected-style.cpp:1096
+#, fuzzy
+#| msgid "Adjust saturation"
+msgctxt "Undo"
 msgid "Adjust saturation"
 msgstr "সেচুরেসন চাশিন্নহল্লো"
 
@@ -40944,6 +41892,10 @@ msgstr ""
 "মোদিফায়র য়াওদনা হিউ চাশিন্নহনবা <b>কন্ত্রোল</b> গা লোয়ননা অঙানবা চাশিন্নহনবা  "
 
 #: ../src/ui/widget/selected-style.cpp:1057
+#: ../src/ui/widget/selected-style.cpp:1099
+#, fuzzy
+#| msgid "Adjust lightness"
+msgctxt "Undo"
 msgid "Adjust lightness"
 msgstr "অঙানবা চাশিন্নহল্লো"
 
@@ -40958,6 +41910,10 @@ msgstr ""
 "মোদিফায়র য়াওদনা হিউ চাশিন্নহনবা <b>শিফ</b> গা লোয়ননা সেচুরেসন চাশিন্নহনবা  "
 
 #: ../src/ui/widget/selected-style.cpp:1064
+#: ../src/ui/widget/selected-style.cpp:1102
+#, fuzzy
+#| msgid "Adjust hue"
+msgctxt "Undo"
 msgid "Adjust hue"
 msgstr "হিউ চাশিন্নহল্লো"
 
@@ -40974,6 +41930,9 @@ msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:1167
 #: ../src/ui/widget/selected-style.cpp:1179
+#, fuzzy
+#| msgid "Adjust stroke width"
+msgctxt "Undo"
 msgid "Adjust stroke width"
 msgstr "স্ত্রোক্কী অপাকপা চাশিন্নহল্লো"
 
@@ -41077,16 +42036,21 @@ msgid "End Markers are drawn on the last node of a path or shape"
 msgstr "অরোইবা মার্করশিং পাথ নত্রগা মওং অমগী অরোইবা নোদতা য়েকই"
 
 #: ../src/ui/widget/stroke-style.cpp:589
+#, fuzzy
+#| msgid "Set markers"
+msgctxt "Undo"
 msgid "Set markers"
 msgstr "মার্কর সেত তৌরো"
 
 #: ../src/ui/widget/stroke-style.cpp:637
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove hairline stroke"
 msgstr "স্ত্রোক লৌথোকউ"
 
 #: ../src/ui/widget/stroke-style.cpp:1027
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke dash"
 msgstr "স্ত্রোক সেত তৌরো"
 
@@ -41207,11 +42171,13 @@ msgstr "দোকিং আইতেমগী ওরিয়েন্তেসন"
 
 #: ../src/ui/widget/swatch-editor.cpp:53
 #, fuzzy
+msgctxt "Undo"
 msgid "Removed unused swatches"
 msgstr "অঙাংবা লৌথোকউ"
 
-#: ../src/ui/widget/swatch-editor.cpp:417 ../share/ui/dialog-swatches.glade:138
+#: ../src/ui/widget/swatch-editor.cpp:417
 #, fuzzy
+msgctxt "Undo"
 msgid "Import swatches"
 msgstr "ইমেজশিং হাপচিল্লো"
 
@@ -41244,11 +42210,6 @@ msgstr "অনৌবা দোকুমেন্ত %d "
 #, fuzzy
 msgid "<new template>"
 msgstr "কোপি অমা সেভ তৌরি..."
-
-#: ../src/ui/widget/textpath-popover.cpp:61
-#, fuzzy
-msgid "Update textpath startOffset"
-msgstr "তেনজেন্তিয়ল ওফসেত:"
 
 #: ../src/util/font-collections.h:35
 msgid "Recently Used Fonts"
@@ -41952,14 +42913,23 @@ msgid "Symbols and Pictographs Extended-A"
 msgstr ""
 
 #: ../src/vanishing-point.cpp:113
+#, fuzzy
+#| msgid "Split vanishing points"
+msgctxt "Undo"
 msgid "Split vanishing points"
 msgstr "ভেনিসিং পোইন্তস খায়দোকউ"
 
 #: ../src/vanishing-point.cpp:159
+#, fuzzy
+#| msgid "Merge vanishing points"
+msgctxt "Undo"
 msgid "Merge vanishing points"
 msgstr "ভেনিসিং পোইন্তস পুনশিল্লো"
 
 #: ../src/vanishing-point.cpp:226
+#, fuzzy
+#| msgid "3D box: Move vanishing point"
+msgctxt "Undo"
 msgid "3D box: Move vanishing point"
 msgstr "3D বোক্স: ভেনিসিং পোইন্তস মফম হোংদোকউ "
 
@@ -42001,6 +42971,9 @@ msgstr[1] ""
 "b> কা লোযননা চিংঙো"
 
 #: ../src/widgets/sp-attribute-widget.cpp:222
+#, fuzzy
+#| msgid "Set attribute"
+msgctxt "Undo"
 msgid "Set attribute"
 msgstr "এত্রিবিউত সেত তৌরো"
 
@@ -42526,6 +43499,11 @@ msgstr "মেনশিনবা মচু নমুনাদগী সেত �
 msgid "New swatch"
 msgstr "নমুনা"
 
+#: ../share/ui/dialog-swatches.glade:138
+#, fuzzy
+msgid "Import swatches"
+msgstr "ইমেজশিং হাপচিল্লো"
+
 #: ../share/ui/dialog-swatches.glade:151
 #, fuzzy
 msgid "Show colors with names"
@@ -42955,6 +43933,10 @@ msgstr "অনৌবা তেক্স নোদ"
 #: ../share/ui/dialog-xml.glade:52
 msgid "Duplicate node"
 msgstr "দুপ্লিকেত ওইবা নোদ"
+
+#: ../share/ui/dialog-xml.glade:61
+msgid "Delete node"
+msgstr "নোদ মুত্থৎলো"
 
 #: ../share/ui/dialog-xml.glade:70
 msgid "Unindent node"
@@ -43649,6 +44631,11 @@ msgstr "পাথকী অপাকপা"
 msgid "Fixed specified angle"
 msgstr "কলমগী এঙ্গল: "
 
+#: ../share/ui/marker-popup.glade:290
+#, fuzzy
+msgid "Flip marker horizontally"
+msgstr "মফৈ ওইনা ফ্লিপ তৌরো"
+
 #: ../share/ui/marker-popup.glade:300
 #, fuzzy
 msgid "Fixed angle"
@@ -44110,6 +45097,11 @@ msgstr "লামায়গী _মপান উৎলো"
 msgid "Show the big page labels below the page border."
 msgstr ""
 
+#: ../share/ui/page-properties.glade:876
+#, fuzzy
+msgid "Clip to page"
+msgstr "মথক্কী চিদাইশিং পরেং চান্নহল্লো"
+
 #: ../share/ui/page-properties.glade:878
 msgid "Anything that is not on a page will not be displayed"
 msgstr ""
@@ -44285,6 +45277,18 @@ msgstr "এঙ্করগী মখাগী চিদাইদা ওবজে
 #, fuzzy
 msgid "Align text anchors vertically"
 msgstr "খল্লবা নোদশিং ময়ুং ওইনা য়েন্থোকউ"
+
+#: ../share/ui/align-and-distribute.ui:413
+msgid "Align"
+msgstr "পরেং চান্নহনবা"
+
+#: ../share/ui/align-and-distribute.ui:635
+msgid "Distribute"
+msgstr "য়েন্থোকপা"
+
+#: ../share/ui/align-and-distribute.ui:777
+msgid "Rearrange"
+msgstr "অমুক হন্না শীন্দোকউ"
 
 #: ../share/ui/align-and-distribute.ui:801
 #, fuzzy
@@ -45006,6 +46010,16 @@ msgstr "_নেমথহল্লো"
 msgid "Lower to _Bottom"
 msgstr "_মখাদা নেমথহল্লো"
 
+#: ../share/ui/menus.ui:904
+#, fuzzy
+msgid "Rotate 90° CW"
+msgstr "90° CW দা লৈথোকউ"
+
+#: ../share/ui/menus.ui:910
+#, fuzzy
+msgid "Rotate 90° CCW"
+msgstr "90° CCW দা লৈথোকউ"
+
 #: ../share/ui/menus.ui:916
 msgid "Flip _Horizontal"
 msgstr "_মফৈ ওইনা ফ্লিপ তৌরো"
@@ -45330,6 +46344,16 @@ msgstr "ফিল্তর"
 #, fuzzy
 msgid "Edit filter"
 msgstr "দিভাইস প্রোফাইল:"
+
+#: ../share/ui/object-properties.ui:333 ../share/ui/paint-attribute.ui:164
+msgid "Remove filter"
+msgstr "ফিল্তর লৌথোকউ"
+
+#: ../share/ui/object-properties.ui:341 ../share/ui/paint-attribute.ui:172
+#, fuzzy
+#| msgid "Add filter"
+msgid "Add blur filter"
+msgstr "ফিল্তর হাপচিল্লো"
 
 #. Title for "Live path effects". It should be kept short or else it will push content.
 #: ../share/ui/object-properties.ui:355
@@ -45779,6 +46803,14 @@ msgstr "_পরেং চান্নহল্লো অমসুং য়েন�
 #, fuzzy
 msgid "Preferences..."
 msgstr "প্রিফরেন্সশিং"
+
+#: ../share/ui/toolbar-connector.ui:30
+msgid "Make connectors avoid selected objects"
+msgstr "খল্লবা ওবজেক্তশিং কনেক্তরসতা থাদোকহল্লো"
+
+#: ../share/ui/toolbar-connector.ui:45
+msgid "Make connectors ignore selected objects"
+msgstr "খল্লবা ওবজেক্তশিং কনেক্তরসতা করিসু তৌহল্লনু"
 
 #: ../share/ui/toolbar-connector.ui:60
 msgid "Make connector orthogonal or polyline"
@@ -57241,6 +58273,266 @@ msgstr ""
 msgid "Percentage"
 msgstr "পিক্সেল"
 
+#~ msgid "Change gradient stop color"
+#~ msgstr "গ্রেদিয়েন্ত লেপফমগী মচু হোংদোকউ"
+
+#, fuzzy
+#~ msgid "Invert gradient colors"
+#~ msgstr "গ্রেদিয়েন্ত মথক মখা ওন্থোকউ"
+
+#~ msgid "Change bool parameter"
+#~ msgstr "বুল পেরামিতর হোংদোকউ"
+
+#, fuzzy
+#~ msgid "Change color button parameter"
+#~ msgstr "তেক্স পেরামিতর হোংদোকউ"
+
+#~ msgid "Change enumeration parameter"
+#~ msgstr "মশিং থীবগী পেরামিতর হোংদোকউ"
+
+#, fuzzy
+#~ msgid "Change font button parameter"
+#~ msgstr "তেক্স পেরামিতর হোংদোকউ"
+
+#~ msgid "Change point parameter"
+#~ msgstr "পোইন্ত পেরামিতর হোংদোকউ"
+
+#~ msgid "Change random parameter"
+#~ msgstr "রেন্দম পেরামিতর হোংদোকউ"
+
+#, fuzzy
+#~ msgid "up"
+#~ msgstr "মথক"
+
+#, fuzzy
+#~| msgid "Kern down"
+#~ msgid "down"
+#~ msgstr "মখাদা কর্ন তৌরো"
+
+#~ msgid "Change text parameter"
+#~ msgstr "তেক্স পেরামিতর হোংদোকউ"
+
+#, fuzzy
+#~ msgid "Change togglebutton parameter"
+#~ msgstr "তেক্স পেরামিতর হোংদোকউ"
+
+#~ msgid "Change vector parameter"
+#~ msgstr "ভেক্তর পেরামিতর হোংদোকউ"
+
+#~ msgid "Change unit parameter"
+#~ msgstr "য়ুনিত পেরামিতর হোংদোকউ"
+
+#~ msgid "Toggle vanishing point"
+#~ msgstr "মাংখ্রবা পোইন্ত তোগল তৌরো"
+
+#~ msgid "Toggle multiple vanishing points"
+#~ msgstr "মাংখ্রবা পোইন্ত কয়ামরুম তোগল তৌরো"
+
+#, fuzzy
+#~ msgid "Set marker orientation"
+#~ msgstr "তেক্স: ওরিয়েন্তেসন হোংদোকউ"
+
+#, fuzzy
+#~ msgid "Set marker size"
+#~ msgstr "মার্কর সেত তৌরো"
+
+#, fuzzy
+#~ msgid "Set marker scale with stroke"
+#~ msgstr "স্ত্রোক্তা গ্রেদিয়েন্ত শেমগৎলো"
+
+#, fuzzy
+#~ msgid "Set marker offset"
+#~ msgstr "মার্কর সেত তৌরো"
+
+#, fuzzy
+#~ msgid "Set marker uniform scaling"
+#~ msgstr "স্ত্রোক্কী মচু সেত তৌরো"
+
+#, fuzzy
+#~ msgid "Set marker opacity"
+#~ msgstr "স্ত্রোক্কী নুং-পান ফাওনা উদবা (%):"
+
+#, fuzzy
+#~ msgctxt "Undo action"
+#~ msgid "Raise"
+#~ msgstr ""
+#~ "#-#-#-#-#  mni@beng.po (1)  #-#-#-#-#\n"
+#~ "হেনগৎপা\n"
+#~ "#-#-#-#-#  mni@beng.po (1)  #-#-#-#-#\n"
+#~ "থাংগৎলো"
+
+#, fuzzy
+#~ msgctxt "Undo action"
+#~ msgid "Lower"
+#~ msgstr "হেন্না নেম্বা"
+
+#, fuzzy
+#~ msgctxt "Action"
+#~ msgid "Clone"
+#~ msgstr "ক্লোন"
+
+#, fuzzy
+#~ msgid "Grow"
+#~ msgstr "_কাংলুপ"
+
+#, fuzzy
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Duplicate node"
+#~ msgstr "দুপ্লিকেত ওইবা নোদ"
+
+#, fuzzy
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Delete node"
+#~ msgstr "নোদ মুত্থৎলো"
+
+#, fuzzy
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Raise node"
+#~ msgstr "ৱাংখৎপা নোদ"
+
+#, fuzzy
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Lower node"
+#~ msgstr "নেমথবা নোদ"
+
+#, fuzzy
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Indent node"
+#~ msgstr "ইন্দেন্ত তৌবা নোদ"
+
+#, fuzzy
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Unindent node"
+#~ msgstr "ইন্দেন্ত তৌদবা নোদ"
+
+#~ msgid "Retract handles"
+#~ msgstr "হেন্দলশিং চিংথোকউ"
+
+#~ msgid "Make segments curves"
+#~ msgstr "সেগমেন্তশিং কর্ভ শেম্মো"
+
+#~ msgid "Add nodes"
+#~ msgstr "নোদ হাপচিল্লো"
+
+#, fuzzy
+#~ msgid "Add extremum nodes"
+#~ msgstr "নোদ হাপচিল্লো"
+
+#~ msgid "Duplicate nodes"
+#~ msgstr "নোদশিং দুপ্লিকেত শেম্মো"
+
+#, fuzzy
+#~ msgid "Copy nodes"
+#~ msgstr "নোদশিং ফাওবা"
+
+#~ msgid "Join nodes"
+#~ msgstr "নোদশিং য়াওশিল্লো"
+
+#~ msgid "Break nodes"
+#~ msgstr "নোদশিং খায়দোকউ"
+
+#~ msgid "Delete nodes"
+#~ msgstr "নোদশিং মুত্থৎলো"
+
+#~ msgid "Move nodes"
+#~ msgstr "নোদশিং মফম হোংদোকউ"
+
+#~ msgid "Move nodes horizontally"
+#~ msgstr "নোদশিং মফৈ ওইনা চৎলো"
+
+#~ msgid "Move nodes vertically"
+#~ msgstr "নোদশিং ময়ুং ওইনা চৎলো"
+
+#~ msgid "Rotate nodes"
+#~ msgstr "নোদশিং লৈথোকউ"
+
+#~ msgid "Scale nodes uniformly"
+#~ msgstr "নোদশিং য়ুনিফোর্ম ওইনা স্কেল তৌরো"
+
+#~ msgid "Scale nodes"
+#~ msgstr "নোদশিং স্কেল তৌরো"
+
+#~ msgid "Scale nodes horizontally"
+#~ msgstr "নোদশিং মফৈ ওইনা স্কেল তৌরো"
+
+#~ msgid "Scale nodes vertically"
+#~ msgstr "নোদশিং ময়ুং ওইনা স্কেল তৌরো"
+
+#~ msgid "Skew nodes horizontally"
+#~ msgstr "নোদশিং মফৈ ওইনা পৈথরো"
+
+#~ msgid "Skew nodes vertically"
+#~ msgstr "নোদশিং ময়ুং ওইনা পৈথরো"
+
+#~ msgid "Flip nodes horizontally"
+#~ msgstr "নোদশিং মফৈ ওইনা ফ্লিপ তৌরো"
+
+#~ msgid "Flip nodes vertically"
+#~ msgstr "নোদশিং ময়ুং ওইনা ফ্লিপ তৌরো"
+
+#~ msgid "Add node"
+#~ msgstr "নোদ হাপচিল্লো"
+
+#~ msgid "Scale handle"
+#~ msgstr "হেন্দল স্কেল তৌরো"
+
+#~ msgid "Rotate handle"
+#~ msgstr "হেন্দল লৈথোকউ"
+
+#~ msgid "Cycle node type"
+#~ msgstr "নোদ মখল সাইকল তৌরো"
+
+#~ msgid "Drag handle"
+#~ msgstr "হেন্দল চিঙঙো"
+
+#~ msgid "Retract handle"
+#~ msgstr "হেন্দলশিং চিংথোকউ"
+
+#~ msgid "3D Box: Change perspective (angle of infinite axis)"
+#~ msgstr "3D বোক্স: পর্সপেক্তিভ হোংদোকউ (অকক্নবা লৈতবা এক্সিসকী এঙ্গল)"
+
+#~ msgid "Set connector type: orthogonal"
+#~ msgstr "কনেক্তরগী মখল সেত তৌরো: ওর্থোগোনল"
+
+#~ msgid "Set connector type: polyline"
+#~ msgstr "কনেক্তরগী মখল সেত তৌরো: পোলিলাইন"
+
+#~ msgid "Change connector curvature"
+#~ msgstr "কনেক্তরগী কর্ভেচর হোংদোকউ"
+
+#~ msgid "Change connector spacing"
+#~ msgstr "কনেক্তরগী স্পেসিং হোংদোকউ"
+
+#~ msgid "Arrange connector network"
+#~ msgstr "কনেক্তর নেতৱার্ক শীল-লাংঙো"
+
+#, fuzzy
+#~| msgid "Set fill"
+#~ msgid "Set fill"
+#~ msgstr "ফিল সেত তৌরো"
+
+#, fuzzy
+#~| msgid "Set stroke"
+#~ msgid "Set stroke"
+#~ msgstr "স্ত্রোক সেত তৌরো"
+
+#, fuzzy
+#~ msgid "Change blur/blend filter"
+#~ msgstr "ময়েক শেংদবা হোংদোকউ"
+
+#, fuzzy
+#~ msgid "Change isolation"
+#~ msgstr "মচুগী দিফিনিসন হোংদোকউ"
+
+#, fuzzy
+#~| msgid "Change swatch color"
+#~ msgid "changed Item color"
+#~ msgstr "নমুনা মচু হোংদোকউ"
+
+#, fuzzy
+#~ msgid "Update textpath startOffset"
+#~ msgstr "তেনজেন্তিয়ল ওফসেত:"
+
 #, fuzzy
 #~| msgid "Effects"
 #~ msgid "All Effects"
@@ -58186,10 +59478,6 @@ msgstr "পিক্সেল"
 #, fuzzy
 #~ msgid "Portable Network Graphic (*.png)"
 #~ msgstr "স্কেল তৌবা য়াবা ভেক্তর গ্রাফিক (*.svg)"
-
-#, fuzzy
-#~ msgid "Move item down"
-#~ msgstr "পাথকী ইফেক্ত নেমথহল্লো"
 
 #~ msgid "(invalid UTF-8 string)"
 #~ msgstr "(চুমদবা UTF-8 স্ত্রিং)"

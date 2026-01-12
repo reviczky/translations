@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-01-05 01:26+0000\n"
+"POT-Creation-Date: 2026-01-12 01:26+0000\n"
 "PO-Revision-Date: 2008-04-30 16:25+0400\n"
 "Last-Translator: Eduard Babayan <edo248@gmail.com>\n"
 "Language-Team: Inkscape Armenian Translators <edo248@gmail.com>\n"
@@ -7714,19 +7714,21 @@ msgid "Show or hide all dialogs"
 msgstr "Ցույց տալ/Թաքցնել դիալոգները"
 
 #: ../src/actions/actions-edit-document.cpp:59
-#: ../src/actions/actions-edit-document.cpp:96
 #: ../src/selection-chemistry.cpp:4230
+#, fuzzy
+msgctxt "Undo"
 msgid "Fit Page to Drawing"
-msgstr ""
+msgstr "drawing%s"
 
 #: ../src/actions/actions-edit-document.cpp:70
 #, fuzzy
+msgctxt "Undo"
 msgid "Changed default display unit"
 msgstr "Անանուն աշխատանք"
 
 #: ../src/actions/actions-edit-document.cpp:79
-#: ../share/ui/page-properties.glade:876
 #, fuzzy
+msgctxt "Undo"
 msgid "Clip to page"
 msgstr "Ձախից"
 
@@ -7737,7 +7739,7 @@ msgctxt "Action Section"
 msgid "Edit Document"
 msgstr "Պահել աշխատանքը"
 
-#: ../src/actions/actions-edit-document.cpp:92 ../src/object/sp-guide.cpp:289
+#: ../src/actions/actions-edit-document.cpp:92
 #, fuzzy
 msgid "Create Guides Around the Current Page"
 msgstr "Ստեղծել պարույր"
@@ -7768,8 +7770,7 @@ msgstr "Արգելել շերտի խմբագրումը"
 msgid "Toggle visibility of all guides in the document"
 msgstr "Ընտրել պահպանման ֆայլը"
 
-#: ../src/actions/actions-edit-document.cpp:95 ../src/object/sp-guide.cpp:301
-#: ../share/ui/menus.ui:345
+#: ../src/actions/actions-edit-document.cpp:95 ../share/ui/menus.ui:345
 msgid "Delete All Guides"
 msgstr ""
 
@@ -7777,6 +7778,10 @@ msgstr ""
 #, fuzzy
 msgid "Delete all the guides in the document"
 msgstr "Ընտրել պահպանման ֆայլը"
+
+#: ../src/actions/actions-edit-document.cpp:96
+msgid "Fit Page to Drawing"
+msgstr ""
 
 #: ../src/actions/actions-edit-document.cpp:96
 msgid "Fit the page to the drawing"
@@ -7808,7 +7813,7 @@ msgid "Edit"
 msgstr "_Խմբագրում"
 
 #: ../src/actions/actions-edit-window.cpp:65
-#: ../src/selection-chemistry.cpp:1297 ../share/ui/toolbar-commands.ui:223
+#: ../share/ui/toolbar-commands.ui:223
 msgid "Paste"
 msgstr ""
 
@@ -7834,8 +7839,9 @@ msgstr ""
 msgid "Show next editable path effect parameter"
 msgstr "Ողղի Էֆեկտներ..."
 
-#: ../src/actions/actions-edit.cpp:164 ../src/actions/actions-edit.cpp:313
+#: ../src/actions/actions-edit.cpp:164
 #, fuzzy
+msgctxt "Undo"
 msgid "Duplicate and Transform"
 msgstr "Թաքցնել շերտը"
 
@@ -7958,7 +7964,6 @@ msgid ""
 msgstr ""
 
 #: ../src/actions/actions-edit.cpp:312 ../src/filter-enums.cpp:96
-#: ../src/selection-chemistry.cpp:597 ../src/selection-chemistry.cpp:601
 #: ../share/ui/dialog-livepatheffect-item.glade:7
 #: ../share/ui/toolbar-commands.ui:327
 msgid "Duplicate"
@@ -7967,6 +7972,11 @@ msgstr ""
 #: ../src/actions/actions-edit.cpp:312
 msgid "Duplicate Selected Objects"
 msgstr ""
+
+#: ../src/actions/actions-edit.cpp:313
+#, fuzzy
+msgid "Duplicate and Transform"
+msgstr "Թաքցնել շերտը"
 
 #: ../src/actions/actions-edit.cpp:313
 #, fuzzy
@@ -8031,8 +8041,7 @@ msgid ""
 "selected path"
 msgstr ""
 
-#: ../src/actions/actions-edit.cpp:320 ../src/selection-chemistry.cpp:379
-#: ../src/ui/dialog/color-item.cpp:369 ../src/ui/tools/text-tool.cpp:912
+#: ../src/actions/actions-edit.cpp:320 ../src/ui/dialog/color-item.cpp:369
 msgid "Delete"
 msgstr ""
 
@@ -8074,12 +8083,12 @@ msgid "Swap fill and stroke"
 msgstr ""
 
 # Վերանվանել
-#: ../src/actions/actions-edit.cpp:324 ../src/selection-chemistry.cpp:4076
+#: ../src/actions/actions-edit.cpp:324
 #, fuzzy
 msgid "Swap fill and stroke of an object"
 msgstr "Վերանվանել անունը"
 
-#: ../src/actions/actions-edit.cpp:325 ../src/selection-chemistry.cpp:4005
+#: ../src/actions/actions-edit.cpp:325
 msgid "Fit Page to Selection"
 msgstr ""
 
@@ -8087,8 +8096,7 @@ msgstr ""
 msgid "Fit the page to the current selection"
 msgstr ""
 
-#: ../src/actions/actions-edit.cpp:326 ../src/selection-chemistry.cpp:3695
-#: ../src/ui/widget/color-notebook.cpp:175
+#: ../src/actions/actions-edit.cpp:326 ../src/ui/widget/color-notebook.cpp:175
 msgid "Chameleon Fill"
 msgstr ""
 
@@ -8199,6 +8207,13 @@ msgid_plural "%s bytes added!"
 msgstr[0] ""
 msgstr[1] ""
 
+#: ../src/actions/actions-element-image.cpp:193
+#, fuzzy
+#| msgid "Images"
+msgctxt "Undo"
+msgid "Crop Images"
+msgstr "Նկարներ"
+
 #: ../src/actions/actions-element-image.cpp:195
 msgid "No images cropped!"
 msgstr ""
@@ -8248,7 +8263,7 @@ msgid "Select file(s) to import"
 msgstr "Ընտրել ներմուծվող ֆայլը"
 
 #: ../src/actions/actions-file-window.cpp:97
-#: ../src/actions/actions-file-window.cpp:154 ../src/file.cpp:705
+#: ../src/actions/actions-file-window.cpp:154
 #: ../src/ui/dialog/command-palette.cpp:215
 #: ../src/ui/dialog/inkscape-preferences.cpp:3146
 msgid "Import"
@@ -8256,6 +8271,7 @@ msgstr "Ներմուծել"
 
 #: ../src/actions/actions-file-window.cpp:120
 #, fuzzy
+msgctxt "Undo"
 msgid "Clean up document"
 msgstr "Պահել աշխատանքը"
 
@@ -8399,6 +8415,7 @@ msgstr "Փակել այս աշխատանքի պատուհանը"
 # ...
 #: ../src/actions/actions-file.cpp:90
 #, fuzzy
+msgctxt "Undo"
 msgid "Replace file contents"
 msgstr "Փոխարինել տեքստը…"
 
@@ -8537,39 +8554,49 @@ msgstr "hy"
 
 #: ../src/actions/actions-hide-lock.cpp:82
 #, fuzzy
+msgctxt "Undo"
 msgid "Unhid all objects in the current layer"
 msgstr "Վերանվանել ընթացիկ երտը"
 
 #: ../src/actions/actions-hide-lock.cpp:96
 #, fuzzy
+msgctxt "Undo"
 msgid "Unlocked all objects in the current layer"
 msgstr "Վերանվանել ընթացիկ երտը"
 
 #: ../src/actions/actions-hide-lock.cpp:119
+#, fuzzy
+msgctxt "Undo"
 msgid "Unhid selected items and their descendents."
-msgstr ""
+msgstr "Խմբավորել ընտրված օբյեկտները"
 
 #: ../src/actions/actions-hide-lock.cpp:142
+#, fuzzy
+msgctxt "Undo"
 msgid "Unlocked selected items and their descendents."
-msgstr ""
+msgstr "Թույլ տալ խմբագրումը"
 
 #: ../src/actions/actions-hide-lock.cpp:165
 #, fuzzy
+msgctxt "Undo"
 msgid "Hid selected items."
 msgstr "Խմբավորել ընտրված օբյեկտները"
 
 #: ../src/actions/actions-hide-lock.cpp:165
 #, fuzzy
+msgctxt "Undo"
 msgid "Unhid selected items."
 msgstr "Խմբավորել ընտրված օբյեկտները"
 
 #: ../src/actions/actions-hide-lock.cpp:189
 #, fuzzy
+msgctxt "Undo"
 msgid "Locked selected items."
 msgstr "Խմբավորել ընտրված օբյեկտները"
 
 #: ../src/actions/actions-hide-lock.cpp:189
 #, fuzzy
+msgctxt "Undo"
 msgid "Unlocked selected items."
 msgstr "Թույլ տալ խմբագրումը"
 
@@ -8659,7 +8686,10 @@ msgstr "Խմբավորել ընտրված օբյեկտները"
 
 #: ../src/actions/actions-layer.cpp:64
 #: ../src/ui/dialog/layer-properties.cpp:160
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:500
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:502
+#, fuzzy
+#| msgid "Add layer"
+msgctxt "Undo"
 msgid "Add layer"
 msgstr "Ավելացնել շերտ"
 
@@ -8670,6 +8700,7 @@ msgstr "Նոր շերտը ստեղծված է"
 
 #: ../src/actions/actions-layer.cpp:76
 #, fuzzy
+msgctxt "Undo"
 msgid "Duplicate layer"
 msgstr "Թաքցնել շերտը"
 
@@ -8688,8 +8719,10 @@ msgid "No current layer."
 msgstr ""
 
 #: ../src/actions/actions-layer.cpp:128
+#, fuzzy
+msgctxt "Undo"
 msgid "Delete layer"
-msgstr ""
+msgstr "Նմու_շ"
 
 #: ../src/actions/actions-layer.cpp:129
 msgid "Deleted layer."
@@ -8697,37 +8730,45 @@ msgstr ""
 
 #: ../src/actions/actions-layer.cpp:150
 #, fuzzy
+msgctxt "Undo"
 msgid "Hide all layers"
 msgstr "Թաքցնել շերտը"
 
 #: ../src/actions/actions-layer.cpp:158
 #, fuzzy
+msgctxt "Undo"
 msgid "Show all layers"
 msgstr "Որոնել ամեն տիպի օբյեկտների մեջ"
 
 #: ../src/actions/actions-layer.cpp:184 ../src/ui/dialog/objects.cpp:1274
 #, fuzzy
+msgctxt "Undo"
 msgid "Hide other layers"
 msgstr "Թաքցնել շերտը"
 
 #: ../src/actions/actions-layer.cpp:193
 #, fuzzy
+msgctxt "Undo"
 msgid "Lock all layers"
 msgstr "Որոնել ամեն տիպի օբյեկտների մեջ"
 
 #: ../src/actions/actions-layer.cpp:201
 #, fuzzy
+msgctxt "Undo"
 msgid "Unlock all layers"
 msgstr "Թույլ տալ խմբագրումը"
 
 #: ../src/actions/actions-layer.cpp:227 ../src/ui/dialog/objects.cpp:1368
 #, fuzzy
+msgctxt "Undo"
 msgid "Lock other layers"
 msgstr "Արգելել շերտի խմբագրումը"
 
 #: ../src/actions/actions-layer.cpp:239
+#, fuzzy
+msgctxt "Undo"
 msgid "Switch to next layer"
-msgstr ""
+msgstr "Դնել տեքստի ոճը"
 
 #: ../src/actions/actions-layer.cpp:240
 msgid "Switched to next layer."
@@ -8738,8 +8779,11 @@ msgid "Cannot go past last layer."
 msgstr ""
 
 #: ../src/actions/actions-layer.cpp:254
+#, fuzzy
+#| msgid "Switch to the previous document window"
+msgctxt "Undo"
 msgid "Switch to previous layer"
-msgstr ""
+msgstr "Անցնել նախորդ աշխատանքի պատուհանին"
 
 #: ../src/actions/actions-layer.cpp:255
 msgid "Switched to previous layer."
@@ -8755,8 +8799,10 @@ msgid "Raised layer <b>%s</b>."
 msgstr ""
 
 #: ../src/actions/actions-layer.cpp:306
+#, fuzzy
+msgctxt "Undo"
 msgid "Layer to top"
-msgstr ""
+msgstr "Չկլորացված"
 
 #: ../src/actions/actions-layer.cpp:311 ../src/actions/actions-layer.cpp:342
 #: ../src/actions/actions-layer.cpp:369 ../src/actions/actions-layer.cpp:396
@@ -8764,8 +8810,10 @@ msgid "Cannot move layer any further."
 msgstr ""
 
 #: ../src/actions/actions-layer.cpp:337
+#, fuzzy
+msgctxt "Undo"
 msgid "Raise layer"
-msgstr ""
+msgstr "Վերանվանել Շերտը"
 
 #: ../src/actions/actions-layer.cpp:363 ../src/actions/actions-layer.cpp:390
 #, c-format
@@ -8773,20 +8821,26 @@ msgid "Lowered layer <b>%s</b>."
 msgstr ""
 
 #: ../src/actions/actions-layer.cpp:364
+#, fuzzy
+msgctxt "Undo"
 msgid "Lower layer"
-msgstr ""
+msgstr "Շերտ"
 
 #: ../src/actions/actions-layer.cpp:391
+#, fuzzy
+msgctxt "Undo"
 msgid "Layer to bottom"
-msgstr ""
+msgstr "Չկլորացված"
 
 #: ../src/actions/actions-layer.cpp:414
 #, fuzzy
+msgctxt "Undo"
 msgid "Layer to group"
 msgstr "Չկլորացված"
 
 #: ../src/actions/actions-layer.cpp:433
 #, fuzzy
+msgctxt "Undo"
 msgid "Group to layer"
 msgstr "Ավելացնել շերտ"
 
@@ -8926,7 +8980,6 @@ msgid "Move Selection to Layer..."
 msgstr "Ոչինչ ընտրված չէ"
 
 #: ../src/actions/actions-layer.cpp:494
-#: ../src/ui/dialog/layer-properties.cpp:169
 #, fuzzy
 msgid "Move selection to layer"
 msgstr "Փոխհատում"
@@ -9055,27 +9108,30 @@ msgstr ""
 
 #: ../src/actions/actions-object-align.cpp:267
 #: ../src/actions/actions-object-align.cpp:569
-#: ../share/ui/align-and-distribute.ui:413
+#, fuzzy
+msgctxt "Undo"
 msgid "Align"
-msgstr ""
+msgstr "Ձախից"
 
 #: ../src/actions/actions-object-align.cpp:386
 #: ../src/actions/actions-object-align.cpp:462
-#: ../share/ui/align-and-distribute.ui:635
+#, fuzzy
+msgctxt "Undo"
 msgid "Distribute"
-msgstr ""
+msgstr "_Հատկանիշներ`"
 
 #: ../src/actions/actions-object-align.cpp:730
-#: ../share/ui/align-and-distribute.ui:777
 #, fuzzy
+msgctxt "Undo"
 msgid "Rearrange"
 msgstr "Անկյուն"
 
+# Վերանվանել
 #: ../src/actions/actions-object-align.cpp:765
-#: ../src/actions/actions-object-align.cpp:808
-#: ../share/ui/align-and-distribute.ui:845
+#, fuzzy
+msgctxt "Undo"
 msgid "Remove overlaps"
-msgstr ""
+msgstr "Վերանվանել անունը"
 
 #: ../src/actions/actions-object-align.cpp:768
 #: ../src/actions/actions-object.cpp:447
@@ -9371,6 +9427,11 @@ msgid "Unclump objects: try to equalize edge-to-edge distances"
 msgstr ""
 
 #: ../src/actions/actions-object-align.cpp:808
+#: ../share/ui/align-and-distribute.ui:845
+msgid "Remove overlaps"
+msgstr ""
+
+#: ../src/actions/actions-object-align.cpp:808
 msgid ""
 "Remove overlaps between objects: requires two comma separated numbers "
 "(horizontal and vertical gaps)"
@@ -9401,48 +9462,69 @@ msgstr ""
 
 #: ../src/actions/actions-object.cpp:156
 #, fuzzy
+msgctxt "Undo"
 msgid "Action remove attribute from objects"
 msgstr "Հանել էֆեկտը ընտրվածից"
 
 #: ../src/actions/actions-object.cpp:176
+#, fuzzy
+msgctxt "Undo"
 msgid "Action remove property from objects"
-msgstr ""
+msgstr "Հանել էֆեկտը ընտրվածից"
 
 #: ../src/actions/actions-object.cpp:266
+#, fuzzy
+msgctxt "Undo"
 msgid "Set clipping path"
-msgstr ""
+msgstr "Վերբեռնել"
 
 #: ../src/actions/actions-object.cpp:277
 #, fuzzy
+msgctxt "Undo"
 msgid "Set Inverse Clip(LPE)"
 msgstr "Գծային գրադիենտ"
 
 #: ../src/actions/actions-object.cpp:288
+#, fuzzy
+msgctxt "Undo"
 msgid "Release clipping path"
-msgstr ""
+msgstr "Վերբեռնել"
 
 #: ../src/actions/actions-object.cpp:306
+#, fuzzy
+msgctxt "Undo"
 msgid "Set mask"
-msgstr ""
+msgstr "Աստղեր"
 
 #: ../src/actions/actions-object.cpp:317
+#, fuzzy
+msgctxt "Undo"
 msgid "Set Inverse Mask (LPE)"
-msgstr ""
+msgstr "Գծային գրադիենտ"
 
 #: ../src/actions/actions-object.cpp:328
+#, fuzzy
+msgctxt "Undo"
 msgid "Release mask"
-msgstr ""
+msgstr "Աստղեր"
 
 #: ../src/actions/actions-object.cpp:371
+#, fuzzy
+#| msgid "Flip horizontally"
+msgctxt "Undo"
 msgid "Flip horizontally"
 msgstr "Հորիզոնական շրջել"
 
 #: ../src/actions/actions-object.cpp:394
+#, fuzzy
+#| msgid "Flip vertically"
+msgctxt "Undo"
 msgid "Flip vertically"
 msgstr "Ուղղահայաց շրջել"
 
 #: ../src/actions/actions-object.cpp:422
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove Live Path Effect"
 msgstr "Հանել ողղի էֆեկտ"
 
@@ -9450,6 +9532,9 @@ msgstr "Հանել ողղի էֆեկտ"
 #: ../src/ui/dialog/livepatheffect-editor.cpp:490
 #: ../src/ui/dialog/livepatheffect-editor.cpp:498
 #: ../src/ui/dialog/object-attributes.cpp:135
+#, fuzzy
+#| msgid "Create and apply path effect"
+msgctxt "Undo"
 msgid "Create and apply path effect"
 msgstr "Ստեղծել և ավելացնել ուղղի էֆեկտ"
 
@@ -10039,6 +10124,28 @@ msgstr ""
 msgid "Enter integer for PNG antialiasing level (0 (none) to 3 (best))"
 msgstr ""
 
+#: ../src/actions/actions-pages.cpp:30
+#, fuzzy
+msgctxt "Undo"
+msgid "New Automatic Page"
+msgstr "_Հեղինակներ"
+
+#: ../src/actions/actions-pages.cpp:47 ../src/ui/tools/pages-tool.cpp:433
+#, fuzzy
+msgctxt "Undo"
+msgid "Delete Page"
+msgstr "Նմու_շ"
+
+#: ../src/actions/actions-pages.cpp:65
+msgctxt "Undo"
+msgid "Shift Page Backwards"
+msgstr ""
+
+#: ../src/actions/actions-pages.cpp:75
+msgctxt "Undo"
+msgid "Shift Page Forwards"
+msgstr ""
+
 #: ../src/actions/actions-pages.cpp:95
 #: ../src/actions/actions-selection-object.cpp:145
 #, fuzzy
@@ -10100,6 +10207,18 @@ msgstr ""
 msgid "Delete the selected page and center view on next page"
 msgstr ""
 
+#: ../src/actions/actions-paths.cpp:112
+#, fuzzy
+msgctxt "Undo"
+msgid "Fracture"
+msgstr "Տեքստեր"
+
+#: ../src/actions/actions-paths.cpp:121
+#, fuzzy
+msgctxt "Undo"
+msgid "Flatten"
+msgstr "Նմու_շ"
+
 #: ../src/actions/actions-paths.cpp:244
 #, fuzzy
 #| msgid "Path"
@@ -10107,7 +10226,7 @@ msgctxt "Action Section"
 msgid "Path"
 msgstr "Ուղի"
 
-#: ../src/actions/actions-paths.cpp:249 ../src/path/path-boolop.cpp:48
+#: ../src/actions/actions-paths.cpp:249
 msgid "Union"
 msgstr "Միավորում"
 
@@ -10116,7 +10235,7 @@ msgid "Create union of selected paths"
 msgstr "Ստեղծել ընտրված ուղիների միավորում"
 
 #: ../src/actions/actions-paths.cpp:250
-#: ../src/extension/internal/filter/color.h:1592 ../src/path/path-boolop.cpp:58
+#: ../src/extension/internal/filter/color.h:1592
 msgid "Difference"
 msgstr "Տարբերություն"
 
@@ -10124,7 +10243,7 @@ msgstr "Տարբերություն"
 msgid "Create difference of selected paths (bottom minus top)"
 msgstr "Ստեղծել ընտրված ուղիների տարբերությունը (ներքևինից հանած վերևինը)"
 
-#: ../src/actions/actions-paths.cpp:251 ../src/path/path-boolop.cpp:53
+#: ../src/actions/actions-paths.cpp:251
 msgid "Intersection"
 msgstr "Փոխհատում"
 
@@ -10133,7 +10252,7 @@ msgid "Create intersection of selected paths"
 msgstr "Ստեղծել ընտրված ուղիների հատումը"
 
 #: ../src/actions/actions-paths.cpp:252
-#: ../src/extension/internal/filter/color.h:1601 ../src/path/path-boolop.cpp:63
+#: ../src/extension/internal/filter/color.h:1601
 msgid "Exclusion"
 msgstr ""
 
@@ -10145,7 +10264,7 @@ msgstr ""
 "Ստեղծել ընտրված ուղիների բացառությունը (XOR) (մնում են միայն այն մասերը, որ "
 "պատկանում են մի ուղուն) "
 
-#: ../src/actions/actions-paths.cpp:253 ../src/path/path-boolop.cpp:68
+#: ../src/actions/actions-paths.cpp:253
 msgid "Division"
 msgstr "Բաժանում"
 
@@ -10162,7 +10281,7 @@ msgstr "Ուղի"
 msgid "Cut the bottom path's stroke into pieces, removing fill"
 msgstr ""
 
-#: ../src/actions/actions-paths.cpp:255 ../src/path-chemistry.cpp:189
+#: ../src/actions/actions-paths.cpp:255
 msgid "Combine"
 msgstr ""
 
@@ -10222,7 +10341,6 @@ msgstr "Ստեղծել ընտրված ուղիների հատումը"
 #: ../src/extension/internal/filter/paint.h:494
 #: ../src/extension/internal/filter/paint.h:592
 #: ../src/extension/internal/filter/paint.h:973
-#: ../src/path/path-object-set.cpp:129
 msgid "Simplify"
 msgstr ""
 
@@ -10325,6 +10443,31 @@ msgid "Remove selected objects when shape building is completed"
 msgstr ""
 
 #: ../src/actions/actions-selection-object.cpp:37
+#, fuzzy
+msgctxt "Undo"
+msgid "Group"
+msgstr "_Խմբավորել"
+
+#: ../src/actions/actions-selection-object.cpp:46
+#: ../src/selection-chemistry.cpp:942
+#, fuzzy
+msgctxt "Undo"
+msgid "Ungroup"
+msgstr "Փնտրել խմբերը"
+
+#: ../src/actions/actions-selection-object.cpp:69
+#, fuzzy
+msgctxt "Undo"
+msgid "Anchor"
+msgstr "Քչացնել Հագեցումը (Saturation)"
+
+#: ../src/actions/actions-selection-object.cpp:141
+#: ../src/ui/dialog/document-properties.cpp:563
+#, fuzzy
+msgctxt "Undo"
+msgid "Resize page to fit"
+msgstr "Ընտրվածք"
+
 #: ../src/actions/actions-selection-object.cpp:150
 #: ../share/ui/toolbar-commands.ui:388
 #, fuzzy
@@ -10332,27 +10475,14 @@ msgctxt "Verb"
 msgid "Group"
 msgstr "_Խմբավորել"
 
-#: ../src/actions/actions-selection-object.cpp:46
-#: ../src/actions/actions-selection-object.cpp:151
-#: ../src/selection-chemistry.cpp:942 ../share/ui/toolbar-commands.ui:406
-msgid "Ungroup"
-msgstr ""
-
-#: ../src/actions/actions-selection-object.cpp:69
-#: ../src/ui/dialog/object-attributes.cpp:1091
-#, fuzzy
-msgid "Anchor"
-msgstr "Քչացնել Հագեցումը (Saturation)"
-
-#: ../src/actions/actions-selection-object.cpp:141
-#: ../src/ui/dialog/document-properties.cpp:563
-#, fuzzy
-msgid "Resize page to fit"
-msgstr "Ընտրվածք"
-
 #: ../src/actions/actions-selection-object.cpp:150
 msgid "Group selected objects"
 msgstr "Խմբավորել ընտրված օբյեկտները"
+
+#: ../src/actions/actions-selection-object.cpp:151
+#: ../share/ui/toolbar-commands.ui:406
+msgid "Ungroup"
+msgstr ""
 
 #: ../src/actions/actions-selection-object.cpp:151
 #, fuzzy
@@ -10827,7 +10957,7 @@ msgstr "Տեքստ"
 msgid "Put on Path"
 msgstr "Տեքստ և _Ֆոնտ..."
 
-#: ../src/actions/actions-text.cpp:75 ../src/text-chemistry.cpp:170
+#: ../src/actions/actions-text.cpp:75
 msgid "Put text on path"
 msgstr ""
 
@@ -10836,7 +10966,7 @@ msgstr ""
 msgid "Remove from Path"
 msgstr "Հանել ողղի էֆեկտ"
 
-#: ../src/actions/actions-text.cpp:76 ../src/text-chemistry.cpp:200
+#: ../src/actions/actions-text.cpp:76
 msgid "Remove text from path"
 msgstr ""
 
@@ -11150,10 +11280,16 @@ msgid "Toggle between Dropper tool and last used tool"
 msgstr ""
 
 #: ../src/actions/actions-transform.cpp:126
-#: ../src/actions/actions-transform.cpp:156
 #, fuzzy
+msgctxt "Undo"
 msgid "Reapply Transforms"
 msgstr "Քչացնել Հագեցումը (Saturation)"
+
+#: ../src/actions/actions-transform.cpp:135
+#, fuzzy
+msgctxt "Undo"
+msgid "Rotate Page"
+msgstr "Պտտել 90&#176; ժամսլաքով"
 
 #: ../src/actions/actions-transform.cpp:138
 #, fuzzy
@@ -11172,8 +11308,7 @@ msgid "Translate selected objects (dx,dy)"
 msgstr "Խմբավորել ընտրված օբյեկտները"
 
 #: ../src/actions/actions-transform.cpp:144
-#: ../src/actions/actions-transform.cpp:149 ../src/selection.cpp:269
-#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
+#: ../src/actions/actions-transform.cpp:149
 msgid "Rotate"
 msgstr "Պտտել"
 
@@ -11184,11 +11319,10 @@ msgstr "Խմբավորել ընտրված օբյեկտները"
 
 #: ../src/actions/actions-transform.cpp:145
 #: ../src/live_effects/lpe-measure-segments.cpp:84
-#: ../src/live_effects/lpe-sketch.cpp:55 ../src/seltrans.cpp:488
-#: ../src/ui/dialog/transformation.cpp:816
-#: ../share/ui/page-properties.glade:404 ../share/ui/pattern-edit.glade:272
-#: ../share/ui/toolbar-measure.ui:82 ../share/ui/toolbar-pencil.ui:244
-#: ../share/ui/toolbar-spray.ui:197 ../share/extensions/interp_att_g.inx:10
+#: ../src/live_effects/lpe-sketch.cpp:55 ../share/ui/page-properties.glade:404
+#: ../share/ui/pattern-edit.glade:272 ../share/ui/toolbar-measure.ui:82
+#: ../share/ui/toolbar-pencil.ui:244 ../share/ui/toolbar-spray.ui:197
+#: ../share/extensions/interp_att_g.inx:10
 msgid "Scale"
 msgstr "Ձգել"
 
@@ -11281,6 +11415,11 @@ msgstr "Վերանվանել անունը"
 #, fuzzy
 msgid "Remove any transforms from selected objects"
 msgstr "Հանել էֆեկտը ընտրվածից"
+
+#: ../src/actions/actions-transform.cpp:156
+#, fuzzy
+msgid "Reapply Transforms"
+msgstr "Քչացնել Հագեցումը (Saturation)"
 
 #: ../src/actions/actions-transform.cpp:156
 #, fuzzy
@@ -12052,13 +12191,17 @@ msgid "<b>Current layer is locked</b>. Unlock it to be able to draw on it."
 msgstr ""
 
 #: ../src/desktop-events.cpp:244
+#, fuzzy
+msgctxt "Undo"
 msgid "Move guide"
-msgstr ""
+msgstr "_Թաքցնել"
 
 #: ../src/desktop-events.cpp:253 ../src/desktop-events.cpp:310
 #: ../src/ui/dialog/guides.cpp:147
+#, fuzzy
+msgctxt "Undo"
 msgid "Delete guide"
-msgstr ""
+msgstr "Թույլ տալ խմբագրումը"
 
 #: ../src/desktop-events.cpp:288
 #, fuzzy, c-format
@@ -12494,11 +12637,13 @@ msgstr ""
 
 #: ../src/document-update.cpp:633
 #, fuzzy
+msgctxt "Undo"
 msgid "Update Document"
 msgstr "Պահել աշխատանքը"
 
 #: ../src/document-update.cpp:761
 #, fuzzy
+msgctxt "Undo"
 msgid "Convert Pages to SVG2"
 msgstr "Ստեղծել պարույր"
 
@@ -13823,7 +13968,6 @@ msgstr "Դիրք`"
 #: ../src/extension/internal/filter/blurs.h:354
 #: ../src/extension/internal/filter/color.h:1303
 #: ../src/extension/internal/filter/color.h:1410
-#: ../src/ui/dialog/document-properties.cpp:467
 #: ../src/ui/dialog/export-batch.cpp:361 ../src/ui/dialog/export-single.cpp:72
 #: ../src/ui/widget/page-properties.cpp:149
 msgid "Background color"
@@ -14668,7 +14812,7 @@ msgid "Narrow"
 msgstr "Սխալներ"
 
 #: ../src/extension/internal/filter/distort.h:83
-#: ../src/ui/widget/paint-attribute.cpp:281
+#: ../src/ui/widget/paint-attribute.cpp:286
 msgid "No fill"
 msgstr ""
 
@@ -15718,7 +15862,7 @@ msgstr ""
 msgid "OpenDocument drawing file"
 msgstr ""
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:166
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:167
 #: ../src/extension/internal/rvng-import-dialog.cpp:68
 #: ../src/extension/prefdialog/prefdialog.cpp:66
 #: ../src/ui/dialog/guides.cpp:297
@@ -15726,11 +15870,11 @@ msgstr ""
 msgid "_OK"
 msgstr "_K"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:172
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:173
 msgid "PDF Import Settings"
 msgstr ""
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:178
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:179
 #: ../src/extension/internal/rvng-import-dialog.cpp:67
 #: ../src/extension/prefdialog/prefdialog.cpp:65
 #: ../src/ui/desktop/document-check.cpp:49
@@ -15743,72 +15887,71 @@ msgstr ""
 msgid "_Cancel"
 msgstr "Կանալ"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:235
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
 #, fuzzy
 msgctxt "PDF input precision"
 msgid "rough"
 msgstr "Ֆոնտ"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:235
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
 msgctxt "PDF input precision"
 msgid "medium"
 msgstr ""
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:237
 #, fuzzy
 msgctxt "PDF input precision"
 msgid "fine"
 msgstr "Գիծ"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:237
 msgctxt "PDF input precision"
 msgid "very fine"
 msgstr ""
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:392
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:393
 #, fuzzy
 msgid "Convert to paths"
 msgstr "Ստեղծել պարույր"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:395
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:396
 #, fuzzy
 msgid "Keep original font name"
 msgstr "Հագեցում"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:398
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:399
 msgid "Replace by closest-named installed font"
 msgstr ""
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:401
-#: ../src/ui/tools/text-tool.cpp:165
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:402
 msgid "Delete text"
 msgstr ""
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:869
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:870
 #, fuzzy
 msgid "PDF Input"
 msgstr "DXF մուտք"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:875
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:876
 msgid "Portable Document Format (*.pdf)"
 msgstr ""
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:876
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:877
 #, fuzzy
 msgid "Portable Document Format"
 msgstr "Տողերի քանակը"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:885
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:886
 #, fuzzy
 msgid "AI Input"
 msgstr "AI SVG Input"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:891
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:892
 #, fuzzy
 msgid "Adobe Illustrator 9.0 and above (*.ai)"
 msgstr "Adobe Illustrator 8.0 (*.ai)"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:892
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:893
 #, fuzzy
 msgid "Open files saved in Adobe Illustrator 9.0 and newer versions"
 msgstr "Բացել ֆայլերը ստեղծված Adobe Illustrator 8.0 կամ ավելի հին տարբերակով "
@@ -15826,7 +15969,7 @@ msgstr "Նկարներ"
 msgid "Convert Colors to sRGB"
 msgstr "Ստեղծել պարույր"
 
-#: ../src/extension/internal/pdfinput/pdf-input.h:31 ../src/file.cpp:666
+#: ../src/extension/internal/pdfinput/pdf-input.h:31
 #: ../share/ui/extension-pdfinput.glade:323
 #, fuzzy
 msgid "Import Pages"
@@ -17031,6 +17174,19 @@ msgstr "Աշխատանքի պահպանում..."
 msgid "Failed to load the requested file %s"
 msgstr ""
 
+#: ../src/file.cpp:666
+#, fuzzy
+msgctxt "Undo"
+msgid "Import Pages"
+msgstr "Նկարներ"
+
+#: ../src/file.cpp:705
+#, fuzzy
+#| msgid "Import"
+msgctxt "Undo"
+msgid "Import"
+msgstr "Ներմուծել"
+
 #: ../src/filter-enums.cpp:24
 #, fuzzy
 msgid "Color Matrix"
@@ -17169,39 +17325,6 @@ msgstr ""
 msgid "Spot Light"
 msgstr ""
 
-#: ../src/gradient-chemistry.cpp:771 ../src/gradient-drag.cpp:1217
-msgid "Delete gradient stop"
-msgstr ""
-
-#: ../src/gradient-chemistry.cpp:856 ../src/gradient-chemistry.cpp:873
-#: ../src/gradient-drag.cpp:1265 ../src/ui/dialog/color-item.cpp:484
-#: ../src/ui/tools/gradient-tool.cpp:272 ../src/ui/tools/gradient-tool.cpp:325
-#: ../src/ui/tools/gradient-tool.cpp:399
-msgid "Add gradient stop"
-msgstr ""
-
-#: ../src/gradient-chemistry.cpp:885
-msgid "Change gradient stop color"
-msgstr ""
-
-#: ../src/gradient-chemistry.cpp:1804
-#, fuzzy
-msgid "Invert gradient colors"
-msgstr "Խմբով արտածել %d օբյեկտ"
-
-#: ../src/gradient-chemistry.cpp:1830 ../src/ui/widget/gradient-editor.cpp:310
-#, fuzzy
-msgid "Reverse gradient"
-msgstr "Գծային գրադիենտ"
-
-#: ../src/gradient-chemistry.cpp:1843 ../src/ui/dialog/color-item.cpp:429
-#: ../src/ui/widget/gradient-selector.cpp:152
-#: ../src/ui/widget/paint-attribute.cpp:233
-#: ../share/ui/dialog-swatches.glade:129
-#, fuzzy
-msgid "Delete swatch"
-msgstr "Նմու_շ"
-
 #: ../src/gradient-drag.cpp:78 ../src/ui/tools/gradient-tool.cpp:78
 #: ../src/ui/tools/mesh-tool.cpp:94
 msgid "Linear gradient <b>start</b>"
@@ -17255,16 +17378,36 @@ msgid "Mesh gradient <b>tensor</b>"
 msgstr ""
 
 #: ../src/gradient-drag.cpp:542
+#, fuzzy
+msgctxt "Undo"
 msgid "Added patch row or column"
-msgstr ""
+msgstr "Սյուների քանակը"
 
 #: ../src/gradient-drag.cpp:848
+#, fuzzy
+msgctxt "Undo"
 msgid "Merge gradient handles"
-msgstr ""
+msgstr "Գծային գրադիենտ"
 
 #: ../src/gradient-drag.cpp:1159
+#, fuzzy
+msgctxt "Undo"
 msgid "Move gradient handle"
-msgstr ""
+msgstr "Գծային գրադիենտ"
+
+#: ../src/gradient-drag.cpp:1217
+#, fuzzy
+msgctxt "Undo"
+msgid "Delete gradient stop"
+msgstr "Գծային գրադիենտ"
+
+#: ../src/gradient-drag.cpp:1265 ../src/ui/dialog/color-item.cpp:484
+#: ../src/ui/tools/gradient-tool.cpp:272 ../src/ui/tools/gradient-tool.cpp:325
+#: ../src/ui/tools/gradient-tool.cpp:399
+#, fuzzy
+msgctxt "Undo"
+msgid "Add gradient stop"
+msgstr "Շառավղային գրադիենտ"
 
 #: ../src/gradient-drag.cpp:1497
 #, c-format
@@ -17308,16 +17451,22 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: ../src/gradient-drag.cpp:2807
+#, fuzzy
+msgctxt "Undo"
 msgid "Move gradient handle(s)"
-msgstr ""
+msgstr "Գրադիենտ"
 
 #: ../src/gradient-drag.cpp:2839
+#, fuzzy
+msgctxt "Undo"
 msgid "Move gradient mid stop(s)"
-msgstr ""
+msgstr "Գրադիենտ"
 
 #: ../src/gradient-drag.cpp:3192
+#, fuzzy
+msgctxt "Undo"
 msgid "Delete gradient stop(s)"
-msgstr ""
+msgstr "Գծային գրադիենտ"
 
 #: ../src/id-clash.cpp:502
 #, fuzzy
@@ -17914,10 +18063,6 @@ msgstr "Սխալներ"
 #, fuzzy
 msgid "No (valid) files to open."
 msgstr "Ընրել բացվող ֆայլը"
-
-#: ../src/io/fix-broken-links.cpp:356
-msgid "Fixup broken links"
-msgstr ""
 
 #: ../src/libnrtype/font-factory.cpp:669
 msgid "Ignoring font without family that will crash Pango"
@@ -18941,19 +19086,21 @@ msgstr "Դառձնել Շեղատառ"
 
 #: ../src/live_effects/lpe-bspline.cpp:140
 #, fuzzy
+msgctxt "Undo"
 msgid "Change to default weight"
 msgstr "Ուղղայաց տեքստ"
 
 #: ../src/live_effects/lpe-bspline.cpp:147
 #, fuzzy
+msgctxt "Undo"
 msgid "Change to 0 weight"
 msgstr "Բարձրություն`"
 
 #: ../src/live_effects/lpe-bspline.cpp:154
-#: ../src/live_effects/parameter/parameter.cpp:343
-#: ../src/live_effects/parameter/scalararray.cpp:68
+#, fuzzy
+msgctxt "Undo"
 msgid "Change scalar parameter"
-msgstr ""
+msgstr "Տողերի քանակը"
 
 #: ../src/live_effects/lpe-clone-original.cpp:43
 #, fuzzy
@@ -19940,8 +20087,10 @@ msgid ""
 msgstr ""
 
 #: ../src/live_effects/lpe-knot.cpp:699
+#, fuzzy
+msgctxt "Undo"
 msgid "Change knot crossing"
-msgstr ""
+msgstr "Տեքստ` Փոխել դիրքը"
 
 #: ../src/live_effects/lpe-lattice2.cpp:41
 #: ../src/live_effects/lpe-perspective-envelope.cpp:53
@@ -20826,12 +20975,14 @@ msgstr "Հորիզոնական տեքստ"
 #: ../src/live_effects/lpe-mirror_symmetry.cpp:197
 #: ../src/live_effects/lpe-slice.cpp:156
 #, fuzzy
+msgctxt "Undo"
 msgid "Center Vertical"
 msgstr "Ո_ղղահայաց"
 
 #: ../src/live_effects/lpe-mirror_symmetry.cpp:204
 #: ../src/live_effects/lpe-slice.cpp:163
 #, fuzzy
+msgctxt "Undo"
 msgid "Center Horizontal"
 msgstr "_Հորիզոնական"
 
@@ -20851,14 +21002,12 @@ msgstr "Քչացնել Հագեցումը (Saturation)"
 
 #: ../src/live_effects/lpe-offset.cpp:352
 #: ../src/live_effects/parameter/nodesatellitesarray.cpp:362
-#: ../src/live_effects/parameter/point.cpp:226
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:292
-#: ../src/live_effects/parameter/transformedpoint.cpp:167
-#: ../src/live_effects/parameter/vector.cpp:170
-#: ../src/live_effects/parameter/vector.cpp:197
-#: ../src/ui/knot/knot-holder-entity.h:91 ../src/ui/knot/knot-holder.cpp:318
+#: ../src/ui/knot/knot-holder.cpp:318
+#, fuzzy
+msgctxt "Undo"
 msgid "Move handle"
-msgstr ""
+msgstr "չկլորացված"
 
 #: ../src/live_effects/lpe-parallel.cpp:51
 #, fuzzy
@@ -22706,7 +22855,7 @@ msgstr "Պտույտ (աստ)"
 #: ../src/live_effects/lpe-transform_2pts.cpp:336
 #: ../src/ui/dialog/inkscape-preferences.cpp:3336
 #: ../src/ui/dialog/inkscape-preferences.cpp:3791
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1325
 #: ../src/ui/widget/preferences-widget.cpp:693
 #: ../share/ui/dialog-trace.glade:1173
 #, fuzzy
@@ -22766,25 +22915,6 @@ msgstr ""
 #: ../src/live_effects/lpe-vonkoch.cpp:57
 msgid "Disable effect if the output is too complex"
 msgstr ""
-
-#: ../src/live_effects/parameter/bool.cpp:81
-msgid "Change bool parameter"
-msgstr ""
-
-#: ../src/live_effects/parameter/colorpicker.cpp:87
-#, fuzzy
-msgid "Change color button parameter"
-msgstr "Տողերի քանակը"
-
-#: ../src/live_effects/parameter/enum.h:49
-#: ../src/live_effects/parameter/enumarray.h:53
-msgid "Change enumeration parameter"
-msgstr ""
-
-#: ../src/live_effects/parameter/fontbutton.cpp:77
-#, fuzzy
-msgid "Change font button parameter"
-msgstr "Տողերի քանակը"
 
 #: ../src/live_effects/parameter/nodesatellitesarray.cpp:211
 msgid ""
@@ -22848,7 +22978,7 @@ msgid "Select original"
 msgstr "Փոխարինել տեքստը…"
 
 #: ../src/live_effects/parameter/originalsatellite.cpp:54
-#: ../src/live_effects/parameter/satellitearray.cpp:355
+#: ../src/live_effects/parameter/satellitearray.cpp:352
 #, fuzzy
 msgid "Link to item"
 msgstr "Ոչ մի օբյեկտ չի գտնվել"
@@ -22866,11 +22996,14 @@ msgid "Paste path"
 msgstr ""
 
 #: ../src/live_effects/parameter/path.cpp:563
+#, fuzzy
+msgctxt "Undo"
 msgid "Paste path parameter"
-msgstr ""
+msgstr "Տողերի քանակը"
 
 #: ../src/live_effects/parameter/path.cpp:590
 #: ../src/live_effects/parameter/patharray.cpp:135
+msgctxt "Undo"
 msgid "Link path parameter to path"
 msgstr ""
 
@@ -22884,15 +23017,17 @@ msgstr "_Տեսանելի"
 #: ../src/ui/dialog/attrdialog.cpp:162
 #: ../src/ui/dialog/inkscape-preferences.cpp:3235
 #: ../src/ui/dialog/inkscape-preferences.cpp:3284
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1360
 #: ../src/ui/widget/gradient-selector.cpp:69
 #: ../share/ui/dialog-save-template.glade:18
 msgid "Name"
 msgstr ""
 
 #: ../src/live_effects/parameter/patharray.cpp:146
+#, fuzzy
+msgctxt "Undo"
 msgid "Toggle path parameter visibility"
-msgstr ""
+msgstr "Վերանվանել ընթացիկ երտը"
 
 #: ../src/live_effects/parameter/patharray.cpp:183
 #, fuzzy
@@ -22900,14 +23035,14 @@ msgid "Remove Path"
 msgstr "Հանել ողղի էֆեկտ"
 
 #: ../src/live_effects/parameter/patharray.cpp:193
-#: ../src/live_effects/parameter/satellitearray.cpp:375
+#: ../src/live_effects/parameter/satellitearray.cpp:372
 #: ../share/ui/dialog-livepatheffect-item.glade:16
 #, fuzzy
 msgid "Move Down"
 msgstr "Շարժել"
 
 #: ../src/live_effects/parameter/patharray.cpp:203
-#: ../src/live_effects/parameter/satellitearray.cpp:385
+#: ../src/live_effects/parameter/satellitearray.cpp:382
 #: ../share/ui/dialog-livepatheffect-item.glade:11
 #, fuzzy
 msgid "Move Up"
@@ -22915,25 +23050,25 @@ msgstr "Հանել ողղի էֆեկտ"
 
 #: ../src/live_effects/parameter/patharray.cpp:250
 #, fuzzy
+msgctxt "Undo"
 msgid "Move path up"
 msgstr "Հանել ողղի էֆեկտ"
 
 #: ../src/live_effects/parameter/patharray.cpp:274
 #, fuzzy
+msgctxt "Undo"
 msgid "Move path down"
 msgstr "Հանել ողղի էֆեկտ"
 
 #: ../src/live_effects/parameter/patharray.cpp:286
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove path"
 msgstr "Հանել ողղի էֆեկտ"
 
 #: ../src/live_effects/parameter/patharray.cpp:326
+msgctxt "Undo"
 msgid "Link patharray parameter to path"
-msgstr ""
-
-#: ../src/live_effects/parameter/point.cpp:165
-msgid "Change point parameter"
 msgstr ""
 
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:342
@@ -22944,11 +23079,8 @@ msgid ""
 "<b>Shift+click</b> launches width dialog."
 msgstr ""
 
-#: ../src/live_effects/parameter/random.cpp:177
-msgid "Change random parameter"
-msgstr ""
-
 #: ../src/live_effects/parameter/satellite.cpp:161
+msgctxt "Undo"
 msgid "Link item parameter to path"
 msgstr ""
 
@@ -22963,73 +23095,43 @@ msgid "Active"
 msgstr "Ֆունկցիա"
 
 #: ../src/live_effects/parameter/satellitearray.cpp:176
+msgctxt "Undo"
 msgid "Active switched"
 msgstr ""
 
-#. TRANSLATORS: %1 is the translated version of "up" or "down".
-#: ../src/live_effects/parameter/satellitearray.cpp:255
+#: ../src/live_effects/parameter/satellitearray.cpp:254
 #, fuzzy
-msgid "Move item %1"
+msgctxt "Undo"
+msgid "Move item up"
 msgstr "Հանել ողղի էֆեկտ"
 
-#. TRANSLATORS: This belongs into the sentence 'Move item up'
-#: ../src/live_effects/parameter/satellitearray.cpp:262
+#: ../src/live_effects/parameter/satellitearray.cpp:254
 #, fuzzy
-msgid "up"
-msgstr "Վեր"
-
-#. TRANSLATORS: This belongs into the sentence 'Move item down'
-#: ../src/live_effects/parameter/satellitearray.cpp:268
-#, fuzzy
-msgid "down"
-msgstr "Շարժել"
+msgctxt "Undo"
+msgid "Move item down"
+msgstr "Հանել ողղի էֆեկտ"
 
 # Վերանվանել
-#: ../src/live_effects/parameter/satellitearray.cpp:277
+#: ../src/live_effects/parameter/satellitearray.cpp:274
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove item"
 msgstr "Վերանվանել անունը"
 
-#: ../src/live_effects/parameter/satellitearray.cpp:328
+#: ../src/live_effects/parameter/satellitearray.cpp:325
+msgctxt "Undo"
 msgid "Link itemarray parameter to item"
 msgstr ""
 
-#: ../src/live_effects/parameter/satellitearray.cpp:365
+#: ../src/live_effects/parameter/satellitearray.cpp:362
 #, fuzzy
 msgid "Remove Item"
 msgstr "Հանել ողղի էֆեկտ"
-
-#: ../src/live_effects/parameter/text.cpp:133
-msgid "Change text parameter"
-msgstr ""
-
-#: ../src/live_effects/parameter/togglebutton.cpp:136
-#, fuzzy
-msgid "Change togglebutton parameter"
-msgstr "Տողերի քանակը"
-
-#: ../src/live_effects/parameter/transformedpoint.cpp:119
-#: ../src/live_effects/parameter/vector.cpp:116
-#, fuzzy
-msgid "Change vector parameter"
-msgstr "Տողերի քանակը"
-
-#: ../src/live_effects/parameter/unit.cpp:92
-msgid "Change unit parameter"
-msgstr ""
 
 #: ../src/object/box3d.cpp:238 ../src/object/box3d.cpp:1304
 #, fuzzy
 msgid "3D Box"
 msgstr "3D Արկղ"
-
-#: ../src/object/persp3d.cpp:360
-msgid "Toggle vanishing point"
-msgstr ""
-
-#: ../src/object/persp3d.cpp:370
-msgid "Toggle multiple vanishing points"
-msgstr ""
 
 #: ../src/object/sp-anchor.cpp:142
 #, fuzzy
@@ -23114,6 +23216,18 @@ msgstr "Աքսոնոմետրիկ ցանց"
 #, fuzzy
 msgid "Modular Grid"
 msgstr "Ողղանկունային ցանց"
+
+#: ../src/object/sp-guide.cpp:289
+#, fuzzy
+msgctxt "Undo"
+msgid "Create Guides Around the Current Page"
+msgstr "Ստեղծել պարույր"
+
+#: ../src/object/sp-guide.cpp:301
+#, fuzzy
+msgctxt "Undo"
+msgid "Delete All Guides"
+msgstr "Թույլ տալ խմբագրումը"
 
 #: ../src/object/sp-guide.cpp:492
 #, fuzzy
@@ -23214,43 +23328,6 @@ msgstr "Գիծ"
 #: ../src/object/sp-lpe-item.cpp:285 ../src/object/sp-lpe-item.cpp:1261
 msgid "An exception occurred during execution of the Path Effect."
 msgstr ""
-
-#: ../src/object/sp-marker.cpp:580
-#, fuzzy
-msgid "Set marker orientation"
-msgstr "Տեքստ` Փոխել դիրքը"
-
-# Վերանվանել
-#: ../src/object/sp-marker.cpp:591
-#, fuzzy
-msgid "Set marker size"
-msgstr "Վերանվանել անունը"
-
-#: ../src/object/sp-marker.cpp:601
-#, fuzzy
-msgid "Set marker scale with stroke"
-msgstr "Քչացնել Հագեցումը (Saturation)"
-
-#: ../src/object/sp-marker.cpp:612
-#, fuzzy
-msgid "Set marker offset"
-msgstr "ՎԵրցնել գույնի Պայծառությունը"
-
-# Վերանվանել
-#: ../src/object/sp-marker.cpp:622
-#, fuzzy
-msgid "Set marker uniform scaling"
-msgstr "Վերանվանել անունը"
-
-#: ../src/object/sp-marker.cpp:635 ../share/ui/marker-popup.glade:290
-#, fuzzy
-msgid "Flip marker horizontally"
-msgstr "Հորիզոնական շրջել"
-
-#: ../src/object/sp-marker.cpp:651
-#, fuzzy
-msgid "Set marker opacity"
-msgstr "Անթափանցիկություն"
 
 #. TRANSLATORS COMMENT: %s is either "outset" or "inset" depending on sign
 #: ../src/object/sp-offset.cpp:335
@@ -23428,6 +23505,11 @@ msgstr ""
 msgid "Combining paths..."
 msgstr ""
 
+#: ../src/path-chemistry.cpp:189
+msgctxt "Undo"
+msgid "Combine"
+msgstr ""
+
 #: ../src/path-chemistry.cpp:196
 msgid "<b>No path(s)</b> to combine in the selection."
 msgstr ""
@@ -23441,6 +23523,7 @@ msgid "Breaking apart paths..."
 msgstr ""
 
 #: ../src/path-chemistry.cpp:295
+msgctxt "Undo"
 msgid "Break apart"
 msgstr ""
 
@@ -23457,8 +23540,10 @@ msgid "Converting objects to paths..."
 msgstr ""
 
 #: ../src/path-chemistry.cpp:336
+#, fuzzy
+msgctxt "Undo"
 msgid "Object to path"
-msgstr ""
+msgstr "Տեքստ և _Ֆոնտ..."
 
 #: ../src/path-chemistry.cpp:339
 msgid "<b>No objects</b> to convert to path in the selection."
@@ -23473,16 +23558,54 @@ msgid "Reversing paths..."
 msgstr ""
 
 #: ../src/path-chemistry.cpp:721
+#, fuzzy
+msgctxt "Undo"
 msgid "Reverse path"
-msgstr ""
+msgstr "Հանել ողղի էֆեկտ"
 
 #: ../src/path-chemistry.cpp:724
 msgid "<b>No paths</b> to reverse in the selection."
 msgstr ""
 
+#: ../src/path/path-boolop.cpp:48
+#, fuzzy
+#| msgid "Union"
+msgctxt "Undo"
+msgid "Union"
+msgstr "Միավորում"
+
+#: ../src/path/path-boolop.cpp:53
+#, fuzzy
+#| msgid "Intersection"
+msgctxt "Undo"
+msgid "Intersection"
+msgstr "Փոխհատում"
+
+#: ../src/path/path-boolop.cpp:58
+#, fuzzy
+#| msgid "Difference"
+msgctxt "Undo"
+msgid "Difference"
+msgstr "Տարբերություն"
+
+#: ../src/path/path-boolop.cpp:63
+#, fuzzy
+msgctxt "Undo"
+msgid "Exclusion"
+msgstr "_Բացառություն"
+
+#: ../src/path/path-boolop.cpp:68
+#, fuzzy
+#| msgid "Division"
+msgctxt "Undo"
+msgid "Division"
+msgstr "Բաժանում"
+
 #: ../src/path/path-boolop.cpp:73
+#, fuzzy
+msgctxt "Undo"
 msgid "Cut path"
-msgstr ""
+msgstr "Ուղի"
 
 #: ../src/path/path-boolop.cpp:364
 msgid "Select <b>at least 1 path</b> to perform a boolean union."
@@ -23508,12 +23631,20 @@ msgid "<b>No stroked paths</b> in the selection."
 msgstr ""
 
 #: ../src/path/path-object-set.cpp:69
+#, fuzzy
+msgctxt "Undo"
 msgid "Convert stroke to path"
-msgstr ""
+msgstr "Ստեղծել պարույր"
 
 #: ../src/path/path-object-set.cpp:81
 msgid "Select <b>path(s)</b> to simplify."
 msgstr ""
+
+#: ../src/path/path-object-set.cpp:129
+#, fuzzy
+msgctxt "Undo"
+msgid "Simplify"
+msgstr "Ընտրվածք"
 
 #: ../src/path/path-object-set.cpp:135
 #, c-format
@@ -23529,24 +23660,32 @@ msgid "Selected object is <b>not a path</b>, cannot inset/outset."
 msgstr ""
 
 #: ../src/path/path-offset.cpp:188 ../src/path/path-offset.cpp:253
+#, fuzzy
+msgctxt "Undo"
 msgid "Create linked offset"
-msgstr ""
+msgstr "Նոր ցանց"
 
 #: ../src/path/path-offset.cpp:189 ../src/path/path-offset.cpp:254
+#, fuzzy
+msgctxt "Undo"
 msgid "Create dynamic offset"
-msgstr ""
+msgstr "Շեղում"
 
 #: ../src/path/path-offset.cpp:273
 msgid "Select <b>path(s)</b> to inset/outset."
 msgstr ""
 
 #: ../src/path/path-offset.cpp:443
+#, fuzzy
+msgctxt "Undo"
 msgid "Outset path"
-msgstr ""
+msgstr "Հանել ողղի էֆեկտ"
 
 #: ../src/path/path-offset.cpp:443
+#, fuzzy
+msgctxt "Undo"
 msgid "Inset path"
-msgstr ""
+msgstr "Ուղի"
 
 #: ../src/path/path-offset.cpp:446
 msgid "<b>No paths</b> to inset/outset in the selection."
@@ -23823,9 +23962,21 @@ msgstr ""
 msgid "<b>Nothing</b> was deleted."
 msgstr ""
 
+#: ../src/selection-chemistry.cpp:379 ../src/ui/tools/text-tool.cpp:912
+#, fuzzy
+msgctxt "Undo"
+msgid "Delete"
+msgstr "Նմու_շ"
+
 #: ../src/selection-chemistry.cpp:414
 msgid "Select <b>object(s)</b> to duplicate."
 msgstr ""
+
+#: ../src/selection-chemistry.cpp:597 ../src/selection-chemistry.cpp:601
+#, fuzzy
+msgctxt "Undo"
+msgid "Duplicate"
+msgstr "Թաքցնել շերտը"
 
 #: ../src/selection-chemistry.cpp:607
 #, c-format
@@ -23833,8 +23984,10 @@ msgid "%s copy"
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:633
+#, fuzzy
+msgctxt "Undo"
 msgid "Delete all"
-msgstr ""
+msgstr "Թույլ տալ խմբագրումը"
 
 #: ../src/selection-chemistry.cpp:757
 msgid "Select <b>some objects</b> to group."
@@ -23854,6 +24007,7 @@ msgstr ""
 
 #: ../src/selection-chemistry.cpp:863
 #, fuzzy
+msgctxt "Undo"
 msgid "Pop selection from group"
 msgstr "Փոխհատում"
 
@@ -23877,30 +24031,35 @@ msgstr ""
 
 #: ../src/selection-chemistry.cpp:1051
 #, fuzzy
-msgctxt "Undo action"
+msgctxt "Undo"
 msgid "Raise"
 msgstr "Ռաստր"
 
 #: ../src/selection-chemistry.cpp:1075
+#, fuzzy
+msgctxt "Undo"
 msgid "Raise to top"
-msgstr ""
+msgstr "Դառձնել Թավ (Բոլդ)"
 
 #: ../src/selection-chemistry.cpp:1082
 msgid "Select <b>object(s)</b> to lower."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:1127
-msgctxt "Undo action"
+#, fuzzy
+msgctxt "Undo"
 msgid "Lower"
-msgstr ""
+msgstr "Կենտրոն"
 
 #: ../src/selection-chemistry.cpp:1136
 msgid "Select <b>object(s)</b> to lower to bottom."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:1162
+#, fuzzy
+msgctxt "Undo"
 msgid "Lower to bottom"
-msgstr ""
+msgstr "Ներքև"
 
 #: ../src/selection-chemistry.cpp:1168
 #, fuzzy
@@ -23913,7 +24072,7 @@ msgstr ""
 
 #: ../src/selection-chemistry.cpp:1186
 #, fuzzy
-msgctxt "Undo action"
+msgctxt "Undo"
 msgid "stack up"
 msgstr "Վերբեռնել"
 
@@ -23928,22 +24087,33 @@ msgstr ""
 
 #: ../src/selection-chemistry.cpp:1210
 #, fuzzy
-msgctxt "Undo action"
+msgctxt "Undo"
 msgid "stack down"
 msgstr "Վերբեռնել"
 
 #: ../src/selection-chemistry.cpp:1221
 #, fuzzy
+msgctxt "Undo"
 msgid "Cut text"
 msgstr "Ձգել"
 
+#: ../src/selection-chemistry.cpp:1297
+#, fuzzy
+msgctxt "Undo"
+msgid "Paste"
+msgstr "Ռաստր"
+
 #: ../src/selection-chemistry.cpp:1305
+#, fuzzy
+msgctxt "Undo"
 msgid "Paste style"
-msgstr ""
+msgstr "Անթափանցիկություն"
 
 #: ../src/selection-chemistry.cpp:1313
+#, fuzzy
+msgctxt "Undo"
 msgid "Paste live path effect"
-msgstr ""
+msgstr "Հանել ողղի էֆեկտ"
 
 #: ../src/selection-chemistry.cpp:1333
 msgid "Select <b>object(s)</b> to remove live path effects from."
@@ -23952,6 +24122,7 @@ msgstr ""
 #: ../src/selection-chemistry.cpp:1343
 #: ../src/ui/dialog/object-attributes.cpp:313
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove live path effect"
 msgstr "Հանել ողղի էֆեկտ"
 
@@ -23959,28 +24130,36 @@ msgstr "Հանել ողղի էֆեկտ"
 msgid "Select <b>object(s)</b> to remove filters from."
 msgstr ""
 
+# Վերանվանել
 #: ../src/selection-chemistry.cpp:1372
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1802
 #: ../src/ui/dialog/object-attributes.cpp:702
-#: ../share/ui/object-properties.ui:333 ../share/ui/paint-attribute.ui:164
+#, fuzzy
+msgctxt "Undo"
 msgid "Remove filter"
-msgstr ""
+msgstr "Վերանվանել անունը"
 
 #: ../src/selection-chemistry.cpp:1381
+#, fuzzy
+msgctxt "Undo"
 msgid "Paste size"
-msgstr ""
+msgstr "Ֆոնտի չափը"
 
 #: ../src/selection-chemistry.cpp:1389
+#, fuzzy
+msgctxt "Undo"
 msgid "Paste size separately"
-msgstr ""
+msgstr "Ուղի"
 
 #: ../src/selection-chemistry.cpp:1419
 msgid "Select <b>object(s)</b> to move to the layer above."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:1444
+#, fuzzy
+msgctxt "Undo"
 msgid "Raise to next layer"
-msgstr ""
+msgstr "Ավելացնել շերտ"
 
 #: ../src/selection-chemistry.cpp:1451
 msgid "No more layers above."
@@ -23991,8 +24170,10 @@ msgid "Select <b>object(s)</b> to move to the layer below."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:1490
+#, fuzzy
+msgctxt "Undo"
 msgid "Lower to previous layer"
-msgstr ""
+msgstr "Նա_խորդ Պատուհանը"
 
 #: ../src/selection-chemistry.cpp:1497
 msgid "No more layers below."
@@ -24007,28 +24188,46 @@ msgstr "Ընրել բացվող ֆայլը"
 msgid "Cannot transform an embedded SVG."
 msgstr ""
 
+# Վերանվանել
 #: ../src/selection-chemistry.cpp:1829
+#, fuzzy
+msgctxt "Undo"
 msgid "Remove transform"
-msgstr ""
+msgstr "Վերանվանել անունը"
 
 #: ../src/selection-chemistry.cpp:2233
+#, fuzzy
+#| msgid "Move vertically"
+msgctxt "Undo"
 msgid "Move vertically"
 msgstr "Շարժել ուղղահայաց"
 
 #: ../src/selection-chemistry.cpp:2235
+#, fuzzy
+#| msgid "Move horizontally"
+msgctxt "Undo"
 msgid "Move horizontally"
 msgstr "Շարժել հորիզոնական"
 
 #: ../src/selection-chemistry.cpp:2237 ../src/selection-chemistry.cpp:2282
 #: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:755
+#, fuzzy
+#| msgid "Move"
+msgctxt "Undo"
 msgid "Move"
 msgstr "Շարժել"
 
 #: ../src/selection-chemistry.cpp:2278
+#, fuzzy
+#| msgid "Move vertically by pixels"
+msgctxt "Undo"
 msgid "Move vertically by pixels"
 msgstr "Շարժել ուղղահայաց պիքսելներով"
 
 #: ../src/selection-chemistry.cpp:2280
+#, fuzzy
+#| msgid "Move horizontally by pixels"
+msgctxt "Undo"
 msgid "Move horizontally by pixels"
 msgstr "Շարժել հորիզոնական պիքսելներով"
 
@@ -24042,7 +24241,7 @@ msgstr ""
 
 #: ../src/selection-chemistry.cpp:2577
 #, fuzzy
-msgctxt "Action"
+msgctxt "Undo"
 msgid "Clone"
 msgstr "_Փակել"
 
@@ -24061,6 +24260,7 @@ msgstr ""
 
 #: ../src/selection-chemistry.cpp:2654
 #, fuzzy
+msgctxt "Undo"
 msgid "Relink clone"
 msgstr "Ընտրվածք"
 
@@ -24073,8 +24273,10 @@ msgid "<b>No clones to unlink</b> in the selection."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:2744
+#, fuzzy
+msgctxt "Undo"
 msgid "Unlink clone"
-msgstr ""
+msgstr "Ընտրվածք"
 
 #: ../src/selection-chemistry.cpp:2759
 msgid ""
@@ -24083,8 +24285,10 @@ msgid ""
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:2781
+#, fuzzy
+msgctxt "Undo"
 msgid "Unlink clone recursively"
-msgstr ""
+msgstr "Ընտրվածք"
 
 #: ../src/selection-chemistry.cpp:2821
 msgid ""
@@ -24105,13 +24309,17 @@ msgid ""
 "&lt;defs&gt;)"
 msgstr ""
 
+# Վերանվանել
 #: ../src/selection-chemistry.cpp:2975
+#, fuzzy
+msgctxt "Undo"
 msgid "Fill between many"
-msgstr ""
+msgstr "Վերանվանել անունը"
 
 # ...
 #: ../src/selection-chemistry.cpp:2977
 #, fuzzy
+msgctxt "Undo"
 msgid "Clone original"
 msgstr "Փոխարինել տեքստը…"
 
@@ -24125,8 +24333,10 @@ msgid "Select <b>object(s)</b> to convert to marker."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:3059
+#, fuzzy
+msgctxt "Undo"
 msgid "Objects to marker"
-msgstr ""
+msgstr "Ոչ մի օբյեկտ չի գտնվել"
 
 #: ../src/selection-chemistry.cpp:3082
 msgid "Select <b>object(s)</b> to convert to guides."
@@ -24134,6 +24344,7 @@ msgstr ""
 
 #: ../src/selection-chemistry.cpp:3103
 #, fuzzy
+msgctxt "Undo"
 msgid "Objects to guides"
 msgstr "Ոչ մի օբյեկտ չի գտնվել"
 
@@ -24143,20 +24354,26 @@ msgid "Select <b>objects</b> to convert to symbol."
 msgstr "Ընրել բացվող ֆայլը"
 
 #: ../src/selection-chemistry.cpp:3251
+#, fuzzy
+msgctxt "Undo"
 msgid "Group to symbol"
-msgstr ""
+msgstr "Ավելացնել շերտ"
 
 #: ../src/selection-chemistry.cpp:3268
+#, fuzzy
+msgctxt "Undo"
 msgid "unSymbol all selected symbols"
-msgstr ""
+msgstr "Խմբավորել ընտրված օբյեկտները"
 
 #: ../src/selection-chemistry.cpp:3282
 msgid "Select <b>object(s)</b> to convert to pattern."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:3364
+#, fuzzy
+msgctxt "Undo"
 msgid "Objects to pattern"
-msgstr ""
+msgstr "Ոչ մի օբյեկտ չի գտնվել"
 
 #: ../src/selection-chemistry.cpp:3376
 msgid "Select an <b>object with pattern fill</b> to extract objects from."
@@ -24167,8 +24384,10 @@ msgid "<b>No pattern fills</b> in the selection."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:3436
+#, fuzzy
+msgctxt "Undo"
 msgid "Pattern to objects"
-msgstr ""
+msgstr "Պտտել պիքսելներով"
 
 #: ../src/selection-chemistry.cpp:3450
 msgid "Select <b>object(s)</b> to make a bitmap copy."
@@ -24179,8 +24398,11 @@ msgid "Rendering bitmap..."
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:3552
+#, fuzzy
+#| msgid "Create spiral"
+msgctxt "Undo"
 msgid "Create bitmap"
-msgstr ""
+msgstr "Ստեղծել պարույր"
 
 #: ../src/selection-chemistry.cpp:3573 ../src/selection-chemistry.cpp:3719
 msgid "Select <b>object(s)</b> to create clippath or mask from."
@@ -24188,8 +24410,14 @@ msgstr ""
 
 #: ../src/selection-chemistry.cpp:3656
 #, fuzzy
+msgctxt "Undo"
 msgid "Create Clip Group"
 msgstr "Ստեղծել պարույր"
+
+#: ../src/selection-chemistry.cpp:3695
+msgctxt "Undo"
+msgid "Chameleon Fill"
+msgstr ""
 
 #: ../src/selection-chemistry.cpp:3723
 msgid "Select mask object and <b>object(s)</b> to apply clippath or mask to."
@@ -24203,6 +24431,19 @@ msgstr ""
 msgid "Select <b>object(s)</b> to fit canvas to."
 msgstr ""
 
+#: ../src/selection-chemistry.cpp:4005
+#, fuzzy
+msgctxt "Undo"
+msgid "Fit Page to Selection"
+msgstr "Ընտրվածք"
+
+# Վերանվանել
+#: ../src/selection-chemistry.cpp:4076
+#, fuzzy
+msgctxt "Undo"
+msgid "Swap fill and stroke of an object"
+msgstr "Վերանվանել անունը"
+
 #: ../src/selection-chemistry.cpp:4095
 #, fuzzy
 msgid "Select <b>path(s)</b> to create fill between."
@@ -24210,11 +24451,13 @@ msgstr "Տարրը ուղի կամ մարմին չէ"
 
 #: ../src/selection-chemistry.cpp:4149
 #, fuzzy
+msgctxt "Undo"
 msgid "Create linked fill object between paths"
 msgstr "Ստեղծել ընտրված ուղիների միավորում"
 
 #: ../src/selection-chemistry.cpp:4418
 #, fuzzy
+msgctxt "Undo"
 msgid "Transform selected items"
 msgstr "Խմբավորել ընտրված օբյեկտները"
 
@@ -24309,34 +24552,33 @@ msgid_plural "; <i>%d filtered objects</i> "
 msgstr[0] "Խմբով արտածել %d օբյեկտ"
 msgstr[1] "Խմբով արտածել %d օբյեկտ"
 
-#: ../src/selection.cpp:222
+#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:816
 #, fuzzy
-msgid "Grow"
-msgstr "_Խմբավորել"
+#| msgid "Scale"
+msgctxt "Undo"
+msgid "Scale"
+msgstr "Ձգել"
 
-#: ../src/selection.cpp:222
-msgid "Shrink"
-msgstr ""
-
-#: ../src/selection.cpp:263 ../share/ui/menus.ui:904
+#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
 #, fuzzy
-msgid "Rotate 90° CW"
-msgstr "Պտտել 90&#176; ժամսլաքով"
-
-#: ../src/selection.cpp:265 ../share/ui/menus.ui:910
-#, fuzzy
-msgid "Rotate 90° CCW"
-msgstr "Պտտել 90&#176; ժամսլաքին հակառակ"
+#| msgid "Rotate"
+msgctxt "Undo"
+msgid "Rotate"
+msgstr "Պտտել"
 
 #: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:934
+msgctxt "Undo"
 msgid "Skew"
 msgstr ""
 
 #: ../src/seltrans.cpp:509
+#, fuzzy
+msgctxt "Undo"
 msgid "Set center"
-msgstr ""
+msgstr "Դառձնել Թավ (Բոլդ)"
 
 #: ../src/seltrans.cpp:661
+msgctxt "Undo"
 msgid "Stamp"
 msgstr ""
 
@@ -24387,8 +24629,10 @@ msgid ""
 msgstr ""
 
 #: ../src/seltrans.cpp:878
+#, fuzzy
+msgctxt "Undo"
 msgid "Reset center"
-msgstr ""
+msgstr "Կենտրոն"
 
 #: ../src/seltrans.cpp:1146 ../src/seltrans.cpp:1249
 #, c-format
@@ -24439,6 +24683,12 @@ msgstr ""
 msgid "The flowed text(s) must be <b>visible</b> in order to be put on a path."
 msgstr ""
 
+#: ../src/text-chemistry.cpp:170
+#, fuzzy
+msgctxt "Undo"
+msgid "Put text on path"
+msgstr "Տեքստ և _Ֆոնտ..."
+
 #: ../src/text-chemistry.cpp:181
 msgid "Select <b>a text on path</b> to remove it from path."
 msgstr ""
@@ -24447,15 +24697,25 @@ msgstr ""
 msgid "<b>No texts-on-paths</b> in the selection."
 msgstr ""
 
+#: ../src/text-chemistry.cpp:200
+#, fuzzy
+msgctxt "Undo"
+msgid "Remove text from path"
+msgstr "Հանել ողղի էֆեկտ"
+
 #: ../src/text-chemistry.cpp:240 ../src/text-chemistry.cpp:258
 msgid "Select <b>text(s)</b> to remove kerns from."
 msgstr ""
 
+# Վերանվանել
 #: ../src/text-chemistry.cpp:260
+#, fuzzy
+msgctxt "Undo"
 msgid "Remove manual kerns"
-msgstr ""
+msgstr "Վերանվանել անունը"
 
 #: ../src/text-chemistry.cpp:290
+msgctxt "Undo"
 msgid "Flow text subtract shape"
 msgstr ""
 
@@ -24469,16 +24729,20 @@ msgid ""
 msgstr ""
 
 #: ../src/text-chemistry.cpp:347 ../src/text-chemistry.cpp:414
+#, fuzzy
+msgctxt "Undo"
 msgid "Flow text into shape"
-msgstr ""
+msgstr "Տողերի քանակը"
 
 #: ../src/text-chemistry.cpp:436
 msgid "Select <b>a flowed text</b> to unflow it."
 msgstr ""
 
 #: ../src/text-chemistry.cpp:555
+#, fuzzy
+msgctxt "Undo"
 msgid "Unflow flowed text"
-msgstr ""
+msgstr "Ձգել"
 
 #: ../src/text-chemistry.cpp:675
 #, fuzzy
@@ -24487,6 +24751,7 @@ msgstr "Ընրել բացվող ֆայլը"
 
 #: ../src/text-chemistry.cpp:678
 #, fuzzy
+msgctxt "Undo"
 msgid "Convert text to glyphs"
 msgstr "Ստեղծել պարույր"
 
@@ -24495,8 +24760,10 @@ msgid "Select <b>flowed text(s)</b> to convert."
 msgstr ""
 
 #: ../src/text-chemistry.cpp:731
+#, fuzzy
+msgctxt "Undo"
 msgid "Convert flowed text to text"
-msgstr ""
+msgstr "Ստեղծել պարույր"
 
 #
 # File: ../src/text-chemistry.cpp, line: 558
@@ -24545,8 +24812,10 @@ msgid "Trace: Starting trace..."
 msgstr ""
 
 #: ../src/trace/trace.cpp:535
+#, fuzzy
+msgctxt "Undo"
 msgid "Trace bitmap"
-msgstr ""
+msgstr "Խմբավորել ընտրված օբյեկտները"
 
 #: ../src/trace/trace.cpp:537
 msgid "Trace: Done. %1 node(s) created"
@@ -24914,11 +25183,13 @@ msgstr "Թույլ տալ խմբագրումը"
 
 #: ../src/ui/contextmenu.cpp:415
 #, fuzzy
+msgctxt "Undo"
 msgid "Unhid objects"
 msgstr "Ցույց տալ օբյեկտը"
 
 #: ../src/ui/contextmenu.cpp:415
 #, fuzzy
+msgctxt "Undo"
 msgid "Unlocked objects"
 msgstr "Միացնել օբյեկտի խմբագրումը"
 
@@ -24970,8 +25241,10 @@ msgid "No items found"
 msgstr "Ոչ մի օբյեկտ չի գտնվել"
 
 #: ../src/ui/dialog/attrdialog.cpp:130 ../src/ui/tools/text-tool.cpp:1807
+#, fuzzy
+msgctxt "Undo"
 msgid "Type text"
-msgstr ""
+msgstr "Ձգել"
 
 #: ../src/ui/dialog/attrdialog.cpp:147
 #, fuzzy
@@ -24989,8 +25262,10 @@ msgid "Attribute Value"
 msgstr "_Հատկանիշներ`"
 
 #: ../src/ui/dialog/attrdialog.cpp:508
+#, fuzzy
+msgctxt "Undo"
 msgid "Delete attribute"
-msgstr ""
+msgstr "Ներքին շառավիղ"
 
 #: ../src/ui/dialog/attrdialog.cpp:529
 msgid "<b>Click</b> attribute to edit."
@@ -25005,12 +25280,14 @@ msgstr ""
 
 #: ../src/ui/dialog/attrdialog.cpp:726
 #, fuzzy
+msgctxt "Undo"
 msgid "Rename attribute"
 msgstr "Ներքին շառավիղ"
 
 # ղղ
 #: ../src/ui/dialog/attrdialog.cpp:764
 #, fuzzy
+msgctxt "Undo"
 msgid "Change attribute value"
 msgstr "Փնտրել ուղանկյուններ"
 
@@ -25742,16 +26019,20 @@ msgid "Select <b>one object</b> whose tiled clones to unclump."
 msgstr ""
 
 #: ../src/ui/dialog/clonetiler.cpp:1970
+#, fuzzy
+msgctxt "Undo"
 msgid "Unclump tiled clones"
-msgstr ""
+msgstr "Նոր ցանց"
 
 #: ../src/ui/dialog/clonetiler.cpp:1997
 msgid "Select <b>one object</b> whose tiled clones to remove."
 msgstr ""
 
 #: ../src/ui/dialog/clonetiler.cpp:2016
+#, fuzzy
+msgctxt "Undo"
 msgid "Delete tiled clones"
-msgstr ""
+msgstr "Խմբով արտածել %d օբյեկտ"
 
 #: ../src/ui/dialog/clonetiler.cpp:2067
 msgid ""
@@ -25765,8 +26046,10 @@ msgid "<small>Creating tiled clones...</small>"
 msgstr "<small>Ոչինչ ընտրված չէ</small>"
 
 #: ../src/ui/dialog/clonetiler.cpp:2458
+#, fuzzy
+msgctxt "Undo"
 msgid "Create tiled clones"
-msgstr ""
+msgstr "Գծել էլիպս"
 
 #: ../src/ui/dialog/clonetiler.cpp:2633
 msgid "<small>Per row:</small>"
@@ -25794,22 +26077,26 @@ msgstr ""
 # Վերանվանել
 #: ../src/ui/dialog/color-item.cpp:330
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke color to none"
 msgstr "Վերանվանել անունը"
 
 #: ../src/ui/dialog/color-item.cpp:330
 #, fuzzy
+msgctxt "Undo"
 msgid "Set fill color to none"
 msgstr "Ընրել բացվող ֆայլը"
 
 # Վերանվանել
 #: ../src/ui/dialog/color-item.cpp:333 ../src/ui/dialog/color-item.cpp:339
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke color from swatch"
 msgstr "Վերանվանել անունը"
 
 #: ../src/ui/dialog/color-item.cpp:333 ../src/ui/dialog/color-item.cpp:339
 #, fuzzy
+msgctxt "Undo"
 msgid "Set fill color from swatch"
 msgstr "Ընրել բացվող ֆայլը"
 
@@ -25846,14 +26133,23 @@ msgstr "Վերանվանել անունը"
 msgid "Convert"
 msgstr "Կենտրոն"
 
+#: ../src/ui/dialog/color-item.cpp:429 ../src/ui/widget/paint-attribute.cpp:238
+#, fuzzy
+msgctxt "Undo"
+msgid "Delete swatch"
+msgstr "Նմու_շ"
+
 #: ../src/ui/dialog/color-item.cpp:465
 #, fuzzy
+msgctxt "Undo"
 msgid "Pin swatch"
 msgstr "Դնել"
 
 #: ../src/ui/dialog/color-item.cpp:465
+#, fuzzy
+msgctxt "Undo"
 msgid "Unpin swatch"
-msgstr ""
+msgstr "Դնել"
 
 #: ../src/ui/dialog/command-palette.cpp:523
 msgid "boolean"
@@ -26191,72 +26487,97 @@ msgstr ""
 
 #: ../src/ui/dialog/document-properties.cpp:309
 #: ../src/ui/toolbar/page-toolbar.cpp:389
+#, fuzzy
+msgctxt "Undo"
 msgid "Set page size"
-msgstr ""
+msgstr "Դնել տեքստի ոճը"
 
 #: ../src/ui/dialog/document-properties.cpp:320
 #, fuzzy
+msgctxt "Undo"
 msgid "Set viewbox position"
 msgstr "Պատահական Դիրք"
 
 #: ../src/ui/dialog/document-properties.cpp:332
 #, fuzzy
+msgctxt "Undo"
 msgid "Set viewbox size"
 msgstr "Դնել տեքստի ոճը"
 
 #: ../src/ui/dialog/document-properties.cpp:384
 #, fuzzy
+msgctxt "Undo"
 msgid "Set page scale"
 msgstr "Դնել տեքստի ոճը"
 
 #: ../src/ui/dialog/document-properties.cpp:464
-#: ../src/ui/widget/page-properties.cpp:151
 #, fuzzy
+msgctxt "Undo"
 msgid "Desk color"
 msgstr "Փոխարինել գույնը..."
+
+#: ../src/ui/dialog/document-properties.cpp:467
+#, fuzzy
+msgctxt "Undo"
+msgid "Background color"
+msgstr "չկլորացված"
 
 # Վերանվանել
 #: ../src/ui/dialog/document-properties.cpp:470
 #, fuzzy
+msgctxt "Undo"
 msgid "Border color"
 msgstr "Վերանվանել անունը"
 
 #: ../src/ui/dialog/document-properties.cpp:513
+#, fuzzy
+msgctxt "Undo"
 msgid "Toggle checkerboard"
-msgstr ""
+msgstr "Ռաստր"
 
 #: ../src/ui/dialog/document-properties.cpp:516
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle page border"
 msgstr "Դառձնել Թավ (Բոլդ)"
 
 #: ../src/ui/dialog/document-properties.cpp:519
+#, fuzzy
+msgctxt "Undo"
 msgid "Toggle border on top"
-msgstr ""
+msgstr "Դառձնել Թավ (Բոլդ)"
 
 #: ../src/ui/dialog/document-properties.cpp:522
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle page shadow"
 msgstr "Ներքին շառավիղ"
 
 #: ../src/ui/dialog/document-properties.cpp:525
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle anti-aliasing"
 msgstr "Սկզբնական չափ"
 
 #: ../src/ui/dialog/document-properties.cpp:528
+#, fuzzy
+msgctxt "Undo"
 msgid "Toggle clip to page mode"
-msgstr ""
+msgstr "Դառձնել Թավ (Բոլդ)"
 
 #: ../src/ui/dialog/document-properties.cpp:531
+#, fuzzy
+msgctxt "Undo"
 msgid "Toggle page label style"
-msgstr ""
+msgstr "Դառձնել Թավ (Բոլդ)"
 
 #: ../src/ui/dialog/document-properties.cpp:534
+msgctxt "Undo"
 msgid "Toggle system coordinate Y axis orientation"
 msgstr ""
 
 #: ../src/ui/dialog/document-properties.cpp:537
+msgctxt "Undo"
 msgid "Toggle system coordinate origin correction"
 msgstr ""
 
@@ -26264,13 +26585,19 @@ msgstr ""
 msgid "<b>Guides</b>"
 msgstr ""
 
+# Վերանվանել
 #: ../src/ui/dialog/document-properties.cpp:685
+#, fuzzy
+msgctxt "Undo"
 msgid "Link Color Profile"
-msgstr ""
+msgstr "Վերանվանել անունը"
 
+# Վերանվանել
 #: ../src/ui/dialog/document-properties.cpp:735
+#, fuzzy
+msgctxt "Undo"
 msgid "Remove linked color profile"
-msgstr ""
+msgstr "Վերանվանել անունը"
 
 #: ../src/ui/dialog/document-properties.cpp:753
 msgid "<b>Linked Color Profiles:</b>"
@@ -26353,8 +26680,10 @@ msgid "<b>License</b>"
 msgstr ""
 
 #: ../src/ui/dialog/document-properties.cpp:1087
+#, fuzzy
+msgctxt "Undo"
 msgid "Add external script..."
-msgstr ""
+msgstr "Քշել սկրիպտ"
 
 #: ../src/ui/dialog/document-properties.cpp:1101
 #, fuzzy
@@ -26366,23 +26695,31 @@ msgstr "Սկրիպտ"
 msgid "Select a script to load"
 msgstr "Տարրը ուղի կամ մարմին չէ"
 
+# Վերանվանել
 #: ../src/ui/dialog/document-properties.cpp:1128
+#, fuzzy
+msgctxt "Undo"
 msgid "Add embedded script..."
-msgstr ""
+msgstr "Վերանվանել անունը"
 
+# Վերանվանել
 #: ../src/ui/dialog/document-properties.cpp:1160
+#, fuzzy
+msgctxt "Undo"
 msgid "Remove external script"
-msgstr ""
+msgstr "Վերանվանել անունը"
 
 # Վերանվանել
 #: ../src/ui/dialog/document-properties.cpp:1188
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove embedded script"
 msgstr "Վերանվանել անունը"
 
 # Վերանվանել
 #: ../src/ui/dialog/document-properties.cpp:1285
 #, fuzzy
+msgctxt "Undo"
 msgid "Edit embedded script"
 msgstr "Վերանվանել անունը"
 
@@ -26396,6 +26733,9 @@ msgid "There are no grids defined."
 msgstr ""
 
 #: ../src/ui/dialog/document-properties.cpp:1622
+#, fuzzy
+#| msgid "Create new grid"
+msgctxt "Undo"
 msgid "Create new grid"
 msgstr "Նոր ցանց"
 
@@ -26598,6 +26938,7 @@ msgstr "Սյուների քանակը"
 
 #: ../src/ui/dialog/document-properties.cpp:1827
 #, fuzzy
+msgctxt "Undo"
 msgid "Change grid units"
 msgstr "Ցանցի _միվորը`"
 
@@ -26605,16 +26946,19 @@ msgstr "Ցանցի _միվորը`"
 #: ../src/ui/dialog/document-properties.cpp:1829
 #: ../src/ui/dialog/document-properties.cpp:1833
 #, fuzzy
+msgctxt "Undo"
 msgid "Change grid dimensions"
 msgstr "Բաժանում"
 
 #: ../src/ui/dialog/document-properties.cpp:1830
 #, fuzzy
+msgctxt "Undo"
 msgid "Change grid color"
 msgstr "Տեքստ` Փոխել դիրքը"
 
 #: ../src/ui/dialog/document-properties.cpp:1831
 #, fuzzy
+msgctxt "Undo"
 msgid "Change grid number of lines"
 msgstr "Սյուների քանակը"
 
@@ -26624,8 +26968,10 @@ msgid "Delete this grid"
 msgstr "Թույլ տալ խմբագրումը"
 
 #: ../src/ui/dialog/document-properties.cpp:1864
+#, fuzzy
+msgctxt "Undo"
 msgid "Remove grid"
-msgstr ""
+msgstr "Վերբեռնել"
 
 #: ../src/ui/dialog/document-properties.cpp:1880
 #, fuzzy
@@ -26668,11 +27014,13 @@ msgstr "Արտածել GIMP գունապնակ"
 
 #: ../src/ui/dialog/document-resources.cpp:190
 #, fuzzy
+msgctxt "Undo"
 msgid "Delete pattern"
 msgstr "Նմու_շ"
 
 #: ../src/ui/dialog/document-resources.cpp:195
 #, fuzzy
+msgctxt "Undo"
 msgid "Delete gradient"
 msgstr "Գծային գրադիենտ"
 
@@ -26781,6 +27129,7 @@ msgstr "_Ոճ` "
 
 #: ../src/ui/dialog/document-resources.cpp:1204
 #, fuzzy
+msgctxt "Undo"
 msgid "Edit object title"
 msgstr "Դնել օբյեկտի վերնագիրը"
 
@@ -26838,6 +27187,7 @@ msgstr "Ֆոնտի չափը"
 
 #: ../src/ui/dialog/export-batch.cpp:875
 #, fuzzy
+msgctxt "Undo"
 msgid "Set Batch Export Options"
 msgstr "Քչացնել Հագեցումը (Saturation)"
 
@@ -26853,6 +27203,7 @@ msgstr "Արտածվում է \"%s\" (%lu  &#215; %lu)"
 
 #: ../src/ui/dialog/export-single.cpp:781
 #, fuzzy
+msgctxt "Undo"
 msgid "Set Export Options"
 msgstr "Քչացնել Հագեցումը (Saturation)"
 
@@ -27107,6 +27458,7 @@ msgstr ""
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1259
 #, fuzzy
+msgctxt "Undo"
 msgid "New transfer function type"
 msgstr "Բոլոր տիպերը"
 
@@ -27170,8 +27522,10 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1391
+#, fuzzy
+msgctxt "Undo"
 msgid "New light source"
-msgstr ""
+msgstr "Իրավունքներ"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1447
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1566
@@ -27196,13 +27550,19 @@ msgstr ""
 msgid "Select Filter Elements"
 msgstr "Ձգել"
 
+# Վերանվանել
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1584
+#, fuzzy
+#| msgid "Rename layer"
+msgctxt "Undo"
 msgid "Rename filter"
-msgstr ""
+msgstr "Վերանվանել անունը"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1642
+#, fuzzy
+msgctxt "Undo"
 msgid "Apply filter"
-msgstr ""
+msgstr "Ֆայլ"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1663
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1762
@@ -27211,12 +27571,16 @@ msgid "filter"
 msgstr "Ֆայլ"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1769
+#, fuzzy
+msgctxt "Undo"
 msgid "Add filter"
-msgstr ""
+msgstr "Ավելացնել շերտ"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1824
+#, fuzzy
+msgctxt "Undo"
 msgid "Duplicate filter"
-msgstr ""
+msgstr "Թաքցնել շերտը"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1938
 msgid "_Effect"
@@ -27226,17 +27590,25 @@ msgstr ""
 msgid "Connections"
 msgstr ""
 
+# Վերանվանել
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2087
+#, fuzzy
+msgctxt "Undo"
 msgid "Remove filter primitive"
-msgstr ""
+msgstr "Վերանվանել անունը"
 
+# Վերանվանել
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2609
+#, fuzzy
+msgctxt "Undo"
 msgid "Remove merge node"
-msgstr ""
+msgstr "Վերանվանել անունը"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2728
+#, fuzzy
+msgctxt "Undo"
 msgid "Reorder filter primitive"
-msgstr ""
+msgstr "Տողերի քանակը"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2783
 #, fuzzy
@@ -27701,16 +28073,21 @@ msgid "The starting number for the pseudo random number generator."
 msgstr ""
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3241
+msgctxt "Undo"
 msgid "Add filter primitive"
 msgstr ""
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3263
+#, fuzzy
+msgctxt "Undo"
 msgid "Duplicate filter primitive"
-msgstr ""
+msgstr "Ընթացիկ շերտ"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3316
+#, fuzzy
+msgctxt "Undo"
 msgid "Set filter primitive attribute"
-msgstr ""
+msgstr "Ներքին շառավիղ"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3372
 msgid "Add effect from the search bar"
@@ -28056,6 +28433,7 @@ msgstr[1] "Ոչ մի օբյեկտ չի գտնվել"
 
 #: ../src/ui/dialog/find.cpp:1013
 #, fuzzy
+msgctxt "Undo"
 msgid "Replace text or property"
 msgstr "Ընտրել ներմուծվող ֆայլը"
 
@@ -28167,8 +28545,10 @@ msgid "Load color palette"
 msgstr "Արտածել GIMP գունապնակ"
 
 #: ../src/ui/dialog/grid-arrange-tab.cpp:254
+#, fuzzy
+msgctxt "Undo"
 msgid "Arrange in a grid"
-msgstr ""
+msgstr "Անկյուն"
 
 #: ../src/ui/dialog/grid-arrange-tab.cpp:475
 #: ../src/ui/widget/registered-widget.cpp:617
@@ -28283,11 +28663,14 @@ msgid "Move and/or rotate the guide relative to current settings"
 msgstr ""
 
 #: ../src/ui/dialog/guides.cpp:96
+#, fuzzy
+msgctxt "Undo"
 msgid "Set guide properties"
-msgstr ""
+msgstr "_Օբյեկտի Հատկություններ..."
 
 #: ../src/ui/dialog/guides.cpp:154
 #, fuzzy
+msgctxt "Undo"
 msgid "Duplicate guide"
 msgstr "Թաքցնել շերտը"
 
@@ -31896,7 +32279,7 @@ msgid "Rendering"
 msgstr ""
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:3128
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1376
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1380
 #, fuzzy
 msgid "Edit"
 msgstr "_Խմբագրում"
@@ -32480,8 +32863,17 @@ msgstr "Դիրք`"
 msgid "Layer name:"
 msgstr "Շերտի անունը`"
 
+#: ../src/ui/dialog/layer-properties.cpp:169
+#, fuzzy
+msgctxt "Undo"
+msgid "Move selection to layer"
+msgstr "Փոխհատում"
+
 # Վերանվանել
 #: ../src/ui/dialog/layer-properties.cpp:189
+#, fuzzy
+#| msgid "Rename layer"
+msgctxt "Undo"
 msgid "Rename layer"
 msgstr "Վերանվանել անունը"
 
@@ -32522,11 +32914,13 @@ msgstr "Հանել ողղի էֆեկտ"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:326
 #, fuzzy
+msgctxt "Undo"
 msgid "Deactivate path effect"
 msgstr "Հանել ողղի էֆեկտ"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:326
 #, fuzzy
+msgctxt "Undo"
 msgid "Activate path effect"
 msgstr "Հանել ողղի էֆեկտ"
 
@@ -32633,25 +33027,32 @@ msgstr ""
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1008
 #, fuzzy
+msgctxt "Undo"
 msgid "Flatten path effect(s)"
 msgstr "Հանել ողղի էֆեկտ"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1030
+#, fuzzy
+#| msgid "Remove path effect"
+msgctxt "Undo"
 msgid "Remove path effect"
 msgstr "Հանել ողղի էֆեկտ"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1130
 #, fuzzy
+msgctxt "Undo"
 msgid "Duplicate path effect"
 msgstr "Հանել ողղի էֆեկտ"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1132
 #, fuzzy
+msgctxt "Undo"
 msgid "Move path effect up"
 msgstr "Հանել ողղի էֆեկտ"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1134
 #, fuzzy
+msgctxt "Undo"
 msgid "Move path effect down"
 msgstr "Հանել ողղի էֆեկտ"
 
@@ -32720,6 +33121,7 @@ msgstr ""
 
 #: ../src/ui/dialog/object-attributes.cpp:148
 #, fuzzy
+msgctxt "Undo"
 msgid "Removed live path effect"
 msgstr "Հանել ողղի էֆեկտ"
 
@@ -32751,16 +33153,19 @@ msgstr ""
 
 #: ../src/ui/dialog/object-attributes.cpp:488
 #, fuzzy
+msgctxt "Undo"
 msgid "Set object ID"
 msgstr "Դնել օբյեկտի ID-ն"
 
 #: ../src/ui/dialog/object-attributes.cpp:503
 #, fuzzy
+msgctxt "Undo"
 msgid "Set object title"
 msgstr "Դնել օբյեկտի վերնագիրը"
 
 #: ../src/ui/dialog/object-attributes.cpp:512
 #, fuzzy
+msgctxt "Undo"
 msgid "Set object description"
 msgstr "Դնել օբյեկտի նկարագիրը"
 
@@ -32776,13 +33181,14 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/dialog/object-attributes.cpp:710
-#: ../share/ui/object-properties.ui:341 ../share/ui/paint-attribute.ui:172
 #, fuzzy
+msgctxt "Undo"
 msgid "Add blur filter"
 msgstr "Ավելացնել շերտ"
 
 #: ../src/ui/dialog/object-attributes.cpp:719
 #, fuzzy
+msgctxt "Undo"
 msgid "Change blur filter"
 msgstr "Աղեղ` Փողել սկիզբ/վերջը"
 
@@ -32799,23 +33205,32 @@ msgstr ""
 #: ../src/ui/dialog/object-attributes.cpp:991
 #: ../src/ui/dialog/object-attributes.cpp:1002
 #, fuzzy
+msgctxt "Undo"
 msgid "Change object attribute"
 msgstr "Ներքին շառավիղ"
 
 #: ../src/ui/dialog/object-attributes.cpp:1019
 #, fuzzy
+msgctxt "Undo"
 msgid "Set object label"
 msgstr "Դնել օբյեկտի լաբել"
 
 #: ../src/ui/dialog/object-attributes.cpp:1029
 #, fuzzy
+msgctxt "Undo"
 msgid "Lock object"
 msgstr "Արգելել օբյեկտի խմբագրումը"
 
 #: ../src/ui/dialog/object-attributes.cpp:1029
 #, fuzzy
+msgctxt "Undo"
 msgid "Unlock object"
 msgstr "Միացնել օբյեկտի խմբագրումը"
+
+#: ../src/ui/dialog/object-attributes.cpp:1091
+#, fuzzy
+msgid "Anchor"
+msgstr "Քչացնել Հագեցումը (Saturation)"
 
 #: ../src/ui/dialog/object-attributes.cpp:1128
 #, fuzzy
@@ -32826,16 +33241,19 @@ msgstr "Շրջել ընտրված օբյեկտները հորիզոնական ո
 
 #: ../src/ui/dialog/object-attributes.cpp:1227
 #, fuzzy
+msgctxt "Undo"
 msgid "Add fillet/chamfer effect"
 msgstr "Հանել ողղի էֆեկտ"
 
 #: ../src/ui/dialog/object-attributes.cpp:1323
 #, fuzzy
+msgctxt "Undo"
 msgid "Change ellipse type"
 msgstr "Աղեղ` Փողել սկիզբ/վերջը"
 
 #: ../src/ui/dialog/object-attributes.cpp:1413
 #, fuzzy
+msgctxt "Undo"
 msgid "Change arc type"
 msgstr "Աղեղ` Փողել սկիզբ/վերջը"
 
@@ -32864,6 +33282,7 @@ msgstr "Պիքսելներ"
 
 #: ../src/ui/dialog/object-attributes.cpp:1920
 #, fuzzy
+msgctxt "Undo"
 msgid "Change path"
 msgstr "Ցյան Կանալ"
 
@@ -32899,6 +33318,7 @@ msgstr ""
 # Վերանվանել
 #: ../src/ui/dialog/object-attributes.cpp:1987
 #, fuzzy
+msgctxt "Undo"
 msgid "Removed style"
 msgstr "Վերանվանել անունը"
 
@@ -32943,6 +33363,7 @@ msgstr "Ոչ մի օբյեկտ չի գտնվել"
 
 #: ../src/ui/dialog/object-attributes.cpp:2093
 #, fuzzy
+msgctxt "Undo"
 msgid "Transferred style"
 msgstr "Բոլոր տիպերը"
 
@@ -32960,6 +33381,12 @@ msgstr "_Ֆայլ"
 msgid "Stroke widths"
 msgstr "Աղբյուր"
 
+#: ../src/ui/dialog/object-attributes.cpp:2214
+#, fuzzy
+msgctxt "Undo"
+msgid "stroke width"
+msgstr "Աղբյուր"
+
 #: ../src/ui/dialog/object-attributes.cpp:2225
 #, fuzzy
 #| msgid "_Object"
@@ -32973,20 +33400,22 @@ msgstr[1] "_Օբյեկտ"
 msgid "Defaults"
 msgstr "Համակարգ"
 
-#: ../src/ui/dialog/objects.cpp:853
-#: ../src/ui/widget/object-composite-settings.cpp:155
-#: ../src/ui/widget/selected-style.cpp:571
+#: ../src/ui/dialog/objects.cpp:853 ../src/ui/widget/selected-style.cpp:571
 #: ../src/ui/widget/selected-style.cpp:978
+#, fuzzy
+msgctxt "Undo"
 msgid "Change opacity"
-msgstr ""
+msgstr "Ցյան Կանալ"
 
 #: ../src/ui/dialog/objects.cpp:890
 #, fuzzy
+msgctxt "Undo"
 msgid "Change blend mode"
 msgstr "Շարժել"
 
 #: ../src/ui/dialog/objects.cpp:1289 ../src/ui/dialog/objects.cpp:1666
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle item visibility"
 msgstr "Վերանվանել ընթացիկ երտը"
 
@@ -32997,11 +33426,13 @@ msgstr "Ընտրել ներմուծվող ֆայլը"
 
 #: ../src/ui/dialog/objects.cpp:1344
 #, fuzzy
+msgctxt "Undo"
 msgid "Set item highlight color"
 msgstr "Դնել օբյեկտի վերնագիրը"
 
 #: ../src/ui/dialog/objects.cpp:1383 ../src/ui/dialog/objects.cpp:1670
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle item locking"
 msgstr "Հանել ողղի էֆեկտ"
 
@@ -33013,11 +33444,13 @@ msgstr ""
 
 #: ../src/ui/dialog/objects.cpp:1878
 #, fuzzy
+msgctxt "Undo"
 msgid "Rename object"
 msgstr "Պտտել պիքսելներով"
 
 #: ../src/ui/dialog/objects.cpp:2066
 #, fuzzy
+msgctxt "Undo"
 msgid "Move items"
 msgstr "Հանել ողղի էֆեկտ"
 
@@ -33132,6 +33565,7 @@ msgstr "Ոչ մի օբյեկտ չի գտնվել"
 
 #: ../src/ui/dialog/polar-arrange-tab.cpp:373
 #, fuzzy
+msgctxt "Undo"
 msgid "Arrange on ellipse"
 msgstr "Գծել էլիպս"
 
@@ -33183,6 +33617,7 @@ msgstr "Քչացնել Հագեցումը (Saturation)"
 
 #: ../src/ui/dialog/selectorsdialog.cpp:584
 #: ../src/ui/dialog/styledialog.cpp:1029
+msgctxt "Undo"
 msgid "Edited style element."
 msgstr ""
 
@@ -33223,8 +33658,10 @@ msgid "<i>Checking...</i>"
 msgstr ""
 
 #: ../src/ui/dialog/spellcheck.cpp:536
+#, fuzzy
+msgctxt "Undo"
 msgid "Fix spelling"
-msgstr ""
+msgstr "Անկյուն"
 
 #: ../src/ui/dialog/startup.cpp:323
 msgid "Browse for other files..."
@@ -33280,89 +33717,94 @@ msgstr "Ներքին շառավիղ"
 
 #: ../src/ui/dialog/svg-fonts-dialog.cpp:174
 #: ../src/ui/dialog/svg-fonts-dialog.cpp:244
+#, fuzzy
+msgctxt "Undo"
 msgid "Set SVG Font attribute"
-msgstr ""
+msgstr "Տեքստ` Փոխել ֆոնտը"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:324
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:327
+#, fuzzy
+msgctxt "Undo"
 msgid "Adjust kerning value"
-msgstr ""
+msgstr "Արժեք"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:774
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:778
 #: ../share/extensions/setup_typography_canvas.py:69
 #, fuzzy
 msgid "ascender"
 msgstr "Կախվածությունը`"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:775
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:779
 #: ../share/extensions/setup_typography_canvas.py:70
 msgid "caps"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:776 ../share/ui/units.xml:162
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:780 ../share/ui/units.xml:162
 #, fuzzy
 msgid "x-height"
 msgstr "Բարձրություն"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:777
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:781
 #: ../share/extensions/setup_typography_canvas.py:68
 #, fuzzy
 msgid "baseline"
 msgstr "Դնել օբյեկտի լաբել"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:778
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:782
 #: ../share/extensions/setup_typography_canvas.py:72
 #, fuzzy
 msgid "descender"
 msgstr "Կախվածությունը`"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:799
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:803
 #, fuzzy
+msgctxt "Undo"
 msgid "Set up typography canvas"
 msgstr "_Արտածել"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:831
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:835
 #, fuzzy
 msgid "Font Attributes"
 msgstr "Ներքին շառավիղ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:832
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
 #, fuzzy
 msgid "Horizontal advance X:"
 msgstr "Հորիզոնական շառավիղ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:832
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
 msgid "Default glyph width for horizontal text"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:833
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
 #, fuzzy
 msgid "Horizontal origin X:"
 msgstr "Հորիզոնական տեքստ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:833
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
 msgid "Default X-coordinate of the origin of a glyph (for horizontal text)"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:834
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
 #, fuzzy
 msgid "Horizontal origin Y:"
 msgstr "Հորիզոնական տեքստ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:834
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
 msgid "Default Y-coordinate of the origin of a glyph (for horizontal text)"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:835
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
 #, fuzzy
 msgid "Font face attributes"
 msgstr "Ներքին շառավիղ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
 #, fuzzy
 msgid "Family name:"
 msgstr "Անունը`"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
 msgid ""
 "Name of the font as it appears in font selectors and css font-family "
 "properties"
@@ -33370,266 +33812,288 @@ msgstr ""
 
 #
 # File: ../share/extensions/setup_typography_canvas.inx, line: 6
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
 #: ../share/extensions/setup_typography_canvas.inx:5
 msgid "Em-size:"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
 msgid ""
 "Display units per <italic>em</italic> (nominally width of 'M' character)"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
 #: ../share/extensions/setup_typography_canvas.inx:6
 #, fuzzy
 msgid "Ascender:"
 msgstr "Կախվածությունը`"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
 msgid ""
 "Amount of space taken up by ascenders like the tall line on the letter 'h'"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
 #, fuzzy
 msgid "Caps height:"
 msgstr "Բարձրություն`"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
 msgid ""
 "The height of a capital letter above the baseline like the letter 'H' or 'I'"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
 #, fuzzy
 msgid "x-height:"
 msgstr "Բարձրություն"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
 msgid ""
 "The height of a lower-case letter above the baseline like the letter 'x'"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
 #: ../share/extensions/setup_typography_canvas.inx:9
 #, fuzzy
 msgid "Descender:"
 msgstr "Կախվածությունը`"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
 msgid "Amount of space taken up by descenders like the tail on the letter 'g'"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:875
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:879
 msgid "Set up canvas"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1029
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1033
 #, fuzzy
+msgctxt "Undo"
 msgid "Add glyph"
 msgstr "Ավելացնել շերտ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1072
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1112
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1076
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1116
 msgid "Select a <b>path</b> to define the curves of a glyph"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1080
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1120
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1084
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1124
 msgid "The selected object does not have a <b>path</b> description."
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1087
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1091
 msgid "No glyph selected in the SVGFonts dialog."
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1097
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1132
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1101
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1136
+#, fuzzy
+msgctxt "Undo"
 msgid "Set glyph curves"
-msgstr ""
+msgstr "Դնել"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1144
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1148
+#, fuzzy
+msgctxt "Undo"
 msgid "Reset missing-glyph"
-msgstr ""
+msgstr "Վերբեռնել"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1176
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1180
+#, fuzzy
+msgctxt "Undo"
 msgid "Edit glyph name"
-msgstr ""
+msgstr "Շերտի անունը`"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1191
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1195
+msgctxt "Undo"
 msgid "Set glyph unicode"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1210
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1214
+#, fuzzy
+msgctxt "Undo"
 msgid "Set glyph advance"
-msgstr ""
+msgstr "Հարաբերական շարժում"
 
 # Վերանվանել
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1224
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1228
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove font"
 msgstr "Վերանվանել անունը"
 
 # Վերանվանել
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1235
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1239
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove glyph"
 msgstr "Վերանվանել անունը"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1246
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1250
+#, fuzzy
+msgctxt "Undo"
 msgid "Remove kerning pair"
-msgstr ""
+msgstr "Հանել ողղի էֆեկտ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1296
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1300
+#, fuzzy
+msgctxt "Undo"
 msgid "Toggle layer solo"
-msgstr ""
+msgstr "Ընտրվածք"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1317
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
 #, fuzzy
 msgid "From selection"
 msgstr "Ոչինչ ընտրված չէ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1331
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1335
 msgid "Missing glyph"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1352
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
 #, fuzzy
 msgid "Glyph"
 msgstr "Ավելացնել շերտ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1357
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1361
 msgid "Characters"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1358
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1362
 #, fuzzy
 msgid "Unicode"
 msgstr "Անջատված"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1359
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1363
 msgid "Advance"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1368
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1372
 #, fuzzy
 msgid "Get curves"
 msgstr "Դնել"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1370
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1374
 msgid "Get curves from selection to replace current glyph"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1378
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
 msgid "Switch to a layer with the same name as current glyph"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1381
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1385
 #, fuzzy
 msgid "Sort glyphs"
 msgstr "Քչացնել Հագեցումը (Saturation)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1386
 msgid "Sort glyphs in Unicode order"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1387
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1391
 #, fuzzy
 msgid "Add new glyph"
 msgstr "Ավելացնել շերտ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1392
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1396
 #, fuzzy
 msgid "Delete current glyph"
 msgstr "Հանել ողղի էֆեկտ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1452
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1456
 msgid "Glyph list view"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1458
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1462
 msgid "Glyph grid view"
-msgstr ""
-
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1537
-msgid "Add kerning pair"
 msgstr ""
 
 #: ../src/ui/dialog/svg-fonts-dialog.cpp:1541
 #, fuzzy
+msgctxt "Undo"
+msgid "Add kerning pair"
+msgstr "Ավելացնել շերտ"
+
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1545
+#, fuzzy
 msgid "Add pair"
 msgstr "Ավելացնել շերտ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1544
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1548
 #, fuzzy
 msgid "Remove pair"
 msgstr "Հանել ողղի էֆեկտ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1548
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1552
 #, fuzzy
 msgid "Select glyphs:"
 msgstr "Ընտրվածք"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1555
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1559
 #, fuzzy
 msgid "First glyph"
 msgstr "Ֆոնտի չափը`"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1556
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1560
 #, fuzzy
 msgid "Second glyph"
 msgstr "Ուղի"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1566
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1570
 #, fuzzy
 msgid "Kerning value:"
 msgstr "Արժեք"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1633
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1637
 #, fuzzy
+msgctxt "Undo"
 msgid "Set font family"
 msgstr "Տեքստ` Փոխել ֆոնտը"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1642
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1646
 #, fuzzy
 msgid "font"
 msgstr "Ֆոնտ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1656
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1660
+#, fuzzy
+msgctxt "Undo"
 msgid "Add font"
-msgstr ""
+msgstr "Փոխհատում"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1677
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1681
 #, fuzzy
 msgid "_Fonts"
 msgstr "Ֆոնտ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1687
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1691
 #, fuzzy
+msgctxt "Undo"
 msgid "Set SVG font name"
 msgstr "Տեքստ` Փոխել ֆոնտը"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1695
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1699
 #, fuzzy
 msgid "_Global settings"
 msgstr "Սկիզբ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1696
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1700
 msgid "_Glyphs"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1697
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1701
 msgid "_Kerning"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1713
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1714
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1717
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1718
 #, fuzzy
 msgid "Sample text"
 msgstr "Ձգել"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1718
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1722
 #, fuzzy
 msgid "Preview text:"
 msgstr "Ֆոնտի չափը [px]"
@@ -33669,8 +34133,10 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/dialog/symbols.cpp:696
+#, fuzzy
+msgctxt "Undo"
 msgid "Group from symbol"
-msgstr ""
+msgstr "Փնտրել"
 
 #: ../src/ui/dialog/symbols.cpp:967 ../src/ui/dialog/symbols.cpp:986
 #, fuzzy
@@ -33688,6 +34154,7 @@ msgstr ""
 #: ../src/ui/dialog/text-edit.cpp:522 ../src/ui/dialog/text-edit.cpp:525
 #: ../src/ui/tools/text-tool.cpp:1431
 #, fuzzy
+msgctxt "Undo"
 msgid "Set text style"
 msgstr "Դնել տեքստի ոճը"
 
@@ -33906,8 +34373,11 @@ msgid "Transform matrix is singular, <b>not used</b>."
 msgstr ""
 
 #: ../src/ui/dialog/transformation.cpp:959
+#, fuzzy
+#| msgid "Transformation matrix element A"
+msgctxt "Undo"
 msgid "Edit transformation matrix"
-msgstr ""
+msgstr "Տրանսֆորմացիայի մատրիցի A տարրը"
 
 #: ../src/ui/dialog/transformation.cpp:1037
 #, fuzzy
@@ -33936,73 +34406,82 @@ msgstr "Ուղղայաց տեքստ"
 
 #: ../src/ui/dialog/xml-tree.cpp:592
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+msgctxt "Undo/XML Editor"
 msgid "Create new element node"
 msgstr "Ստեղծել ընտրված ուղիների հատումը"
 
 #: ../src/ui/dialog/xml-tree.cpp:607
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+msgctxt "Undo/XML Editor"
 msgid "Create new text node"
 msgstr "Նոր ցանց"
 
 #: ../src/ui/dialog/xml-tree.cpp:625
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+msgctxt "Undo/XML Editor"
 msgid "Duplicate node"
 msgstr "Թաքցնել շերտը"
 
 #: ../src/ui/dialog/xml-tree.cpp:652
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+msgctxt "Undo/XML Editor"
 msgid "Delete node"
 msgstr "Նմու_շ"
 
 #: ../src/ui/dialog/xml-tree.cpp:676
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+msgctxt "Undo/XML Editor"
 msgid "Raise node"
 msgstr "Դառձնել Թավ (Բոլդ)"
 
 #: ../src/ui/dialog/xml-tree.cpp:697
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+msgctxt "Undo/XML Editor"
 msgid "Lower node"
 msgstr "Կենտրոն"
 
 #: ../src/ui/dialog/xml-tree.cpp:731
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+msgctxt "Undo/XML Editor"
 msgid "Indent node"
 msgstr "Շարժել"
 
 #: ../src/ui/dialog/xml-tree.cpp:758
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+msgctxt "Undo/XML Editor"
 msgid "Unindent node"
 msgstr "Շարժել"
 
 #: ../src/ui/drag-and-drop.cpp:238
+#, fuzzy
+msgctxt "Undo"
 msgid "Drop color on gradient"
-msgstr ""
+msgstr "Ստեղծել պարույր"
 
+# Վերանվանել
 #: ../src/ui/drag-and-drop.cpp:278 ../src/ui/widget/selected-style.cpp:182
+#, fuzzy
+msgctxt "Undo"
 msgid "Drop color"
-msgstr ""
+msgstr "Վերանվանել անունը"
 
 #: ../src/ui/drag-and-drop.cpp:288
 msgid "Could not parse SVG data"
 msgstr ""
 
 #: ../src/ui/drag-and-drop.cpp:319
+msgctxt "Undo"
 msgid "Drop SVG"
 msgstr ""
 
 #: ../src/ui/drag-and-drop.cpp:334
+#, fuzzy
+msgctxt "Undo"
 msgid "Drop Symbol"
-msgstr ""
+msgstr "Վերանվանված շերտ"
 
 #: ../src/ui/drag-and-drop.cpp:351
+msgctxt "Undo"
 msgid "Drop bitmap image"
 msgstr ""
 
@@ -34020,8 +34499,10 @@ msgid "Replace"
 msgstr ""
 
 #: ../src/ui/knot/knot-holder.cpp:197
+#, fuzzy
+msgctxt "Undo"
 msgid "Change handle"
-msgstr ""
+msgstr "Անկյուն"
 
 #. TRANSLATORS: This refers to the pattern that's inside the object
 #: ../src/ui/knot/knot-holder.cpp:349
@@ -34508,12 +34989,13 @@ msgid "Adjust the <b>offset distance</b>"
 msgstr ""
 
 #: ../src/ui/shape-editor-knotholders.cpp:2440
+msgctxt "Undo"
 msgid "Modify textpath startOffset"
 msgstr ""
 
 #: ../src/ui/shape-editor-knotholders.cpp:2461
-#: ../src/ui/widget/textpath-popover.cpp:78
 #, fuzzy
+msgctxt "Undo"
 msgid "Change textpath side"
 msgstr "Ցյան Կանալ"
 
@@ -34566,18 +35048,21 @@ msgid "Select a filename for export"
 msgstr "Ընտրեք ֆայլի անուն արտածման համար"
 
 #: ../src/ui/tool/curve-drag-point.cpp:133
+#, fuzzy
+msgctxt "Undo"
 msgid "Drag curve"
-msgstr ""
+msgstr "Սկիզբ"
 
 # Վերանվանել
 #: ../src/ui/tool/curve-drag-point.cpp:177
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove segment"
 msgstr "Վերանվանել անունը"
 
 #: ../src/ui/tool/curve-drag-point.cpp:181
-#: ../src/ui/tool/multi-path-manipulator.cpp:318
 #, fuzzy
+msgctxt "Undo"
 msgid "Straighten segments"
 msgstr "Տարբերություն"
 
@@ -34624,107 +35109,6 @@ msgid ""
 "node, click to select (more: Alt, Shift, Ctrl+Alt)"
 msgstr ""
 
-#: ../src/ui/tool/multi-path-manipulator.cpp:310
-#, fuzzy
-msgid "Retract handles"
-msgstr "չկլորացված"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:310 ../src/ui/tool/node.cpp:374
-#: ../src/ui/tool/node.cpp:397
-msgid "Change node type"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:320
-msgid "Make segments curves"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:328
-#: ../src/ui/tool/multi-path-manipulator.cpp:342
-msgid "Add nodes"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:334
-msgid "Add extremum nodes"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:349
-#, fuzzy
-msgid "Duplicate nodes"
-msgstr "Թաքցնել շերտը"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:357
-#, fuzzy
-msgid "Copy nodes"
-msgstr "Դնել"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:420
-msgid "Join nodes"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:427
-msgid "Break nodes"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:442
-msgid "Delete nodes"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:807
-msgid "Move nodes"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:810
-msgid "Move nodes horizontally"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:814
-msgid "Move nodes vertically"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:818
-#: ../src/ui/tool/multi-path-manipulator.cpp:821
-msgid "Rotate nodes"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:825
-#: ../src/ui/tool/multi-path-manipulator.cpp:831
-msgid "Scale nodes uniformly"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:828
-msgid "Scale nodes"
-msgstr ""
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:835
-#, fuzzy
-msgid "Scale nodes horizontally"
-msgstr "Շարժել հորիզոնական"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:839
-#, fuzzy
-msgid "Scale nodes vertically"
-msgstr "Շարժել ուղղահայաց"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:843
-#, fuzzy
-msgid "Skew nodes horizontally"
-msgstr "Շարժել հորիզոնական"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:847
-#, fuzzy
-msgid "Skew nodes vertically"
-msgstr "Շարժել ուղղահայաց"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:851
-#, fuzzy
-msgid "Flip nodes horizontally"
-msgstr "Հորիզոնական շրջել"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:854
-#, fuzzy
-msgid "Flip nodes vertically"
-msgstr "Ուղղահայաց շրջել"
-
 #: ../src/ui/tool/node.cpp:336
 #, fuzzy
 msgid "Corner node handle"
@@ -34742,6 +35126,12 @@ msgstr ""
 #: ../src/ui/tool/node.cpp:342
 msgid "Auto-smooth node handle"
 msgstr ""
+
+#: ../src/ui/tool/node.cpp:374 ../src/ui/tool/node.cpp:397
+#, fuzzy
+msgctxt "Undo"
+msgid "Change node type"
+msgstr "Աղեղ` Փողել սկիզբ/վերջը"
 
 #: ../src/ui/tool/node.cpp:623
 #, fuzzy
@@ -34966,37 +35356,6 @@ msgstr "Դնել"
 msgid "Auto-smooth node"
 msgstr "Դնել"
 
-#: ../src/ui/tool/path-manipulator.cpp:277
-msgid "Add node"
-msgstr ""
-
-#: ../src/ui/tool/path-manipulator.cpp:951
-#, fuzzy
-msgid "Scale handle"
-msgstr "Ձգել"
-
-#: ../src/ui/tool/path-manipulator.cpp:975
-#, fuzzy
-msgid "Rotate handle"
-msgstr "չկլորացված"
-
-#: ../src/ui/tool/path-manipulator.cpp:1657 ../share/ui/dialog-xml.glade:61
-msgid "Delete node"
-msgstr ""
-
-#: ../src/ui/tool/path-manipulator.cpp:1665
-msgid "Cycle node type"
-msgstr ""
-
-#: ../src/ui/tool/path-manipulator.cpp:1680
-#, fuzzy
-msgid "Drag handle"
-msgstr "Անկյուն"
-
-#: ../src/ui/tool/path-manipulator.cpp:1689
-msgid "Retract handle"
-msgstr ""
-
 #: ../src/ui/tool/transform-handle-set.cpp:188
 #, fuzzy
 msgctxt "Transform handle tip"
@@ -35113,21 +35472,26 @@ msgid "<b>Rotation center</b>: drag to change the origin of transforms"
 msgstr ""
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:233
+msgctxt "Undo"
 msgid "Ellipse: Change radius"
 msgstr ""
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:270
+#, fuzzy
+#| msgid "Arc: Change start/end"
+msgctxt "Undo"
 msgid "Arc: Change start/end"
 msgstr "Աղեղ` Փողել սկիզբ/վերջը"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:318
 #, fuzzy
+msgctxt "Undo"
 msgid "Arc: Change arc type"
 msgstr "Աղեղ` Փողել սկիզբ/վերջը"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:365 ../src/ui/toolbar/rect-toolbar.cpp:275
 #: ../src/ui/toolbar/spiral-toolbar.cpp:204
-#: ../src/ui/toolbar/star-toolbar.cpp:438 ../share/ui/toolbar-arc.ui:32
+#: ../src/ui/toolbar/star-toolbar.cpp:441 ../share/ui/toolbar-arc.ui:32
 #: ../share/ui/toolbar-gradient.ui:16 ../share/ui/toolbar-mesh.ui:22
 #: ../share/ui/toolbar-rect.ui:30 ../share/ui/toolbar-spiral.ui:26
 #: ../share/ui/toolbar-star.ui:44
@@ -35136,12 +35500,8 @@ msgstr ""
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:365 ../src/ui/toolbar/rect-toolbar.cpp:275
 #: ../src/ui/toolbar/spiral-toolbar.cpp:204
-#: ../src/ui/toolbar/star-toolbar.cpp:438
+#: ../src/ui/toolbar/star-toolbar.cpp:441
 msgid "<b>Change:</b>"
-msgstr ""
-
-#: ../src/ui/toolbar/box3d-toolbar.cpp:181
-msgid "3D Box: Change perspective (angle of infinite axis)"
 msgstr ""
 
 #: ../src/ui/toolbar/calligraphy-toolbar.cpp:93
@@ -35297,26 +35657,6 @@ msgstr ""
 msgid "No preset"
 msgstr ""
 
-#: ../src/ui/toolbar/connector-toolbar.cpp:177
-msgid "Set connector type: orthogonal"
-msgstr ""
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:177
-msgid "Set connector type: polyline"
-msgstr ""
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:213
-msgid "Change connector curvature"
-msgstr ""
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:254
-msgid "Change connector spacing"
-msgstr ""
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:272
-msgid "Arrange connector network"
-msgstr ""
-
 #: ../src/ui/toolbar/eraser-toolbar.cpp:72
 #, fuzzy
 msgid "(no width)"
@@ -35349,19 +35689,24 @@ msgid "No stops in gradient"
 msgstr ""
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:481
+#, fuzzy
+msgctxt "Undo"
 msgid "Assign gradient to object"
-msgstr ""
+msgstr "Փնտրել տեքստային օբյեկտները"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:519
 #: ../src/ui/widget/gradient-editor.cpp:325
 #, fuzzy
+msgctxt "Undo"
 msgid "Set gradient repeat"
 msgstr "Գրադիենտ"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:616
 #: ../src/ui/widget/gradient-editor.cpp:448
+#, fuzzy
+msgctxt "Undo"
 msgid "Change gradient stop offset"
-msgstr ""
+msgstr "Բաժանում"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:884
 msgid "Multiple stops"
@@ -35432,6 +35777,7 @@ msgstr ""
 
 #: ../src/ui/toolbar/mesh-toolbar.cpp:381
 #, fuzzy
+msgctxt "Undo"
 msgid "Set mesh type"
 msgstr "Դնել տեքստի ոճը"
 
@@ -35448,6 +35794,7 @@ msgstr ""
 #: ../src/ui/toolbar/page-toolbar.cpp:160
 #: ../src/ui/toolbar/page-toolbar.cpp:319
 #, fuzzy
+msgctxt "Undo"
 msgid "Resize Page"
 msgstr "Ընտրվածք"
 
@@ -35459,17 +35806,20 @@ msgstr "Տեքստ` Փոխել դիրքը"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:249
 #, fuzzy
+msgctxt "Undo"
 msgid "Relabel Page"
 msgstr "Հարաբերական շարժում"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:263
 #, fuzzy
+msgctxt "Undo"
 msgid "Edit page bleed"
 msgstr "Դնել տեքստի ոճը"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:278
 #: ../src/ui/toolbar/page-toolbar.cpp:296
 #, fuzzy
+msgctxt "Undo"
 msgid "Edit page margin"
 msgstr "Ձախ անկյուն"
 
@@ -35541,12 +35891,16 @@ msgid "not rounded"
 msgstr "չկլորացված"
 
 #: ../src/ui/toolbar/rect-toolbar.cpp:231
+#, fuzzy
+msgctxt "Undo"
 msgid "Change rectangle"
-msgstr ""
+msgstr "Ցյան Կանալ"
 
 #: ../src/ui/toolbar/select-toolbar.cpp:279
+#, fuzzy
+msgctxt "Undo"
 msgid "Transform by toolbar"
-msgstr ""
+msgstr "Քչացնել Հագեցումը (Saturation)"
 
 #: ../src/ui/toolbar/select-toolbar.cpp:386
 msgid "Now <b>stroke width</b> is <b>scaled</b> when objects are scaled."
@@ -35637,8 +35991,11 @@ msgid "starts near edge"
 msgstr ""
 
 #: ../src/ui/toolbar/spiral-toolbar.cpp:174
+#, fuzzy
+#| msgid "Create spiral"
+msgctxt "Undo"
 msgid "Change spiral"
-msgstr ""
+msgstr "Ստեղծել պարույր"
 
 #: ../src/ui/toolbar/spray-toolbar.cpp:93
 msgid "(narrow spray)"
@@ -35781,32 +36138,48 @@ msgstr ""
 msgid "strongly randomized"
 msgstr ""
 
-#: ../src/ui/toolbar/star-toolbar.cpp:237
-msgid "Make polygon"
-msgstr ""
-
-#: ../src/ui/toolbar/star-toolbar.cpp:237
-msgid "Make star"
-msgstr ""
-
-#: ../src/ui/toolbar/star-toolbar.cpp:270
-msgid "Star: Change number of corners"
-msgstr ""
-
-#: ../src/ui/toolbar/star-toolbar.cpp:310
-msgid "Star: Change spoke ratio"
-msgstr ""
-
-#: ../src/ui/toolbar/star-toolbar.cpp:339
-msgid "Star: Change rounding"
-msgstr ""
-
-#: ../src/ui/toolbar/star-toolbar.cpp:368
-msgid "Star: Change randomization"
-msgstr ""
-
-#: ../src/ui/toolbar/star-toolbar.cpp:416
+#: ../src/ui/toolbar/star-toolbar.cpp:239
 #, fuzzy
+msgctxt "Undo"
+msgid "Make polygon"
+msgstr "Դառձնել Թավ (Բոլդ)"
+
+#: ../src/ui/toolbar/star-toolbar.cpp:239
+#, fuzzy
+#| msgid "Make italic"
+msgctxt "Undo"
+msgid "Make star"
+msgstr "Դառձնել Շեղատառ"
+
+#: ../src/ui/toolbar/star-toolbar.cpp:273
+#, fuzzy
+msgctxt "Undo"
+msgid "Star: Change number of corners"
+msgstr "Սյուների քանակը"
+
+#: ../src/ui/toolbar/star-toolbar.cpp:313
+#, fuzzy
+#| msgid "Text: Change orientation"
+msgctxt "Undo"
+msgid "Star: Change spoke ratio"
+msgstr "Տեքստ` Փոխել դիրքը"
+
+#: ../src/ui/toolbar/star-toolbar.cpp:342
+#, fuzzy
+msgctxt "Undo"
+msgid "Star: Change rounding"
+msgstr "Տեքստ` Փոխել դիրքը"
+
+#: ../src/ui/toolbar/star-toolbar.cpp:371
+#, fuzzy
+#| msgid "Text: Change orientation"
+msgctxt "Undo"
+msgid "Star: Change randomization"
+msgstr "Տեքստ` Փոխել դիրքը"
+
+#: ../src/ui/toolbar/star-toolbar.cpp:419
+#, fuzzy
+msgctxt "Undo"
 msgid "Star: Reset to defaults"
 msgstr "Համակարգ"
 
@@ -35857,7 +36230,7 @@ msgid "Font style"
 msgstr "Ֆոնտի չափը"
 
 #: ../src/ui/toolbar/text-toolbar.cpp:303
-#: ../src/ui/toolbar/text-toolbar.cpp:1575
+#: ../src/ui/toolbar/text-toolbar.cpp:1569
 #: ../src/ui/widget/font-selector.cpp:38 ../src/ui/widget/font-selector.cpp:232
 #: ../share/ui/font-list.glade:418 ../share/ui/font-list.glade:620
 #: ../share/ui/object-attributes.glade:768
@@ -35870,73 +36243,97 @@ msgstr "Ֆոնտի չափը`"
 msgid "Font Size"
 msgstr "Ֆոնտի չափը"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:507
+#: ../src/ui/toolbar/text-toolbar.cpp:503
+#, fuzzy
+#| msgid "Text: Change font family"
+msgctxt "Undo"
 msgid "Text: Change font family"
 msgstr "Տեքստ` Փոխել ֆոնտը"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:571
+#: ../src/ui/toolbar/text-toolbar.cpp:567
+#, fuzzy
+#| msgid "Text: Change font size"
+msgctxt "Undo"
 msgid "Text: Change font size"
 msgstr "Տեքստ` Փոխել ֆոնտի չափը"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:602
+#: ../src/ui/toolbar/text-toolbar.cpp:596
+#, fuzzy
+#| msgid "Text: Change font style"
+msgctxt "Undo"
 msgid "Text: Change font style"
 msgstr "Տեքստ` Փոխել տառերի ձևը"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:680
-msgid "Text: Change superscript or subscript"
-msgstr ""
-
-#: ../src/ui/toolbar/text-toolbar.cpp:842
+#: ../src/ui/toolbar/text-toolbar.cpp:674
 #, fuzzy
+msgctxt "Undo"
+msgid "Text: Change superscript or subscript"
+msgstr "Տեքստ` Փոխել "
+
+#: ../src/ui/toolbar/text-toolbar.cpp:836
+#, fuzzy
+msgctxt "Undo"
 msgid "Text: Change alignment"
 msgstr "Տեքստ` Փոխել "
 
-#: ../src/ui/toolbar/text-toolbar.cpp:876
+#: ../src/ui/toolbar/text-toolbar.cpp:870
 #, fuzzy
+msgctxt "Undo"
 msgid "Text: Change writing mode"
 msgstr "Տեքստ` Փոխել դիրքը"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:911
+#: ../src/ui/toolbar/text-toolbar.cpp:905
+#, fuzzy
+#| msgid "Text: Change orientation"
+msgctxt "Undo"
 msgid "Text: Change orientation"
 msgstr "Տեքստ` Փոխել դիրքը"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:942
+#: ../src/ui/toolbar/text-toolbar.cpp:936
 #, fuzzy
+msgctxt "Undo"
 msgid "Text: Change direction"
 msgstr "Տեքստ` Փոխել դիրքը"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1036
+#: ../src/ui/toolbar/text-toolbar.cpp:1030
 #, fuzzy
+msgctxt "Undo"
 msgid "Text: Change line-height"
 msgstr "Տեքստ` Փոխել "
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1254
+#: ../src/ui/toolbar/text-toolbar.cpp:1248
 #, fuzzy
+msgctxt "Undo"
 msgid "Text: Change line-height unit"
 msgstr "Տեքստ` Փոխել "
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1294
+#: ../src/ui/toolbar/text-toolbar.cpp:1288
 #, fuzzy
+msgctxt "Undo"
 msgid "Text: Change word-spacing"
 msgstr "Տեքստ` Փոխել դիրքը"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1319
+#: ../src/ui/toolbar/text-toolbar.cpp:1313
 #, fuzzy
+msgctxt "Undo"
 msgid "Text: Change letter-spacing"
 msgstr "Տեքստ` Փոխել դիրքը"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1349
+#: ../src/ui/toolbar/text-toolbar.cpp:1343
 #, fuzzy
+msgctxt "Undo"
 msgid "Text: Change dx (kern)"
 msgstr "Տեքստ` Փոխել ֆոնտի չափը"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1377
+#: ../src/ui/toolbar/text-toolbar.cpp:1371
 #, fuzzy
+msgctxt "Undo"
 msgid "Text: Change dy"
 msgstr "Տեքստ` Փոխել տառերի ձևը"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1405
+#: ../src/ui/toolbar/text-toolbar.cpp:1399
 #, fuzzy
+msgctxt "Undo"
 msgid "Text: Change rotate"
 msgstr "Տեքստ` Փոխել տառերի ձևը"
 
@@ -36018,8 +36415,17 @@ msgstr ""
 "հարաբերությամբ; <b>Shift</b>-ով սկզբնակետի շուրջ գծելու համար"
 
 #: ../src/ui/tools/arc-tool.cpp:391
+#, fuzzy
+#| msgid "Create ellipse"
+msgctxt "Undo"
 msgid "Create ellipse"
 msgstr "Գծել էլիպս"
+
+#: ../src/ui/tools/booleans-tool.cpp:107
+#, fuzzy
+msgctxt "Undo"
+msgid "Built Shapes"
+msgstr "Աստղեր"
 
 #: ../src/ui/tools/booleans-tool.cpp:116
 msgid "You must select some objects to use the Shape Builder tool."
@@ -36032,6 +36438,7 @@ msgstr ""
 #: ../src/ui/tools/box3d-tool.cpp:296 ../src/ui/tools/box3d-tool.cpp:302
 #: ../src/ui/tools/box3d-tool.cpp:308 ../src/ui/tools/box3d-tool.cpp:314
 #: ../src/ui/tools/box3d-tool.cpp:320 ../src/ui/tools/box3d-tool.cpp:326
+msgctxt "Undo"
 msgid "Change perspective (angle of PLs)"
 msgstr ""
 
@@ -36041,6 +36448,7 @@ msgstr ""
 
 #: ../src/ui/tools/box3d-tool.cpp:506
 #, fuzzy
+msgctxt "Undo"
 msgid "Create 3D box"
 msgstr "Հեղինակ"
 
@@ -36066,6 +36474,7 @@ msgid "<b>Drawing</b> a calligraphic stroke"
 msgstr ""
 
 #: ../src/ui/tools/calligraphic-tool.cpp:883
+msgctxt "Undo"
 msgid "Draw calligraphic stroke"
 msgstr ""
 
@@ -36078,12 +36487,16 @@ msgid "Connector endpoint drag cancelled."
 msgstr ""
 
 #: ../src/ui/tools/connector-tool.cpp:712
+#, fuzzy
+msgctxt "Undo"
 msgid "Reroute connector"
-msgstr ""
+msgstr "Կենտրոն"
 
 #: ../src/ui/tools/connector-tool.cpp:856
+#, fuzzy
+msgctxt "Undo"
 msgid "Create connector"
-msgstr ""
+msgstr "Կենտրոն"
 
 #: ../src/ui/tools/connector-tool.cpp:874
 msgid "Finishing connector"
@@ -36101,17 +36514,24 @@ msgstr ""
 msgid "Select <b>at least one non-connector object</b>."
 msgstr ""
 
-#: ../src/ui/tools/connector-tool.cpp:1232 ../share/ui/toolbar-connector.ui:30
+#: ../src/ui/tools/connector-tool.cpp:1232
+#, fuzzy
+msgctxt "Undo"
 msgid "Make connectors avoid selected objects"
-msgstr ""
+msgstr "Խմբավորել ընտրված օբյեկտները"
 
-#: ../src/ui/tools/connector-tool.cpp:1233 ../share/ui/toolbar-connector.ui:45
+#: ../src/ui/tools/connector-tool.cpp:1233
+#, fuzzy
+msgctxt "Undo"
 msgid "Make connectors ignore selected objects"
-msgstr ""
+msgstr "Խմբավորել ընտրված օբյեկտները"
 
+# Վերանվանել
 #: ../src/ui/tools/dropper-tool.cpp:271
+#, fuzzy
+msgctxt "Undo"
 msgid "Set picked color"
-msgstr ""
+msgstr "Վերանվանել անունը"
 
 #: ../src/ui/tools/dropper-tool.cpp:313
 #, c-format
@@ -36143,8 +36563,10 @@ msgid "<b>Drawing</b> an eraser stroke"
 msgstr ""
 
 #: ../src/ui/tools/eraser-tool.cpp:426
+#, fuzzy
+msgctxt "Undo"
 msgid "Draw eraser stroke"
-msgstr ""
+msgstr "Աստղեր"
 
 #: ../src/ui/tools/eraser-tool.cpp:740
 #, fuzzy
@@ -36218,13 +36640,18 @@ msgid ""
 "fill all of the area, undo, zoom out, and fill again."
 msgstr ""
 
+# Վերանվանել
 #: ../src/ui/tools/flood-tool.cpp:1004 ../src/ui/tools/flood-tool.cpp:1131
+#, fuzzy
+msgctxt "Undo"
 msgid "Fill bounded area"
-msgstr ""
+msgstr "Վերանվանել անունը"
 
 #: ../src/ui/tools/flood-tool.cpp:1021
+#, fuzzy
+msgctxt "Undo"
 msgid "Set style on object"
-msgstr ""
+msgstr "Փնտրել տեքստային օբյեկտները"
 
 #: ../src/ui/tools/flood-tool.cpp:1063
 msgid "<b>Draw over</b> areas to add to fill, hold <b>Alt</b> for touch fill"
@@ -36239,8 +36666,10 @@ msgid "Closing path."
 msgstr ""
 
 #: ../src/ui/tools/freehand-base.cpp:797
+#, fuzzy
+msgctxt "Undo"
 msgid "Draw path"
-msgstr ""
+msgstr "Հանել ողղի էֆեկտ"
 
 #: ../src/ui/tools/freehand-base.cpp:929
 msgid "Creating single dot"
@@ -36248,6 +36677,7 @@ msgstr ""
 
 #: ../src/ui/tools/freehand-base.cpp:930
 #, fuzzy
+msgctxt "Undo"
 msgid "Create single dot"
 msgstr "Նոր ցանց"
 
@@ -36302,12 +36732,16 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: ../src/ui/tools/gradient-tool.cpp:387
+#, fuzzy
+msgctxt "Undo"
 msgid "Simplify gradient"
-msgstr ""
+msgstr "Շառավղային գրադիենտ"
 
 #: ../src/ui/tools/gradient-tool.cpp:437
+#, fuzzy
+msgctxt "Undo"
 msgid "Create default gradient"
-msgstr ""
+msgstr "Ստեղծել պարույր"
 
 #: ../src/ui/tools/gradient-tool.cpp:480 ../src/ui/tools/mesh-tool.cpp:551
 msgid "<b>Draw around</b> handles to select them"
@@ -36354,19 +36788,23 @@ msgid "Base"
 msgstr ""
 
 #: ../src/ui/tools/measure-tool.cpp:675
+msgctxt "Undo"
 msgid "Add guides from measure tool"
 msgstr ""
 
 #: ../src/ui/tools/measure-tool.cpp:690
+msgctxt "Undo"
 msgid "Keep last measure on the canvas, for reference"
 msgstr ""
 
 #: ../src/ui/tools/measure-tool.cpp:709
 #, fuzzy
+msgctxt "Undo"
 msgid "Convert measure to items"
 msgstr "Ստեղծել պարույր"
 
 #: ../src/ui/tools/measure-tool.cpp:752
+msgctxt "Undo"
 msgid "Add global measure line"
 msgstr ""
 
@@ -36484,43 +36922,53 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: ../src/ui/tools/mesh-tool.cpp:225
+msgctxt "Undo"
 msgid "Split mesh row/column"
 msgstr ""
 
 #: ../src/ui/tools/mesh-tool.cpp:312
+#, fuzzy
+msgctxt "Undo"
 msgid "Toggled mesh path type."
-msgstr ""
+msgstr "Դնել տեքստի ոճը"
 
 #: ../src/ui/tools/mesh-tool.cpp:317
+msgctxt "Undo"
 msgid "Approximated arc for mesh side."
 msgstr ""
 
 #: ../src/ui/tools/mesh-tool.cpp:322
+msgctxt "Undo"
 msgid "Toggled mesh tensors."
 msgstr ""
 
 #: ../src/ui/tools/mesh-tool.cpp:327
 #, fuzzy
+msgctxt "Undo"
 msgid "Smoothed mesh corner color."
 msgstr "Դնել"
 
 #: ../src/ui/tools/mesh-tool.cpp:332
 #, fuzzy
+msgctxt "Undo"
 msgid "Picked mesh corner color."
 msgstr "ՎԵրցնել գույնի Երանգը"
 
 #: ../src/ui/tools/mesh-tool.cpp:337
 #, fuzzy
+msgctxt "Undo"
 msgid "Inserted new row or column."
 msgstr "Սյուների քանակը"
 
 #: ../src/ui/tools/mesh-tool.cpp:399
 #, fuzzy
+msgctxt "Undo"
 msgid "Fit mesh inside bounding box"
 msgstr "Ոչ մի օբյեկտ չի գտնվել"
 
 #: ../src/ui/tools/mesh-tool.cpp:879
 #, fuzzy
+msgctxt "Undo"
 msgid "Create mesh"
 msgstr "Գծել էլիպս"
 
@@ -36596,7 +37044,7 @@ msgctxt "Node tool tip"
 msgid "Drag to select objects to edit"
 msgstr "Խմբավորել ընտրված օբյեկտները"
 
-#: ../src/ui/tools/pages-tool.cpp:54 ../src/ui/tools/pages-tool.cpp:260
+#: ../src/ui/tools/pages-tool.cpp:54
 msgid "Resize page"
 msgstr ""
 
@@ -36612,8 +37060,33 @@ msgstr "Ուղղայաց տեքստ"
 
 #: ../src/ui/tools/pages-tool.cpp:234
 #, fuzzy
+msgctxt "Undo"
 msgid "Move page offset"
 msgstr "Ուղղայաց տեքստ"
+
+#: ../src/ui/tools/pages-tool.cpp:260
+#, fuzzy
+msgctxt "Undo"
+msgid "Resize page"
+msgstr "Ընտրվածք"
+
+#: ../src/ui/tools/pages-tool.cpp:295
+#, fuzzy
+msgctxt "Undo"
+msgid "Adjust page margin"
+msgstr "Ձախ անկյուն"
+
+#: ../src/ui/tools/pages-tool.cpp:412
+#, fuzzy
+msgctxt "Undo"
+msgid "Move page position"
+msgstr "Ուղղայաց տեքստ"
+
+#: ../src/ui/tools/pages-tool.cpp:416
+#, fuzzy
+msgctxt "Undo"
+msgid "Create new drawn page"
+msgstr "Ստեղծել նոր շերտ"
 
 #: ../src/ui/tools/pen-tool.cpp:146 ../src/ui/tools/pencil-tool.cpp:482
 msgid "Drawing cancelled"
@@ -36792,8 +37265,10 @@ msgstr ""
 "հարաբերությամբ; <b>Shift</b>-ով սկզբնակետի շուրջ գծելու համար"
 
 #: ../src/ui/tools/rect-tool.cpp:391
+#, fuzzy
+msgctxt "Undo"
 msgid "Create rectangle"
-msgstr ""
+msgstr "Ստեղծել պարույր"
 
 #: ../src/ui/tools/select-tool.cpp:65
 #, fuzzy, c-format
@@ -36922,6 +37397,9 @@ msgstr ""
 "հարաբերությամբ; <b>Shift</b>-ով սկզբնակետի շուրջ գծելու համար"
 
 #: ../src/ui/tools/spiral-tool.cpp:344
+#, fuzzy
+#| msgid "Create spiral"
+msgctxt "Undo"
 msgid "Create spiral"
 msgstr "Ստեղծել պարույր"
 
@@ -36964,17 +37442,21 @@ msgstr ""
 
 #: ../src/ui/tools/spray-tool.cpp:1300
 #, fuzzy
+msgctxt "Undo"
 msgid "Spray with copies"
 msgstr "Պտտել պիքսելներով"
 
 #: ../src/ui/tools/spray-tool.cpp:1303
 #, fuzzy
+msgctxt "Undo"
 msgid "Spray with clones"
 msgstr "Փնտրել կրկնվողները"
 
 #: ../src/ui/tools/spray-tool.cpp:1306
+#, fuzzy
+msgctxt "Undo"
 msgid "Spray in single path"
-msgstr ""
+msgstr "Նոր ցանց"
 
 #: ../src/ui/tools/star-tool.cpp:210
 msgid "<b>Ctrl</b>: snap angle; keep rays radial"
@@ -36993,20 +37475,33 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/tools/star-tool.cpp:357
+#, fuzzy
+#| msgid "Create spiral"
+msgctxt "Undo"
 msgid "Create star"
-msgstr ""
+msgstr "Ստեղծել պարույր"
+
+#: ../src/ui/tools/text-tool.cpp:165
+#, fuzzy
+msgctxt "Undo"
+msgid "Delete text"
+msgstr "Նմու_շ"
 
 #: ../src/ui/tools/text-tool.cpp:277
+#, fuzzy
+msgctxt "Undo"
 msgid "Create text"
-msgstr ""
+msgstr "Ձգել"
 
 #: ../src/ui/tools/text-tool.cpp:299
 msgid "Non-printable character"
 msgstr ""
 
 #: ../src/ui/tools/text-tool.cpp:317
+#, fuzzy
+msgctxt "Undo"
 msgid "Insert Unicode character"
-msgstr ""
+msgstr "Տողամեջ`"
 
 #: ../src/ui/tools/text-tool.cpp:349
 #, c-format
@@ -37037,8 +37532,10 @@ msgid "Flowed text is created."
 msgstr ""
 
 #: ../src/ui/tools/text-tool.cpp:571
+#, fuzzy
+msgctxt "Undo"
 msgid "Create flowed text"
-msgstr ""
+msgstr "Ստեղծել պարույր"
 
 #: ../src/ui/tools/text-tool.cpp:574
 msgid ""
@@ -37055,69 +37552,104 @@ msgid "No-break space"
 msgstr "Չընդհատող բացատ"
 
 #: ../src/ui/tools/text-tool.cpp:710
+#, fuzzy
+#| msgid "Insert no-break space"
+msgctxt "Undo"
 msgid "Insert no-break space"
 msgstr "Գրել չընդհատող բացատ"
 
 #: ../src/ui/tools/text-tool.cpp:759
 #, fuzzy
+msgctxt "Undo"
 msgid "Make bold"
 msgstr "Դառձնել Թավ (Բոլդ)"
 
 #: ../src/ui/tools/text-tool.cpp:789
+#, fuzzy
+#| msgid "Make italic"
+msgctxt "Undo"
 msgid "Make italic"
 msgstr "Դառձնել Շեղատառ"
 
 #: ../src/ui/tools/text-tool.cpp:832
+#, fuzzy
+#| msgid "New line"
+msgctxt "Undo"
 msgid "New line"
 msgstr "Նոր տող"
 
 #: ../src/ui/tools/text-tool.cpp:874
+#, fuzzy
+#| msgid "No-break space"
+msgctxt "Undo"
 msgid "Backspace"
-msgstr ""
+msgstr "Չընդհատող բացատ"
 
 #: ../src/ui/tools/text-tool.cpp:927
+#, fuzzy
+msgctxt "Undo"
 msgid "Kern to the left"
-msgstr ""
+msgstr "Երկարություն`"
 
 #: ../src/ui/tools/text-tool.cpp:954
+#, fuzzy
+msgctxt "Undo"
 msgid "Kern to the right"
-msgstr ""
+msgstr "Երկարության միավոր"
 
 #: ../src/ui/tools/text-tool.cpp:981
+#, fuzzy
+msgctxt "Undo"
 msgid "Kern up"
-msgstr ""
+msgstr "Անունը`"
 
 #: ../src/ui/tools/text-tool.cpp:1008
+#, fuzzy
+msgctxt "Undo"
 msgid "Kern down"
-msgstr ""
+msgstr "Արժեք"
 
 #: ../src/ui/tools/text-tool.cpp:1092
-msgid "Rotate counterclockwise"
-msgstr ""
+#, fuzzy
+msgctxt "Undo"
+msgid "Rotate counter-clockwise"
+msgstr "Պտտել ընտրվածը _90°-ով ժամսլաքին հակառակ"
 
 #: ../src/ui/tools/text-tool.cpp:1113
+#, fuzzy
+msgctxt "Undo"
 msgid "Rotate clockwise"
-msgstr ""
+msgstr "Ժամսլաքով պտույտ"
 
 #: ../src/ui/tools/text-tool.cpp:1131
+#, fuzzy
+msgctxt "Undo"
 msgid "Contract line spacing"
-msgstr ""
+msgstr "Տողամեջ`"
 
 #: ../src/ui/tools/text-tool.cpp:1138
+#, fuzzy
+msgctxt "Undo"
 msgid "Contract letter spacing"
-msgstr ""
+msgstr "Տողամեջ`"
 
 #: ../src/ui/tools/text-tool.cpp:1157
+#, fuzzy
+msgctxt "Undo"
 msgid "Expand line spacing"
-msgstr ""
+msgstr "Տեքստ` Փոխել դիրքը"
 
 #: ../src/ui/tools/text-tool.cpp:1164
+#, fuzzy
+msgctxt "Undo"
 msgid "Expand letter spacing"
-msgstr ""
+msgstr "Տողամեջ`"
 
 #: ../src/ui/tools/text-tool.cpp:1299
+#, fuzzy
+msgctxt "Undo"
 msgid "Paste text"
-msgstr ""
+msgstr "Անթափանցիկություն"
 
 #: ../src/ui/tools/text-tool.cpp:1584
 #, c-format
@@ -37353,58 +37885,79 @@ msgid "<b>Nothing selected!</b> Select objects to tweak."
 msgstr ""
 
 #: ../src/ui/tools/tweak-tool.cpp:1102
+#, fuzzy
+msgctxt "Undo"
 msgid "Move tweak"
-msgstr ""
+msgstr "Պտտել"
 
 #: ../src/ui/tools/tweak-tool.cpp:1105
+#, fuzzy
+msgctxt "Undo"
 msgid "Move in/out tweak"
-msgstr ""
+msgstr "Հանել ողղի էֆեկտ"
 
 #: ../src/ui/tools/tweak-tool.cpp:1108
+#, fuzzy
+msgctxt "Undo"
 msgid "Move jitter tweak"
-msgstr ""
+msgstr "Պտտել"
 
 #: ../src/ui/tools/tweak-tool.cpp:1111
 #, fuzzy
+msgctxt "Undo"
 msgid "Scale tweak"
 msgstr "Ձգել"
 
 #: ../src/ui/tools/tweak-tool.cpp:1114
 #, fuzzy
+msgctxt "Undo"
 msgid "Rotate tweak"
 msgstr "Պտտել"
 
 #: ../src/ui/tools/tweak-tool.cpp:1117
+#, fuzzy
+msgctxt "Undo"
 msgid "Duplicate/delete tweak"
-msgstr ""
+msgstr "Թաքցնել շերտը"
 
 #: ../src/ui/tools/tweak-tool.cpp:1120
+msgctxt "Undo"
 msgid "Push path tweak"
 msgstr ""
 
 #: ../src/ui/tools/tweak-tool.cpp:1123
+msgctxt "Undo"
 msgid "Shrink/grow path tweak"
 msgstr ""
 
 #: ../src/ui/tools/tweak-tool.cpp:1126
+msgctxt "Undo"
 msgid "Attract/repel path tweak"
 msgstr ""
 
 #: ../src/ui/tools/tweak-tool.cpp:1129
+#, fuzzy
+msgctxt "Undo"
 msgid "Roughen path tweak"
-msgstr ""
+msgstr "Պտտել"
 
 #: ../src/ui/tools/tweak-tool.cpp:1132
+#, fuzzy
+msgctxt "Undo"
 msgid "Color paint tweak"
-msgstr ""
+msgstr "Գունային Մատրից"
 
 #: ../src/ui/tools/tweak-tool.cpp:1135
+#, fuzzy
+msgctxt "Undo"
 msgid "Color jitter tweak"
-msgstr ""
+msgstr "Պտտել"
 
 #: ../src/ui/tools/tweak-tool.cpp:1138
+#, fuzzy
+msgctxt "Undo"
 msgid "Blur tweak"
-msgstr ""
+msgstr "Բոլոր տիպերը"
 
 #: ../src/ui/widget/canvas-grid.cpp:99
 #, fuzzy
@@ -37427,8 +37980,11 @@ msgid "Display options"
 msgstr "Ցանցի _միվորը`"
 
 #: ../src/ui/widget/canvas-grid.cpp:657
+#, fuzzy
+#| msgid "Create new grid"
+msgctxt "Undo"
 msgid "Create guide"
-msgstr ""
+msgstr "Նոր ցանց"
 
 #: ../src/ui/widget/color-entry.cpp:39
 #, fuzzy
@@ -37530,6 +38086,12 @@ msgstr ""
 msgid "Select a template"
 msgstr "Ընտրել ներմուծվող ֆայլը"
 
+#: ../src/ui/widget/entity-entry.cpp:129 ../src/ui/widget/entity-entry.cpp:203
+#, fuzzy
+msgctxt "Undo"
+msgid "Document metadata updated"
+msgstr "Աշխատանքը պահպանված է"
+
 #: ../src/ui/widget/export-lists.cpp:156
 #, fuzzy
 msgid "Add Export"
@@ -37543,82 +38105,6 @@ msgstr ""
 #, fuzzy
 msgid "Format"
 msgstr "_Արտածել"
-
-#: ../src/ui/widget/fill-style.cpp:306 ../src/ui/widget/paint-attribute.cpp:316
-msgid "Change fill rule"
-msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:379 ../src/ui/widget/fill-style.cpp:458
-#: ../src/ui/widget/paint-attribute.cpp:352
-msgid "Set fill color"
-msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:379 ../src/ui/widget/fill-style.cpp:458
-#: ../src/ui/widget/paint-attribute.cpp:352
-msgid "Set stroke color"
-msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:449 ../src/ui/widget/paint-attribute.cpp:304
-#: ../src/ui/widget/selected-style.cpp:282
-msgid "Remove fill"
-msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:449 ../src/ui/widget/paint-attribute.cpp:304
-#: ../src/ui/widget/selected-style.cpp:290
-msgid "Remove stroke"
-msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:532 ../src/ui/widget/paint-attribute.cpp:394
-msgid "Set gradient on fill"
-msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:532 ../src/ui/widget/paint-attribute.cpp:394
-msgid "Set gradient on stroke"
-msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:628 ../src/ui/widget/paint-attribute.cpp:406
-#, fuzzy
-msgid "Set mesh on fill"
-msgstr "Նկարներ"
-
-#: ../src/ui/widget/fill-style.cpp:628 ../src/ui/widget/paint-attribute.cpp:406
-#, fuzzy
-msgid "Set mesh on stroke"
-msgstr "Դնել տեքստի ոճը"
-
-#: ../src/ui/widget/fill-style.cpp:748 ../src/ui/widget/paint-attribute.cpp:370
-#: ../src/ui/widget/paint-attribute.cpp:382
-msgid "Set pattern on fill"
-msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:748 ../src/ui/widget/paint-attribute.cpp:370
-#: ../src/ui/widget/paint-attribute.cpp:382
-msgid "Set pattern on stroke"
-msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:781 ../src/ui/widget/paint-attribute.cpp:467
-#: ../src/ui/widget/selected-style.cpp:67
-#: ../src/ui/widget/selected-style.cpp:298
-#: ../src/ui/widget/style-swatch.cpp:250
-msgid "Unset fill"
-msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:781 ../src/ui/widget/paint-attribute.cpp:467
-#: ../src/ui/widget/selected-style.cpp:68
-#: ../src/ui/widget/selected-style.cpp:314
-#: ../src/ui/widget/style-swatch.cpp:250
-msgid "Unset stroke"
-msgstr ""
-
-#: ../src/ui/widget/fill-style.cpp:790
-#, fuzzy
-msgid "Set fill"
-msgstr "_Փակել"
-
-#: ../src/ui/widget/fill-style.cpp:790
-#, fuzzy
-msgid "Set stroke"
-msgstr "Աստղեր"
 
 #: ../src/ui/widget/filter-effect-chooser.cpp:26
 #, fuzzy
@@ -38827,7 +39313,14 @@ msgstr "Ընտրվածք"
 
 #: ../src/ui/widget/gradient-editor.cpp:301
 #, fuzzy
+msgctxt "Undo"
 msgid "Rotate gradient"
+msgstr "Գծային գրադիենտ"
+
+#: ../src/ui/widget/gradient-editor.cpp:310
+#, fuzzy
+msgctxt "Undo"
+msgid "Reverse gradient"
 msgstr "Գծային գրադիենտ"
 
 #: ../src/ui/widget/gradient-selector.cpp:63
@@ -38850,6 +39343,12 @@ msgstr "Գծային գրադիենտ"
 msgid "Edit gradient"
 msgstr "Շառավղային գրադիենտ"
 
+#: ../src/ui/widget/gradient-selector.cpp:152
+#: ../share/ui/dialog-swatches.glade:129
+#, fuzzy
+msgid "Delete swatch"
+msgstr "Նմու_շ"
+
 #: ../src/ui/widget/gradient-selector.cpp:176
 #: ../src/ui/widget/paint-selector.cpp:154
 #, fuzzy
@@ -38858,6 +39357,7 @@ msgstr "Դնել"
 
 #: ../src/ui/widget/gradient-selector.cpp:210
 #, fuzzy
+msgctxt "Undo"
 msgid "Rename gradient"
 msgstr "Գծային գրադիենտ"
 
@@ -38881,26 +39381,31 @@ msgstr "Ցյան Կանալ"
 
 #: ../src/ui/widget/image-properties.cpp:74
 #, fuzzy
+msgctxt "Undo"
 msgid "Change image"
 msgstr "Ցյան Կանալ"
 
 #: ../src/ui/widget/image-properties.cpp:88
 #, fuzzy
+msgctxt "Undo"
 msgid "Set image rendering option"
 msgstr "Դնել օբյեկտի նկարագիրը"
 
 #: ../src/ui/widget/image-properties.cpp:96
 #, fuzzy
+msgctxt "Undo"
 msgid "Preserve image aspect ratio"
 msgstr "Ընտրվածք"
 
 #: ../src/ui/widget/image-properties.cpp:145
 #, fuzzy
+msgctxt "Undo"
 msgid "Embed image"
 msgstr "Նկարներ"
 
 #: ../src/ui/widget/image-properties.cpp:159
 #, fuzzy
+msgctxt "Undo"
 msgid "Set image DPI"
 msgstr "Նկարներ"
 
@@ -38939,20 +39444,26 @@ msgstr "Փակել կամ բացել ընթացիկ շերտը"
 
 #: ../src/ui/widget/layer-selector.cpp:208
 #, fuzzy
+msgctxt "Undo"
 msgid "Lock layer"
 msgstr "Արգելել շերտի խմբագրումը"
 
 #: ../src/ui/widget/layer-selector.cpp:208
 #, fuzzy
+msgctxt "Undo"
 msgid "Unlock layer"
 msgstr "Թույլ տալ խմբագրումը"
 
 #: ../src/ui/widget/layer-selector.cpp:217
+#, fuzzy
+#| msgid "Hide layer"
+msgctxt "Undo"
 msgid "Hide layer"
 msgstr "Թաքցնել շերտը"
 
 #: ../src/ui/widget/layer-selector.cpp:217
 #, fuzzy
+msgctxt "Undo"
 msgid "Unhide layer"
 msgstr "Ցույց տալ թաքնաված շերտը"
 
@@ -38968,6 +39479,7 @@ msgstr "Ֆայլ"
 
 #: ../src/ui/widget/licensor.cpp:71
 #, fuzzy
+msgctxt "Undo"
 msgid "Document license updated"
 msgstr "Աշխատանքը պահպանված է"
 
@@ -39042,15 +39554,6 @@ msgstr "ՎԵրցնել գույնի Հագեցվածությւոնը"
 msgid "lock hue angles for colors set"
 msgstr ""
 
-#: ../src/ui/widget/object-composite-settings.cpp:124
-msgid "Change blur/blend filter"
-msgstr ""
-
-#: ../src/ui/widget/object-composite-settings.cpp:185
-#, fuzzy
-msgid "Change isolation"
-msgstr "Տեքստ` Փոխել դիրքը"
-
 #. TRANSLATORS: "US" is an abbreviation for United States.
 #: ../src/ui/widget/page-properties.cpp:55
 #, fuzzy
@@ -39071,6 +39574,11 @@ msgstr "Ֆայլ"
 #: ../src/ui/widget/page-properties.cpp:150
 msgid "Border and shadow color"
 msgstr ""
+
+#: ../src/ui/widget/page-properties.cpp:151
+#, fuzzy
+msgid "Desk color"
+msgstr "Փոխարինել գույնը..."
 
 #: ../src/ui/widget/page-selector.cpp:32
 #, fuzzy
@@ -39103,110 +39611,220 @@ msgid "Stroke"
 msgstr "Աստղեր"
 
 #: ../src/ui/widget/paint-attribute.cpp:98
+#, fuzzy
+#| msgid "Hide object"
+msgctxt "Undo"
 msgid "Hide object"
 msgstr "Թաքցնել օբյեկտը"
 
 #: ../src/ui/widget/paint-attribute.cpp:98
+#, fuzzy
+#| msgid "Unhide object"
+msgctxt "Undo"
 msgid "Unhide object"
 msgstr "Ցույց տալ օբյեկտը"
 
 #: ../src/ui/widget/paint-attribute.cpp:219
-#: ../src/ui/widget/paint-attribute.cpp:228
+#: ../src/ui/widget/paint-attribute.cpp:231
 #, fuzzy
+msgctxt "Undo"
 msgid "Set swatch on fill"
 msgstr "Նկարներ"
 
 #: ../src/ui/widget/paint-attribute.cpp:219
-#: ../src/ui/widget/paint-attribute.cpp:228
+#: ../src/ui/widget/paint-attribute.cpp:231
 #, fuzzy
+msgctxt "Undo"
 msgid "Set swatch on stroke"
 msgstr "Դնել տեքստի ոճը"
 
 #: ../src/ui/widget/paint-attribute.cpp:224
 #: ../src/ui/widget/swatch-selector.cpp:64
-msgid "Change swatch color"
-msgstr ""
-
-#: ../src/ui/widget/paint-attribute.cpp:237
 #, fuzzy
+msgctxt "Undo"
+msgid "Change swatch color"
+msgstr "Տեքստ` Փոխել դիրքը"
+
+#: ../src/ui/widget/paint-attribute.cpp:242
+#, fuzzy
+msgctxt "Undo"
 msgid "Rename swatch"
 msgstr "Դնել"
 
-#: ../src/ui/widget/paint-attribute.cpp:269 ../share/ui/paint-inherit.ui:57
+#: ../src/ui/widget/paint-attribute.cpp:274 ../share/ui/paint-inherit.ui:57
 #, fuzzy
 msgid "Fill paint"
 msgstr "Անթափանցիկություն"
 
-#: ../src/ui/widget/paint-attribute.cpp:269 ../share/ui/paint-inherit.ui:66
+#: ../src/ui/widget/paint-attribute.cpp:274 ../share/ui/paint-inherit.ui:66
 #, fuzzy
 msgid "Stroke paint"
 msgstr "Անթափանցիկություն"
 
-#: ../src/ui/widget/paint-attribute.cpp:280
+#: ../src/ui/widget/paint-attribute.cpp:285
 #, fuzzy
 msgid "Add fill"
 msgstr "Ավելացնել շերտ"
 
-#: ../src/ui/widget/paint-attribute.cpp:280
+#: ../src/ui/widget/paint-attribute.cpp:285
 #, fuzzy
 msgid "Add stroke"
 msgstr "Աստղեր"
 
-#: ../src/ui/widget/paint-attribute.cpp:281
+#: ../src/ui/widget/paint-attribute.cpp:286
 #, fuzzy
 msgid "No stroke"
 msgstr "Աստղեր"
 
-#: ../src/ui/widget/paint-attribute.cpp:456
+# Վերանվանել
+#: ../src/ui/widget/paint-attribute.cpp:309
+#: ../src/ui/widget/selected-style.cpp:282
 #, fuzzy
+msgctxt "Undo"
+msgid "Remove fill"
+msgstr "Վերանվանել անունը"
+
+# Վերանվանել
+#: ../src/ui/widget/paint-attribute.cpp:309
+#: ../src/ui/widget/selected-style.cpp:290
+#, fuzzy
+msgctxt "Undo"
+msgid "Remove stroke"
+msgstr "Վերանվանել անունը"
+
+# Վերանվանել
+#: ../src/ui/widget/paint-attribute.cpp:321
+#, fuzzy
+msgctxt "Undo"
+msgid "Change fill rule"
+msgstr "Վերանվանել անունը"
+
+#: ../src/ui/widget/paint-attribute.cpp:357
+#, fuzzy
+msgctxt "Undo"
+msgid "Set fill color"
+msgstr "Ընրել բացվող ֆայլը"
+
+# Վերանվանել
+#: ../src/ui/widget/paint-attribute.cpp:357
+#, fuzzy
+msgctxt "Undo"
+msgid "Set stroke color"
+msgstr "Վերանվանել անունը"
+
+#: ../src/ui/widget/paint-attribute.cpp:375
+#: ../src/ui/widget/paint-attribute.cpp:387
+#, fuzzy
+msgctxt "Undo"
+msgid "Set pattern on fill"
+msgstr "Նկարներ"
+
+#: ../src/ui/widget/paint-attribute.cpp:375
+#: ../src/ui/widget/paint-attribute.cpp:387
+#, fuzzy
+msgctxt "Undo"
+msgid "Set pattern on stroke"
+msgstr "Դնել տեքստի ոճը"
+
+#: ../src/ui/widget/paint-attribute.cpp:399
+#, fuzzy
+msgctxt "Undo"
+msgid "Set gradient on fill"
+msgstr "Գծային գրադիենտ"
+
+#: ../src/ui/widget/paint-attribute.cpp:399
+#, fuzzy
+msgctxt "Undo"
+msgid "Set gradient on stroke"
+msgstr "Գրադիենտ"
+
+#: ../src/ui/widget/paint-attribute.cpp:411
+#, fuzzy
+msgctxt "Undo"
+msgid "Set mesh on fill"
+msgstr "Նկարներ"
+
+#: ../src/ui/widget/paint-attribute.cpp:411
+#, fuzzy
+msgctxt "Undo"
+msgid "Set mesh on stroke"
+msgstr "Դնել տեքստի ոճը"
+
+#: ../src/ui/widget/paint-attribute.cpp:461
+#, fuzzy
+msgctxt "Undo"
 msgid "Inherit fill"
 msgstr "Գծային գրադիենտ"
 
-#: ../src/ui/widget/paint-attribute.cpp:456
+#: ../src/ui/widget/paint-attribute.cpp:461
 #, fuzzy
+msgctxt "Undo"
 msgid "Inherit stroke"
 msgstr "Աստղեր"
 
-#: ../src/ui/widget/paint-attribute.cpp:492
+#: ../src/ui/widget/paint-attribute.cpp:472
+#: ../src/ui/widget/selected-style.cpp:298
 #, fuzzy
+msgctxt "Undo"
+msgid "Unset fill"
+msgstr "_Փակել"
+
+#: ../src/ui/widget/paint-attribute.cpp:472
+#: ../src/ui/widget/selected-style.cpp:314
+#, fuzzy
+msgctxt "Undo"
+msgid "Unset stroke"
+msgstr "Աստղեր"
+
+#: ../src/ui/widget/paint-attribute.cpp:497
+#, fuzzy
+msgctxt "Undo"
 msgid "Set fill opacity"
 msgstr "Անթափանցիկություն"
 
-#: ../src/ui/widget/paint-attribute.cpp:492
+#: ../src/ui/widget/paint-attribute.cpp:497
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke opacity"
 msgstr "Անթափանցիկություն"
 
 # Վերանվանել
-#: ../src/ui/widget/paint-attribute.cpp:628
+#: ../src/ui/widget/paint-attribute.cpp:633
 #, fuzzy
+msgctxt "Undo"
 msgid "Set marker"
 msgstr "Վերանվանել անունը"
 
-#: ../src/ui/widget/paint-attribute.cpp:660
+#: ../src/ui/widget/paint-attribute.cpp:665
 #: ../src/ui/widget/stroke-style.cpp:985
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke width"
 msgstr "Աղբյուր"
 
-#: ../src/ui/widget/paint-attribute.cpp:674
+#: ../src/ui/widget/paint-attribute.cpp:679
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke unit"
 msgstr "Աղբյուր"
 
-#: ../src/ui/widget/paint-attribute.cpp:696
+# Վերանվանել
+#: ../src/ui/widget/paint-attribute.cpp:701
 #: ../src/ui/widget/stroke-style.cpp:1098
+#, fuzzy
+msgctxt "Undo"
 msgid "Set stroke style"
-msgstr ""
+msgstr "Վերանվանել անունը"
 
 # Վերանվանել
-#: ../src/ui/widget/paint-attribute.cpp:704
+#: ../src/ui/widget/paint-attribute.cpp:709
 #: ../src/ui/widget/stroke-style.cpp:1049
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke miter"
 msgstr "Վերանվանել անունը"
 
-#: ../src/ui/widget/paint-attribute.cpp:710
+#: ../src/ui/widget/paint-attribute.cpp:715
 #: ../src/ui/widget/selected-style.cpp:903
 #: ../src/ui/widget/stroke-style.cpp:257 ../src/ui/widget/style-swatch.cpp:259
 #: ../src/ui/widget/style-swatch.cpp:262
@@ -39214,28 +39832,33 @@ msgstr "Վերանվանել անունը"
 msgid "Hairline"
 msgstr "Նոր տող"
 
-#: ../src/ui/widget/paint-attribute.cpp:758
+#: ../src/ui/widget/paint-attribute.cpp:763
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke dash pattern"
 msgstr "Աղբյուր"
 
-#: ../src/ui/widget/paint-attribute.cpp:787
+#: ../src/ui/widget/paint-attribute.cpp:792
 #, fuzzy
+msgctxt "Undo"
 msgid "Clear opacity"
 msgstr "Անթափանցիկություն"
 
-#: ../src/ui/widget/paint-attribute.cpp:787
+#: ../src/ui/widget/paint-attribute.cpp:792
 #, fuzzy
+msgctxt "Undo"
 msgid "Set opacity"
 msgstr "Անթափանցիկություն"
 
-#: ../src/ui/widget/paint-attribute.cpp:804
+#: ../src/ui/widget/paint-attribute.cpp:809
 #, fuzzy
+msgctxt "Undo"
 msgid "Clear blending mode"
 msgstr "Շարժել"
 
-#: ../src/ui/widget/paint-attribute.cpp:804
+#: ../src/ui/widget/paint-attribute.cpp:809
 #, fuzzy
+msgctxt "Undo"
 msgid "Set blending mode"
 msgstr "Շարժել"
 
@@ -39488,6 +40111,7 @@ msgstr ""
 
 #: ../src/ui/widget/recolor-art.cpp:247
 #, fuzzy
+msgctxt "Undo"
 msgid "Change item color"
 msgstr "Տեքստ` Փոխել դիրքը"
 
@@ -39496,16 +40120,19 @@ msgstr "Տեքստ` Փոխել դիրքը"
 msgid "<b>Selected Color</b>"
 msgstr "Բազմանկյուն"
 
-#: ../src/ui/widget/recolor-art.cpp:429
-#, fuzzy
-msgid "changed Item color"
-msgstr "Տեքստ` Փոխել դիրքը"
-
 # Վերանվանել
 #: ../src/ui/widget/recolor-art.cpp:429
 #, fuzzy
+msgctxt "Undo"
 msgid "Recolor items"
 msgstr "Վերանվանել անունը"
+
+#: ../src/ui/widget/registered-widget.cpp:452
+#: ../src/ui/widget/registered-widget.cpp:463
+#, fuzzy
+msgctxt "Undo"
+msgid "Document color changed"
+msgstr "Աշխատանքը պահպանված է"
 
 #: ../src/ui/widget/registered-widget.cpp:615
 #, fuzzy
@@ -39570,6 +40197,14 @@ msgstr ""
 #: ../src/ui/widget/selected-style.cpp:67
 #: ../src/ui/widget/selected-style.cpp:68 ../src/ui/widget/style-swatch.cpp:248
 msgid "<b>Unset</b>"
+msgstr ""
+
+#: ../src/ui/widget/selected-style.cpp:67 ../src/ui/widget/style-swatch.cpp:250
+msgid "Unset fill"
+msgstr ""
+
+#: ../src/ui/widget/selected-style.cpp:68 ../src/ui/widget/style-swatch.cpp:250
+msgid "Unset stroke"
 msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:69
@@ -39670,56 +40305,80 @@ msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:322
 #: ../src/ui/widget/selected-style.cpp:330
+#, fuzzy
+msgctxt "Undo"
 msgid "Make fill opaque"
-msgstr ""
+msgstr "Սև Կանալ"
 
 #: ../src/ui/widget/selected-style.cpp:339
+msgctxt "Undo"
 msgid "Apply last set color to fill"
 msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:348
+#, fuzzy
+msgctxt "Undo"
 msgid "Apply last set color to stroke"
-msgstr ""
+msgstr "Աստղեր"
 
 #: ../src/ui/widget/selected-style.cpp:356
+#, fuzzy
+msgctxt "Undo"
 msgid "Apply last selected color to fill"
-msgstr ""
+msgstr "Փոխարինել գույնը..."
 
 #: ../src/ui/widget/selected-style.cpp:364
+msgctxt "Undo"
 msgid "Apply last selected color to stroke"
 msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:381
+#, fuzzy
+msgctxt "Undo"
 msgid "Invert fill"
-msgstr ""
+msgstr "Գծային գրադիենտ"
 
 #: ../src/ui/widget/selected-style.cpp:396
+#, fuzzy
+msgctxt "Undo"
 msgid "Invert stroke"
-msgstr ""
+msgstr "Աստղեր"
 
 #: ../src/ui/widget/selected-style.cpp:405
+#, fuzzy
+msgctxt "Undo"
 msgid "White fill"
-msgstr ""
+msgstr "Գծային գրադիենտ"
 
 #: ../src/ui/widget/selected-style.cpp:414
+#, fuzzy
+msgctxt "Undo"
 msgid "White stroke"
-msgstr ""
+msgstr "Աստղեր"
 
 #: ../src/ui/widget/selected-style.cpp:423
+#, fuzzy
+msgctxt "Undo"
 msgid "Black fill"
-msgstr ""
+msgstr "Սև Կանալ"
 
 #: ../src/ui/widget/selected-style.cpp:432
+#, fuzzy
+msgctxt "Undo"
 msgid "Black stroke"
-msgstr ""
+msgstr "Սև Կանալ"
 
 #: ../src/ui/widget/selected-style.cpp:472
+#, fuzzy
+msgctxt "Undo"
 msgid "Paste fill"
-msgstr ""
+msgstr "<b>Ուղղանկյուն</b>"
 
 #: ../src/ui/widget/selected-style.cpp:472
+#, fuzzy
+msgctxt "Undo"
 msgid "Paste stroke"
-msgstr ""
+msgstr "Աստղեր"
 
 #: ../src/ui/widget/selected-style.cpp:599
 #, fuzzy
@@ -39798,8 +40457,10 @@ msgid "<b>Stroke Width</b>"
 msgstr "Աղբյուր"
 
 #: ../src/ui/widget/selected-style.cpp:706
+#, fuzzy
+msgctxt "Undo"
 msgid "Change stroke width"
-msgstr ""
+msgstr "Աղբյուր"
 
 #: ../src/ui/widget/selected-style.cpp:820
 msgid ", drag to adjust, middle-click to remove"
@@ -39854,7 +40515,9 @@ msgid "100% (Opaque)"
 msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:1043
+#: ../src/ui/widget/selected-style.cpp:1093
 #, fuzzy
+msgctxt "Undo"
 msgid "Adjust alpha"
 msgstr "Alpha (անթափանցություն)"
 
@@ -39867,8 +40530,11 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:1050
+#: ../src/ui/widget/selected-style.cpp:1096
+#, fuzzy
+msgctxt "Undo"
 msgid "Adjust saturation"
-msgstr ""
+msgstr "Հագեցում"
 
 #: ../src/ui/widget/selected-style.cpp:1053
 #, c-format
@@ -39879,8 +40545,11 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:1057
+#: ../src/ui/widget/selected-style.cpp:1099
+#, fuzzy
+msgctxt "Undo"
 msgid "Adjust lightness"
-msgstr ""
+msgstr "Պայծառություն"
 
 #: ../src/ui/widget/selected-style.cpp:1060
 #, c-format
@@ -39891,8 +40560,11 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:1064
+#: ../src/ui/widget/selected-style.cpp:1102
+#, fuzzy
+msgctxt "Undo"
 msgid "Adjust hue"
-msgstr ""
+msgstr "Alpha (անթափանցություն)"
 
 #: ../src/ui/widget/selected-style.cpp:1067
 #, c-format
@@ -39904,8 +40576,10 @@ msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:1167
 #: ../src/ui/widget/selected-style.cpp:1179
+#, fuzzy
+msgctxt "Undo"
 msgid "Adjust stroke width"
-msgstr ""
+msgstr "Աղբյուր"
 
 #: ../src/ui/widget/selected-style.cpp:1168
 #, c-format
@@ -39997,18 +40671,23 @@ msgstr ""
 msgid "End Markers are drawn on the last node of a path or shape"
 msgstr ""
 
+# Վերանվանել
 #: ../src/ui/widget/stroke-style.cpp:589
+#, fuzzy
+msgctxt "Undo"
 msgid "Set markers"
-msgstr ""
+msgstr "Վերանվանել անունը"
 
 # Վերանվանել
 #: ../src/ui/widget/stroke-style.cpp:637
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove hairline stroke"
 msgstr "Վերանվանել անունը"
 
 #: ../src/ui/widget/stroke-style.cpp:1027
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke dash"
 msgstr "Աղբյուր"
 
@@ -40115,11 +40794,13 @@ msgstr "Քչացնել Հագեցումը (Saturation)"
 # Վերանվանել
 #: ../src/ui/widget/swatch-editor.cpp:53
 #, fuzzy
+msgctxt "Undo"
 msgid "Removed unused swatches"
 msgstr "Վերանվանել անունը"
 
-#: ../src/ui/widget/swatch-editor.cpp:417 ../share/ui/dialog-swatches.glade:138
+#: ../src/ui/widget/swatch-editor.cpp:417
 #, fuzzy
+msgctxt "Undo"
 msgid "Import swatches"
 msgstr "Նկարներ"
 
@@ -40152,10 +40833,6 @@ msgstr "Նոր աշխատանք"
 #, fuzzy
 msgid "<new template>"
 msgstr "Հա_ղորդագրություններ..."
-
-#: ../src/ui/widget/textpath-popover.cpp:61
-msgid "Update textpath startOffset"
-msgstr ""
 
 #: ../src/util/font-collections.h:35
 msgid "Recently Used Fonts"
@@ -40881,14 +41558,18 @@ msgid "Symbols and Pictographs Extended-A"
 msgstr ""
 
 #: ../src/vanishing-point.cpp:113
+msgctxt "Undo"
 msgid "Split vanishing points"
 msgstr ""
 
 #: ../src/vanishing-point.cpp:159
+#, fuzzy
+msgctxt "Undo"
 msgid "Merge vanishing points"
-msgstr ""
+msgstr "drawing%s"
 
 #: ../src/vanishing-point.cpp:226
+msgctxt "Undo"
 msgid "3D box: Move vanishing point"
 msgstr ""
 
@@ -40922,8 +41603,10 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: ../src/widgets/sp-attribute-widget.cpp:222
+#, fuzzy
+msgctxt "Undo"
 msgid "Set attribute"
-msgstr ""
+msgstr "Ներքին շառավիղ"
 
 #. This symbolizes precision of 0 digits after the decimal separator.
 #: ../share/ui/attribute-edit-component.glade:56
@@ -41437,6 +42120,11 @@ msgstr "Ընրել բացվող ֆայլը"
 msgid "New swatch"
 msgstr "Դնել"
 
+#: ../share/ui/dialog-swatches.glade:138
+#, fuzzy
+msgid "Import swatches"
+msgstr "Նկարներ"
+
 #: ../share/ui/dialog-swatches.glade:151
 #, fuzzy
 msgid "Show colors with names"
@@ -41859,6 +42547,10 @@ msgstr ""
 
 #: ../share/ui/dialog-xml.glade:52
 msgid "Duplicate node"
+msgstr ""
+
+#: ../share/ui/dialog-xml.glade:61
+msgid "Delete node"
 msgstr ""
 
 #: ../share/ui/dialog-xml.glade:70
@@ -42535,6 +43227,11 @@ msgstr "Ուղղանկյան լայնությունը"
 msgid "Fixed specified angle"
 msgstr "Անկյուն"
 
+#: ../share/ui/marker-popup.glade:290
+#, fuzzy
+msgid "Flip marker horizontally"
+msgstr "Հորիզոնական շրջել"
+
 #: ../share/ui/marker-popup.glade:300
 #, fuzzy
 msgid "Fixed angle"
@@ -42979,6 +43676,11 @@ msgstr "Որոնել ամեն տիպի օբյեկտների մեջ"
 msgid "Show the big page labels below the page border."
 msgstr ""
 
+#: ../share/ui/page-properties.glade:876
+#, fuzzy
+msgid "Clip to page"
+msgstr "Ձախից"
+
 #: ../share/ui/page-properties.glade:878
 msgid "Anything that is not on a page will not be displayed"
 msgstr ""
@@ -43152,6 +43854,19 @@ msgstr ""
 #, fuzzy
 msgid "Align text anchors vertically"
 msgstr "Շրջել ընտրված օբյեկտները ուղղահայաց ուղղությամբ"
+
+#: ../share/ui/align-and-distribute.ui:413
+msgid "Align"
+msgstr ""
+
+#: ../share/ui/align-and-distribute.ui:635
+msgid "Distribute"
+msgstr ""
+
+#: ../share/ui/align-and-distribute.ui:777
+#, fuzzy
+msgid "Rearrange"
+msgstr "Անկյուն"
 
 #: ../share/ui/align-and-distribute.ui:801
 #, fuzzy
@@ -43860,6 +44575,16 @@ msgstr ""
 msgid "Lower to _Bottom"
 msgstr ""
 
+#: ../share/ui/menus.ui:904
+#, fuzzy
+msgid "Rotate 90° CW"
+msgstr "Պտտել 90&#176; ժամսլաքով"
+
+#: ../share/ui/menus.ui:910
+#, fuzzy
+msgid "Rotate 90° CCW"
+msgstr "Պտտել 90&#176; ժամսլաքին հակառակ"
+
 #: ../share/ui/menus.ui:916
 msgid "Flip _Horizontal"
 msgstr "_Հորիզոնական Շրջել"
@@ -44181,6 +44906,15 @@ msgstr "Ֆայլ"
 #, fuzzy
 msgid "Edit filter"
 msgstr "Շառավղային գրադիենտ"
+
+#: ../share/ui/object-properties.ui:333 ../share/ui/paint-attribute.ui:164
+msgid "Remove filter"
+msgstr ""
+
+#: ../share/ui/object-properties.ui:341 ../share/ui/paint-attribute.ui:172
+#, fuzzy
+msgid "Add blur filter"
+msgstr "Ավելացնել շերտ"
 
 #. Title for "Live path effects". It should be kept short or else it will push content.
 #: ../share/ui/object-properties.ui:355
@@ -44592,6 +45326,14 @@ msgstr "Ներքին շառավիղ"
 #, fuzzy
 msgid "Preferences..."
 msgstr "Տարբերություն"
+
+#: ../share/ui/toolbar-connector.ui:30
+msgid "Make connectors avoid selected objects"
+msgstr ""
+
+#: ../share/ui/toolbar-connector.ui:45
+msgid "Make connectors ignore selected objects"
+msgstr ""
 
 #: ../share/ui/toolbar-connector.ui:60
 msgid "Make connector orthogonal or polyline"
@@ -56371,6 +57113,121 @@ msgid "Percentage"
 msgstr "Տոկոս"
 
 #, fuzzy
+#~ msgid "Invert gradient colors"
+#~ msgstr "Խմբով արտածել %d օբյեկտ"
+
+#, fuzzy
+#~ msgid "Change color button parameter"
+#~ msgstr "Տողերի քանակը"
+
+#, fuzzy
+#~ msgid "Change font button parameter"
+#~ msgstr "Տողերի քանակը"
+
+#, fuzzy
+#~ msgid "up"
+#~ msgstr "Վեր"
+
+#, fuzzy
+#~ msgid "down"
+#~ msgstr "Շարժել"
+
+#, fuzzy
+#~ msgid "Change togglebutton parameter"
+#~ msgstr "Տողերի քանակը"
+
+#, fuzzy
+#~ msgid "Set marker orientation"
+#~ msgstr "Տեքստ` Փոխել դիրքը"
+
+# Վերանվանել
+#, fuzzy
+#~ msgid "Set marker size"
+#~ msgstr "Վերանվանել անունը"
+
+#, fuzzy
+#~ msgid "Set marker scale with stroke"
+#~ msgstr "Քչացնել Հագեցումը (Saturation)"
+
+#, fuzzy
+#~ msgid "Set marker offset"
+#~ msgstr "ՎԵրցնել գույնի Պայծառությունը"
+
+# Վերանվանել
+#, fuzzy
+#~ msgid "Set marker uniform scaling"
+#~ msgstr "Վերանվանել անունը"
+
+#, fuzzy
+#~ msgid "Set marker opacity"
+#~ msgstr "Անթափանցիկություն"
+
+#, fuzzy
+#~ msgctxt "Action"
+#~ msgid "Clone"
+#~ msgstr "_Փակել"
+
+#, fuzzy
+#~ msgid "Grow"
+#~ msgstr "_Խմբավորել"
+
+#, fuzzy
+#~ msgid "Retract handles"
+#~ msgstr "չկլորացված"
+
+#, fuzzy
+#~ msgid "Duplicate nodes"
+#~ msgstr "Թաքցնել շերտը"
+
+#, fuzzy
+#~ msgid "Copy nodes"
+#~ msgstr "Դնել"
+
+#, fuzzy
+#~ msgid "Scale nodes horizontally"
+#~ msgstr "Շարժել հորիզոնական"
+
+#, fuzzy
+#~ msgid "Scale nodes vertically"
+#~ msgstr "Շարժել ուղղահայաց"
+
+#, fuzzy
+#~ msgid "Skew nodes horizontally"
+#~ msgstr "Շարժել հորիզոնական"
+
+#, fuzzy
+#~ msgid "Skew nodes vertically"
+#~ msgstr "Շարժել ուղղահայաց"
+
+#, fuzzy
+#~ msgid "Flip nodes horizontally"
+#~ msgstr "Հորիզոնական շրջել"
+
+#, fuzzy
+#~ msgid "Flip nodes vertically"
+#~ msgstr "Ուղղահայաց շրջել"
+
+#, fuzzy
+#~ msgid "Scale handle"
+#~ msgstr "Ձգել"
+
+#, fuzzy
+#~ msgid "Rotate handle"
+#~ msgstr "չկլորացված"
+
+#, fuzzy
+#~ msgid "Set fill"
+#~ msgstr "_Փակել"
+
+#, fuzzy
+#~ msgid "Set stroke"
+#~ msgstr "Աստղեր"
+
+#, fuzzy
+#~ msgid "changed Item color"
+#~ msgstr "Տեքստ` Փոխել դիրքը"
+
+#, fuzzy
 #~ msgid "All Effects"
 #~ msgstr "Է_ֆեկտներ"
 
@@ -56703,10 +57560,6 @@ msgstr "Տոկոս"
 #~ msgstr "Ուղղայաց տեքստ"
 
 #, fuzzy
-#~ msgid "Paths separately"
-#~ msgstr "Ուղի"
-
-#, fuzzy
 #~ msgid "Close Current Tab"
 #~ msgstr "Վերանվանել ընթացիկ երտը"
 
@@ -56787,11 +57640,6 @@ msgstr "Տոկոս"
 
 #~ msgid "RGBA_:"
 #~ msgstr "RGBA_`"
-
-# Վերանվանել
-#, fuzzy
-#~ msgid "Stop color"
-#~ msgstr "Վերանվանել անունը"
 
 #, fuzzy
 #~ msgctxt "Stroke width"
@@ -57048,10 +57896,6 @@ msgstr "Տոկոս"
 #~ msgstr "Scalable Vector Graphic (*.svg)"
 
 #, fuzzy
-#~ msgid "Move item down"
-#~ msgstr "Հանել ողղի էֆեկտ"
-
-#, fuzzy
 #~ msgid "Image _Properties..."
 #~ msgstr "_Օբյեկտի Հատկություններ..."
 
@@ -57249,10 +58093,6 @@ msgstr "Տոկոս"
 #~ msgstr "Y:"
 
 #, fuzzy
-#~ msgid "Spray single path"
-#~ msgstr "Նոր ցանց"
-
-#, fuzzy
 #~ msgid "Delete sprayed items"
 #~ msgstr "Խմբով արտածել %d օբյեկտ"
 
@@ -57283,10 +58123,6 @@ msgstr "Տոկոս"
 #, fuzzy
 #~ msgid "Word:"
 #~ msgstr "Ռեժիմը`"
-
-#, fuzzy
-#~ msgid "Kern:"
-#~ msgstr "Անունը`"
 
 #, fuzzy
 #~ msgid "Vert:"
@@ -57592,11 +58428,6 @@ msgstr "Տոկոս"
 #~ msgid "Exchange Positions"
 #~ msgstr "Քչացնել Հագեցումը (Saturation)"
 
-# Վերանվանել
-#, fuzzy
-#~ msgid "Remove fill color"
-#~ msgstr "Վերանվանել անունը"
-
 #, fuzzy
 #~ msgid "Back_ground color:"
 #~ msgstr "չկլորացված"
@@ -57837,10 +58668,6 @@ msgstr "Տոկոս"
 #, fuzzy
 #~ msgid "Cap Height:"
 #~ msgstr "Բարձրություն`"
-
-#, fuzzy
-#~ msgid "Glyph name"
-#~ msgstr "Շերտի անունը`"
 
 #, fuzzy
 #~ msgctxt "Swatches height"
@@ -58161,18 +58988,9 @@ msgstr "Տոկոս"
 #~ msgid "Add External Script"
 #~ msgstr "Քշել սկրիպտ"
 
-#, fuzzy
-#~ msgid "Add an external script"
-#~ msgstr "Քշել սկրիպտ"
-
 # Վերանվանել
 #, fuzzy
 #~ msgid "Add Embedded Script"
-#~ msgstr "Վերանվանել անունը"
-
-# Վերանվանել
-#, fuzzy
-#~ msgid "Add an embedded script"
 #~ msgstr "Վերանվանել անունը"
 
 # Վերանվանել
@@ -58188,11 +59006,6 @@ msgstr "Տոկոս"
 #, fuzzy
 #~ msgid "Remove External Script"
 #~ msgstr "Քշել սկրիպտ"
-
-# Վերանվանել
-#, fuzzy
-#~ msgid "Remove an external script"
-#~ msgstr "Վերանվանել անունը"
 
 # Վերանվանել
 #, fuzzy
@@ -58584,10 +59397,6 @@ msgstr "Տոկոս"
 #, fuzzy
 #~ msgid "Adjustable ☠"
 #~ msgstr "Alpha (անթափանցություն)"
-
-#, fuzzy
-#~ msgid "Text: Change line spacing mode"
-#~ msgstr "Տեքստ` Փոխել դիրքը"
 
 #, fuzzy
 #~ msgid "Text: Unset line height."
@@ -59616,10 +60425,6 @@ msgstr "Տոկոս"
 #~ msgid "Blur:"
 #~ msgstr "Ֆոնտ"
 
-#, fuzzy
-#~ msgid "Blur type:"
-#~ msgstr "Բոլոր տիպերը"
-
 #~ msgid "drawing-%d%s"
 #~ msgstr "drawing-%d%s"
 
@@ -59876,10 +60681,6 @@ msgstr "Տոկոս"
 #, fuzzy
 #~ msgid "Replace text"
 #~ msgstr "Փոխարինել տեքստը…"
-
-#, fuzzy
-#~ msgid "Image Properties"
-#~ msgstr "_Օբյեկտի Հատկություններ..."
 
 #, fuzzy
 #~ msgid "Align lines left"

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-01-05 01:26+0000\n"
+"POT-Creation-Date: 2026-01-12 01:26+0000\n"
 "PO-Revision-Date: 2022-07-12 14:01+0100\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@googlemail.com>\n"
 "Language-Team: UK, Vietnamese <hoangduytran1960@gmail.com>\n"
@@ -7545,18 +7545,23 @@ msgid "Show or hide all dialogs"
 msgstr "Hiện ẩn giấu toàn bộ các hộp thoại"
 
 #: ../src/actions/actions-edit-document.cpp:59
-#: ../src/actions/actions-edit-document.cpp:96
 #: ../src/selection-chemistry.cpp:4230
+#, fuzzy
+#| msgid "Fit Page to Drawing"
+msgctxt "Undo"
 msgid "Fit Page to Drawing"
 msgstr "Khít Trang Vừa vào Bản Vẽ"
 
 #: ../src/actions/actions-edit-document.cpp:70
+#, fuzzy
+#| msgid "Changed default display unit"
+msgctxt "Undo"
 msgid "Changed default display unit"
 msgstr "Đơn vị hiển thị mặc định đã thay đổi"
 
 #: ../src/actions/actions-edit-document.cpp:79
-#: ../share/ui/page-properties.glade:876
 #, fuzzy
+msgctxt "Undo"
 msgid "Clip to page"
 msgstr "Canh hàng vào trang:"
 
@@ -7568,7 +7573,7 @@ msgctxt "Action Section"
 msgid "Edit Document"
 msgstr "Cập Nhật Tài liệu"
 
-#: ../src/actions/actions-edit-document.cpp:92 ../src/object/sp-guide.cpp:289
+#: ../src/actions/actions-edit-document.cpp:92
 #, fuzzy
 msgid "Create Guides Around the Current Page"
 msgstr "Tạo các Đường Gióng Xung Quanh Trang"
@@ -7596,14 +7601,17 @@ msgstr "Hiển Thị Toàn Bộ các Đường Gióng"
 msgid "Toggle visibility of all guides in the document"
 msgstr "Bật/tắt tính hữu hình của toàn bộ các Đường Gióng trong tài liệu"
 
-#: ../src/actions/actions-edit-document.cpp:95 ../src/object/sp-guide.cpp:301
-#: ../share/ui/menus.ui:345
+#: ../src/actions/actions-edit-document.cpp:95 ../share/ui/menus.ui:345
 msgid "Delete All Guides"
 msgstr "Xóa Toàn Bộ các Đường Gióng"
 
 #: ../src/actions/actions-edit-document.cpp:95
 msgid "Delete all the guides in the document"
 msgstr "Xóa toàn bộ các Đường Gióng trong tài liệu"
+
+#: ../src/actions/actions-edit-document.cpp:96
+msgid "Fit Page to Drawing"
+msgstr "Khít Trang Vừa vào Bản Vẽ"
 
 #: ../src/actions/actions-edit-document.cpp:96
 msgid "Fit the page to the drawing"
@@ -7638,7 +7646,7 @@ msgid "Edit"
 msgstr "Biên Soạn"
 
 #: ../src/actions/actions-edit-window.cpp:65
-#: ../src/selection-chemistry.cpp:1297 ../share/ui/toolbar-commands.ui:223
+#: ../share/ui/toolbar-commands.ui:223
 msgid "Paste"
 msgstr "Dán"
 
@@ -7664,8 +7672,9 @@ msgstr "Tham số tiếp theo của hiệu ứng đường dẫn"
 msgid "Show next editable path effect parameter"
 msgstr "Hiển thị tham số hiệu ứng đường dẫn khả biên soạn tiếp theo"
 
-#: ../src/actions/actions-edit.cpp:164 ../src/actions/actions-edit.cpp:313
+#: ../src/actions/actions-edit.cpp:164
 #, fuzzy
+msgctxt "Undo"
 msgid "Duplicate and Transform"
 msgstr "Mở Biến Hóa"
 
@@ -7792,7 +7801,6 @@ msgstr ""
 "đối tượng sao chép"
 
 #: ../src/actions/actions-edit.cpp:312 ../src/filter-enums.cpp:96
-#: ../src/selection-chemistry.cpp:597 ../src/selection-chemistry.cpp:601
 #: ../share/ui/dialog-livepatheffect-item.glade:7
 #: ../share/ui/toolbar-commands.ui:327
 msgid "Duplicate"
@@ -7801,6 +7809,11 @@ msgstr "Nhân Đôi"
 #: ../src/actions/actions-edit.cpp:312
 msgid "Duplicate Selected Objects"
 msgstr "Nhân Đôi các Đối Tượng Lựa Chọn"
+
+#: ../src/actions/actions-edit.cpp:313
+#, fuzzy
+msgid "Duplicate and Transform"
+msgstr "Mở Biến Hóa"
 
 #: ../src/actions/actions-edit.cpp:313
 #, fuzzy
@@ -7868,8 +7881,7 @@ msgstr ""
 "Tạo một đường dẫn mới, áp dụng Rập Khuôn bản gốc LPE ((Live Path Effects: "
 "Hiệu Ứng Đường Dẫn Trực Tuyến), và tham chiếu nó tới đường dẫn đã chọn"
 
-#: ../src/actions/actions-edit.cpp:320 ../src/selection-chemistry.cpp:379
-#: ../src/ui/dialog/color-item.cpp:369 ../src/ui/tools/text-tool.cpp:912
+#: ../src/actions/actions-edit.cpp:320 ../src/ui/dialog/color-item.cpp:369
 msgid "Delete"
 msgstr "Xóa"
 
@@ -7905,11 +7917,11 @@ msgstr "Xóa mọi hiệu ứng đường dẫn khỏi các đối tượng đư
 msgid "Swap fill and stroke"
 msgstr "Hoán đổi màu tô và màu nét vẽ"
 
-#: ../src/actions/actions-edit.cpp:324 ../src/selection-chemistry.cpp:4076
+#: ../src/actions/actions-edit.cpp:324
 msgid "Swap fill and stroke of an object"
 msgstr "Hoán đổi màu tô và màu nét vẽ của một đối tượng"
 
-#: ../src/actions/actions-edit.cpp:325 ../src/selection-chemistry.cpp:4005
+#: ../src/actions/actions-edit.cpp:325
 msgid "Fit Page to Selection"
 msgstr "Khít Trang với Lựa Chọn"
 
@@ -7917,8 +7929,7 @@ msgstr "Khít Trang với Lựa Chọn"
 msgid "Fit the page to the current selection"
 msgstr "Khít trang theo lựa chọn hiện tại"
 
-#: ../src/actions/actions-edit.cpp:326 ../src/selection-chemistry.cpp:3695
-#: ../src/ui/widget/color-notebook.cpp:175
+#: ../src/actions/actions-edit.cpp:326 ../src/ui/widget/color-notebook.cpp:175
 #, fuzzy
 #| msgctxt "Palette"
 #| msgid "Chameleon 1"
@@ -8030,6 +8041,13 @@ msgid "%s byte added!"
 msgid_plural "%s bytes added!"
 msgstr[0] ""
 
+#: ../src/actions/actions-element-image.cpp:193
+#, fuzzy
+#| msgid "Images"
+msgctxt "Undo"
+msgid "Crop Images"
+msgstr "Hình Ảnh"
+
 #: ../src/actions/actions-element-image.cpp:195
 msgid "No images cropped!"
 msgstr ""
@@ -8080,13 +8098,16 @@ msgid "Select file(s) to import"
 msgstr "Chọn tập tin để nhập khẩu"
 
 #: ../src/actions/actions-file-window.cpp:97
-#: ../src/actions/actions-file-window.cpp:154 ../src/file.cpp:705
+#: ../src/actions/actions-file-window.cpp:154
 #: ../src/ui/dialog/command-palette.cpp:215
 #: ../src/ui/dialog/inkscape-preferences.cpp:3146
 msgid "Import"
 msgstr "Nhập Khẩu"
 
 #: ../src/actions/actions-file-window.cpp:120
+#, fuzzy
+#| msgid "Clean up document"
+msgctxt "Undo"
 msgid "Clean up document"
 msgstr "Dọn dẹp tài liệu"
 
@@ -8218,6 +8239,7 @@ msgstr "Đóng cửa sổ (trừ cửa sổ cuối cùng)"
 
 #: ../src/actions/actions-file.cpp:90
 #, fuzzy
+msgctxt "Undo"
 msgid "Replace file contents"
 msgstr "Phông chữ thay thế"
 
@@ -8346,34 +8368,58 @@ msgid "en"
 msgstr "vn"
 
 #: ../src/actions/actions-hide-lock.cpp:82
+#, fuzzy
+#| msgid "Unhid all objects in the current layer"
+msgctxt "Undo"
 msgid "Unhid all objects in the current layer"
 msgstr "Hủy ẩn giấu (hiển thị) toàn bộ các đối tượng trong tầng lớp hiện tại"
 
 #: ../src/actions/actions-hide-lock.cpp:96
+#, fuzzy
+#| msgid "Unlocked all objects in the current layer"
+msgctxt "Undo"
 msgid "Unlocked all objects in the current layer"
 msgstr "Mở khóa toàn bộ các đối tượng trong tầng lớp hiện tại"
 
 #: ../src/actions/actions-hide-lock.cpp:119
+#, fuzzy
+#| msgid "Unhid selected items and their descendents."
+msgctxt "Undo"
 msgid "Unhid selected items and their descendents."
 msgstr "Hủy ẩn giấu (hiển thị) các mục đã chọn và con cháu của chúng."
 
 #: ../src/actions/actions-hide-lock.cpp:142
+#, fuzzy
+#| msgid "Unlocked selected items and their descendents."
+msgctxt "Undo"
 msgid "Unlocked selected items and their descendents."
 msgstr "Mở khóa các mục đã chọn và con cháu của chúng."
 
 #: ../src/actions/actions-hide-lock.cpp:165
+#, fuzzy
+#| msgid "Hid selected items."
+msgctxt "Undo"
 msgid "Hid selected items."
 msgstr "Ẩn giấu các mục đã chọn."
 
 #: ../src/actions/actions-hide-lock.cpp:165
+#, fuzzy
+#| msgid "Unhid selected items."
+msgctxt "Undo"
 msgid "Unhid selected items."
 msgstr "Hủy ẩn giấu (hiển thị) các mục đã chọn."
 
 #: ../src/actions/actions-hide-lock.cpp:189
+#, fuzzy
+#| msgid "Locked selected items."
+msgctxt "Undo"
 msgid "Locked selected items."
 msgstr "Khóa các mục đã chọn."
 
 #: ../src/actions/actions-hide-lock.cpp:189
+#, fuzzy
+#| msgid "Unlocked selected items."
+msgctxt "Undo"
 msgid "Unlocked selected items."
 msgstr "Mở khóa các mục đã chọn."
 
@@ -8451,7 +8497,10 @@ msgstr "Mở khóa toàn bộ các mục bên trong các đối tượng đã ch
 
 #: ../src/actions/actions-layer.cpp:64
 #: ../src/ui/dialog/layer-properties.cpp:160
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:500
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:502
+#, fuzzy
+#| msgid "Add layer"
+msgctxt "Undo"
 msgid "Add layer"
 msgstr "Thêm tầng lớp"
 
@@ -8461,6 +8510,9 @@ msgid "New layer created."
 msgstr "Tầng lớp mới được tạo."
 
 #: ../src/actions/actions-layer.cpp:76
+#, fuzzy
+#| msgid "Duplicate layer"
+msgctxt "Undo"
 msgid "Duplicate layer"
 msgstr "Nhân đôi tầng lớp"
 
@@ -8479,6 +8531,9 @@ msgid "No current layer."
 msgstr "Không có tầng lớp hiện tại."
 
 #: ../src/actions/actions-layer.cpp:128
+#, fuzzy
+#| msgid "Delete layer"
+msgctxt "Undo"
 msgid "Delete layer"
 msgstr "Xoá tầng lớp"
 
@@ -8488,30 +8543,51 @@ msgid "Deleted layer."
 msgstr "Đã xóa tầng lớp."
 
 #: ../src/actions/actions-layer.cpp:150
+#, fuzzy
+#| msgid "Hide all layers"
+msgctxt "Undo"
 msgid "Hide all layers"
 msgstr "Ẩn giấu toàn bộ các tầng lớp"
 
 #: ../src/actions/actions-layer.cpp:158
+#, fuzzy
+#| msgid "Show all layers"
+msgctxt "Undo"
 msgid "Show all layers"
 msgstr "Hiển thị toàn bộ các tầng lớp"
 
 #: ../src/actions/actions-layer.cpp:184 ../src/ui/dialog/objects.cpp:1274
+#, fuzzy
+#| msgid "Hide other layers"
+msgctxt "Undo"
 msgid "Hide other layers"
 msgstr "Ẩn giấu các tầng lớp khác"
 
 #: ../src/actions/actions-layer.cpp:193
+#, fuzzy
+#| msgid "Lock all layers"
+msgctxt "Undo"
 msgid "Lock all layers"
 msgstr "Khóa Toàn Bộ các Tầng Lớp"
 
 #: ../src/actions/actions-layer.cpp:201
+#, fuzzy
+#| msgid "Unlock all layers"
+msgctxt "Undo"
 msgid "Unlock all layers"
 msgstr "Mở khóa toàn bộ các tầng lớp"
 
 #: ../src/actions/actions-layer.cpp:227 ../src/ui/dialog/objects.cpp:1368
+#, fuzzy
+#| msgid "Lock other layers"
+msgctxt "Undo"
 msgid "Lock other layers"
 msgstr "Khóa các tầng lớp khác"
 
 #: ../src/actions/actions-layer.cpp:239
+#, fuzzy
+#| msgid "Switch to next layer"
+msgctxt "Undo"
 msgid "Switch to next layer"
 msgstr "Chuyển sang tầng lớp kế"
 
@@ -8524,6 +8600,9 @@ msgid "Cannot go past last layer."
 msgstr "Không thể đi qua tầng lớp cuối cùng."
 
 #: ../src/actions/actions-layer.cpp:254
+#, fuzzy
+#| msgid "Switch to previous layer"
+msgctxt "Undo"
 msgid "Switch to previous layer"
 msgstr "Chuyển về tầng lớp trước"
 
@@ -8541,6 +8620,9 @@ msgid "Raised layer <b>%s</b>."
 msgstr "Tầng Lớp đã nâng lên <b>%s</b>."
 
 #: ../src/actions/actions-layer.cpp:306
+#, fuzzy
+#| msgid "Layer to top"
+msgctxt "Undo"
 msgid "Layer to top"
 msgstr "Tầng Lớp lên trên cùng"
 
@@ -8550,6 +8632,9 @@ msgid "Cannot move layer any further."
 msgstr "Không thể di chuyển tầng lớp thêm nữa."
 
 #: ../src/actions/actions-layer.cpp:337
+#, fuzzy
+#| msgid "Raise layer"
+msgctxt "Undo"
 msgid "Raise layer"
 msgstr "Nâng tầng lớp lên"
 
@@ -8559,18 +8644,30 @@ msgid "Lowered layer <b>%s</b>."
 msgstr "Tầng Lớp đã hạ thấp <b>%s</b>."
 
 #: ../src/actions/actions-layer.cpp:364
+#, fuzzy
+#| msgid "Lower layer"
+msgctxt "Undo"
 msgid "Lower layer"
 msgstr "Hạ thấp tầng lớp"
 
 #: ../src/actions/actions-layer.cpp:391
+#, fuzzy
+#| msgid "Layer to bottom"
+msgctxt "Undo"
 msgid "Layer to bottom"
 msgstr "Tầng lớp xuống đáy"
 
 #: ../src/actions/actions-layer.cpp:414
+#, fuzzy
+#| msgid "Layer to group"
+msgctxt "Undo"
 msgid "Layer to group"
 msgstr "Tầng lớp vào nhóm"
 
 #: ../src/actions/actions-layer.cpp:433
+#, fuzzy
+#| msgid "Group to layer"
+msgctxt "Undo"
 msgid "Group to layer"
 msgstr "Nhóm vào tầng lớp"
 
@@ -8699,7 +8796,6 @@ msgid "Move Selection to Layer..."
 msgstr "Di Chuyển Lựa Chọn vào Tầng Lớp..."
 
 #: ../src/actions/actions-layer.cpp:494
-#: ../src/ui/dialog/layer-properties.cpp:169
 msgid "Move selection to layer"
 msgstr "Di chuyển lựa chọn vào tầng lớp"
 
@@ -8822,24 +8918,31 @@ msgstr "Phân bổ các nút đã chọn theo chiều dọc."
 
 #: ../src/actions/actions-object-align.cpp:267
 #: ../src/actions/actions-object-align.cpp:569
-#: ../share/ui/align-and-distribute.ui:413
+#, fuzzy
+#| msgid "Align"
+msgctxt "Undo"
 msgid "Align"
 msgstr "Canh Hàng"
 
 #: ../src/actions/actions-object-align.cpp:386
 #: ../src/actions/actions-object-align.cpp:462
-#: ../share/ui/align-and-distribute.ui:635
+#, fuzzy
+#| msgid "Distribute"
+msgctxt "Undo"
 msgid "Distribute"
 msgstr "Phân Bổ"
 
 #: ../src/actions/actions-object-align.cpp:730
-#: ../share/ui/align-and-distribute.ui:777
+#, fuzzy
+#| msgid "Rearrange"
+msgctxt "Undo"
 msgid "Rearrange"
 msgstr "Bố Trí Lại"
 
 #: ../src/actions/actions-object-align.cpp:765
-#: ../src/actions/actions-object-align.cpp:808
-#: ../share/ui/align-and-distribute.ui:845
+#, fuzzy
+#| msgid "Remove overlaps"
+msgctxt "Undo"
 msgid "Remove overlaps"
 msgstr "Xóa những Chồng Gối"
 
@@ -9139,6 +9242,11 @@ msgid "Unclump objects: try to equalize edge-to-edge distances"
 msgstr "Gỡ rối kết khối các đối tượng: thử cân bằng khoảng cách cạnh-tới-cạnh."
 
 #: ../src/actions/actions-object-align.cpp:808
+#: ../share/ui/align-and-distribute.ui:845
+msgid "Remove overlaps"
+msgstr "Xóa những Chồng Gối"
+
+#: ../src/actions/actions-object-align.cpp:808
 #, fuzzy
 msgid ""
 "Remove overlaps between objects: requires two comma separated numbers "
@@ -9182,49 +9290,76 @@ msgstr "Nhập hai con số; tách phân bằng dấu phẩy: chiều ngang, chi
 #: ../src/actions/actions-object.cpp:156
 #, fuzzy
 #| msgid "Align and distribute objects"
+msgctxt "Undo"
 msgid "Action remove attribute from objects"
 msgstr "Canh hàng và phân bổ các vật thể"
 
 #: ../src/actions/actions-object.cpp:176
 #, fuzzy
 #| msgid "move cursor out of object"
+msgctxt "Undo"
 msgid "Action remove property from objects"
 msgstr "di chuyển con trỏ ra khỏi đối tượng"
 
 #: ../src/actions/actions-object.cpp:266
+#, fuzzy
+#| msgid "Set clipping path"
+msgctxt "Undo"
 msgid "Set clipping path"
 msgstr "Đặt đường dẫn cắt xén"
 
 #: ../src/actions/actions-object.cpp:277
+#, fuzzy
+#| msgid "Set Inverse Clip(LPE)"
+msgctxt "Undo"
 msgid "Set Inverse Clip(LPE)"
 msgstr "Đặt Cắt Xén Đảo Nghịch (LPE)"
 
 #: ../src/actions/actions-object.cpp:288
+#, fuzzy
+#| msgid "Release clipping path"
+msgctxt "Undo"
 msgid "Release clipping path"
 msgstr "Phóng thích đường dẫn cắt xén"
 
 #: ../src/actions/actions-object.cpp:306
+#, fuzzy
+#| msgid "Set mask"
+msgctxt "Undo"
 msgid "Set mask"
 msgstr "Đặt màn chắn"
 
 #: ../src/actions/actions-object.cpp:317
+#, fuzzy
+#| msgid "Set Inverse Mask (LPE)"
+msgctxt "Undo"
 msgid "Set Inverse Mask (LPE)"
 msgstr "Đặt Màn Chắn Lọc Đảo Nghịch (LPE)"
 
 #: ../src/actions/actions-object.cpp:328
+#, fuzzy
+#| msgid "Release mask"
+msgctxt "Undo"
 msgid "Release mask"
 msgstr "Phóng thích màn chắn lọc"
 
 #: ../src/actions/actions-object.cpp:371
+#, fuzzy
+#| msgid "Flip horizontally"
+msgctxt "Undo"
 msgid "Flip horizontally"
 msgstr "Lật ngang"
 
 #: ../src/actions/actions-object.cpp:394
+#, fuzzy
+#| msgid "Flip vertically"
+msgctxt "Undo"
 msgid "Flip vertically"
 msgstr "Lật dọc"
 
 #: ../src/actions/actions-object.cpp:422
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove Live Path Effect"
 msgstr "Xóa Bỏ Hiệu Ứng Đường Dẫn"
 
@@ -9232,6 +9367,9 @@ msgstr "Xóa Bỏ Hiệu Ứng Đường Dẫn"
 #: ../src/ui/dialog/livepatheffect-editor.cpp:490
 #: ../src/ui/dialog/livepatheffect-editor.cpp:498
 #: ../src/ui/dialog/object-attributes.cpp:135
+#, fuzzy
+#| msgid "Create and apply path effect"
+msgctxt "Undo"
 msgid "Create and apply path effect"
 msgstr "Tạo và áp dụng hiệu ứng đường dẫn"
 
@@ -9836,6 +9974,34 @@ msgstr ""
 msgid "Enter integer for PNG antialiasing level (0 (none) to 3 (best))"
 msgstr ""
 
+#: ../src/actions/actions-pages.cpp:30
+#, fuzzy
+#| msgid "Automatic"
+msgctxt "Undo"
+msgid "New Automatic Page"
+msgstr "Tự Động"
+
+#: ../src/actions/actions-pages.cpp:47 ../src/ui/tools/pages-tool.cpp:433
+#, fuzzy
+#| msgid "Delete Page"
+msgctxt "Undo"
+msgid "Delete Page"
+msgstr "Xóa Trang"
+
+#: ../src/actions/actions-pages.cpp:65
+#, fuzzy
+#| msgid "Move Page _Backward"
+msgctxt "Undo"
+msgid "Shift Page Backwards"
+msgstr "Di Chuyển Trang Lùi Lại"
+
+#: ../src/actions/actions-pages.cpp:75
+#, fuzzy
+#| msgid "Move Page _Forward"
+msgctxt "Undo"
+msgid "Shift Page Forwards"
+msgstr "Di Chuyển Trang về Phía Trước"
+
 #: ../src/actions/actions-pages.cpp:95
 #: ../src/actions/actions-selection-object.cpp:145
 #, fuzzy
@@ -9896,6 +10062,18 @@ msgstr "Tạo trang mới"
 msgid "Delete the selected page and center view on next page"
 msgstr "Xóa bỏ trang đã chọn"
 
+#: ../src/actions/actions-paths.cpp:112
+#, fuzzy
+msgctxt "Undo"
+msgid "Fracture"
+msgstr "Các Chức Năng Đặc Thù"
+
+#: ../src/actions/actions-paths.cpp:121
+#, fuzzy
+msgctxt "Undo"
+msgid "Flatten"
+msgstr "Làm phẳng bẹt cắt xén"
+
 #: ../src/actions/actions-paths.cpp:244
 #, fuzzy
 #| msgid "Path"
@@ -9903,7 +10081,7 @@ msgctxt "Action Section"
 msgid "Path"
 msgstr "Đường dẫn"
 
-#: ../src/actions/actions-paths.cpp:249 ../src/path/path-boolop.cpp:48
+#: ../src/actions/actions-paths.cpp:249
 msgid "Union"
 msgstr "Hợp Nhất"
 
@@ -9912,7 +10090,7 @@ msgid "Create union of selected paths"
 msgstr "Tạo sự hợp nhất các đường dẫn đã chọn"
 
 #: ../src/actions/actions-paths.cpp:250
-#: ../src/extension/internal/filter/color.h:1592 ../src/path/path-boolop.cpp:58
+#: ../src/extension/internal/filter/color.h:1592
 msgid "Difference"
 msgstr "Hiệu"
 
@@ -9922,7 +10100,7 @@ msgstr ""
 "Tạo phần còn lại sau phép tính lấy hiệu từ các đường dẫn đã chọn (phần dưới "
 "trừ phần trên)"
 
-#: ../src/actions/actions-paths.cpp:251 ../src/path/path-boolop.cpp:53
+#: ../src/actions/actions-paths.cpp:251
 msgid "Intersection"
 msgstr "Giao Nhau"
 
@@ -9931,7 +10109,7 @@ msgid "Create intersection of selected paths"
 msgstr "Tạo phần giao nhau từ các đường dẫn đã chọn"
 
 #: ../src/actions/actions-paths.cpp:252
-#: ../src/extension/internal/filter/color.h:1601 ../src/path/path-boolop.cpp:63
+#: ../src/extension/internal/filter/color.h:1601
 msgid "Exclusion"
 msgstr "Loại Trừ"
 
@@ -9943,7 +10121,7 @@ msgstr ""
 "Tạo hàm XOR (hoặc kiểu loại trừ) từ các đường dẫn đã chọn (các phần thuộc về "
 "chỉ một đường dẫn)"
 
-#: ../src/actions/actions-paths.cpp:253 ../src/path/path-boolop.cpp:68
+#: ../src/actions/actions-paths.cpp:253
 msgid "Division"
 msgstr "Chia"
 
@@ -9961,7 +10139,7 @@ msgstr "Cắt Đường Dẫn"
 msgid "Cut the bottom path's stroke into pieces, removing fill"
 msgstr "Cắt nét của đường dẫn bên dưới ra nhiều phần, xoá màu tô"
 
-#: ../src/actions/actions-paths.cpp:255 ../src/path-chemistry.cpp:189
+#: ../src/actions/actions-paths.cpp:255
 msgid "Combine"
 msgstr "Kết Hợp"
 
@@ -10019,7 +10197,6 @@ msgstr "Tạo vật thể tô phủ kín dùng các đường dẫn đã chọn"
 #: ../src/extension/internal/filter/paint.h:494
 #: ../src/extension/internal/filter/paint.h:592
 #: ../src/extension/internal/filter/paint.h:973
-#: ../src/path/path-object-set.cpp:129
 msgid "Simplify"
 msgstr "Đơn Giản Hoá"
 
@@ -10119,6 +10296,34 @@ msgid "Remove selected objects when shape building is completed"
 msgstr ""
 
 #: ../src/actions/actions-selection-object.cpp:37
+#, fuzzy
+msgctxt "Undo"
+msgid "Group"
+msgstr "Nhóm"
+
+#: ../src/actions/actions-selection-object.cpp:46
+#: ../src/selection-chemistry.cpp:942
+#, fuzzy
+#| msgid "Ungroup"
+msgctxt "Undo"
+msgid "Ungroup"
+msgstr "Rã Nhóm"
+
+#: ../src/actions/actions-selection-object.cpp:69
+#, fuzzy
+#| msgid "Anchor"
+msgctxt "Undo"
+msgid "Anchor"
+msgstr "Neo kết nối"
+
+#: ../src/actions/actions-selection-object.cpp:141
+#: ../src/ui/dialog/document-properties.cpp:563
+#, fuzzy
+#| msgid "Resize page to fit"
+msgctxt "Undo"
+msgid "Resize page to fit"
+msgstr "Đổi kích thước trang để khít vừa"
+
 #: ../src/actions/actions-selection-object.cpp:150
 #: ../share/ui/toolbar-commands.ui:388
 #, fuzzy
@@ -10126,25 +10331,14 @@ msgctxt "Verb"
 msgid "Group"
 msgstr "Nhóm"
 
-#: ../src/actions/actions-selection-object.cpp:46
-#: ../src/actions/actions-selection-object.cpp:151
-#: ../src/selection-chemistry.cpp:942 ../share/ui/toolbar-commands.ui:406
-msgid "Ungroup"
-msgstr "Rã Nhóm"
-
-#: ../src/actions/actions-selection-object.cpp:69
-#: ../src/ui/dialog/object-attributes.cpp:1091
-msgid "Anchor"
-msgstr "Neo kết nối"
-
-#: ../src/actions/actions-selection-object.cpp:141
-#: ../src/ui/dialog/document-properties.cpp:563
-msgid "Resize page to fit"
-msgstr "Đổi kích thước trang để khít vừa"
-
 #: ../src/actions/actions-selection-object.cpp:150
 msgid "Group selected objects"
 msgstr "Nhóm các đối tượng đã chọn lại"
+
+#: ../src/actions/actions-selection-object.cpp:151
+#: ../share/ui/toolbar-commands.ui:406
+msgid "Ungroup"
+msgstr "Rã Nhóm"
 
 #: ../src/actions/actions-selection-object.cpp:151
 msgid "Ungroup selected objects"
@@ -10632,7 +10826,7 @@ msgstr "Văn bản"
 msgid "Put on Path"
 msgstr "Đặt Lên Đường Dẫn"
 
-#: ../src/actions/actions-text.cpp:75 ../src/text-chemistry.cpp:170
+#: ../src/actions/actions-text.cpp:75
 msgid "Put text on path"
 msgstr "Đặt văn bản lên đường dẫn"
 
@@ -10640,7 +10834,7 @@ msgstr "Đặt văn bản lên đường dẫn"
 msgid "Remove from Path"
 msgstr "Xóa khỏi đường dẫn"
 
-#: ../src/actions/actions-text.cpp:76 ../src/text-chemistry.cpp:200
+#: ../src/actions/actions-text.cpp:76
 msgid "Remove text from path"
 msgstr "Xóa văn bản khỏi đường dẫn"
 
@@ -10938,10 +11132,17 @@ msgid "Toggle between Dropper tool and last used tool"
 msgstr "Bật/tắt giữa công cụ Chọn Lựa và công cụ đã sử dụng trước đây"
 
 #: ../src/actions/actions-transform.cpp:126
-#: ../src/actions/actions-transform.cpp:156
 #, fuzzy
+msgctxt "Undo"
 msgid "Reapply Transforms"
 msgstr "Xóa Biến Hóa"
+
+#: ../src/actions/actions-transform.cpp:135
+#, fuzzy
+#| msgid "Rotate 90° CW"
+msgctxt "Undo"
+msgid "Rotate Page"
+msgstr "Xoay Chiều 90º THUẬN KĐH"
 
 #: ../src/actions/actions-transform.cpp:138
 #, fuzzy
@@ -10959,8 +11160,7 @@ msgid "Translate selected objects (dx,dy)"
 msgstr "Dịch vị trí các đối tượng đã chọn (dx,dy)"
 
 #: ../src/actions/actions-transform.cpp:144
-#: ../src/actions/actions-transform.cpp:149 ../src/selection.cpp:269
-#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
+#: ../src/actions/actions-transform.cpp:149
 msgid "Rotate"
 msgstr "Xoay Chiều"
 
@@ -10970,11 +11170,10 @@ msgstr "Xoay chiều các đối tượng đã chọn theo góc độ"
 
 #: ../src/actions/actions-transform.cpp:145
 #: ../src/live_effects/lpe-measure-segments.cpp:84
-#: ../src/live_effects/lpe-sketch.cpp:55 ../src/seltrans.cpp:488
-#: ../src/ui/dialog/transformation.cpp:816
-#: ../share/ui/page-properties.glade:404 ../share/ui/pattern-edit.glade:272
-#: ../share/ui/toolbar-measure.ui:82 ../share/ui/toolbar-pencil.ui:244
-#: ../share/ui/toolbar-spray.ui:197 ../share/extensions/interp_att_g.inx:10
+#: ../src/live_effects/lpe-sketch.cpp:55 ../share/ui/page-properties.glade:404
+#: ../share/ui/pattern-edit.glade:272 ../share/ui/toolbar-measure.ui:82
+#: ../share/ui/toolbar-pencil.ui:244 ../share/ui/toolbar-spray.ui:197
+#: ../share/extensions/interp_att_g.inx:10
 msgid "Scale"
 msgstr "Đổi Tỷ Lệ"
 
@@ -11067,6 +11266,11 @@ msgstr "Xóa Biến Hóa"
 #: ../src/actions/actions-transform.cpp:155
 msgid "Remove any transforms from selected objects"
 msgstr "Loại bỏ bất kỳ biến hóa nào khỏi các đối tượng đã chọn"
+
+#: ../src/actions/actions-transform.cpp:156
+#, fuzzy
+msgid "Reapply Transforms"
+msgstr "Xóa Biến Hóa"
 
 #: ../src/actions/actions-transform.cpp:156
 #, fuzzy
@@ -11871,11 +12075,17 @@ msgstr ""
 "nhé."
 
 #: ../src/desktop-events.cpp:244
+#, fuzzy
+#| msgid "Move guide"
+msgctxt "Undo"
 msgid "Move guide"
 msgstr "Di Chuyển Đường Gióng"
 
 #: ../src/desktop-events.cpp:253 ../src/desktop-events.cpp:310
 #: ../src/ui/dialog/guides.cpp:147
+#, fuzzy
+#| msgid "Delete guide"
+msgctxt "Undo"
 msgid "Delete guide"
 msgstr "Xoá Đường Gióng"
 
@@ -12320,11 +12530,15 @@ msgid "OK"
 msgstr "Chấp Thuận"
 
 #: ../src/document-update.cpp:633
+#, fuzzy
+#| msgid "Update Document"
+msgctxt "Undo"
 msgid "Update Document"
 msgstr "Cập Nhật Tài liệu"
 
 #: ../src/document-update.cpp:761
 #, fuzzy
+msgctxt "Undo"
 msgid "Convert Pages to SVG2"
 msgstr "Chuyển đổi các hình dạng sang thành đường dẫn"
 
@@ -13609,7 +13823,6 @@ msgstr "Ăn Xói Mòn"
 #: ../src/extension/internal/filter/blurs.h:354
 #: ../src/extension/internal/filter/color.h:1303
 #: ../src/extension/internal/filter/color.h:1410
-#: ../src/ui/dialog/document-properties.cpp:467
 #: ../src/ui/dialog/export-batch.cpp:361 ../src/ui/dialog/export-single.cpp:72
 #: ../src/ui/widget/page-properties.cpp:149
 msgid "Background color"
@@ -14368,7 +14581,7 @@ msgid "Narrow"
 msgstr "Hẹp"
 
 #: ../src/extension/internal/filter/distort.h:83
-#: ../src/ui/widget/paint-attribute.cpp:281
+#: ../src/ui/widget/paint-attribute.cpp:286
 msgid "No fill"
 msgstr "Không tô phủ"
 
@@ -15341,18 +15554,18 @@ msgstr "Bản vẽ Bản Vẽ Tài Liệu Mở (OpenDocument) (*.odg)"
 msgid "OpenDocument drawing file"
 msgstr "Tập tin bản vẽ Bản Vẽ Tài Liệu Mở (OpenDocument)"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:166
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:167
 #: ../src/extension/internal/rvng-import-dialog.cpp:68
 #: ../src/extension/prefdialog/prefdialog.cpp:66
 #: ../src/ui/dialog/guides.cpp:297
 msgid "_OK"
 msgstr "_Chấp Nhận"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:172
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:173
 msgid "PDF Import Settings"
 msgstr "Cài đặt nhập khẩu PDF"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:178
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:179
 #: ../src/extension/internal/rvng-import-dialog.cpp:67
 #: ../src/extension/prefdialog/prefdialog.cpp:65
 #: ../src/ui/desktop/document-check.cpp:49
@@ -15364,69 +15577,68 @@ msgstr "Cài đặt nhập khẩu PDF"
 msgid "_Cancel"
 msgstr "_Hủy"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:235
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
 msgctxt "PDF input precision"
 msgid "rough"
 msgstr "gồ ghề"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:235
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
 msgctxt "PDF input precision"
 msgid "medium"
 msgstr "trung bình"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:237
 msgctxt "PDF input precision"
 msgid "fine"
 msgstr "tinh tế"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:237
 msgctxt "PDF input precision"
 msgid "very fine"
 msgstr "rất tinh tế"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:392
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:393
 #, fuzzy
 msgid "Convert to paths"
 msgstr "Chuyển đổi văn bản thành đường dẫn"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:395
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:396
 #, fuzzy
 msgid "Keep original font name"
 msgstr "Xóa bản gốc: bản rập khuôn"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:398
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:399
 #, fuzzy
 msgid "Replace by closest-named installed font"
 msgstr ""
 "Thay thế các phông PDF bằng những phông đã cài đặt có tên gần giống nhất"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:401
-#: ../src/ui/tools/text-tool.cpp:165
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:402
 msgid "Delete text"
 msgstr "Xoá văn bản"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:869
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:870
 msgid "PDF Input"
 msgstr "Đầu Vào PDF"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:875
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:876
 msgid "Portable Document Format (*.pdf)"
 msgstr "Định Dạng Tài Liệu Di Động (*.pdf)"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:876
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:877
 msgid "Portable Document Format"
 msgstr "Định Dạng Tài liệu Di động"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:885
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:886
 msgid "AI Input"
 msgstr "Đầu Vào AI"
 
 # Name: don't translate / Tên: đừng dịch
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:891
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:892
 msgid "Adobe Illustrator 9.0 and above (*.ai)"
 msgstr "Adobe Illustrator 9.0 trở lên (*.ai)"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:892
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:893
 msgid "Open files saved in Adobe Illustrator 9.0 and newer versions"
 msgstr "Mở tập tin lưu bởi Adobe Illustrator từ phiên bản 9.0 trở lên"
 
@@ -15443,7 +15655,7 @@ msgstr "Nhúng Hình Ảnh"
 msgid "Convert Colors to sRGB"
 msgstr "Chuyển đổi nét vẽ sang thành đường dẫn"
 
-#: ../src/extension/internal/pdfinput/pdf-input.h:31 ../src/file.cpp:666
+#: ../src/extension/internal/pdfinput/pdf-input.h:31
 #: ../share/ui/extension-pdfinput.glade:323
 msgid "Import Pages"
 msgstr "Nhập Khẩu các Trang"
@@ -16641,6 +16853,20 @@ msgstr "Đang lưu tài liệu..."
 msgid "Failed to load the requested file %s"
 msgstr "Thất bại trong việc nạp tập tin yêu cầu %s"
 
+#: ../src/file.cpp:666
+#, fuzzy
+#| msgid "Import Pages"
+msgctxt "Undo"
+msgid "Import Pages"
+msgstr "Nhập Khẩu các Trang"
+
+#: ../src/file.cpp:705
+#, fuzzy
+#| msgid "Import"
+msgctxt "Undo"
+msgid "Import"
+msgstr "Nhập Khẩu"
+
 #: ../src/filter-enums.cpp:24
 msgid "Color Matrix"
 msgstr "Ma Trận Màu Sắc"
@@ -16776,36 +17002,6 @@ msgstr "Ánh Sáng Điểm"
 msgid "Spot Light"
 msgstr "Ánh Sáng Đèn Rọi"
 
-#: ../src/gradient-chemistry.cpp:771 ../src/gradient-drag.cpp:1217
-msgid "Delete gradient stop"
-msgstr "Xoá mốc dừng của dốc màu"
-
-#: ../src/gradient-chemistry.cpp:856 ../src/gradient-chemistry.cpp:873
-#: ../src/gradient-drag.cpp:1265 ../src/ui/dialog/color-item.cpp:484
-#: ../src/ui/tools/gradient-tool.cpp:272 ../src/ui/tools/gradient-tool.cpp:325
-#: ../src/ui/tools/gradient-tool.cpp:399
-msgid "Add gradient stop"
-msgstr "Thêm mốc dừng của dốc màu"
-
-#: ../src/gradient-chemistry.cpp:885
-msgid "Change gradient stop color"
-msgstr "Đổi màu của mốc dừng trong dốc màu"
-
-#: ../src/gradient-chemistry.cpp:1804
-msgid "Invert gradient colors"
-msgstr "Đảo ngược màu của dốc màu"
-
-#: ../src/gradient-chemistry.cpp:1830 ../src/ui/widget/gradient-editor.cpp:310
-msgid "Reverse gradient"
-msgstr "Đảo ngược dốc màu"
-
-#: ../src/gradient-chemistry.cpp:1843 ../src/ui/dialog/color-item.cpp:429
-#: ../src/ui/widget/gradient-selector.cpp:152
-#: ../src/ui/widget/paint-attribute.cpp:233
-#: ../share/ui/dialog-swatches.glade:129
-msgid "Delete swatch"
-msgstr "Xóa màu mẫu"
-
 #: ../src/gradient-drag.cpp:78 ../src/ui/tools/gradient-tool.cpp:78
 #: ../src/ui/tools/mesh-tool.cpp:94
 msgid "Linear gradient <b>start</b>"
@@ -16859,16 +17055,41 @@ msgid "Mesh gradient <b>tensor</b>"
 msgstr "<b>tenxơ</b> của dốc màu khung lưới"
 
 #: ../src/gradient-drag.cpp:542
+#, fuzzy
+#| msgid "Added patch row or column"
+msgctxt "Undo"
 msgid "Added patch row or column"
 msgstr "Hàng hoặc cột đã cho thêm"
 
 #: ../src/gradient-drag.cpp:848
+#, fuzzy
+#| msgid "Merge gradient handles"
+msgctxt "Undo"
 msgid "Merge gradient handles"
 msgstr "Hội nhập các tay cầm dốc màu"
 
 #: ../src/gradient-drag.cpp:1159
+#, fuzzy
+#| msgid "Move gradient handle"
+msgctxt "Undo"
 msgid "Move gradient handle"
 msgstr "Di chuyển tay cầm dốc màu"
+
+#: ../src/gradient-drag.cpp:1217
+#, fuzzy
+#| msgid "Delete gradient stop"
+msgctxt "Undo"
+msgid "Delete gradient stop"
+msgstr "Xoá mốc dừng của dốc màu"
+
+#: ../src/gradient-drag.cpp:1265 ../src/ui/dialog/color-item.cpp:484
+#: ../src/ui/tools/gradient-tool.cpp:272 ../src/ui/tools/gradient-tool.cpp:325
+#: ../src/ui/tools/gradient-tool.cpp:399
+#, fuzzy
+#| msgid "Add gradient stop"
+msgctxt "Undo"
+msgid "Add gradient stop"
+msgstr "Thêm mốc dừng của dốc màu"
 
 #: ../src/gradient-drag.cpp:1497
 #, c-format
@@ -16919,14 +17140,23 @@ msgstr[0] ""
 "để tách biệt"
 
 #: ../src/gradient-drag.cpp:2807
+#, fuzzy
+#| msgid "Move gradient handle(s)"
+msgctxt "Undo"
 msgid "Move gradient handle(s)"
 msgstr "Di chuyển các tay cầm của dốc màu"
 
 #: ../src/gradient-drag.cpp:2839
+#, fuzzy
+#| msgid "Move gradient mid stop(s)"
+msgctxt "Undo"
 msgid "Move gradient mid stop(s)"
 msgstr "Di chuyển các điểm dừng trung gian của dốc màu"
 
 #: ../src/gradient-drag.cpp:3192
+#, fuzzy
+#| msgid "Delete gradient stop(s)"
+msgctxt "Undo"
 msgid "Delete gradient stop(s)"
 msgstr "Xoá các điểm dừng của dốc màu"
 
@@ -17520,10 +17750,6 @@ msgstr "Lỗi Lầm"
 #: ../src/inkview-application.cpp:136
 msgid "No (valid) files to open."
 msgstr "Không có tập tin nào (hợp lệ) để mở cả."
-
-#: ../src/io/fix-broken-links.cpp:356
-msgid "Fixup broken links"
-msgstr "Sửa chữa các liên kết bị hỏng"
 
 #: ../src/libnrtype/font-factory.cpp:669
 msgid "Ignoring font without family that will crash Pango"
@@ -18532,16 +18758,23 @@ msgid "Make cusp"
 msgstr "Tạo góc đỉnh"
 
 #: ../src/live_effects/lpe-bspline.cpp:140
+#, fuzzy
+#| msgid "Change to default weight"
+msgctxt "Undo"
 msgid "Change to default weight"
 msgstr "Thay đổi trọng lượng mặc định"
 
 #: ../src/live_effects/lpe-bspline.cpp:147
+#, fuzzy
+#| msgid "Change to 0 weight"
+msgctxt "Undo"
 msgid "Change to 0 weight"
 msgstr "Thay đổi thành trọng lượng 0"
 
 #: ../src/live_effects/lpe-bspline.cpp:154
-#: ../src/live_effects/parameter/parameter.cpp:343
-#: ../src/live_effects/parameter/scalararray.cpp:68
+#, fuzzy
+#| msgid "Change scalar parameter"
+msgctxt "Undo"
 msgid "Change scalar parameter"
 msgstr "Đổi tham số vô hướng"
 
@@ -19499,6 +19732,9 @@ msgstr ""
 "bộ các điểm giao cắt"
 
 #: ../src/live_effects/lpe-knot.cpp:699
+#, fuzzy
+#| msgid "Change knot crossing"
+msgctxt "Undo"
 msgid "Change knot crossing"
 msgstr "Đổi nút giao cắt"
 
@@ -20415,12 +20651,14 @@ msgstr "Trung tâm chiều ngang"
 #: ../src/live_effects/lpe-mirror_symmetry.cpp:197
 #: ../src/live_effects/lpe-slice.cpp:156
 #, fuzzy
+msgctxt "Undo"
 msgid "Center Vertical"
 msgstr "Trung tâm hóa trên trục dọc"
 
 #: ../src/live_effects/lpe-mirror_symmetry.cpp:204
 #: ../src/live_effects/lpe-slice.cpp:163
 #, fuzzy
+msgctxt "Undo"
 msgid "Center Horizontal"
 msgstr "Trung tâm hóa trên trục ngang"
 
@@ -20438,12 +20676,11 @@ msgstr "Điểm dịch chuyển"
 
 #: ../src/live_effects/lpe-offset.cpp:352
 #: ../src/live_effects/parameter/nodesatellitesarray.cpp:362
-#: ../src/live_effects/parameter/point.cpp:226
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:292
-#: ../src/live_effects/parameter/transformedpoint.cpp:167
-#: ../src/live_effects/parameter/vector.cpp:170
-#: ../src/live_effects/parameter/vector.cpp:197
-#: ../src/ui/knot/knot-holder-entity.h:91 ../src/ui/knot/knot-holder.cpp:318
+#: ../src/ui/knot/knot-holder.cpp:318
+#, fuzzy
+#| msgid "Move handle"
+msgctxt "Undo"
 msgid "Move handle"
 msgstr "Di chuyển tay cầm"
 
@@ -22233,7 +22470,7 @@ msgstr "Kích thước trợ giúp xoay chiều"
 #: ../src/live_effects/lpe-transform_2pts.cpp:336
 #: ../src/ui/dialog/inkscape-preferences.cpp:3336
 #: ../src/ui/dialog/inkscape-preferences.cpp:3791
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1325
 #: ../src/ui/widget/preferences-widget.cpp:693
 #: ../share/ui/dialog-trace.glade:1173
 msgid "Reset"
@@ -22290,23 +22527,6 @@ msgstr "Độ phức tạp tối đa:"
 #: ../src/live_effects/lpe-vonkoch.cpp:57
 msgid "Disable effect if the output is too complex"
 msgstr "Tắt (giải hoạt) hiệu ứng nếu đầu ra (kết quả) là quá phức tạp"
-
-#: ../src/live_effects/parameter/bool.cpp:81
-msgid "Change bool parameter"
-msgstr "Đổi tham số bool (đúng/sai)"
-
-#: ../src/live_effects/parameter/colorpicker.cpp:87
-msgid "Change color button parameter"
-msgstr "Đổi tham số nút màu"
-
-#: ../src/live_effects/parameter/enum.h:49
-#: ../src/live_effects/parameter/enumarray.h:53
-msgid "Change enumeration parameter"
-msgstr "Đổi tham số liệt kê"
-
-#: ../src/live_effects/parameter/fontbutton.cpp:77
-msgid "Change font button parameter"
-msgstr "Đổi tham số nút phông"
 
 #: ../src/live_effects/parameter/nodesatellitesarray.cpp:211
 msgid ""
@@ -22384,7 +22604,7 @@ msgid "Select original"
 msgstr "Chọn bản gốc"
 
 #: ../src/live_effects/parameter/originalsatellite.cpp:54
-#: ../src/live_effects/parameter/satellitearray.cpp:355
+#: ../src/live_effects/parameter/satellitearray.cpp:352
 msgid "Link to item"
 msgstr "Kết nối tới vật thể"
 
@@ -22401,11 +22621,17 @@ msgid "Paste path"
 msgstr "Dán đường dẫn"
 
 #: ../src/live_effects/parameter/path.cpp:563
+#, fuzzy
+#| msgid "Paste path parameter"
+msgctxt "Undo"
 msgid "Paste path parameter"
 msgstr "Dán tham số đường dẫn"
 
 #: ../src/live_effects/parameter/path.cpp:590
 #: ../src/live_effects/parameter/patharray.cpp:135
+#, fuzzy
+#| msgid "Link path parameter to path"
+msgctxt "Undo"
 msgid "Link path parameter to path"
 msgstr "Liên kết tham số của đường dẫn này tới đường dẫn khác"
 
@@ -22418,13 +22644,16 @@ msgstr "Hữu Hình"
 #: ../src/ui/dialog/attrdialog.cpp:162
 #: ../src/ui/dialog/inkscape-preferences.cpp:3235
 #: ../src/ui/dialog/inkscape-preferences.cpp:3284
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1360
 #: ../src/ui/widget/gradient-selector.cpp:69
 #: ../share/ui/dialog-save-template.glade:18
 msgid "Name"
 msgstr "Tên"
 
 #: ../src/live_effects/parameter/patharray.cpp:146
+#, fuzzy
+#| msgid "Toggle path parameter visibility"
+msgctxt "Undo"
 msgid "Toggle path parameter visibility"
 msgstr "Bật/tắt tham số đường dẫn về tính hữu hình"
 
@@ -22433,36 +22662,44 @@ msgid "Remove Path"
 msgstr "Loại Bỏ Đường Dẫn"
 
 #: ../src/live_effects/parameter/patharray.cpp:193
-#: ../src/live_effects/parameter/satellitearray.cpp:375
+#: ../src/live_effects/parameter/satellitearray.cpp:372
 #: ../share/ui/dialog-livepatheffect-item.glade:16
 msgid "Move Down"
 msgstr "Chuyển Xuống"
 
 #: ../src/live_effects/parameter/patharray.cpp:203
-#: ../src/live_effects/parameter/satellitearray.cpp:385
+#: ../src/live_effects/parameter/satellitearray.cpp:382
 #: ../share/ui/dialog-livepatheffect-item.glade:11
 msgid "Move Up"
 msgstr "Chuyển Lên"
 
 #: ../src/live_effects/parameter/patharray.cpp:250
+#, fuzzy
+#| msgid "Move path up"
+msgctxt "Undo"
 msgid "Move path up"
 msgstr "Di chuyển đường dẫn lên"
 
 #: ../src/live_effects/parameter/patharray.cpp:274
+#, fuzzy
+#| msgid "Move path down"
+msgctxt "Undo"
 msgid "Move path down"
 msgstr "Di chuyển đường dẫn xuống"
 
 #: ../src/live_effects/parameter/patharray.cpp:286
+#, fuzzy
+#| msgid "Remove path"
+msgctxt "Undo"
 msgid "Remove path"
 msgstr "Loại bỏ đường dẫn"
 
 #: ../src/live_effects/parameter/patharray.cpp:326
+#, fuzzy
+#| msgid "Link patharray parameter to path"
+msgctxt "Undo"
 msgid "Link patharray parameter to path"
 msgstr "Kết nối tham số mảng đường dẫn (patharray) với đường dẫn"
-
-#: ../src/live_effects/parameter/point.cpp:165
-msgid "Change point parameter"
-msgstr "Đổi tham số điểm"
 
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:342
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:358
@@ -22476,11 +22713,10 @@ msgstr ""
 "chuột</b> để xóa nó, <b>Shift+bấm chuột</b> khởi thủy hộp đối thoại về chiều "
 "rộng."
 
-#: ../src/live_effects/parameter/random.cpp:177
-msgid "Change random parameter"
-msgstr "Đổi tham số ngẫu nhiên"
-
 #: ../src/live_effects/parameter/satellite.cpp:161
+#, fuzzy
+#| msgid "Link item parameter to path"
+msgctxt "Undo"
 msgid "Link item parameter to path"
 msgstr "Kết Kết nối tham số mục với đường dẫn"
 
@@ -22494,70 +22730,47 @@ msgid "Active"
 msgstr "Đang Hoạt Động"
 
 #: ../src/live_effects/parameter/satellitearray.cpp:176
+#, fuzzy
+#| msgid "Active switched"
+msgctxt "Undo"
 msgid "Active switched"
 msgstr "Đã đổi sang tình trạng đang hoạt động"
 
-#. TRANSLATORS: %1 is the translated version of "up" or "down".
-#: ../src/live_effects/parameter/satellitearray.cpp:255
+#: ../src/live_effects/parameter/satellitearray.cpp:254
 #, fuzzy
 #| msgid "Move item up"
-msgid "Move item %1"
+msgctxt "Undo"
+msgid "Move item up"
 msgstr "Di chuyển mục lên"
 
-#. TRANSLATORS: This belongs into the sentence 'Move item up'
-#: ../src/live_effects/parameter/satellitearray.cpp:262
+#: ../src/live_effects/parameter/satellitearray.cpp:254
 #, fuzzy
-#| msgid "Bump"
-msgid "up"
-msgstr "Gồ Ghề"
+#| msgid "Move item down"
+msgctxt "Undo"
+msgid "Move item down"
+msgstr "Di chuyển mục xuống"
 
-#. TRANSLATORS: This belongs into the sentence 'Move item down'
-#: ../src/live_effects/parameter/satellitearray.cpp:268
+#: ../src/live_effects/parameter/satellitearray.cpp:274
 #, fuzzy
-#| msgid "Kern down"
-msgid "down"
-msgstr "Chỉnh phân khoảng giữa các ký tự xuống dưới"
-
-#: ../src/live_effects/parameter/satellitearray.cpp:277
+#| msgid "Remove item"
+msgctxt "Undo"
 msgid "Remove item"
 msgstr "Loại bỏ mục"
 
-#: ../src/live_effects/parameter/satellitearray.cpp:328
+#: ../src/live_effects/parameter/satellitearray.cpp:325
+#, fuzzy
+#| msgid "Link itemarray parameter to item"
+msgctxt "Undo"
 msgid "Link itemarray parameter to item"
 msgstr "Kết nối tham số mảng mục với mục"
 
-#: ../src/live_effects/parameter/satellitearray.cpp:365
+#: ../src/live_effects/parameter/satellitearray.cpp:362
 msgid "Remove Item"
 msgstr "Loại bỏ mục"
-
-#: ../src/live_effects/parameter/text.cpp:133
-msgid "Change text parameter"
-msgstr "Sửa đổi tham số văn bản"
-
-#: ../src/live_effects/parameter/togglebutton.cpp:136
-msgid "Change togglebutton parameter"
-msgstr "Sửa đổi tham số nút bật/tắt"
-
-#: ../src/live_effects/parameter/transformedpoint.cpp:119
-#: ../src/live_effects/parameter/vector.cpp:116
-msgid "Change vector parameter"
-msgstr "Sửa đổi tham số vector"
-
-#: ../src/live_effects/parameter/unit.cpp:92
-msgid "Change unit parameter"
-msgstr "Sửa đổi tham số đơn vị"
 
 #: ../src/object/box3d.cpp:238 ../src/object/box3d.cpp:1304
 msgid "3D Box"
 msgstr "Hộp 3D"
-
-#: ../src/object/persp3d.cpp:360
-msgid "Toggle vanishing point"
-msgstr "Bật/tắt các điểm ảo (điểm biến mất)"
-
-#: ../src/object/persp3d.cpp:370
-msgid "Toggle multiple vanishing points"
-msgstr "Bật/tắt nhiều điểm ảo (điểm biến mất)"
 
 #: ../src/object/sp-anchor.cpp:142
 #, fuzzy
@@ -22643,6 +22856,19 @@ msgstr "Lưới đồ thị phối cảnh (phép chiếu có trục đo)"
 #| msgid "Polar Grid"
 msgid "Modular Grid"
 msgstr "Lưới Cực Tuyến"
+
+#: ../src/object/sp-guide.cpp:289
+#, fuzzy
+msgctxt "Undo"
+msgid "Create Guides Around the Current Page"
+msgstr "Tạo các Đường Gióng Xung Quanh Trang"
+
+#: ../src/object/sp-guide.cpp:301
+#, fuzzy
+#| msgid "Delete All Guides"
+msgctxt "Undo"
+msgid "Delete All Guides"
+msgstr "Xóa Toàn Bộ các Đường Gióng"
 
 #: ../src/object/sp-guide.cpp:492
 msgid "Deleted"
@@ -22747,36 +22973,6 @@ msgstr "Đường"
 msgid "An exception occurred during execution of the Path Effect."
 msgstr ""
 "Một trường hợp ngoại lệ đã xảy ra trong khi thực hiện Hiệu Ứng Đường Dẫn."
-
-#: ../src/object/sp-marker.cpp:580
-msgid "Set marker orientation"
-msgstr "Đặt chiều hướng dấu hiệu"
-
-#: ../src/object/sp-marker.cpp:591
-msgid "Set marker size"
-msgstr "Đặt kích thước dấu hiệu"
-
-#: ../src/object/sp-marker.cpp:601
-msgid "Set marker scale with stroke"
-msgstr "Đặt tỷ lệ dấu hiệu với nét"
-
-#: ../src/object/sp-marker.cpp:612
-msgid "Set marker offset"
-msgstr "Đặt dịch chuyển dấu hiệu"
-
-#: ../src/object/sp-marker.cpp:622
-msgid "Set marker uniform scaling"
-msgstr "Đặt tỷ lệ dấu hiệu đồng đều"
-
-#: ../src/object/sp-marker.cpp:635 ../share/ui/marker-popup.glade:290
-msgid "Flip marker horizontally"
-msgstr "Lật đảo dấu hiệu theo chiều ngang"
-
-#: ../src/object/sp-marker.cpp:651
-#, fuzzy
-#| msgid "Stroke opacity:"
-msgid "Set marker opacity"
-msgstr "Độ đục của nét:"
 
 # TRANSLATORS COMMENT: %s is either "outset" or "inset" depending on sign
 #. TRANSLATORS COMMENT: %s is either "outset" or "inset" depending on sign
@@ -22952,6 +23148,13 @@ msgstr "Chọn (các) <b>đối tượng</b> để kết hợp."
 msgid "Combining paths..."
 msgstr "Kết hợp các đường dẫn..."
 
+#: ../src/path-chemistry.cpp:189
+#, fuzzy
+#| msgid "Combine"
+msgctxt "Undo"
+msgid "Combine"
+msgstr "Kết Hợp"
+
 #: ../src/path-chemistry.cpp:196
 msgid "<b>No path(s)</b> to combine in the selection."
 msgstr "Trong lựa chọn, <b>không có đường dẫn</b> nào để kết hợp cả."
@@ -22965,6 +23168,9 @@ msgid "Breaking apart paths..."
 msgstr "Bẻ gãy các đường dẫn..."
 
 #: ../src/path-chemistry.cpp:295
+#, fuzzy
+#| msgid "Break apart"
+msgctxt "Undo"
 msgid "Break apart"
 msgstr "Bẻ gãy ra"
 
@@ -22981,6 +23187,9 @@ msgid "Converting objects to paths..."
 msgstr "Đang chuyển đổi các đối tượng thành đường dẫn..."
 
 #: ../src/path-chemistry.cpp:336
+#, fuzzy
+#| msgid "Object to path"
+msgctxt "Undo"
 msgid "Object to path"
 msgstr "Đối tượng thành đường dẫn"
 
@@ -22999,6 +23208,9 @@ msgid "Reversing paths..."
 msgstr "Đảo ngược các đường dẫn..."
 
 #: ../src/path-chemistry.cpp:721
+#, fuzzy
+#| msgid "Reverse path"
+msgctxt "Undo"
 msgid "Reverse path"
 msgstr "Đảo ngược đường dẫn"
 
@@ -23006,7 +23218,45 @@ msgstr "Đảo ngược đường dẫn"
 msgid "<b>No paths</b> to reverse in the selection."
 msgstr "Trong lựa chọn, <b>không có đối tượng</b> để đảo ngược cả."
 
+#: ../src/path/path-boolop.cpp:48
+#, fuzzy
+#| msgid "Union"
+msgctxt "Undo"
+msgid "Union"
+msgstr "Hợp Nhất"
+
+#: ../src/path/path-boolop.cpp:53
+#, fuzzy
+#| msgid "Intersection"
+msgctxt "Undo"
+msgid "Intersection"
+msgstr "Giao Nhau"
+
+#: ../src/path/path-boolop.cpp:58
+#, fuzzy
+#| msgid "Difference"
+msgctxt "Undo"
+msgid "Difference"
+msgstr "Hiệu"
+
+#: ../src/path/path-boolop.cpp:63
+#, fuzzy
+#| msgid "Exclusion"
+msgctxt "Undo"
+msgid "Exclusion"
+msgstr "Loại Trừ"
+
+#: ../src/path/path-boolop.cpp:68
+#, fuzzy
+#| msgid "Division"
+msgctxt "Undo"
+msgid "Division"
+msgstr "Chia"
+
 #: ../src/path/path-boolop.cpp:73
+#, fuzzy
+#| msgid "Cut path"
+msgctxt "Undo"
 msgid "Cut path"
 msgstr "Cắt đường dẫn"
 
@@ -23041,12 +23291,22 @@ msgid "<b>No stroked paths</b> in the selection."
 msgstr "Trong lựa chọn, <b>không có đường nét nào đã vẽ</b> cả."
 
 #: ../src/path/path-object-set.cpp:69
+#, fuzzy
+#| msgid "Convert stroke to path"
+msgctxt "Undo"
 msgid "Convert stroke to path"
 msgstr "Chuyển đổi nét vẽ sang đường dẫn"
 
 #: ../src/path/path-object-set.cpp:81
 msgid "Select <b>path(s)</b> to simplify."
 msgstr "Chọn (các) <b>đường dẫn</b> để đơn giản hoá."
+
+#: ../src/path/path-object-set.cpp:129
+#, fuzzy
+#| msgid "Simplify"
+msgctxt "Undo"
+msgid "Simplify"
+msgstr "Đơn Giản Hoá"
 
 #: ../src/path/path-object-set.cpp:135
 #, c-format
@@ -23064,10 +23324,16 @@ msgstr ""
 "ra được."
 
 #: ../src/path/path-offset.cpp:188 ../src/path/path-offset.cpp:253
+#, fuzzy
+#| msgid "Create linked offset"
+msgctxt "Undo"
 msgid "Create linked offset"
 msgstr "Tạo dịch chuyển liên kết"
 
 #: ../src/path/path-offset.cpp:189 ../src/path/path-offset.cpp:254
+#, fuzzy
+#| msgid "Create dynamic offset"
+msgctxt "Undo"
 msgid "Create dynamic offset"
 msgstr "Tạo dịch chuyển năng động"
 
@@ -23076,10 +23342,16 @@ msgid "Select <b>path(s)</b> to inset/outset."
 msgstr "Chọn (các) <b>đường dẫn</b> Thu Lại/nở ra."
 
 #: ../src/path/path-offset.cpp:443
+#, fuzzy
+#| msgid "Outset path"
+msgctxt "Undo"
 msgid "Outset path"
 msgstr "Nở Đường Dẫn Ra"
 
 #: ../src/path/path-offset.cpp:443
+#, fuzzy
+#| msgid "Inset path"
+msgctxt "Undo"
 msgid "Inset path"
 msgstr "Thu Đường Dẫn Lại"
 
@@ -23362,9 +23634,23 @@ msgstr "Phân đoạn XML cho phần 'Giấy phép' RDF"
 msgid "<b>Nothing</b> was deleted."
 msgstr "<b>Chưa</b> xoá gì cả."
 
+#: ../src/selection-chemistry.cpp:379 ../src/ui/tools/text-tool.cpp:912
+#, fuzzy
+#| msgid "Delete"
+msgctxt "Undo"
+msgid "Delete"
+msgstr "Xóa"
+
 #: ../src/selection-chemistry.cpp:414
 msgid "Select <b>object(s)</b> to duplicate."
 msgstr "Chọn (các) <b>đối tượng</b> cần nhân đôi."
+
+#: ../src/selection-chemistry.cpp:597 ../src/selection-chemistry.cpp:601
+#, fuzzy
+#| msgid "Duplicate"
+msgctxt "Undo"
+msgid "Duplicate"
+msgstr "Nhân Đôi"
 
 #: ../src/selection-chemistry.cpp:607
 #, c-format
@@ -23372,6 +23658,9 @@ msgid "%s copy"
 msgstr "%s bản sao"
 
 #: ../src/selection-chemistry.cpp:633
+#, fuzzy
+#| msgid "Delete all"
+msgctxt "Undo"
 msgid "Delete all"
 msgstr "Xóa toàn bộ"
 
@@ -23392,6 +23681,9 @@ msgid "Objects in selection must have the same grandparents."
 msgstr "Các đối tượng trong lựa chọn phải có cùng một ông bà."
 
 #: ../src/selection-chemistry.cpp:863
+#, fuzzy
+#| msgid "Pop selection from group"
+msgctxt "Undo"
 msgid "Pop selection from group"
 msgstr "Bật lựa chọn ra khỏi nhóm"
 
@@ -23415,13 +23707,17 @@ msgstr ""
 "Không cho phép bạn nâng lên/hạ thấp đối tượng từ các <b>nhóm</b> hay <b>tầng "
 "lớp</b> khác nhau."
 
-# TRANSLATORS: "Raise" means "to raise an object" in the undo history
 #: ../src/selection-chemistry.cpp:1051
-msgctxt "Undo action"
+#, fuzzy
+#| msgid "Raise"
+msgctxt "Undo"
 msgid "Raise"
-msgstr "Nâng lên"
+msgstr "Nâng Lên"
 
 #: ../src/selection-chemistry.cpp:1075
+#, fuzzy
+#| msgid "Raise to top"
+msgctxt "Undo"
 msgid "Raise to top"
 msgstr "Nâng lên trên cùng"
 
@@ -23431,15 +23727,20 @@ msgstr "Chọn (các) <b>đối tượng</b> cần hạ thấp."
 
 # TRANSLATORS: "Lower" means "to lower an object" in the undo history
 #: ../src/selection-chemistry.cpp:1127
-msgctxt "Undo action"
+#, fuzzy
+#| msgid "Lower"
+msgctxt "Undo"
 msgid "Lower"
-msgstr "Hạ xuống"
+msgstr "Hạ Thấp"
 
 #: ../src/selection-chemistry.cpp:1136
 msgid "Select <b>object(s)</b> to lower to bottom."
 msgstr "Chọn (các) <b>đối tượng</b> cần hạ thấp xuống dưới đáy cùng."
 
 #: ../src/selection-chemistry.cpp:1162
+#, fuzzy
+#| msgid "Lower to bottom"
+msgctxt "Undo"
 msgid "Lower to bottom"
 msgstr "Hạ xuống đáy"
 
@@ -23453,7 +23754,10 @@ msgstr "Chúng ta đã ở đỉnh."
 
 # TRANSLATORS: undo history: "stack up" means to raise an object of its ordinal position by 1
 #: ../src/selection-chemistry.cpp:1186
-msgctxt "Undo action"
+#, fuzzy
+#| msgctxt "Undo action"
+#| msgid "stack up"
+msgctxt "Undo"
 msgid "stack up"
 msgstr "chồng lên"
 
@@ -23467,19 +23771,38 @@ msgstr "Chúng ta chạm đáy rồi."
 
 # TRANSLATORS: undo history: "stack down" means to lower an object of its ordinal position by 1
 #: ../src/selection-chemistry.cpp:1210
-msgctxt "Undo action"
+#, fuzzy
+#| msgctxt "Undo action"
+#| msgid "stack down"
+msgctxt "Undo"
 msgid "stack down"
 msgstr "hạ xuống trong chồng xếp"
 
 #: ../src/selection-chemistry.cpp:1221
+#, fuzzy
+#| msgid "Cut text"
+msgctxt "Undo"
 msgid "Cut text"
 msgstr "Cắt văn bản"
 
+#: ../src/selection-chemistry.cpp:1297
+#, fuzzy
+#| msgid "Paste"
+msgctxt "Undo"
+msgid "Paste"
+msgstr "Dán"
+
 #: ../src/selection-chemistry.cpp:1305
+#, fuzzy
+#| msgid "Paste style"
+msgctxt "Undo"
 msgid "Paste style"
 msgstr "Dán kiểu cách"
 
 #: ../src/selection-chemistry.cpp:1313
+#, fuzzy
+#| msgid "Paste live path effect"
+msgctxt "Undo"
 msgid "Paste live path effect"
 msgstr "Dán hiệu ứng đường dẫn trực tuyến"
 
@@ -23491,6 +23814,9 @@ msgstr ""
 
 #: ../src/selection-chemistry.cpp:1343
 #: ../src/ui/dialog/object-attributes.cpp:313
+#, fuzzy
+#| msgid "Remove live path effect"
+msgctxt "Undo"
 msgid "Remove live path effect"
 msgstr "Xoá hiệu ứng đường dẫn trực tuyến"
 
@@ -23501,15 +23827,23 @@ msgstr "Chọn (các) <b>đối tượng</b> muốn xoá bộ lọc khỏi nó."
 #: ../src/selection-chemistry.cpp:1372
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1802
 #: ../src/ui/dialog/object-attributes.cpp:702
-#: ../share/ui/object-properties.ui:333 ../share/ui/paint-attribute.ui:164
+#, fuzzy
+#| msgid "Remove filter"
+msgctxt "Undo"
 msgid "Remove filter"
 msgstr "Loại bỏ bộ lọc"
 
 #: ../src/selection-chemistry.cpp:1381
+#, fuzzy
+#| msgid "Paste size"
+msgctxt "Undo"
 msgid "Paste size"
 msgstr "Dán kích thước"
 
 #: ../src/selection-chemistry.cpp:1389
+#, fuzzy
+#| msgid "Paste size separately"
+msgctxt "Undo"
 msgid "Paste size separately"
 msgstr "Dán kích thước riêng biệt"
 
@@ -23518,6 +23852,9 @@ msgid "Select <b>object(s)</b> to move to the layer above."
 msgstr "Chọn (các) <b>đối tượng</b> cần nâng lên tầng lớp bên trên."
 
 #: ../src/selection-chemistry.cpp:1444
+#, fuzzy
+#| msgid "Raise to next layer"
+msgctxt "Undo"
 msgid "Raise to next layer"
 msgstr "Nâng lên tầng lớp kế"
 
@@ -23530,6 +23867,9 @@ msgid "Select <b>object(s)</b> to move to the layer below."
 msgstr "Chọn (các) <b>đối tượng</b> cần hạ thấp xuống tầng lớp bên dưới."
 
 #: ../src/selection-chemistry.cpp:1490
+#, fuzzy
+#| msgid "Lower to previous layer"
+msgctxt "Undo"
 msgid "Lower to previous layer"
 msgstr "Hạ thấp xuống tầng lớp trước đây"
 
@@ -23546,27 +23886,45 @@ msgid "Cannot transform an embedded SVG."
 msgstr "Không thể chuyển đổi một SVG nhúng."
 
 #: ../src/selection-chemistry.cpp:1829
+#, fuzzy
+#| msgid "Remove transform"
+msgctxt "Undo"
 msgid "Remove transform"
 msgstr "Xóa biến hóa"
 
 #: ../src/selection-chemistry.cpp:2233
+#, fuzzy
+#| msgid "Move vertically"
+msgctxt "Undo"
 msgid "Move vertically"
 msgstr "Di chuyển theo chiều dọc"
 
 #: ../src/selection-chemistry.cpp:2235
+#, fuzzy
+#| msgid "Move horizontally"
+msgctxt "Undo"
 msgid "Move horizontally"
 msgstr "Di chuyển theo chiều ngang"
 
 #: ../src/selection-chemistry.cpp:2237 ../src/selection-chemistry.cpp:2282
 #: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:755
+#, fuzzy
+#| msgid "Move"
+msgctxt "Undo"
 msgid "Move"
 msgstr "Di chuyển"
 
 #: ../src/selection-chemistry.cpp:2278
+#, fuzzy
+#| msgid "Move vertically by pixels"
+msgctxt "Undo"
 msgid "Move vertically by pixels"
 msgstr "Di chuyển dọc theo số điểm ảnh"
 
 #: ../src/selection-chemistry.cpp:2280
+#, fuzzy
+#| msgid "Move horizontally by pixels"
+msgctxt "Undo"
 msgid "Move horizontally by pixels"
 msgstr "Di chuyển ngang theo số điểm ảnh"
 
@@ -23579,7 +23937,9 @@ msgid "Select an <b>object</b> to clone."
 msgstr "Chọn <b>một đối tượng</b> để trập khuôn."
 
 #: ../src/selection-chemistry.cpp:2577
-msgctxt "Action"
+#, fuzzy
+#| msgid "Clone"
+msgctxt "Undo"
 msgid "Clone"
 msgstr "Rập Khuôn"
 
@@ -23598,6 +23958,9 @@ msgid "<b>No clones to relink</b> in the selection."
 msgstr "Trong lựa chọn, <b>không có bản rập khuôn nào để tái liên kết</b> cả."
 
 #: ../src/selection-chemistry.cpp:2654
+#, fuzzy
+#| msgid "Relink clone"
+msgctxt "Undo"
 msgid "Relink clone"
 msgstr "Tái liên kết bản rập khuôn"
 
@@ -23610,6 +23973,9 @@ msgid "<b>No clones to unlink</b> in the selection."
 msgstr "Trong lựa chọn, <b>không có bản rập khuôn để ngắt liên kết</b> cả."
 
 #: ../src/selection-chemistry.cpp:2744
+#, fuzzy
+#| msgid "Unlink clone"
+msgctxt "Undo"
 msgid "Unlink clone"
 msgstr "Ngắt liên kết bản rập khuôn"
 
@@ -23622,6 +23988,9 @@ msgstr ""
 "Rập Khuôn' trong cấu hình của bạn."
 
 #: ../src/selection-chemistry.cpp:2781
+#, fuzzy
+#| msgid "Unlink clone recursively"
+msgctxt "Undo"
 msgid "Unlink clone recursively"
 msgstr "Ngắt liên kết bản rập khuôn một cách đệ quy"
 
@@ -23653,10 +24022,16 @@ msgstr ""
 "(nó nằm trong &lt;defs&gt;)."
 
 #: ../src/selection-chemistry.cpp:2975
+#, fuzzy
+#| msgid "Fill between many"
+msgctxt "Undo"
 msgid "Fill between many"
 msgstr "Tô phủ giữa nhiều cái"
 
 #: ../src/selection-chemistry.cpp:2977
+#, fuzzy
+#| msgid "Clone original"
+msgctxt "Undo"
 msgid "Clone original"
 msgstr "Rập khuôn bản gốc (not sure how the logic works)"
 
@@ -23669,6 +24044,9 @@ msgid "Select <b>object(s)</b> to convert to marker."
 msgstr "Chọn (các) <b>đối tượng</b> để chuyển đổi thành dấu hiệu."
 
 #: ../src/selection-chemistry.cpp:3059
+#, fuzzy
+#| msgid "Objects to marker"
+msgctxt "Undo"
 msgid "Objects to marker"
 msgstr "Đối tượng thành dấu hiệu"
 
@@ -23677,6 +24055,9 @@ msgid "Select <b>object(s)</b> to convert to guides."
 msgstr "Chọn (các) <b>đối tượng</b> để chuyển đổi thành các đường gióng."
 
 #: ../src/selection-chemistry.cpp:3103
+#, fuzzy
+#| msgid "Objects to guides"
+msgctxt "Undo"
 msgid "Objects to guides"
 msgstr "Đối tượng thành đường gióng"
 
@@ -23685,10 +24066,16 @@ msgid "Select <b>objects</b> to convert to symbol."
 msgstr "Chọn (các) <b>đối tượng</b> để chuyển đổi thành ký hiệu."
 
 #: ../src/selection-chemistry.cpp:3251
+#, fuzzy
+#| msgid "Group to symbol"
+msgctxt "Undo"
 msgid "Group to symbol"
 msgstr "Nhóm thành ký hiệu"
 
 #: ../src/selection-chemistry.cpp:3268
+#, fuzzy
+#| msgid "unSymbol all selected symbols"
+msgctxt "Undo"
 msgid "unSymbol all selected symbols"
 msgstr "biến toàn bộ các ký hiệu đã chọn thành không phải là ký hiệu nữa"
 
@@ -23697,6 +24084,9 @@ msgid "Select <b>object(s)</b> to convert to pattern."
 msgstr "Chọn (các) <b>đối tượng</b> cần chuyển đổi sang hoa văn."
 
 #: ../src/selection-chemistry.cpp:3364
+#, fuzzy
+#| msgid "Objects to pattern"
+msgctxt "Undo"
 msgid "Objects to pattern"
 msgstr "Đối tượng sang hoa văn"
 
@@ -23710,6 +24100,9 @@ msgid "<b>No pattern fills</b> in the selection."
 msgstr "Trong lựa chọn, <b>không có hoa văn tô phủ</b>."
 
 #: ../src/selection-chemistry.cpp:3436
+#, fuzzy
+#| msgid "Pattern to objects"
+msgctxt "Undo"
 msgid "Pattern to objects"
 msgstr "Hoa văn sang đối tượng"
 
@@ -23722,6 +24115,9 @@ msgid "Rendering bitmap..."
 msgstr "Kết xuất ảnh bitmap..."
 
 #: ../src/selection-chemistry.cpp:3552
+#, fuzzy
+#| msgid "Create bitmap"
+msgctxt "Undo"
 msgid "Create bitmap"
 msgstr "Tạo ảnh bitmap"
 
@@ -23731,8 +24127,19 @@ msgstr ""
 "Chọn (các) <b>đối tượng</b> để tạo đường dẫn cắt xén hay màn chắn từ đó ra."
 
 #: ../src/selection-chemistry.cpp:3656
+#, fuzzy
+#| msgid "Create Clip Group"
+msgctxt "Undo"
 msgid "Create Clip Group"
 msgstr "Tạo Nhóm Cắt Xén"
+
+#: ../src/selection-chemistry.cpp:3695
+#, fuzzy
+#| msgctxt "Palette"
+#| msgid "Chameleon 1"
+msgctxt "Undo"
+msgid "Chameleon Fill"
+msgstr "Hoa Tắc Kè 1"
 
 #: ../src/selection-chemistry.cpp:3723
 msgid "Select mask object and <b>object(s)</b> to apply clippath or mask to."
@@ -23750,17 +24157,35 @@ msgstr ""
 msgid "Select <b>object(s)</b> to fit canvas to."
 msgstr "Chọn (các) <b>đối tượng</b> để khít vừa khung vẽ vào."
 
+#: ../src/selection-chemistry.cpp:4005
+#, fuzzy
+#| msgid "Fit Page to Selection"
+msgctxt "Undo"
+msgid "Fit Page to Selection"
+msgstr "Khít Trang với Lựa Chọn"
+
+#: ../src/selection-chemistry.cpp:4076
+#, fuzzy
+#| msgid "Swap fill and stroke of an object"
+msgctxt "Undo"
+msgid "Swap fill and stroke of an object"
+msgstr "Hoán đổi màu tô và màu nét vẽ của một đối tượng"
+
 #: ../src/selection-chemistry.cpp:4095
 msgid "Select <b>path(s)</b> to create fill between."
 msgstr "Chọn (các) <b>đường dẫn</b> để tạo vùng tô phủ kín nằm giữa chúng."
 
 #: ../src/selection-chemistry.cpp:4149
+#, fuzzy
+#| msgid "Create linked fill object between paths"
+msgctxt "Undo"
 msgid "Create linked fill object between paths"
 msgstr "Tạo đối tượng tô phủ kết nối giữa các đường dẫn"
 
 #: ../src/selection-chemistry.cpp:4418
 #, fuzzy
 #| msgid "Unhid selected items."
+msgctxt "Undo"
 msgid "Transform selected items"
 msgstr "Hủy ẩn giấu (hiển thị) các mục đã chọn."
 
@@ -23851,32 +24276,38 @@ msgid "; <i>%d filtered object</i> "
 msgid_plural "; <i>%d filtered objects</i> "
 msgstr[0] "; <i>%d đối tượng đã thanh lọc</i> "
 
-# Động từ.
-#: ../src/selection.cpp:222
-msgid "Grow"
-msgstr "Tăng"
+#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:816
+#, fuzzy
+#| msgid "Scale"
+msgctxt "Undo"
+msgid "Scale"
+msgstr "Đổi Tỷ Lệ"
 
-#: ../src/selection.cpp:222
-msgid "Shrink"
-msgstr "Giảm"
-
-#: ../src/selection.cpp:263 ../share/ui/menus.ui:904
-msgid "Rotate 90° CW"
-msgstr "Xoay Chiều 90º THUẬN KĐH"
-
-#: ../src/selection.cpp:265 ../share/ui/menus.ui:910
-msgid "Rotate 90° CCW"
-msgstr "Xoay Chiều 90º NGHỊCH KĐH"
+#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
+#, fuzzy
+#| msgid "Rotate"
+msgctxt "Undo"
+msgid "Rotate"
+msgstr "Xoay Chiều"
 
 #: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:934
+#, fuzzy
+#| msgid "Skew"
+msgctxt "Undo"
 msgid "Skew"
 msgstr "Xô Nghiêng"
 
 #: ../src/seltrans.cpp:509
+#, fuzzy
+#| msgid "Set center"
+msgctxt "Undo"
 msgid "Set center"
 msgstr "Đặt tâm"
 
 #: ../src/seltrans.cpp:661
+#, fuzzy
+#| msgid "Stamp"
+msgctxt "Undo"
 msgid "Stamp"
 msgstr "Đóng Dấu"
 
@@ -23941,6 +24372,9 @@ msgstr ""
 "trung tâm theo chiều dọc thay vì theo chiều ngang."
 
 #: ../src/seltrans.cpp:878
+#, fuzzy
+#| msgid "Reset center"
+msgctxt "Undo"
 msgid "Reset center"
 msgstr "Hoàn lại trung tâm"
 
@@ -24001,6 +24435,13 @@ msgstr ""
 "Dòng văn bản đối lưu nhất định phải <b>hữu hình</b> để có thể đặt chúng trên "
 "một đường dẫn."
 
+#: ../src/text-chemistry.cpp:170
+#, fuzzy
+#| msgid "Put text on path"
+msgctxt "Undo"
+msgid "Put text on path"
+msgstr "Đặt văn bản lên đường dẫn"
+
 #: ../src/text-chemistry.cpp:181
 msgid "Select <b>a text on path</b> to remove it from path."
 msgstr ""
@@ -24010,6 +24451,13 @@ msgstr ""
 msgid "<b>No texts-on-paths</b> in the selection."
 msgstr "Trong lựa chọn <b>không có dòng chữ nào nằm trên đường dẫn</b> cả."
 
+#: ../src/text-chemistry.cpp:200
+#, fuzzy
+#| msgid "Remove text from path"
+msgctxt "Undo"
+msgid "Remove text from path"
+msgstr "Xóa văn bản khỏi đường dẫn"
+
 #: ../src/text-chemistry.cpp:240 ../src/text-chemistry.cpp:258
 msgid "Select <b>text(s)</b> to remove kerns from."
 msgstr ""
@@ -24017,10 +24465,16 @@ msgstr ""
 "tự đi."
 
 #: ../src/text-chemistry.cpp:260
+#, fuzzy
+#| msgid "Remove manual kerns"
+msgctxt "Undo"
 msgid "Remove manual kerns"
 msgstr "Gỡ bỏ phân khoảng ký tự đặt thủ công"
 
 #: ../src/text-chemistry.cpp:290
+#, fuzzy
+#| msgid "Flow text subtract shape"
+msgctxt "Undo"
 msgid "Flow text subtract shape"
 msgstr "Hình khấu trừ dòng văn bản chảy"
 
@@ -24036,6 +24490,9 @@ msgstr ""
 "cho văn bản đối lưu trong đó."
 
 #: ../src/text-chemistry.cpp:347 ../src/text-chemistry.cpp:414
+#, fuzzy
+#| msgid "Flow text into shape"
+msgctxt "Undo"
 msgid "Flow text into shape"
 msgstr "Đối lưu văn bản thành hình dạng"
 
@@ -24044,6 +24501,9 @@ msgid "Select <b>a flowed text</b> to unflow it."
 msgstr "Chọn <b>dòng văn bản đối lưu</b> cần bỏ khỏi khung."
 
 #: ../src/text-chemistry.cpp:555
+#, fuzzy
+#| msgid "Unflow flowed text"
+msgctxt "Undo"
 msgid "Unflow flowed text"
 msgstr "Ngắt đối lưu văn bản"
 
@@ -24056,6 +24516,7 @@ msgstr "Chọn (các) <b>đối tượng</b> để chuyển đổi thành đư�
 #: ../src/text-chemistry.cpp:678
 #, fuzzy
 #| msgid "Convert text to paths"
+msgctxt "Undo"
 msgid "Convert text to glyphs"
 msgstr "Chuyển đổi văn bản thành đường dẫn"
 
@@ -24064,6 +24525,9 @@ msgid "Select <b>flowed text(s)</b> to convert."
 msgstr "Chọn (các) <b>dòng văn bản đối lưu</b> cần chuyển đổi."
 
 #: ../src/text-chemistry.cpp:731
+#, fuzzy
+#| msgid "Convert flowed text to text"
+msgctxt "Undo"
 msgid "Convert flowed text to text"
 msgstr "Chuyển dòng văn bản đối lưu sang văn bản thường"
 
@@ -24119,6 +24583,9 @@ msgid "Trace: Starting trace..."
 msgstr "Can lại: Khởi động can lại hình ảnh..."
 
 #: ../src/trace/trace.cpp:535
+#, fuzzy
+#| msgid "Trace bitmap"
+msgctxt "Undo"
 msgid "Trace bitmap"
 msgstr "Can lại hình ảnh bitmap"
 
@@ -24480,10 +24947,16 @@ msgid "_Unlock All Layers"
 msgstr "Mở khóa toàn bộ các tầng lớp"
 
 #: ../src/ui/contextmenu.cpp:415
+#, fuzzy
+#| msgid "Unhid objects"
+msgctxt "Undo"
 msgid "Unhid objects"
 msgstr "Hủy ẩn giấu các đối tượng"
 
 #: ../src/ui/contextmenu.cpp:415
+#, fuzzy
+#| msgid "Unlocked objects"
+msgctxt "Undo"
 msgid "Unlocked objects"
 msgstr "Đối tượng đã mở khóa"
 
@@ -24538,6 +25011,9 @@ msgid "No items found"
 msgstr "Không tìm thấy đối tượng nào cả"
 
 #: ../src/ui/dialog/attrdialog.cpp:130 ../src/ui/tools/text-tool.cpp:1807
+#, fuzzy
+#| msgid "Type text"
+msgctxt "Undo"
 msgid "Type text"
 msgstr "Đánh máy chữ văn bản"
 
@@ -24554,6 +25030,9 @@ msgid "Attribute Value"
 msgstr "Giá trị Thuộc Tính"
 
 #: ../src/ui/dialog/attrdialog.cpp:508
+#, fuzzy
+#| msgid "Delete attribute"
+msgctxt "Undo"
 msgid "Delete attribute"
 msgstr "Xoá thuộc tính"
 
@@ -24571,10 +25050,16 @@ msgstr ""
 "<b>Ctrl+Enter</b> để lưu các thay đổi."
 
 #: ../src/ui/dialog/attrdialog.cpp:726
+#, fuzzy
+#| msgid "Rename attribute"
+msgctxt "Undo"
 msgid "Rename attribute"
 msgstr "Đổi tên thuộc tính"
 
 #: ../src/ui/dialog/attrdialog.cpp:764
+#, fuzzy
+#| msgid "Change attribute value"
+msgctxt "Undo"
 msgid "Change attribute value"
 msgstr "Đổi giá trị thuộc tính"
 
@@ -25323,6 +25808,9 @@ msgid "Select <b>one object</b> whose tiled clones to unclump."
 msgstr "Chọn <b>một đối tượng</b> có bản rập khuôn bố trí ô cờ để rã vón cục."
 
 #: ../src/ui/dialog/clonetiler.cpp:1970
+#, fuzzy
+#| msgid "Unclump tiled clones"
+msgctxt "Undo"
 msgid "Unclump tiled clones"
 msgstr "Rã vón cục các bản rập khuôn bố trí ô cờ"
 
@@ -25331,6 +25819,9 @@ msgid "Select <b>one object</b> whose tiled clones to remove."
 msgstr "Chọn <b>một đối tượng</b> có bản rập khuôn bố trí ô cờ để loại bỏ."
 
 #: ../src/ui/dialog/clonetiler.cpp:2016
+#, fuzzy
+#| msgid "Delete tiled clones"
+msgctxt "Undo"
 msgid "Delete tiled clones"
 msgstr "Xoá các bản rập khuôn bố trí ô cờ"
 
@@ -25347,6 +25838,9 @@ msgid "<small>Creating tiled clones...</small>"
 msgstr "<small>Đang tạo các bản rập khuôn bố trí ô cờ...</small>"
 
 #: ../src/ui/dialog/clonetiler.cpp:2458
+#, fuzzy
+#| msgid "Create tiled clones"
+msgctxt "Undo"
 msgid "Create tiled clones"
 msgstr "Đã tạo các bản rập khuôn bố trí ô cờ"
 
@@ -25378,18 +25872,30 @@ msgstr ""
 "đặt nét"
 
 #: ../src/ui/dialog/color-item.cpp:330
+#, fuzzy
+#| msgid "Set stroke color to none"
+msgctxt "Undo"
 msgid "Set stroke color to none"
 msgstr "Đặt màu nét thành không có"
 
 #: ../src/ui/dialog/color-item.cpp:330
+#, fuzzy
+#| msgid "Set fill color to none"
+msgctxt "Undo"
 msgid "Set fill color to none"
 msgstr "Đặt màu tô thành không có"
 
 #: ../src/ui/dialog/color-item.cpp:333 ../src/ui/dialog/color-item.cpp:339
+#, fuzzy
+#| msgid "Set stroke color from swatch"
+msgctxt "Undo"
 msgid "Set stroke color from swatch"
 msgstr "Lấy màu nét từ bảng màu"
 
 #: ../src/ui/dialog/color-item.cpp:333 ../src/ui/dialog/color-item.cpp:339
+#, fuzzy
+#| msgid "Set fill color from swatch"
+msgctxt "Undo"
 msgid "Set fill color from swatch"
 msgstr "Lấy màu tô từ bảng màu"
 
@@ -25427,13 +25933,22 @@ msgstr "Màu điểm"
 msgid "Convert"
 msgstr "Chuyển đổi"
 
+#: ../src/ui/dialog/color-item.cpp:429 ../src/ui/widget/paint-attribute.cpp:238
+#, fuzzy
+#| msgid "Delete swatch"
+msgctxt "Undo"
+msgid "Delete swatch"
+msgstr "Xóa màu mẫu"
+
 #: ../src/ui/dialog/color-item.cpp:465
 #, fuzzy
+msgctxt "Undo"
 msgid "Pin swatch"
 msgstr "Màu Mẫu"
 
 #: ../src/ui/dialog/color-item.cpp:465
 #, fuzzy
+msgctxt "Undo"
 msgid "Unpin swatch"
 msgstr "Mở các Thẻ Màu Mẫu"
 
@@ -25756,65 +26271,108 @@ msgstr "Giấy phép"
 
 #: ../src/ui/dialog/document-properties.cpp:309
 #: ../src/ui/toolbar/page-toolbar.cpp:389
+#, fuzzy
+#| msgid "Set page size"
+msgctxt "Undo"
 msgid "Set page size"
 msgstr "Đặt kích thước trang"
 
 #: ../src/ui/dialog/document-properties.cpp:320
+#, fuzzy
+#| msgid "Set viewbox position"
+msgctxt "Undo"
 msgid "Set viewbox position"
 msgstr "Đặt vị trí hộp quan sát"
 
 #: ../src/ui/dialog/document-properties.cpp:332
+#, fuzzy
+#| msgid "Set viewbox size"
+msgctxt "Undo"
 msgid "Set viewbox size"
 msgstr "Đặt kích thước hộp quan sát"
 
 #: ../src/ui/dialog/document-properties.cpp:384
+#, fuzzy
+#| msgid "Set page scale"
+msgctxt "Undo"
 msgid "Set page scale"
 msgstr "Đặt tỷ lệ trang"
 
 #: ../src/ui/dialog/document-properties.cpp:464
-#: ../src/ui/widget/page-properties.cpp:151
+#, fuzzy
+#| msgid "Desk color"
+msgctxt "Undo"
 msgid "Desk color"
 msgstr "Màu của bàn làm việc"
 
+#: ../src/ui/dialog/document-properties.cpp:467
+#, fuzzy
+#| msgid "Background color"
+msgctxt "Undo"
+msgid "Background color"
+msgstr "Màu Nền"
+
 #: ../src/ui/dialog/document-properties.cpp:470
+#, fuzzy
+#| msgid "Border color"
+msgctxt "Undo"
 msgid "Border color"
 msgstr "Màu đường viền"
 
 #: ../src/ui/dialog/document-properties.cpp:513
+#, fuzzy
+#| msgid "Toggle checkerboard"
+msgctxt "Undo"
 msgid "Toggle checkerboard"
 msgstr "Bật/tắt ô cờ"
 
 #: ../src/ui/dialog/document-properties.cpp:516
+#, fuzzy
+#| msgid "Toggle page border"
+msgctxt "Undo"
 msgid "Toggle page border"
 msgstr "Bật/tắt ranh giới trang"
 
 #: ../src/ui/dialog/document-properties.cpp:519
+#, fuzzy
+#| msgid "Toggle border on top"
+msgctxt "Undo"
 msgid "Toggle border on top"
 msgstr "Bật/tắt viền trên đầu trang"
 
 #: ../src/ui/dialog/document-properties.cpp:522
+#, fuzzy
+#| msgid "Toggle page shadow"
+msgctxt "Undo"
 msgid "Toggle page shadow"
 msgstr "Bật/tắt ngả bóng trang"
 
 #: ../src/ui/dialog/document-properties.cpp:525
+#, fuzzy
+#| msgid "Toggle anti-aliasing"
+msgctxt "Undo"
 msgid "Toggle anti-aliasing"
 msgstr "Bật/tắt chống răng cưa"
 
 #: ../src/ui/dialog/document-properties.cpp:528
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle clip to page mode"
 msgstr "Bật/tắt bám dính vào ranh giới của trang"
 
 #: ../src/ui/dialog/document-properties.cpp:531
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle page label style"
 msgstr "Bật/tắt ranh giới trang"
 
 #: ../src/ui/dialog/document-properties.cpp:534
+msgctxt "Undo"
 msgid "Toggle system coordinate Y axis orientation"
 msgstr ""
 
 #: ../src/ui/dialog/document-properties.cpp:537
+msgctxt "Undo"
 msgid "Toggle system coordinate origin correction"
 msgstr ""
 
@@ -25823,10 +26381,16 @@ msgid "<b>Guides</b>"
 msgstr "<b>Đường Gióng</b>"
 
 #: ../src/ui/dialog/document-properties.cpp:685
+#, fuzzy
+#| msgid "Link Color Profile"
+msgctxt "Undo"
 msgid "Link Color Profile"
 msgstr "Liên Kết Hồ Sơ Màu"
 
 #: ../src/ui/dialog/document-properties.cpp:735
+#, fuzzy
+#| msgid "Remove linked color profile"
+msgctxt "Undo"
 msgid "Remove linked color profile"
 msgstr "Xóa các hồ sơ màu liên kết"
 
@@ -25906,6 +26470,9 @@ msgid "<b>License</b>"
 msgstr "<b>Giấy phép</b>"
 
 #: ../src/ui/dialog/document-properties.cpp:1087
+#, fuzzy
+#| msgid "Add external script..."
+msgctxt "Undo"
 msgid "Add external script..."
 msgstr "Cho thêm tập lệnh bên ngoài..."
 
@@ -25920,18 +26487,30 @@ msgid "Select a script to load"
 msgstr "Chọn một tập lệnh để nạp"
 
 #: ../src/ui/dialog/document-properties.cpp:1128
+#, fuzzy
+#| msgid "Add embedded script..."
+msgctxt "Undo"
 msgid "Add embedded script..."
 msgstr "Thêm tập lệnh nhúng..."
 
 #: ../src/ui/dialog/document-properties.cpp:1160
+#, fuzzy
+#| msgid "Remove external script"
+msgctxt "Undo"
 msgid "Remove external script"
 msgstr "Xóa tập lệnh bên ngoài"
 
 #: ../src/ui/dialog/document-properties.cpp:1188
+#, fuzzy
+#| msgid "Remove embedded script"
+msgctxt "Undo"
 msgid "Remove embedded script"
 msgstr "Xóa tập lệnh nhúng"
 
 #: ../src/ui/dialog/document-properties.cpp:1285
+#, fuzzy
+#| msgid "Edit embedded script"
+msgctxt "Undo"
 msgid "Edit embedded script"
 msgstr "Biên soạn tập lệnh nhúng"
 
@@ -25946,6 +26525,9 @@ msgid "There are no grids defined."
 msgstr ""
 
 #: ../src/ui/dialog/document-properties.cpp:1622
+#, fuzzy
+#| msgid "Create new grid"
+msgctxt "Undo"
 msgid "Create new grid"
 msgstr "Tạo khung lưới đồ thị mới"
 
@@ -26161,6 +26743,7 @@ msgstr "Tổng số tấm phim"
 #: ../src/ui/dialog/document-properties.cpp:1827
 #, fuzzy
 #| msgid "Change index of knot"
+msgctxt "Undo"
 msgid "Change grid units"
 msgstr "Thay đổi chỉ mục của nút"
 
@@ -26168,18 +26751,21 @@ msgstr "Thay đổi chỉ mục của nút"
 #: ../src/ui/dialog/document-properties.cpp:1829
 #: ../src/ui/dialog/document-properties.cpp:1833
 #, fuzzy
+msgctxt "Undo"
 msgid "Change grid dimensions"
 msgstr "Kích thước trang"
 
 #: ../src/ui/dialog/document-properties.cpp:1830
 #, fuzzy
 #| msgid "Change gradient stop color"
+msgctxt "Undo"
 msgid "Change grid color"
 msgstr "Đổi màu của mốc dừng trong dốc màu"
 
 #: ../src/ui/dialog/document-properties.cpp:1831
 #, fuzzy
 #| msgid "Change number of simplify steps "
+msgctxt "Undo"
 msgid "Change grid number of lines"
 msgstr "Đổi số bước đơn giản hóa "
 
@@ -26190,6 +26776,9 @@ msgid "Delete this grid"
 msgstr "Xoá Đường Gióng"
 
 #: ../src/ui/dialog/document-properties.cpp:1864
+#, fuzzy
+#| msgid "Remove grid"
+msgctxt "Undo"
 msgid "Remove grid"
 msgstr "Xóa khung lưới"
 
@@ -26238,11 +26827,13 @@ msgstr "Xuất Khẩu thành Bảng Màu GIMP"
 
 #: ../src/ui/dialog/document-resources.cpp:190
 #, fuzzy
+msgctxt "Undo"
 msgid "Delete pattern"
 msgstr "Xoá tầng lớp"
 
 #: ../src/ui/dialog/document-resources.cpp:195
 #, fuzzy
+msgctxt "Undo"
 msgid "Delete gradient"
 msgstr "Xoá mốc dừng của dốc màu"
 
@@ -26347,6 +26938,7 @@ msgstr "Kiểu dáng"
 
 #: ../src/ui/dialog/document-resources.cpp:1204
 #, fuzzy
+msgctxt "Undo"
 msgid "Edit object title"
 msgstr "Đặt tiêu đề cho đối tượng"
 
@@ -26401,6 +26993,7 @@ msgstr "Thu Phóng Vùng Lựa Chọn"
 #: ../src/ui/dialog/export-batch.cpp:875
 #, fuzzy
 #| msgid "Set Export Options"
+msgctxt "Undo"
 msgid "Set Batch Export Options"
 msgstr "Đặt Tùy Chọn Xuất Khẩu"
 
@@ -26415,6 +27008,9 @@ msgid "Exporting %1 (%2 x %3)"
 msgstr "Đang xuất khẩu %1 (%2 x %3)"
 
 #: ../src/ui/dialog/export-single.cpp:781
+#, fuzzy
+#| msgid "Set Export Options"
+msgctxt "Undo"
 msgid "Set Export Options"
 msgstr "Đặt Tùy Chọn Xuất Khẩu"
 
@@ -26679,6 +27275,9 @@ msgid "List of discrete values for a step function"
 msgstr ""
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1259
+#, fuzzy
+#| msgid "New transfer function type"
+msgctxt "Undo"
 msgid "New transfer function type"
 msgstr "Thể loại hàm thuyên chuyển mới"
 
@@ -26739,6 +27338,9 @@ msgstr ""
 "nón này cả."
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1391
+#, fuzzy
+#| msgid "New light source"
+msgctxt "Undo"
 msgid "New light source"
 msgstr "Nguồn ánh sáng mới"
 
@@ -26766,10 +27368,16 @@ msgid "Select Filter Elements"
 msgstr "Tách phân các thành phần"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1584
+#, fuzzy
+#| msgid "Rename filter"
+msgctxt "Undo"
 msgid "Rename filter"
 msgstr "Đổi tên bộ lọc"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1642
+#, fuzzy
+#| msgid "Apply filter"
+msgctxt "Undo"
 msgid "Apply filter"
 msgstr "Áp dụng bộ lọc"
 
@@ -26779,10 +27387,16 @@ msgid "filter"
 msgstr "bộ lọc"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1769
+#, fuzzy
+#| msgid "Add filter"
+msgctxt "Undo"
 msgid "Add filter"
 msgstr "Thêm bộ lọc"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1824
+#, fuzzy
+#| msgid "Duplicate filter"
+msgctxt "Undo"
 msgid "Duplicate filter"
 msgstr "Nhân đôi bộ lọc"
 
@@ -26795,14 +27409,23 @@ msgid "Connections"
 msgstr "Mối nối"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2087
+#, fuzzy
+#| msgid "Remove filter primitive"
+msgctxt "Undo"
 msgid "Remove filter primitive"
 msgstr "Loại bỏ phần tử cơ bản của bộ lọc"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2609
+#, fuzzy
+#| msgid "Remove merge node"
+msgctxt "Undo"
 msgid "Remove merge node"
 msgstr "Loại bỏ nút hội nhập"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2728
+#, fuzzy
+#| msgid "Reorder filter primitive"
+msgctxt "Undo"
 msgid "Reorder filter primitive"
 msgstr "Sắp xếp lại trật tự của phần tử cơ bản"
 
@@ -27327,14 +27950,23 @@ msgid "The starting number for the pseudo random number generator."
 msgstr "Số khởi đầu cho máy tạo ngẫu số giả."
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3241
+#, fuzzy
+#| msgid "Add filter primitive"
+msgctxt "Undo"
 msgid "Add filter primitive"
 msgstr "Thêm bộ lọc cơ bản"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3263
+#, fuzzy
+#| msgid "Duplicate filter primitive"
+msgctxt "Undo"
 msgid "Duplicate filter primitive"
 msgstr "Nhân đôi (sao chép) bộ lọc cơ bản"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3316
+#, fuzzy
+#| msgid "Set filter primitive attribute"
+msgctxt "Undo"
 msgid "Set filter primitive attribute"
 msgstr "Đặt thuộc tính bộ lọc cơ bản"
 
@@ -27646,6 +28278,9 @@ msgid_plural "%1 objects found"
 msgstr[0] "%1 đối tượng đã tìm thấy"
 
 #: ../src/ui/dialog/find.cpp:1013
+#, fuzzy
+#| msgid "Replace text or property"
+msgctxt "Undo"
 msgid "Replace text or property"
 msgstr "Thay thế văn bản hoặc tính chất"
 
@@ -27765,6 +28400,9 @@ msgid "Load color palette"
 msgstr "Xuất Khẩu thành Bảng Màu GIMP"
 
 #: ../src/ui/dialog/grid-arrange-tab.cpp:254
+#, fuzzy
+#| msgid "Arrange in a grid"
+msgctxt "Undo"
 msgid "Arrange in a grid"
 msgstr "Sắp theo khung lưới đồ thị"
 
@@ -27870,10 +28508,16 @@ msgstr ""
 "Di chuyển và/hoặc xoay chiều đường gióng tương đối với các cài đặt hiện tại"
 
 #: ../src/ui/dialog/guides.cpp:96
+#, fuzzy
+#| msgid "Set guide properties"
+msgctxt "Undo"
 msgid "Set guide properties"
 msgstr "Đặt tính chất đường gióng"
 
 #: ../src/ui/dialog/guides.cpp:154
+#, fuzzy
+#| msgid "Duplicate guide"
+msgctxt "Undo"
 msgid "Duplicate guide"
 msgstr "Nhân đôi đường gióng"
 
@@ -31729,7 +32373,7 @@ msgid "Rendering"
 msgstr "Đang Kết xuất"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:3128
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1376
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1380
 msgid "Edit"
 msgstr "Biên Soạn"
 
@@ -32280,7 +32924,17 @@ msgstr "Vị trí Y (%s):"
 msgid "Layer name:"
 msgstr "Tên tầng lớp:"
 
+#: ../src/ui/dialog/layer-properties.cpp:169
+#, fuzzy
+#| msgid "Move selection to layer"
+msgctxt "Undo"
+msgid "Move selection to layer"
+msgstr "Di chuyển lựa chọn vào tầng lớp"
+
 #: ../src/ui/dialog/layer-properties.cpp:189
+#, fuzzy
+#| msgid "Rename layer"
+msgctxt "Undo"
 msgid "Rename layer"
 msgstr "Đổi tên tầng lớp"
 
@@ -32320,10 +32974,16 @@ msgid "Add Live Path Effect"
 msgstr "Mở Hiệu Ứng Đường Dẫn Trực tiếp"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:326
+#, fuzzy
+#| msgid "Deactivate path effect"
+msgctxt "Undo"
 msgid "Deactivate path effect"
 msgstr "Giải hoạt hiệu ứng đường dẫn"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:326
+#, fuzzy
+#| msgid "Activate path effect"
+msgctxt "Undo"
 msgid "Activate path effect"
 msgstr "Kích hoạt hiệu ứng đường dẫn"
 
@@ -32438,23 +33098,34 @@ msgstr ""
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1008
 #, fuzzy
+msgctxt "Undo"
 msgid "Flatten path effect(s)"
 msgstr "Giải hoạt hiệu ứng đường dẫn"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1030
+#, fuzzy
+#| msgid "Remove path effect"
+msgctxt "Undo"
 msgid "Remove path effect"
 msgstr "Loại bỏ hiệu ứng đường dẫn"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1130
 #, fuzzy
+msgctxt "Undo"
 msgid "Duplicate path effect"
 msgstr "Giải hoạt hiệu ứng đường dẫn"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1132
+#, fuzzy
+#| msgid "Move path effect up"
+msgctxt "Undo"
 msgid "Move path effect up"
 msgstr "Đưa hiệu ứng đường dẫn lên trên"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1134
+#, fuzzy
+#| msgid "Move path effect down"
+msgctxt "Undo"
 msgid "Move path effect down"
 msgstr "Đưa hiệu ứng đường dẫn xuống dưới"
 
@@ -32516,6 +33187,7 @@ msgstr "Hủy"
 
 #: ../src/ui/dialog/object-attributes.cpp:148
 #, fuzzy
+msgctxt "Undo"
 msgid "Removed live path effect"
 msgstr "Xoá hiệu ứng đường dẫn trực tuyến"
 
@@ -32551,14 +33223,23 @@ msgid "Actuate:"
 msgstr "Kích hoạt:"
 
 #: ../src/ui/dialog/object-attributes.cpp:488
+#, fuzzy
+#| msgid "Set object ID"
+msgctxt "Undo"
 msgid "Set object ID"
 msgstr "Đặt ID của đối tượng"
 
 #: ../src/ui/dialog/object-attributes.cpp:503
+#, fuzzy
+#| msgid "Set object title"
+msgctxt "Undo"
 msgid "Set object title"
 msgstr "Đặt tiêu đề cho đối tượng"
 
 #: ../src/ui/dialog/object-attributes.cpp:512
+#, fuzzy
+#| msgid "Set object description"
+msgctxt "Undo"
 msgid "Set object description"
 msgstr "Đặt mô tả cho đối tượng"
 
@@ -32575,15 +33256,16 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/dialog/object-attributes.cpp:710
-#: ../share/ui/object-properties.ui:341 ../share/ui/paint-attribute.ui:172
 #, fuzzy
 #| msgid "Add filter"
+msgctxt "Undo"
 msgid "Add blur filter"
 msgstr "Thêm bộ lọc"
 
 #: ../src/ui/dialog/object-attributes.cpp:719
 #, fuzzy
 #| msgid "Change blur/blend filter"
+msgctxt "Undo"
 msgid "Change blur filter"
 msgstr "Thay đổi bộ lọc nhòe mờ/pha trộn"
 
@@ -32600,20 +33282,34 @@ msgstr ""
 #: ../src/ui/dialog/object-attributes.cpp:991
 #: ../src/ui/dialog/object-attributes.cpp:1002
 #, fuzzy
+msgctxt "Undo"
 msgid "Change object attribute"
 msgstr "Các Thuộc Tính của Đối Tượng"
 
 #: ../src/ui/dialog/object-attributes.cpp:1019
+#, fuzzy
+#| msgid "Set object label"
+msgctxt "Undo"
 msgid "Set object label"
 msgstr "Đặt nhãn hiệu cho đối tượng"
 
 #: ../src/ui/dialog/object-attributes.cpp:1029
+#, fuzzy
+#| msgid "Lock object"
+msgctxt "Undo"
 msgid "Lock object"
 msgstr "Khoá đối tượng"
 
 #: ../src/ui/dialog/object-attributes.cpp:1029
+#, fuzzy
+#| msgid "Unlock object"
+msgctxt "Undo"
 msgid "Unlock object"
 msgstr "Tháo khoá đối tượng"
+
+#: ../src/ui/dialog/object-attributes.cpp:1091
+msgid "Anchor"
+msgstr "Neo kết nối"
 
 #: ../src/ui/dialog/object-attributes.cpp:1128
 #, fuzzy
@@ -32626,17 +33322,20 @@ msgstr "Duy các đối tượng được chọn"
 #: ../src/ui/dialog/object-attributes.cpp:1227
 #, fuzzy
 #| msgid "Add path effect"
+msgctxt "Undo"
 msgid "Add fillet/chamfer effect"
 msgstr "Thêm hiệu ứng đường dẫn"
 
 #: ../src/ui/dialog/object-attributes.cpp:1323
 #, fuzzy
 #| msgid "Change node type"
+msgctxt "Undo"
 msgid "Change ellipse type"
 msgstr "Đổi kiểu nút"
 
 #: ../src/ui/dialog/object-attributes.cpp:1413
 #, fuzzy
+msgctxt "Undo"
 msgid "Change arc type"
 msgstr "Vòng cung: Đổi thể loại vòng cung"
 
@@ -32668,6 +33367,7 @@ msgstr "Nút"
 #: ../src/ui/dialog/object-attributes.cpp:1920
 #, fuzzy
 #| msgid "Change opacity"
+msgctxt "Undo"
 msgid "Change path"
 msgstr "Đổi độ đục"
 
@@ -32704,6 +33404,7 @@ msgstr ""
 #: ../src/ui/dialog/object-attributes.cpp:1987
 #, fuzzy
 #| msgid "Remove stroke"
+msgctxt "Undo"
 msgid "Removed style"
 msgstr "Bỏ nét"
 
@@ -32752,6 +33453,7 @@ msgstr "Kết nối tới vật thể"
 #: ../src/ui/dialog/object-attributes.cpp:2093
 #, fuzzy
 #| msgid "Transfer type:"
+msgctxt "Undo"
 msgid "Transferred style"
 msgstr "Thể loại thuyên chuyển:"
 
@@ -32773,6 +33475,13 @@ msgstr "Tô"
 msgid "Stroke widths"
 msgstr "Chiều rộng nét"
 
+#: ../src/ui/dialog/object-attributes.cpp:2214
+#, fuzzy
+#| msgid "Stroke width"
+msgctxt "Undo"
+msgid "stroke width"
+msgstr "Chiều rộng nét"
+
 #: ../src/ui/dialog/object-attributes.cpp:2225
 #, fuzzy
 #| msgid "Object"
@@ -32784,19 +33493,24 @@ msgstr[0] "Đối tượng"
 msgid "Defaults"
 msgstr "Mặc định"
 
-#: ../src/ui/dialog/objects.cpp:853
-#: ../src/ui/widget/object-composite-settings.cpp:155
-#: ../src/ui/widget/selected-style.cpp:571
+#: ../src/ui/dialog/objects.cpp:853 ../src/ui/widget/selected-style.cpp:571
 #: ../src/ui/widget/selected-style.cpp:978
+#, fuzzy
+#| msgid "Change opacity"
+msgctxt "Undo"
 msgid "Change opacity"
 msgstr "Đổi độ đục"
 
 #: ../src/ui/dialog/objects.cpp:890
 #, fuzzy
+msgctxt "Undo"
 msgid "Change blend mode"
 msgstr "Thay đổi bộ lọc nhòe mờ/pha trộn"
 
 #: ../src/ui/dialog/objects.cpp:1289 ../src/ui/dialog/objects.cpp:1666
+#, fuzzy
+#| msgid "Toggle item visibility"
+msgctxt "Undo"
 msgid "Toggle item visibility"
 msgstr "Bật/tắt tính hữu hình của đối tượng"
 
@@ -32805,10 +33519,16 @@ msgid "Highlight Color"
 msgstr "Màu Nêu Bật"
 
 #: ../src/ui/dialog/objects.cpp:1344
+#, fuzzy
+#| msgid "Set item highlight color"
+msgctxt "Undo"
 msgid "Set item highlight color"
 msgstr "Đặt màu nêu bật cho đối tượng"
 
 #: ../src/ui/dialog/objects.cpp:1383 ../src/ui/dialog/objects.cpp:1670
+#, fuzzy
+#| msgid "Toggle item locking"
+msgctxt "Undo"
 msgid "Toggle item locking"
 msgstr "Bật/tắt khóa đối tượng"
 
@@ -32821,11 +33541,15 @@ msgstr ""
 "bật, <b>giữ SHIFT</b> xuống và bấm chuột để ẩn giấu / khóa toàn bộ."
 
 #: ../src/ui/dialog/objects.cpp:1878
+#, fuzzy
+#| msgid "Rename object"
+msgctxt "Undo"
 msgid "Rename object"
 msgstr "Đổi tên đối tượng"
 
 #: ../src/ui/dialog/objects.cpp:2066
 #, fuzzy
+msgctxt "Undo"
 msgid "Move items"
 msgstr "Di chuyển mục lên"
 
@@ -32930,6 +33654,9 @@ msgid "No objects to arrange"
 msgstr "Không tìm thấy đối tượng nào cả"
 
 #: ../src/ui/dialog/polar-arrange-tab.cpp:373
+#, fuzzy
+#| msgid "Arrange on ellipse"
+msgctxt "Undo"
 msgid "Arrange on ellipse"
 msgstr "Sắp xếp trên hình elip"
 
@@ -32983,6 +33710,9 @@ msgstr "Miêu tả:"
 
 #: ../src/ui/dialog/selectorsdialog.cpp:584
 #: ../src/ui/dialog/styledialog.cpp:1029
+#, fuzzy
+#| msgid "Edited style element."
+msgctxt "Undo"
 msgid "Edited style element."
 msgstr "Phần tử kiểu cách chỉnh sửa."
 
@@ -33023,6 +33753,9 @@ msgid "<i>Checking...</i>"
 msgstr "<i>Đang kiểm tra...</i>"
 
 #: ../src/ui/dialog/spellcheck.cpp:536
+#, fuzzy
+#| msgid "Fix spelling"
+msgctxt "Undo"
 msgid "Fix spelling"
 msgstr "Sửa lỗi chính tả"
 
@@ -33077,80 +33810,89 @@ msgstr "Các thuộc tính nội lưu"
 
 #: ../src/ui/dialog/svg-fonts-dialog.cpp:174
 #: ../src/ui/dialog/svg-fonts-dialog.cpp:244
+#, fuzzy
+#| msgid "Set SVG Font attribute"
+msgctxt "Undo"
 msgid "Set SVG Font attribute"
 msgstr "Đặt thuộc tính Phông SVG"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:324
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:327
+#, fuzzy
+#| msgid "Adjust kerning value"
+msgctxt "Undo"
 msgid "Adjust kerning value"
 msgstr "Điều chỉnh giá trị phân khoảng ký tự"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:774
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:778
 #: ../share/extensions/setup_typography_canvas.py:69
 msgid "ascender"
 msgstr "thứ tự tăng dần"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:775
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:779
 #: ../share/extensions/setup_typography_canvas.py:70
 msgid "caps"
 msgstr "nắp đầu"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:776 ../share/ui/units.xml:162
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:780 ../share/ui/units.xml:162
 msgid "x-height"
 msgstr "chiều cao-x"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:777
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:781
 #: ../share/extensions/setup_typography_canvas.py:68
 msgid "baseline"
 msgstr "đường cơ sở"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:778
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:782
 #: ../share/extensions/setup_typography_canvas.py:72
 msgid "descender"
 msgstr "đường thụt của ký tự"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:799
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:803
+#, fuzzy
+#| msgid "Set up typography canvas"
+msgctxt "Undo"
 msgid "Set up typography canvas"
 msgstr "Thiết lập khung vẽ chữ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:831
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:835
 msgid "Font Attributes"
 msgstr "Các thuộc tính của phông"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:832
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
 msgid "Horizontal advance X:"
 msgstr "Bước tiến chiều ngang X:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:832
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
 msgid "Default glyph width for horizontal text"
 msgstr "Chiều rộng ký tự mặc định cho văn bản chiều ngang"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:833
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
 msgid "Horizontal origin X:"
 msgstr "Tọa độ gốc chiều ngang X:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:833
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
 msgid "Default X-coordinate of the origin of a glyph (for horizontal text)"
 msgstr ""
 "Tọa độ X mặc định của tọa độ gốc của ký tự (đối với văn bản chiều ngang)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:834
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
 msgid "Horizontal origin Y:"
 msgstr "Tọa độ gốc chiều ngang Y:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:834
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
 msgid "Default Y-coordinate of the origin of a glyph (for horizontal text)"
 msgstr ""
 "Tọa độ Y mặc định của tọa độ gốc của ký tự (đối với văn bản chiều ngang)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:835
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
 msgid "Font face attributes"
 msgstr "Thuộc tính vẻ mặt (tên) của phông chữ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
 msgid "Family name:"
 msgstr "Họ:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
 msgid ""
 "Name of the font as it appears in font selectors and css font-family "
 "properties"
@@ -33158,249 +33900,291 @@ msgstr ""
 "Tên của phông chữ khi nó xuất hiện trong cần chọn phông chữ và các tính chất "
 "họ hàng phông chữ css"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
 #: ../share/extensions/setup_typography_canvas.inx:5
 msgid "Em-size:"
 msgstr "Kích thước em:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
 msgid ""
 "Display units per <italic>em</italic> (nominally width of 'M' character)"
 msgstr ""
 "Đơn vị hiển thị trên mỗi <italic> em</italic> (chiều rộng danh nghĩa của ký "
 "tự 'M')"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
 #: ../share/extensions/setup_typography_canvas.inx:6
 msgid "Ascender:"
 msgstr "Đường đầu:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
 msgid ""
 "Amount of space taken up by ascenders like the tall line on the letter 'h'"
 msgstr ""
 "Lượng khoảng không chiếm hữu bởi các đường đầu như đường cao trên chữ 'h'"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
 msgid "Caps height:"
 msgstr "Chiều cao của chữ viết hoa:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
 msgid ""
 "The height of a capital letter above the baseline like the letter 'H' or 'I'"
 msgstr ""
 "Chiều cao của một chữ cái viết hoa nằm phía trên đường cơ sở như chữ 'H' "
 "hoặc chữ 'I'"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
 msgid "x-height:"
 msgstr "chiều cao x:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
 msgid ""
 "The height of a lower-case letter above the baseline like the letter 'x'"
 msgstr "Chiều cao của một chữ in thường nằm trên đường cơ sở như chữ 'x'"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
 #: ../share/extensions/setup_typography_canvas.inx:9
 msgid "Descender:"
 msgstr "Đường thụt của ký tự:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
 msgid "Amount of space taken up by descenders like the tail on the letter 'g'"
 msgstr "Lượng khoảng không chiếm hữu bởi các đường thụt như phần đuôi trên 'g'"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:875
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:879
 msgid "Set up canvas"
 msgstr "Thiết lập khung vẽ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1029
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1033
+#, fuzzy
+#| msgid "Add glyph"
+msgctxt "Undo"
 msgid "Add glyph"
 msgstr "Thêm ký tự"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1072
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1112
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1076
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1116
 msgid "Select a <b>path</b> to define the curves of a glyph"
 msgstr "Chọn một <b>đường dẫn</b> để xác định đường cong của ký tự"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1080
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1120
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1084
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1124
 msgid "The selected object does not have a <b>path</b> description."
 msgstr "Đối tượng đã chọn không có mô tả của một <b>đường dẫn</b> nào cả."
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1087
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1091
 msgid "No glyph selected in the SVGFonts dialog."
 msgstr "Không có ký tự đã chọn nào trong hộp đối thoại Phông Chữ SVG."
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1097
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1132
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1101
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1136
+#, fuzzy
+#| msgid "Set glyph curves"
+msgctxt "Undo"
 msgid "Set glyph curves"
 msgstr "Đặt đường cong cho ký tự"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1144
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1148
+#, fuzzy
+#| msgid "Reset missing-glyph"
+msgctxt "Undo"
 msgid "Reset missing-glyph"
 msgstr "Hoàn lại ký tự thiếu vắng"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1176
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1180
+#, fuzzy
+#| msgid "Edit glyph name"
+msgctxt "Undo"
 msgid "Edit glyph name"
 msgstr "Biên soạn tên của ký tự"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1191
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1195
+#, fuzzy
+#| msgid "Set glyph unicode"
+msgctxt "Undo"
 msgid "Set glyph unicode"
 msgstr "Đặt ký tự là unicode"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1210
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1214
+#, fuzzy
+#| msgid "Set glyph advance"
+msgctxt "Undo"
 msgid "Set glyph advance"
 msgstr "Đặt bước tiến của ký tự"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1224
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1228
+#, fuzzy
+#| msgid "Remove font"
+msgctxt "Undo"
 msgid "Remove font"
 msgstr "Xóa phông"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1235
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1239
+#, fuzzy
+#| msgid "Remove glyph"
+msgctxt "Undo"
 msgid "Remove glyph"
 msgstr "Xóa ký tự"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1246
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1250
+#, fuzzy
+#| msgid "Remove kerning pair"
+msgctxt "Undo"
 msgid "Remove kerning pair"
 msgstr "Xóa cặp có bố trí phân khoảng ký tự đặc biệt"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1296
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1300
+#, fuzzy
+#| msgid "Toggle layer solo"
+msgctxt "Undo"
 msgid "Toggle layer solo"
 msgstr "Bật/tắt tầng lớp đứng một mình"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1317
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
 msgid "From selection"
 msgstr "Từ lựa chọn"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1331
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1335
 msgid "Missing glyph"
 msgstr "Ký tự thiếu vắng"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1352
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
 msgid "Glyph"
 msgstr "Ký tự"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1357
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1361
 msgid "Characters"
 msgstr "Các Chữ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1358
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1362
 msgid "Unicode"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1359
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1363
 msgid "Advance"
 msgstr "Cao cấp"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1368
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1372
 msgid "Get curves"
 msgstr "Lấy đường cong"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1370
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1374
 msgid "Get curves from selection to replace current glyph"
 msgstr "Lấy đường cong từ lựa chọn để thay thế ký tự hiện tại"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1378
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
 msgid "Switch to a layer with the same name as current glyph"
 msgstr "Chuyển sang một tầng lớp có cùng tên với ký tự hiện tại"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1381
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1385
 #, fuzzy
 #| msgid "_Sort glyphs"
 msgid "Sort glyphs"
 msgstr "Sắp xếp tuần tự các ký tự"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1386
 #, fuzzy
 #| msgid "Set glyph unicode"
 msgid "Sort glyphs in Unicode order"
 msgstr "Đặt ký tự là unicode"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1387
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1391
 msgid "Add new glyph"
 msgstr "Thêm ký tự mới"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1392
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1396
 msgid "Delete current glyph"
 msgstr "Xóa ký tự hiện tại"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1452
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1456
 msgid "Glyph list view"
 msgstr "Xem danh sách ký tự"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1458
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1462
 msgid "Glyph grid view"
 msgstr "Xem ký tự trong bố trí đồ thị"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1537
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1541
+#, fuzzy
+#| msgid "Add kerning pair"
+msgctxt "Undo"
 msgid "Add kerning pair"
 msgstr "Thêm cặp có bố trí phân khoảng ký tự đặc biệt"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1541
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1545
 msgid "Add pair"
 msgstr "Thêm cặp"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1544
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1548
 #, fuzzy
 #| msgid "Remove path"
 msgid "Remove pair"
 msgstr "Loại bỏ đường dẫn"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1548
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1552
 msgid "Select glyphs:"
 msgstr "Chọn các ký tự:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1555
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1559
 msgid "First glyph"
 msgstr "Ký tự đầu tiên"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1556
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1560
 msgid "Second glyph"
 msgstr "Ký tự thứ hai"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1566
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1570
 msgid "Kerning value:"
 msgstr "Giá trị phân khoảng ký tự:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1633
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1637
+#, fuzzy
+#| msgid "Set font family"
+msgctxt "Undo"
 msgid "Set font family"
 msgstr "Đặt họ phông chữ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1642
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1646
 msgid "font"
 msgstr "phông chữ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1656
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1660
+#, fuzzy
+#| msgid "Add font"
+msgctxt "Undo"
 msgid "Add font"
 msgstr "Thêm phông chữ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1677
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1681
 msgid "_Fonts"
 msgstr "Phông Chữ"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1687
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1691
+#, fuzzy
+#| msgid "Set SVG font name"
+msgctxt "Undo"
 msgid "Set SVG font name"
 msgstr "Đặt tên phông SVG"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1695
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1699
 msgid "_Global settings"
 msgstr "Các sắp đặt toàn cầu"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1696
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1700
 msgid "_Glyphs"
 msgstr "Các ký tự"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1697
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1701
 msgid "_Kerning"
 msgstr "Phân khoảng giữa các ký tự"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1713
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1714
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1717
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1718
 msgid "Sample text"
 msgstr "Văn bản mẫu"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1718
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1722
 msgid "Preview text:"
 msgstr "Văn bản duyệt thảo:"
 
@@ -33442,6 +34226,9 @@ msgstr ""
 "hoặc cho thêm một ký hiệu mới."
 
 #: ../src/ui/dialog/symbols.cpp:696
+#, fuzzy
+#| msgid "Group from symbol"
+msgctxt "Undo"
 msgid "Group from symbol"
 msgstr "Nhóm từ ký hiệu"
 
@@ -33463,6 +34250,9 @@ msgstr ""
 
 #: ../src/ui/dialog/text-edit.cpp:522 ../src/ui/dialog/text-edit.cpp:525
 #: ../src/ui/tools/text-tool.cpp:1431
+#, fuzzy
+#| msgid "Set text style"
+msgctxt "Undo"
 msgid "Set text style"
 msgstr "Đặt kiểu cách văn bản"
 
@@ -33677,6 +34467,9 @@ msgid "Transform matrix is singular, <b>not used</b>."
 msgstr "Ma trận biến hóa là ma trận đơn, <b>không sử dụng</b>."
 
 #: ../src/ui/dialog/transformation.cpp:959
+#, fuzzy
+#| msgid "Edit transformation matrix"
+msgctxt "Undo"
 msgid "Edit transformation matrix"
 msgstr "Biên soạn ma trận biến hóa"
 
@@ -33706,57 +34499,69 @@ msgstr "Lia chiều dọc"
 
 #: ../src/ui/dialog/xml-tree.cpp:592
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+msgctxt "Undo/XML Editor"
 msgid "Create new element node"
 msgstr "Tạo nút phần tử mới"
 
 #: ../src/ui/dialog/xml-tree.cpp:607
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+msgctxt "Undo/XML Editor"
 msgid "Create new text node"
 msgstr "Tạo nút văn bản mới"
 
 #: ../src/ui/dialog/xml-tree.cpp:625
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+#| msgid "Duplicate node"
+msgctxt "Undo/XML Editor"
 msgid "Duplicate node"
 msgstr "Nhân đôi nút"
 
 #: ../src/ui/dialog/xml-tree.cpp:652
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+#| msgid "Delete node"
+msgctxt "Undo/XML Editor"
 msgid "Delete node"
 msgstr "Xoá nút"
 
 #: ../src/ui/dialog/xml-tree.cpp:676
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+#| msgid "Raise node"
+msgctxt "Undo/XML Editor"
 msgid "Raise node"
 msgstr "Nâng nút lên"
 
 #: ../src/ui/dialog/xml-tree.cpp:697
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+#| msgid "Lower node"
+msgctxt "Undo/XML Editor"
 msgid "Lower node"
 msgstr "Hạ nút xuống"
 
 #: ../src/ui/dialog/xml-tree.cpp:731
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+#| msgid "Indent node"
+msgctxt "Undo/XML Editor"
 msgid "Indent node"
 msgstr "Thụt lề nút"
 
 #: ../src/ui/dialog/xml-tree.cpp:758
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+#| msgid "Unindent node"
+msgctxt "Undo/XML Editor"
 msgid "Unindent node"
 msgstr "Bỏ thụt lề nút"
 
 #: ../src/ui/drag-and-drop.cpp:238
+#, fuzzy
+#| msgid "Drop color on gradient"
+msgctxt "Undo"
 msgid "Drop color on gradient"
 msgstr "Thả màu trên dốc màu"
 
 #: ../src/ui/drag-and-drop.cpp:278 ../src/ui/widget/selected-style.cpp:182
+#, fuzzy
+#| msgid "Drop color"
+msgctxt "Undo"
 msgid "Drop color"
 msgstr "Thả màu"
 
@@ -33765,14 +34570,23 @@ msgid "Could not parse SVG data"
 msgstr "Không thể phân tích dữ liệu SVG được"
 
 #: ../src/ui/drag-and-drop.cpp:319
+#, fuzzy
+#| msgid "Drop SVG"
+msgctxt "Undo"
 msgid "Drop SVG"
 msgstr "Thả SVG"
 
 #: ../src/ui/drag-and-drop.cpp:334
+#, fuzzy
+#| msgid "Drop Symbol"
+msgctxt "Undo"
 msgid "Drop Symbol"
 msgstr "Thả Ký Hiệu"
 
 #: ../src/ui/drag-and-drop.cpp:351
+#, fuzzy
+#| msgid "Drop bitmap image"
+msgctxt "Undo"
 msgid "Drop bitmap image"
 msgstr "Thả hình ảnh bitmap"
 
@@ -33802,6 +34616,9 @@ msgid "Replace"
 msgstr "Thay thế"
 
 #: ../src/ui/knot/knot-holder.cpp:197
+#, fuzzy
+#| msgid "Change handle"
+msgctxt "Undo"
 msgid "Change handle"
 msgstr "Đổi tay cầm"
 
@@ -34309,13 +35126,14 @@ msgid "Adjust the <b>offset distance</b>"
 msgstr "Điều chỉnh <b>khoảng cách dịch chuyển</b>"
 
 #: ../src/ui/shape-editor-knotholders.cpp:2440
+msgctxt "Undo"
 msgid "Modify textpath startOffset"
 msgstr ""
 
 #: ../src/ui/shape-editor-knotholders.cpp:2461
-#: ../src/ui/widget/textpath-popover.cpp:78
 #, fuzzy
 #| msgid "Change text parameter"
+msgctxt "Undo"
 msgid "Change textpath side"
 msgstr "Sửa đổi tham số văn bản"
 
@@ -34367,15 +35185,23 @@ msgid "Select a filename for export"
 msgstr "Chọn tên tập tin để xuất khẩu"
 
 #: ../src/ui/tool/curve-drag-point.cpp:133
+#, fuzzy
+#| msgid "Drag curve"
+msgctxt "Undo"
 msgid "Drag curve"
 msgstr "Kéo rê đường cong"
 
 #: ../src/ui/tool/curve-drag-point.cpp:177
+#, fuzzy
+#| msgid "Remove segment"
+msgctxt "Undo"
 msgid "Remove segment"
 msgstr "Loại bỏ phân đoạn"
 
 #: ../src/ui/tool/curve-drag-point.cpp:181
-#: ../src/ui/tool/multi-path-manipulator.cpp:318
+#, fuzzy
+#| msgid "Straighten segments"
+msgctxt "Undo"
 msgid "Straighten segments"
 msgstr "Làm thẳng phân đoạn"
 
@@ -34444,98 +35270,6 @@ msgstr ""
 "<b>Phân đoạn Bezier</b>: kéo rê để định hình phân đoạn, nháy kép để chèn "
 "thêm nút, bấm chuột để chọn (xem thêm: Shift, Ctrl+Alt)"
 
-#: ../src/ui/tool/multi-path-manipulator.cpp:310
-msgid "Retract handles"
-msgstr "Rút các tay cầm lại"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:310 ../src/ui/tool/node.cpp:374
-#: ../src/ui/tool/node.cpp:397
-msgid "Change node type"
-msgstr "Đổi kiểu nút"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:320
-msgid "Make segments curves"
-msgstr "Làm cho các phân đoạn cong"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:328
-#: ../src/ui/tool/multi-path-manipulator.cpp:342
-msgid "Add nodes"
-msgstr "Thêm các nút"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:334
-msgid "Add extremum nodes"
-msgstr "Thêm các nút cực đoan"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:349
-msgid "Duplicate nodes"
-msgstr "Nhân đôi nút"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:357
-msgid "Copy nodes"
-msgstr "Sao chép nút"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:420
-msgid "Join nodes"
-msgstr "Nối nút"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:427
-msgid "Break nodes"
-msgstr "Bẻ gãy các nút"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:442
-msgid "Delete nodes"
-msgstr "Xoá nút"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:807
-msgid "Move nodes"
-msgstr "Di chuyển nút"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:810
-msgid "Move nodes horizontally"
-msgstr "Di chuyển nút theo chiều ngang"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:814
-msgid "Move nodes vertically"
-msgstr "Di chuyển nút theo chiều dọc"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:818
-#: ../src/ui/tool/multi-path-manipulator.cpp:821
-msgid "Rotate nodes"
-msgstr "Xoay chiều nút"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:825
-#: ../src/ui/tool/multi-path-manipulator.cpp:831
-msgid "Scale nodes uniformly"
-msgstr "Đổi tỷ lệ nút đồng đều"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:828
-msgid "Scale nodes"
-msgstr "Đổi tỷ lệ nút"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:835
-msgid "Scale nodes horizontally"
-msgstr "Đổi tỷ lệ các nút theo chiều ngang"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:839
-msgid "Scale nodes vertically"
-msgstr "Đổi tỷ lệ các nút theo chiều dọc"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:843
-msgid "Skew nodes horizontally"
-msgstr "Xô nghiêng nút theo chiều ngang"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:847
-msgid "Skew nodes vertically"
-msgstr "Xô nghiêng nút theo chiều dọc"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:851
-msgid "Flip nodes horizontally"
-msgstr "Đảo lật nút theo chiều ngang"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:854
-msgid "Flip nodes vertically"
-msgstr "Đảo lật nút theo chiều dọc"
-
 #: ../src/ui/tool/node.cpp:336
 msgid "Corner node handle"
 msgstr "Tay cầm nút gẫy góc"
@@ -34551,6 +35285,13 @@ msgstr "Tay cầm nút đối xứng"
 #: ../src/ui/tool/node.cpp:342
 msgid "Auto-smooth node handle"
 msgstr "Tay cầm nút mịn màng tự động"
+
+#: ../src/ui/tool/node.cpp:374 ../src/ui/tool/node.cpp:397
+#, fuzzy
+#| msgid "Change node type"
+msgctxt "Undo"
+msgid "Change node type"
+msgstr "Đổi kiểu nút"
 
 #: ../src/ui/tool/node.cpp:623
 #, fuzzy
@@ -34795,34 +35536,6 @@ msgstr "Nút đối xứng"
 msgid "Auto-smooth node"
 msgstr "Nút tự-động mịn màng"
 
-#: ../src/ui/tool/path-manipulator.cpp:277
-msgid "Add node"
-msgstr "Thêm nút"
-
-#: ../src/ui/tool/path-manipulator.cpp:951
-msgid "Scale handle"
-msgstr "Đổi tỷ lệ tay cầm"
-
-#: ../src/ui/tool/path-manipulator.cpp:975
-msgid "Rotate handle"
-msgstr "Xoay chiều tay cầm"
-
-#: ../src/ui/tool/path-manipulator.cpp:1657 ../share/ui/dialog-xml.glade:61
-msgid "Delete node"
-msgstr "Xoá nút"
-
-#: ../src/ui/tool/path-manipulator.cpp:1665
-msgid "Cycle node type"
-msgstr "Luân chuyển kiểu nút"
-
-#: ../src/ui/tool/path-manipulator.cpp:1680
-msgid "Drag handle"
-msgstr "Kéo rê tay cầm"
-
-#: ../src/ui/tool/path-manipulator.cpp:1689
-msgid "Retract handle"
-msgstr "Rút tay cầm lại"
-
 #: ../src/ui/tool/transform-handle-set.cpp:188
 msgctxt "Transform handle tip"
 msgid "<b>Shift+Ctrl</b>: scale uniformly about the rotation center"
@@ -34940,21 +35653,28 @@ msgid "<b>Rotation center</b>: drag to change the origin of transforms"
 msgstr "<b>Tâm quay</b>: kéo rê để thay đổi tọa độ gốc biến hóa"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:233
+#, fuzzy
+#| msgid "Ellipse: Change radius"
+msgctxt "Undo"
 msgid "Ellipse: Change radius"
 msgstr "Hình elip: Thay đổi bán kính"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:270
+#, fuzzy
+#| msgid "Arc: Change start/end"
+msgctxt "Undo"
 msgid "Arc: Change start/end"
 msgstr "Vòng Cung: Đổi đầu/cuối"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:318
 #, fuzzy
+msgctxt "Undo"
 msgid "Arc: Change arc type"
 msgstr "Vòng cung: Đổi thể loại vòng cung"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:365 ../src/ui/toolbar/rect-toolbar.cpp:275
 #: ../src/ui/toolbar/spiral-toolbar.cpp:204
-#: ../src/ui/toolbar/star-toolbar.cpp:438 ../share/ui/toolbar-arc.ui:32
+#: ../src/ui/toolbar/star-toolbar.cpp:441 ../share/ui/toolbar-arc.ui:32
 #: ../share/ui/toolbar-gradient.ui:16 ../share/ui/toolbar-mesh.ui:22
 #: ../share/ui/toolbar-rect.ui:30 ../share/ui/toolbar-spiral.ui:26
 #: ../share/ui/toolbar-star.ui:44
@@ -34963,13 +35683,9 @@ msgstr "<b>Mới:</b>"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:365 ../src/ui/toolbar/rect-toolbar.cpp:275
 #: ../src/ui/toolbar/spiral-toolbar.cpp:204
-#: ../src/ui/toolbar/star-toolbar.cpp:438
+#: ../src/ui/toolbar/star-toolbar.cpp:441
 msgid "<b>Change:</b>"
 msgstr "<b>Đổi:</b>"
-
-#: ../src/ui/toolbar/box3d-toolbar.cpp:181
-msgid "3D Box: Change perspective (angle of infinite axis)"
-msgstr "Hộp 3D: Đổi phối cảnh xa gần (góc của trục vô hạn)"
 
 #: ../src/ui/toolbar/calligraphy-toolbar.cpp:93
 #: ../src/ui/toolbar/eraser-toolbar.cpp:73
@@ -35124,26 +35840,6 @@ msgstr "(sóng uống lượn và cong bừa bãi)"
 msgid "No preset"
 msgstr "Không c sắp đặt sẵn"
 
-#: ../src/ui/toolbar/connector-toolbar.cpp:177
-msgid "Set connector type: orthogonal"
-msgstr "Đặt kiểu đường nối: trực giao"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:177
-msgid "Set connector type: polyline"
-msgstr "Đặt kiểu đường nối: đa cạnh"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:213
-msgid "Change connector curvature"
-msgstr "Đặt kiểu đường nối: uốn cong"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:254
-msgid "Change connector spacing"
-msgstr "Đổi khoảng cách đường nối"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:272
-msgid "Arrange connector network"
-msgstr "Bố trí mạng lưới đường nối"
-
 #: ../src/ui/toolbar/eraser-toolbar.cpp:72
 msgid "(no width)"
 msgstr "(không có chiều rộng)"
@@ -35173,16 +35869,25 @@ msgid "No stops in gradient"
 msgstr "Không có mốc dừng nào trong dốc màu cả"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:481
+#, fuzzy
+#| msgid "Assign gradient to object"
+msgctxt "Undo"
 msgid "Assign gradient to object"
 msgstr "Ấn định dốc màu vào đối tượng"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:519
 #: ../src/ui/widget/gradient-editor.cpp:325
+#, fuzzy
+#| msgid "Set gradient repeat"
+msgctxt "Undo"
 msgid "Set gradient repeat"
 msgstr "Đặt dốc màu lặp lại"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:616
 #: ../src/ui/widget/gradient-editor.cpp:448
+#, fuzzy
+#| msgid "Change gradient stop offset"
+msgctxt "Undo"
 msgid "Change gradient stop offset"
 msgstr "Đổi dịch chuyển mốc dừng của dốc màu"
 
@@ -35258,6 +35963,9 @@ msgstr ""
 "Để in ấn: xuất khẩu ra PDF."
 
 #: ../src/ui/toolbar/mesh-toolbar.cpp:381
+#, fuzzy
+#| msgid "Set mesh type"
+msgctxt "Undo"
 msgid "Set mesh type"
 msgstr "Đặt thể loại khung lưới"
 
@@ -35275,6 +35983,9 @@ msgstr ""
 
 #: ../src/ui/toolbar/page-toolbar.cpp:160
 #: ../src/ui/toolbar/page-toolbar.cpp:319
+#, fuzzy
+#| msgid "Resize Page"
+msgctxt "Undo"
 msgid "Resize Page"
 msgstr "Đổi Kích Thước Trang"
 
@@ -35285,17 +35996,22 @@ msgid "Change page orientation"
 msgstr "Văn bản: Đổi định hướng"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:249
+#, fuzzy
+#| msgid "Relabel Page"
+msgctxt "Undo"
 msgid "Relabel Page"
 msgstr "Đổi Nhãn Trang"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:263
 #, fuzzy
+msgctxt "Undo"
 msgid "Edit page bleed"
 msgstr "Đặt tỷ lệ trang"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:278
 #: ../src/ui/toolbar/page-toolbar.cpp:296
 #, fuzzy
+msgctxt "Undo"
 msgid "Edit page margin"
 msgstr "Lề trang"
 
@@ -35362,10 +36078,16 @@ msgid "not rounded"
 msgstr "không tròn"
 
 #: ../src/ui/toolbar/rect-toolbar.cpp:231
+#, fuzzy
+#| msgid "Change rectangle"
+msgctxt "Undo"
 msgid "Change rectangle"
 msgstr "Đổi hình chữ nhật"
 
 #: ../src/ui/toolbar/select-toolbar.cpp:279
+#, fuzzy
+#| msgid "Transform by toolbar"
+msgctxt "Undo"
 msgid "Transform by toolbar"
 msgstr "Biến hóa bởi thanh công cụ"
 
@@ -35476,6 +36198,9 @@ msgid "starts near edge"
 msgstr "bắt đầu gần mép cạnh"
 
 #: ../src/ui/toolbar/spiral-toolbar.cpp:174
+#, fuzzy
+#| msgid "Change spiral"
+msgctxt "Undo"
 msgid "Change spiral"
 msgstr "Đổi xoắn ốc"
 
@@ -35616,32 +36341,51 @@ msgstr "hiển hiện ngẫu nhiên"
 msgid "strongly randomized"
 msgstr "rất ngẫu nhiên"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:237
+#: ../src/ui/toolbar/star-toolbar.cpp:239
+#, fuzzy
+#| msgid "Make polygon"
+msgctxt "Undo"
 msgid "Make polygon"
 msgstr "Tạo hình đa giác"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:237
+#: ../src/ui/toolbar/star-toolbar.cpp:239
+#, fuzzy
+#| msgid "Make star"
+msgctxt "Undo"
 msgid "Make star"
 msgstr "Tạo hình ngôi sao"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:270
+#: ../src/ui/toolbar/star-toolbar.cpp:273
+#, fuzzy
+#| msgid "Star: Change number of corners"
+msgctxt "Undo"
 msgid "Star: Change number of corners"
 msgstr "Ngôi Sao: đổi số góc cạnh"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:310
+#: ../src/ui/toolbar/star-toolbar.cpp:313
+#, fuzzy
+#| msgid "Star: Change spoke ratio"
+msgctxt "Undo"
 msgid "Star: Change spoke ratio"
 msgstr "Ngôi Sao: đổi tỷ lệ nan hoa"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:339
+#: ../src/ui/toolbar/star-toolbar.cpp:342
+#, fuzzy
+#| msgid "Star: Change rounding"
+msgctxt "Undo"
 msgid "Star: Change rounding"
 msgstr "Ngôi Sao: đổi phương pháp làm tròn"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:368
+#: ../src/ui/toolbar/star-toolbar.cpp:371
+#, fuzzy
+#| msgid "Star: Change randomization"
+msgctxt "Undo"
 msgid "Star: Change randomization"
 msgstr "Ngôi sao: đổi phương pháp ngẫu nhiên"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:416
+#: ../src/ui/toolbar/star-toolbar.cpp:419
 #, fuzzy
+msgctxt "Undo"
 msgid "Star: Reset to defaults"
 msgstr "Đặt làm mặc định"
 
@@ -35689,7 +36433,7 @@ msgid "Font style"
 msgstr "Kiểu phông"
 
 #: ../src/ui/toolbar/text-toolbar.cpp:303
-#: ../src/ui/toolbar/text-toolbar.cpp:1575
+#: ../src/ui/toolbar/text-toolbar.cpp:1569
 #: ../src/ui/widget/font-selector.cpp:38 ../src/ui/widget/font-selector.cpp:232
 #: ../share/ui/font-list.glade:418 ../share/ui/font-list.glade:620
 #: ../share/ui/object-attributes.glade:768
@@ -35700,63 +36444,108 @@ msgstr "Kích thước phông"
 msgid "Font Size"
 msgstr "Kích Thước Phông"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:507
+#: ../src/ui/toolbar/text-toolbar.cpp:503
+#, fuzzy
+#| msgid "Text: Change font family"
+msgctxt "Undo"
 msgid "Text: Change font family"
 msgstr "Văn bản: Đổi họ phông chữ"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:571
+#: ../src/ui/toolbar/text-toolbar.cpp:567
+#, fuzzy
+#| msgid "Text: Change font size"
+msgctxt "Undo"
 msgid "Text: Change font size"
 msgstr "Văn bản: Đổi kích thước phông chữ"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:602
+#: ../src/ui/toolbar/text-toolbar.cpp:596
+#, fuzzy
+#| msgid "Text: Change font style"
+msgctxt "Undo"
 msgid "Text: Change font style"
 msgstr "Văn bản: Đổi kiểu phông chữ"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:680
+#: ../src/ui/toolbar/text-toolbar.cpp:674
+#, fuzzy
+#| msgid "Text: Change superscript or subscript"
+msgctxt "Undo"
 msgid "Text: Change superscript or subscript"
 msgstr "Văn bản: Đổi chữ nhỏ trên và dưới"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:842
+#: ../src/ui/toolbar/text-toolbar.cpp:836
+#, fuzzy
+#| msgid "Text: Change alignment"
+msgctxt "Undo"
 msgid "Text: Change alignment"
 msgstr "Văn bản: Đổi canh hàng"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:876
+#: ../src/ui/toolbar/text-toolbar.cpp:870
+#, fuzzy
+#| msgid "Text: Change writing mode"
+msgctxt "Undo"
 msgid "Text: Change writing mode"
 msgstr "Văn bản: Đổi chế độ viết"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:911
+#: ../src/ui/toolbar/text-toolbar.cpp:905
+#, fuzzy
+#| msgid "Text: Change orientation"
+msgctxt "Undo"
 msgid "Text: Change orientation"
 msgstr "Văn bản: Đổi định hướng"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:942
+#: ../src/ui/toolbar/text-toolbar.cpp:936
+#, fuzzy
+#| msgid "Text: Change direction"
+msgctxt "Undo"
 msgid "Text: Change direction"
 msgstr "Văn bản: Đổi chiều hướng"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1036
+#: ../src/ui/toolbar/text-toolbar.cpp:1030
+#, fuzzy
+#| msgid "Text: Change line-height"
+msgctxt "Undo"
 msgid "Text: Change line-height"
 msgstr "Văn bản: Đổi chiều cao dòng"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1254
+#: ../src/ui/toolbar/text-toolbar.cpp:1248
+#, fuzzy
+#| msgid "Text: Change line-height unit"
+msgctxt "Undo"
 msgid "Text: Change line-height unit"
 msgstr "Văn bản: Đổi đơn vị chiều cao dòng"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1294
+#: ../src/ui/toolbar/text-toolbar.cpp:1288
+#, fuzzy
+#| msgid "Text: Change word-spacing"
+msgctxt "Undo"
 msgid "Text: Change word-spacing"
 msgstr "Văn bản: Đổi khoảng cách từ"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1319
+#: ../src/ui/toolbar/text-toolbar.cpp:1313
+#, fuzzy
+#| msgid "Text: Change letter-spacing"
+msgctxt "Undo"
 msgid "Text: Change letter-spacing"
 msgstr "Văn bản: Đổi khoảng cách kí tự"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1349
+#: ../src/ui/toolbar/text-toolbar.cpp:1343
+#, fuzzy
+#| msgid "Text: Change dx (kern)"
+msgctxt "Undo"
 msgid "Text: Change dx (kern)"
 msgstr "Văn bản: Đổi dx (phân khoảng giữa các ký tự)"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1377
+#: ../src/ui/toolbar/text-toolbar.cpp:1371
+#, fuzzy
+#| msgid "Text: Change dy"
+msgctxt "Undo"
 msgid "Text: Change dy"
 msgstr "Văn bản: Đổi dy"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1405
+#: ../src/ui/toolbar/text-toolbar.cpp:1399
+#, fuzzy
+#| msgid "Text: Change rotate"
+msgctxt "Undo"
 msgid "Text: Change rotate"
 msgstr "Văn bản: Đổi xoay chiều"
 
@@ -35847,8 +36636,18 @@ msgstr ""
 "hình elíp tỷ lệ vàng; với <b>Shift</b> để vẽ xung quanh điểm khởi đầu"
 
 #: ../src/ui/tools/arc-tool.cpp:391
+#, fuzzy
+#| msgid "Create ellipse"
+msgctxt "Undo"
 msgid "Create ellipse"
 msgstr "Tạo hình elip"
+
+#: ../src/ui/tools/booleans-tool.cpp:107
+#, fuzzy
+#| msgid "Shapes"
+msgctxt "Undo"
+msgid "Built Shapes"
+msgstr "Hình Dạng"
 
 #: ../src/ui/tools/booleans-tool.cpp:116
 #, fuzzy
@@ -35862,6 +36661,9 @@ msgstr ""
 #: ../src/ui/tools/box3d-tool.cpp:296 ../src/ui/tools/box3d-tool.cpp:302
 #: ../src/ui/tools/box3d-tool.cpp:308 ../src/ui/tools/box3d-tool.cpp:314
 #: ../src/ui/tools/box3d-tool.cpp:320 ../src/ui/tools/box3d-tool.cpp:326
+#, fuzzy
+#| msgid "Change perspective (angle of PLs)"
+msgctxt "Undo"
 msgid "Change perspective (angle of PLs)"
 msgstr "Đổi phối cảnh xa gần (góc của các đường phối cảnh)"
 
@@ -35870,6 +36672,9 @@ msgid "<b>3D Box</b>; with <b>Shift</b> to extrude along the Z axis"
 msgstr "<b>Hình hộp 3D</b>; giữ <b>Shift</b> để đẩy trồi theo trục Z"
 
 #: ../src/ui/tools/box3d-tool.cpp:506
+#, fuzzy
+#| msgid "Create 3D box"
+msgctxt "Undo"
 msgid "Create 3D box"
 msgstr "Tạo hình hộp 3D"
 
@@ -35897,6 +36702,9 @@ msgid "<b>Drawing</b> a calligraphic stroke"
 msgstr "<b>Đang vẽ</b> một nét thư pháp"
 
 #: ../src/ui/tools/calligraphic-tool.cpp:883
+#, fuzzy
+#| msgid "Draw calligraphic stroke"
+msgctxt "Undo"
 msgid "Draw calligraphic stroke"
 msgstr "Vẽ nét thư pháp"
 
@@ -35909,10 +36717,16 @@ msgid "Connector endpoint drag cancelled."
 msgstr "Hành động kéo rê điểm cuối của đường kết nối đã bị hủy."
 
 #: ../src/ui/tools/connector-tool.cpp:712
+#, fuzzy
+#| msgid "Reroute connector"
+msgctxt "Undo"
 msgid "Reroute connector"
 msgstr "Đổi tuyến đường nối"
 
 #: ../src/ui/tools/connector-tool.cpp:856
+#, fuzzy
+#| msgid "Create connector"
+msgctxt "Undo"
 msgid "Create connector"
 msgstr "Tạo đường nối"
 
@@ -35934,15 +36748,24 @@ msgstr ""
 msgid "Select <b>at least one non-connector object</b>."
 msgstr "Chọn <b>ít nhất một đối tượng không phải là kết nối</b>."
 
-#: ../src/ui/tools/connector-tool.cpp:1232 ../share/ui/toolbar-connector.ui:30
+#: ../src/ui/tools/connector-tool.cpp:1232
+#, fuzzy
+#| msgid "Make connectors avoid selected objects"
+msgctxt "Undo"
 msgid "Make connectors avoid selected objects"
 msgstr "Làm cho đường nối tránh né các đối tượng đã chọn"
 
-#: ../src/ui/tools/connector-tool.cpp:1233 ../share/ui/toolbar-connector.ui:45
+#: ../src/ui/tools/connector-tool.cpp:1233
+#, fuzzy
+#| msgid "Make connectors ignore selected objects"
+msgctxt "Undo"
 msgid "Make connectors ignore selected objects"
 msgstr "Làm cho đường nối bỏ qua các đối tượng đã chọn"
 
 #: ../src/ui/tools/dropper-tool.cpp:271
+#, fuzzy
+#| msgid "Set picked color"
+msgctxt "Undo"
 msgid "Set picked color"
 msgstr "Đặt màu đã chọn"
 
@@ -35980,6 +36803,9 @@ msgid "<b>Drawing</b> an eraser stroke"
 msgstr "<b>Vẽ</b> một nét tẩy"
 
 #: ../src/ui/tools/eraser-tool.cpp:426
+#, fuzzy
+#| msgid "Draw eraser stroke"
+msgctxt "Undo"
 msgid "Draw eraser stroke"
 msgstr "Vẽ nét tẩy"
 
@@ -36057,10 +36883,16 @@ msgstr ""
 "tô toàn bộ diện tích thì hoàn tác, thu phóng ra xa, rồi làm lại tô kín nhé."
 
 #: ../src/ui/tools/flood-tool.cpp:1004 ../src/ui/tools/flood-tool.cpp:1131
+#, fuzzy
+#| msgid "Fill bounded area"
+msgctxt "Undo"
 msgid "Fill bounded area"
 msgstr "Tô kín diện tích có giới hạn"
 
 #: ../src/ui/tools/flood-tool.cpp:1021
+#, fuzzy
+#| msgid "Set style on object"
+msgctxt "Undo"
 msgid "Set style on object"
 msgstr "Đặt kiểu dáng cho đối tượng"
 
@@ -36079,6 +36911,9 @@ msgid "Closing path."
 msgstr "Đóng kín đường dẫn."
 
 #: ../src/ui/tools/freehand-base.cpp:797
+#, fuzzy
+#| msgid "Draw path"
+msgctxt "Undo"
 msgid "Draw path"
 msgstr "Vẽ đường dẫn"
 
@@ -36087,6 +36922,9 @@ msgid "Creating single dot"
 msgstr "Tạo 1 dấu chấm"
 
 #: ../src/ui/tools/freehand-base.cpp:930
+#, fuzzy
+#| msgid "Create single dot"
+msgctxt "Undo"
 msgid "Create single dot"
 msgstr "Tạo 1 chấm"
 
@@ -36145,10 +36983,16 @@ msgstr[0] ""
 "đang chọn"
 
 #: ../src/ui/tools/gradient-tool.cpp:387
+#, fuzzy
+#| msgid "Simplify gradient"
+msgctxt "Undo"
 msgid "Simplify gradient"
 msgstr "Đơn giản hoá dốc màu"
 
 #: ../src/ui/tools/gradient-tool.cpp:437
+#, fuzzy
+#| msgid "Create default gradient"
+msgctxt "Undo"
 msgid "Create default gradient"
 msgstr "Tạo dốc màu mặc định"
 
@@ -36196,18 +37040,30 @@ msgid "Base"
 msgstr "Cơ sở"
 
 #: ../src/ui/tools/measure-tool.cpp:675
+#, fuzzy
+#| msgid "Add guides from measure tool"
+msgctxt "Undo"
 msgid "Add guides from measure tool"
 msgstr "Thêm đường gióng từ công cụ đo lường"
 
 #: ../src/ui/tools/measure-tool.cpp:690
+#, fuzzy
+#| msgid "Keep last measure on the canvas, for reference"
+msgctxt "Undo"
 msgid "Keep last measure on the canvas, for reference"
 msgstr "Giữ đo lường cuối cùng trên khung vẽ, để tham chiếu"
 
 #: ../src/ui/tools/measure-tool.cpp:709
+#, fuzzy
+#| msgid "Convert measure to items"
+msgctxt "Undo"
 msgid "Convert measure to items"
 msgstr "Chuyển đổi đo lường sang các đối tượng"
 
 #: ../src/ui/tools/measure-tool.cpp:752
+#, fuzzy
+#| msgid "Add global measure line"
+msgctxt "Undo"
 msgid "Add global measure line"
 msgstr "Thêm đường đo lường toàn cầu"
 
@@ -36328,38 +37184,65 @@ msgstr[0] ""
 "đối tượng đã chọn"
 
 #: ../src/ui/tools/mesh-tool.cpp:225
+#, fuzzy
+#| msgid "Split mesh row/column"
+msgctxt "Undo"
 msgid "Split mesh row/column"
 msgstr "Tách phân hàng/cột khung lưới"
 
 #: ../src/ui/tools/mesh-tool.cpp:312
+#, fuzzy
+#| msgid "Toggled mesh path type."
+msgctxt "Undo"
 msgid "Toggled mesh path type."
 msgstr "Bật/tắt thể loại đường dẫn khung lưới."
 
 #: ../src/ui/tools/mesh-tool.cpp:317
+#, fuzzy
+#| msgid "Approximated arc for mesh side."
+msgctxt "Undo"
 msgid "Approximated arc for mesh side."
 msgstr "Tính vòng cung xấp xỉ cho bên khung lưới."
 
 #: ../src/ui/tools/mesh-tool.cpp:322
+#, fuzzy
+#| msgid "Toggled mesh tensors."
+msgctxt "Undo"
 msgid "Toggled mesh tensors."
 msgstr "Bật/tắt kéo căng khung lưới."
 
 #: ../src/ui/tools/mesh-tool.cpp:327
+#, fuzzy
+#| msgid "Smoothed mesh corner color."
+msgctxt "Undo"
 msgid "Smoothed mesh corner color."
 msgstr "Làm màu góc khung lưới mịn màng."
 
 #: ../src/ui/tools/mesh-tool.cpp:332
+#, fuzzy
+#| msgid "Picked mesh corner color."
+msgctxt "Undo"
 msgid "Picked mesh corner color."
 msgstr "Chọn màu góc khung lưới."
 
 #: ../src/ui/tools/mesh-tool.cpp:337
+#, fuzzy
+#| msgid "Inserted new row or column."
+msgctxt "Undo"
 msgid "Inserted new row or column."
 msgstr "Chèn thêm hàng hoặc cột mới."
 
 #: ../src/ui/tools/mesh-tool.cpp:399
+#, fuzzy
+#| msgid "Fit mesh inside bounding box"
+msgctxt "Undo"
 msgid "Fit mesh inside bounding box"
 msgstr "Khí khung lưới vừa vặn bên trong hình hộp viền"
 
 #: ../src/ui/tools/mesh-tool.cpp:879
+#, fuzzy
+#| msgid "Create mesh"
+msgctxt "Undo"
 msgid "Create mesh"
 msgstr "Tạo khung lưới"
 
@@ -36451,7 +37334,7 @@ msgctxt "Node tool tip"
 msgid "Drag to select objects to edit"
 msgstr "Kéo rê chuột để chọn các đối tượng biên soạn"
 
-#: ../src/ui/tools/pages-tool.cpp:54 ../src/ui/tools/pages-tool.cpp:260
+#: ../src/ui/tools/pages-tool.cpp:54
 msgid "Resize page"
 msgstr "Đổi kích thước trang"
 
@@ -36469,8 +37352,36 @@ msgstr "Dịch chuyển xanh da trời"
 #: ../src/ui/tools/pages-tool.cpp:234
 #, fuzzy
 #| msgid "Average offset:"
+msgctxt "Undo"
 msgid "Move page offset"
 msgstr "Dịch chuyển trung bình:"
+
+#: ../src/ui/tools/pages-tool.cpp:260
+#, fuzzy
+#| msgid "Resize page"
+msgctxt "Undo"
+msgid "Resize page"
+msgstr "Đổi kích thước trang"
+
+#: ../src/ui/tools/pages-tool.cpp:295
+#, fuzzy
+msgctxt "Undo"
+msgid "Adjust page margin"
+msgstr "Lề trang"
+
+#: ../src/ui/tools/pages-tool.cpp:412
+#, fuzzy
+#| msgid "Average offset:"
+msgctxt "Undo"
+msgid "Move page position"
+msgstr "Dịch chuyển trung bình:"
+
+#: ../src/ui/tools/pages-tool.cpp:416
+#, fuzzy
+#| msgid "Create a new page"
+msgctxt "Undo"
+msgid "Create new drawn page"
+msgstr "Tạo trang mới"
 
 #: ../src/ui/tools/pen-tool.cpp:146 ../src/ui/tools/pencil-tool.cpp:482
 msgid "Drawing cancelled"
@@ -36668,6 +37579,9 @@ msgstr ""
 "khởi đầu"
 
 #: ../src/ui/tools/rect-tool.cpp:391
+#, fuzzy
+#| msgid "Create rectangle"
+msgctxt "Undo"
 msgid "Create rectangle"
 msgstr "Tạo hình chữ nhật"
 
@@ -36822,6 +37736,9 @@ msgstr ""
 "độ"
 
 #: ../src/ui/tools/spiral-tool.cpp:344
+#, fuzzy
+#| msgid "Create spiral"
+msgctxt "Undo"
 msgid "Create spiral"
 msgstr "Tạo xoắn ốc"
 
@@ -36877,14 +37794,23 @@ msgstr ""
 "<b>Không có gì đã được chọn cả!</b> Hãy chọn các đối tượng cần phun nhé."
 
 #: ../src/ui/tools/spray-tool.cpp:1300
+#, fuzzy
+#| msgid "Spray with copies"
+msgctxt "Undo"
 msgid "Spray with copies"
 msgstr "Phun các bản sao"
 
 #: ../src/ui/tools/spray-tool.cpp:1303
+#, fuzzy
+#| msgid "Spray with clones"
+msgctxt "Undo"
 msgid "Spray with clones"
 msgstr "Phun các bản rập khuôn"
 
 #: ../src/ui/tools/spray-tool.cpp:1306
+#, fuzzy
+#| msgid "Spray in single path"
+msgctxt "Undo"
 msgid "Spray in single path"
 msgstr "Phun trong đơn đường dẫn"
 
@@ -36909,10 +37835,23 @@ msgstr ""
 "dính góc độ"
 
 #: ../src/ui/tools/star-tool.cpp:357
+#, fuzzy
+#| msgid "Create star"
+msgctxt "Undo"
 msgid "Create star"
 msgstr "Tạo hình ngôi sao"
 
+#: ../src/ui/tools/text-tool.cpp:165
+#, fuzzy
+#| msgid "Delete text"
+msgctxt "Undo"
+msgid "Delete text"
+msgstr "Xoá văn bản"
+
 #: ../src/ui/tools/text-tool.cpp:277
+#, fuzzy
+#| msgid "Create text"
+msgctxt "Undo"
 msgid "Create text"
 msgstr "Tạo văn bản"
 
@@ -36921,6 +37860,9 @@ msgid "Non-printable character"
 msgstr "Ký tự không thể in được"
 
 #: ../src/ui/tools/text-tool.cpp:317
+#, fuzzy
+#| msgid "Insert Unicode character"
+msgctxt "Undo"
 msgid "Insert Unicode character"
 msgstr "Chèn ký tự Unicode"
 
@@ -36957,6 +37899,9 @@ msgid "Flowed text is created."
 msgstr "Dòng văn bản đối lưu đã được tạo."
 
 #: ../src/ui/tools/text-tool.cpp:571
+#, fuzzy
+#| msgid "Create flowed text"
+msgctxt "Undo"
 msgid "Create flowed text"
 msgstr "Tạo dòng văn bản đối lưu"
 
@@ -36977,66 +37922,114 @@ msgid "No-break space"
 msgstr "Dấu cách không ngắt"
 
 #: ../src/ui/tools/text-tool.cpp:710
+#, fuzzy
+#| msgid "Insert no-break space"
+msgctxt "Undo"
 msgid "Insert no-break space"
 msgstr "Chèn dấu cách không ngắt"
 
 #: ../src/ui/tools/text-tool.cpp:759
+#, fuzzy
+#| msgid "Make bold"
+msgctxt "Undo"
 msgid "Make bold"
 msgstr "In đậm"
 
 #: ../src/ui/tools/text-tool.cpp:789
+#, fuzzy
+#| msgid "Make italic"
+msgctxt "Undo"
 msgid "Make italic"
 msgstr "In nghiêng"
 
 #: ../src/ui/tools/text-tool.cpp:832
+#, fuzzy
+#| msgid "New line"
+msgctxt "Undo"
 msgid "New line"
 msgstr "Dòng mới"
 
 #: ../src/ui/tools/text-tool.cpp:874
+#, fuzzy
+#| msgid "Backend"
+msgctxt "Undo"
 msgid "Backspace"
-msgstr ""
+msgstr "Nền sau"
 
 #: ../src/ui/tools/text-tool.cpp:927
+#, fuzzy
+#| msgid "Kern to the left"
+msgctxt "Undo"
 msgid "Kern to the left"
 msgstr "Chỉnh phân khoảng giữa các ký tự về bên trái"
 
 #: ../src/ui/tools/text-tool.cpp:954
+#, fuzzy
+#| msgid "Kern to the right"
+msgctxt "Undo"
 msgid "Kern to the right"
 msgstr "Chỉnh phân khoảng giữa các ký tự về bên phải"
 
 #: ../src/ui/tools/text-tool.cpp:981
+#, fuzzy
+#| msgid "Kern up"
+msgctxt "Undo"
 msgid "Kern up"
 msgstr "Chỉnh phân khoảng giữa các ký tự lên trên"
 
 #: ../src/ui/tools/text-tool.cpp:1008
+#, fuzzy
+#| msgid "Kern down"
+msgctxt "Undo"
 msgid "Kern down"
 msgstr "Chỉnh phân khoảng giữa các ký tự xuống dưới"
 
 #: ../src/ui/tools/text-tool.cpp:1092
-msgid "Rotate counterclockwise"
+#, fuzzy
+#| msgid "Rotate counterclockwise"
+msgctxt "Undo"
+msgid "Rotate counter-clockwise"
 msgstr "Xoay ngược chiều kim đồng hồ"
 
 #: ../src/ui/tools/text-tool.cpp:1113
+#, fuzzy
+#| msgid "Rotate clockwise"
+msgctxt "Undo"
 msgid "Rotate clockwise"
 msgstr "Xoay thuận chiều kim đồng hồ"
 
 #: ../src/ui/tools/text-tool.cpp:1131
+#, fuzzy
+#| msgid "Contract line spacing"
+msgctxt "Undo"
 msgid "Contract line spacing"
 msgstr "Giảm khoảng cách dòng"
 
 #: ../src/ui/tools/text-tool.cpp:1138
+#, fuzzy
+#| msgid "Contract letter spacing"
+msgctxt "Undo"
 msgid "Contract letter spacing"
 msgstr "Giảm khoảng cách chữ"
 
 #: ../src/ui/tools/text-tool.cpp:1157
+#, fuzzy
+#| msgid "Expand line spacing"
+msgctxt "Undo"
 msgid "Expand line spacing"
 msgstr "Tăng khoảng cách dòng"
 
 #: ../src/ui/tools/text-tool.cpp:1164
+#, fuzzy
+#| msgid "Expand letter spacing"
+msgctxt "Undo"
 msgid "Expand letter spacing"
 msgstr "Tăng khoảng cách chữ"
 
 #: ../src/ui/tools/text-tool.cpp:1299
+#, fuzzy
+#| msgid "Paste text"
+msgctxt "Undo"
 msgid "Paste text"
 msgstr "Dán văn bản"
 
@@ -37327,54 +38320,93 @@ msgid "<b>Nothing selected!</b> Select objects to tweak."
 msgstr "<b>Chưa chọn gì cả!</b> Hãy chọn đối tượng cần hiệu chỉnh."
 
 #: ../src/ui/tools/tweak-tool.cpp:1102
+#, fuzzy
+#| msgid "Move tweak"
+msgctxt "Undo"
 msgid "Move tweak"
 msgstr "Hiệu chỉnh di chuyển"
 
 #: ../src/ui/tools/tweak-tool.cpp:1105
+#, fuzzy
+#| msgid "Move in/out tweak"
+msgctxt "Undo"
 msgid "Move in/out tweak"
 msgstr "Hiệu chỉnh di chuyển vào/ra"
 
 #: ../src/ui/tools/tweak-tool.cpp:1108
+#, fuzzy
+#| msgid "Move jitter tweak"
+msgctxt "Undo"
 msgid "Move jitter tweak"
 msgstr "Hiệu chỉnh di chuyển biến động"
 
 #: ../src/ui/tools/tweak-tool.cpp:1111
+#, fuzzy
+#| msgid "Scale tweak"
+msgctxt "Undo"
 msgid "Scale tweak"
 msgstr "Hiệu chỉnh tỷ lệ"
 
 #: ../src/ui/tools/tweak-tool.cpp:1114
+#, fuzzy
+#| msgid "Rotate tweak"
+msgctxt "Undo"
 msgid "Rotate tweak"
 msgstr "Hiệu chỉnh xoay chiều"
 
 #: ../src/ui/tools/tweak-tool.cpp:1117
+#, fuzzy
+#| msgid "Duplicate/delete tweak"
+msgctxt "Undo"
 msgid "Duplicate/delete tweak"
 msgstr "Hiệu chỉnh nhân đôi/xóa"
 
 #: ../src/ui/tools/tweak-tool.cpp:1120
+#, fuzzy
+#| msgid "Push path tweak"
+msgctxt "Undo"
 msgid "Push path tweak"
 msgstr "Hiệu chỉnh đẩy đường dẫn ra"
 
 #: ../src/ui/tools/tweak-tool.cpp:1123
+#, fuzzy
+#| msgid "Shrink/grow path tweak"
+msgctxt "Undo"
 msgid "Shrink/grow path tweak"
 msgstr "Hiệu chỉnh thu nhỏ/phóng to đường dẫn"
 
 #: ../src/ui/tools/tweak-tool.cpp:1126
+#, fuzzy
+#| msgid "Attract/repel path tweak"
+msgctxt "Undo"
 msgid "Attract/repel path tweak"
 msgstr "Hiệu chỉnh hấp dẫn/đẩy lùi đường dẫn"
 
 #: ../src/ui/tools/tweak-tool.cpp:1129
+#, fuzzy
+#| msgid "Roughen path tweak"
+msgctxt "Undo"
 msgid "Roughen path tweak"
 msgstr "Hiệu chỉnh độ gồ ghề của đường dẫn"
 
 #: ../src/ui/tools/tweak-tool.cpp:1132
+#, fuzzy
+#| msgid "Color paint tweak"
+msgctxt "Undo"
 msgid "Color paint tweak"
 msgstr "Hiệu chỉnh sơn màu"
 
 #: ../src/ui/tools/tweak-tool.cpp:1135
+#, fuzzy
+#| msgid "Color jitter tweak"
+msgctxt "Undo"
 msgid "Color jitter tweak"
 msgstr "Hiệu chỉnh biến động màu"
 
 #: ../src/ui/tools/tweak-tool.cpp:1138
+#, fuzzy
+#| msgid "Blur tweak"
+msgctxt "Undo"
 msgid "Blur tweak"
 msgstr "Hiệu chỉnh độ nhoè"
 
@@ -37397,6 +38429,9 @@ msgid "Display options"
 msgstr "Tùy Chọn Hiển Thị"
 
 #: ../src/ui/widget/canvas-grid.cpp:657
+#, fuzzy
+#| msgid "Create guide"
+msgctxt "Undo"
 msgid "Create guide"
 msgstr "Tạo đường gióng"
 
@@ -37495,6 +38530,13 @@ msgstr "Ghi chú:"
 msgid "Select a template"
 msgstr "Chọn tập tin để nhập khẩu vào"
 
+#: ../src/ui/widget/entity-entry.cpp:129 ../src/ui/widget/entity-entry.cpp:203
+#, fuzzy
+#| msgid "Document license updated"
+msgctxt "Undo"
+msgid "Document metadata updated"
+msgstr "Giấy phép tài liệu đã được cập nhật"
+
 #: ../src/ui/widget/export-lists.cpp:156
 msgid "Add Export"
 msgstr "Thêm Xuất Khẩu"
@@ -37506,85 +38548,6 @@ msgstr "Hậu Tố"
 #: ../src/ui/widget/export-lists.cpp:166 ../share/ui/page-properties.glade:78
 msgid "Format"
 msgstr "Định Dạng"
-
-#: ../src/ui/widget/fill-style.cpp:306 ../src/ui/widget/paint-attribute.cpp:316
-msgid "Change fill rule"
-msgstr "Đổi quy tắc tô kín"
-
-#: ../src/ui/widget/fill-style.cpp:379 ../src/ui/widget/fill-style.cpp:458
-#: ../src/ui/widget/paint-attribute.cpp:352
-msgid "Set fill color"
-msgstr "Đặt màu tô"
-
-#: ../src/ui/widget/fill-style.cpp:379 ../src/ui/widget/fill-style.cpp:458
-#: ../src/ui/widget/paint-attribute.cpp:352
-msgid "Set stroke color"
-msgstr "Đặt màu nét"
-
-#: ../src/ui/widget/fill-style.cpp:449 ../src/ui/widget/paint-attribute.cpp:304
-#: ../src/ui/widget/selected-style.cpp:282
-msgid "Remove fill"
-msgstr "Bỏ tô"
-
-#: ../src/ui/widget/fill-style.cpp:449 ../src/ui/widget/paint-attribute.cpp:304
-#: ../src/ui/widget/selected-style.cpp:290
-msgid "Remove stroke"
-msgstr "Bỏ nét"
-
-#: ../src/ui/widget/fill-style.cpp:532 ../src/ui/widget/paint-attribute.cpp:394
-msgid "Set gradient on fill"
-msgstr "Đặt tô kín bằng dốc màu"
-
-#: ../src/ui/widget/fill-style.cpp:532 ../src/ui/widget/paint-attribute.cpp:394
-msgid "Set gradient on stroke"
-msgstr "Đặt dốc màu lên nét"
-
-#: ../src/ui/widget/fill-style.cpp:628 ../src/ui/widget/paint-attribute.cpp:406
-msgid "Set mesh on fill"
-msgstr "Đặt khung lưới vào vùng tô phủ kín"
-
-#: ../src/ui/widget/fill-style.cpp:628 ../src/ui/widget/paint-attribute.cpp:406
-msgid "Set mesh on stroke"
-msgstr "Đặt khung lưới trên nét"
-
-#: ../src/ui/widget/fill-style.cpp:748 ../src/ui/widget/paint-attribute.cpp:370
-#: ../src/ui/widget/paint-attribute.cpp:382
-msgid "Set pattern on fill"
-msgstr "Đặt hoa văn để tô phủ kín"
-
-#: ../src/ui/widget/fill-style.cpp:748 ../src/ui/widget/paint-attribute.cpp:370
-#: ../src/ui/widget/paint-attribute.cpp:382
-msgid "Set pattern on stroke"
-msgstr "Đặt hoa văn trên nét vẽ"
-
-# TRANSLATORS COMMENT: unset is a verb here
-#: ../src/ui/widget/fill-style.cpp:781 ../src/ui/widget/paint-attribute.cpp:467
-#: ../src/ui/widget/selected-style.cpp:67
-#: ../src/ui/widget/selected-style.cpp:298
-#: ../src/ui/widget/style-swatch.cpp:250
-msgid "Unset fill"
-msgstr "Bỏ tô phủ"
-
-#: ../src/ui/widget/fill-style.cpp:781 ../src/ui/widget/paint-attribute.cpp:467
-#: ../src/ui/widget/selected-style.cpp:68
-#: ../src/ui/widget/selected-style.cpp:314
-#: ../src/ui/widget/style-swatch.cpp:250
-msgid "Unset stroke"
-msgstr "Bỏ nét"
-
-# TRANSLATORS: An item in context menu on a colour in the swatches
-#: ../src/ui/widget/fill-style.cpp:790
-#, fuzzy
-#| msgid "Set fill"
-msgid "Set fill"
-msgstr "Đặt màu tô phủ kín"
-
-# TRANSLATORS: An item in context menu on a colour in the swatches
-#: ../src/ui/widget/fill-style.cpp:790
-#, fuzzy
-#| msgid "Set stroke"
-msgid "Set stroke"
-msgstr "Đặt nét"
 
 #: ../src/ui/widget/filter-effect-chooser.cpp:26
 #, fuzzy
@@ -38843,8 +39806,16 @@ msgstr "Phản quang"
 #: ../src/ui/widget/gradient-editor.cpp:301
 #, fuzzy
 #| msgid "Rename gradient"
+msgctxt "Undo"
 msgid "Rotate gradient"
 msgstr "Đổi tên dốc màu"
+
+#: ../src/ui/widget/gradient-editor.cpp:310
+#, fuzzy
+#| msgid "Reverse gradient"
+msgctxt "Undo"
+msgid "Reverse gradient"
+msgstr "Đảo ngược dốc màu"
 
 #: ../src/ui/widget/gradient-selector.cpp:63
 #: ../src/ui/widget/gradient-selector.cpp:187
@@ -38863,12 +39834,20 @@ msgstr "Xóa dốc màu không sử dụng đến"
 msgid "Edit gradient"
 msgstr "Biên soạn dốc màu"
 
+#: ../src/ui/widget/gradient-selector.cpp:152
+#: ../share/ui/dialog-swatches.glade:129
+msgid "Delete swatch"
+msgstr "Xóa màu mẫu"
+
 #: ../src/ui/widget/gradient-selector.cpp:176
 #: ../src/ui/widget/paint-selector.cpp:154
 msgid "Swatch"
 msgstr "Màu Mẫu"
 
 #: ../src/ui/widget/gradient-selector.cpp:210
+#, fuzzy
+#| msgid "Rename gradient"
+msgctxt "Undo"
 msgid "Rename gradient"
 msgstr "Đổi tên dốc màu"
 
@@ -38892,24 +39871,33 @@ msgstr "Đổi Kiểu Chữ"
 
 #: ../src/ui/widget/image-properties.cpp:74
 #, fuzzy
+msgctxt "Undo"
 msgid "Change image"
 msgstr "Đổi Kiểu Chữ"
 
 #: ../src/ui/widget/image-properties.cpp:88
+#, fuzzy
+#| msgid "Set image rendering option"
+msgctxt "Undo"
 msgid "Set image rendering option"
 msgstr "Đặt tùy chọn về kết xuất cho hình ảnh"
 
 #: ../src/ui/widget/image-properties.cpp:96
 #, fuzzy
+msgctxt "Undo"
 msgid "Preserve image aspect ratio"
 msgstr "Duy trì tỷ lệ tương quan"
 
 #: ../src/ui/widget/image-properties.cpp:145
 #, fuzzy
+msgctxt "Undo"
 msgid "Embed image"
 msgstr "Nhúng hình ảnh"
 
 #: ../src/ui/widget/image-properties.cpp:159
+#, fuzzy
+#| msgid "Set image DPI"
+msgctxt "Undo"
 msgid "Set image DPI"
 msgstr "Đặt DPI cho hình ảnh"
 
@@ -38946,18 +39934,30 @@ msgid "Lock or unlock current layer"
 msgstr "Khoá hoặc gỡ khóa tầng lớp hiện tại"
 
 #: ../src/ui/widget/layer-selector.cpp:208
+#, fuzzy
+#| msgid "Lock layer"
+msgctxt "Undo"
 msgid "Lock layer"
 msgstr "Khoá tầng lớp"
 
 #: ../src/ui/widget/layer-selector.cpp:208
+#, fuzzy
+#| msgid "Unlock layer"
+msgctxt "Undo"
 msgid "Unlock layer"
 msgstr "Gỡ khoá tầng lớp"
 
 #: ../src/ui/widget/layer-selector.cpp:217
+#, fuzzy
+#| msgid "Hide layer"
+msgctxt "Undo"
 msgid "Hide layer"
 msgstr "Ẩn giấu tầng lớp"
 
 #: ../src/ui/widget/layer-selector.cpp:217
+#, fuzzy
+#| msgid "Unhide layer"
+msgctxt "Undo"
 msgid "Unhide layer"
 msgstr "Hiện tầng lớp"
 
@@ -38971,6 +39971,9 @@ msgid "Other"
 msgstr "Cái khác"
 
 #: ../src/ui/widget/licensor.cpp:71
+#, fuzzy
+#| msgid "Document license updated"
+msgctxt "Undo"
 msgid "Document license updated"
 msgstr "Giấy phép tài liệu đã được cập nhật"
 
@@ -39048,14 +40051,6 @@ msgstr "Chọn độ bão hoà của màu"
 msgid "lock hue angles for colors set"
 msgstr ""
 
-#: ../src/ui/widget/object-composite-settings.cpp:124
-msgid "Change blur/blend filter"
-msgstr "Thay đổi bộ lọc nhòe mờ/pha trộn"
-
-#: ../src/ui/widget/object-composite-settings.cpp:185
-msgid "Change isolation"
-msgstr "Thay đổi tính biệt lập"
-
 #. TRANSLATORS: "US" is an abbreviation for United States.
 #: ../src/ui/widget/page-properties.cpp:55
 #, fuzzy
@@ -39079,6 +40074,10 @@ msgstr "Cái Khác"
 #: ../src/ui/widget/page-properties.cpp:150
 msgid "Border and shadow color"
 msgstr "Màu đường viền và bóng ngả"
+
+#: ../src/ui/widget/page-properties.cpp:151
+msgid "Desk color"
+msgstr "Màu của bàn làm việc"
 
 #: ../src/ui/widget/page-selector.cpp:32
 msgid "Move to previous page"
@@ -39107,120 +40106,245 @@ msgid "Stroke"
 msgstr "Nét"
 
 #: ../src/ui/widget/paint-attribute.cpp:98
+#, fuzzy
+#| msgid "Hide object"
+msgctxt "Undo"
 msgid "Hide object"
 msgstr "Ẩn giấu đối tượng"
 
 #: ../src/ui/widget/paint-attribute.cpp:98
+#, fuzzy
+#| msgid "Unhide object"
+msgctxt "Undo"
 msgid "Unhide object"
 msgstr "Hiển thị đối tượng"
 
 #: ../src/ui/widget/paint-attribute.cpp:219
-#: ../src/ui/widget/paint-attribute.cpp:228
+#: ../src/ui/widget/paint-attribute.cpp:231
 #, fuzzy
 #| msgid "Set mesh on fill"
+msgctxt "Undo"
 msgid "Set swatch on fill"
 msgstr "Đặt khung lưới vào vùng tô phủ kín"
 
 #: ../src/ui/widget/paint-attribute.cpp:219
-#: ../src/ui/widget/paint-attribute.cpp:228
+#: ../src/ui/widget/paint-attribute.cpp:231
 #, fuzzy
 #| msgid "Set mesh on stroke"
+msgctxt "Undo"
 msgid "Set swatch on stroke"
 msgstr "Đặt khung lưới trên nét"
 
 #: ../src/ui/widget/paint-attribute.cpp:224
 #: ../src/ui/widget/swatch-selector.cpp:64
+#, fuzzy
+#| msgid "Change swatch color"
+msgctxt "Undo"
 msgid "Change swatch color"
 msgstr "Đổi màu mẫu"
 
-#: ../src/ui/widget/paint-attribute.cpp:237
+#: ../src/ui/widget/paint-attribute.cpp:242
 #, fuzzy
+msgctxt "Undo"
 msgid "Rename swatch"
 msgstr "Màu Mẫu"
 
-#: ../src/ui/widget/paint-attribute.cpp:269 ../share/ui/paint-inherit.ui:57
+#: ../src/ui/widget/paint-attribute.cpp:274 ../share/ui/paint-inherit.ui:57
 #, fuzzy
 #| msgid "Fill Paint"
 msgid "Fill paint"
 msgstr "Sơn Tô Phủ"
 
-#: ../src/ui/widget/paint-attribute.cpp:269 ../share/ui/paint-inherit.ui:66
+#: ../src/ui/widget/paint-attribute.cpp:274 ../share/ui/paint-inherit.ui:66
 #, fuzzy
 #| msgid "Stroke _paint"
 msgid "Stroke paint"
 msgstr "_Nét viền"
 
-#: ../src/ui/widget/paint-attribute.cpp:280
+#: ../src/ui/widget/paint-attribute.cpp:285
 #, fuzzy
 #| msgid "Add filter"
 msgid "Add fill"
 msgstr "Thêm bộ lọc"
 
-#: ../src/ui/widget/paint-attribute.cpp:280
+#: ../src/ui/widget/paint-attribute.cpp:285
 #, fuzzy
 #| msgid "stroke"
 msgid "Add stroke"
 msgstr "nét vẽ"
 
-#: ../src/ui/widget/paint-attribute.cpp:281
+#: ../src/ui/widget/paint-attribute.cpp:286
 #, fuzzy
 #| msgctxt "Fill and stroke"
 #| msgid "No stroke"
 msgid "No stroke"
 msgstr "Không nét"
 
-#: ../src/ui/widget/paint-attribute.cpp:456
+#: ../src/ui/widget/paint-attribute.cpp:309
+#: ../src/ui/widget/selected-style.cpp:282
+#, fuzzy
+#| msgid "Remove fill"
+msgctxt "Undo"
+msgid "Remove fill"
+msgstr "Bỏ tô"
+
+#: ../src/ui/widget/paint-attribute.cpp:309
+#: ../src/ui/widget/selected-style.cpp:290
+#, fuzzy
+#| msgid "Remove stroke"
+msgctxt "Undo"
+msgid "Remove stroke"
+msgstr "Bỏ nét"
+
+#: ../src/ui/widget/paint-attribute.cpp:321
+#, fuzzy
+#| msgid "Change fill rule"
+msgctxt "Undo"
+msgid "Change fill rule"
+msgstr "Đổi quy tắc tô kín"
+
+#: ../src/ui/widget/paint-attribute.cpp:357
+#, fuzzy
+#| msgid "Set fill color"
+msgctxt "Undo"
+msgid "Set fill color"
+msgstr "Đặt màu tô"
+
+#: ../src/ui/widget/paint-attribute.cpp:357
+#, fuzzy
+#| msgid "Set stroke color"
+msgctxt "Undo"
+msgid "Set stroke color"
+msgstr "Đặt màu nét"
+
+#: ../src/ui/widget/paint-attribute.cpp:375
+#: ../src/ui/widget/paint-attribute.cpp:387
+#, fuzzy
+#| msgid "Set pattern on fill"
+msgctxt "Undo"
+msgid "Set pattern on fill"
+msgstr "Đặt hoa văn để tô phủ kín"
+
+#: ../src/ui/widget/paint-attribute.cpp:375
+#: ../src/ui/widget/paint-attribute.cpp:387
+#, fuzzy
+#| msgid "Set pattern on stroke"
+msgctxt "Undo"
+msgid "Set pattern on stroke"
+msgstr "Đặt hoa văn trên nét vẽ"
+
+#: ../src/ui/widget/paint-attribute.cpp:399
+#, fuzzy
+#| msgid "Set gradient on fill"
+msgctxt "Undo"
+msgid "Set gradient on fill"
+msgstr "Đặt tô kín bằng dốc màu"
+
+#: ../src/ui/widget/paint-attribute.cpp:399
+#, fuzzy
+#| msgid "Set gradient on stroke"
+msgctxt "Undo"
+msgid "Set gradient on stroke"
+msgstr "Đặt dốc màu lên nét"
+
+#: ../src/ui/widget/paint-attribute.cpp:411
+#, fuzzy
+#| msgid "Set mesh on fill"
+msgctxt "Undo"
+msgid "Set mesh on fill"
+msgstr "Đặt khung lưới vào vùng tô phủ kín"
+
+#: ../src/ui/widget/paint-attribute.cpp:411
+#, fuzzy
+#| msgid "Set mesh on stroke"
+msgctxt "Undo"
+msgid "Set mesh on stroke"
+msgstr "Đặt khung lưới trên nét"
+
+#: ../src/ui/widget/paint-attribute.cpp:461
 #, fuzzy
 #| msgid "Invert fill"
+msgctxt "Undo"
 msgid "Inherit fill"
 msgstr "Đảo vùng/màu tô"
 
-#: ../src/ui/widget/paint-attribute.cpp:456
+#: ../src/ui/widget/paint-attribute.cpp:461
 #, fuzzy
 #| msgid "Invert stroke"
+msgctxt "Undo"
 msgid "Inherit stroke"
 msgstr "Đảo nét"
 
-#: ../src/ui/widget/paint-attribute.cpp:492
+# TRANSLATORS COMMENT: unset is a verb here
+#: ../src/ui/widget/paint-attribute.cpp:472
+#: ../src/ui/widget/selected-style.cpp:298
+#, fuzzy
+#| msgid "Unset fill"
+msgctxt "Undo"
+msgid "Unset fill"
+msgstr "Bỏ tô phủ"
+
+#: ../src/ui/widget/paint-attribute.cpp:472
+#: ../src/ui/widget/selected-style.cpp:314
+#, fuzzy
+#| msgid "Unset stroke"
+msgctxt "Undo"
+msgid "Unset stroke"
+msgstr "Bỏ nét"
+
+#: ../src/ui/widget/paint-attribute.cpp:497
 #, fuzzy
 #| msgid "Fill opacity:"
+msgctxt "Undo"
 msgid "Set fill opacity"
 msgstr "Độ đục của màu tô phủ:"
 
-#: ../src/ui/widget/paint-attribute.cpp:492
+#: ../src/ui/widget/paint-attribute.cpp:497
 #, fuzzy
 #| msgid "Stroke opacity:"
+msgctxt "Undo"
 msgid "Set stroke opacity"
 msgstr "Độ đục của nét:"
 
-#: ../src/ui/widget/paint-attribute.cpp:628
+#: ../src/ui/widget/paint-attribute.cpp:633
 #, fuzzy
 #| msgid "Set markers"
+msgctxt "Undo"
 msgid "Set marker"
 msgstr "Đặt dấu hiệu"
 
-#: ../src/ui/widget/paint-attribute.cpp:660
+#: ../src/ui/widget/paint-attribute.cpp:665
 #: ../src/ui/widget/stroke-style.cpp:985
+#, fuzzy
+#| msgid "Set stroke width"
+msgctxt "Undo"
 msgid "Set stroke width"
 msgstr "Đặt chiều rộng nét vẽ"
 
-#: ../src/ui/widget/paint-attribute.cpp:674
+#: ../src/ui/widget/paint-attribute.cpp:679
 #, fuzzy
 #| msgid "Set stroke width"
+msgctxt "Undo"
 msgid "Set stroke unit"
 msgstr "Đặt chiều rộng nét vẽ"
 
-#: ../src/ui/widget/paint-attribute.cpp:696
+#: ../src/ui/widget/paint-attribute.cpp:701
 #: ../src/ui/widget/stroke-style.cpp:1098
+#, fuzzy
+#| msgid "Set stroke style"
+msgctxt "Undo"
 msgid "Set stroke style"
 msgstr "Đặt kiểu nét vẽ"
 
-#: ../src/ui/widget/paint-attribute.cpp:704
+#: ../src/ui/widget/paint-attribute.cpp:709
 #: ../src/ui/widget/stroke-style.cpp:1049
+#, fuzzy
+#| msgid "Set stroke miter"
+msgctxt "Undo"
 msgid "Set stroke miter"
 msgstr "Đặt góc cắt ở nét vẽ"
 
-#: ../src/ui/widget/paint-attribute.cpp:710
+#: ../src/ui/widget/paint-attribute.cpp:715
 #: ../src/ui/widget/selected-style.cpp:903
 #: ../src/ui/widget/stroke-style.cpp:257 ../src/ui/widget/style-swatch.cpp:259
 #: ../src/ui/widget/style-swatch.cpp:262
@@ -39228,31 +40352,36 @@ msgid "Hairline"
 msgstr "(nét mảnh)"
 
 # TRANSLATORS: An item in context menu on a colour in the swatches
-#: ../src/ui/widget/paint-attribute.cpp:758
+#: ../src/ui/widget/paint-attribute.cpp:763
 #, fuzzy
 #| msgid "Set stroke dash"
+msgctxt "Undo"
 msgid "Set stroke dash pattern"
 msgstr "Đặt dấu gạch ở nét vẽ"
 
-#: ../src/ui/widget/paint-attribute.cpp:787
+#: ../src/ui/widget/paint-attribute.cpp:792
 #, fuzzy
 #| msgid "Global opacity"
+msgctxt "Undo"
 msgid "Clear opacity"
 msgstr "Độ đục toàn cầu"
 
-#: ../src/ui/widget/paint-attribute.cpp:787
+#: ../src/ui/widget/paint-attribute.cpp:792
 #, fuzzy
 #| msgid "Stroke opacity:"
+msgctxt "Undo"
 msgid "Set opacity"
 msgstr "Độ đục của nét:"
 
-#: ../src/ui/widget/paint-attribute.cpp:804
+#: ../src/ui/widget/paint-attribute.cpp:809
 #, fuzzy
+msgctxt "Undo"
 msgid "Clear blending mode"
 msgstr "Thay đổi bộ lọc nhòe mờ/pha trộn"
 
-#: ../src/ui/widget/paint-attribute.cpp:804
+#: ../src/ui/widget/paint-attribute.cpp:809
 #, fuzzy
+msgctxt "Undo"
 msgid "Set blending mode"
 msgstr "Thay đổi bộ lọc nhòe mờ/pha trộn"
 
@@ -39536,6 +40665,7 @@ msgstr ""
 #: ../src/ui/widget/recolor-art.cpp:247
 #, fuzzy
 #| msgid "Change gradient stop color"
+msgctxt "Undo"
 msgid "Change item color"
 msgstr "Đổi màu của mốc dừng trong dốc màu"
 
@@ -39547,15 +40677,18 @@ msgstr "<b>Màu phẳng</b>"
 
 #: ../src/ui/widget/recolor-art.cpp:429
 #, fuzzy
-#| msgid "Change swatch color"
-msgid "changed Item color"
-msgstr "Đổi màu mẫu"
-
-#: ../src/ui/widget/recolor-art.cpp:429
-#, fuzzy
 #| msgid "Remove item"
+msgctxt "Undo"
 msgid "Recolor items"
 msgstr "Loại bỏ mục"
+
+#: ../src/ui/widget/registered-widget.cpp:452
+#: ../src/ui/widget/registered-widget.cpp:463
+#, fuzzy
+#| msgid "Document cleanup"
+msgctxt "Undo"
+msgid "Document color changed"
+msgstr "Dọn dẹp tài liệu"
 
 #: ../src/ui/widget/registered-widget.cpp:615
 msgid "Distance:"
@@ -39630,6 +40763,15 @@ msgstr "Không có nét vẽ, nhấp chuột giữa cho nét đen"
 #: ../src/ui/widget/selected-style.cpp:68 ../src/ui/widget/style-swatch.cpp:248
 msgid "<b>Unset</b>"
 msgstr "<b>Bỏ Thiết Lập</b>"
+
+# TRANSLATORS COMMENT: unset is a verb here
+#: ../src/ui/widget/selected-style.cpp:67 ../src/ui/widget/style-swatch.cpp:250
+msgid "Unset fill"
+msgstr "Bỏ tô phủ"
+
+#: ../src/ui/widget/selected-style.cpp:68 ../src/ui/widget/style-swatch.cpp:250
+msgid "Unset stroke"
+msgstr "Bỏ nét"
 
 #: ../src/ui/widget/selected-style.cpp:69
 #: ../src/ui/widget/selected-style.cpp:70
@@ -39721,54 +40863,93 @@ msgstr "Tô Phủ:"
 
 #: ../src/ui/widget/selected-style.cpp:322
 #: ../src/ui/widget/selected-style.cpp:330
+#, fuzzy
+#| msgid "Make fill opaque"
+msgctxt "Undo"
 msgid "Make fill opaque"
 msgstr "Làm cho vùng tô phủ đục"
 
 #: ../src/ui/widget/selected-style.cpp:339
+#, fuzzy
+#| msgid "Apply last set color to fill"
+msgctxt "Undo"
 msgid "Apply last set color to fill"
 msgstr "Áp dụng màu đặt trước đây thành màu tô"
 
 #: ../src/ui/widget/selected-style.cpp:348
+#, fuzzy
+#| msgid "Apply last set color to stroke"
+msgctxt "Undo"
 msgid "Apply last set color to stroke"
 msgstr "Áp dụng màu đặt trước đây thành màu nét"
 
 #: ../src/ui/widget/selected-style.cpp:356
+#, fuzzy
+#| msgid "Apply last selected color to fill"
+msgctxt "Undo"
 msgid "Apply last selected color to fill"
 msgstr "Áp dụng màu chọn trước đây thành màu tô"
 
 #: ../src/ui/widget/selected-style.cpp:364
+#, fuzzy
+#| msgid "Apply last selected color to stroke"
+msgctxt "Undo"
 msgid "Apply last selected color to stroke"
 msgstr "Áp dụng màu chọn trước đây thành màu nét"
 
 #: ../src/ui/widget/selected-style.cpp:381
+#, fuzzy
+#| msgid "Invert fill"
+msgctxt "Undo"
 msgid "Invert fill"
 msgstr "Đảo vùng/màu tô"
 
 #: ../src/ui/widget/selected-style.cpp:396
+#, fuzzy
+#| msgid "Invert stroke"
+msgctxt "Undo"
 msgid "Invert stroke"
 msgstr "Đảo nét"
 
 #: ../src/ui/widget/selected-style.cpp:405
+#, fuzzy
+#| msgid "White fill"
+msgctxt "Undo"
 msgid "White fill"
 msgstr "Tô phủ màu trắng"
 
 #: ../src/ui/widget/selected-style.cpp:414
+#, fuzzy
+#| msgid "White stroke"
+msgctxt "Undo"
 msgid "White stroke"
 msgstr "Nét màu trắng"
 
 #: ../src/ui/widget/selected-style.cpp:423
+#, fuzzy
+#| msgid "Black fill"
+msgctxt "Undo"
 msgid "Black fill"
 msgstr "Tô phủ màu đen"
 
 #: ../src/ui/widget/selected-style.cpp:432
+#, fuzzy
+#| msgid "Black stroke"
+msgctxt "Undo"
 msgid "Black stroke"
 msgstr "Nét màu đen"
 
 #: ../src/ui/widget/selected-style.cpp:472
+#, fuzzy
+#| msgid "Paste fill"
+msgctxt "Undo"
 msgid "Paste fill"
 msgstr "Dán tô phủ kín"
 
 #: ../src/ui/widget/selected-style.cpp:472
+#, fuzzy
+#| msgid "Paste stroke"
+msgctxt "Undo"
 msgid "Paste stroke"
 msgstr "Dán nét"
 
@@ -39860,6 +41041,9 @@ msgid "<b>Stroke Width</b>"
 msgstr "Chiều rộng nét"
 
 #: ../src/ui/widget/selected-style.cpp:706
+#, fuzzy
+#| msgid "Change stroke width"
+msgctxt "Undo"
 msgid "Change stroke width"
 msgstr "Đổi chiều rộng nét"
 
@@ -39921,6 +41105,10 @@ msgid "100% (Opaque)"
 msgstr "100% (đục)"
 
 #: ../src/ui/widget/selected-style.cpp:1043
+#: ../src/ui/widget/selected-style.cpp:1093
+#, fuzzy
+#| msgid "Adjust alpha"
+msgctxt "Undo"
 msgid "Adjust alpha"
 msgstr "Điều chỉnh alpha"
 
@@ -39937,6 +41125,10 @@ msgstr ""
 "màu"
 
 #: ../src/ui/widget/selected-style.cpp:1050
+#: ../src/ui/widget/selected-style.cpp:1096
+#, fuzzy
+#| msgid "Adjust saturation"
+msgctxt "Undo"
 msgid "Adjust saturation"
 msgstr "Điều chỉnh độ bão hòa"
 
@@ -39952,6 +41144,10 @@ msgstr ""
 "điều chỉnh alpha, không sử dụng phím bổ trợ để điều chỉnh sắc thái của màu"
 
 #: ../src/ui/widget/selected-style.cpp:1057
+#: ../src/ui/widget/selected-style.cpp:1099
+#, fuzzy
+#| msgid "Adjust lightness"
+msgctxt "Undo"
 msgid "Adjust lightness"
 msgstr "Điều chỉnh độ sáng"
 
@@ -39967,6 +41163,10 @@ msgstr ""
 "chỉnh alpha, không sử dụng phím bổ trợ để điều chỉnh sắc thái của màu"
 
 #: ../src/ui/widget/selected-style.cpp:1064
+#: ../src/ui/widget/selected-style.cpp:1102
+#, fuzzy
+#| msgid "Adjust hue"
+msgctxt "Undo"
 msgid "Adjust hue"
 msgstr "Điều chỉnh sắc thái của màu"
 
@@ -39983,6 +41183,9 @@ msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:1167
 #: ../src/ui/widget/selected-style.cpp:1179
+#, fuzzy
+#| msgid "Adjust stroke width"
+msgctxt "Undo"
 msgid "Adjust stroke width"
 msgstr "Điều chỉnh chiều rộng nét"
 
@@ -40101,16 +41304,23 @@ msgid "End Markers are drawn on the last node of a path or shape"
 msgstr "Dấu hiệu cuối được vẽ trên nút cuối cùng của đường dẫn hoặc hình dạng"
 
 #: ../src/ui/widget/stroke-style.cpp:589
+#, fuzzy
+#| msgid "Set markers"
+msgctxt "Undo"
 msgid "Set markers"
 msgstr "Đặt dấu hiệu"
 
 #: ../src/ui/widget/stroke-style.cpp:637
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove hairline stroke"
 msgstr "Bỏ nét"
 
 # TRANSLATORS: An item in context menu on a colour in the swatches
 #: ../src/ui/widget/stroke-style.cpp:1027
+#, fuzzy
+#| msgid "Set stroke dash"
+msgctxt "Undo"
 msgid "Set stroke dash"
 msgstr "Đặt dấu gạch ở nét vẽ"
 
@@ -40229,12 +41439,14 @@ msgstr "Vị trí kết thúc của vuốt thon"
 
 #: ../src/ui/widget/swatch-editor.cpp:53
 #, fuzzy
+msgctxt "Undo"
 msgid "Removed unused swatches"
 msgstr "Loại bỏ ID không sử dụng"
 
-#: ../src/ui/widget/swatch-editor.cpp:417 ../share/ui/dialog-swatches.glade:138
+#: ../src/ui/widget/swatch-editor.cpp:417
 #, fuzzy
 #| msgid "Import Pages"
+msgctxt "Undo"
 msgid "Import swatches"
 msgstr "Nhập Khẩu các Trang"
 
@@ -40273,10 +41485,6 @@ msgstr "Tài Liệu Mới"
 #| msgid "User templates:"
 msgid "<new template>"
 msgstr "Các bản mẫu của người dùng:"
-
-#: ../src/ui/widget/textpath-popover.cpp:61
-msgid "Update textpath startOffset"
-msgstr ""
 
 #: ../src/util/font-collections.h:35
 msgid "Recently Used Fonts"
@@ -41077,14 +42285,23 @@ msgstr ""
 "không sử dụng)"
 
 #: ../src/vanishing-point.cpp:113
+#, fuzzy
+#| msgid "Split vanishing points"
+msgctxt "Undo"
 msgid "Split vanishing points"
 msgstr "Tách phân điểm ảo"
 
 #: ../src/vanishing-point.cpp:159
+#, fuzzy
+#| msgid "Merge vanishing points"
+msgctxt "Undo"
 msgid "Merge vanishing points"
 msgstr "Hội nhập các điểm ảo"
 
 #: ../src/vanishing-point.cpp:226
+#, fuzzy
+#| msgid "3D box: Move vanishing point"
+msgctxt "Undo"
 msgid "3D box: Move vanishing point"
 msgstr "Hình hộp 3D: Di chuyển điểm ảo"
 
@@ -41125,6 +42342,9 @@ msgstr[0] ""
 "với <b>Shift</b> để tách biệt"
 
 #: ../src/widgets/sp-attribute-widget.cpp:222
+#, fuzzy
+#| msgid "Set attribute"
+msgctxt "Undo"
 msgid "Set attribute"
 msgstr "Đặt thuộc tính"
 
@@ -41644,6 +42864,12 @@ msgstr "Lấy màu tô từ bảng màu"
 msgid "New swatch"
 msgstr "Màu Mẫu"
 
+#: ../share/ui/dialog-swatches.glade:138
+#, fuzzy
+#| msgid "Import Pages"
+msgid "Import swatches"
+msgstr "Nhập Khẩu các Trang"
+
 #: ../share/ui/dialog-swatches.glade:151
 #, fuzzy
 msgid "Show colors with names"
@@ -42084,6 +43310,10 @@ msgstr "Nút văn bản mới"
 #: ../share/ui/dialog-xml.glade:52
 msgid "Duplicate node"
 msgstr "Nhân đôi nút"
+
+#: ../share/ui/dialog-xml.glade:61
+msgid "Delete node"
+msgstr "Xoá nút"
 
 #: ../share/ui/dialog-xml.glade:70
 msgid "Unindent node"
@@ -42800,6 +44030,10 @@ msgstr "Định hướng dọc theo đường dẫn"
 msgid "Fixed specified angle"
 msgstr "Góc chỉ định trước"
 
+#: ../share/ui/marker-popup.glade:290
+msgid "Flip marker horizontally"
+msgstr "Lật đảo dấu hiệu theo chiều ngang"
+
 #: ../share/ui/marker-popup.glade:300
 #, fuzzy
 #| msgid "Fixed angle:"
@@ -43278,6 +44512,11 @@ msgstr "Hiển thị toàn bộ các tầng lớp"
 msgid "Show the big page labels below the page border."
 msgstr "Di chuyển thứ tự trang về phía trước"
 
+#: ../share/ui/page-properties.glade:876
+#, fuzzy
+msgid "Clip to page"
+msgstr "Canh hàng vào trang:"
+
 #: ../share/ui/page-properties.glade:878
 msgid "Anything that is not on a page will not be displayed"
 msgstr ""
@@ -43444,6 +44683,18 @@ msgstr "Canh hàng các cạnh của đối tượng vào cạnh đáy của neo
 #, fuzzy
 msgid "Align text anchors vertically"
 msgstr "Phân bổ các nút theo chiều dọc"
+
+#: ../share/ui/align-and-distribute.ui:413
+msgid "Align"
+msgstr "Canh Hàng"
+
+#: ../share/ui/align-and-distribute.ui:635
+msgid "Distribute"
+msgstr "Phân Bổ"
+
+#: ../share/ui/align-and-distribute.ui:777
+msgid "Rearrange"
+msgstr "Bố Trí Lại"
 
 #: ../share/ui/align-and-distribute.ui:801
 #, fuzzy
@@ -44140,6 +45391,14 @@ msgstr "Hạ Xuống"
 msgid "Lower to _Bottom"
 msgstr "Hạ Xuống Đáy"
 
+#: ../share/ui/menus.ui:904
+msgid "Rotate 90° CW"
+msgstr "Xoay Chiều 90º THUẬN KĐH"
+
+#: ../share/ui/menus.ui:910
+msgid "Rotate 90° CCW"
+msgstr "Xoay Chiều 90º NGHỊCH KĐH"
+
 #: ../share/ui/menus.ui:916
 msgid "Flip _Horizontal"
 msgstr "Lật Ngang"
@@ -44477,6 +45736,16 @@ msgstr "bộ lọc"
 #| msgid "Edit profile"
 msgid "Edit filter"
 msgstr "Biên soạn hồ sơ"
+
+#: ../share/ui/object-properties.ui:333 ../share/ui/paint-attribute.ui:164
+msgid "Remove filter"
+msgstr "Loại bỏ bộ lọc"
+
+#: ../share/ui/object-properties.ui:341 ../share/ui/paint-attribute.ui:172
+#, fuzzy
+#| msgid "Add filter"
+msgid "Add blur filter"
+msgstr "Thêm bộ lọc"
 
 #. Title for "Live path effects". It should be kept short or else it will push content.
 #: ../share/ui/object-properties.ui:355
@@ -44960,6 +46229,14 @@ msgstr "Canh Hàng Và Phân Bổ..."
 #| msgid "Preferences"
 msgid "Preferences..."
 msgstr "Cấu hình"
+
+#: ../share/ui/toolbar-connector.ui:30
+msgid "Make connectors avoid selected objects"
+msgstr "Làm cho đường nối tránh né các đối tượng đã chọn"
+
+#: ../share/ui/toolbar-connector.ui:45
+msgid "Make connectors ignore selected objects"
+msgstr "Làm cho đường nối bỏ qua các đối tượng đã chọn"
 
 #: ../share/ui/toolbar-connector.ui:60
 msgid "Make connector orthogonal or polyline"
@@ -57068,6 +58345,254 @@ msgstr "Một nửa chiều cao của phông chữ"
 msgid "Percentage"
 msgstr "Phần trăm"
 
+#~ msgid "Change gradient stop color"
+#~ msgstr "Đổi màu của mốc dừng trong dốc màu"
+
+#~ msgid "Invert gradient colors"
+#~ msgstr "Đảo ngược màu của dốc màu"
+
+#~ msgid "Fixup broken links"
+#~ msgstr "Sửa chữa các liên kết bị hỏng"
+
+#~ msgid "Change bool parameter"
+#~ msgstr "Đổi tham số bool (đúng/sai)"
+
+#~ msgid "Change color button parameter"
+#~ msgstr "Đổi tham số nút màu"
+
+#~ msgid "Change enumeration parameter"
+#~ msgstr "Đổi tham số liệt kê"
+
+#~ msgid "Change font button parameter"
+#~ msgstr "Đổi tham số nút phông"
+
+#~ msgid "Change point parameter"
+#~ msgstr "Đổi tham số điểm"
+
+#~ msgid "Change random parameter"
+#~ msgstr "Đổi tham số ngẫu nhiên"
+
+#, fuzzy
+#~| msgid "Bump"
+#~ msgid "up"
+#~ msgstr "Gồ Ghề"
+
+#, fuzzy
+#~| msgid "Kern down"
+#~ msgid "down"
+#~ msgstr "Chỉnh phân khoảng giữa các ký tự xuống dưới"
+
+#~ msgid "Change text parameter"
+#~ msgstr "Sửa đổi tham số văn bản"
+
+#~ msgid "Change togglebutton parameter"
+#~ msgstr "Sửa đổi tham số nút bật/tắt"
+
+#~ msgid "Change vector parameter"
+#~ msgstr "Sửa đổi tham số vector"
+
+#~ msgid "Change unit parameter"
+#~ msgstr "Sửa đổi tham số đơn vị"
+
+#~ msgid "Toggle vanishing point"
+#~ msgstr "Bật/tắt các điểm ảo (điểm biến mất)"
+
+#~ msgid "Toggle multiple vanishing points"
+#~ msgstr "Bật/tắt nhiều điểm ảo (điểm biến mất)"
+
+#~ msgid "Set marker orientation"
+#~ msgstr "Đặt chiều hướng dấu hiệu"
+
+#~ msgid "Set marker size"
+#~ msgstr "Đặt kích thước dấu hiệu"
+
+#~ msgid "Set marker scale with stroke"
+#~ msgstr "Đặt tỷ lệ dấu hiệu với nét"
+
+#~ msgid "Set marker offset"
+#~ msgstr "Đặt dịch chuyển dấu hiệu"
+
+#~ msgid "Set marker uniform scaling"
+#~ msgstr "Đặt tỷ lệ dấu hiệu đồng đều"
+
+#, fuzzy
+#~| msgid "Stroke opacity:"
+#~ msgid "Set marker opacity"
+#~ msgstr "Độ đục của nét:"
+
+# TRANSLATORS: "Raise" means "to raise an object" in the undo history
+#~ msgctxt "Undo action"
+#~ msgid "Raise"
+#~ msgstr "Nâng lên"
+
+# TRANSLATORS: "Lower" means "to lower an object" in the undo history
+#~ msgctxt "Undo action"
+#~ msgid "Lower"
+#~ msgstr "Hạ xuống"
+
+#~ msgctxt "Action"
+#~ msgid "Clone"
+#~ msgstr "Rập Khuôn"
+
+# Động từ.
+#~ msgid "Grow"
+#~ msgstr "Tăng"
+
+#~ msgid "Shrink"
+#~ msgstr "Giảm"
+
+#, fuzzy
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Duplicate node"
+#~ msgstr "Nhân đôi nút"
+
+#, fuzzy
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Delete node"
+#~ msgstr "Xoá nút"
+
+#, fuzzy
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Raise node"
+#~ msgstr "Nâng nút lên"
+
+#, fuzzy
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Lower node"
+#~ msgstr "Hạ nút xuống"
+
+#, fuzzy
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Indent node"
+#~ msgstr "Thụt lề nút"
+
+#, fuzzy
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Unindent node"
+#~ msgstr "Bỏ thụt lề nút"
+
+#~ msgid "Retract handles"
+#~ msgstr "Rút các tay cầm lại"
+
+#~ msgid "Make segments curves"
+#~ msgstr "Làm cho các phân đoạn cong"
+
+#~ msgid "Add nodes"
+#~ msgstr "Thêm các nút"
+
+#~ msgid "Add extremum nodes"
+#~ msgstr "Thêm các nút cực đoan"
+
+#~ msgid "Duplicate nodes"
+#~ msgstr "Nhân đôi nút"
+
+#~ msgid "Copy nodes"
+#~ msgstr "Sao chép nút"
+
+#~ msgid "Join nodes"
+#~ msgstr "Nối nút"
+
+#~ msgid "Break nodes"
+#~ msgstr "Bẻ gãy các nút"
+
+#~ msgid "Delete nodes"
+#~ msgstr "Xoá nút"
+
+#~ msgid "Move nodes"
+#~ msgstr "Di chuyển nút"
+
+#~ msgid "Move nodes horizontally"
+#~ msgstr "Di chuyển nút theo chiều ngang"
+
+#~ msgid "Move nodes vertically"
+#~ msgstr "Di chuyển nút theo chiều dọc"
+
+#~ msgid "Rotate nodes"
+#~ msgstr "Xoay chiều nút"
+
+#~ msgid "Scale nodes uniformly"
+#~ msgstr "Đổi tỷ lệ nút đồng đều"
+
+#~ msgid "Scale nodes"
+#~ msgstr "Đổi tỷ lệ nút"
+
+#~ msgid "Scale nodes horizontally"
+#~ msgstr "Đổi tỷ lệ các nút theo chiều ngang"
+
+#~ msgid "Scale nodes vertically"
+#~ msgstr "Đổi tỷ lệ các nút theo chiều dọc"
+
+#~ msgid "Skew nodes horizontally"
+#~ msgstr "Xô nghiêng nút theo chiều ngang"
+
+#~ msgid "Skew nodes vertically"
+#~ msgstr "Xô nghiêng nút theo chiều dọc"
+
+#~ msgid "Flip nodes horizontally"
+#~ msgstr "Đảo lật nút theo chiều ngang"
+
+#~ msgid "Flip nodes vertically"
+#~ msgstr "Đảo lật nút theo chiều dọc"
+
+#~ msgid "Add node"
+#~ msgstr "Thêm nút"
+
+#~ msgid "Scale handle"
+#~ msgstr "Đổi tỷ lệ tay cầm"
+
+#~ msgid "Rotate handle"
+#~ msgstr "Xoay chiều tay cầm"
+
+#~ msgid "Cycle node type"
+#~ msgstr "Luân chuyển kiểu nút"
+
+#~ msgid "Drag handle"
+#~ msgstr "Kéo rê tay cầm"
+
+#~ msgid "Retract handle"
+#~ msgstr "Rút tay cầm lại"
+
+#~ msgid "3D Box: Change perspective (angle of infinite axis)"
+#~ msgstr "Hộp 3D: Đổi phối cảnh xa gần (góc của trục vô hạn)"
+
+#~ msgid "Set connector type: orthogonal"
+#~ msgstr "Đặt kiểu đường nối: trực giao"
+
+#~ msgid "Set connector type: polyline"
+#~ msgstr "Đặt kiểu đường nối: đa cạnh"
+
+#~ msgid "Change connector curvature"
+#~ msgstr "Đặt kiểu đường nối: uốn cong"
+
+#~ msgid "Change connector spacing"
+#~ msgstr "Đổi khoảng cách đường nối"
+
+#~ msgid "Arrange connector network"
+#~ msgstr "Bố trí mạng lưới đường nối"
+
+# TRANSLATORS: An item in context menu on a colour in the swatches
+#, fuzzy
+#~| msgid "Set fill"
+#~ msgid "Set fill"
+#~ msgstr "Đặt màu tô phủ kín"
+
+# TRANSLATORS: An item in context menu on a colour in the swatches
+#, fuzzy
+#~| msgid "Set stroke"
+#~ msgid "Set stroke"
+#~ msgstr "Đặt nét"
+
+#~ msgid "Change blur/blend filter"
+#~ msgstr "Thay đổi bộ lọc nhòe mờ/pha trộn"
+
+#~ msgid "Change isolation"
+#~ msgstr "Thay đổi tính biệt lập"
+
+#, fuzzy
+#~| msgid "Change swatch color"
+#~ msgid "changed Item color"
+#~ msgstr "Đổi màu mẫu"
+
 #, fuzzy
 #~| msgid "Effects"
 #~ msgid "All Effects"
@@ -58083,9 +59608,6 @@ msgstr "Phần trăm"
 #~ "Hiệu ứng đường dẫn \"hiển thị tay cầm\" sẽ loại bỏ bất kỳ kiểu tùy chỉnh "
 #~ "nào trên đối tượng bạn đang áp dụng. Nếu đây không phải là điều bạn muốn "
 #~ "thì hãy nhấp vào Hủy."
-
-#~ msgid "Move item down"
-#~ msgstr "Di chuyển mục xuống"
 
 #~ msgid "(invalid UTF-8 string)"
 #~ msgstr "(dòng chữ UTF-8 không hợp lệ)"

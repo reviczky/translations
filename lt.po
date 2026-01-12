@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-01-05 01:26+0000\n"
+"POT-Creation-Date: 2026-01-12 01:26+0000\n"
 "PO-Revision-Date: 2009-08-12 15:54+0300\n"
 "Last-Translator: Domas Jokubauskis <domasj@gmail.com>\n"
 "Language-Team: Lithuanian\n"
@@ -7830,19 +7830,22 @@ msgid "Show or hide all dialogs"
 msgstr "Parodyti ar paslėpti vieną ar kitą dialogą"
 
 #: ../src/actions/actions-edit-document.cpp:59
-#: ../src/actions/actions-edit-document.cpp:96
 #: ../src/selection-chemistry.cpp:4230
+#, fuzzy
+#| msgid "Fit Page to Drawing"
+msgctxt "Undo"
 msgid "Fit Page to Drawing"
 msgstr "Priderinti puslapį prie piešinio"
 
 #: ../src/actions/actions-edit-document.cpp:70
 #, fuzzy
+msgctxt "Undo"
 msgid "Changed default display unit"
 msgstr "Neįvardintas dokumentas %d"
 
 #: ../src/actions/actions-edit-document.cpp:79
-#: ../share/ui/page-properties.glade:876
 #, fuzzy
+msgctxt "Undo"
 msgid "Clip to page"
 msgstr "Lygiuoti viršus"
 
@@ -7853,7 +7856,7 @@ msgctxt "Action Section"
 msgid "Edit Document"
 msgstr "Išsaugoti dokumentą"
 
-#: ../src/actions/actions-edit-document.cpp:92 ../src/object/sp-guide.cpp:289
+#: ../src/actions/actions-edit-document.cpp:92
 #, fuzzy
 msgid "Create Guides Around the Current Page"
 msgstr "Gairės aplink puslapį"
@@ -7884,8 +7887,7 @@ msgstr "Atrakinti visus"
 msgid "Toggle visibility of all guides in the document"
 msgstr "Šalinti visus objektus iš dokumento"
 
-#: ../src/actions/actions-edit-document.cpp:95 ../src/object/sp-guide.cpp:301
-#: ../share/ui/menus.ui:345
+#: ../src/actions/actions-edit-document.cpp:95 ../share/ui/menus.ui:345
 #, fuzzy
 msgid "Delete All Guides"
 msgstr "Gairės pašalinimas"
@@ -7894,6 +7896,10 @@ msgstr "Gairės pašalinimas"
 #, fuzzy
 msgid "Delete all the guides in the document"
 msgstr "Šalinti visus objektus iš dokumento"
+
+#: ../src/actions/actions-edit-document.cpp:96
+msgid "Fit Page to Drawing"
+msgstr "Priderinti puslapį prie piešinio"
 
 #: ../src/actions/actions-edit-document.cpp:96
 msgid "Fit the page to the drawing"
@@ -7925,7 +7931,7 @@ msgid "Edit"
 msgstr "Keis_ti"
 
 #: ../src/actions/actions-edit-window.cpp:65
-#: ../src/selection-chemistry.cpp:1297 ../share/ui/toolbar-commands.ui:223
+#: ../share/ui/toolbar-commands.ui:223
 msgid "Paste"
 msgstr "Įklijuoti"
 
@@ -7956,8 +7962,9 @@ msgstr "Įklijuoti plotį atskirai"
 msgid "Show next editable path effect parameter"
 msgstr "Įklijuoti plotį atskirai"
 
-#: ../src/actions/actions-edit.cpp:164 ../src/actions/actions-edit.cpp:313
+#: ../src/actions/actions-edit.cpp:164
 #, fuzzy
+msgctxt "Undo"
 msgid "Duplicate and Transform"
 msgstr "Elemento dubliavimas"
 
@@ -8092,7 +8099,6 @@ msgstr ""
 "objekto aukštį"
 
 #: ../src/actions/actions-edit.cpp:312 ../src/filter-enums.cpp:96
-#: ../src/selection-chemistry.cpp:597 ../src/selection-chemistry.cpp:601
 #: ../share/ui/dialog-livepatheffect-item.glade:7
 #: ../share/ui/toolbar-commands.ui:327
 msgid "Duplicate"
@@ -8101,6 +8107,11 @@ msgstr "Dubliuoti"
 #: ../src/actions/actions-edit.cpp:312
 msgid "Duplicate Selected Objects"
 msgstr "Dubliuoti pažymėtus objektus"
+
+#: ../src/actions/actions-edit.cpp:313
+#, fuzzy
+msgid "Duplicate and Transform"
+msgstr "Elemento dubliavimas"
 
 #: ../src/actions/actions-edit.cpp:313
 #, fuzzy
@@ -8165,8 +8176,7 @@ msgid ""
 "selected path"
 msgstr ""
 
-#: ../src/actions/actions-edit.cpp:320 ../src/selection-chemistry.cpp:379
-#: ../src/ui/dialog/color-item.cpp:369 ../src/ui/tools/text-tool.cpp:912
+#: ../src/actions/actions-edit.cpp:320 ../src/ui/dialog/color-item.cpp:369
 msgid "Delete"
 msgstr "Šalinimas"
 
@@ -8208,12 +8218,12 @@ msgstr "Nuimti nuo pažymėjimo filtrą"
 msgid "Swap fill and stroke"
 msgstr "Sukeitsi užpildą ir liniją"
 
-#: ../src/actions/actions-edit.cpp:324 ../src/selection-chemistry.cpp:4076
+#: ../src/actions/actions-edit.cpp:324
 #, fuzzy
 msgid "Swap fill and stroke of an object"
 msgstr "Sukeitsi užpildą ir liniją"
 
-#: ../src/actions/actions-edit.cpp:325 ../src/selection-chemistry.cpp:4005
+#: ../src/actions/actions-edit.cpp:325
 msgid "Fit Page to Selection"
 msgstr "Priderinti puslapį prie pažymėjimo"
 
@@ -8221,8 +8231,7 @@ msgstr "Priderinti puslapį prie pažymėjimo"
 msgid "Fit the page to the current selection"
 msgstr "Priderinti puslapio dydį prie dabar pažymėtų objektų"
 
-#: ../src/actions/actions-edit.cpp:326 ../src/selection-chemistry.cpp:3695
-#: ../src/ui/widget/color-notebook.cpp:175
+#: ../src/actions/actions-edit.cpp:326 ../src/ui/widget/color-notebook.cpp:175
 msgid "Chameleon Fill"
 msgstr ""
 
@@ -8336,6 +8345,13 @@ msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
 
+#: ../src/actions/actions-element-image.cpp:193
+#, fuzzy
+#| msgid "Images"
+msgctxt "Undo"
+msgid "Crop Images"
+msgstr "Grafiniai vaizdai"
+
 #: ../src/actions/actions-element-image.cpp:195
 msgid "No images cropped!"
 msgstr ""
@@ -8386,7 +8402,7 @@ msgid "Select file(s) to import"
 msgstr "Pasirinkite failą importavimui"
 
 #: ../src/actions/actions-file-window.cpp:97
-#: ../src/actions/actions-file-window.cpp:154 ../src/file.cpp:705
+#: ../src/actions/actions-file-window.cpp:154
 #: ../src/ui/dialog/command-palette.cpp:215
 #: ../src/ui/dialog/inkscape-preferences.cpp:3146
 msgid "Import"
@@ -8394,6 +8410,7 @@ msgstr "Importavimas"
 
 #: ../src/actions/actions-file-window.cpp:120
 #, fuzzy
+msgctxt "Undo"
 msgid "Clean up document"
 msgstr "Išsaugoti dokumentą"
 
@@ -8533,6 +8550,7 @@ msgstr "Uždaryti šį dokumentą"
 
 #: ../src/actions/actions-file.cpp:90
 #, fuzzy
+msgctxt "Undo"
 msgid "Replace file contents"
 msgstr "Pakeisti tekstą..."
 
@@ -8671,39 +8689,49 @@ msgstr "lt"
 
 #: ../src/actions/actions-hide-lock.cpp:82
 #, fuzzy
+msgctxt "Undo"
 msgid "Unhid all objects in the current layer"
 msgstr "Rodyti visus objektus dabartiniame sluoksnyje"
 
 #: ../src/actions/actions-hide-lock.cpp:96
 #, fuzzy
+msgctxt "Undo"
 msgid "Unlocked all objects in the current layer"
 msgstr "Atrakinti visus objektus dabartiniame sluoksnyje"
 
 #: ../src/actions/actions-hide-lock.cpp:119
+#, fuzzy
+msgctxt "Undo"
 msgid "Unhid selected items and their descendents."
-msgstr ""
+msgstr "Įterpti tik pažymėtus vaizdus"
 
 #: ../src/actions/actions-hide-lock.cpp:142
+#, fuzzy
+msgctxt "Undo"
 msgid "Unlocked selected items and their descendents."
-msgstr ""
+msgstr "Išlaikyti pažymėjimą"
 
 #: ../src/actions/actions-hide-lock.cpp:165
 #, fuzzy
+msgctxt "Undo"
 msgid "Hid selected items."
 msgstr "Dubliuoti pažymėtus objektus"
 
 #: ../src/actions/actions-hide-lock.cpp:165
 #, fuzzy
+msgctxt "Undo"
 msgid "Unhid selected items."
 msgstr "Įterpti tik pažymėtus vaizdus"
 
 #: ../src/actions/actions-hide-lock.cpp:189
 #, fuzzy
+msgctxt "Undo"
 msgid "Locked selected items."
 msgstr "Sugrupuoti pažymėtus objektus"
 
 #: ../src/actions/actions-hide-lock.cpp:189
 #, fuzzy
+msgctxt "Undo"
 msgid "Unlocked selected items."
 msgstr "Išlaikyti pažymėjimą"
 
@@ -8793,7 +8821,10 @@ msgstr "Klonuoti pažymėtus objektus (sukurti kopiją, susietą su originalu)"
 
 #: ../src/actions/actions-layer.cpp:64
 #: ../src/ui/dialog/layer-properties.cpp:160
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:500
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:502
+#, fuzzy
+#| msgid "Add layer"
+msgctxt "Undo"
 msgid "Add layer"
 msgstr "Sluoksnio sukūrimas"
 
@@ -8804,6 +8835,7 @@ msgstr "Naujas sluoksnis sukurtas."
 
 #: ../src/actions/actions-layer.cpp:76
 #, fuzzy
+msgctxt "Undo"
 msgid "Duplicate layer"
 msgstr "Elemento dubliavimas"
 
@@ -8822,6 +8854,9 @@ msgid "No current layer."
 msgstr "Nėra dabartinio sluoksnio."
 
 #: ../src/actions/actions-layer.cpp:128
+#, fuzzy
+#| msgid "Delete layer"
+msgctxt "Undo"
 msgid "Delete layer"
 msgstr "Šalinti sluoksnį"
 
@@ -8831,36 +8866,43 @@ msgstr "Sluoksnis pašalintas."
 
 #: ../src/actions/actions-layer.cpp:150
 #, fuzzy
+msgctxt "Undo"
 msgid "Hide all layers"
 msgstr "Sluoksnio slėpimas"
 
 #: ../src/actions/actions-layer.cpp:158
 #, fuzzy
+msgctxt "Undo"
 msgid "Show all layers"
 msgstr "Žymėti visuose sluoksniuose"
 
 #: ../src/actions/actions-layer.cpp:184 ../src/ui/dialog/objects.cpp:1274
 #, fuzzy
+msgctxt "Undo"
 msgid "Hide other layers"
 msgstr "Sluoksnio slėpimas"
 
 #: ../src/actions/actions-layer.cpp:193
 #, fuzzy
+msgctxt "Undo"
 msgid "Lock all layers"
 msgstr "Žymėti visuose sluoksniuose"
 
 #: ../src/actions/actions-layer.cpp:201
 #, fuzzy
+msgctxt "Undo"
 msgid "Unlock all layers"
 msgstr "Sluoksnio atrakinimas"
 
 #: ../src/actions/actions-layer.cpp:227 ../src/ui/dialog/objects.cpp:1368
 #, fuzzy
+msgctxt "Undo"
 msgid "Lock other layers"
 msgstr "Sluoksnio užrakinimas"
 
 #: ../src/actions/actions-layer.cpp:239
 #, fuzzy
+msgctxt "Undo"
 msgid "Switch to next layer"
 msgstr "Perkėlimas į aukštesnį sluoksnį"
 
@@ -8876,6 +8918,7 @@ msgstr "Negalima perkelti virš viršutinio sluoksnio."
 
 #: ../src/actions/actions-layer.cpp:254
 #, fuzzy
+msgctxt "Undo"
 msgid "Switch to previous layer"
 msgstr "Perkėlimas į žemesnį sluoksnį"
 
@@ -8895,6 +8938,9 @@ msgid "Raised layer <b>%s</b>."
 msgstr "Sluoksnis <b>%s</b> pakeltas."
 
 #: ../src/actions/actions-layer.cpp:306
+#, fuzzy
+#| msgid "Layer to top"
+msgctxt "Undo"
 msgid "Layer to top"
 msgstr "Sluoksnis iki viršaus"
 
@@ -8904,6 +8950,9 @@ msgid "Cannot move layer any further."
 msgstr "Nebegalima perkelti sluoksnio toliau."
 
 #: ../src/actions/actions-layer.cpp:337
+#, fuzzy
+#| msgid "Raise layer"
+msgctxt "Undo"
 msgid "Raise layer"
 msgstr "Pakelti sluoksnį"
 
@@ -8913,20 +8962,28 @@ msgid "Lowered layer <b>%s</b>."
 msgstr "Sluoksnis <b>%s</b> nuleistas."
 
 #: ../src/actions/actions-layer.cpp:364
+#, fuzzy
+#| msgid "Lower layer"
+msgctxt "Undo"
 msgid "Lower layer"
 msgstr "Nuleisti sluoksnį"
 
 #: ../src/actions/actions-layer.cpp:391
+#, fuzzy
+#| msgid "Layer to bottom"
+msgctxt "Undo"
 msgid "Layer to bottom"
 msgstr "Sluoksnis iki apačios"
 
 #: ../src/actions/actions-layer.cpp:414
 #, fuzzy
+msgctxt "Undo"
 msgid "Layer to group"
 msgstr "Sluoksnis iki viršaus"
 
 #: ../src/actions/actions-layer.cpp:433
 #, fuzzy
+msgctxt "Undo"
 msgid "Group to layer"
 msgstr "Nuleisti sluoksnį"
 
@@ -9067,7 +9124,6 @@ msgid "Move Selection to Layer..."
 msgstr "Pe_rkelti į aukštesnį sluoksnį"
 
 #: ../src/actions/actions-layer.cpp:494
-#: ../src/ui/dialog/layer-properties.cpp:169
 #, fuzzy
 msgid "Move selection to layer"
 msgstr "Pe_rkelti į aukštesnį sluoksnį"
@@ -9198,25 +9254,30 @@ msgstr "Paskirstyti pažymėtus mazgus vertikaliai"
 
 #: ../src/actions/actions-object-align.cpp:267
 #: ../src/actions/actions-object-align.cpp:569
-#: ../share/ui/align-and-distribute.ui:413
+#, fuzzy
+#| msgid "Align"
+msgctxt "Undo"
 msgid "Align"
 msgstr "Lygiuoti"
 
 #: ../src/actions/actions-object-align.cpp:386
 #: ../src/actions/actions-object-align.cpp:462
-#: ../share/ui/align-and-distribute.ui:635
+#, fuzzy
+#| msgid "Distribute"
+msgctxt "Undo"
 msgid "Distribute"
 msgstr "Dėstyti"
 
 #: ../src/actions/actions-object-align.cpp:730
-#: ../share/ui/align-and-distribute.ui:777
 #, fuzzy
+msgctxt "Undo"
 msgid "Rearrange"
 msgstr "Dėlioti"
 
 #: ../src/actions/actions-object-align.cpp:765
-#: ../src/actions/actions-object-align.cpp:808
-#: ../share/ui/align-and-distribute.ui:845
+#, fuzzy
+#| msgid "Remove overlaps"
+msgctxt "Undo"
 msgid "Remove overlaps"
 msgstr "Naikinti persidengimus"
 
@@ -9521,6 +9582,11 @@ msgstr ""
 "atstumus tarp briaunų"
 
 #: ../src/actions/actions-object-align.cpp:808
+#: ../share/ui/align-and-distribute.ui:845
+msgid "Remove overlaps"
+msgstr "Naikinti persidengimus"
+
+#: ../src/actions/actions-object-align.cpp:808
 msgid ""
 "Remove overlaps between objects: requires two comma separated numbers "
 "(horizontal and vertical gaps)"
@@ -9552,53 +9618,69 @@ msgstr ""
 #: ../src/actions/actions-object.cpp:156
 #, fuzzy
 #| msgid "Align and distribute objects"
+msgctxt "Undo"
 msgid "Action remove attribute from objects"
 msgstr "Lygiuoti ar dėstyti pažymėtus objektus"
 
 #: ../src/actions/actions-object.cpp:176
 #, fuzzy
+msgctxt "Undo"
 msgid "Action remove property from objects"
 msgstr "Naikinti bet kokias objekto transformacijas"
 
 #: ../src/actions/actions-object.cpp:266
 #, fuzzy
+msgctxt "Undo"
 msgid "Set clipping path"
 msgstr "Uždaroma kreivė"
 
 #: ../src/actions/actions-object.cpp:277
 #, fuzzy
+msgctxt "Undo"
 msgid "Set Inverse Clip(LPE)"
 msgstr "Nenurodytas užpildas"
 
 #: ../src/actions/actions-object.cpp:288
 #, fuzzy
+msgctxt "Undo"
 msgid "Release clipping path"
 msgstr "Nuimti nuo pažymėjimo kirpimo kreivę"
 
 #: ../src/actions/actions-object.cpp:306
 #, fuzzy
+msgctxt "Undo"
 msgid "Set mask"
 msgstr "Žvaigždės"
 
 #: ../src/actions/actions-object.cpp:317
+#, fuzzy
+msgctxt "Undo"
 msgid "Set Inverse Mask (LPE)"
-msgstr ""
+msgstr "Nenurodytas užpildas"
 
 #: ../src/actions/actions-object.cpp:328
 #, fuzzy
+msgctxt "Undo"
 msgid "Release mask"
 msgstr "At_rišti"
 
 #: ../src/actions/actions-object.cpp:371
+#, fuzzy
+#| msgid "Flip horizontally"
+msgctxt "Undo"
 msgid "Flip horizontally"
 msgstr "Horizontalus atspindys"
 
 #: ../src/actions/actions-object.cpp:394
+#, fuzzy
+#| msgid "Flip vertically"
+msgctxt "Undo"
 msgid "Flip vertically"
 msgstr "Vertikalus atspindys"
 
 #: ../src/actions/actions-object.cpp:422
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove Live Path Effect"
 msgstr "Šalinti žalią spalvą"
 
@@ -9607,6 +9689,7 @@ msgstr "Šalinti žalią spalvą"
 #: ../src/ui/dialog/livepatheffect-editor.cpp:498
 #: ../src/ui/dialog/object-attributes.cpp:135
 #, fuzzy
+msgctxt "Undo"
 msgid "Create and apply path effect"
 msgstr "Sukurti dinaminį (keičiamą) išpūtimą"
 
@@ -10205,6 +10288,30 @@ msgstr ""
 msgid "Enter integer for PNG antialiasing level (0 (none) to 3 (best))"
 msgstr ""
 
+#: ../src/actions/actions-pages.cpp:30
+#, fuzzy
+msgctxt "Undo"
+msgid "New Automatic Page"
+msgstr "_Autoriai"
+
+#: ../src/actions/actions-pages.cpp:47 ../src/ui/tools/pages-tool.cpp:433
+#, fuzzy
+msgctxt "Undo"
+msgid "Delete Page"
+msgstr "Gairės pašalinimas"
+
+#: ../src/actions/actions-pages.cpp:65
+msgctxt "Undo"
+msgid "Shift Page Backwards"
+msgstr ""
+
+#: ../src/actions/actions-pages.cpp:75
+#, fuzzy
+#| msgid "Shift nodes"
+msgctxt "Undo"
+msgid "Shift Page Forwards"
+msgstr "Išmėtyti mazgus"
+
 #: ../src/actions/actions-pages.cpp:95
 #: ../src/actions/actions-selection-object.cpp:145
 #, fuzzy
@@ -10271,6 +10378,18 @@ msgstr "Naujo elemento sukūrimas"
 msgid "Delete the selected page and center view on next page"
 msgstr ""
 
+#: ../src/actions/actions-paths.cpp:112
+#, fuzzy
+msgctxt "Undo"
+msgid "Fracture"
+msgstr "Tekstas"
+
+#: ../src/actions/actions-paths.cpp:121
+#, fuzzy
+msgctxt "Undo"
+msgid "Flatten"
+msgstr "Plokštinti Bezier"
+
 #: ../src/actions/actions-paths.cpp:244
 #, fuzzy
 #| msgid "Path"
@@ -10278,7 +10397,7 @@ msgctxt "Action Section"
 msgid "Path"
 msgstr "Kreivė"
 
-#: ../src/actions/actions-paths.cpp:249 ../src/path/path-boolop.cpp:48
+#: ../src/actions/actions-paths.cpp:249
 msgid "Union"
 msgstr "Sąjunga"
 
@@ -10287,7 +10406,7 @@ msgid "Create union of selected paths"
 msgstr "Sukurti pažymėtų kreivių sąjungą"
 
 #: ../src/actions/actions-paths.cpp:250
-#: ../src/extension/internal/filter/color.h:1592 ../src/path/path-boolop.cpp:58
+#: ../src/extension/internal/filter/color.h:1592
 msgid "Difference"
 msgstr "Atimtis"
 
@@ -10296,7 +10415,7 @@ msgid "Create difference of selected paths (bottom minus top)"
 msgstr ""
 "Iš žemiau esančios kreivės atimti aukščiau esančią, gaunant skirtumo kreivę"
 
-#: ../src/actions/actions-paths.cpp:251 ../src/path/path-boolop.cpp:53
+#: ../src/actions/actions-paths.cpp:251
 msgid "Intersection"
 msgstr "Sankirta"
 
@@ -10305,7 +10424,7 @@ msgid "Create intersection of selected paths"
 msgstr "Sukurti pažymėtų kreivių sąnkirtą"
 
 #: ../src/actions/actions-paths.cpp:252
-#: ../src/extension/internal/filter/color.h:1601 ../src/path/path-boolop.cpp:63
+#: ../src/extension/internal/filter/color.h:1601
 msgid "Exclusion"
 msgstr "Išskyrimas"
 
@@ -10317,7 +10436,7 @@ msgstr ""
 "Pažymėjimo išskirtinis ARBA (griežtoji disjunkcija) – lieka tik tos dalys, "
 "kurios yra tik vienoje kreivėje"
 
-#: ../src/actions/actions-paths.cpp:253 ../src/path/path-boolop.cpp:68
+#: ../src/actions/actions-paths.cpp:253
 msgid "Division"
 msgstr "Dalinimas"
 
@@ -10337,7 +10456,7 @@ msgstr ""
 "Sukarpyti žemiau pažymėjime esančią kreivę į dalis pagal aukščiau esančia "
 "krevę. Taip pat nuimamas užpildas"
 
-#: ../src/actions/actions-paths.cpp:255 ../src/path-chemistry.cpp:189
+#: ../src/actions/actions-paths.cpp:255
 msgid "Combine"
 msgstr "Apjungimas"
 
@@ -10398,7 +10517,6 @@ msgstr "Sukurti pažymėtų kreivių sąnkirtą"
 #: ../src/extension/internal/filter/paint.h:494
 #: ../src/extension/internal/filter/paint.h:592
 #: ../src/extension/internal/filter/paint.h:973
-#: ../src/path/path-object-set.cpp:129
 msgid "Simplify"
 msgstr "Supaprastinti"
 
@@ -10504,6 +10622,32 @@ msgid "Remove selected objects when shape building is completed"
 msgstr ""
 
 #: ../src/actions/actions-selection-object.cpp:37
+#, fuzzy
+msgctxt "Undo"
+msgid "Group"
+msgstr "Grupė"
+
+#: ../src/actions/actions-selection-object.cpp:46
+#: ../src/selection-chemistry.cpp:942
+#, fuzzy
+#| msgid "Ungroup"
+msgctxt "Undo"
+msgid "Ungroup"
+msgstr "Išformuoti grupę"
+
+#: ../src/actions/actions-selection-object.cpp:69
+#, fuzzy
+msgctxt "Undo"
+msgid "Anchor"
+msgstr "Puslapio padėtis"
+
+#: ../src/actions/actions-selection-object.cpp:141
+#: ../src/ui/dialog/document-properties.cpp:563
+#, fuzzy
+msgctxt "Undo"
+msgid "Resize page to fit"
+msgstr "Priderinti puslapį prie pažymėjimo"
+
 #: ../src/actions/actions-selection-object.cpp:150
 #: ../share/ui/toolbar-commands.ui:388
 #, fuzzy
@@ -10511,27 +10655,14 @@ msgctxt "Verb"
 msgid "Group"
 msgstr "Grupė"
 
-#: ../src/actions/actions-selection-object.cpp:46
-#: ../src/actions/actions-selection-object.cpp:151
-#: ../src/selection-chemistry.cpp:942 ../share/ui/toolbar-commands.ui:406
-msgid "Ungroup"
-msgstr "Išformuoti grupę"
-
-#: ../src/actions/actions-selection-object.cpp:69
-#: ../src/ui/dialog/object-attributes.cpp:1091
-#, fuzzy
-msgid "Anchor"
-msgstr "Puslapio padėtis"
-
-#: ../src/actions/actions-selection-object.cpp:141
-#: ../src/ui/dialog/document-properties.cpp:563
-#, fuzzy
-msgid "Resize page to fit"
-msgstr "Priderinti puslapį prie pažymėjimo"
-
 #: ../src/actions/actions-selection-object.cpp:150
 msgid "Group selected objects"
 msgstr "Sugrupuoti pažymėtus objektus"
+
+#: ../src/actions/actions-selection-object.cpp:151
+#: ../share/ui/toolbar-commands.ui:406
+msgid "Ungroup"
+msgstr "Išformuoti grupę"
 
 #: ../src/actions/actions-selection-object.cpp:151
 #, fuzzy
@@ -11026,7 +11157,7 @@ msgstr "Tekstas"
 msgid "Put on Path"
 msgstr "_Dėti ant kreivės"
 
-#: ../src/actions/actions-text.cpp:75 ../src/text-chemistry.cpp:170
+#: ../src/actions/actions-text.cpp:75
 msgid "Put text on path"
 msgstr "Dėstyti tekstą pagal kreivės kontūrą"
 
@@ -11035,7 +11166,7 @@ msgstr "Dėstyti tekstą pagal kreivės kontūrą"
 msgid "Remove from Path"
 msgstr "_Nuimti nuo kreivės"
 
-#: ../src/actions/actions-text.cpp:76 ../src/text-chemistry.cpp:200
+#: ../src/actions/actions-text.cpp:76
 msgid "Remove text from path"
 msgstr "Atrišti tekstą nuo kreivės"
 
@@ -11359,10 +11490,16 @@ msgid "Toggle between Dropper tool and last used tool"
 msgstr ""
 
 #: ../src/actions/actions-transform.cpp:126
-#: ../src/actions/actions-transform.cpp:156
 #, fuzzy
+msgctxt "Undo"
 msgid "Reapply Transforms"
 msgstr "Transformacijos"
+
+#: ../src/actions/actions-transform.cpp:135
+#, fuzzy
+msgctxt "Undo"
+msgid "Rotate Page"
+msgstr "Pasukti _90&#176;"
 
 #: ../src/actions/actions-transform.cpp:138
 #, fuzzy
@@ -11382,8 +11519,7 @@ msgid "Translate selected objects (dx,dy)"
 msgstr "Rikiuoti pažymėtus objektus"
 
 #: ../src/actions/actions-transform.cpp:144
-#: ../src/actions/actions-transform.cpp:149 ../src/selection.cpp:269
-#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
+#: ../src/actions/actions-transform.cpp:149
 msgid "Rotate"
 msgstr "Sukimas"
 
@@ -11394,11 +11530,10 @@ msgstr "Keisti pažymėtus mazgus kampiniais"
 
 #: ../src/actions/actions-transform.cpp:145
 #: ../src/live_effects/lpe-measure-segments.cpp:84
-#: ../src/live_effects/lpe-sketch.cpp:55 ../src/seltrans.cpp:488
-#: ../src/ui/dialog/transformation.cpp:816
-#: ../share/ui/page-properties.glade:404 ../share/ui/pattern-edit.glade:272
-#: ../share/ui/toolbar-measure.ui:82 ../share/ui/toolbar-pencil.ui:244
-#: ../share/ui/toolbar-spray.ui:197 ../share/extensions/interp_att_g.inx:10
+#: ../src/live_effects/lpe-sketch.cpp:55 ../share/ui/page-properties.glade:404
+#: ../share/ui/pattern-edit.glade:272 ../share/ui/toolbar-measure.ui:82
+#: ../share/ui/toolbar-pencil.ui:244 ../share/ui/toolbar-spray.ui:197
+#: ../share/extensions/interp_att_g.inx:10
 msgid "Scale"
 msgstr "Ištempimas/sutraukimas"
 
@@ -11489,6 +11624,11 @@ msgstr "Nuimti _Transfomacijas"
 #, fuzzy
 msgid "Remove any transforms from selected objects"
 msgstr "Pašalinti visus pažymėto objekto filtrus"
+
+#: ../src/actions/actions-transform.cpp:156
+#, fuzzy
+msgid "Reapply Transforms"
+msgstr "Transformacijos"
 
 #: ../src/actions/actions-transform.cpp:156
 #, fuzzy
@@ -12276,11 +12416,17 @@ msgid "<b>Current layer is locked</b>. Unlock it to be able to draw on it."
 msgstr "<b>Sluoksnis užrakintas</b>. Sluoksnyje galite piešti tik jį atrakinę."
 
 #: ../src/desktop-events.cpp:244
+#, fuzzy
+#| msgid "Move guide"
+msgctxt "Undo"
 msgid "Move guide"
 msgstr "Gairės perkėlimas"
 
 #: ../src/desktop-events.cpp:253 ../src/desktop-events.cpp:310
 #: ../src/ui/dialog/guides.cpp:147
+#, fuzzy
+#| msgid "Delete guide"
+msgctxt "Undo"
 msgid "Delete guide"
 msgstr "Gairės pašalinimas"
 
@@ -12731,11 +12877,13 @@ msgstr "N"
 
 #: ../src/document-update.cpp:633
 #, fuzzy
+msgctxt "Undo"
 msgid "Update Document"
 msgstr "Išsaugoti dokumentą"
 
 #: ../src/document-update.cpp:761
 #, fuzzy
+msgctxt "Undo"
 msgid "Convert Pages to SVG2"
 msgstr "Versti tekstus į kreives"
 
@@ -14112,7 +14260,6 @@ msgstr "Kur sukurti:"
 #: ../src/extension/internal/filter/blurs.h:354
 #: ../src/extension/internal/filter/color.h:1303
 #: ../src/extension/internal/filter/color.h:1410
-#: ../src/ui/dialog/document-properties.cpp:467
 #: ../src/ui/dialog/export-batch.cpp:361 ../src/ui/dialog/export-single.cpp:72
 #: ../src/ui/widget/page-properties.cpp:149
 msgid "Background color"
@@ -14979,7 +15126,7 @@ msgid "Narrow"
 msgstr "Leisti"
 
 #: ../src/extension/internal/filter/distort.h:83
-#: ../src/ui/widget/paint-attribute.cpp:281
+#: ../src/ui/widget/paint-attribute.cpp:286
 msgid "No fill"
 msgstr "Nėra užpildo"
 
@@ -16053,7 +16200,7 @@ msgstr "OpenDocument piešinys (*.odg)"
 msgid "OpenDocument drawing file"
 msgstr "OpenDocument piešinio failas"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:166
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:167
 #: ../src/extension/internal/rvng-import-dialog.cpp:68
 #: ../src/extension/prefdialog/prefdialog.cpp:66
 #: ../src/ui/dialog/guides.cpp:297
@@ -16061,11 +16208,11 @@ msgstr "OpenDocument piešinio failas"
 msgid "_OK"
 msgstr "_K"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:172
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:173
 msgid "PDF Import Settings"
 msgstr ""
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:178
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:179
 #: ../src/extension/internal/rvng-import-dialog.cpp:67
 #: ../src/extension/prefdialog/prefdialog.cpp:65
 #: ../src/ui/desktop/document-check.cpp:49
@@ -16078,72 +16225,71 @@ msgstr ""
 msgid "_Cancel"
 msgstr "Atsisakyti"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:235
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
 #, fuzzy
 msgctxt "PDF input precision"
 msgid "rough"
 msgstr "Grupė"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:235
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
 #, fuzzy
 msgctxt "PDF input precision"
 msgid "medium"
 msgstr "vidutiniai"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:237
 #, fuzzy
 msgctxt "PDF input precision"
 msgid "fine"
 msgstr "Atkarpa"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:236
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:237
 #, fuzzy
 msgctxt "PDF input precision"
 msgid "very fine"
 msgstr "Nenurodytas užpildas"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:392
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:393
 #, fuzzy
 msgid "Convert to paths"
 msgstr "Versti tekstus į kreives"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:395
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:396
 #, fuzzy
 msgid "Keep original font name"
 msgstr "Išdėstytų klonų pašalinimas"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:398
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:399
 msgid "Replace by closest-named installed font"
 msgstr ""
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:401
-#: ../src/ui/tools/text-tool.cpp:165
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:402
 msgid "Delete text"
 msgstr "Teksto šalinimas"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:869
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:870
 msgid "PDF Input"
 msgstr "PDF įvestis"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:875
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:876
 #, fuzzy
 msgid "Portable Document Format (*.pdf)"
 msgstr "OpenDocument piešinys (*.odg)"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:876
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:877
 #, fuzzy
 msgid "Portable Document Format"
 msgstr "Eilučių skaičius"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:885
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:886
 msgid "AI Input"
 msgstr "AI įvestis"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:891
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:892
 msgid "Adobe Illustrator 9.0 and above (*.ai)"
 msgstr "Adobe Illustrator 9.0 ir aukštesnė (*.ai)"
 
-#: ../src/extension/internal/pdfinput/pdf-input.cpp:892
+#: ../src/extension/internal/pdfinput/pdf-input.cpp:893
 msgid "Open files saved in Adobe Illustrator 9.0 and newer versions"
 msgstr ""
 "Atveria failus, išsaugotus su Adobe Illustrator 9.0 ir naujesne versija"
@@ -16161,7 +16307,7 @@ msgstr "Įterpti visas grafines bylas"
 msgid "Convert Colors to sRGB"
 msgstr "Linija į kreivę"
 
-#: ../src/extension/internal/pdfinput/pdf-input.h:31 ../src/file.cpp:666
+#: ../src/extension/internal/pdfinput/pdf-input.h:31
 #: ../share/ui/extension-pdfinput.glade:323
 #, fuzzy
 msgid "Import Pages"
@@ -17386,6 +17532,19 @@ msgstr "Išsaugoti dokumentą"
 msgid "Failed to load the requested file %s"
 msgstr "Nepavyko įkelti parinkto failo %s"
 
+#: ../src/file.cpp:666
+#, fuzzy
+msgctxt "Undo"
+msgid "Import Pages"
+msgstr "Įterpti visas grafines bylas"
+
+#: ../src/file.cpp:705
+#, fuzzy
+#| msgid "Import"
+msgctxt "Undo"
+msgid "Import"
+msgstr "Importavimas"
+
 #: ../src/filter-enums.cpp:24
 #, fuzzy
 msgid "Color Matrix"
@@ -17540,39 +17699,6 @@ msgstr "Vienodas aukštis"
 msgid "Spot Light"
 msgstr "Vienodas aukštis"
 
-#: ../src/gradient-chemistry.cpp:771 ../src/gradient-drag.cpp:1217
-msgid "Delete gradient stop"
-msgstr "Gradiento spalvos pašalinimas"
-
-#: ../src/gradient-chemistry.cpp:856 ../src/gradient-chemistry.cpp:873
-#: ../src/gradient-drag.cpp:1265 ../src/ui/dialog/color-item.cpp:484
-#: ../src/ui/tools/gradient-tool.cpp:272 ../src/ui/tools/gradient-tool.cpp:325
-#: ../src/ui/tools/gradient-tool.cpp:399
-msgid "Add gradient stop"
-msgstr "Gradiento spalvos pridėjimas"
-
-#: ../src/gradient-chemistry.cpp:885
-msgid "Change gradient stop color"
-msgstr "Gradiento spalvos pakeitimas"
-
-#: ../src/gradient-chemistry.cpp:1804
-#, fuzzy
-msgid "Invert gradient colors"
-msgstr "Apversti gradientą"
-
-#: ../src/gradient-chemistry.cpp:1830 ../src/ui/widget/gradient-editor.cpp:310
-#, fuzzy
-msgid "Reverse gradient"
-msgstr "Apversti gradientą"
-
-#: ../src/gradient-chemistry.cpp:1843 ../src/ui/dialog/color-item.cpp:429
-#: ../src/ui/widget/gradient-selector.cpp:152
-#: ../src/ui/widget/paint-attribute.cpp:233
-#: ../share/ui/dialog-swatches.glade:129
-#, fuzzy
-msgid "Delete swatch"
-msgstr "Trinti punktą"
-
 #: ../src/gradient-drag.cpp:78 ../src/ui/tools/gradient-tool.cpp:78
 #: ../src/ui/tools/mesh-tool.cpp:94
 msgid "Linear gradient <b>start</b>"
@@ -17629,17 +17755,39 @@ msgid "Mesh gradient <b>tensor</b>"
 msgstr "Tiesinio gradiento <b>pabaiga</b>"
 
 #: ../src/gradient-drag.cpp:542
+#, fuzzy
+msgctxt "Undo"
 msgid "Added patch row or column"
-msgstr ""
+msgstr "Eilučių skaičius"
 
 #: ../src/gradient-drag.cpp:848
 #, fuzzy
+msgctxt "Undo"
 msgid "Merge gradient handles"
 msgstr "Išmėtyti siūlių rankenėles"
 
 #: ../src/gradient-drag.cpp:1159
+#, fuzzy
+#| msgid "Move gradient handle"
+msgctxt "Undo"
 msgid "Move gradient handle"
 msgstr "Gradiento rankenėlės perkėlimas"
+
+#: ../src/gradient-drag.cpp:1217
+#, fuzzy
+#| msgid "Delete gradient stop"
+msgctxt "Undo"
+msgid "Delete gradient stop"
+msgstr "Gradiento spalvos pašalinimas"
+
+#: ../src/gradient-drag.cpp:1265 ../src/ui/dialog/color-item.cpp:484
+#: ../src/ui/tools/gradient-tool.cpp:272 ../src/ui/tools/gradient-tool.cpp:325
+#: ../src/ui/tools/gradient-tool.cpp:399
+#, fuzzy
+#| msgid "Add gradient stop"
+msgctxt "Undo"
+msgid "Add gradient stop"
+msgstr "Gradiento spalvos pridėjimas"
 
 #: ../src/gradient-drag.cpp:1497
 #, fuzzy, c-format
@@ -17699,15 +17847,20 @@ msgstr[2] ""
 
 #: ../src/gradient-drag.cpp:2807
 #, fuzzy
+msgctxt "Undo"
 msgid "Move gradient handle(s)"
 msgstr "Išmėtyti siūlių rankenėles"
 
 #: ../src/gradient-drag.cpp:2839
 #, fuzzy
+msgctxt "Undo"
 msgid "Move gradient mid stop(s)"
 msgstr "Perėjimo spalvos pašalinimas"
 
 #: ../src/gradient-drag.cpp:3192
+#, fuzzy
+#| msgid "Delete gradient stop(s)"
+msgctxt "Undo"
 msgid "Delete gradient stop(s)"
 msgstr "Gradiento spalvos(-ų) pašalinimas"
 
@@ -18309,10 +18462,6 @@ msgstr "Klaidos"
 #, fuzzy
 msgid "No (valid) files to open."
 msgstr "Pasirinkite failą"
-
-#: ../src/io/fix-broken-links.cpp:356
-msgid "Fixup broken links"
-msgstr ""
 
 #: ../src/libnrtype/font-factory.cpp:669
 msgid "Ignoring font without family that will crash Pango"
@@ -19345,18 +19494,19 @@ msgstr "Žvaigždės sukūrimas"
 
 #: ../src/live_effects/lpe-bspline.cpp:140
 #, fuzzy
+msgctxt "Undo"
 msgid "Change to default weight"
 msgstr "Numatytas pavadinimas"
 
 #: ../src/live_effects/lpe-bspline.cpp:147
 #, fuzzy
+msgctxt "Undo"
 msgid "Change to 0 weight"
 msgstr "Brūkšnių aukštis:"
 
 #: ../src/live_effects/lpe-bspline.cpp:154
-#: ../src/live_effects/parameter/parameter.cpp:343
-#: ../src/live_effects/parameter/scalararray.cpp:68
 #, fuzzy
+msgctxt "Undo"
 msgid "Change scalar parameter"
 msgstr "Sluoksnio nepermatomumo pakeitimas"
 
@@ -20381,6 +20531,7 @@ msgstr ""
 
 #: ../src/live_effects/lpe-knot.cpp:699
 #, fuzzy
+msgctxt "Undo"
 msgid "Change knot crossing"
 msgstr "Atstumo iki objekto pakeitimas"
 
@@ -21364,12 +21515,14 @@ msgstr "Horizontalus dėstymas"
 #: ../src/live_effects/lpe-mirror_symmetry.cpp:197
 #: ../src/live_effects/lpe-slice.cpp:156
 #, fuzzy
+msgctxt "Undo"
 msgid "Center Vertical"
 msgstr "Centruoti vertikalios ašies atžvilgiu"
 
 #: ../src/live_effects/lpe-mirror_symmetry.cpp:204
 #: ../src/live_effects/lpe-slice.cpp:163
 #, fuzzy
+msgctxt "Undo"
 msgid "Center Horizontal"
 msgstr "Centruoti horizontalios ašies atžvilgiu"
 
@@ -21389,12 +21542,11 @@ msgstr "Paslinkta kreivė"
 
 #: ../src/live_effects/lpe-offset.cpp:352
 #: ../src/live_effects/parameter/nodesatellitesarray.cpp:362
-#: ../src/live_effects/parameter/point.cpp:226
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:292
-#: ../src/live_effects/parameter/transformedpoint.cpp:167
-#: ../src/live_effects/parameter/vector.cpp:170
-#: ../src/live_effects/parameter/vector.cpp:197
-#: ../src/ui/knot/knot-holder-entity.h:91 ../src/ui/knot/knot-holder.cpp:318
+#: ../src/ui/knot/knot-holder.cpp:318
+#, fuzzy
+#| msgid "Move handle"
+msgctxt "Undo"
 msgid "Move handle"
 msgstr "Valdiklių perkėlimas"
 
@@ -23277,7 +23429,7 @@ msgstr "Pasu_kimas"
 #: ../src/live_effects/lpe-transform_2pts.cpp:336
 #: ../src/ui/dialog/inkscape-preferences.cpp:3336
 #: ../src/ui/dialog/inkscape-preferences.cpp:3791
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1325
 #: ../src/ui/widget/preferences-widget.cpp:693
 #: ../share/ui/dialog-trace.glade:1173
 msgid "Reset"
@@ -23336,27 +23488,6 @@ msgstr ""
 #: ../src/live_effects/lpe-vonkoch.cpp:57
 msgid "Disable effect if the output is too complex"
 msgstr ""
-
-#: ../src/live_effects/parameter/bool.cpp:81
-#, fuzzy
-msgid "Change bool parameter"
-msgstr "Nepermatomumo pakeitimas"
-
-#: ../src/live_effects/parameter/colorpicker.cpp:87
-#, fuzzy
-msgid "Change color button parameter"
-msgstr "Spiralės pakeitimas"
-
-#: ../src/live_effects/parameter/enum.h:49
-#: ../src/live_effects/parameter/enumarray.h:53
-#, fuzzy
-msgid "Change enumeration parameter"
-msgstr "Segmento tipo pakeitimas"
-
-#: ../src/live_effects/parameter/fontbutton.cpp:77
-#, fuzzy
-msgid "Change font button parameter"
-msgstr "Spiralės pakeitimas"
 
 #: ../src/live_effects/parameter/nodesatellitesarray.cpp:211
 msgid ""
@@ -23420,7 +23551,7 @@ msgid "Select original"
 msgstr "Rasti _originalą"
 
 #: ../src/live_effects/parameter/originalsatellite.cpp:54
-#: ../src/live_effects/parameter/satellitearray.cpp:355
+#: ../src/live_effects/parameter/satellitearray.cpp:352
 #, fuzzy
 msgid "Link to item"
 msgstr "Kl_ijuoti prie objektų kreivių"
@@ -23441,12 +23572,14 @@ msgstr "Įklijuoti _plotį"
 
 #: ../src/live_effects/parameter/path.cpp:563
 #, fuzzy
+msgctxt "Undo"
 msgid "Paste path parameter"
 msgstr "Įklijuoti plotį atskirai"
 
 #: ../src/live_effects/parameter/path.cpp:590
 #: ../src/live_effects/parameter/patharray.cpp:135
 #, fuzzy
+msgctxt "Undo"
 msgid "Link path parameter to path"
 msgstr "Įklijuoti plotį atskirai"
 
@@ -23460,7 +23593,7 @@ msgstr "_Matomas"
 #: ../src/ui/dialog/attrdialog.cpp:162
 #: ../src/ui/dialog/inkscape-preferences.cpp:3235
 #: ../src/ui/dialog/inkscape-preferences.cpp:3284
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1360
 #: ../src/ui/widget/gradient-selector.cpp:69
 #: ../share/ui/dialog-save-template.glade:18
 msgid "Name"
@@ -23468,6 +23601,7 @@ msgstr "Pavadinimas"
 
 #: ../src/live_effects/parameter/patharray.cpp:146
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle path parameter visibility"
 msgstr "Įklijuoti plotį atskirai"
 
@@ -23477,14 +23611,14 @@ msgid "Remove Path"
 msgstr "_Nuimti nuo kreivės"
 
 #: ../src/live_effects/parameter/patharray.cpp:193
-#: ../src/live_effects/parameter/satellitearray.cpp:375
+#: ../src/live_effects/parameter/satellitearray.cpp:372
 #: ../share/ui/dialog-livepatheffect-item.glade:16
 #, fuzzy
 msgid "Move Down"
 msgstr "Judinti į:"
 
 #: ../src/live_effects/parameter/patharray.cpp:203
-#: ../src/live_effects/parameter/satellitearray.cpp:385
+#: ../src/live_effects/parameter/satellitearray.cpp:382
 #: ../share/ui/dialog-livepatheffect-item.glade:11
 #, fuzzy
 msgid "Move Up"
@@ -23492,28 +23626,27 @@ msgstr "Raštas"
 
 #: ../src/live_effects/parameter/patharray.cpp:250
 #, fuzzy
+msgctxt "Undo"
 msgid "Move path up"
 msgstr "Raštas"
 
 #: ../src/live_effects/parameter/patharray.cpp:274
 #, fuzzy
+msgctxt "Undo"
 msgid "Move path down"
 msgstr "Šalinti žalią spalvą"
 
 #: ../src/live_effects/parameter/patharray.cpp:286
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove path"
 msgstr "Raštas"
 
 #: ../src/live_effects/parameter/patharray.cpp:326
 #, fuzzy
+msgctxt "Undo"
 msgid "Link patharray parameter to path"
 msgstr "Įklijuoti plotį atskirai"
-
-#: ../src/live_effects/parameter/point.cpp:165
-#, fuzzy
-msgid "Change point parameter"
-msgstr "Spiralės pakeitimas"
 
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:342
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:358
@@ -23523,13 +23656,9 @@ msgid ""
 "<b>Shift+click</b> launches width dialog."
 msgstr ""
 
-#: ../src/live_effects/parameter/random.cpp:177
-#, fuzzy
-msgid "Change random parameter"
-msgstr "Mazgo tipo pakeitimas"
-
 #: ../src/live_effects/parameter/satellite.cpp:161
 #, fuzzy
+msgctxt "Undo"
 msgid "Link item parameter to path"
 msgstr "Įklijuoti plotį atskirai"
 
@@ -23545,74 +23674,42 @@ msgid "Active"
 msgstr "Greitėjimas:"
 
 #: ../src/live_effects/parameter/satellitearray.cpp:176
+msgctxt "Undo"
 msgid "Active switched"
 msgstr ""
 
-#. TRANSLATORS: %1 is the translated version of "up" or "down".
-#: ../src/live_effects/parameter/satellitearray.cpp:255
+#: ../src/live_effects/parameter/satellitearray.cpp:254
 #, fuzzy
-msgid "Move item %1"
+msgctxt "Undo"
+msgid "Move item up"
 msgstr "Raštas"
 
-#. TRANSLATORS: This belongs into the sentence 'Move item up'
-#: ../src/live_effects/parameter/satellitearray.cpp:262
+#: ../src/live_effects/parameter/satellitearray.cpp:254
 #, fuzzy
-msgid "up"
-msgstr "Aukštyn"
+msgctxt "Undo"
+msgid "Move item down"
+msgstr "Šalinti žalią spalvą"
 
-#. TRANSLATORS: This belongs into the sentence 'Move item down'
-#: ../src/live_effects/parameter/satellitearray.cpp:268
+#: ../src/live_effects/parameter/satellitearray.cpp:274
 #, fuzzy
-msgid "down"
-msgstr "Judinti į:"
-
-#: ../src/live_effects/parameter/satellitearray.cpp:277
-#, fuzzy
+msgctxt "Undo"
 msgid "Remove item"
 msgstr "Be užpildo"
 
-#: ../src/live_effects/parameter/satellitearray.cpp:328
+#: ../src/live_effects/parameter/satellitearray.cpp:325
 #, fuzzy
+msgctxt "Undo"
 msgid "Link itemarray parameter to item"
 msgstr "Įklijuoti plotį atskirai"
 
-#: ../src/live_effects/parameter/satellitearray.cpp:365
+#: ../src/live_effects/parameter/satellitearray.cpp:362
 #, fuzzy
 msgid "Remove Item"
 msgstr "Šalinti žalią spalvą"
 
-#: ../src/live_effects/parameter/text.cpp:133
-#, fuzzy
-msgid "Change text parameter"
-msgstr "Spiralės pakeitimas"
-
-#: ../src/live_effects/parameter/togglebutton.cpp:136
-#, fuzzy
-msgid "Change togglebutton parameter"
-msgstr "Spiralės pakeitimas"
-
-#: ../src/live_effects/parameter/transformedpoint.cpp:119
-#: ../src/live_effects/parameter/vector.cpp:116
-#, fuzzy
-msgid "Change vector parameter"
-msgstr "Spiralės pakeitimas"
-
-#: ../src/live_effects/parameter/unit.cpp:92
-#, fuzzy
-msgid "Change unit parameter"
-msgstr "Spiralės pakeitimas"
-
 #: ../src/object/box3d.cpp:238 ../src/object/box3d.cpp:1304
 msgid "3D Box"
 msgstr "3D dėžė"
-
-#: ../src/object/persp3d.cpp:360
-msgid "Toggle vanishing point"
-msgstr ""
-
-#: ../src/object/persp3d.cpp:370
-msgid "Toggle multiple vanishing points"
-msgstr ""
 
 #: ../src/object/sp-anchor.cpp:142
 #, fuzzy
@@ -23701,6 +23798,18 @@ msgstr "Aksonometrinis tinklelis"
 #, fuzzy
 msgid "Modular Grid"
 msgstr "Stačiakampis tinklelis"
+
+#: ../src/object/sp-guide.cpp:289
+#, fuzzy
+msgctxt "Undo"
+msgid "Create Guides Around the Current Page"
+msgstr "Gairės aplink puslapį"
+
+#: ../src/object/sp-guide.cpp:301
+#, fuzzy
+msgctxt "Undo"
+msgid "Delete All Guides"
+msgstr "Gairės pašalinimas"
 
 #: ../src/object/sp-guide.cpp:492
 #, fuzzy
@@ -23806,41 +23915,6 @@ msgstr "Atkarpa"
 #: ../src/object/sp-lpe-item.cpp:285 ../src/object/sp-lpe-item.cpp:1261
 msgid "An exception occurred during execution of the Path Effect."
 msgstr ""
-
-#: ../src/object/sp-marker.cpp:580
-#, fuzzy
-msgid "Set marker orientation"
-msgstr "Tekstas: orientacijos pakeitimas"
-
-#: ../src/object/sp-marker.cpp:591
-#, fuzzy
-msgid "Set marker size"
-msgstr "Linijos žymių nustatymas"
-
-#: ../src/object/sp-marker.cpp:601
-#, fuzzy
-msgid "Set marker scale with stroke"
-msgstr "Puslapio padėtis"
-
-#: ../src/object/sp-marker.cpp:612
-#, fuzzy
-msgid "Set marker offset"
-msgstr "Linijos žymių nustatymas"
-
-#: ../src/object/sp-marker.cpp:622
-#, fuzzy
-msgid "Set marker uniform scaling"
-msgstr "Linijos spalvos nustatymas"
-
-#: ../src/object/sp-marker.cpp:635 ../share/ui/marker-popup.glade:290
-#, fuzzy
-msgid "Flip marker horizontally"
-msgstr "Horizontalus atspindys"
-
-#: ../src/object/sp-marker.cpp:651
-#, fuzzy
-msgid "Set marker opacity"
-msgstr "_Linijos spalva"
 
 #. TRANSLATORS COMMENT: %s is either "outset" or "inset" depending on sign
 #: ../src/object/sp-offset.cpp:335
@@ -24023,6 +24097,13 @@ msgstr "Pažymėkite <b>objektą</b>, kurį norite pakelti."
 msgid "Combining paths..."
 msgstr "Uždaroma kreivė"
 
+#: ../src/path-chemistry.cpp:189
+#, fuzzy
+#| msgid "Combine"
+msgctxt "Undo"
+msgid "Combine"
+msgstr "Apjungimas"
+
 #: ../src/path-chemistry.cpp:196
 #, fuzzy
 msgid "<b>No path(s)</b> to combine in the selection."
@@ -24038,6 +24119,9 @@ msgid "Breaking apart paths..."
 msgstr "Padalijimas"
 
 #: ../src/path-chemistry.cpp:295
+#, fuzzy
+#| msgid "Break apart"
+msgctxt "Undo"
 msgid "Break apart"
 msgstr "Padalijimas"
 
@@ -24054,6 +24138,9 @@ msgid "Converting objects to paths..."
 msgstr "Objektai verčiami kreivėmis..."
 
 #: ../src/path-chemistry.cpp:336
+#, fuzzy
+#| msgid "Object to path"
+msgctxt "Undo"
 msgid "Object to path"
 msgstr "Kreivė iš objekto"
 
@@ -24070,6 +24157,9 @@ msgid "Reversing paths..."
 msgstr "Apverčiamos kreivių kryptys..."
 
 #: ../src/path-chemistry.cpp:721
+#, fuzzy
+#| msgid "Reverse path"
+msgctxt "Undo"
 msgid "Reverse path"
 msgstr "Kreivės krypties apvertimas"
 
@@ -24077,7 +24167,45 @@ msgstr "Kreivės krypties apvertimas"
 msgid "<b>No paths</b> to reverse in the selection."
 msgstr "Pažymėjime <b>nėra kreivių</b>, kurių kryptį galima keisti"
 
+#: ../src/path/path-boolop.cpp:48
+#, fuzzy
+#| msgid "Union"
+msgctxt "Undo"
+msgid "Union"
+msgstr "Sąjunga"
+
+#: ../src/path/path-boolop.cpp:53
+#, fuzzy
+#| msgid "Intersection"
+msgctxt "Undo"
+msgid "Intersection"
+msgstr "Sankirta"
+
+#: ../src/path/path-boolop.cpp:58
+#, fuzzy
+#| msgid "Difference"
+msgctxt "Undo"
+msgid "Difference"
+msgstr "Atimtis"
+
+#: ../src/path/path-boolop.cpp:63
+#, fuzzy
+#| msgid "Exclusion"
+msgctxt "Undo"
+msgid "Exclusion"
+msgstr "Išskyrimas"
+
+#: ../src/path/path-boolop.cpp:68
+#, fuzzy
+#| msgid "Division"
+msgctxt "Undo"
+msgid "Division"
+msgstr "Dalinimas"
+
 #: ../src/path/path-boolop.cpp:73
+#, fuzzy
+#| msgid "Cut path"
+msgctxt "Undo"
 msgid "Cut path"
 msgstr "Karpyti kreivę"
 
@@ -24116,12 +24244,20 @@ msgstr ""
 
 #: ../src/path/path-object-set.cpp:69
 #, fuzzy
+msgctxt "Undo"
 msgid "Convert stroke to path"
 msgstr "Linija į kreivę"
 
 #: ../src/path/path-object-set.cpp:81
 msgid "Select <b>path(s)</b> to simplify."
 msgstr "Pažymėkite paprastinamą <b>kreivę</b>."
+
+#: ../src/path/path-object-set.cpp:129
+#, fuzzy
+#| msgid "Simplify"
+msgctxt "Undo"
+msgid "Simplify"
+msgstr "Supaprastinti"
 
 #: ../src/path/path-object-set.cpp:135
 #, c-format
@@ -24138,11 +24274,13 @@ msgstr "Pažymėtas objektas <b>nėra kreivė</b>, įtraukimas/išpūtimas negal
 
 #: ../src/path/path-offset.cpp:188 ../src/path/path-offset.cpp:253
 #, fuzzy
+msgctxt "Undo"
 msgid "Create linked offset"
 msgstr "Kurti _Nuorodą"
 
 #: ../src/path/path-offset.cpp:189 ../src/path/path-offset.cpp:254
 #, fuzzy
+msgctxt "Undo"
 msgid "Create dynamic offset"
 msgstr "Sukurti dinaminį (keičiamą) išpūtimą"
 
@@ -24152,11 +24290,13 @@ msgstr "Pažymėkite <b>kreivę</b> įtraukimui ar išpūtimui."
 
 #: ../src/path/path-offset.cpp:443
 #, fuzzy
+msgctxt "Undo"
 msgid "Outset path"
 msgstr "Paslinkta kreivė"
 
 #: ../src/path/path-offset.cpp:443
 #, fuzzy
+msgctxt "Undo"
 msgid "Inset path"
 msgstr "Paslinkta kreivė"
 
@@ -24462,9 +24602,23 @@ msgstr "RDF „License“ sekcijos XML fragmentas."
 msgid "<b>Nothing</b> was deleted."
 msgstr "<b>Niekas</b> nepašalinta."
 
+#: ../src/selection-chemistry.cpp:379 ../src/ui/tools/text-tool.cpp:912
+#, fuzzy
+#| msgid "Delete"
+msgctxt "Undo"
+msgid "Delete"
+msgstr "Šalinimas"
+
 #: ../src/selection-chemistry.cpp:414
 msgid "Select <b>object(s)</b> to duplicate."
 msgstr "Pažymėkite dubliuojamą <b>objektą</b>."
+
+#: ../src/selection-chemistry.cpp:597 ../src/selection-chemistry.cpp:601
+#, fuzzy
+#| msgid "Duplicate"
+msgctxt "Undo"
+msgid "Duplicate"
+msgstr "Dubliuoti"
 
 #: ../src/selection-chemistry.cpp:607
 #, c-format
@@ -24472,6 +24626,9 @@ msgid "%s copy"
 msgstr ""
 
 #: ../src/selection-chemistry.cpp:633
+#, fuzzy
+#| msgid "Delete all"
+msgctxt "Undo"
 msgid "Delete all"
 msgstr "Šalinti viską"
 
@@ -24496,6 +24653,7 @@ msgstr ""
 
 #: ../src/selection-chemistry.cpp:863
 #, fuzzy
+msgctxt "Undo"
 msgid "Pop selection from group"
 msgstr "Pažymėto objekto išskiriamo būdas:"
 
@@ -24521,11 +24679,15 @@ msgstr ""
 
 #: ../src/selection-chemistry.cpp:1051
 #, fuzzy
-msgctxt "Undo action"
+#| msgid "Raise"
+msgctxt "Undo"
 msgid "Raise"
 msgstr "Kelti"
 
 #: ../src/selection-chemistry.cpp:1075
+#, fuzzy
+#| msgid "Raise to top"
+msgctxt "Undo"
 msgid "Raise to top"
 msgstr "Pakėlimas iki viršaus"
 
@@ -24535,7 +24697,8 @@ msgstr "Pažymėkite <b>objektą</b>, kurį norite nuleisti."
 
 #: ../src/selection-chemistry.cpp:1127
 #, fuzzy
-msgctxt "Undo action"
+#| msgid "Lower"
+msgctxt "Undo"
 msgid "Lower"
 msgstr "Leisti"
 
@@ -24544,6 +24707,9 @@ msgid "Select <b>object(s)</b> to lower to bottom."
 msgstr "Pažymėkite <b>objektą</b>, kurį norite nuleisti iki apačios."
 
 #: ../src/selection-chemistry.cpp:1162
+#, fuzzy
+#| msgid "Lower to bottom"
+msgctxt "Undo"
 msgid "Lower to bottom"
 msgstr "Nuleisti į apačią"
 
@@ -24559,7 +24725,7 @@ msgstr "Pakėlimas iki viršaus"
 
 #: ../src/selection-chemistry.cpp:1186
 #, fuzzy
-msgctxt "Undo action"
+msgctxt "Undo"
 msgid "stack up"
 msgstr "Atstatyti"
 
@@ -24575,21 +24741,33 @@ msgstr "Nuleisti į apačią"
 
 #: ../src/selection-chemistry.cpp:1210
 #, fuzzy
-msgctxt "Undo action"
+msgctxt "Undo"
 msgid "stack down"
 msgstr "Atstatyti"
 
 #: ../src/selection-chemistry.cpp:1221
 #, fuzzy
+msgctxt "Undo"
 msgid "Cut text"
 msgstr "Kurti tekstą"
 
+#: ../src/selection-chemistry.cpp:1297
+#, fuzzy
+#| msgid "Paste"
+msgctxt "Undo"
+msgid "Paste"
+msgstr "Įklijuoti"
+
 #: ../src/selection-chemistry.cpp:1305
+#, fuzzy
+#| msgid "Paste style"
+msgctxt "Undo"
 msgid "Paste style"
 msgstr "Įklijuoti stilių"
 
 #: ../src/selection-chemistry.cpp:1313
 #, fuzzy
+msgctxt "Undo"
 msgid "Paste live path effect"
 msgstr "Įklijuoti dydį atskirai"
 
@@ -24601,6 +24779,7 @@ msgstr "Pažymėkite <b>objektus</b>, kuriems įklijuoti dydį."
 #: ../src/selection-chemistry.cpp:1343
 #: ../src/ui/dialog/object-attributes.cpp:313
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove live path effect"
 msgstr "Šalinti žalią spalvą"
 
@@ -24614,16 +24793,22 @@ msgstr ""
 #: ../src/selection-chemistry.cpp:1372
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1802
 #: ../src/ui/dialog/object-attributes.cpp:702
-#: ../share/ui/object-properties.ui:333 ../share/ui/paint-attribute.ui:164
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove filter"
 msgstr "Be užpildo"
 
 #: ../src/selection-chemistry.cpp:1381
+#, fuzzy
+#| msgid "Paste size"
+msgctxt "Undo"
 msgid "Paste size"
 msgstr "Įklijuoti dydį"
 
 #: ../src/selection-chemistry.cpp:1389
+#, fuzzy
+#| msgid "Paste size separately"
+msgctxt "Undo"
 msgid "Paste size separately"
 msgstr "Įklijuoti dydį atskirai"
 
@@ -24633,6 +24818,9 @@ msgstr ""
 "Pažymėkite <b>objektus</b>, kuriuos norite nuleisti į žemiau esantį sluoksnį."
 
 #: ../src/selection-chemistry.cpp:1444
+#, fuzzy
+#| msgid "Raise to next layer"
+msgctxt "Undo"
 msgid "Raise to next layer"
 msgstr "Perkėlimas į aukštesnį sluoksnį"
 
@@ -24647,6 +24835,9 @@ msgstr ""
 "sluoksnį."
 
 #: ../src/selection-chemistry.cpp:1490
+#, fuzzy
+#| msgid "Lower to previous layer"
+msgctxt "Undo"
 msgid "Lower to previous layer"
 msgstr "Perkėlimas į žemesnį sluoksnį"
 
@@ -24665,29 +24856,41 @@ msgstr ""
 
 #: ../src/selection-chemistry.cpp:1829
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove transform"
 msgstr "Nuimti _Transfomacijas"
 
 #: ../src/selection-chemistry.cpp:2233
+#, fuzzy
+#| msgid "Move vertically"
+msgctxt "Undo"
 msgid "Move vertically"
 msgstr "Vertikalus perkėlimas"
 
 #: ../src/selection-chemistry.cpp:2235
+#, fuzzy
+#| msgid "Move horizontally"
+msgctxt "Undo"
 msgid "Move horizontally"
 msgstr "Horizontalus perkėlimas"
 
 #: ../src/selection-chemistry.cpp:2237 ../src/selection-chemistry.cpp:2282
 #: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:755
+#, fuzzy
+#| msgid "Move"
+msgctxt "Undo"
 msgid "Move"
 msgstr "Perkėlimas"
 
 #: ../src/selection-chemistry.cpp:2278
 #, fuzzy
+msgctxt "Undo"
 msgid "Move vertically by pixels"
 msgstr "Vertikalus perkėlimas"
 
 #: ../src/selection-chemistry.cpp:2280
 #, fuzzy
+msgctxt "Undo"
 msgid "Move horizontally by pixels"
 msgstr "Horizontalus perkėlimas"
 
@@ -24702,7 +24905,7 @@ msgstr "Pasirinkite rikiuojamą <b>objektą</b>."
 
 #: ../src/selection-chemistry.cpp:2577
 #, fuzzy
-msgctxt "Action"
+msgctxt "Undo"
 msgid "Clone"
 msgstr "Klonai"
 
@@ -24723,6 +24926,7 @@ msgstr "Pažymėjime <b>nėra klonų</b>, kuriuos galima atrišti."
 
 #: ../src/selection-chemistry.cpp:2654
 #, fuzzy
+msgctxt "Undo"
 msgid "Relink clone"
 msgstr "Klono atrišimas"
 
@@ -24736,6 +24940,9 @@ msgid "<b>No clones to unlink</b> in the selection."
 msgstr "Pažymėjime <b>nėra klonų</b>, kuriuos galima atrišti."
 
 #: ../src/selection-chemistry.cpp:2744
+#, fuzzy
+#| msgid "Unlink clone"
+msgctxt "Undo"
 msgid "Unlink clone"
 msgstr "Klono atrišimas"
 
@@ -24747,6 +24954,7 @@ msgstr ""
 
 #: ../src/selection-chemistry.cpp:2781
 #, fuzzy
+msgctxt "Undo"
 msgid "Unlink clone recursively"
 msgstr "Klono atrišimas"
 
@@ -24778,11 +24986,14 @@ msgstr ""
 "sekcijoje)"
 
 #: ../src/selection-chemistry.cpp:2975
+#, fuzzy
+msgctxt "Undo"
 msgid "Fill between many"
-msgstr ""
+msgstr "_Užpildas ir linija"
 
 #: ../src/selection-chemistry.cpp:2977
 #, fuzzy
+msgctxt "Undo"
 msgid "Clone original"
 msgstr "Pakeisti tekstą..."
 
@@ -24798,6 +25009,7 @@ msgstr "Pažymėkite <b>objektus</b>, kuriuos norite paversti raštu."
 
 #: ../src/selection-chemistry.cpp:3059
 #, fuzzy
+msgctxt "Undo"
 msgid "Objects to marker"
 msgstr "Objektai į raštą"
 
@@ -24808,6 +25020,7 @@ msgstr "Pažymėkite <b>objektus</b>, kuriuos norite paversti raštu."
 
 #: ../src/selection-chemistry.cpp:3103
 #, fuzzy
+msgctxt "Undo"
 msgid "Objects to guides"
 msgstr "Objektai į raštą"
 
@@ -24817,18 +25030,25 @@ msgid "Select <b>objects</b> to convert to symbol."
 msgstr "Pažymėkite <b>objektus</b>, kuriuos norite paversti raštu."
 
 #: ../src/selection-chemistry.cpp:3251
+#, fuzzy
+msgctxt "Undo"
 msgid "Group to symbol"
-msgstr ""
+msgstr "Kopijuoti spalvą"
 
 #: ../src/selection-chemistry.cpp:3268
+#, fuzzy
+msgctxt "Undo"
 msgid "unSymbol all selected symbols"
-msgstr ""
+msgstr "Sugrupuoti pažymėtus objektus"
 
 #: ../src/selection-chemistry.cpp:3282
 msgid "Select <b>object(s)</b> to convert to pattern."
 msgstr "Pažymėkite <b>objektus</b>, kuriuos norite paversti raštu."
 
 #: ../src/selection-chemistry.cpp:3364
+#, fuzzy
+#| msgid "Objects to pattern"
+msgctxt "Undo"
 msgid "Objects to pattern"
 msgstr "Objektai į raštą"
 
@@ -24841,6 +25061,9 @@ msgid "<b>No pattern fills</b> in the selection."
 msgstr "Pažymėjime <b>nėra rašto</b>."
 
 #: ../src/selection-chemistry.cpp:3436
+#, fuzzy
+#| msgid "Pattern to objects"
+msgctxt "Undo"
 msgid "Pattern to objects"
 msgstr "Raštas į objektus"
 
@@ -24854,6 +25077,9 @@ msgid "Rendering bitmap..."
 msgstr "Apverčiamos kreivių kryptys..."
 
 #: ../src/selection-chemistry.cpp:3552
+#, fuzzy
+#| msgid "Create bitmap"
+msgctxt "Undo"
 msgid "Create bitmap"
 msgstr "Taškinio vaizdo sukūrimas"
 
@@ -24863,8 +25089,14 @@ msgstr "Pažymėkite <b>objektus</b>, iš kurių kurti kaukę ar kirpimo kreivę
 
 #: ../src/selection-chemistry.cpp:3656
 #, fuzzy
+msgctxt "Undo"
 msgid "Create Clip Group"
 msgstr "Kurti klo_ną"
+
+#: ../src/selection-chemistry.cpp:3695
+msgctxt "Undo"
+msgid "Chameleon Fill"
+msgstr ""
 
 #: ../src/selection-chemistry.cpp:3723
 msgid "Select mask object and <b>object(s)</b> to apply clippath or mask to."
@@ -24882,6 +25114,19 @@ msgstr ""
 msgid "Select <b>object(s)</b> to fit canvas to."
 msgstr "Pažymėkite <b>objektus</b>, kuriems įklijuoti dydį."
 
+#: ../src/selection-chemistry.cpp:4005
+#, fuzzy
+#| msgid "Fit Page to Selection"
+msgctxt "Undo"
+msgid "Fit Page to Selection"
+msgstr "Priderinti puslapį prie pažymėjimo"
+
+#: ../src/selection-chemistry.cpp:4076
+#, fuzzy
+msgctxt "Undo"
+msgid "Swap fill and stroke of an object"
+msgstr "Sukeitsi užpildą ir liniją"
+
 #: ../src/selection-chemistry.cpp:4095
 #, fuzzy
 msgid "Select <b>path(s)</b> to create fill between."
@@ -24889,11 +25134,13 @@ msgstr "Pažymėkite <b>kreives</b>, kurių kryptį norite keisti."
 
 #: ../src/selection-chemistry.cpp:4149
 #, fuzzy
+msgctxt "Undo"
 msgid "Create linked fill object between paths"
 msgstr "Sukurti pažymėtų kreivių sąjungą"
 
 #: ../src/selection-chemistry.cpp:4418
 #, fuzzy
+msgctxt "Undo"
 msgid "Transform selected items"
 msgstr "Įterpti tik pažymėtus vaizdus"
 
@@ -24993,35 +25240,37 @@ msgstr[0] "<i>%s</i>"
 msgstr[1] "<i>%s</i>"
 msgstr[2] "<i>%s</i>"
 
-#: ../src/selection.cpp:222
+#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:816
 #, fuzzy
-msgid "Grow"
-msgstr "_Grupuoti"
+#| msgid "Scale"
+msgctxt "Undo"
+msgid "Scale"
+msgstr "Ištempimas/sutraukimas"
 
-#: ../src/selection.cpp:222
-msgid "Shrink"
-msgstr ""
-
-#: ../src/selection.cpp:263 ../share/ui/menus.ui:904
+#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
 #, fuzzy
-msgid "Rotate 90° CW"
-msgstr "Pasukti _90&#176;"
-
-#: ../src/selection.cpp:265 ../share/ui/menus.ui:910
-#, fuzzy
-msgid "Rotate 90° CCW"
-msgstr "Atsukti 9_0&#176;"
+#| msgid "Rotate"
+msgctxt "Undo"
+msgid "Rotate"
+msgstr "Sukimas"
 
 #: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:934
+#, fuzzy
+#| msgid "Skew"
+msgctxt "Undo"
 msgid "Skew"
 msgstr "Kreivinimas"
 
 #: ../src/seltrans.cpp:509
+#, fuzzy
+#| msgid "Set center"
+msgctxt "Undo"
 msgid "Set center"
 msgstr "Nustatyti centrą"
 
 #: ../src/seltrans.cpp:661
 #, fuzzy
+msgctxt "Undo"
 msgid "Stamp"
 msgstr "Žingsnis"
 
@@ -25084,6 +25333,9 @@ msgid ""
 msgstr ""
 
 #: ../src/seltrans.cpp:878
+#, fuzzy
+#| msgid "Reset center"
+msgctxt "Undo"
 msgid "Reset center"
 msgstr "Atkurti centrą"
 
@@ -25140,6 +25392,13 @@ msgstr ""
 msgid "The flowed text(s) must be <b>visible</b> in order to be put on a path."
 msgstr ""
 
+#: ../src/text-chemistry.cpp:170
+#, fuzzy
+#| msgid "Put text on path"
+msgctxt "Undo"
+msgid "Put text on path"
+msgstr "Dėstyti tekstą pagal kreivės kontūrą"
+
 #: ../src/text-chemistry.cpp:181
 msgid "Select <b>a text on path</b> to remove it from path."
 msgstr ""
@@ -25149,6 +25408,13 @@ msgstr ""
 msgid "<b>No texts-on-paths</b> in the selection."
 msgstr "Pažymėjime nėra <b>teksto ant kreivės</b>"
 
+#: ../src/text-chemistry.cpp:200
+#, fuzzy
+#| msgid "Remove text from path"
+msgctxt "Undo"
+msgid "Remove text from path"
+msgstr "Atrišti tekstą nuo kreivės"
+
 #: ../src/text-chemistry.cpp:240 ../src/text-chemistry.cpp:258
 msgid "Select <b>text(s)</b> to remove kerns from."
 msgstr ""
@@ -25156,11 +25422,15 @@ msgstr ""
 "naikinti."
 
 #: ../src/text-chemistry.cpp:260
+#, fuzzy
+#| msgid "Remove manual kerns"
+msgctxt "Undo"
 msgid "Remove manual kerns"
 msgstr "Naikinti rankinius tarpus"
 
 #: ../src/text-chemistry.cpp:290
 #, fuzzy
+msgctxt "Undo"
 msgid "Flow text subtract shape"
 msgstr "Teksto išdėstymas rėmuose"
 
@@ -25177,6 +25447,9 @@ msgstr ""
 "kuriose dėstyti tekstą."
 
 #: ../src/text-chemistry.cpp:347 ../src/text-chemistry.cpp:414
+#, fuzzy
+#| msgid "Flow text into shape"
+msgctxt "Undo"
 msgid "Flow text into shape"
 msgstr "Teksto išdėstymas rėmuose"
 
@@ -25186,6 +25459,7 @@ msgstr "Pažymėkite <b>dėstytą tekstą</b>, kurį norite atrišti."
 
 #: ../src/text-chemistry.cpp:555
 #, fuzzy
+msgctxt "Undo"
 msgid "Unflow flowed text"
 msgstr "Dėstytas tekstas"
 
@@ -25197,6 +25471,7 @@ msgstr "Pažymėkite <b>objektus</b>, kuriuos norite paversti kreivėmis."
 
 #: ../src/text-chemistry.cpp:678
 #, fuzzy
+msgctxt "Undo"
 msgid "Convert text to glyphs"
 msgstr "Versti tekstus į kreives"
 
@@ -25206,6 +25481,9 @@ msgid "Select <b>flowed text(s)</b> to convert."
 msgstr "Pažymėkite <b>dėstytą tekstą</b>, kurį norite atrišti."
 
 #: ../src/text-chemistry.cpp:731
+#, fuzzy
+#| msgid "Convert flowed text to text"
+msgctxt "Undo"
 msgid "Convert flowed text to text"
 msgstr "Dėstyto teksto pavertimas paprastu tekstu"
 
@@ -25260,6 +25538,9 @@ msgid "Trace: Starting trace..."
 msgstr "_Tirti Vaizdą..."
 
 #: ../src/trace/trace.cpp:535
+#, fuzzy
+#| msgid "Trace bitmap"
+msgctxt "Undo"
 msgid "Trace bitmap"
 msgstr "Taškinio vaizdo tyrimas"
 
@@ -25637,11 +25918,13 @@ msgstr "Sluoksnio atrakinimas"
 
 #: ../src/ui/contextmenu.cpp:415
 #, fuzzy
+msgctxt "Undo"
 msgid "Unhid objects"
 msgstr "Rodyti objektą"
 
 #: ../src/ui/contextmenu.cpp:415
 #, fuzzy
+msgctxt "Undo"
 msgid "Unlocked objects"
 msgstr "Atrakinti objektą"
 
@@ -25698,6 +25981,9 @@ msgid "No items found"
 msgstr "Objektų nerasta"
 
 #: ../src/ui/dialog/attrdialog.cpp:130 ../src/ui/tools/text-tool.cpp:1807
+#, fuzzy
+#| msgid "Type text"
+msgctxt "Undo"
 msgid "Type text"
 msgstr "Teksto įvedimas"
 
@@ -25717,6 +26003,9 @@ msgid "Attribute Value"
 msgstr "Atributo reikšmė"
 
 #: ../src/ui/dialog/attrdialog.cpp:508
+#, fuzzy
+#| msgid "Delete attribute"
+msgctxt "Undo"
 msgid "Delete attribute"
 msgstr "Šalinti atributą"
 
@@ -25735,11 +26024,13 @@ msgstr ""
 
 #: ../src/ui/dialog/attrdialog.cpp:726
 #, fuzzy
+msgctxt "Undo"
 msgid "Rename attribute"
 msgstr "Įrašyti atributo reikšmę"
 
 #: ../src/ui/dialog/attrdialog.cpp:764
 #, fuzzy
+msgctxt "Undo"
 msgid "Change attribute value"
 msgstr "Atributo keitimas"
 
@@ -26491,6 +26782,9 @@ msgid "Select <b>one object</b> whose tiled clones to unclump."
 msgstr "Pasirinkite <b>objektą</b>, kurio kopijas perrikiuoti."
 
 #: ../src/ui/dialog/clonetiler.cpp:1970
+#, fuzzy
+#| msgid "Unclump tiled clones"
+msgctxt "Undo"
 msgid "Unclump tiled clones"
 msgstr "Išdėstytų klonų išdėstymo sutvarkymas"
 
@@ -26499,6 +26793,9 @@ msgid "Select <b>one object</b> whose tiled clones to remove."
 msgstr "Pasirinkite <b>objektą</b>, kurio rikiuotas kopijas naikinti."
 
 #: ../src/ui/dialog/clonetiler.cpp:2016
+#, fuzzy
+#| msgid "Delete tiled clones"
+msgctxt "Undo"
 msgid "Delete tiled clones"
 msgstr "Išdėstytų klonų pašalinimas"
 
@@ -26516,6 +26813,9 @@ msgid "<small>Creating tiled clones...</small>"
 msgstr "<small>Nėra rikiuotų objekto kopijų.</small>"
 
 #: ../src/ui/dialog/clonetiler.cpp:2458
+#, fuzzy
+#| msgid "Create tiled clones"
+msgctxt "Undo"
 msgid "Create tiled clones"
 msgstr "Išdėstytų klonų sukūrimas"
 
@@ -26545,19 +26845,27 @@ msgstr ""
 
 #: ../src/ui/dialog/color-item.cpp:330
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke color to none"
 msgstr "Linijos spalvos nustatymas"
 
 #: ../src/ui/dialog/color-item.cpp:330
 #, fuzzy
+msgctxt "Undo"
 msgid "Set fill color to none"
 msgstr "Užpildo spalvos nustatymas"
 
 #: ../src/ui/dialog/color-item.cpp:333 ../src/ui/dialog/color-item.cpp:339
+#, fuzzy
+#| msgid "Set stroke color from swatch"
+msgctxt "Undo"
 msgid "Set stroke color from swatch"
 msgstr "Linijos spalvos parinkimas iš paletės"
 
 #: ../src/ui/dialog/color-item.cpp:333 ../src/ui/dialog/color-item.cpp:339
+#, fuzzy
+#| msgid "Set fill color from swatch"
+msgctxt "Undo"
 msgid "Set fill color from swatch"
 msgstr "Užpildo spalvos parinkimas iš paletės"
 
@@ -26592,14 +26900,23 @@ msgstr "Vientisa spalva"
 msgid "Convert"
 msgstr "Viršelis"
 
+#: ../src/ui/dialog/color-item.cpp:429 ../src/ui/widget/paint-attribute.cpp:238
+#, fuzzy
+msgctxt "Undo"
+msgid "Delete swatch"
+msgstr "Trinti punktą"
+
 #: ../src/ui/dialog/color-item.cpp:465
 #, fuzzy
+msgctxt "Undo"
 msgid "Pin swatch"
 msgstr "Įrašyti"
 
 #: ../src/ui/dialog/color-item.cpp:465
+#, fuzzy
+msgctxt "Undo"
 msgid "Unpin swatch"
-msgstr ""
+msgstr "Įrašyti"
 
 #: ../src/ui/dialog/command-palette.cpp:523
 msgid "boolean"
@@ -26939,74 +27256,98 @@ msgstr "Licencija"
 
 #: ../src/ui/dialog/document-properties.cpp:309
 #: ../src/ui/toolbar/page-toolbar.cpp:389
+#, fuzzy
+#| msgid "Set page size"
+msgctxt "Undo"
 msgid "Set page size"
 msgstr "Puslapio dydis"
 
 #: ../src/ui/dialog/document-properties.cpp:320
 #, fuzzy
+msgctxt "Undo"
 msgid "Set viewbox position"
 msgstr "Atsitiktinė pozicija"
 
 #: ../src/ui/dialog/document-properties.cpp:332
 #, fuzzy
+msgctxt "Undo"
 msgid "Set viewbox size"
 msgstr "Puslapio dydis"
 
 #: ../src/ui/dialog/document-properties.cpp:384
 #, fuzzy
+msgctxt "Undo"
 msgid "Set page scale"
 msgstr "Puslapio dydis"
 
 #: ../src/ui/dialog/document-properties.cpp:464
-#: ../src/ui/widget/page-properties.cpp:151
 #, fuzzy
+msgctxt "Undo"
 msgid "Desk color"
 msgstr "Kopijuoti spalvą"
 
+#: ../src/ui/dialog/document-properties.cpp:467
+#, fuzzy
+#| msgid "Background color"
+msgctxt "Undo"
+msgid "Background color"
+msgstr "Fono spalva"
+
 #: ../src/ui/dialog/document-properties.cpp:470
 #, fuzzy
+msgctxt "Undo"
 msgid "Border color"
 msgstr "Rėmelio _spalva"
 
 #: ../src/ui/dialog/document-properties.cpp:513
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle checkerboard"
 msgstr "_Lenta"
 
 #: ../src/ui/dialog/document-properties.cpp:516
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle page border"
 msgstr "Rodyti puslapio _rėmelį"
 
 #: ../src/ui/dialog/document-properties.cpp:519
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle border on top"
 msgstr "Puslapio rėmelio spalva"
 
 #: ../src/ui/dialog/document-properties.cpp:522
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle page shadow"
 msgstr "Daryti sluoksnį nematomu ar matomu"
 
 #: ../src/ui/dialog/document-properties.cpp:525
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle anti-aliasing"
 msgstr "Pradinis dydis"
 
 #: ../src/ui/dialog/document-properties.cpp:528
+#, fuzzy
+msgctxt "Undo"
 msgid "Toggle clip to page mode"
-msgstr ""
+msgstr "Klijuoti prie puslapio ribų"
 
 #: ../src/ui/dialog/document-properties.cpp:531
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle page label style"
 msgstr "Daryti sluoksnį nematomu ar matomu"
 
 #: ../src/ui/dialog/document-properties.cpp:534
+msgctxt "Undo"
 msgid "Toggle system coordinate Y axis orientation"
 msgstr ""
 
 #: ../src/ui/dialog/document-properties.cpp:537
+msgctxt "Undo"
 msgid "Toggle system coordinate origin correction"
 msgstr ""
 
@@ -27015,10 +27356,16 @@ msgid "<b>Guides</b>"
 msgstr "<b>Gairės</b>"
 
 #: ../src/ui/dialog/document-properties.cpp:685
+#, fuzzy
+#| msgid "Link Color Profile"
+msgctxt "Undo"
 msgid "Link Color Profile"
 msgstr "Link Color Profile"
 
 #: ../src/ui/dialog/document-properties.cpp:735
+#, fuzzy
+#| msgid "Remove linked color profile"
+msgctxt "Undo"
 msgid "Remove linked color profile"
 msgstr "Pašalinti susietą spalvų profilį"
 
@@ -27104,6 +27451,9 @@ msgid "<b>License</b>"
 msgstr "<b>Licencija</b>"
 
 #: ../src/ui/dialog/document-properties.cpp:1087
+#, fuzzy
+#| msgid "Add external script..."
+msgctxt "Undo"
 msgid "Add external script..."
 msgstr "Pridėti išorinį scenarijų..."
 
@@ -27119,21 +27469,25 @@ msgstr "Šalinti elementą"
 
 #: ../src/ui/dialog/document-properties.cpp:1128
 #, fuzzy
+msgctxt "Undo"
 msgid "Add embedded script..."
 msgstr "Pridėti išorinį scenarijų..."
 
 #: ../src/ui/dialog/document-properties.cpp:1160
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove external script"
 msgstr "Atrišti tekstą nuo kreivės"
 
 #: ../src/ui/dialog/document-properties.cpp:1188
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove embedded script"
 msgstr "Šalinti tinklelį"
 
 #: ../src/ui/dialog/document-properties.cpp:1285
 #, fuzzy
+msgctxt "Undo"
 msgid "Edit embedded script"
 msgstr "Šalinti tinklelį"
 
@@ -27147,6 +27501,9 @@ msgid "There are no grids defined."
 msgstr ""
 
 #: ../src/ui/dialog/document-properties.cpp:1622
+#, fuzzy
+#| msgid "Create new grid"
+msgctxt "Undo"
 msgid "Create new grid"
 msgstr "Kurti naują tinklelį"
 
@@ -27352,6 +27709,7 @@ msgstr "Žingsnių skaičius"
 
 #: ../src/ui/dialog/document-properties.cpp:1827
 #, fuzzy
+msgctxt "Undo"
 msgid "Change grid units"
 msgstr "Mazgo tipo pakeitimas"
 
@@ -27359,17 +27717,20 @@ msgstr "Mazgo tipo pakeitimas"
 #: ../src/ui/dialog/document-properties.cpp:1829
 #: ../src/ui/dialog/document-properties.cpp:1833
 #, fuzzy
+msgctxt "Undo"
 msgid "Change grid dimensions"
 msgstr "Dalinimas"
 
 #: ../src/ui/dialog/document-properties.cpp:1830
 #, fuzzy
 #| msgid "Change gradient stop color"
+msgctxt "Undo"
 msgid "Change grid color"
 msgstr "Gradiento spalvos pakeitimas"
 
 #: ../src/ui/dialog/document-properties.cpp:1831
 #, fuzzy
+msgctxt "Undo"
 msgid "Change grid number of lines"
 msgstr "Žvaigždė: kampų skaičiaus pakeitimas"
 
@@ -27380,6 +27741,9 @@ msgid "Delete this grid"
 msgstr "Gairės pašalinimas"
 
 #: ../src/ui/dialog/document-properties.cpp:1864
+#, fuzzy
+#| msgid "Remove grid"
+msgctxt "Undo"
 msgid "Remove grid"
 msgstr "Šalinti tinklelį"
 
@@ -27426,11 +27790,13 @@ msgstr "Eksportuoti kaip GIMP paletę"
 
 #: ../src/ui/dialog/document-resources.cpp:190
 #, fuzzy
+msgctxt "Undo"
 msgid "Delete pattern"
 msgstr "Šalinti sluoksnį"
 
 #: ../src/ui/dialog/document-resources.cpp:195
 #, fuzzy
+msgctxt "Undo"
 msgid "Delete gradient"
 msgstr "Gradiento spalvos pašalinimas"
 
@@ -27537,6 +27903,7 @@ msgstr "Stilius"
 
 #: ../src/ui/dialog/document-resources.cpp:1204
 #, fuzzy
+msgctxt "Undo"
 msgid "Edit object title"
 msgstr "Objekto pavadinimo nustatymas"
 
@@ -27597,6 +27964,7 @@ msgstr "Žymeklis"
 
 #: ../src/ui/dialog/export-batch.cpp:875
 #, fuzzy
+msgctxt "Undo"
 msgid "Set Batch Export Options"
 msgstr "Puslapio padėtis"
 
@@ -27612,6 +27980,7 @@ msgstr "Eksportuojama %s (%d x %d)"
 
 #: ../src/ui/dialog/export-single.cpp:781
 #, fuzzy
+msgctxt "Undo"
 msgid "Set Export Options"
 msgstr "Puslapio padėtis"
 
@@ -27873,6 +28242,7 @@ msgstr ""
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1259
 #, fuzzy
+msgctxt "Undo"
 msgid "New transfer function type"
 msgstr "Įrankiai"
 
@@ -27934,8 +28304,10 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1391
+#, fuzzy
+msgctxt "Undo"
 msgid "New light source"
-msgstr ""
+msgstr "Šaltinis"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1447
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1566
@@ -27963,11 +28335,13 @@ msgstr "Atstumo tarp mazgų pakeitimas"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1584
 #, fuzzy
+msgctxt "Undo"
 msgid "Rename filter"
 msgstr "Be užpildo"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1642
 #, fuzzy
+msgctxt "Undo"
 msgid "Apply filter"
 msgstr "Sluoksnio sukūrimas"
 
@@ -27979,11 +28353,13 @@ msgstr "Filtrai"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1769
 #, fuzzy
+msgctxt "Undo"
 msgid "Add filter"
 msgstr "Sluoksnio sukūrimas"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1824
 #, fuzzy
+msgctxt "Undo"
 msgid "Duplicate filter"
 msgstr "Elemento dubliavimas"
 
@@ -27996,17 +28372,22 @@ msgid "Connections"
 msgstr "Jungtys"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2087
+#, fuzzy
+msgctxt "Undo"
 msgid "Remove filter primitive"
-msgstr ""
+msgstr "Be užpildo"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2609
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove merge node"
 msgstr "Šalinti žalią spalvą"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2728
+#, fuzzy
+msgctxt "Undo"
 msgid "Reorder filter primitive"
-msgstr ""
+msgstr "Šalinti atributą"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2783
 #, fuzzy
@@ -28483,15 +28864,20 @@ msgid "The starting number for the pseudo random number generator."
 msgstr ""
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3241
+#, fuzzy
+msgctxt "Undo"
 msgid "Add filter primitive"
-msgstr ""
+msgstr "Šalinti atributą"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3263
+#, fuzzy
+msgctxt "Undo"
 msgid "Duplicate filter primitive"
-msgstr ""
+msgstr "Elemento dubliavimas"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3316
 #, fuzzy
+msgctxt "Undo"
 msgid "Set filter primitive attribute"
 msgstr "Šalinti atributą"
 
@@ -28835,6 +29221,7 @@ msgstr[2] "Objektų nerasta"
 
 #: ../src/ui/dialog/find.cpp:1013
 #, fuzzy
+msgctxt "Undo"
 msgid "Replace text or property"
 msgstr "_Vaizdo Savybės"
 
@@ -28948,8 +29335,10 @@ msgid "Load color palette"
 msgstr "Eksportuoti kaip GIMP paletę"
 
 #: ../src/ui/dialog/grid-arrange-tab.cpp:254
+#, fuzzy
+msgctxt "Undo"
 msgid "Arrange in a grid"
-msgstr ""
+msgstr "Kampas"
 
 #: ../src/ui/dialog/grid-arrange-tab.cpp:475
 #: ../src/ui/widget/registered-widget.cpp:617
@@ -29066,11 +29455,13 @@ msgstr "Stumti liniją reliatyviai dabartiniai padėčiai"
 
 #: ../src/ui/dialog/guides.cpp:96
 #, fuzzy
+msgctxt "Undo"
 msgid "Set guide properties"
 msgstr "_Vaizdo Savybės"
 
 #: ../src/ui/dialog/guides.cpp:154
 #, fuzzy
+msgctxt "Undo"
 msgid "Duplicate guide"
 msgstr "Elemento dubliavimas"
 
@@ -32842,7 +33233,7 @@ msgid "Rendering"
 msgstr "Generavimas"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:3128
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1376
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1380
 #, fuzzy
 msgid "Edit"
 msgstr "Keis_ti"
@@ -33439,7 +33830,16 @@ msgstr "Kur sukurti:"
 msgid "Layer name:"
 msgstr "Sluoksnio pavadinimas:"
 
+#: ../src/ui/dialog/layer-properties.cpp:169
+#, fuzzy
+msgctxt "Undo"
+msgid "Move selection to layer"
+msgstr "Pe_rkelti į aukštesnį sluoksnį"
+
 #: ../src/ui/dialog/layer-properties.cpp:189
+#, fuzzy
+#| msgid "Rename layer"
+msgctxt "Undo"
 msgid "Rename layer"
 msgstr "Sluoksnio pervadinimas"
 
@@ -33480,11 +33880,13 @@ msgstr "Įklijuoti dydį atskirai"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:326
 #, fuzzy
+msgctxt "Undo"
 msgid "Deactivate path effect"
 msgstr "Įklijuoti dydį atskirai"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:326
 #, fuzzy
+msgctxt "Undo"
 msgid "Activate path effect"
 msgstr "Įklijuoti dydį atskirai"
 
@@ -33594,26 +33996,31 @@ msgstr ""
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1008
 #, fuzzy
+msgctxt "Undo"
 msgid "Flatten path effect(s)"
 msgstr "Įklijuoti dydį atskirai"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1030
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove path effect"
 msgstr "Šalinti žalią spalvą"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1130
 #, fuzzy
+msgctxt "Undo"
 msgid "Duplicate path effect"
 msgstr "Įklijuoti dydį atskirai"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1132
 #, fuzzy
+msgctxt "Undo"
 msgid "Move path effect up"
 msgstr "Šalinti žalią spalvą"
 
 #: ../src/ui/dialog/livepatheffect-editor.cpp:1134
 #, fuzzy
+msgctxt "Undo"
 msgid "Move path effect down"
 msgstr "Šalinti žalią spalvą"
 
@@ -33683,6 +34090,7 @@ msgstr "Atsisakyti"
 
 #: ../src/ui/dialog/object-attributes.cpp:148
 #, fuzzy
+msgctxt "Undo"
 msgid "Removed live path effect"
 msgstr "Šalinti žalią spalvą"
 
@@ -33713,14 +34121,23 @@ msgid "Actuate:"
 msgstr "Skatinimas:"
 
 #: ../src/ui/dialog/object-attributes.cpp:488
+#, fuzzy
+#| msgid "Set object ID"
+msgctxt "Undo"
 msgid "Set object ID"
 msgstr "Objekto ID nustatymas"
 
 #: ../src/ui/dialog/object-attributes.cpp:503
+#, fuzzy
+#| msgid "Set object title"
+msgctxt "Undo"
 msgid "Set object title"
 msgstr "Objekto pavadinimo nustatymas"
 
 #: ../src/ui/dialog/object-attributes.cpp:512
+#, fuzzy
+#| msgid "Set object description"
+msgctxt "Undo"
 msgid "Set object description"
 msgstr "Objekto aprašymo nustatymas"
 
@@ -33736,13 +34153,14 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/dialog/object-attributes.cpp:710
-#: ../share/ui/object-properties.ui:341 ../share/ui/paint-attribute.ui:172
 #, fuzzy
+msgctxt "Undo"
 msgid "Add blur filter"
 msgstr "Sluoksnio sukūrimas"
 
 #: ../src/ui/dialog/object-attributes.cpp:719
 #, fuzzy
+msgctxt "Undo"
 msgid "Change blur filter"
 msgstr "Suliejimo pakeitimas"
 
@@ -33759,20 +34177,35 @@ msgstr ""
 #: ../src/ui/dialog/object-attributes.cpp:991
 #: ../src/ui/dialog/object-attributes.cpp:1002
 #, fuzzy
+msgctxt "Undo"
 msgid "Change object attribute"
 msgstr "Įrašyti atributo reikšmę"
 
 #: ../src/ui/dialog/object-attributes.cpp:1019
+#, fuzzy
+#| msgid "Set object label"
+msgctxt "Undo"
 msgid "Set object label"
 msgstr "Objekto žymės nustatymas"
 
 #: ../src/ui/dialog/object-attributes.cpp:1029
+#, fuzzy
+#| msgid "Lock object"
+msgctxt "Undo"
 msgid "Lock object"
 msgstr "Užrakinti objektą"
 
 #: ../src/ui/dialog/object-attributes.cpp:1029
+#, fuzzy
+#| msgid "Unlock object"
+msgctxt "Undo"
 msgid "Unlock object"
 msgstr "Atrakinti objektą"
+
+#: ../src/ui/dialog/object-attributes.cpp:1091
+#, fuzzy
+msgid "Anchor"
+msgstr "Puslapio padėtis"
 
 #: ../src/ui/dialog/object-attributes.cpp:1128
 #, fuzzy
@@ -33783,17 +34216,20 @@ msgstr "Pažymėjimo horizontalus veidrodinis atspindys"
 
 #: ../src/ui/dialog/object-attributes.cpp:1227
 #, fuzzy
+msgctxt "Undo"
 msgid "Add fillet/chamfer effect"
 msgstr "Įklijuoti dydį atskirai"
 
 #: ../src/ui/dialog/object-attributes.cpp:1323
 #, fuzzy
 #| msgid "Change node type"
+msgctxt "Undo"
 msgid "Change ellipse type"
 msgstr "Mazgo tipo pakeitimas"
 
 #: ../src/ui/dialog/object-attributes.cpp:1413
 #, fuzzy
+msgctxt "Undo"
 msgid "Change arc type"
 msgstr "Arka: pradžios/pabaigos pakeitimas"
 
@@ -33824,6 +34260,7 @@ msgstr "Mazgai"
 #: ../src/ui/dialog/object-attributes.cpp:1920
 #, fuzzy
 #| msgid "Change opacity"
+msgctxt "Undo"
 msgid "Change path"
 msgstr "Nepermatomumo pakeitimas"
 
@@ -33859,6 +34296,7 @@ msgstr ""
 #: ../src/ui/dialog/object-attributes.cpp:1987
 #, fuzzy
 #| msgid "Remove stroke"
+msgctxt "Undo"
 msgid "Removed style"
 msgstr "Be linijos"
 
@@ -33902,6 +34340,7 @@ msgstr "Kl_ijuoti prie objektų kreivių"
 
 #: ../src/ui/dialog/object-attributes.cpp:2093
 #, fuzzy
+msgctxt "Undo"
 msgid "Transferred style"
 msgstr "Įrankiai"
 
@@ -33923,6 +34362,13 @@ msgstr "Užpildas"
 msgid "Stroke widths"
 msgstr "Linijos storis"
 
+#: ../src/ui/dialog/object-attributes.cpp:2214
+#, fuzzy
+#| msgid "Stroke width"
+msgctxt "Undo"
+msgid "stroke width"
+msgstr "Linijos storis"
+
 #: ../src/ui/dialog/object-attributes.cpp:2225
 #, fuzzy
 #| msgid "Object"
@@ -33936,20 +34382,23 @@ msgstr[2] "Objektas"
 msgid "Defaults"
 msgstr "Atstatyti"
 
-#: ../src/ui/dialog/objects.cpp:853
-#: ../src/ui/widget/object-composite-settings.cpp:155
-#: ../src/ui/widget/selected-style.cpp:571
+#: ../src/ui/dialog/objects.cpp:853 ../src/ui/widget/selected-style.cpp:571
 #: ../src/ui/widget/selected-style.cpp:978
+#, fuzzy
+#| msgid "Change opacity"
+msgctxt "Undo"
 msgid "Change opacity"
 msgstr "Nepermatomumo pakeitimas"
 
 #: ../src/ui/dialog/objects.cpp:890
 #, fuzzy
+msgctxt "Undo"
 msgid "Change blend mode"
 msgstr "Suliejimo pakeitimas"
 
 #: ../src/ui/dialog/objects.cpp:1289 ../src/ui/dialog/objects.cpp:1666
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle item visibility"
 msgstr "Daryti sluoksnį nematomu ar matomu"
 
@@ -33960,11 +34409,13 @@ msgstr "P_ažymėtos gairės spalva:"
 
 #: ../src/ui/dialog/objects.cpp:1344
 #, fuzzy
+msgctxt "Undo"
 msgid "Set item highlight color"
 msgstr "Objekto pavadinimo nustatymas"
 
 #: ../src/ui/dialog/objects.cpp:1383 ../src/ui/dialog/objects.cpp:1670
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle item locking"
 msgstr "Daryti sluoksnį nematomu ar matomu"
 
@@ -33976,11 +34427,13 @@ msgstr ""
 
 #: ../src/ui/dialog/objects.cpp:1878
 #, fuzzy
+msgctxt "Undo"
 msgid "Rename object"
 msgstr "Mazgų sukimas"
 
 #: ../src/ui/dialog/objects.cpp:2066
 #, fuzzy
+msgctxt "Undo"
 msgid "Move items"
 msgstr "Raštas"
 
@@ -34098,6 +34551,7 @@ msgstr "Objektų nerasta"
 
 #: ../src/ui/dialog/polar-arrange-tab.cpp:373
 #, fuzzy
+msgctxt "Undo"
 msgid "Arrange on ellipse"
 msgstr "Elipsės kūrimas"
 
@@ -34151,6 +34605,7 @@ msgstr "Aprašymas"
 #: ../src/ui/dialog/selectorsdialog.cpp:584
 #: ../src/ui/dialog/styledialog.cpp:1029
 #, fuzzy
+msgctxt "Undo"
 msgid "Edited style element."
 msgstr "tutorial-elements.svg"
 
@@ -34190,8 +34645,10 @@ msgid "<i>Checking...</i>"
 msgstr ""
 
 #: ../src/ui/dialog/spellcheck.cpp:536
+#, fuzzy
+msgctxt "Undo"
 msgid "Fix spelling"
-msgstr ""
+msgstr "Kampas"
 
 #: ../src/ui/dialog/startup.cpp:323
 msgid "Browse for other files..."
@@ -34249,365 +34706,387 @@ msgstr "Įrašyti atributo reikšmę"
 #: ../src/ui/dialog/svg-fonts-dialog.cpp:174
 #: ../src/ui/dialog/svg-fonts-dialog.cpp:244
 #, fuzzy
+msgctxt "Undo"
 msgid "Set SVG Font attribute"
 msgstr "Įrašyti atributo reikšmę"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:324
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:327
 #, fuzzy
+msgctxt "Undo"
 msgid "Adjust kerning value"
 msgstr "Kreivės tempimas"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:774
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:778
 #: ../share/extensions/setup_typography_canvas.py:69
 #, fuzzy
 msgid "ascender"
 msgstr "Generavimas"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:775
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:779
 #: ../share/extensions/setup_typography_canvas.py:70
 msgid "caps"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:776 ../share/ui/units.xml:162
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:780 ../share/ui/units.xml:162
 #, fuzzy
 msgid "x-height"
 msgstr "Aukštis"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:777
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:781
 #: ../share/extensions/setup_typography_canvas.py:68
 #, fuzzy
 msgid "baseline"
 msgstr "Lygiuoti kairį šoną"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:778
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:782
 #: ../share/extensions/setup_typography_canvas.py:72
 #, fuzzy
 msgid "descender"
 msgstr "Priklausomybė:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:799
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:803
 #, fuzzy
+msgctxt "Undo"
 msgid "Set up typography canvas"
 msgstr "Spiralė"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:831
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:835
 #, fuzzy
 msgid "Font Attributes"
 msgstr "Įrašyti atributo reikšmę"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:832
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
 #, fuzzy
 msgid "Horizontal advance X:"
 msgstr "Horizontalūs tarpai"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:832
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
 msgid "Default glyph width for horizontal text"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:833
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
 #, fuzzy
 msgid "Horizontal origin X:"
 msgstr "Horizontalus dėstymas"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:833
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
 msgid "Default X-coordinate of the origin of a glyph (for horizontal text)"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:834
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
 #, fuzzy
 msgid "Horizontal origin Y:"
 msgstr "Horizontalus dėstymas"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:834
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
 msgid "Default Y-coordinate of the origin of a glyph (for horizontal text)"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:835
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
 #, fuzzy
 msgid "Font face attributes"
 msgstr "Įrašyti atributo reikšmę"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
 #, fuzzy
 msgid "Family name:"
 msgstr "Sluoksnio pavadinimas:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
 msgid ""
 "Name of the font as it appears in font selectors and css font-family "
 "properties"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
 #: ../share/extensions/setup_typography_canvas.inx:5
 #, fuzzy
 msgid "Em-size:"
 msgstr "Dydis:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
 msgid ""
 "Display units per <italic>em</italic> (nominally width of 'M' character)"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
 #: ../share/extensions/setup_typography_canvas.inx:6
 #, fuzzy
 msgid "Ascender:"
 msgstr "Generavimas"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
 msgid ""
 "Amount of space taken up by ascenders like the tall line on the letter 'h'"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
 #, fuzzy
 msgid "Caps height:"
 msgstr "Brūkšnių aukštis:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
 msgid ""
 "The height of a capital letter above the baseline like the letter 'H' or 'I'"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
 #, fuzzy
 msgid "x-height:"
 msgstr "Aukštis"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
 msgid ""
 "The height of a lower-case letter above the baseline like the letter 'x'"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
 #: ../share/extensions/setup_typography_canvas.inx:9
 #, fuzzy
 msgid "Descender:"
 msgstr "Priklausomybė:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
 msgid "Amount of space taken up by descenders like the tail on the letter 'g'"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:875
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:879
 #, fuzzy
 msgid "Set up canvas"
 msgstr "Eksportavimas"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1029
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1033
 #, fuzzy
+msgctxt "Undo"
 msgid "Add glyph"
 msgstr "Sluoksnio sukūrimas"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1072
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1112
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1076
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1116
 #, fuzzy
 msgid "Select a <b>path</b> to define the curves of a glyph"
 msgstr "Pažymėkite <b>kreivę</b> įtraukimui ar išpūtimui."
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1080
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1120
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1084
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1124
 #, fuzzy
 msgid "The selected object does not have a <b>path</b> description."
 msgstr "Pažymėtas objektas <b>nėra kreivė</b>, įtraukimas/išpūtimas negalimas."
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1087
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1091
 msgid "No glyph selected in the SVGFonts dialog."
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1097
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1132
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1101
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1136
+#, fuzzy
+msgctxt "Undo"
 msgid "Set glyph curves"
-msgstr ""
+msgstr "Glotninti kampus"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1144
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1148
+#, fuzzy
+msgctxt "Undo"
 msgid "Reset missing-glyph"
-msgstr ""
+msgstr "Šalinti tinklelį"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1176
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1180
+#, fuzzy
+msgctxt "Undo"
 msgid "Edit glyph name"
-msgstr ""
+msgstr "Keisti užpildą..."
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1191
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1195
+msgctxt "Undo"
 msgid "Set glyph unicode"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1210
-msgid "Set glyph advance"
-msgstr ""
-
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1224
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1214
 #, fuzzy
+msgctxt "Undo"
+msgid "Set glyph advance"
+msgstr "_Reliatyvus pokytis"
+
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1228
+#, fuzzy
+msgctxt "Undo"
 msgid "Remove font"
 msgstr "Be užpildo"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1235
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1239
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove glyph"
 msgstr "Be užpildo"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1246
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1250
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove kerning pair"
 msgstr "Šalinti stačiakampį"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1296
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1300
 #, fuzzy
+msgctxt "Undo"
 msgid "Toggle layer solo"
 msgstr "Daryti sluoksnį nematomu ar matomu"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1317
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
 #, fuzzy
 msgid "From selection"
 msgstr "Imti iš pažymėjimo"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1331
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1335
 msgid "Missing glyph"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1352
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
 #, fuzzy
 msgid "Glyph"
 msgstr "Sluoksnio sukūrimas"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1357
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1361
 #, fuzzy
 msgid "Characters"
 msgstr "Parametrai"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1358
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1362
 #, fuzzy
 msgid "Unicode"
 msgstr "Kreivės"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1359
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1363
 #, fuzzy
 msgid "Advance"
 msgstr "Atsisakyti"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1368
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1372
 #, fuzzy
 msgid "Get curves"
 msgstr "Glotninti kampus"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1370
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1374
 #, fuzzy
 msgid "Get curves from selection to replace current glyph"
 msgstr "Nuimti nuo pažymėjimo filtrą"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1378
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
 #, fuzzy
 msgid "Switch to a layer with the same name as current glyph"
 msgstr "Pereiti į žemiau dabartinio esantį sluoksnį"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1381
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1385
 #, fuzzy
 msgid "Sort glyphs"
 msgstr "Puslapio padėtis"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1386
 msgid "Sort glyphs in Unicode order"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1387
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1391
 #, fuzzy
 msgid "Add new glyph"
 msgstr "Sluoksnio sukūrimas"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1392
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1396
 #, fuzzy
 msgid "Delete current glyph"
 msgstr "Šalin_ti aktyvų sluoksnį"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1452
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1456
 msgid "Glyph list view"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1458
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1462
 msgid "Glyph grid view"
-msgstr ""
-
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1537
-msgid "Add kerning pair"
 msgstr ""
 
 #: ../src/ui/dialog/svg-fonts-dialog.cpp:1541
 #, fuzzy
+msgctxt "Undo"
+msgid "Add kerning pair"
+msgstr "Šalinti stačiakampį"
+
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1545
+#, fuzzy
 msgid "Add pair"
 msgstr "Sluoksnio sukūrimas"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1544
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1548
 #, fuzzy
 msgid "Remove pair"
 msgstr "Raštas"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1548
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1552
 #, fuzzy
 msgid "Select glyphs:"
 msgstr "Šalinti elementą"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1555
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1559
 #, fuzzy
 msgid "First glyph"
 msgstr "Pirmasis pažymėtas"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1556
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1560
 #, fuzzy
 msgid "Second glyph"
 msgstr "Kreivės dalijimas"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1566
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1570
 #, fuzzy
 msgid "Kerning value:"
 msgstr "Išvalyti reikšmes"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1633
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1637
 #, fuzzy
+msgctxt "Undo"
 msgid "Set font family"
 msgstr "Šrifto tipas"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1642
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1646
 #, fuzzy
 msgid "font"
 msgstr "Šriftas"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1656
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1660
 #, fuzzy
+msgctxt "Undo"
 msgid "Add font"
 msgstr "Sluoksnio sukūrimas"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1677
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1681
 #, fuzzy
 msgid "_Fonts"
 msgstr "Šriftas"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1687
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1691
 #, fuzzy
+msgctxt "Undo"
 msgid "Set SVG font name"
 msgstr "Įrašyti atributo reikšmę"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1695
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1699
 #, fuzzy
 msgid "_Global settings"
 msgstr "Puslapio padėtis:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1696
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1700
 msgid "_Glyphs"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1697
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1701
 #, fuzzy
 msgid "_Kerning"
 msgstr "_Brėžinys"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1713
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1714
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1717
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1718
 #, fuzzy
 msgid "Sample text"
 msgstr "Imčių skaičius"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1718
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1722
 #, fuzzy
 msgid "Preview text:"
 msgstr "Peržiūra"
@@ -34647,8 +35126,10 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/dialog/symbols.cpp:696
+#, fuzzy
+msgctxt "Undo"
 msgid "Group from symbol"
-msgstr ""
+msgstr "Paieškos frazė:"
 
 #: ../src/ui/dialog/symbols.cpp:967 ../src/ui/dialog/symbols.cpp:986
 #, fuzzy
@@ -34666,6 +35147,9 @@ msgstr "AaBbCcIiPpĄąĖėŽž12369$€?.;/()"
 
 #: ../src/ui/dialog/text-edit.cpp:522 ../src/ui/dialog/text-edit.cpp:525
 #: ../src/ui/tools/text-tool.cpp:1431
+#, fuzzy
+#| msgid "Set text style"
+msgctxt "Undo"
 msgid "Set text style"
 msgstr "Teksto stiliaus pakeitimas"
 
@@ -34888,6 +35372,9 @@ msgid "Transform matrix is singular, <b>not used</b>."
 msgstr ""
 
 #: ../src/ui/dialog/transformation.cpp:959
+#, fuzzy
+#| msgid "Edit transformation matrix"
+msgctxt "Undo"
 msgid "Edit transformation matrix"
 msgstr "Transformavimo matricos pakeitimas"
 
@@ -34918,59 +35405,67 @@ msgstr "Vertikalus dėstymas"
 
 #: ../src/ui/dialog/xml-tree.cpp:592
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+msgctxt "Undo/XML Editor"
 msgid "Create new element node"
 msgstr "Naujo elemento sukūrimas"
 
 #: ../src/ui/dialog/xml-tree.cpp:607
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+msgctxt "Undo/XML Editor"
 msgid "Create new text node"
 msgstr "Naujo tekstinio elemento sukūrimas"
 
 #: ../src/ui/dialog/xml-tree.cpp:625
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+#| msgid "Duplicate node"
+msgctxt "Undo/XML Editor"
 msgid "Duplicate node"
 msgstr "Elemento dubliavimas"
 
 #: ../src/ui/dialog/xml-tree.cpp:652
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+#| msgid "Delete node"
+msgctxt "Undo/XML Editor"
 msgid "Delete node"
 msgstr "Elemento šalinimas"
 
 #: ../src/ui/dialog/xml-tree.cpp:676
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+#| msgid "Raise node"
+msgctxt "Undo/XML Editor"
 msgid "Raise node"
 msgstr "Perkėlimas aukštyn"
 
 #: ../src/ui/dialog/xml-tree.cpp:697
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+#| msgid "Lower node"
+msgctxt "Undo/XML Editor"
 msgid "Lower node"
 msgstr "Perkėlimas žemyn"
 
 #: ../src/ui/dialog/xml-tree.cpp:731
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+#| msgid "Indent node"
+msgctxt "Undo/XML Editor"
 msgid "Indent node"
 msgstr "Įtraukos didinimas"
 
 #: ../src/ui/dialog/xml-tree.cpp:758
 #, fuzzy
-msgctxt "Undo History / XML Editor"
+#| msgid "Unindent node"
+msgctxt "Undo/XML Editor"
 msgid "Unindent node"
 msgstr "Įtraukos mažinimas"
 
 #: ../src/ui/drag-and-drop.cpp:238
 #, fuzzy
+msgctxt "Undo"
 msgid "Drop color on gradient"
 msgstr "Perėjimas be punktų"
 
 #: ../src/ui/drag-and-drop.cpp:278 ../src/ui/widget/selected-style.cpp:182
 #, fuzzy
+msgctxt "Undo"
 msgid "Drop color"
 msgstr "Kopijuoti spalvą"
 
@@ -34979,16 +35474,20 @@ msgid "Could not parse SVG data"
 msgstr "Nepavyko perskaityti SVG duomenų"
 
 #: ../src/ui/drag-and-drop.cpp:319
+#, fuzzy
+msgctxt "Undo"
 msgid "Drop SVG"
-msgstr ""
+msgstr "Kopijuoti spalvą"
 
 #: ../src/ui/drag-and-drop.cpp:334
 #, fuzzy
+msgctxt "Undo"
 msgid "Drop Symbol"
 msgstr "Kopijuoti spalvą"
 
 #: ../src/ui/drag-and-drop.cpp:351
 #, fuzzy
+msgctxt "Undo"
 msgid "Drop bitmap image"
 msgstr "Importuoti grafinį vaizdą kaip <image>"
 
@@ -35008,6 +35507,7 @@ msgstr "At_rišti"
 
 #: ../src/ui/knot/knot-holder.cpp:197
 #, fuzzy
+msgctxt "Undo"
 msgid "Change handle"
 msgstr "Ieškoti stačiakampių"
 
@@ -35535,12 +36035,13 @@ msgstr "Derinti <b>išpūtimo atstumą</b>"
 
 #: ../src/ui/shape-editor-knotholders.cpp:2440
 #, fuzzy
+msgctxt "Undo"
 msgid "Modify textpath startOffset"
 msgstr "Derinti <b>išpūtimo atstumą</b>"
 
 #: ../src/ui/shape-editor-knotholders.cpp:2461
-#: ../src/ui/widget/textpath-popover.cpp:78
 #, fuzzy
+msgctxt "Undo"
 msgid "Change textpath side"
 msgstr "Spiralės pakeitimas"
 
@@ -35595,17 +36096,21 @@ msgid "Select a filename for export"
 msgstr "Parinkite eksporto failą"
 
 #: ../src/ui/tool/curve-drag-point.cpp:133
+#, fuzzy
+#| msgid "Drag curve"
+msgctxt "Undo"
 msgid "Drag curve"
 msgstr "Kreivės tempimas"
 
 #: ../src/ui/tool/curve-drag-point.cpp:177
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove segment"
 msgstr "Šalinti žalią spalvą"
 
 #: ../src/ui/tool/curve-drag-point.cpp:181
-#: ../src/ui/tool/multi-path-manipulator.cpp:318
 #, fuzzy
+msgctxt "Undo"
 msgid "Straighten segments"
 msgstr "Segmentų tiesinimas"
 
@@ -35661,111 +36166,6 @@ msgid ""
 "node, click to select (more: Alt, Shift, Ctrl+Alt)"
 msgstr "Sukurti ir rikiuoti pažymėto objekto kopijas"
 
-#: ../src/ui/tool/multi-path-manipulator.cpp:310
-#, fuzzy
-msgid "Retract handles"
-msgstr "Stačiakampis"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:310 ../src/ui/tool/node.cpp:374
-#: ../src/ui/tool/node.cpp:397
-msgid "Change node type"
-msgstr "Mazgo tipo pakeitimas"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:320
-#, fuzzy
-msgid "Make segments curves"
-msgstr "Versti pažymėtus segmentus kreivėmis"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:328
-#: ../src/ui/tool/multi-path-manipulator.cpp:342
-msgid "Add nodes"
-msgstr "Nauji mazgai"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:334
-#, fuzzy
-msgid "Add extremum nodes"
-msgstr "Nauji mazgai"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:349
-#, fuzzy
-msgid "Duplicate nodes"
-msgstr "Elemento dubliavimas"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:357
-#, fuzzy
-msgid "Copy nodes"
-msgstr "Mazgų perkėlimas"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:420
-msgid "Join nodes"
-msgstr "Mazgų sujungimas"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:427
-#, fuzzy
-msgid "Break nodes"
-msgstr "Mazgų perkėlimas"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:442
-msgid "Delete nodes"
-msgstr "Mazgų šalinimas"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:807
-msgid "Move nodes"
-msgstr "Mazgų perkėlimas"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:810
-msgid "Move nodes horizontally"
-msgstr "Horizontalus mazgų perkėlimas"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:814
-msgid "Move nodes vertically"
-msgstr "Vertikalus mazgų perkėlimas"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:818
-#: ../src/ui/tool/multi-path-manipulator.cpp:821
-msgid "Rotate nodes"
-msgstr "Mazgų sukimas"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:825
-#: ../src/ui/tool/multi-path-manipulator.cpp:831
-#, fuzzy
-msgid "Scale nodes uniformly"
-msgstr "Atstumo tarp mazgų pakeitimas"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:828
-msgid "Scale nodes"
-msgstr "Atstumo tarp mazgų pakeitimas"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:835
-#, fuzzy
-msgid "Scale nodes horizontally"
-msgstr "Horizontalus mazgų perkėlimas"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:839
-#, fuzzy
-msgid "Scale nodes vertically"
-msgstr "Vertikalus mazgų perkėlimas"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:843
-#, fuzzy
-msgid "Skew nodes horizontally"
-msgstr "Horizontalus mazgų perkėlimas"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:847
-#, fuzzy
-msgid "Skew nodes vertically"
-msgstr "Vertikalus mazgų perkėlimas"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:851
-#, fuzzy
-msgid "Flip nodes horizontally"
-msgstr "Horizontalus atspindys"
-
-#: ../src/ui/tool/multi-path-manipulator.cpp:854
-#, fuzzy
-msgid "Flip nodes vertically"
-msgstr "Vertikalus atspindys"
-
 #: ../src/ui/tool/node.cpp:336
 #, fuzzy
 msgid "Corner node handle"
@@ -35785,6 +36185,13 @@ msgstr "Išmėtyti mazgų valdiklius"
 #, fuzzy
 msgid "Auto-smooth node handle"
 msgstr "Išmėtyti siūlių rankenėles"
+
+#: ../src/ui/tool/node.cpp:374 ../src/ui/tool/node.cpp:397
+#, fuzzy
+#| msgid "Change node type"
+msgctxt "Undo"
+msgid "Change node type"
+msgstr "Mazgo tipo pakeitimas"
 
 #: ../src/ui/tool/node.cpp:623
 #, fuzzy
@@ -36021,39 +36428,6 @@ msgstr "simetriška"
 msgid "Auto-smooth node"
 msgstr "(tolygi linija)"
 
-#: ../src/ui/tool/path-manipulator.cpp:277
-msgid "Add node"
-msgstr "Naujas mazgas"
-
-#: ../src/ui/tool/path-manipulator.cpp:951
-#, fuzzy
-msgid "Scale handle"
-msgstr "Atstumo tarp mazgų pakeitimas"
-
-#: ../src/ui/tool/path-manipulator.cpp:975
-#, fuzzy
-msgid "Rotate handle"
-msgstr "Stačiakampis"
-
-#: ../src/ui/tool/path-manipulator.cpp:1657 ../share/ui/dialog-xml.glade:61
-msgid "Delete node"
-msgstr "Elemento šalinimas"
-
-#: ../src/ui/tool/path-manipulator.cpp:1665
-#, fuzzy
-msgid "Cycle node type"
-msgstr "Mazgo tipo pakeitimas"
-
-#: ../src/ui/tool/path-manipulator.cpp:1680
-#, fuzzy
-msgid "Drag handle"
-msgstr "Piešimo keitikliai"
-
-#: ../src/ui/tool/path-manipulator.cpp:1689
-#, fuzzy
-msgid "Retract handle"
-msgstr "Stačiakampis"
-
 #: ../src/ui/tool/transform-handle-set.cpp:188
 #, fuzzy
 msgctxt "Transform handle tip"
@@ -36174,21 +36548,26 @@ msgid "<b>Rotation center</b>: drag to change the origin of transforms"
 msgstr ""
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:233
+msgctxt "Undo"
 msgid "Ellipse: Change radius"
 msgstr ""
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:270
+#, fuzzy
+#| msgid "Arc: Change start/end"
+msgctxt "Undo"
 msgid "Arc: Change start/end"
 msgstr "Arka: pradžios/pabaigos pakeitimas"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:318
 #, fuzzy
+msgctxt "Undo"
 msgid "Arc: Change arc type"
 msgstr "Arka: pradžios/pabaigos pakeitimas"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:365 ../src/ui/toolbar/rect-toolbar.cpp:275
 #: ../src/ui/toolbar/spiral-toolbar.cpp:204
-#: ../src/ui/toolbar/star-toolbar.cpp:438 ../share/ui/toolbar-arc.ui:32
+#: ../src/ui/toolbar/star-toolbar.cpp:441 ../share/ui/toolbar-arc.ui:32
 #: ../share/ui/toolbar-gradient.ui:16 ../share/ui/toolbar-mesh.ui:22
 #: ../share/ui/toolbar-rect.ui:30 ../share/ui/toolbar-spiral.ui:26
 #: ../share/ui/toolbar-star.ui:44
@@ -36197,14 +36576,9 @@ msgstr "<b>Kurti:</b>"
 
 #: ../src/ui/toolbar/arc-toolbar.cpp:365 ../src/ui/toolbar/rect-toolbar.cpp:275
 #: ../src/ui/toolbar/spiral-toolbar.cpp:204
-#: ../src/ui/toolbar/star-toolbar.cpp:438
+#: ../src/ui/toolbar/star-toolbar.cpp:441
 msgid "<b>Change:</b>"
 msgstr "<b>Keisti:</b>"
-
-#: ../src/ui/toolbar/box3d-toolbar.cpp:181
-#, fuzzy
-msgid "3D Box: Change perspective (angle of infinite axis)"
-msgstr "Žvaigždė: kampų skaičiaus pakeitimas"
 
 #: ../src/ui/toolbar/calligraphy-toolbar.cpp:93
 #: ../src/ui/toolbar/eraser-toolbar.cpp:73
@@ -36362,27 +36736,6 @@ msgstr ""
 msgid "No preset"
 msgstr "Nėra peržiūros"
 
-#: ../src/ui/toolbar/connector-toolbar.cpp:177
-msgid "Set connector type: orthogonal"
-msgstr ""
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:177
-msgid "Set connector type: polyline"
-msgstr ""
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:213
-#, fuzzy
-msgid "Change connector curvature"
-msgstr "Atstumo iki objekto pakeitimas"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:254
-msgid "Change connector spacing"
-msgstr "Atstumo iki objekto pakeitimas"
-
-#: ../src/ui/toolbar/connector-toolbar.cpp:272
-msgid "Arrange connector network"
-msgstr "Išdėstyti jungčių tinklą"
-
 #: ../src/ui/toolbar/eraser-toolbar.cpp:72
 #, fuzzy
 msgid "(no width)"
@@ -36415,17 +36768,24 @@ msgid "No stops in gradient"
 msgstr "Gradientas be punktų"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:481
+#, fuzzy
+#| msgid "Assign gradient to object"
+msgctxt "Undo"
 msgid "Assign gradient to object"
 msgstr "Gradiento priskyrimas objektui"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:519
 #: ../src/ui/widget/gradient-editor.cpp:325
 #, fuzzy
+msgctxt "Undo"
 msgid "Set gradient repeat"
 msgstr "Kurti perėjimą linijai"
 
 #: ../src/ui/toolbar/gradient-toolbar.cpp:616
 #: ../src/ui/widget/gradient-editor.cpp:448
+#, fuzzy
+#| msgid "Change gradient stop offset"
+msgctxt "Undo"
 msgid "Change gradient stop offset"
 msgstr "Gradiento spalvos postūmio pakeitimas"
 
@@ -36501,6 +36861,7 @@ msgstr ""
 
 #: ../src/ui/toolbar/mesh-toolbar.cpp:381
 #, fuzzy
+msgctxt "Undo"
 msgid "Set mesh type"
 msgstr "Teksto stiliaus pakeitimas"
 
@@ -36517,6 +36878,7 @@ msgstr ""
 #: ../src/ui/toolbar/page-toolbar.cpp:160
 #: ../src/ui/toolbar/page-toolbar.cpp:319
 #, fuzzy
+msgctxt "Undo"
 msgid "Resize Page"
 msgstr "Interpoliacija"
 
@@ -36528,17 +36890,20 @@ msgstr "Tekstas: orientacijos pakeitimas"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:249
 #, fuzzy
+msgctxt "Undo"
 msgid "Relabel Page"
 msgstr "_Reliatyvus pokytis"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:263
 #, fuzzy
+msgctxt "Undo"
 msgid "Edit page bleed"
 msgstr "Puslapio dydis"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:278
 #: ../src/ui/toolbar/page-toolbar.cpp:296
 #, fuzzy
+msgctxt "Undo"
 msgid "Edit page margin"
 msgstr "Stačiakampis"
 
@@ -36613,11 +36978,15 @@ msgid "not rounded"
 msgstr "Neapvalinama"
 
 #: ../src/ui/toolbar/rect-toolbar.cpp:231
+#, fuzzy
+#| msgid "Change rectangle"
+msgctxt "Undo"
 msgid "Change rectangle"
 msgstr "Stačiakampio pakeitimas"
 
 #: ../src/ui/toolbar/select-toolbar.cpp:279
 #, fuzzy
+msgctxt "Undo"
 msgid "Transform by toolbar"
 msgstr "Transformuoti raštus"
 
@@ -36728,6 +37097,9 @@ msgid "starts near edge"
 msgstr ""
 
 #: ../src/ui/toolbar/spiral-toolbar.cpp:174
+#, fuzzy
+#| msgid "Change spiral"
+msgctxt "Undo"
 msgid "Change spiral"
 msgstr "Spiralės pakeitimas"
 
@@ -36883,34 +37255,49 @@ msgstr "Atsitiktinumas:"
 msgid "strongly randomized"
 msgstr "Atsitiktinumas:"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:237
+#: ../src/ui/toolbar/star-toolbar.cpp:239
 #, fuzzy
+msgctxt "Undo"
 msgid "Make polygon"
 msgstr "Daryti uždarą"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:237
+#: ../src/ui/toolbar/star-toolbar.cpp:239
+#, fuzzy
+#| msgid "Make star"
+msgctxt "Undo"
 msgid "Make star"
 msgstr "Žvaigždės sukūrimas"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:270
+#: ../src/ui/toolbar/star-toolbar.cpp:273
+#, fuzzy
+#| msgid "Star: Change number of corners"
+msgctxt "Undo"
 msgid "Star: Change number of corners"
 msgstr "Žvaigždė: kampų skaičiaus pakeitimas"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:310
+#: ../src/ui/toolbar/star-toolbar.cpp:313
 #, fuzzy
+msgctxt "Undo"
 msgid "Star: Change spoke ratio"
 msgstr "Žvaigždė: smaigalių koeficiento keitimas"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:339
+#: ../src/ui/toolbar/star-toolbar.cpp:342
+#, fuzzy
+#| msgid "Star: Change rounding"
+msgctxt "Undo"
 msgid "Star: Change rounding"
 msgstr "Žvaigždė: apvalinimo pakeitimas"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:368
+#: ../src/ui/toolbar/star-toolbar.cpp:371
+#, fuzzy
+#| msgid "Star: Change randomization"
+msgctxt "Undo"
 msgid "Star: Change randomization"
 msgstr "Žvaigždė: atsitiktinumo pakeitimas"
 
-#: ../src/ui/toolbar/star-toolbar.cpp:416
+#: ../src/ui/toolbar/star-toolbar.cpp:419
 #, fuzzy
+msgctxt "Undo"
 msgid "Star: Reset to defaults"
 msgstr "Padaryti standartiniu"
 
@@ -36961,7 +37348,7 @@ msgid "Font style"
 msgstr "Šrifto dydis"
 
 #: ../src/ui/toolbar/text-toolbar.cpp:303
-#: ../src/ui/toolbar/text-toolbar.cpp:1575
+#: ../src/ui/toolbar/text-toolbar.cpp:1569
 #: ../src/ui/widget/font-selector.cpp:38 ../src/ui/widget/font-selector.cpp:232
 #: ../share/ui/font-list.glade:418 ../share/ui/font-list.glade:620
 #: ../share/ui/object-attributes.glade:768
@@ -36974,72 +37361,98 @@ msgstr "Šrifto dydis:"
 msgid "Font Size"
 msgstr "Šrifto dydis"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:507
+#: ../src/ui/toolbar/text-toolbar.cpp:503
+#, fuzzy
+#| msgid "Text: Change font family"
+msgctxt "Undo"
 msgid "Text: Change font family"
 msgstr "Tekstas: šrifto šeimos pakeitimas"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:571
+#: ../src/ui/toolbar/text-toolbar.cpp:567
+#, fuzzy
+#| msgid "Text: Change font size"
+msgctxt "Undo"
 msgid "Text: Change font size"
 msgstr "Tekstas: šrifto dydžio pakeitimas"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:602
+#: ../src/ui/toolbar/text-toolbar.cpp:596
+#, fuzzy
+#| msgid "Text: Change font style"
+msgctxt "Undo"
 msgid "Text: Change font style"
 msgstr "Tekstas: šrifto stiliaus pakeitimas"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:680
+#: ../src/ui/toolbar/text-toolbar.cpp:674
+#, fuzzy
+msgctxt "Undo"
 msgid "Text: Change superscript or subscript"
-msgstr ""
+msgstr "Tekstas: lygiavimo pakeitimas"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:842
+#: ../src/ui/toolbar/text-toolbar.cpp:836
+#, fuzzy
+#| msgid "Text: Change alignment"
+msgctxt "Undo"
 msgid "Text: Change alignment"
 msgstr "Tekstas: lygiavimo pakeitimas"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:876
+#: ../src/ui/toolbar/text-toolbar.cpp:870
 #, fuzzy
+msgctxt "Undo"
 msgid "Text: Change writing mode"
 msgstr "Tekstas: orientacijos pakeitimas"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:911
+#: ../src/ui/toolbar/text-toolbar.cpp:905
+#, fuzzy
+#| msgid "Text: Change orientation"
+msgctxt "Undo"
 msgid "Text: Change orientation"
 msgstr "Tekstas: orientacijos pakeitimas"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:942
+#: ../src/ui/toolbar/text-toolbar.cpp:936
 #, fuzzy
+msgctxt "Undo"
 msgid "Text: Change direction"
 msgstr "Tekstas: orientacijos pakeitimas"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1036
+#: ../src/ui/toolbar/text-toolbar.cpp:1030
 #, fuzzy
+msgctxt "Undo"
 msgid "Text: Change line-height"
 msgstr "Tekstas: lygiavimo pakeitimas"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1254
+#: ../src/ui/toolbar/text-toolbar.cpp:1248
 #, fuzzy
+msgctxt "Undo"
 msgid "Text: Change line-height unit"
 msgstr "Tekstas: lygiavimo pakeitimas"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1294
+#: ../src/ui/toolbar/text-toolbar.cpp:1288
 #, fuzzy
+msgctxt "Undo"
 msgid "Text: Change word-spacing"
 msgstr "Tekstas: orientacijos pakeitimas"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1319
+#: ../src/ui/toolbar/text-toolbar.cpp:1313
 #, fuzzy
+msgctxt "Undo"
 msgid "Text: Change letter-spacing"
 msgstr "Nustatyti tarpus:"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1349
+#: ../src/ui/toolbar/text-toolbar.cpp:1343
 #, fuzzy
+msgctxt "Undo"
 msgid "Text: Change dx (kern)"
 msgstr "Tekstas: šrifto dydžio pakeitimas"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1377
+#: ../src/ui/toolbar/text-toolbar.cpp:1371
 #, fuzzy
+msgctxt "Undo"
 msgid "Text: Change dy"
 msgstr "Tekstas: šrifto stiliaus pakeitimas"
 
-#: ../src/ui/toolbar/text-toolbar.cpp:1405
+#: ../src/ui/toolbar/text-toolbar.cpp:1399
 #, fuzzy
+msgctxt "Undo"
 msgid "Text: Change rotate"
 msgstr "Tekstas: šrifto stiliaus pakeitimas"
 
@@ -37127,8 +37540,18 @@ msgstr ""
 "tikslių proporcijų elipsę; laikykite <b>Shift</b> piešdami nuo centro"
 
 #: ../src/ui/tools/arc-tool.cpp:391
+#, fuzzy
+#| msgid "Create ellipse"
+msgctxt "Undo"
 msgid "Create ellipse"
 msgstr "Elipsės kūrimas"
+
+#: ../src/ui/tools/booleans-tool.cpp:107
+#, fuzzy
+#| msgid "Shapes"
+msgctxt "Undo"
+msgid "Built Shapes"
+msgstr "Formos"
 
 #: ../src/ui/tools/booleans-tool.cpp:116
 #, fuzzy
@@ -37143,6 +37566,7 @@ msgstr ""
 #: ../src/ui/tools/box3d-tool.cpp:308 ../src/ui/tools/box3d-tool.cpp:314
 #: ../src/ui/tools/box3d-tool.cpp:320 ../src/ui/tools/box3d-tool.cpp:326
 #, fuzzy
+msgctxt "Undo"
 msgid "Change perspective (angle of PLs)"
 msgstr "Žvaigždė: kampų skaičiaus pakeitimas"
 
@@ -37152,6 +37576,7 @@ msgstr ""
 
 #: ../src/ui/tools/box3d-tool.cpp:506
 #, fuzzy
+msgctxt "Undo"
 msgid "Create 3D box"
 msgstr "Išdėstytų klonų sukūrimas"
 
@@ -37179,6 +37604,7 @@ msgstr "Kaligrafinio potėpio kūrimas"
 
 #: ../src/ui/tools/calligraphic-tool.cpp:883
 #, fuzzy
+msgctxt "Undo"
 msgid "Draw calligraphic stroke"
 msgstr "Kaligrafinio potėpio kūrimas"
 
@@ -37192,10 +37618,16 @@ msgid "Connector endpoint drag cancelled."
 msgstr "Mazgo ar valdiklio tempimas nutrauktas."
 
 #: ../src/ui/tools/connector-tool.cpp:712
+#, fuzzy
+#| msgid "Reroute connector"
+msgctxt "Undo"
 msgid "Reroute connector"
 msgstr "Jungties perkėlimas"
 
 #: ../src/ui/tools/connector-tool.cpp:856
+#, fuzzy
+#| msgid "Create connector"
+msgctxt "Undo"
 msgid "Create connector"
 msgstr "Jungties sukūrimas"
 
@@ -37216,16 +37648,23 @@ msgstr ""
 msgid "Select <b>at least one non-connector object</b>."
 msgstr "Pažymėkite <b>bent vieną objektą, kuris nėra jungtis</b>."
 
-#: ../src/ui/tools/connector-tool.cpp:1232 ../share/ui/toolbar-connector.ui:30
+#: ../src/ui/tools/connector-tool.cpp:1232
+#, fuzzy
+#| msgid "Make connectors avoid selected objects"
+msgctxt "Undo"
 msgid "Make connectors avoid selected objects"
 msgstr "Jungti objektus vengiant kitų objektų kirtimo"
 
-#: ../src/ui/tools/connector-tool.cpp:1233 ../share/ui/toolbar-connector.ui:45
+#: ../src/ui/tools/connector-tool.cpp:1233
+#, fuzzy
+#| msgid "Make connectors ignore selected objects"
+msgctxt "Undo"
 msgid "Make connectors ignore selected objects"
 msgstr "Jungti objektus nepaisant kertamų objektų"
 
 #: ../src/ui/tools/dropper-tool.cpp:271
 #, fuzzy
+msgctxt "Undo"
 msgid "Set picked color"
 msgstr "Paskutinė pažymėta spalva"
 
@@ -37265,6 +37704,7 @@ msgstr "Kaligrafinio potėpio kūrimas"
 
 #: ../src/ui/tools/eraser-tool.cpp:426
 #, fuzzy
+msgctxt "Undo"
 msgid "Draw eraser stroke"
 msgstr "Kaligrafinio potėpio kūrimas"
 
@@ -37345,11 +37785,13 @@ msgstr ""
 
 #: ../src/ui/tools/flood-tool.cpp:1004 ../src/ui/tools/flood-tool.cpp:1131
 #, fuzzy
+msgctxt "Undo"
 msgid "Fill bounded area"
 msgstr "_Užpildas ir linija"
 
 #: ../src/ui/tools/flood-tool.cpp:1021
 #, fuzzy
+msgctxt "Undo"
 msgid "Set style on object"
 msgstr "Raštas į objektus"
 
@@ -37366,6 +37808,9 @@ msgid "Closing path."
 msgstr "Uždaroma kreivė"
 
 #: ../src/ui/tools/freehand-base.cpp:797
+#, fuzzy
+#| msgid "Draw path"
+msgctxt "Undo"
 msgid "Draw path"
 msgstr "Kreivės brėžimas"
 
@@ -37376,6 +37821,7 @@ msgstr "Kuriama nauja kreivė"
 
 #: ../src/ui/tools/freehand-base.cpp:930
 #, fuzzy
+msgctxt "Undo"
 msgid "Create single dot"
 msgstr "Išdėstytų klonų sukūrimas"
 
@@ -37442,10 +37888,14 @@ msgstr[2] ""
 
 #: ../src/ui/tools/gradient-tool.cpp:387
 #, fuzzy
+msgctxt "Undo"
 msgid "Simplify gradient"
 msgstr "Spindulinis perėjimas"
 
 #: ../src/ui/tools/gradient-tool.cpp:437
+#, fuzzy
+#| msgid "Create default gradient"
+msgctxt "Undo"
 msgid "Create default gradient"
 msgstr "Kurti numatytą gradientą"
 
@@ -37500,19 +37950,23 @@ msgid "Base"
 msgstr ""
 
 #: ../src/ui/tools/measure-tool.cpp:675
+msgctxt "Undo"
 msgid "Add guides from measure tool"
 msgstr ""
 
 #: ../src/ui/tools/measure-tool.cpp:690
+msgctxt "Undo"
 msgid "Keep last measure on the canvas, for reference"
 msgstr ""
 
 #: ../src/ui/tools/measure-tool.cpp:709
 #, fuzzy
+msgctxt "Undo"
 msgid "Convert measure to items"
 msgstr "Linija į kreivę"
 
 #: ../src/ui/tools/measure-tool.cpp:752
+msgctxt "Undo"
 msgid "Add global measure line"
 msgstr ""
 
@@ -37633,43 +38087,53 @@ msgstr[1] ""
 msgstr[2] ""
 
 #: ../src/ui/tools/mesh-tool.cpp:225
+msgctxt "Undo"
 msgid "Split mesh row/column"
 msgstr ""
 
 #: ../src/ui/tools/mesh-tool.cpp:312
+#, fuzzy
+msgctxt "Undo"
 msgid "Toggled mesh path type."
-msgstr ""
+msgstr "Teksto stiliaus pakeitimas"
 
 #: ../src/ui/tools/mesh-tool.cpp:317
+msgctxt "Undo"
 msgid "Approximated arc for mesh side."
 msgstr ""
 
 #: ../src/ui/tools/mesh-tool.cpp:322
+msgctxt "Undo"
 msgid "Toggled mesh tensors."
 msgstr ""
 
 #: ../src/ui/tools/mesh-tool.cpp:327
 #, fuzzy
+msgctxt "Undo"
 msgid "Smoothed mesh corner color."
 msgstr "Glotninti kampus"
 
 #: ../src/ui/tools/mesh-tool.cpp:332
 #, fuzzy
+msgctxt "Undo"
 msgid "Picked mesh corner color."
 msgstr "Parinkti atspalvį"
 
 #: ../src/ui/tools/mesh-tool.cpp:337
 #, fuzzy
+msgctxt "Undo"
 msgid "Inserted new row or column."
 msgstr "Eilučių skaičius"
 
 #: ../src/ui/tools/mesh-tool.cpp:399
 #, fuzzy
+msgctxt "Undo"
 msgid "Fit mesh inside bounding box"
 msgstr "matomą ribojantį stačiakampį"
 
 #: ../src/ui/tools/mesh-tool.cpp:879
 #, fuzzy
+msgctxt "Undo"
 msgid "Create mesh"
 msgstr "Kurti numatytą gradientą"
 
@@ -37748,7 +38212,7 @@ msgctxt "Node tool tip"
 msgid "Drag to select objects to edit"
 msgstr "Paversti pažymėtą objektą kreive"
 
-#: ../src/ui/tools/pages-tool.cpp:54 ../src/ui/tools/pages-tool.cpp:260
+#: ../src/ui/tools/pages-tool.cpp:54
 #, fuzzy
 msgid "Resize page"
 msgstr "Šalinti elementą"
@@ -37765,8 +38229,33 @@ msgstr "Punktyro pradžia"
 
 #: ../src/ui/tools/pages-tool.cpp:234
 #, fuzzy
+msgctxt "Undo"
 msgid "Move page offset"
 msgstr "Įprastas"
+
+#: ../src/ui/tools/pages-tool.cpp:260
+#, fuzzy
+msgctxt "Undo"
+msgid "Resize page"
+msgstr "Šalinti elementą"
+
+#: ../src/ui/tools/pages-tool.cpp:295
+#, fuzzy
+msgctxt "Undo"
+msgid "Adjust page margin"
+msgstr "Stačiakampis"
+
+#: ../src/ui/tools/pages-tool.cpp:412
+#, fuzzy
+msgctxt "Undo"
+msgid "Move page position"
+msgstr "Įprastas"
+
+#: ../src/ui/tools/pages-tool.cpp:416
+#, fuzzy
+msgctxt "Undo"
+msgid "Create new drawn page"
+msgstr "Sukurti naują sluoksnį"
 
 #: ../src/ui/tools/pen-tool.cpp:146 ../src/ui/tools/pencil-tool.cpp:482
 msgid "Drawing cancelled"
@@ -37962,6 +38451,9 @@ msgstr ""
 "tikslnių proporcijų stačiakamp; su <b>Shift</b> piešti pradedant centru"
 
 #: ../src/ui/tools/rect-tool.cpp:391
+#, fuzzy
+#| msgid "Create rectangle"
+msgctxt "Undo"
 msgid "Create rectangle"
 msgstr "Stačiakampio kūrimas"
 
@@ -38095,6 +38587,9 @@ msgstr ""
 "keičiamas žingsniu"
 
 #: ../src/ui/tools/spiral-tool.cpp:344
+#, fuzzy
+#| msgid "Create spiral"
+msgctxt "Undo"
 msgid "Create spiral"
 msgstr "Spiralės kūrimas"
 
@@ -38139,16 +38634,19 @@ msgstr "<b>Niekas</b> nepašalinta."
 
 #: ../src/ui/tools/spray-tool.cpp:1300
 #, fuzzy
+msgctxt "Undo"
 msgid "Spray with copies"
 msgstr "Tarpai tarp eilučių"
 
 #: ../src/ui/tools/spray-tool.cpp:1303
 #, fuzzy
+msgctxt "Undo"
 msgid "Spray with clones"
 msgstr "Ieškoti klonuotų objektų"
 
 #: ../src/ui/tools/spray-tool.cpp:1306
 #, fuzzy
+msgctxt "Undo"
 msgid "Spray in single path"
 msgstr "Kuriama nauja kreivė"
 
@@ -38173,10 +38671,23 @@ msgstr ""
 "keičiamas žingsniu"
 
 #: ../src/ui/tools/star-tool.cpp:357
+#, fuzzy
+#| msgid "Create star"
+msgctxt "Undo"
 msgid "Create star"
 msgstr "Kurti žvaigždę"
 
+#: ../src/ui/tools/text-tool.cpp:165
+#, fuzzy
+#| msgid "Delete text"
+msgctxt "Undo"
+msgid "Delete text"
+msgstr "Teksto šalinimas"
+
 #: ../src/ui/tools/text-tool.cpp:277
+#, fuzzy
+#| msgid "Create text"
+msgctxt "Undo"
 msgid "Create text"
 msgstr "Kurti tekstą"
 
@@ -38185,6 +38696,9 @@ msgid "Non-printable character"
 msgstr "Nematomi simboliai"
 
 #: ../src/ui/tools/text-tool.cpp:317
+#, fuzzy
+#| msgid "Insert Unicode character"
+msgctxt "Undo"
 msgid "Insert Unicode character"
 msgstr "Unikodo simbolio įvedimas"
 
@@ -38221,6 +38735,9 @@ msgid "Flowed text is created."
 msgstr "Dėstytas tekstas sukurtas"
 
 #: ../src/ui/tools/text-tool.cpp:571
+#, fuzzy
+#| msgid "Create flowed text"
+msgctxt "Undo"
 msgid "Create flowed text"
 msgstr "Dėstyto teksto kūrimas"
 
@@ -38242,72 +38759,101 @@ msgstr "Neperkeliamas tarpas"
 
 #: ../src/ui/tools/text-tool.cpp:710
 #, fuzzy
+msgctxt "Undo"
 msgid "Insert no-break space"
 msgstr "Neperkeliamas tarpas"
 
 #: ../src/ui/tools/text-tool.cpp:759
 #, fuzzy
+msgctxt "Undo"
 msgid "Make bold"
 msgstr "Daryti uždarą"
 
 #: ../src/ui/tools/text-tool.cpp:789
+#, fuzzy
+#| msgid "Make star"
+msgctxt "Undo"
 msgid "Make italic"
-msgstr ""
+msgstr "Žvaigždės sukūrimas"
 
 #: ../src/ui/tools/text-tool.cpp:832
+#, fuzzy
+#| msgid "New line"
+msgctxt "Undo"
 msgid "New line"
 msgstr "Nauja linija"
 
 #: ../src/ui/tools/text-tool.cpp:874
+#, fuzzy
+#| msgid "Backspace"
+msgctxt "Undo"
 msgid "Backspace"
 msgstr "Trynimas"
 
 #: ../src/ui/tools/text-tool.cpp:927
+#, fuzzy
+msgctxt "Undo"
 msgid "Kern to the left"
-msgstr ""
+msgstr "Ilgis:"
 
 #: ../src/ui/tools/text-tool.cpp:954
+#, fuzzy
+msgctxt "Undo"
 msgid "Kern to the right"
-msgstr ""
+msgstr "Ilgio vienetas:"
 
 #: ../src/ui/tools/text-tool.cpp:981
+#, fuzzy
+msgctxt "Undo"
 msgid "Kern up"
-msgstr ""
+msgstr "_Brėžinys"
 
 #: ../src/ui/tools/text-tool.cpp:1008
+#, fuzzy
+msgctxt "Undo"
 msgid "Kern down"
-msgstr ""
+msgstr "_Brėžinys"
 
 #: ../src/ui/tools/text-tool.cpp:1092
 #, fuzzy
-msgid "Rotate counterclockwise"
+msgctxt "Undo"
+msgid "Rotate counter-clockwise"
 msgstr "Pasukimas pagal laikrodžio rodyklę"
 
 #: ../src/ui/tools/text-tool.cpp:1113
 #, fuzzy
+msgctxt "Undo"
 msgid "Rotate clockwise"
 msgstr "Pasukimas pagal laikrodžio rodyklę"
 
 #: ../src/ui/tools/text-tool.cpp:1131
 #, fuzzy
+msgctxt "Undo"
 msgid "Contract line spacing"
 msgstr "Tarpai tarp eilučių:"
 
 #: ../src/ui/tools/text-tool.cpp:1138
+#, fuzzy
+msgctxt "Undo"
 msgid "Contract letter spacing"
-msgstr ""
+msgstr "Tarpai tarp eilučių:"
 
 #: ../src/ui/tools/text-tool.cpp:1157
 #, fuzzy
+msgctxt "Undo"
 msgid "Expand line spacing"
 msgstr "Tarpai tarp eilučių:"
 
 #: ../src/ui/tools/text-tool.cpp:1164
 #, fuzzy
+msgctxt "Undo"
 msgid "Expand letter spacing"
 msgstr "Nustatyti tarpus:"
 
 #: ../src/ui/tools/text-tool.cpp:1299
+#, fuzzy
+#| msgid "Paste text"
+msgctxt "Undo"
 msgid "Paste text"
 msgstr "Įklijuoti tekstą"
 
@@ -38584,60 +39130,79 @@ msgstr ""
 
 #: ../src/ui/tools/tweak-tool.cpp:1102
 #, fuzzy
+msgctxt "Undo"
 msgid "Move tweak"
 msgstr "Pasikartojimas:"
 
 #: ../src/ui/tools/tweak-tool.cpp:1105
+#, fuzzy
+msgctxt "Undo"
 msgid "Move in/out tweak"
-msgstr ""
+msgstr "Mazgų perkėlimas"
 
 #: ../src/ui/tools/tweak-tool.cpp:1108
 #, fuzzy
+msgctxt "Undo"
 msgid "Move jitter tweak"
 msgstr "Raštas"
 
 #: ../src/ui/tools/tweak-tool.cpp:1111
 #, fuzzy
+msgctxt "Undo"
 msgid "Scale tweak"
 msgstr "Linijos storis"
 
 #: ../src/ui/tools/tweak-tool.cpp:1114
 #, fuzzy
+msgctxt "Undo"
 msgid "Rotate tweak"
 msgstr "Pasikartojimas:"
 
 #: ../src/ui/tools/tweak-tool.cpp:1117
 #, fuzzy
+msgctxt "Undo"
 msgid "Duplicate/delete tweak"
 msgstr "Dubliuoti pažymėtus objektus"
 
 #: ../src/ui/tools/tweak-tool.cpp:1120
+#, fuzzy
+msgctxt "Undo"
 msgid "Push path tweak"
-msgstr ""
+msgstr "Pasikartojimas:"
 
 #: ../src/ui/tools/tweak-tool.cpp:1123
+#, fuzzy
+msgctxt "Undo"
 msgid "Shrink/grow path tweak"
-msgstr ""
+msgstr "Išmėtyti mazgus"
 
 #: ../src/ui/tools/tweak-tool.cpp:1126
+#, fuzzy
+msgctxt "Undo"
 msgid "Attract/repel path tweak"
-msgstr ""
+msgstr "Atributo vardas"
 
 #: ../src/ui/tools/tweak-tool.cpp:1129
 #, fuzzy
+msgctxt "Undo"
 msgid "Roughen path tweak"
 msgstr "Pasikartojimas:"
 
 #: ../src/ui/tools/tweak-tool.cpp:1132
+#, fuzzy
+msgctxt "Undo"
 msgid "Color paint tweak"
-msgstr ""
+msgstr "Puslapio rėmelio spalva"
 
 #: ../src/ui/tools/tweak-tool.cpp:1135
+#, fuzzy
+msgctxt "Undo"
 msgid "Color jitter tweak"
-msgstr ""
+msgstr "Raštas"
 
 #: ../src/ui/tools/tweak-tool.cpp:1138
 #, fuzzy
+msgctxt "Undo"
 msgid "Blur tweak"
 msgstr "Pasikartojimas:"
 
@@ -38662,6 +39227,9 @@ msgid "Display options"
 msgstr "Tinklelio _vienetai:"
 
 #: ../src/ui/widget/canvas-grid.cpp:657
+#, fuzzy
+#| msgid "Create guide"
+msgctxt "Undo"
 msgid "Create guide"
 msgstr "Gairės sukūrimas"
 
@@ -38766,6 +39334,12 @@ msgstr ""
 msgid "Select a template"
 msgstr "Pasirinkite failą importavimui"
 
+#: ../src/ui/widget/entity-entry.cpp:129 ../src/ui/widget/entity-entry.cpp:203
+#, fuzzy
+msgctxt "Undo"
+msgid "Document metadata updated"
+msgstr "Dokumentas"
+
 #: ../src/ui/widget/export-lists.cpp:156
 #, fuzzy
 msgid "Add Export"
@@ -38779,85 +39353,6 @@ msgstr ""
 #, fuzzy
 msgid "Format"
 msgstr "Formatas"
-
-#: ../src/ui/widget/fill-style.cpp:306 ../src/ui/widget/paint-attribute.cpp:316
-#, fuzzy
-msgid "Change fill rule"
-msgstr "Nepermatomas užpildas"
-
-#: ../src/ui/widget/fill-style.cpp:379 ../src/ui/widget/fill-style.cpp:458
-#: ../src/ui/widget/paint-attribute.cpp:352
-msgid "Set fill color"
-msgstr "Užpildo spalvos nustatymas"
-
-#: ../src/ui/widget/fill-style.cpp:379 ../src/ui/widget/fill-style.cpp:458
-#: ../src/ui/widget/paint-attribute.cpp:352
-msgid "Set stroke color"
-msgstr "Linijos spalvos nustatymas"
-
-#: ../src/ui/widget/fill-style.cpp:449 ../src/ui/widget/paint-attribute.cpp:304
-#: ../src/ui/widget/selected-style.cpp:282
-msgid "Remove fill"
-msgstr "Be užpildo"
-
-#: ../src/ui/widget/fill-style.cpp:449 ../src/ui/widget/paint-attribute.cpp:304
-#: ../src/ui/widget/selected-style.cpp:290
-msgid "Remove stroke"
-msgstr "Be linijos"
-
-#: ../src/ui/widget/fill-style.cpp:532 ../src/ui/widget/paint-attribute.cpp:394
-msgid "Set gradient on fill"
-msgstr "Užpildo gradiento nustatymas"
-
-#: ../src/ui/widget/fill-style.cpp:532 ../src/ui/widget/paint-attribute.cpp:394
-#, fuzzy
-msgid "Set gradient on stroke"
-msgstr "Kurti perėjimą linijai"
-
-#: ../src/ui/widget/fill-style.cpp:628 ../src/ui/widget/paint-attribute.cpp:406
-#, fuzzy
-msgid "Set mesh on fill"
-msgstr "Užpildo rašto nustatymas"
-
-#: ../src/ui/widget/fill-style.cpp:628 ../src/ui/widget/paint-attribute.cpp:406
-#, fuzzy
-msgid "Set mesh on stroke"
-msgstr "Linija raštu"
-
-#: ../src/ui/widget/fill-style.cpp:748 ../src/ui/widget/paint-attribute.cpp:370
-#: ../src/ui/widget/paint-attribute.cpp:382
-msgid "Set pattern on fill"
-msgstr "Užpildo rašto nustatymas"
-
-#: ../src/ui/widget/fill-style.cpp:748 ../src/ui/widget/paint-attribute.cpp:370
-#: ../src/ui/widget/paint-attribute.cpp:382
-#, fuzzy
-msgid "Set pattern on stroke"
-msgstr "Linija raštu"
-
-#: ../src/ui/widget/fill-style.cpp:781 ../src/ui/widget/paint-attribute.cpp:467
-#: ../src/ui/widget/selected-style.cpp:67
-#: ../src/ui/widget/selected-style.cpp:298
-#: ../src/ui/widget/style-swatch.cpp:250
-msgid "Unset fill"
-msgstr "Nenurodytas užpildas"
-
-#: ../src/ui/widget/fill-style.cpp:781 ../src/ui/widget/paint-attribute.cpp:467
-#: ../src/ui/widget/selected-style.cpp:68
-#: ../src/ui/widget/selected-style.cpp:314
-#: ../src/ui/widget/style-swatch.cpp:250
-msgid "Unset stroke"
-msgstr "Nenurodyta linijos išvaizda ar spalva"
-
-#: ../src/ui/widget/fill-style.cpp:790
-#, fuzzy
-msgid "Set fill"
-msgstr "Nenurodytas užpildas"
-
-#: ../src/ui/widget/fill-style.cpp:790
-#, fuzzy
-msgid "Set stroke"
-msgstr "Nenurodyta linijos išvaizda ar spalva"
 
 #: ../src/ui/widget/filter-effect-chooser.cpp:26
 #, fuzzy
@@ -40079,8 +40574,15 @@ msgstr "atspindint"
 
 #: ../src/ui/widget/gradient-editor.cpp:301
 #, fuzzy
+msgctxt "Undo"
 msgid "Rotate gradient"
 msgstr "Tiesinis gradientas"
+
+#: ../src/ui/widget/gradient-editor.cpp:310
+#, fuzzy
+msgctxt "Undo"
+msgid "Reverse gradient"
+msgstr "Apversti gradientą"
 
 #: ../src/ui/widget/gradient-selector.cpp:63
 #: ../src/ui/widget/gradient-selector.cpp:187
@@ -40102,6 +40604,12 @@ msgstr "Šalinti pažymėjimą"
 msgid "Edit gradient"
 msgstr "Spindulinis gradientas"
 
+#: ../src/ui/widget/gradient-selector.cpp:152
+#: ../share/ui/dialog-swatches.glade:129
+#, fuzzy
+msgid "Delete swatch"
+msgstr "Trinti punktą"
+
 #: ../src/ui/widget/gradient-selector.cpp:176
 #: ../src/ui/widget/paint-selector.cpp:154
 #, fuzzy
@@ -40110,6 +40618,7 @@ msgstr "Įrašyti"
 
 #: ../src/ui/widget/gradient-selector.cpp:210
 #, fuzzy
+msgctxt "Undo"
 msgid "Rename gradient"
 msgstr "Tiesinis gradientas"
 
@@ -40133,16 +40642,19 @@ msgstr "Ieškoti stačiakampių"
 
 #: ../src/ui/widget/image-properties.cpp:74
 #, fuzzy
+msgctxt "Undo"
 msgid "Change image"
 msgstr "Ieškoti stačiakampių"
 
 #: ../src/ui/widget/image-properties.cpp:88
 #, fuzzy
+msgctxt "Undo"
 msgid "Set image rendering option"
 msgstr "Generavimas"
 
 #: ../src/ui/widget/image-properties.cpp:96
 #, fuzzy
+msgctxt "Undo"
 msgid "Preserve image aspect ratio"
 msgstr ""
 "%s nėra aplankas.\n"
@@ -40150,11 +40662,13 @@ msgstr ""
 
 #: ../src/ui/widget/image-properties.cpp:145
 #, fuzzy
+msgctxt "Undo"
 msgid "Embed image"
 msgstr "Įterpti visas grafines bylas"
 
 #: ../src/ui/widget/image-properties.cpp:159
 #, fuzzy
+msgctxt "Undo"
 msgid "Set image DPI"
 msgstr "Grafinis vaizdas"
 
@@ -40191,18 +40705,30 @@ msgid "Lock or unlock current layer"
 msgstr "Užrakinti ar atrakinti sluoksnį"
 
 #: ../src/ui/widget/layer-selector.cpp:208
+#, fuzzy
+#| msgid "Lock layer"
+msgctxt "Undo"
 msgid "Lock layer"
 msgstr "Sluoksnio užrakinimas"
 
 #: ../src/ui/widget/layer-selector.cpp:208
+#, fuzzy
+#| msgid "Unlock layer"
+msgctxt "Undo"
 msgid "Unlock layer"
 msgstr "Sluoksnio atrakinimas"
 
 #: ../src/ui/widget/layer-selector.cpp:217
+#, fuzzy
+#| msgid "Hide layer"
+msgctxt "Undo"
 msgid "Hide layer"
 msgstr "Sluoksnio slėpimas"
 
 #: ../src/ui/widget/layer-selector.cpp:217
+#, fuzzy
+#| msgid "Unhide layer"
+msgctxt "Undo"
 msgid "Unhide layer"
 msgstr "Sluoksnio rodymas"
 
@@ -40218,6 +40744,7 @@ msgstr "Kita"
 
 #: ../src/ui/widget/licensor.cpp:71
 #, fuzzy
+msgctxt "Undo"
 msgid "Document license updated"
 msgstr "Dokumentas"
 
@@ -40294,16 +40821,6 @@ msgstr "Parinkti sodrumą"
 msgid "lock hue angles for colors set"
 msgstr ""
 
-#: ../src/ui/widget/object-composite-settings.cpp:124
-#, fuzzy
-msgid "Change blur/blend filter"
-msgstr "Suliejimo pakeitimas"
-
-#: ../src/ui/widget/object-composite-settings.cpp:185
-#, fuzzy
-msgid "Change isolation"
-msgstr "Puslapi_o kryptis:"
-
 #. TRANSLATORS: "US" is an abbreviation for United States.
 #: ../src/ui/widget/page-properties.cpp:55
 #, fuzzy
@@ -40326,6 +40843,11 @@ msgstr "Kita"
 #, fuzzy
 msgid "Border and shadow color"
 msgstr "Rėmelio _spalva"
+
+#: ../src/ui/widget/page-properties.cpp:151
+#, fuzzy
+msgid "Desk color"
+msgstr "Kopijuoti spalvą"
 
 #: ../src/ui/widget/page-selector.cpp:32
 #, fuzzy
@@ -40358,112 +40880,225 @@ msgid "Stroke"
 msgstr "Linija:"
 
 #: ../src/ui/widget/paint-attribute.cpp:98
+#, fuzzy
+#| msgid "Hide object"
+msgctxt "Undo"
 msgid "Hide object"
 msgstr "Slėpti objektą"
 
 #: ../src/ui/widget/paint-attribute.cpp:98
+#, fuzzy
+#| msgid "Unhide object"
+msgctxt "Undo"
 msgid "Unhide object"
 msgstr "Rodyti objektą"
 
 #: ../src/ui/widget/paint-attribute.cpp:219
-#: ../src/ui/widget/paint-attribute.cpp:228
+#: ../src/ui/widget/paint-attribute.cpp:231
 #, fuzzy
+msgctxt "Undo"
 msgid "Set swatch on fill"
 msgstr "Užpildo rašto nustatymas"
 
 #: ../src/ui/widget/paint-attribute.cpp:219
-#: ../src/ui/widget/paint-attribute.cpp:228
+#: ../src/ui/widget/paint-attribute.cpp:231
 #, fuzzy
+msgctxt "Undo"
 msgid "Set swatch on stroke"
 msgstr "Linija raštu"
 
 #: ../src/ui/widget/paint-attribute.cpp:224
 #: ../src/ui/widget/swatch-selector.cpp:64
 #, fuzzy
+msgctxt "Undo"
 msgid "Change swatch color"
 msgstr "Gradiento spalvos pakeitimas"
 
-#: ../src/ui/widget/paint-attribute.cpp:237
+#: ../src/ui/widget/paint-attribute.cpp:242
 #, fuzzy
+msgctxt "Undo"
 msgid "Rename swatch"
 msgstr "Įrašyti"
 
-#: ../src/ui/widget/paint-attribute.cpp:269 ../share/ui/paint-inherit.ui:57
+#: ../src/ui/widget/paint-attribute.cpp:274 ../share/ui/paint-inherit.ui:57
 #, fuzzy
 msgid "Fill paint"
 msgstr "GNOME spausdinimas"
 
-#: ../src/ui/widget/paint-attribute.cpp:269 ../share/ui/paint-inherit.ui:66
+#: ../src/ui/widget/paint-attribute.cpp:274 ../share/ui/paint-inherit.ui:66
 #, fuzzy
 #| msgid "Stroke _paint"
 msgid "Stroke paint"
 msgstr "_Linijos spalva"
 
-#: ../src/ui/widget/paint-attribute.cpp:280
+#: ../src/ui/widget/paint-attribute.cpp:285
 #, fuzzy
 msgid "Add fill"
 msgstr "Sluoksnio sukūrimas"
 
-#: ../src/ui/widget/paint-attribute.cpp:280
+#: ../src/ui/widget/paint-attribute.cpp:285
 #, fuzzy
 #| msgid "Add stop"
 msgid "Add stroke"
 msgstr "Pridėti punktą"
 
-#: ../src/ui/widget/paint-attribute.cpp:281
+#: ../src/ui/widget/paint-attribute.cpp:286
 #, fuzzy
 msgid "No stroke"
 msgstr "Nėra linijos"
 
-#: ../src/ui/widget/paint-attribute.cpp:456
+#: ../src/ui/widget/paint-attribute.cpp:309
+#: ../src/ui/widget/selected-style.cpp:282
 #, fuzzy
+#| msgid "Remove fill"
+msgctxt "Undo"
+msgid "Remove fill"
+msgstr "Be užpildo"
+
+#: ../src/ui/widget/paint-attribute.cpp:309
+#: ../src/ui/widget/selected-style.cpp:290
+#, fuzzy
+#| msgid "Remove stroke"
+msgctxt "Undo"
+msgid "Remove stroke"
+msgstr "Be linijos"
+
+#: ../src/ui/widget/paint-attribute.cpp:321
+#, fuzzy
+msgctxt "Undo"
+msgid "Change fill rule"
+msgstr "Nepermatomas užpildas"
+
+#: ../src/ui/widget/paint-attribute.cpp:357
+#, fuzzy
+#| msgid "Set fill color"
+msgctxt "Undo"
+msgid "Set fill color"
+msgstr "Užpildo spalvos nustatymas"
+
+#: ../src/ui/widget/paint-attribute.cpp:357
+#, fuzzy
+#| msgid "Set stroke color"
+msgctxt "Undo"
+msgid "Set stroke color"
+msgstr "Linijos spalvos nustatymas"
+
+#: ../src/ui/widget/paint-attribute.cpp:375
+#: ../src/ui/widget/paint-attribute.cpp:387
+#, fuzzy
+#| msgid "Set pattern on fill"
+msgctxt "Undo"
+msgid "Set pattern on fill"
+msgstr "Užpildo rašto nustatymas"
+
+#: ../src/ui/widget/paint-attribute.cpp:375
+#: ../src/ui/widget/paint-attribute.cpp:387
+#, fuzzy
+msgctxt "Undo"
+msgid "Set pattern on stroke"
+msgstr "Linija raštu"
+
+#: ../src/ui/widget/paint-attribute.cpp:399
+#, fuzzy
+#| msgid "Set gradient on fill"
+msgctxt "Undo"
+msgid "Set gradient on fill"
+msgstr "Užpildo gradiento nustatymas"
+
+#: ../src/ui/widget/paint-attribute.cpp:399
+#, fuzzy
+msgctxt "Undo"
+msgid "Set gradient on stroke"
+msgstr "Kurti perėjimą linijai"
+
+#: ../src/ui/widget/paint-attribute.cpp:411
+#, fuzzy
+msgctxt "Undo"
+msgid "Set mesh on fill"
+msgstr "Užpildo rašto nustatymas"
+
+#: ../src/ui/widget/paint-attribute.cpp:411
+#, fuzzy
+msgctxt "Undo"
+msgid "Set mesh on stroke"
+msgstr "Linija raštu"
+
+#: ../src/ui/widget/paint-attribute.cpp:461
+#, fuzzy
+msgctxt "Undo"
 msgid "Inherit fill"
 msgstr "Nenurodytas užpildas"
 
-#: ../src/ui/widget/paint-attribute.cpp:456
+#: ../src/ui/widget/paint-attribute.cpp:461
 #, fuzzy
+msgctxt "Undo"
 msgid "Inherit stroke"
 msgstr "Nenurodyta linijos išvaizda ar spalva"
 
-#: ../src/ui/widget/paint-attribute.cpp:492
+#: ../src/ui/widget/paint-attribute.cpp:472
+#: ../src/ui/widget/selected-style.cpp:298
 #, fuzzy
+#| msgid "Unset fill"
+msgctxt "Undo"
+msgid "Unset fill"
+msgstr "Nenurodytas užpildas"
+
+#: ../src/ui/widget/paint-attribute.cpp:472
+#: ../src/ui/widget/selected-style.cpp:314
+#, fuzzy
+#| msgid "Unset stroke"
+msgctxt "Undo"
+msgid "Unset stroke"
+msgstr "Nenurodyta linijos išvaizda ar spalva"
+
+#: ../src/ui/widget/paint-attribute.cpp:497
+#, fuzzy
+msgctxt "Undo"
 msgid "Set fill opacity"
 msgstr "Nepermatomumas, %"
 
-#: ../src/ui/widget/paint-attribute.cpp:492
+#: ../src/ui/widget/paint-attribute.cpp:497
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke opacity"
 msgstr "_Linijos spalva"
 
-#: ../src/ui/widget/paint-attribute.cpp:628
+#: ../src/ui/widget/paint-attribute.cpp:633
 #, fuzzy
 #| msgid "Set markers"
+msgctxt "Undo"
 msgid "Set marker"
 msgstr "Linijos žymių nustatymas"
 
-#: ../src/ui/widget/paint-attribute.cpp:660
+#: ../src/ui/widget/paint-attribute.cpp:665
 #: ../src/ui/widget/stroke-style.cpp:985
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke width"
 msgstr "Keisti linijos storį"
 
-#: ../src/ui/widget/paint-attribute.cpp:674
+#: ../src/ui/widget/paint-attribute.cpp:679
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke unit"
 msgstr "Keisti linijos storį"
 
-#: ../src/ui/widget/paint-attribute.cpp:696
+#: ../src/ui/widget/paint-attribute.cpp:701
 #: ../src/ui/widget/stroke-style.cpp:1098
+#, fuzzy
+#| msgid "Set stroke style"
+msgctxt "Undo"
 msgid "Set stroke style"
 msgstr "Linijos stiliaus pakeitimas"
 
-#: ../src/ui/widget/paint-attribute.cpp:704
+#: ../src/ui/widget/paint-attribute.cpp:709
 #: ../src/ui/widget/stroke-style.cpp:1049
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke miter"
 msgstr "Linijos stiliaus pakeitimas"
 
-#: ../src/ui/widget/paint-attribute.cpp:710
+#: ../src/ui/widget/paint-attribute.cpp:715
 #: ../src/ui/widget/selected-style.cpp:903
 #: ../src/ui/widget/stroke-style.cpp:257 ../src/ui/widget/style-swatch.cpp:259
 #: ../src/ui/widget/style-swatch.cpp:262
@@ -40471,28 +41106,33 @@ msgstr "Linijos stiliaus pakeitimas"
 msgid "Hairline"
 msgstr "_Eskizas"
 
-#: ../src/ui/widget/paint-attribute.cpp:758
+#: ../src/ui/widget/paint-attribute.cpp:763
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke dash pattern"
 msgstr "Nenurodyta linijos išvaizda ar spalva"
 
-#: ../src/ui/widget/paint-attribute.cpp:787
+#: ../src/ui/widget/paint-attribute.cpp:792
 #, fuzzy
+msgctxt "Undo"
 msgid "Clear opacity"
 msgstr "Puslapio padėtis:"
 
-#: ../src/ui/widget/paint-attribute.cpp:787
+#: ../src/ui/widget/paint-attribute.cpp:792
 #, fuzzy
+msgctxt "Undo"
 msgid "Set opacity"
 msgstr "_Linijos spalva"
 
-#: ../src/ui/widget/paint-attribute.cpp:804
+#: ../src/ui/widget/paint-attribute.cpp:809
 #, fuzzy
+msgctxt "Undo"
 msgid "Clear blending mode"
 msgstr "Suliejimo pakeitimas"
 
-#: ../src/ui/widget/paint-attribute.cpp:804
+#: ../src/ui/widget/paint-attribute.cpp:809
 #, fuzzy
+msgctxt "Undo"
 msgid "Set blending mode"
 msgstr "Suliejimo pakeitimas"
 
@@ -40752,6 +41392,7 @@ msgstr ""
 #: ../src/ui/widget/recolor-art.cpp:247
 #, fuzzy
 #| msgid "Change gradient stop color"
+msgctxt "Undo"
 msgid "Change item color"
 msgstr "Gradiento spalvos pakeitimas"
 
@@ -40762,13 +41403,16 @@ msgstr "Vientisa spalva"
 
 #: ../src/ui/widget/recolor-art.cpp:429
 #, fuzzy
-msgid "changed Item color"
-msgstr "Gradiento spalvos pakeitimas"
-
-#: ../src/ui/widget/recolor-art.cpp:429
-#, fuzzy
+msgctxt "Undo"
 msgid "Recolor items"
 msgstr "Be užpildo"
+
+#: ../src/ui/widget/registered-widget.cpp:452
+#: ../src/ui/widget/registered-widget.cpp:463
+#, fuzzy
+msgctxt "Undo"
+msgid "Document color changed"
+msgstr "Dokumentas"
 
 #: ../src/ui/widget/registered-widget.cpp:615
 #, fuzzy
@@ -40844,6 +41488,14 @@ msgstr ""
 #: ../src/ui/widget/selected-style.cpp:68 ../src/ui/widget/style-swatch.cpp:248
 msgid "<b>Unset</b>"
 msgstr "<b>Nėra</b>"
+
+#: ../src/ui/widget/selected-style.cpp:67 ../src/ui/widget/style-swatch.cpp:250
+msgid "Unset fill"
+msgstr "Nenurodytas užpildas"
+
+#: ../src/ui/widget/selected-style.cpp:68 ../src/ui/widget/style-swatch.cpp:250
+msgid "Unset stroke"
+msgstr "Nenurodyta linijos išvaizda ar spalva"
 
 #: ../src/ui/widget/selected-style.cpp:69
 #: ../src/ui/widget/selected-style.cpp:70
@@ -40946,66 +41598,81 @@ msgstr "Užpildas:"
 
 #: ../src/ui/widget/selected-style.cpp:322
 #: ../src/ui/widget/selected-style.cpp:330
+#, fuzzy
+#| msgid "Make fill opaque"
+msgctxt "Undo"
 msgid "Make fill opaque"
 msgstr "Nepermatomas užpildas"
 
 #: ../src/ui/widget/selected-style.cpp:339
 #, fuzzy
+msgctxt "Undo"
 msgid "Apply last set color to fill"
 msgstr "Užpildas vientisa spalva"
 
 #: ../src/ui/widget/selected-style.cpp:348
 #, fuzzy
+msgctxt "Undo"
 msgid "Apply last set color to stroke"
 msgstr "Linija vientisa spalva"
 
 #: ../src/ui/widget/selected-style.cpp:356
 #, fuzzy
+msgctxt "Undo"
 msgid "Apply last selected color to fill"
 msgstr "Paskutinė pažymėta spalva"
 
 #: ../src/ui/widget/selected-style.cpp:364
 #, fuzzy
+msgctxt "Undo"
 msgid "Apply last selected color to stroke"
 msgstr "Paskutinė pažymėta spalva"
 
 #: ../src/ui/widget/selected-style.cpp:381
 #, fuzzy
+msgctxt "Undo"
 msgid "Invert fill"
 msgstr "Nenurodytas užpildas"
 
 #: ../src/ui/widget/selected-style.cpp:396
 #, fuzzy
+msgctxt "Undo"
 msgid "Invert stroke"
 msgstr "Nenurodyta linijos išvaizda ar spalva"
 
 #: ../src/ui/widget/selected-style.cpp:405
 #, fuzzy
+msgctxt "Undo"
 msgid "White fill"
 msgstr "Balta"
 
 #: ../src/ui/widget/selected-style.cpp:414
 #, fuzzy
+msgctxt "Undo"
 msgid "White stroke"
 msgstr "Keisti liniją..."
 
 #: ../src/ui/widget/selected-style.cpp:423
 #, fuzzy
+msgctxt "Undo"
 msgid "Black fill"
 msgstr "Juoda"
 
 #: ../src/ui/widget/selected-style.cpp:432
 #, fuzzy
+msgctxt "Undo"
 msgid "Black stroke"
 msgstr "Linija vientisa spalva"
 
 #: ../src/ui/widget/selected-style.cpp:472
 #, fuzzy
+msgctxt "Undo"
 msgid "Paste fill"
 msgstr "Užpildas raštu"
 
 #: ../src/ui/widget/selected-style.cpp:472
 #, fuzzy
+msgctxt "Undo"
 msgid "Paste stroke"
 msgstr "Linija raštu"
 
@@ -41096,6 +41763,7 @@ msgstr "Linijos storis"
 
 #: ../src/ui/widget/selected-style.cpp:706
 #, fuzzy
+msgctxt "Undo"
 msgid "Change stroke width"
 msgstr "Keisti linijos storį"
 
@@ -41156,7 +41824,9 @@ msgid "100% (Opaque)"
 msgstr "100% (nepermatoma)"
 
 #: ../src/ui/widget/selected-style.cpp:1043
+#: ../src/ui/widget/selected-style.cpp:1093
 #, fuzzy
+msgctxt "Undo"
 msgid "Adjust alpha"
 msgstr "Kreivės tempimas"
 
@@ -41169,7 +41839,9 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:1050
+#: ../src/ui/widget/selected-style.cpp:1096
 #, fuzzy
+msgctxt "Undo"
 msgid "Adjust saturation"
 msgstr "Mažesnis sodrumas"
 
@@ -41182,7 +41854,9 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:1057
+#: ../src/ui/widget/selected-style.cpp:1099
 #, fuzzy
+msgctxt "Undo"
 msgid "Adjust lightness"
 msgstr "Šviesumas"
 
@@ -41195,7 +41869,9 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/widget/selected-style.cpp:1064
+#: ../src/ui/widget/selected-style.cpp:1102
 #, fuzzy
+msgctxt "Undo"
 msgid "Adjust hue"
 msgstr "Kreivės tempimas"
 
@@ -41210,6 +41886,7 @@ msgstr ""
 #: ../src/ui/widget/selected-style.cpp:1167
 #: ../src/ui/widget/selected-style.cpp:1179
 #, fuzzy
+msgctxt "Undo"
 msgid "Adjust stroke width"
 msgstr "Linijos storis"
 
@@ -41305,16 +41982,21 @@ msgid "End Markers are drawn on the last node of a path or shape"
 msgstr ""
 
 #: ../src/ui/widget/stroke-style.cpp:589
+#, fuzzy
+#| msgid "Set markers"
+msgctxt "Undo"
 msgid "Set markers"
 msgstr "Linijos žymių nustatymas"
 
 #: ../src/ui/widget/stroke-style.cpp:637
 #, fuzzy
+msgctxt "Undo"
 msgid "Remove hairline stroke"
 msgstr "Be linijos"
 
 #: ../src/ui/widget/stroke-style.cpp:1027
 #, fuzzy
+msgctxt "Undo"
 msgid "Set stroke dash"
 msgstr "Nenurodyta linijos išvaizda ar spalva"
 
@@ -41423,11 +42105,13 @@ msgstr "Puslapio padėtis"
 
 #: ../src/ui/widget/swatch-editor.cpp:53
 #, fuzzy
+msgctxt "Undo"
 msgid "Removed unused swatches"
 msgstr "Šalinti raudoną spalvą"
 
-#: ../src/ui/widget/swatch-editor.cpp:417 ../share/ui/dialog-swatches.glade:138
+#: ../src/ui/widget/swatch-editor.cpp:417
 #, fuzzy
+msgctxt "Undo"
 msgid "Import swatches"
 msgstr "Įterpti visas grafines bylas"
 
@@ -41460,11 +42144,6 @@ msgstr "Naujas dokumentas %d"
 #, fuzzy
 msgid "<new template>"
 msgstr "_Spalvų paletė..."
-
-#: ../src/ui/widget/textpath-popover.cpp:61
-#, fuzzy
-msgid "Update textpath startOffset"
-msgstr "Derinti <b>išpūtimo atstumą</b>"
 
 #: ../src/util/font-collections.h:35
 msgid "Recently Used Fonts"
@@ -42213,14 +42892,18 @@ msgid "Symbols and Pictographs Extended-A"
 msgstr ""
 
 #: ../src/vanishing-point.cpp:113
+msgctxt "Undo"
 msgid "Split vanishing points"
 msgstr ""
 
 #: ../src/vanishing-point.cpp:159
+#, fuzzy
+msgctxt "Undo"
 msgid "Merge vanishing points"
-msgstr ""
+msgstr "Piešimas baigtas"
 
 #: ../src/vanishing-point.cpp:226
+msgctxt "Undo"
 msgid "3D box: Move vanishing point"
 msgstr ""
 
@@ -42263,6 +42946,9 @@ msgstr[2] ""
 "kad atskirtumėte"
 
 #: ../src/widgets/sp-attribute-widget.cpp:222
+#, fuzzy
+#| msgid "Set attribute"
+msgctxt "Undo"
 msgid "Set attribute"
 msgstr "Įrašyti atributo reikšmę"
 
@@ -42786,6 +43472,11 @@ msgstr "Užpildo spalvos parinkimas iš paletės"
 msgid "New swatch"
 msgstr "Įrašyti"
 
+#: ../share/ui/dialog-swatches.glade:138
+#, fuzzy
+msgid "Import swatches"
+msgstr "Įterpti visas grafines bylas"
+
 #: ../share/ui/dialog-swatches.glade:151
 #, fuzzy
 msgid "Show colors with names"
@@ -43220,6 +43911,10 @@ msgstr "Naujas tekstinis elementas"
 #: ../share/ui/dialog-xml.glade:52
 msgid "Duplicate node"
 msgstr "Elemento dubliavimas"
+
+#: ../share/ui/dialog-xml.glade:61
+msgid "Delete node"
+msgstr "Elemento šalinimas"
 
 #: ../share/ui/dialog-xml.glade:70
 msgid "Unindent node"
@@ -43908,6 +44603,11 @@ msgstr "Lapo plotis"
 msgid "Fixed specified angle"
 msgstr "Kampas"
 
+#: ../share/ui/marker-popup.glade:290
+#, fuzzy
+msgid "Flip marker horizontally"
+msgstr "Horizontalus atspindys"
+
 #: ../share/ui/marker-popup.glade:300
 #, fuzzy
 msgid "Fixed angle"
@@ -44368,6 +45068,11 @@ msgstr "Rodyti puslapio _rėmelį"
 msgid "Show the big page labels below the page border."
 msgstr ""
 
+#: ../share/ui/page-properties.glade:876
+#, fuzzy
+msgid "Clip to page"
+msgstr "Lygiuoti viršus"
+
 #: ../share/ui/page-properties.glade:878
 msgid "Anything that is not on a page will not be displayed"
 msgstr ""
@@ -44548,6 +45253,19 @@ msgstr "Lygiuoti objektų viršus pagal atskaitos objekto apačią"
 #, fuzzy
 msgid "Align text anchors vertically"
 msgstr "Paskirstyti pažymėtus mazgus vertikaliai"
+
+#: ../share/ui/align-and-distribute.ui:413
+msgid "Align"
+msgstr "Lygiuoti"
+
+#: ../share/ui/align-and-distribute.ui:635
+msgid "Distribute"
+msgstr "Dėstyti"
+
+#: ../share/ui/align-and-distribute.ui:777
+#, fuzzy
+msgid "Rearrange"
+msgstr "Dėlioti"
 
 #: ../share/ui/align-and-distribute.ui:801
 #, fuzzy
@@ -45267,6 +45985,16 @@ msgstr "_Nuleisti"
 msgid "Lower to _Bottom"
 msgstr "_Leisti į apačią"
 
+#: ../share/ui/menus.ui:904
+#, fuzzy
+msgid "Rotate 90° CW"
+msgstr "Pasukti _90&#176;"
+
+#: ../share/ui/menus.ui:910
+#, fuzzy
+msgid "Rotate 90° CCW"
+msgstr "Atsukti 9_0&#176;"
+
 #: ../share/ui/menus.ui:916
 msgid "Flip _Horizontal"
 msgstr "_Horizontalus atspindys"
@@ -45591,6 +46319,16 @@ msgstr "Filtrai"
 #, fuzzy
 msgid "Edit filter"
 msgstr "Susieti profilį"
+
+#: ../share/ui/object-properties.ui:333 ../share/ui/paint-attribute.ui:164
+#, fuzzy
+msgid "Remove filter"
+msgstr "Be užpildo"
+
+#: ../share/ui/object-properties.ui:341 ../share/ui/paint-attribute.ui:172
+#, fuzzy
+msgid "Add blur filter"
+msgstr "Sluoksnio sukūrimas"
 
 #. Title for "Live path effects". It should be kept short or else it will push content.
 #: ../share/ui/object-properties.ui:355
@@ -46018,6 +46756,14 @@ msgstr "L_ygiuoti ir rikiuoti..."
 #, fuzzy
 msgid "Preferences..."
 msgstr "Rašiklio įrankio nustatymai"
+
+#: ../share/ui/toolbar-connector.ui:30
+msgid "Make connectors avoid selected objects"
+msgstr "Jungti objektus vengiant kitų objektų kirtimo"
+
+#: ../share/ui/toolbar-connector.ui:45
+msgid "Make connectors ignore selected objects"
+msgstr "Jungti objektus nepaisant kertamų objektų"
 
 #: ../share/ui/toolbar-connector.ui:60
 msgid "Make connector orthogonal or polyline"
@@ -57854,6 +58600,271 @@ msgstr ""
 msgid "Percentage"
 msgstr "Procentas"
 
+#~ msgid "Change gradient stop color"
+#~ msgstr "Gradiento spalvos pakeitimas"
+
+#, fuzzy
+#~ msgid "Invert gradient colors"
+#~ msgstr "Apversti gradientą"
+
+#, fuzzy
+#~ msgid "Change bool parameter"
+#~ msgstr "Nepermatomumo pakeitimas"
+
+#, fuzzy
+#~ msgid "Change color button parameter"
+#~ msgstr "Spiralės pakeitimas"
+
+#, fuzzy
+#~ msgid "Change enumeration parameter"
+#~ msgstr "Segmento tipo pakeitimas"
+
+#, fuzzy
+#~ msgid "Change font button parameter"
+#~ msgstr "Spiralės pakeitimas"
+
+#, fuzzy
+#~ msgid "Change point parameter"
+#~ msgstr "Spiralės pakeitimas"
+
+#, fuzzy
+#~ msgid "Change random parameter"
+#~ msgstr "Mazgo tipo pakeitimas"
+
+#, fuzzy
+#~ msgid "up"
+#~ msgstr "Aukštyn"
+
+#, fuzzy
+#~ msgid "down"
+#~ msgstr "Judinti į:"
+
+#, fuzzy
+#~ msgid "Change text parameter"
+#~ msgstr "Spiralės pakeitimas"
+
+#, fuzzy
+#~ msgid "Change togglebutton parameter"
+#~ msgstr "Spiralės pakeitimas"
+
+#, fuzzy
+#~ msgid "Change vector parameter"
+#~ msgstr "Spiralės pakeitimas"
+
+#, fuzzy
+#~ msgid "Change unit parameter"
+#~ msgstr "Spiralės pakeitimas"
+
+#, fuzzy
+#~ msgid "Set marker orientation"
+#~ msgstr "Tekstas: orientacijos pakeitimas"
+
+#, fuzzy
+#~ msgid "Set marker size"
+#~ msgstr "Linijos žymių nustatymas"
+
+#, fuzzy
+#~ msgid "Set marker scale with stroke"
+#~ msgstr "Puslapio padėtis"
+
+#, fuzzy
+#~ msgid "Set marker offset"
+#~ msgstr "Linijos žymių nustatymas"
+
+#, fuzzy
+#~ msgid "Set marker uniform scaling"
+#~ msgstr "Linijos spalvos nustatymas"
+
+#, fuzzy
+#~ msgid "Set marker opacity"
+#~ msgstr "_Linijos spalva"
+
+#, fuzzy
+#~ msgctxt "Undo action"
+#~ msgid "Raise"
+#~ msgstr "Kelti"
+
+#, fuzzy
+#~ msgctxt "Undo action"
+#~ msgid "Lower"
+#~ msgstr "Leisti"
+
+#, fuzzy
+#~ msgctxt "Action"
+#~ msgid "Clone"
+#~ msgstr "Klonai"
+
+#, fuzzy
+#~ msgid "Grow"
+#~ msgstr "_Grupuoti"
+
+#, fuzzy
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Duplicate node"
+#~ msgstr "Elemento dubliavimas"
+
+#, fuzzy
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Delete node"
+#~ msgstr "Elemento šalinimas"
+
+#, fuzzy
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Raise node"
+#~ msgstr "Perkėlimas aukštyn"
+
+#, fuzzy
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Lower node"
+#~ msgstr "Perkėlimas žemyn"
+
+#, fuzzy
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Indent node"
+#~ msgstr "Įtraukos didinimas"
+
+#, fuzzy
+#~ msgctxt "Undo History / XML Editor"
+#~ msgid "Unindent node"
+#~ msgstr "Įtraukos mažinimas"
+
+#, fuzzy
+#~ msgid "Retract handles"
+#~ msgstr "Stačiakampis"
+
+#, fuzzy
+#~ msgid "Make segments curves"
+#~ msgstr "Versti pažymėtus segmentus kreivėmis"
+
+#~ msgid "Add nodes"
+#~ msgstr "Nauji mazgai"
+
+#, fuzzy
+#~ msgid "Add extremum nodes"
+#~ msgstr "Nauji mazgai"
+
+#, fuzzy
+#~ msgid "Duplicate nodes"
+#~ msgstr "Elemento dubliavimas"
+
+#, fuzzy
+#~ msgid "Copy nodes"
+#~ msgstr "Mazgų perkėlimas"
+
+#~ msgid "Join nodes"
+#~ msgstr "Mazgų sujungimas"
+
+#, fuzzy
+#~ msgid "Break nodes"
+#~ msgstr "Mazgų perkėlimas"
+
+#~ msgid "Delete nodes"
+#~ msgstr "Mazgų šalinimas"
+
+#~ msgid "Move nodes"
+#~ msgstr "Mazgų perkėlimas"
+
+#~ msgid "Move nodes horizontally"
+#~ msgstr "Horizontalus mazgų perkėlimas"
+
+#~ msgid "Move nodes vertically"
+#~ msgstr "Vertikalus mazgų perkėlimas"
+
+#~ msgid "Rotate nodes"
+#~ msgstr "Mazgų sukimas"
+
+#, fuzzy
+#~ msgid "Scale nodes uniformly"
+#~ msgstr "Atstumo tarp mazgų pakeitimas"
+
+#~ msgid "Scale nodes"
+#~ msgstr "Atstumo tarp mazgų pakeitimas"
+
+#, fuzzy
+#~ msgid "Scale nodes horizontally"
+#~ msgstr "Horizontalus mazgų perkėlimas"
+
+#, fuzzy
+#~ msgid "Scale nodes vertically"
+#~ msgstr "Vertikalus mazgų perkėlimas"
+
+#, fuzzy
+#~ msgid "Skew nodes horizontally"
+#~ msgstr "Horizontalus mazgų perkėlimas"
+
+#, fuzzy
+#~ msgid "Skew nodes vertically"
+#~ msgstr "Vertikalus mazgų perkėlimas"
+
+#, fuzzy
+#~ msgid "Flip nodes horizontally"
+#~ msgstr "Horizontalus atspindys"
+
+#, fuzzy
+#~ msgid "Flip nodes vertically"
+#~ msgstr "Vertikalus atspindys"
+
+#~ msgid "Add node"
+#~ msgstr "Naujas mazgas"
+
+#, fuzzy
+#~ msgid "Scale handle"
+#~ msgstr "Atstumo tarp mazgų pakeitimas"
+
+#, fuzzy
+#~ msgid "Rotate handle"
+#~ msgstr "Stačiakampis"
+
+#, fuzzy
+#~ msgid "Cycle node type"
+#~ msgstr "Mazgo tipo pakeitimas"
+
+#, fuzzy
+#~ msgid "Drag handle"
+#~ msgstr "Piešimo keitikliai"
+
+#, fuzzy
+#~ msgid "Retract handle"
+#~ msgstr "Stačiakampis"
+
+#, fuzzy
+#~ msgid "3D Box: Change perspective (angle of infinite axis)"
+#~ msgstr "Žvaigždė: kampų skaičiaus pakeitimas"
+
+#, fuzzy
+#~ msgid "Change connector curvature"
+#~ msgstr "Atstumo iki objekto pakeitimas"
+
+#~ msgid "Change connector spacing"
+#~ msgstr "Atstumo iki objekto pakeitimas"
+
+#~ msgid "Arrange connector network"
+#~ msgstr "Išdėstyti jungčių tinklą"
+
+#, fuzzy
+#~ msgid "Set fill"
+#~ msgstr "Nenurodytas užpildas"
+
+#, fuzzy
+#~ msgid "Set stroke"
+#~ msgstr "Nenurodyta linijos išvaizda ar spalva"
+
+#, fuzzy
+#~ msgid "Change blur/blend filter"
+#~ msgstr "Suliejimo pakeitimas"
+
+#, fuzzy
+#~ msgid "Change isolation"
+#~ msgstr "Puslapi_o kryptis:"
+
+#, fuzzy
+#~ msgid "changed Item color"
+#~ msgstr "Gradiento spalvos pakeitimas"
+
+#, fuzzy
+#~ msgid "Update textpath startOffset"
+#~ msgstr "Derinti <b>išpūtimo atstumą</b>"
+
 #, fuzzy
 #~ msgid "All Effects"
 #~ msgstr "_Efektas"
@@ -58768,10 +59779,6 @@ msgstr "Procentas"
 #~ msgid "Portable Network Graphic (*.png)"
 #~ msgstr "SVG vektorinė grafika (*.svg)"
 
-#, fuzzy
-#~ msgid "Move item down"
-#~ msgstr "Šalinti žalią spalvą"
-
 #~ msgid ""
 #~ "One of the objects is <b>not a path</b>, cannot perform boolean operation."
 #~ msgstr "Vienas iš objektų <b>nėra kreivė</b>, loginė operacija negalima."
@@ -59258,10 +60265,6 @@ msgstr "Procentas"
 #~ msgstr "Mazgų perkėlimas"
 
 #, fuzzy
-#~ msgid "Move in/out mode"
-#~ msgstr "Mazgų perkėlimas"
-
-#, fuzzy
 #~ msgid "Move jitter mode"
 #~ msgstr "Judinti mazgus"
 
@@ -59274,20 +60277,8 @@ msgstr "Procentas"
 #~ msgstr "Elemento dubliavimas"
 
 #, fuzzy
-#~ msgid "Shrink/grow mode"
-#~ msgstr "Išmėtyti mazgus"
-
-#, fuzzy
-#~ msgid "Attract/repel mode"
-#~ msgstr "Atributo vardas"
-
-#, fuzzy
 #~ msgid "Roughen mode"
 #~ msgstr "galinis mazgas"
-
-#, fuzzy
-#~ msgid "Color paint mode"
-#~ msgstr "Puslapio rėmelio spalva"
 
 #, fuzzy
 #~ msgid "Color jitter mode"
@@ -62471,10 +63462,6 @@ msgstr "Procentas"
 
 #~ msgid "Cairo"
 #~ msgstr "Cairo"
-
-#, fuzzy
-#~ msgid "Kerning Setup"
-#~ msgstr "_Brėžinys"
 
 #, fuzzy
 #~ msgid "Moved sets"
