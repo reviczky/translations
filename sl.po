@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Inkscape master\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-01-26 01:27+0000\n"
+"POT-Creation-Date: 2026-02-02 01:27+0000\n"
 "PO-Revision-Date: 2026-01-23 01:35+0000\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian <https://translate.inkscape.org/projects/inkscape/"
@@ -7303,10 +7303,24 @@ msgid ""
 msgstr "Prilepi predmete iz odložišča na izvorno mesto kopiranih predmetov"
 
 #: ../src/actions/actions-edit-window.cpp:67
+#, fuzzy
+#| msgid "Paste In Place"
+msgid "Paste On Page"
+msgstr "Prilepi naravnost"
+
+#: ../src/actions/actions-edit-window.cpp:67
+#, fuzzy
+#| msgid ""
+#| "Paste objects from clipboard to the original position of the copied "
+#| "objects"
+msgid "Paste objects from clipboard into the same place on the selected page."
+msgstr "Prilepi predmete iz odložišča na izvorno mesto kopiranih predmetov"
+
+#: ../src/actions/actions-edit-window.cpp:68
 msgid "Next path effect parameter"
 msgstr "Naslednji parameter učinka poti"
 
-#: ../src/actions/actions-edit-window.cpp:67 ../share/ui/toolbar-node.ui:423
+#: ../src/actions/actions-edit-window.cpp:68 ../share/ui/toolbar-node.ui:423
 msgid "Show next editable path effect parameter"
 msgstr "Pokaži naslednji parameter učinka poti, ki ga je mogoče urejati"
 
@@ -8076,7 +8090,7 @@ msgstr "Odkleni vse elemente v izbranem predmetu"
 
 #: ../src/actions/actions-layer.cpp:64
 #: ../src/ui/dialog/layer-properties.cpp:160
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:502
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:513
 msgctxt "Undo"
 msgid "Add layer"
 msgstr "Dodaj plast"
@@ -15779,7 +15793,7 @@ msgid "_Close"
 msgstr "_Zapri"
 
 #: ../src/extension/prefdialog/prefdialog.cpp:66
-#: ../src/ui/dialog/transformation.cpp:79
+#: ../src/ui/dialog/transformation.cpp:77
 msgid "_Apply"
 msgstr "_Uveljavi"
 
@@ -16643,11 +16657,11 @@ msgstr "(ni nastavitev)"
 msgid "%s..."
 msgstr "%s ..."
 
-#: ../src/inkscape.cpp:352
+#: ../src/inkscape.cpp:353
 msgid "Untitled document"
 msgstr "Neimenovan dokument"
 
-#: ../src/inkscape.cpp:379
+#: ../src/inkscape.cpp:380
 msgid ""
 "Automatic backups of unsaved documents were done to the following "
 "locations:\n"
@@ -16655,7 +16669,7 @@ msgstr ""
 "Samodejno shranjevanje neshranjenih dokumentov je bilo opravljeno, na "
 "sledeče lokacije:\n"
 
-#: ../src/inkscape.cpp:380
+#: ../src/inkscape.cpp:381
 msgid "Automatic backup of the following documents failed:\n"
 msgstr "Samodejno shranjevanje sledečih dokumentov ni uspelo:\n"
 
@@ -17485,7 +17499,6 @@ msgstr "Pot, vzdolž katere naj bo ukrivljena izvorna pot"
 
 #: ../src/live_effects/lpe-bendpath.cpp:69
 #: ../src/live_effects/lpe-patternalongpath.cpp:79
-#: ../src/ui/dialog/transformation.cpp:53
 msgid "_Width:"
 msgstr "_Širina:"
 
@@ -21239,7 +21252,7 @@ msgstr "Velikost pomočnika vrtenja"
 #: ../src/live_effects/lpe-transform_2pts.cpp:336
 #: ../src/ui/dialog/inkscape-preferences.cpp:3333
 #: ../src/ui/dialog/inkscape-preferences.cpp:3788
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1325
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1346
 #: ../src/ui/widget/preferences-widget.cpp:693
 #: ../share/ui/dialog-trace.glade:1173
 msgid "Reset"
@@ -21411,7 +21424,7 @@ msgstr "Vidno"
 #: ../src/ui/dialog/attrdialog.cpp:162
 #: ../src/ui/dialog/inkscape-preferences.cpp:3232
 #: ../src/ui/dialog/inkscape-preferences.cpp:3281
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1360
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1381
 #: ../src/ui/widget/gradient-selector.cpp:69
 #: ../share/ui/dialog-save-template.glade:18
 msgid "Name"
@@ -21703,7 +21716,7 @@ msgstr "%s; <i>filtrirano</i>"
 msgid "Line"
 msgstr "Črta"
 
-#: ../src/object/sp-lpe-item.cpp:285 ../src/object/sp-lpe-item.cpp:1261
+#: ../src/object/sp-lpe-item.cpp:285 ../src/object/sp-lpe-item.cpp:1263
 msgid "An exception occurred during execution of the Path Effect."
 msgstr "Pri izvedbi učinka poti je prišlo do izjeme."
 
@@ -22534,7 +22547,7 @@ msgid "Move horizontally"
 msgstr "Premakni vodoravno"
 
 #: ../src/selection-chemistry.cpp:2237 ../src/selection-chemistry.cpp:2282
-#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:755
+#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:617
 msgctxt "Undo"
 msgid "Move"
 msgstr "Premakni"
@@ -22867,17 +22880,17 @@ msgstr[1] "; <i>%d filtriran predmet</i> "
 msgstr[2] "; <i>%d filtrirana predmeta</i> "
 msgstr[3] "; <i>%d filtrirani predmeti</i> "
 
-#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:816
+#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:632
 msgctxt "Undo"
 msgid "Scale"
 msgstr "Spremeni velikost"
 
-#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
+#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:644
 msgctxt "Undo"
 msgid "Rotate"
 msgstr "Zasukaj"
 
-#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:934
+#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:669
 msgctxt "Undo"
 msgid "Skew"
 msgstr "Nagni"
@@ -23205,11 +23218,13 @@ msgstr "_Slog"
 msgid "Si_ze"
 msgstr "Veli_kost"
 
-#: ../src/ui/contextmenu.cpp:87 ../share/ui/menus.ui:181
+#: ../src/ui/contextmenu.cpp:87 ../src/ui/dialog/transformation.cpp:51
+#: ../share/ui/menus.ui:181
 msgid "_Width"
 msgstr "_Širina"
 
-#: ../src/ui/contextmenu.cpp:88 ../share/ui/menus.ui:186
+#: ../src/ui/contextmenu.cpp:88 ../src/ui/dialog/transformation.cpp:53
+#: ../share/ui/menus.ui:186
 msgid "_Height"
 msgstr "_Višina"
 
@@ -25613,7 +25628,7 @@ msgstr "Nov svetlobni vir"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1447
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1566
-#: ../src/ui/dialog/guides.cpp:298 ../src/ui/dialog/transformation.cpp:80
+#: ../src/ui/dialog/guides.cpp:298 ../src/ui/dialog/transformation.cpp:78
 msgid "_Duplicate"
 msgstr "_Podvoji"
 
@@ -30363,7 +30378,7 @@ msgid "Rendering"
 msgstr "Upodabljanje"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:3125
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1380
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1401
 msgid "Edit"
 msgstr "Uredi"
 
@@ -30886,7 +30901,7 @@ msgstr "Spremeni položaj vozla"
 #: ../src/ui/dialog/knot-properties.cpp:97
 #: ../src/ui/dialog/layer-properties.cpp:213
 #: ../src/ui/dialog/lpe-powerstroke-properties.cpp:93
-#: ../src/ui/dialog/transformation.cpp:106
+#: ../src/ui/dialog/transformation.cpp:104
 msgid "_Move"
 msgstr "_Premakni"
 
@@ -31648,83 +31663,83 @@ msgstr "Uporabljeno v %1"
 msgid "Used in inline attributes"
 msgstr "Uporabljeno v lastnostih vdelanosti"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:174
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:244
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:180
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:250
 msgctxt "Undo"
 msgid "Set SVG Font attribute"
 msgstr "Nastavi lastnost pisave SVG"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:327
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:338
 msgctxt "Undo"
 msgid "Adjust kerning value"
 msgstr "Prilagodi vrednost spodsekavanja"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:778
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:799
 #: ../share/extensions/setup_typography_canvas.py:69
 msgid "ascender"
 msgstr "vzpenjalec"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:779
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:800
 #: ../share/extensions/setup_typography_canvas.py:70
 msgid "caps"
 msgstr "zaključki"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:780 ../share/ui/units.xml:162
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:801 ../share/ui/units.xml:162
 msgid "x-height"
 msgstr "Višina-x"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:781
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:802
 #: ../share/extensions/setup_typography_canvas.py:68
 msgid "baseline"
 msgstr "osnovnica"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:782
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:803
 #: ../share/extensions/setup_typography_canvas.py:72
 msgid "descender"
 msgstr "sestopalec"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:803
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:824
 msgctxt "Undo"
 msgid "Set up typography canvas"
 msgstr "Nastavite tipografsko platno"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:835
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:856
 msgid "Font Attributes"
 msgstr "Atributi pisave"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:857
 msgid "Horizontal advance X:"
 msgstr "Vodoravno napredovanje X:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:857
 msgid "Default glyph width for horizontal text"
 msgstr "Privzeta širina reliefne brazde za vodoravno besedilo"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:858
 msgid "Horizontal origin X:"
 msgstr "Vodoravni izvor X:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:858
 msgid "Default X-coordinate of the origin of a glyph (for horizontal text)"
 msgstr "Privzeta koordinata X izvora reliefne brazde (za vodoravno besedilo)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:859
 msgid "Horizontal origin Y:"
 msgstr "Vodoravni izvor Y:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:859
 msgid "Default Y-coordinate of the origin of a glyph (for horizontal text)"
 msgstr "Privzeta koordinata Y izvora reliefne brazde (za vodoravno besedilo)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:860
 msgid "Font face attributes"
 msgstr "Lastnosti družine pisav"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:861
 msgid "Family name:"
 msgstr "Ime družine:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:861
 msgid ""
 "Name of the font as it appears in font selectors and css font-family "
 "properties"
@@ -31732,255 +31747,255 @@ msgstr ""
 "Ime pisave, kot je prikazano v izbirniku pisav in lastnostih CSS (font-"
 "family)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:862
 #: ../share/extensions/setup_typography_canvas.inx:5
 msgid "Em-size:"
 msgstr "Velikost em:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:862
 msgid ""
 "Display units per <italic>em</italic> (nominally width of 'M' character)"
 msgstr "Prikaz enot na <italic>em</italic> (nominalno širina znaka »M«)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:863
 #: ../share/extensions/setup_typography_canvas.inx:6
 msgid "Ascender:"
 msgstr "Vzpenjalec:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:863
 msgid ""
 "Amount of space taken up by ascenders like the tall line on the letter 'h'"
 msgstr ""
 "Količina prostora, ki ga zavzamejo vzpenjajoči se deli, kot je visoka "
 "navpična črta črke »h«"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:864
 msgid "Caps height:"
 msgstr "Višina velikih črk:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:864
 msgid ""
 "The height of a capital letter above the baseline like the letter 'H' or 'I'"
 msgstr "Višina velike črke nad osnovnico, kot je črka »H« ali »I«"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:865
 msgid "x-height:"
 msgstr "Višina-x:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:865
 msgid ""
 "The height of a lower-case letter above the baseline like the letter 'x'"
 msgstr "Višina male črke nad osnovnico, kot je črka »x«"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:866
 #: ../share/extensions/setup_typography_canvas.inx:9
 msgid "Descender:"
 msgstr "Sestopalec:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:866
 msgid "Amount of space taken up by descenders like the tail on the letter 'g'"
 msgstr ""
 "Količina prostora, ki ga zavzemajo spuščajoči se deli, kot je rep črke »g«"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:879
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:900
 msgid "Set up canvas"
 msgstr "Nastavite platno"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1033
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1054
 msgctxt "Undo"
 msgid "Add glyph"
 msgstr "Dodaj reliefno brazdo"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1076
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1116
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1097
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1137
 msgid "Select a <b>path</b> to define the curves of a glyph"
 msgstr "Izberite <b>pot(i)</b> za določanje krivulj brazd."
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1084
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1124
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1105
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1145
 msgid "The selected object does not have a <b>path</b> description."
 msgstr "Izbrani predmet nima opisa <b>poti</b>."
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1091
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1112
 msgid "No glyph selected in the SVGFonts dialog."
 msgstr "V pogovornem oknu SVGFonts ni izbrana nobena reliefna brazda."
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1101
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1136
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1122
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1157
 msgctxt "Undo"
 msgid "Set glyph curves"
 msgstr "Določite krivulje reliefnih brazd"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1148
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1169
 msgctxt "Undo"
 msgid "Reset missing-glyph"
 msgstr "Ponastavi manjkajočo reliefno brazdo"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1180
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1201
 msgctxt "Undo"
 msgid "Edit glyph name"
 msgstr "Uredi ime reliefne brazde"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1195
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1216
 msgctxt "Undo"
 msgid "Set glyph unicode"
 msgstr "Določi kodo unicode reliefne brazde"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1214
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1235
 msgctxt "Undo"
 msgid "Set glyph advance"
 msgstr "Določi napredovanje reliefne brazde"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1228
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1249
 msgctxt "Undo"
 msgid "Remove font"
 msgstr "Odstrani pisavo"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1239
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1260
 msgctxt "Undo"
 msgid "Remove glyph"
 msgstr "Odstrani reliefno brazdo"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1250
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1271
 msgctxt "Undo"
 msgid "Remove kerning pair"
 msgstr "Odstrani par spodsekavanja"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1300
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
 msgctxt "Undo"
 msgid "Toggle layer solo"
 msgstr "Preklopi osamelost plasti"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1342
 msgid "From selection"
 msgstr "Iz izbora"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1335
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
 msgid "Missing glyph"
 msgstr "Manjkajoča reliefna brazda"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1377
 msgid "Glyph"
 msgstr "Reliefne brazde"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1361
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
 msgid "Characters"
 msgstr "Znaki"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1362
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1383
 msgid "Unicode"
 msgstr "Unicode"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1363
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1384
 msgid "Advance"
 msgstr "Napredovanje"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1372
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1393
 msgid "Get curves"
 msgstr "Pridobi krivulje"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1374
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1395
 msgid "Get curves from selection to replace current glyph"
 msgstr "Pridobi krivulje iz izbora, da zamenjajo trenutne reliefne brazde"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1403
 msgid "Switch to a layer with the same name as current glyph"
 msgstr "Preklopi na plast z istim imenom kot trenutna reliefna brazda"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1385
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1406
 msgid "Sort glyphs"
 msgstr "Razvrsti reliefne brazde"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1386
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1407
 msgid "Sort glyphs in Unicode order"
 msgstr "Razvrsti reliefne brazde v zaporedju Unicode"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1391
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1412
 msgid "Add new glyph"
 msgstr "Dodaj novo reliefno brazdo"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1396
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1417
 msgid "Delete current glyph"
 msgstr "Izbriši trenutno reliefno brazdo"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1456
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1477
 msgid "Glyph list view"
 msgstr "Seznamski pogled reliefnih brazd"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1462
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1483
 msgid "Glyph grid view"
 msgstr "Mrežni pogled reliefnih brazd"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1541
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1594
 msgctxt "Undo"
 msgid "Add kerning pair"
 msgstr "Dodaj par spodsekavanja"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1545
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1598
 msgid "Add pair"
 msgstr "Dodaj par"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1548
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1601
 msgid "Remove pair"
 msgstr "Odstrani par"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1552
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1605
 msgid "Select glyphs:"
 msgstr "Izberite reliefne brazde:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1559
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1612
 msgid "First glyph"
 msgstr "Prva reliefna brazda"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1560
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1613
 msgid "Second glyph"
 msgstr "Druga reliefna brazda"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1570
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1623
 msgid "Kerning value:"
 msgstr "Vrednost spodsekavanja:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1637
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1690
 msgctxt "Undo"
 msgid "Set font family"
 msgstr "Določite družino pisav"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1646
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1699
 msgid "font"
 msgstr "pisava"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1660
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1713
 msgctxt "Undo"
 msgid "Add font"
 msgstr "Dodaj pisavo"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1681
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1734
 msgid "_Fonts"
 msgstr "_Pisave"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1691
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1744
 msgctxt "Undo"
 msgid "Set SVG font name"
 msgstr "Nastavi ime pisave SVG"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1699
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1752
 msgid "_Global settings"
 msgstr "_Splošne nastavitve"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1700
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1753
 msgid "_Glyphs"
 msgstr "_Reliefne brazde"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1701
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1754
 msgid "_Kerning"
 msgstr "_Spodsekavanje"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1717
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1718
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1770
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1771
 msgid "Sample text"
 msgstr "Vzorčno besedilo"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1722
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1775
 msgid "Preview text:"
 msgstr "Predogled besedila:"
 
@@ -32068,46 +32083,48 @@ msgstr "R_azporedi"
 msgid "Arrange selected objects"
 msgstr "Razporedi izbrane predmete"
 
-#: ../src/ui/dialog/transformation.cpp:49
-#: ../src/ui/dialog/transformation.cpp:59
-msgid "_Horizontal:"
+#: ../src/ui/dialog/transformation.cpp:47
+#: ../src/ui/dialog/transformation.cpp:57
+#, fuzzy
+#| msgid "_Horizontal:"
+msgid "_Horizontal"
 msgstr "Vo_doravno:"
 
-#: ../src/ui/dialog/transformation.cpp:49
+#: ../src/ui/dialog/transformation.cpp:47
 msgid "Horizontal displacement (relative) or position (absolute)"
 msgstr "Vodoravna razmestitev (relativno) ali položaj (absolutno)"
 
-#: ../src/ui/dialog/transformation.cpp:51
-#: ../src/ui/dialog/transformation.cpp:61
-msgid "_Vertical:"
+#: ../src/ui/dialog/transformation.cpp:49
+#: ../src/ui/dialog/transformation.cpp:59
+#, fuzzy
+#| msgid "_Vertical:"
+msgid "_Vertical"
 msgstr "_Navpično:"
 
-#: ../src/ui/dialog/transformation.cpp:51
+#: ../src/ui/dialog/transformation.cpp:49
 msgid "Vertical displacement (relative) or position (absolute)"
 msgstr "Navpična razmestitev (relativno) ali položaj (absolutno)"
 
-#: ../src/ui/dialog/transformation.cpp:53
+#: ../src/ui/dialog/transformation.cpp:51
 msgid "Horizontal size (absolute or percentage of current)"
 msgstr "Vodoravna velikost (absolutna ali kot odstotek trenutne)"
 
-#: ../src/ui/dialog/transformation.cpp:55
-msgid "_Height:"
-msgstr "_Višina:"
-
-#: ../src/ui/dialog/transformation.cpp:55
+#: ../src/ui/dialog/transformation.cpp:53
 msgid "Vertical size (absolute or percentage of current)"
 msgstr "Navpična velikost (absolutna ali kot odstotek trenutne)"
 
-#: ../src/ui/dialog/transformation.cpp:57
-msgid "A_ngle:"
+#: ../src/ui/dialog/transformation.cpp:55
+#, fuzzy
+#| msgid "A_ngle:"
+msgid "A_ngle"
 msgstr "Ko_t:"
 
-#: ../src/ui/dialog/transformation.cpp:57
-#: ../src/ui/dialog/transformation.cpp:1030
+#: ../src/ui/dialog/transformation.cpp:55
+#: ../src/ui/dialog/transformation.cpp:758
 msgid "Rotation angle (positive = counterclockwise)"
 msgstr "Kot sukanja (pozitiven = v smeru urinega kazalca)"
 
-#: ../src/ui/dialog/transformation.cpp:59
+#: ../src/ui/dialog/transformation.cpp:57
 msgid ""
 "Horizontal skew angle (positive = counterclockwise), or absolute "
 "displacement, or percentage displacement"
@@ -32115,7 +32132,7 @@ msgstr ""
 "Vodoravni kot izrivanja (pozitiven = nasprotna smer urinega kazalca) ali "
 "absolutna razmestitev ali razmestitev v odstotkih"
 
-#: ../src/ui/dialog/transformation.cpp:61
+#: ../src/ui/dialog/transformation.cpp:59
 msgid ""
 "Vertical skew angle (positive = clockwise), or absolute displacement, or "
 "percentage displacement"
@@ -32123,47 +32140,47 @@ msgstr ""
 "Navpični kot izrivanja (pozitiven = nasprotna smer urinega kazalca) ali "
 "absolutna razmestitev ali razmestitev v odstotkih"
 
-#: ../src/ui/dialog/transformation.cpp:64
+#: ../src/ui/dialog/transformation.cpp:62
 msgid "Transformation matrix element A"
 msgstr "Element A matrike transformacije"
 
-#: ../src/ui/dialog/transformation.cpp:65
+#: ../src/ui/dialog/transformation.cpp:63
 msgid "Transformation matrix element B"
 msgstr "Element B matrike transformacije"
 
-#: ../src/ui/dialog/transformation.cpp:66
+#: ../src/ui/dialog/transformation.cpp:64
 msgid "Transformation matrix element C"
 msgstr "Element C matrike transformacije"
 
-#: ../src/ui/dialog/transformation.cpp:67
+#: ../src/ui/dialog/transformation.cpp:65
 msgid "Transformation matrix element D"
 msgstr "Element D matrike transformacije"
 
-#: ../src/ui/dialog/transformation.cpp:68
+#: ../src/ui/dialog/transformation.cpp:66
 msgid "Transformation matrix element E"
 msgstr "Element E matrike transformacije"
 
-#: ../src/ui/dialog/transformation.cpp:70
+#: ../src/ui/dialog/transformation.cpp:68
 msgid "Transformation matrix element F"
 msgstr "Element F matrike transformacije"
 
-#: ../src/ui/dialog/transformation.cpp:73
+#: ../src/ui/dialog/transformation.cpp:71
 msgid "Rela_tive move"
 msgstr "Rela_tivni premik"
 
-#: ../src/ui/dialog/transformation.cpp:74
+#: ../src/ui/dialog/transformation.cpp:72
 msgid "_Scale proportionally"
 msgstr "_Sorazmerno spremeni velikost"
 
-#: ../src/ui/dialog/transformation.cpp:75
+#: ../src/ui/dialog/transformation.cpp:73
 msgid "Apply to each _object separately"
 msgstr "Uporabi za _vsak predmet posebej"
 
-#: ../src/ui/dialog/transformation.cpp:76
+#: ../src/ui/dialog/transformation.cpp:74
 msgid "Edit c_urrent matrix"
 msgstr "Uredi tren_utno matriko"
 
-#: ../src/ui/dialog/transformation.cpp:91
+#: ../src/ui/dialog/transformation.cpp:89
 msgid ""
 "Add the specified relative displacement to the current position; otherwise, "
 "edit the current absolute position directly"
@@ -32171,11 +32188,11 @@ msgstr ""
 "Dodaj naveden relativen odmik trenutnemu položaju; sicer neposredno uredi "
 "trenuten absoluten položaj"
 
-#: ../src/ui/dialog/transformation.cpp:94
+#: ../src/ui/dialog/transformation.cpp:92
 msgid "Preserve the width/height ratio of the scaled objects"
 msgstr "Ohrani razmerje širine in višine spreminjanih predmetov"
 
-#: ../src/ui/dialog/transformation.cpp:97
+#: ../src/ui/dialog/transformation.cpp:95
 msgid ""
 "Apply the scale/rotate/skew to each selected object separately; otherwise, "
 "transform the selection as a whole"
@@ -32183,7 +32200,7 @@ msgstr ""
 "Uporabi spremembo razmerja/sukanje/izrivanje na vsakem izbranem predmetu "
 "posebej; sicer spremeni izbiro kot celoto"
 
-#: ../src/ui/dialog/transformation.cpp:100
+#: ../src/ui/dialog/transformation.cpp:98
 msgid ""
 "Edit the current transform= matrix; otherwise, post-multiply transform= by "
 "this matrix"
@@ -32191,47 +32208,47 @@ msgstr ""
 "Uredi trenutno transformacijo= matrika; sicer kasneje pomnoži "
 "transformacijo= s to matriko"
 
-#: ../src/ui/dialog/transformation.cpp:110
+#: ../src/ui/dialog/transformation.cpp:108
 msgid "_Scale"
 msgstr "_Spremeni velikost"
 
-#: ../src/ui/dialog/transformation.cpp:114
+#: ../src/ui/dialog/transformation.cpp:112
 msgid "_Rotate"
 msgstr "_Zasukaj"
 
-#: ../src/ui/dialog/transformation.cpp:118
+#: ../src/ui/dialog/transformation.cpp:116
 msgid "Ske_w"
 msgstr "_Nagibaj"
 
-#: ../src/ui/dialog/transformation.cpp:122
+#: ../src/ui/dialog/transformation.cpp:120
 msgid "Matri_x"
 msgstr "Matri_ca"
 
-#: ../src/ui/dialog/transformation.cpp:152
+#: ../src/ui/dialog/transformation.cpp:150
 msgid "Reset the values on the current tab to defaults"
 msgstr "Ponastavi vrednosti trenutnega tabulatorja na privzete"
 
-#: ../src/ui/dialog/transformation.cpp:158
+#: ../src/ui/dialog/transformation.cpp:156
 msgid "Duplicate selection and apply transformation to the copy"
 msgstr "Podvoji izbor in ponovno uveljavi preoblikovanje na kopiji"
 
-#: ../src/ui/dialog/transformation.cpp:164
+#: ../src/ui/dialog/transformation.cpp:162
 msgid "Apply transformation to selection"
 msgstr "Uporabi preoblikovanje izbire"
 
-#: ../src/ui/dialog/transformation.cpp:312
+#: ../src/ui/dialog/transformation.cpp:307
 msgid "Rotate in a counterclockwise direction"
 msgstr "Zasukajte nasprotno smeri urinega kazalca."
 
-#: ../src/ui/dialog/transformation.cpp:316
+#: ../src/ui/dialog/transformation.cpp:311
 msgid "Rotate in a clockwise direction"
 msgstr "Zasukajte v smeri urinega kazalca."
 
-#: ../src/ui/dialog/transformation.cpp:363
+#: ../src/ui/dialog/transformation.cpp:358
 msgid "E and F units"
 msgstr "Enote E in F"
 
-#: ../src/ui/dialog/transformation.cpp:470
+#: ../src/ui/dialog/transformation.cpp:409
 msgid ""
 "<small><a href=\"https://www.w3.org/TR/SVG11/"
 "coords.html#TransformMatrixDefined\">2D transformation matrix</a> that "
@@ -32243,22 +32260,19 @@ msgstr ""
 "združuje translacijo (E,F), skaliranje (A,D), rotacijo (A-D) in striženje "
 "(B,C).</small>"
 
-#: ../src/ui/dialog/transformation.cpp:854
-#: ../src/ui/dialog/transformation.cpp:865
-#: ../src/ui/dialog/transformation.cpp:882
-#: ../src/ui/dialog/transformation.cpp:902
-#: ../src/ui/dialog/transformation.cpp:913
-#: ../src/ui/dialog/transformation.cpp:926
-#: ../src/ui/dialog/transformation.cpp:941
+#: ../src/ui/dialog/transformation.cpp:676
+#: ../src/util/transform-objects.cpp:174 ../src/util/transform-objects.cpp:195
+#: ../src/util/transform-objects.cpp:222 ../src/util/transform-objects.cpp:234
+#: ../src/util/transform-objects.cpp:250
 msgid "Transform matrix is singular, <b>not used</b>."
 msgstr "Matrika preoblikovanja je singularna, <b>se ne uporablja.</b>"
 
-#: ../src/ui/dialog/transformation.cpp:959
+#: ../src/ui/dialog/transformation.cpp:687
 msgctxt "Undo"
 msgid "Edit transformation matrix"
 msgstr "Uredi matriko preoblikovanja"
 
-#: ../src/ui/dialog/transformation.cpp:1037
+#: ../src/ui/dialog/transformation.cpp:765
 msgid "Rotation angle (positive = clockwise)"
 msgstr "Kot vrtenja (pozitiven = v smeri urinega kazalca)"
 
@@ -53684,6 +53698,9 @@ msgstr "Polovica višine pisave"
 #: ../share/ui/units.xml:184
 msgid "Percentage"
 msgstr "Odstotek"
+
+#~ msgid "_Height:"
+#~ msgstr "_Višina:"
 
 #~ msgid "Theme decides"
 #~ msgstr "Odloča tema"

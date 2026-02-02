@@ -18,7 +18,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Inkscape 0.92.x\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-01-26 01:27+0000\n"
+"POT-Creation-Date: 2026-02-02 01:27+0000\n"
 "PO-Revision-Date: 2025-10-30 20:37+0000\n"
 "Last-Translator: Wen-Wei Kao <ltlnx@disroot.org>\n"
 "Language-Team: Chinese (Simplified Han script) <https://"
@@ -7278,10 +7278,24 @@ msgid ""
 msgstr "从剪贴板粘贴对象到对象的原始位置"
 
 #: ../src/actions/actions-edit-window.cpp:67
+#, fuzzy
+#| msgid "Paste In Place"
+msgid "Paste On Page"
+msgstr "原地粘贴"
+
+#: ../src/actions/actions-edit-window.cpp:67
+#, fuzzy
+#| msgid ""
+#| "Paste objects from clipboard to the original position of the copied "
+#| "objects"
+msgid "Paste objects from clipboard into the same place on the selected page."
+msgstr "从剪贴板粘贴对象到对象的原始位置"
+
+#: ../src/actions/actions-edit-window.cpp:68
 msgid "Next path effect parameter"
 msgstr "下一个路径效果的参数"
 
-#: ../src/actions/actions-edit-window.cpp:67 ../share/ui/toolbar-node.ui:423
+#: ../src/actions/actions-edit-window.cpp:68 ../share/ui/toolbar-node.ui:423
 msgid "Show next editable path effect parameter"
 msgstr "显示路径效果的下一个可编辑参数"
 
@@ -8054,7 +8068,7 @@ msgstr "从选择对象中移除所有滤镜"
 
 #: ../src/actions/actions-layer.cpp:64
 #: ../src/ui/dialog/layer-properties.cpp:160
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:502
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:513
 #, fuzzy
 #| msgid "Add layer"
 msgctxt "Undo"
@@ -15815,7 +15829,7 @@ msgid "_Close"
 msgstr "关闭(_C)"
 
 #: ../src/extension/prefdialog/prefdialog.cpp:66
-#: ../src/ui/dialog/transformation.cpp:79
+#: ../src/ui/dialog/transformation.cpp:77
 msgid "_Apply"
 msgstr "_应用"
 
@@ -16703,17 +16717,17 @@ msgstr "(无首选项)"
 msgid "%s..."
 msgstr "%s..."
 
-#: ../src/inkscape.cpp:352
+#: ../src/inkscape.cpp:353
 msgid "Untitled document"
 msgstr "无标题文档"
 
-#: ../src/inkscape.cpp:379
+#: ../src/inkscape.cpp:380
 msgid ""
 "Automatic backups of unsaved documents were done to the following "
 "locations:\n"
 msgstr "已在下列位置存放未保存文档的自动备份:\n"
 
-#: ../src/inkscape.cpp:380
+#: ../src/inkscape.cpp:381
 msgid "Automatic backup of the following documents failed:\n"
 msgstr "自动备份下列文档失败:\n"
 
@@ -17509,7 +17523,6 @@ msgstr "沿该路径弯曲原始路径"
 
 #: ../src/live_effects/lpe-bendpath.cpp:69
 #: ../src/live_effects/lpe-patternalongpath.cpp:79
-#: ../src/ui/dialog/transformation.cpp:53
 msgid "_Width:"
 msgstr "宽度(_W):"
 
@@ -21178,7 +21191,7 @@ msgstr "旋转辅助标示尺寸"
 #: ../src/live_effects/lpe-transform_2pts.cpp:336
 #: ../src/ui/dialog/inkscape-preferences.cpp:3333
 #: ../src/ui/dialog/inkscape-preferences.cpp:3788
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1325
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1346
 #: ../src/ui/widget/preferences-widget.cpp:693
 #: ../share/ui/dialog-trace.glade:1173
 msgid "Reset"
@@ -21350,7 +21363,7 @@ msgstr "可见"
 #: ../src/ui/dialog/attrdialog.cpp:162
 #: ../src/ui/dialog/inkscape-preferences.cpp:3232
 #: ../src/ui/dialog/inkscape-preferences.cpp:3281
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1360
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1381
 #: ../src/ui/widget/gradient-selector.cpp:69
 #: ../share/ui/dialog-save-template.glade:18
 msgid "Name"
@@ -21662,7 +21675,7 @@ msgstr "%s;<i>已应用滤镜</i>"
 msgid "Line"
 msgstr "线"
 
-#: ../src/object/sp-lpe-item.cpp:285 ../src/object/sp-lpe-item.cpp:1261
+#: ../src/object/sp-lpe-item.cpp:285 ../src/object/sp-lpe-item.cpp:1263
 msgid "An exception occurred during execution of the Path Effect."
 msgstr "执行路径效果时出错。"
 
@@ -22555,7 +22568,7 @@ msgid "Move horizontally"
 msgstr "水平移动"
 
 #: ../src/selection-chemistry.cpp:2237 ../src/selection-chemistry.cpp:2282
-#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:755
+#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:617
 #, fuzzy
 #| msgid "Move"
 msgctxt "Undo"
@@ -22905,21 +22918,21 @@ msgid "; <i>%d filtered object</i> "
 msgid_plural "; <i>%d filtered objects</i> "
 msgstr[0] ";<i>%d 个应用滤镜的对象</i> "
 
-#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:816
+#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:632
 #, fuzzy
 #| msgid "Scale"
 msgctxt "Undo"
 msgid "Scale"
 msgstr "缩放"
 
-#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
+#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:644
 #, fuzzy
 #| msgid "Rotate"
 msgctxt "Undo"
 msgid "Rotate"
 msgstr "旋转"
 
-#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:934
+#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:669
 #, fuzzy
 #| msgid "Skew"
 msgctxt "Undo"
@@ -23265,11 +23278,13 @@ msgstr "粘贴样式(_S)"
 msgid "Si_ze"
 msgstr "粘贴尺寸(_Z)"
 
-#: ../src/ui/contextmenu.cpp:87 ../share/ui/menus.ui:181
+#: ../src/ui/contextmenu.cpp:87 ../src/ui/dialog/transformation.cpp:51
+#: ../share/ui/menus.ui:181
 msgid "_Width"
 msgstr "粘贴宽度(_W)"
 
-#: ../src/ui/contextmenu.cpp:88 ../share/ui/menus.ui:186
+#: ../src/ui/contextmenu.cpp:88 ../src/ui/dialog/transformation.cpp:53
+#: ../share/ui/menus.ui:186
 msgid "_Height"
 msgstr "粘贴高度(_H)"
 
@@ -25735,7 +25750,7 @@ msgstr "新光源"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1447
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1566
-#: ../src/ui/dialog/guides.cpp:298 ../src/ui/dialog/transformation.cpp:80
+#: ../src/ui/dialog/guides.cpp:298 ../src/ui/dialog/transformation.cpp:78
 msgid "_Duplicate"
 msgstr "创建副本(_D)"
 
@@ -30286,7 +30301,7 @@ msgid "Rendering"
 msgstr "渲染"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:3125
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1380
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1401
 msgid "Edit"
 msgstr "编辑"
 
@@ -30802,7 +30817,7 @@ msgstr "修改节点位置"
 #: ../src/ui/dialog/knot-properties.cpp:97
 #: ../src/ui/dialog/layer-properties.cpp:213
 #: ../src/ui/dialog/lpe-powerstroke-properties.cpp:93
-#: ../src/ui/dialog/transformation.cpp:106
+#: ../src/ui/dialog/transformation.cpp:104
 msgid "_Move"
 msgstr "移动(_M)"
 
@@ -31658,368 +31673,368 @@ msgstr "用于 %1"
 msgid "Used in inline attributes"
 msgstr "内联属性"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:174
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:244
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:180
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:250
 #, fuzzy
 #| msgid "Set SVG Font attribute"
 msgctxt "Undo"
 msgid "Set SVG Font attribute"
 msgstr "设置 SVG 字体属性"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:327
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:338
 #, fuzzy
 #| msgid "Adjust kerning value"
 msgctxt "Undo"
 msgid "Adjust kerning value"
 msgstr "调整字间距"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:778
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:799
 #: ../share/extensions/setup_typography_canvas.py:69
 msgid "ascender"
 msgstr "升部"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:779
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:800
 #: ../share/extensions/setup_typography_canvas.py:70
 msgid "caps"
 msgstr "大写字母"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:780 ../share/ui/units.xml:162
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:801 ../share/ui/units.xml:162
 msgid "x-height"
 msgstr "x 字高"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:781
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:802
 #: ../share/extensions/setup_typography_canvas.py:68
 msgid "baseline"
 msgstr "基线"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:782
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:803
 #: ../share/extensions/setup_typography_canvas.py:72
 msgid "descender"
 msgstr "降部"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:803
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:824
 #, fuzzy
 #| msgid "Set up typography canvas"
 msgctxt "Undo"
 msgid "Set up typography canvas"
 msgstr "设置排版画布"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:835
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:856
 msgid "Font Attributes"
 msgstr "字体属性"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:857
 msgid "Horizontal advance X:"
 msgstr "水平推进 X："
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:857
 msgid "Default glyph width for horizontal text"
 msgstr "水平文本的默认字形宽度"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:858
 msgid "Horizontal origin X:"
 msgstr "水平原点 X："
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:858
 msgid "Default X-coordinate of the origin of a glyph (for horizontal text)"
 msgstr "字形原点的默认 X 坐标(用于水平文本)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:859
 msgid "Horizontal origin Y:"
 msgstr "水平原点 Y："
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:859
 msgid "Default Y-coordinate of the origin of a glyph (for horizontal text)"
 msgstr "字形原点的默认 Y 坐标(用于水平文本)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:860
 msgid "Font face attributes"
 msgstr "字体面属性"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:861
 msgid "Family name:"
 msgstr "字族名称："
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:861
 msgid ""
 "Name of the font as it appears in font selectors and css font-family "
 "properties"
 msgstr "出现在字体选择器和 css 字体家族属性中的字体名称"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:862
 #: ../share/extensions/setup_typography_canvas.inx:5
 msgid "Em-size:"
 msgstr "字宽尺寸："
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:862
 msgid ""
 "Display units per <italic>em</italic> (nominally width of 'M' character)"
 msgstr "每个 <italic>em</italic>的显示单位（标称宽度为 “M” 字符）"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:863
 #: ../share/extensions/setup_typography_canvas.inx:6
 msgid "Ascender:"
 msgstr "升部:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:863
 msgid ""
 "Amount of space taken up by ascenders like the tall line on the letter 'h'"
 msgstr "字母上升线占据的空间，如字母 “h” 上的高线"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:864
 msgid "Caps height:"
 msgstr "大写字母字高："
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:864
 msgid ""
 "The height of a capital letter above the baseline like the letter 'H' or 'I'"
 msgstr "大写字母在基线以上的高度，如字母 'H' 或 'I'。"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:865
 msgid "x-height:"
 msgstr "x 字高："
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:865
 msgid ""
 "The height of a lower-case letter above the baseline like the letter 'x'"
 msgstr "小写字母在基线之上的高度，如字母 'x'"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:866
 #: ../share/extensions/setup_typography_canvas.inx:9
 msgid "Descender:"
 msgstr "下缘:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:866
 msgid "Amount of space taken up by descenders like the tail on the letter 'g'"
 msgstr "字母下缘占据的空间，如字母 'g'"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:879
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:900
 msgid "Set up canvas"
 msgstr "设置画布"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1033
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1054
 #, fuzzy
 #| msgid "Add glyph"
 msgctxt "Undo"
 msgid "Add glyph"
 msgstr "添加字型"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1076
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1116
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1097
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1137
 msgid "Select a <b>path</b> to define the curves of a glyph"
 msgstr "选择<b>路径</b>来确定字型的曲线"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1084
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1124
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1105
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1145
 msgid "The selected object does not have a <b>path</b> description."
 msgstr "选择的对象不是<b>路径</b>。"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1091
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1112
 msgid "No glyph selected in the SVGFonts dialog."
 msgstr "在 SVG 字体对话框中没有选择字型。"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1101
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1136
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1122
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1157
 #, fuzzy
 #| msgid "Set glyph curves"
 msgctxt "Undo"
 msgid "Set glyph curves"
 msgstr "设置字型曲线"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1148
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1169
 #, fuzzy
 #| msgid "Reset missing-glyph"
 msgctxt "Undo"
 msgid "Reset missing-glyph"
 msgstr "重置丢失的字型"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1180
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1201
 #, fuzzy
 #| msgid "Edit glyph name"
 msgctxt "Undo"
 msgid "Edit glyph name"
 msgstr "修改字型名称"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1195
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1216
 #, fuzzy
 #| msgid "Set glyph unicode"
 msgctxt "Undo"
 msgid "Set glyph unicode"
 msgstr "设置字型的 unicode"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1214
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1235
 #, fuzzy
 #| msgid "Set glyph advance"
 msgctxt "Undo"
 msgid "Set glyph advance"
 msgstr "设置字形进位"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1228
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1249
 #, fuzzy
 #| msgid "Remove font"
 msgctxt "Undo"
 msgid "Remove font"
 msgstr "移除字体"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1239
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1260
 #, fuzzy
 #| msgid "Remove glyph"
 msgctxt "Undo"
 msgid "Remove glyph"
 msgstr "移除字型"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1250
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1271
 #, fuzzy
 #| msgid "Remove kerning pair"
 msgctxt "Undo"
 msgid "Remove kerning pair"
 msgstr "移除间距对"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1300
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
 #, fuzzy
 #| msgid "Toggle layer solo"
 msgctxt "Undo"
 msgid "Toggle layer solo"
 msgstr "仅当前图层可见"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1342
 msgid "From selection"
 msgstr "从选择项"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1335
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
 msgid "Missing glyph"
 msgstr "缺少字形"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1377
 msgid "Glyph"
 msgstr "字形"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1361
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
 msgid "Characters"
 msgstr "字符"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1362
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1383
 msgid "Unicode"
 msgstr "Unicode"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1363
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1384
 msgid "Advance"
 msgstr "高级"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1372
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1393
 msgid "Get curves"
 msgstr "获取曲线"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1374
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1395
 msgid "Get curves from selection to replace current glyph"
 msgstr "从选取项中获取曲线以替换当前字形"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1403
 msgid "Switch to a layer with the same name as current glyph"
 msgstr "切换到与当前字形同名的图层"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1385
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1406
 msgid "Sort glyphs"
 msgstr "排序字形"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1386
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1407
 msgid "Sort glyphs in Unicode order"
 msgstr "按字型unicode排序"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1391
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1412
 msgid "Add new glyph"
 msgstr "添加新字形"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1396
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1417
 msgid "Delete current glyph"
 msgstr "删除当前字形"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1456
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1477
 msgid "Glyph list view"
 msgstr "字形列表视图"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1462
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1483
 msgid "Glyph grid view"
 msgstr "字形网格视图"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1541
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1594
 #, fuzzy
 #| msgid "Add kerning pair"
 msgctxt "Undo"
 msgid "Add kerning pair"
 msgstr "添加字距对"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1545
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1598
 msgid "Add pair"
 msgstr "添加配对"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1548
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1601
 msgid "Remove pair"
 msgstr "移除路径"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1552
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1605
 msgid "Select glyphs:"
 msgstr "选择字形:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1559
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1612
 msgid "First glyph"
 msgstr "第一个字形"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1560
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1613
 msgid "Second glyph"
 msgstr "第二个字形"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1570
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1623
 msgid "Kerning value:"
 msgstr "字距值："
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1637
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1690
 #, fuzzy
 #| msgid "Set font family"
 msgctxt "Undo"
 msgid "Set font family"
 msgstr "设置字体家族"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1646
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1699
 msgid "font"
 msgstr "字体"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1660
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1713
 #, fuzzy
 #| msgid "Add font"
 msgctxt "Undo"
 msgid "Add font"
 msgstr "添加字体"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1681
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1734
 msgid "_Fonts"
 msgstr "字体(_F)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1691
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1744
 #, fuzzy
 #| msgid "Set SVG font name"
 msgctxt "Undo"
 msgid "Set SVG font name"
 msgstr "设置 SVG 字体名称"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1699
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1752
 msgid "_Global settings"
 msgstr "全局设置(_G)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1700
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1753
 msgid "_Glyphs"
 msgstr "字形(_G)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1701
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1754
 msgid "_Kerning"
 msgstr "字距(_K)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1717
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1718
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1770
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1771
 msgid "Sample text"
 msgstr "示例文本"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1722
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1775
 msgid "Preview text:"
 msgstr "预览文本："
 
@@ -32111,162 +32126,164 @@ msgstr "排列"
 msgid "Arrange selected objects"
 msgstr "安排选择的对象"
 
-#: ../src/ui/dialog/transformation.cpp:49
-#: ../src/ui/dialog/transformation.cpp:59
-msgid "_Horizontal:"
+#: ../src/ui/dialog/transformation.cpp:47
+#: ../src/ui/dialog/transformation.cpp:57
+#, fuzzy
+#| msgid "_Horizontal:"
+msgid "_Horizontal"
 msgstr "水平(_H):"
 
-#: ../src/ui/dialog/transformation.cpp:49
+#: ../src/ui/dialog/transformation.cpp:47
 msgid "Horizontal displacement (relative) or position (absolute)"
 msgstr "水平位移(相对)或者位置(绝对)"
 
-#: ../src/ui/dialog/transformation.cpp:51
-#: ../src/ui/dialog/transformation.cpp:61
-msgid "_Vertical:"
+#: ../src/ui/dialog/transformation.cpp:49
+#: ../src/ui/dialog/transformation.cpp:59
+#, fuzzy
+#| msgid "_Vertical:"
+msgid "_Vertical"
 msgstr "垂直(_V):"
 
-#: ../src/ui/dialog/transformation.cpp:51
+#: ../src/ui/dialog/transformation.cpp:49
 msgid "Vertical displacement (relative) or position (absolute)"
 msgstr "垂直位移(相对)或者位置(绝对)"
 
-#: ../src/ui/dialog/transformation.cpp:53
+#: ../src/ui/dialog/transformation.cpp:51
 msgid "Horizontal size (absolute or percentage of current)"
 msgstr "水平尺寸(绝对或相对于当前的百分比)"
 
-#: ../src/ui/dialog/transformation.cpp:55
-msgid "_Height:"
-msgstr "高度(_H):"
-
-#: ../src/ui/dialog/transformation.cpp:55
+#: ../src/ui/dialog/transformation.cpp:53
 msgid "Vertical size (absolute or percentage of current)"
 msgstr "垂直尺寸(绝对或相对于当前的百分比)"
 
-#: ../src/ui/dialog/transformation.cpp:57
-msgid "A_ngle:"
+#: ../src/ui/dialog/transformation.cpp:55
+#, fuzzy
+#| msgid "A_ngle:"
+msgid "A_ngle"
 msgstr "角度(_N):"
 
-#: ../src/ui/dialog/transformation.cpp:57
-#: ../src/ui/dialog/transformation.cpp:1030
+#: ../src/ui/dialog/transformation.cpp:55
+#: ../src/ui/dialog/transformation.cpp:758
 msgid "Rotation angle (positive = counterclockwise)"
 msgstr "旋转角度(正值=逆时针)"
 
-#: ../src/ui/dialog/transformation.cpp:59
+#: ../src/ui/dialog/transformation.cpp:57
 msgid ""
 "Horizontal skew angle (positive = counterclockwise), or absolute "
 "displacement, or percentage displacement"
 msgstr "水平错切角度(正值=逆时针)，或绝对位移，或百分比位移"
 
-#: ../src/ui/dialog/transformation.cpp:61
+#: ../src/ui/dialog/transformation.cpp:59
 msgid ""
 "Vertical skew angle (positive = clockwise), or absolute displacement, or "
 "percentage displacement"
 msgstr "垂直倾斜角（正 = 顺时针），或绝对位移，或百分比位移"
 
-#: ../src/ui/dialog/transformation.cpp:64
+#: ../src/ui/dialog/transformation.cpp:62
 msgid "Transformation matrix element A"
 msgstr "变换矩阵元素 A"
 
-#: ../src/ui/dialog/transformation.cpp:65
+#: ../src/ui/dialog/transformation.cpp:63
 msgid "Transformation matrix element B"
 msgstr "变换矩阵元素 B"
 
-#: ../src/ui/dialog/transformation.cpp:66
+#: ../src/ui/dialog/transformation.cpp:64
 msgid "Transformation matrix element C"
 msgstr "变换矩阵元素 C"
 
-#: ../src/ui/dialog/transformation.cpp:67
+#: ../src/ui/dialog/transformation.cpp:65
 msgid "Transformation matrix element D"
 msgstr "变换矩阵元素 D"
 
-#: ../src/ui/dialog/transformation.cpp:68
+#: ../src/ui/dialog/transformation.cpp:66
 msgid "Transformation matrix element E"
 msgstr "变换矩阵元素 E"
 
-#: ../src/ui/dialog/transformation.cpp:70
+#: ../src/ui/dialog/transformation.cpp:68
 msgid "Transformation matrix element F"
 msgstr "变换矩阵元素 F"
 
-#: ../src/ui/dialog/transformation.cpp:73
+#: ../src/ui/dialog/transformation.cpp:71
 msgid "Rela_tive move"
 msgstr "相对移动(_T)"
 
-#: ../src/ui/dialog/transformation.cpp:74
+#: ../src/ui/dialog/transformation.cpp:72
 msgid "_Scale proportionally"
 msgstr "等比例缩放(_S)"
 
-#: ../src/ui/dialog/transformation.cpp:75
+#: ../src/ui/dialog/transformation.cpp:73
 msgid "Apply to each _object separately"
 msgstr "单独应用到每一个对象(_O)"
 
-#: ../src/ui/dialog/transformation.cpp:76
+#: ../src/ui/dialog/transformation.cpp:74
 msgid "Edit c_urrent matrix"
 msgstr "编辑当前矩阵(_U)"
 
-#: ../src/ui/dialog/transformation.cpp:91
+#: ../src/ui/dialog/transformation.cpp:89
 msgid ""
 "Add the specified relative displacement to the current position; otherwise, "
 "edit the current absolute position directly"
 msgstr "给当前位置添加指定的相对位移;否则直接编辑当前绝对位置"
 
-#: ../src/ui/dialog/transformation.cpp:94
+#: ../src/ui/dialog/transformation.cpp:92
 msgid "Preserve the width/height ratio of the scaled objects"
 msgstr "保持缩放对象的宽高比"
 
-#: ../src/ui/dialog/transformation.cpp:97
+#: ../src/ui/dialog/transformation.cpp:95
 msgid ""
 "Apply the scale/rotate/skew to each selected object separately; otherwise, "
 "transform the selection as a whole"
 msgstr "分开应用缩放/旋转/错切到每一个已选对象;否则, 选择作为整体变换"
 
-#: ../src/ui/dialog/transformation.cpp:100
+#: ../src/ui/dialog/transformation.cpp:98
 msgid ""
 "Edit the current transform= matrix; otherwise, post-multiply transform= by "
 "this matrix"
 msgstr "编辑当前 transform= 矩阵;否则，右乘此 transform= 矩阵"
 
-#: ../src/ui/dialog/transformation.cpp:110
+#: ../src/ui/dialog/transformation.cpp:108
 msgid "_Scale"
 msgstr "缩放(_S)"
 
-#: ../src/ui/dialog/transformation.cpp:114
+#: ../src/ui/dialog/transformation.cpp:112
 msgid "_Rotate"
 msgstr "旋转(_R)"
 
-#: ../src/ui/dialog/transformation.cpp:118
+#: ../src/ui/dialog/transformation.cpp:116
 msgid "Ske_w"
 msgstr "错切(_W)"
 
-#: ../src/ui/dialog/transformation.cpp:122
+#: ../src/ui/dialog/transformation.cpp:120
 msgid "Matri_x"
 msgstr "矩阵(_X)"
 
-#: ../src/ui/dialog/transformation.cpp:152
+#: ../src/ui/dialog/transformation.cpp:150
 msgid "Reset the values on the current tab to defaults"
 msgstr "将当前标签页的值恢复为默认"
 
-#: ../src/ui/dialog/transformation.cpp:158
+#: ../src/ui/dialog/transformation.cpp:156
 #, fuzzy
 #| msgid "Duplicate selected objects and reapply last transformation"
 msgid "Duplicate selection and apply transformation to the copy"
 msgstr "复制选定对象并重复上一次的变换操作"
 
-#: ../src/ui/dialog/transformation.cpp:164
+#: ../src/ui/dialog/transformation.cpp:162
 msgid "Apply transformation to selection"
 msgstr "应用变换到已选对象"
 
-#: ../src/ui/dialog/transformation.cpp:312
+#: ../src/ui/dialog/transformation.cpp:307
 msgid "Rotate in a counterclockwise direction"
 msgstr "按逆时针方向旋转"
 
-#: ../src/ui/dialog/transformation.cpp:316
+#: ../src/ui/dialog/transformation.cpp:311
 msgid "Rotate in a clockwise direction"
 msgstr "按顺时针方向旋转"
 
-#: ../src/ui/dialog/transformation.cpp:363
+#: ../src/ui/dialog/transformation.cpp:358
 msgid "E and F units"
 msgstr "E 和 F 单位"
 
-#: ../src/ui/dialog/transformation.cpp:470
+#: ../src/ui/dialog/transformation.cpp:409
 msgid ""
 "<small><a href=\"https://www.w3.org/TR/SVG11/"
 "coords.html#TransformMatrixDefined\">2D transformation matrix</a> that "
@@ -32277,24 +32294,21 @@ msgstr ""
 "coords.html#TransformMatrixDefined\">二维变换矩阵</a> 结合了平移(E,F), 缩放"
 "(A,D), 旋转(A-D)和剪切(B,C)功能.</small>"
 
-#: ../src/ui/dialog/transformation.cpp:854
-#: ../src/ui/dialog/transformation.cpp:865
-#: ../src/ui/dialog/transformation.cpp:882
-#: ../src/ui/dialog/transformation.cpp:902
-#: ../src/ui/dialog/transformation.cpp:913
-#: ../src/ui/dialog/transformation.cpp:926
-#: ../src/ui/dialog/transformation.cpp:941
+#: ../src/ui/dialog/transformation.cpp:676
+#: ../src/util/transform-objects.cpp:174 ../src/util/transform-objects.cpp:195
+#: ../src/util/transform-objects.cpp:222 ../src/util/transform-objects.cpp:234
+#: ../src/util/transform-objects.cpp:250
 msgid "Transform matrix is singular, <b>not used</b>."
 msgstr "变换矩阵是奇异的，<b>未被使用</b>。"
 
-#: ../src/ui/dialog/transformation.cpp:959
+#: ../src/ui/dialog/transformation.cpp:687
 #, fuzzy
 #| msgid "Edit transformation matrix"
 msgctxt "Undo"
 msgid "Edit transformation matrix"
 msgstr "编辑变换矩阵"
 
-#: ../src/ui/dialog/transformation.cpp:1037
+#: ../src/ui/dialog/transformation.cpp:765
 msgid "Rotation angle (positive = clockwise)"
 msgstr "旋转角度(正值=顺时针)"
 
@@ -53851,6 +53865,9 @@ msgstr "字体高度的一半"
 #: ../share/ui/units.xml:184
 msgid "Percentage"
 msgstr "百分比"
+
+#~ msgid "_Height:"
+#~ msgstr "高度(_H):"
 
 #~ msgid "Theme decides"
 #~ msgstr "由主题决定"

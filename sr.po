@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-01-26 01:27+0000\n"
+"POT-Creation-Date: 2026-02-02 01:27+0000\n"
 "PO-Revision-Date: 2025-12-02 03:10+0000\n"
 "Last-Translator: Aleksandar Urošević <urke.kg@gmail.com>\n"
 "Language-Team: Serbian <https://translate.inkscape.org/projects/inkscape/"
@@ -7568,10 +7568,24 @@ msgid ""
 msgstr "Убацује објекте из клипборда на оригиналну позицију копираних објеката"
 
 #: ../src/actions/actions-edit-window.cpp:67
+#, fuzzy
+#| msgid "Paste In Place"
+msgid "Paste On Page"
+msgstr "Убаци на место"
+
+#: ../src/actions/actions-edit-window.cpp:67
+#, fuzzy
+#| msgid ""
+#| "Paste objects from clipboard to the original position of the copied "
+#| "objects"
+msgid "Paste objects from clipboard into the same place on the selected page."
+msgstr "Убацује објекте из клипборда на оригиналну позицију копираних објеката"
+
+#: ../src/actions/actions-edit-window.cpp:68
 msgid "Next path effect parameter"
 msgstr "Следећи параметар ефекта линије"
 
-#: ../src/actions/actions-edit-window.cpp:67 ../share/ui/toolbar-node.ui:423
+#: ../src/actions/actions-edit-window.cpp:68 ../share/ui/toolbar-node.ui:423
 msgid "Show next editable path effect parameter"
 msgstr "Приказује следећи параметар ефекта криве који може да се уређује"
 
@@ -8356,7 +8370,7 @@ msgstr "Откључава све ставке унутар изабраних �
 
 #: ../src/actions/actions-layer.cpp:64
 #: ../src/ui/dialog/layer-properties.cpp:160
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:502
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:513
 #, fuzzy
 #| msgid "Add layer"
 msgctxt "Undo"
@@ -16294,7 +16308,7 @@ msgid "_Close"
 msgstr "_Затвори"
 
 #: ../src/extension/prefdialog/prefdialog.cpp:66
-#: ../src/ui/dialog/transformation.cpp:79
+#: ../src/ui/dialog/transformation.cpp:77
 msgid "_Apply"
 msgstr "_Примени"
 
@@ -17236,17 +17250,17 @@ msgstr " (нема поставки)"
 msgid "%s..."
 msgstr "%s…"
 
-#: ../src/inkscape.cpp:352
+#: ../src/inkscape.cpp:353
 msgid "Untitled document"
 msgstr "Неименовани документ"
 
-#: ../src/inkscape.cpp:379
+#: ../src/inkscape.cpp:380
 msgid ""
 "Automatic backups of unsaved documents were done to the following "
 "locations:\n"
 msgstr "Аутоматски резервни примерци несачуваних докумената се чувају у:\n"
 
-#: ../src/inkscape.cpp:380
+#: ../src/inkscape.cpp:381
 msgid "Automatic backup of the following documents failed:\n"
 msgstr "Није успело аутоматско снимање резервног примерака документа:\n"
 
@@ -18101,7 +18115,6 @@ msgstr "Путања дуж које се савија оригинална кр
 
 #: ../src/live_effects/lpe-bendpath.cpp:69
 #: ../src/live_effects/lpe-patternalongpath.cpp:79
-#: ../src/ui/dialog/transformation.cpp:53
 msgid "_Width:"
 msgstr "_Ширина:"
 
@@ -22108,7 +22121,7 @@ msgstr "Центри ротације"
 #: ../src/live_effects/lpe-transform_2pts.cpp:336
 #: ../src/ui/dialog/inkscape-preferences.cpp:3333
 #: ../src/ui/dialog/inkscape-preferences.cpp:3788
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1325
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1346
 #: ../src/ui/widget/preferences-widget.cpp:693
 #: ../share/ui/dialog-trace.glade:1173
 msgid "Reset"
@@ -22288,7 +22301,7 @@ msgstr "Видљиво"
 #: ../src/ui/dialog/attrdialog.cpp:162
 #: ../src/ui/dialog/inkscape-preferences.cpp:3232
 #: ../src/ui/dialog/inkscape-preferences.cpp:3281
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1360
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1381
 #: ../src/ui/widget/gradient-selector.cpp:69
 #: ../share/ui/dialog-save-template.glade:18
 msgid "Name"
@@ -22598,7 +22611,7 @@ msgstr "%s; <i>филтрирано</i>"
 msgid "Line"
 msgstr "Дуж"
 
-#: ../src/object/sp-lpe-item.cpp:285 ../src/object/sp-lpe-item.cpp:1261
+#: ../src/object/sp-lpe-item.cpp:285 ../src/object/sp-lpe-item.cpp:1263
 msgid "An exception occurred during execution of the Path Effect."
 msgstr "Дошло је до грешке у току примене ефекта линије."
 
@@ -23514,7 +23527,7 @@ msgid "Move horizontally"
 msgstr "Хоризонтално померање"
 
 #: ../src/selection-chemistry.cpp:2237 ../src/selection-chemistry.cpp:2282
-#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:755
+#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:617
 #, fuzzy
 #| msgid "Move"
 msgctxt "Undo"
@@ -23883,21 +23896,21 @@ msgstr[0] "; <i>%d филтриран објекат</i> "
 msgstr[1] "; <i>%d филтрирана објекта</i> "
 msgstr[2] "; <i>%d филтрираних објеката</i> "
 
-#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:816
+#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:632
 #, fuzzy
 #| msgid "Scale"
 msgctxt "Undo"
 msgid "Scale"
 msgstr "Скалирање"
 
-#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
+#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:644
 #, fuzzy
 #| msgid "Rotate"
 msgctxt "Undo"
 msgid "Rotate"
 msgstr "Ротација"
 
-#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:934
+#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:669
 #, fuzzy
 #| msgid "Skew"
 msgctxt "Undo"
@@ -24259,11 +24272,13 @@ msgstr "_Стил"
 msgid "Si_ze"
 msgstr "Вели_чина"
 
-#: ../src/ui/contextmenu.cpp:87 ../share/ui/menus.ui:181
+#: ../src/ui/contextmenu.cpp:87 ../src/ui/dialog/transformation.cpp:51
+#: ../share/ui/menus.ui:181
 msgid "_Width"
 msgstr "_Ширина"
 
-#: ../src/ui/contextmenu.cpp:88 ../share/ui/menus.ui:186
+#: ../src/ui/contextmenu.cpp:88 ../src/ui/dialog/transformation.cpp:53
+#: ../share/ui/menus.ui:186
 msgid "_Height"
 msgstr "_Висина"
 
@@ -26769,7 +26784,7 @@ msgstr "Нови извор светла"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1447
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1566
-#: ../src/ui/dialog/guides.cpp:298 ../src/ui/dialog/transformation.cpp:80
+#: ../src/ui/dialog/guides.cpp:298 ../src/ui/dialog/transformation.cpp:78
 msgid "_Duplicate"
 msgstr "_Умножи"
 
@@ -31521,7 +31536,7 @@ msgid "Rendering"
 msgstr "Генерисање"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:3125
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1380
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1401
 msgid "Edit"
 msgstr "Уређивање"
 
@@ -32075,7 +32090,7 @@ msgstr "X позиција светла"
 #: ../src/ui/dialog/knot-properties.cpp:97
 #: ../src/ui/dialog/layer-properties.cpp:213
 #: ../src/ui/dialog/lpe-powerstroke-properties.cpp:93
-#: ../src/ui/dialog/transformation.cpp:106
+#: ../src/ui/dialog/transformation.cpp:104
 msgid "_Move"
 msgstr "_Помери"
 
@@ -32927,390 +32942,390 @@ msgstr "Користи се у% 1"
 msgid "Used in inline attributes"
 msgstr "Уграђени атрибути"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:174
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:244
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:180
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:250
 #, fuzzy
 #| msgid "Set SVG Font attribute"
 msgctxt "Undo"
 msgid "Set SVG Font attribute"
 msgstr "Постави особине СВГ фонта"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:327
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:338
 #, fuzzy
 #| msgid "Adjust kerning value"
 msgctxt "Undo"
 msgid "Adjust kerning value"
 msgstr "Подеси вредност размака"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:778
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:799
 #: ../share/extensions/setup_typography_canvas.py:69
 #, fuzzy
 msgid "ascender"
 msgstr "Прављење"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:779
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:800
 #: ../share/extensions/setup_typography_canvas.py:70
 msgid "caps"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:780 ../share/ui/units.xml:162
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:801 ../share/ui/units.xml:162
 #, fuzzy
 msgid "x-height"
 msgstr "Висина"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:781
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:802
 #: ../share/extensions/setup_typography_canvas.py:68
 #, fuzzy
 msgid "baseline"
 msgstr "основе текста"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:782
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:803
 #: ../share/extensions/setup_typography_canvas.py:72
 #, fuzzy
 msgid "descender"
 msgstr "Зависност:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:803
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:824
 #, fuzzy
 msgctxt "Undo"
 msgid "Set up typography canvas"
 msgstr "Спирограф"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:835
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:856
 msgid "Font Attributes"
 msgstr "Особине фонта"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:857
 #, fuzzy
 msgid "Horizontal advance X:"
 msgstr "Хоризонтални полупречник"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:857
 msgid "Default glyph width for horizontal text"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:858
 #, fuzzy
 msgid "Horizontal origin X:"
 msgstr "Хоризонтална тачка:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:858
 msgid "Default X-coordinate of the origin of a glyph (for horizontal text)"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:859
 #, fuzzy
 msgid "Horizontal origin Y:"
 msgstr "Хоризонтална тачка:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:859
 msgid "Default Y-coordinate of the origin of a glyph (for horizontal text)"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:860
 #, fuzzy
 msgid "Font face attributes"
 msgstr "Постави особине"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:861
 #, fuzzy
 msgid "Family name:"
 msgstr "Назив фамилије:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:861
 msgid ""
 "Name of the font as it appears in font selectors and css font-family "
 "properties"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:862
 #: ../share/extensions/setup_typography_canvas.inx:5
 #, fuzzy
 msgid "Em-size:"
 msgstr "Величина:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:862
 msgid ""
 "Display units per <italic>em</italic> (nominally width of 'M' character)"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:863
 #: ../share/extensions/setup_typography_canvas.inx:6
 #, fuzzy
 msgid "Ascender:"
 msgstr "Прављење"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:863
 msgid ""
 "Amount of space taken up by ascenders like the tall line on the letter 'h'"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:864
 #, fuzzy
 msgid "Caps height:"
 msgstr "Висина линија:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:864
 msgid ""
 "The height of a capital letter above the baseline like the letter 'H' or 'I'"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:865
 #, fuzzy
 msgid "x-height:"
 msgstr "Висина"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:865
 msgid ""
 "The height of a lower-case letter above the baseline like the letter 'x'"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:866
 #: ../share/extensions/setup_typography_canvas.inx:9
 #, fuzzy
 msgid "Descender:"
 msgstr "Зависност:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:866
 msgid "Amount of space taken up by descenders like the tail on the letter 'g'"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:879
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:900
 #, fuzzy
 msgid "Set up canvas"
 msgstr "Постави криве глифа"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1033
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1054
 #, fuzzy
 #| msgid "Add glyph"
 msgctxt "Undo"
 msgid "Add glyph"
 msgstr "Додај глиф"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1076
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1116
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1097
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1137
 msgid "Select a <b>path</b> to define the curves of a glyph"
 msgstr "Изаберите <b>линију</b> за постављање линије глифа"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1084
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1124
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1105
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1145
 msgid "The selected object does not have a <b>path</b> description."
 msgstr "Изабрани објекат нема опис <b>линије</b>."
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1091
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1112
 msgid "No glyph selected in the SVGFonts dialog."
 msgstr "Нема изабраног глифа на дијалогу за СВГ фонтове"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1101
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1136
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1122
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1157
 #, fuzzy
 #| msgid "Set glyph curves"
 msgctxt "Undo"
 msgid "Set glyph curves"
 msgstr "Постави криве глифа"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1148
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1169
 #, fuzzy
 #| msgid "Reset missing-glyph"
 msgctxt "Undo"
 msgid "Reset missing-glyph"
 msgstr "Ресетуј недостајући глиф"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1180
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1201
 #, fuzzy
 #| msgid "Edit glyph name"
 msgctxt "Undo"
 msgid "Edit glyph name"
 msgstr "Уреди назив глифа"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1195
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1216
 #, fuzzy
 #| msgid "Set glyph unicode"
 msgctxt "Undo"
 msgid "Set glyph unicode"
 msgstr "Постави уникод глиф"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1214
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1235
 #, fuzzy
 msgctxt "Undo"
 msgid "Set glyph advance"
 msgstr "Постави уникод глиф"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1228
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1249
 #, fuzzy
 #| msgid "Remove font"
 msgctxt "Undo"
 msgid "Remove font"
 msgstr "Уклони фонт"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1239
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1260
 #, fuzzy
 #| msgid "Remove glyph"
 msgctxt "Undo"
 msgid "Remove glyph"
 msgstr "Уклони глиф"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1250
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1271
 #, fuzzy
 #| msgid "Remove kerning pair"
 msgctxt "Undo"
 msgid "Remove kerning pair"
 msgstr "Уклони размак пара"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1300
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
 #, fuzzy
 #| msgid "Toggle layer solo"
 msgctxt "Undo"
 msgid "Toggle layer solo"
 msgstr "Промена видљивости тренутног слоја"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1342
 msgid "From selection"
 msgstr "Из избора"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1335
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
 #, fuzzy
 msgid "Missing glyph"
 msgstr "Недостајући глиф:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1377
 msgid "Glyph"
 msgstr "Глиф"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1361
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
 msgid "Characters"
 msgstr "Карактери"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1362
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1383
 msgid "Unicode"
 msgstr "Unicode"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1363
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1384
 #, fuzzy
 msgid "Advance"
 msgstr "Откажи"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1372
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1393
 #, fuzzy
 msgid "Get curves"
 msgstr "Постави криве глифа"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1374
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1395
 #, fuzzy
 msgid "Get curves from selection to replace current glyph"
 msgstr "Узимање криве из избора..."
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1403
 #, fuzzy
 msgid "Switch to a layer with the same name as current glyph"
 msgstr "Прелази на први слој испод тренутног"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1385
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1406
 #, fuzzy
 msgid "Sort glyphs"
 msgstr "Постави криве глифа"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1386
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1407
 #, fuzzy
 #| msgid "Set glyph unicode"
 msgid "Sort glyphs in Unicode order"
 msgstr "Постави уникод глиф"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1391
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1412
 #, fuzzy
 msgid "Add new glyph"
 msgstr "Додај глиф"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1396
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1417
 #, fuzzy
 msgid "Delete current glyph"
 msgstr "Брише тренутни слој"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1456
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1477
 msgid "Glyph list view"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1462
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1483
 msgid "Glyph grid view"
 msgstr ""
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1541
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1594
 #, fuzzy
 #| msgid "Add kerning pair"
 msgctxt "Undo"
 msgid "Add kerning pair"
 msgstr "Додај размак за пар"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1545
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1598
 msgid "Add pair"
 msgstr "Додај пар"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1548
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1601
 msgid "Remove pair"
 msgstr "Уклони пар"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1552
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1605
 msgid "Select glyphs:"
 msgstr "Изабери глифове:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1559
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1612
 msgid "First glyph"
 msgstr "Први глиф"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1560
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1613
 msgid "Second glyph"
 msgstr "Други глиф"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1570
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1623
 msgid "Kerning value:"
 msgstr "Вредност кернинга:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1637
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1690
 #, fuzzy
 #| msgid "Set font family"
 msgctxt "Undo"
 msgid "Set font family"
 msgstr "Постави фамилију фонта"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1646
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1699
 msgid "font"
 msgstr "фонт"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1660
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1713
 #, fuzzy
 #| msgid "Add font"
 msgctxt "Undo"
 msgid "Add font"
 msgstr "Додај фонт"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1681
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1734
 msgid "_Fonts"
 msgstr "_Фонтови"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1691
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1744
 #, fuzzy
 msgctxt "Undo"
 msgid "Set SVG font name"
 msgstr "Постави особине СВГ фонта"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1699
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1752
 msgid "_Global settings"
 msgstr "_Општа подешавања"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1700
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1753
 msgid "_Glyphs"
 msgstr "_Глифови"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1701
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1754
 msgid "_Kerning"
 msgstr "_Размак"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1717
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1718
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1770
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1771
 msgid "Sample text"
 msgstr "Узорак текста"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1722
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1775
 msgid "Preview text:"
 msgstr "Приказ текста:"
 
@@ -33398,47 +33413,49 @@ msgstr "_Поређај"
 msgid "Arrange selected objects"
 msgstr "Ређање изабраних објеката"
 
-#: ../src/ui/dialog/transformation.cpp:49
-#: ../src/ui/dialog/transformation.cpp:59
-msgid "_Horizontal:"
+#: ../src/ui/dialog/transformation.cpp:47
+#: ../src/ui/dialog/transformation.cpp:57
+#, fuzzy
+#| msgid "_Horizontal:"
+msgid "_Horizontal"
 msgstr "_Хоризонтално:"
 
-#: ../src/ui/dialog/transformation.cpp:49
+#: ../src/ui/dialog/transformation.cpp:47
 msgid "Horizontal displacement (relative) or position (absolute)"
 msgstr "Хоризонтално померање (релативно) или позиција (апсолутно)"
 
-#: ../src/ui/dialog/transformation.cpp:51
-#: ../src/ui/dialog/transformation.cpp:61
-msgid "_Vertical:"
+#: ../src/ui/dialog/transformation.cpp:49
+#: ../src/ui/dialog/transformation.cpp:59
+#, fuzzy
+#| msgid "_Vertical:"
+msgid "_Vertical"
 msgstr "_Вертикално:"
 
-#: ../src/ui/dialog/transformation.cpp:51
+#: ../src/ui/dialog/transformation.cpp:49
 msgid "Vertical displacement (relative) or position (absolute)"
 msgstr "Вертикално померање (релативно) или позиција (апсолутно)"
 
-#: ../src/ui/dialog/transformation.cpp:53
+#: ../src/ui/dialog/transformation.cpp:51
 msgid "Horizontal size (absolute or percentage of current)"
 msgstr ""
 "Хоризонтална величина (апсолутно или процентуално у односу на тренутно)"
 
-#: ../src/ui/dialog/transformation.cpp:55
-msgid "_Height:"
-msgstr "Виси_на:"
-
-#: ../src/ui/dialog/transformation.cpp:55
+#: ../src/ui/dialog/transformation.cpp:53
 msgid "Vertical size (absolute or percentage of current)"
 msgstr "Вертикална величина (апсолутно или процентуално у односу на тренутно)"
 
-#: ../src/ui/dialog/transformation.cpp:57
-msgid "A_ngle:"
+#: ../src/ui/dialog/transformation.cpp:55
+#, fuzzy
+#| msgid "A_ngle:"
+msgid "A_ngle"
 msgstr "У_гао:"
 
-#: ../src/ui/dialog/transformation.cpp:57
-#: ../src/ui/dialog/transformation.cpp:1030
+#: ../src/ui/dialog/transformation.cpp:55
+#: ../src/ui/dialog/transformation.cpp:758
 msgid "Rotation angle (positive = counterclockwise)"
 msgstr "Угао ротације (позитиван = у смеру казаљке на сату)"
 
-#: ../src/ui/dialog/transformation.cpp:59
+#: ../src/ui/dialog/transformation.cpp:57
 msgid ""
 "Horizontal skew angle (positive = counterclockwise), or absolute "
 "displacement, or percentage displacement"
@@ -33446,7 +33463,7 @@ msgstr ""
 "Угао хоризонталног искошавања (позитиван = у обрнутом смеру од казаљке на "
 "сату), или апсолутно померање, или процентуално померање"
 
-#: ../src/ui/dialog/transformation.cpp:61
+#: ../src/ui/dialog/transformation.cpp:59
 msgid ""
 "Vertical skew angle (positive = clockwise), or absolute displacement, or "
 "percentage displacement"
@@ -33454,47 +33471,47 @@ msgstr ""
 "Угао вертикалног искошавања (позитиван = у смеру казаљке на сату), или "
 "апсолутно померање, или процентуално померање"
 
-#: ../src/ui/dialog/transformation.cpp:64
+#: ../src/ui/dialog/transformation.cpp:62
 msgid "Transformation matrix element A"
 msgstr "Елемент „A” трансформационе матрице"
 
-#: ../src/ui/dialog/transformation.cpp:65
+#: ../src/ui/dialog/transformation.cpp:63
 msgid "Transformation matrix element B"
 msgstr "Елемент „B” трансформационе матрице"
 
-#: ../src/ui/dialog/transformation.cpp:66
+#: ../src/ui/dialog/transformation.cpp:64
 msgid "Transformation matrix element C"
 msgstr "Елемент „C” трансформационе матрице"
 
-#: ../src/ui/dialog/transformation.cpp:67
+#: ../src/ui/dialog/transformation.cpp:65
 msgid "Transformation matrix element D"
 msgstr "Елемент „D” трансформационе матрице"
 
-#: ../src/ui/dialog/transformation.cpp:68
+#: ../src/ui/dialog/transformation.cpp:66
 msgid "Transformation matrix element E"
 msgstr "Елемент „E” трансформационе матрице"
 
-#: ../src/ui/dialog/transformation.cpp:70
+#: ../src/ui/dialog/transformation.cpp:68
 msgid "Transformation matrix element F"
 msgstr "Елемент „F” трансформационе матрице"
 
-#: ../src/ui/dialog/transformation.cpp:73
+#: ../src/ui/dialog/transformation.cpp:71
 msgid "Rela_tive move"
 msgstr "Рела_тивно померање"
 
-#: ../src/ui/dialog/transformation.cpp:74
+#: ../src/ui/dialog/transformation.cpp:72
 msgid "_Scale proportionally"
 msgstr "Пропорционално _скалирање"
 
-#: ../src/ui/dialog/transformation.cpp:75
+#: ../src/ui/dialog/transformation.cpp:73
 msgid "Apply to each _object separately"
 msgstr "Примени за сваки _објекат посебно"
 
-#: ../src/ui/dialog/transformation.cpp:76
+#: ../src/ui/dialog/transformation.cpp:74
 msgid "Edit c_urrent matrix"
 msgstr "Уређивање трен_утне матрице"
 
-#: ../src/ui/dialog/transformation.cpp:91
+#: ../src/ui/dialog/transformation.cpp:89
 msgid ""
 "Add the specified relative displacement to the current position; otherwise, "
 "edit the current absolute position directly"
@@ -33502,11 +33519,11 @@ msgstr ""
 "Додавање одређеног релативног померања на тренутну позицију; у супротном, "
 "непосредно одредите апсолутну тренутну позицију"
 
-#: ../src/ui/dialog/transformation.cpp:94
+#: ../src/ui/dialog/transformation.cpp:92
 msgid "Preserve the width/height ratio of the scaled objects"
 msgstr "Задржавање односа ширине и висине скалираних објеката"
 
-#: ../src/ui/dialog/transformation.cpp:97
+#: ../src/ui/dialog/transformation.cpp:95
 msgid ""
 "Apply the scale/rotate/skew to each selected object separately; otherwise, "
 "transform the selection as a whole"
@@ -33514,7 +33531,7 @@ msgstr ""
 "Примена скалирања/ротације/искошавања за сваки изабрани објекат посебно; у "
 "супротном, трансформација избора као целине"
 
-#: ../src/ui/dialog/transformation.cpp:100
+#: ../src/ui/dialog/transformation.cpp:98
 msgid ""
 "Edit the current transform= matrix; otherwise, post-multiply transform= by "
 "this matrix"
@@ -33522,49 +33539,49 @@ msgstr ""
 "Уређивање тренутне transform= матрице; у супротном, накнадно уређивање "
 "transform= овом матрицом"
 
-#: ../src/ui/dialog/transformation.cpp:110
+#: ../src/ui/dialog/transformation.cpp:108
 msgid "_Scale"
 msgstr "_Скалирање"
 
-#: ../src/ui/dialog/transformation.cpp:114
+#: ../src/ui/dialog/transformation.cpp:112
 msgid "_Rotate"
 msgstr "_Ротација"
 
-#: ../src/ui/dialog/transformation.cpp:118
+#: ../src/ui/dialog/transformation.cpp:116
 msgid "Ske_w"
 msgstr "_Искошавање"
 
-#: ../src/ui/dialog/transformation.cpp:122
+#: ../src/ui/dialog/transformation.cpp:120
 msgid "Matri_x"
 msgstr "Матри_ца"
 
-#: ../src/ui/dialog/transformation.cpp:152
+#: ../src/ui/dialog/transformation.cpp:150
 msgid "Reset the values on the current tab to defaults"
 msgstr "Ресетовање вредности на активној картици на подразумеване вредности"
 
-#: ../src/ui/dialog/transformation.cpp:158
+#: ../src/ui/dialog/transformation.cpp:156
 #, fuzzy
 #| msgid "Duplicate selected objects and reapply last transformation"
 msgid "Duplicate selection and apply transformation to the copy"
 msgstr "Дуплира изабране објекте и поново примењује последњу трансформацију"
 
-#: ../src/ui/dialog/transformation.cpp:164
+#: ../src/ui/dialog/transformation.cpp:162
 msgid "Apply transformation to selection"
 msgstr "Примени трансформацију на избор"
 
-#: ../src/ui/dialog/transformation.cpp:312
+#: ../src/ui/dialog/transformation.cpp:307
 msgid "Rotate in a counterclockwise direction"
 msgstr "Ротира улево"
 
-#: ../src/ui/dialog/transformation.cpp:316
+#: ../src/ui/dialog/transformation.cpp:311
 msgid "Rotate in a clockwise direction"
 msgstr "Ротира удесно"
 
-#: ../src/ui/dialog/transformation.cpp:363
+#: ../src/ui/dialog/transformation.cpp:358
 msgid "E and F units"
 msgstr "E и F јединице"
 
-#: ../src/ui/dialog/transformation.cpp:470
+#: ../src/ui/dialog/transformation.cpp:409
 msgid ""
 "<small><a href=\"https://www.w3.org/TR/SVG11/"
 "coords.html#TransformMatrixDefined\">2D transformation matrix</a> that "
@@ -33572,24 +33589,21 @@ msgid ""
 "</small>"
 msgstr ""
 
-#: ../src/ui/dialog/transformation.cpp:854
-#: ../src/ui/dialog/transformation.cpp:865
-#: ../src/ui/dialog/transformation.cpp:882
-#: ../src/ui/dialog/transformation.cpp:902
-#: ../src/ui/dialog/transformation.cpp:913
-#: ../src/ui/dialog/transformation.cpp:926
-#: ../src/ui/dialog/transformation.cpp:941
+#: ../src/ui/dialog/transformation.cpp:676
+#: ../src/util/transform-objects.cpp:174 ../src/util/transform-objects.cpp:195
+#: ../src/util/transform-objects.cpp:222 ../src/util/transform-objects.cpp:234
+#: ../src/util/transform-objects.cpp:250
 msgid "Transform matrix is singular, <b>not used</b>."
 msgstr ""
 
-#: ../src/ui/dialog/transformation.cpp:959
+#: ../src/ui/dialog/transformation.cpp:687
 #, fuzzy
 #| msgid "Edit transformation matrix"
 msgctxt "Undo"
 msgid "Edit transformation matrix"
 msgstr "Измењена трансформациона матрица"
 
-#: ../src/ui/dialog/transformation.cpp:1037
+#: ../src/ui/dialog/transformation.cpp:765
 msgid "Rotation angle (positive = clockwise)"
 msgstr "Угао ротације (позитиван = у смеру казаљке на сату)"
 
@@ -55944,6 +55958,9 @@ msgstr ""
 #: ../share/ui/units.xml:184
 msgid "Percentage"
 msgstr "Проценат"
+
+#~ msgid "_Height:"
+#~ msgstr "Виси_на:"
 
 #, fuzzy
 #~ msgid "Theme decides"

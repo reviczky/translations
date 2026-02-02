@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pt_BR\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-01-26 01:27+0000\n"
+"POT-Creation-Date: 2026-02-02 01:27+0000\n"
 "PO-Revision-Date: 2026-01-29 19:11+0000\n"
 "Last-Translator: João Lima Neto <joao.sign@gmail.com>\n"
 "Language-Team: Portuguese (Brazil) <https://translate.inkscape.org/projects/"
@@ -7326,10 +7326,26 @@ msgstr ""
 "copiados"
 
 #: ../src/actions/actions-edit-window.cpp:67
+#, fuzzy
+#| msgid "Paste In Place"
+msgid "Paste On Page"
+msgstr "Colar no Lugar"
+
+#: ../src/actions/actions-edit-window.cpp:67
+#, fuzzy
+#| msgid ""
+#| "Paste objects from clipboard to the original position of the copied "
+#| "objects"
+msgid "Paste objects from clipboard into the same place on the selected page."
+msgstr ""
+"Colar objetos da Área de Transferência na posição original dos objetos "
+"copiados"
+
+#: ../src/actions/actions-edit-window.cpp:68
 msgid "Next path effect parameter"
 msgstr "Próximo parâmetro do Modificador"
 
-#: ../src/actions/actions-edit-window.cpp:67 ../share/ui/toolbar-node.ui:423
+#: ../src/actions/actions-edit-window.cpp:68 ../share/ui/toolbar-node.ui:423
 msgid "Show next editable path effect parameter"
 msgstr "Exibir o próximo parâmetro de Modificador editável"
 
@@ -8099,7 +8115,7 @@ msgstr "Desbloquear todos os itens dentro dos objetos selecionados"
 
 #: ../src/actions/actions-layer.cpp:64
 #: ../src/ui/dialog/layer-properties.cpp:160
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:502
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:513
 msgctxt "Undo"
 msgid "Add layer"
 msgstr "Adicionar camada"
@@ -15874,7 +15890,7 @@ msgid "_Close"
 msgstr "_Fechar"
 
 #: ../src/extension/prefdialog/prefdialog.cpp:66
-#: ../src/ui/dialog/transformation.cpp:79
+#: ../src/ui/dialog/transformation.cpp:77
 msgid "_Apply"
 msgstr "_Aplicar"
 
@@ -16796,11 +16812,11 @@ msgstr "(Sem preferências)"
 msgid "%s..."
 msgstr "%s..."
 
-#: ../src/inkscape.cpp:352
+#: ../src/inkscape.cpp:353
 msgid "Untitled document"
 msgstr "Documento sem título"
 
-#: ../src/inkscape.cpp:379
+#: ../src/inkscape.cpp:380
 msgid ""
 "Automatic backups of unsaved documents were done to the following "
 "locations:\n"
@@ -16808,7 +16824,7 @@ msgstr ""
 "Cópias de segurança dos documentos não salvos foram feitas para os seguintes "
 "lugares:\n"
 
-#: ../src/inkscape.cpp:380
+#: ../src/inkscape.cpp:381
 msgid "Automatic backup of the following documents failed:\n"
 msgstr "A cópia de segurança automática dos seguintes documentos falhou:\n"
 
@@ -17664,7 +17680,6 @@ msgstr "Caminho ao longo do qual se curvará o caminho original"
 
 #: ../src/live_effects/lpe-bendpath.cpp:69
 #: ../src/live_effects/lpe-patternalongpath.cpp:79
-#: ../src/ui/dialog/transformation.cpp:53
 msgid "_Width:"
 msgstr "_Largura:"
 
@@ -21533,7 +21548,7 @@ msgstr "Tamanho do auxiliar de rotação"
 #: ../src/live_effects/lpe-transform_2pts.cpp:336
 #: ../src/ui/dialog/inkscape-preferences.cpp:3333
 #: ../src/ui/dialog/inkscape-preferences.cpp:3788
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1325
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1346
 #: ../src/ui/widget/preferences-widget.cpp:693
 #: ../share/ui/dialog-trace.glade:1173
 msgid "Reset"
@@ -21708,7 +21723,7 @@ msgstr "Visível"
 #: ../src/ui/dialog/attrdialog.cpp:162
 #: ../src/ui/dialog/inkscape-preferences.cpp:3232
 #: ../src/ui/dialog/inkscape-preferences.cpp:3281
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1360
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1381
 #: ../src/ui/widget/gradient-selector.cpp:69
 #: ../share/ui/dialog-save-template.glade:18
 msgid "Name"
@@ -22022,7 +22037,7 @@ msgstr "%s, <i>com filtro</i>"
 msgid "Line"
 msgstr "Linha"
 
-#: ../src/object/sp-lpe-item.cpp:285 ../src/object/sp-lpe-item.cpp:1261
+#: ../src/object/sp-lpe-item.cpp:285 ../src/object/sp-lpe-item.cpp:1263
 msgid "An exception occurred during execution of the Path Effect."
 msgstr "Uma exceção ocorreu durante a execução de um Modificador."
 
@@ -22934,7 +22949,7 @@ msgid "Move horizontally"
 msgstr "Mover horizontalmente"
 
 #: ../src/selection-chemistry.cpp:2237 ../src/selection-chemistry.cpp:2282
-#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:755
+#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:617
 #, fuzzy
 #| msgid "Move"
 msgctxt "Undo"
@@ -23302,21 +23317,21 @@ msgid_plural "; <i>%d filtered objects</i> "
 msgstr[0] "; <i>%d objeto filtrado</i> "
 msgstr[1] "; <i>%d objetos filtrados</i> "
 
-#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:816
+#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:632
 #, fuzzy
 #| msgid "Scale"
 msgctxt "Undo"
 msgid "Scale"
 msgstr "Escalar"
 
-#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
+#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:644
 #, fuzzy
 #| msgid "Rotate"
 msgctxt "Undo"
 msgid "Rotate"
 msgstr "Rotacionar"
 
-#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:934
+#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:669
 #, fuzzy
 #| msgid "Skew"
 msgctxt "Undo"
@@ -23678,11 +23693,13 @@ msgstr "E_stilo"
 msgid "Si_ze"
 msgstr "Ta_manho"
 
-#: ../src/ui/contextmenu.cpp:87 ../share/ui/menus.ui:181
+#: ../src/ui/contextmenu.cpp:87 ../src/ui/dialog/transformation.cpp:51
+#: ../share/ui/menus.ui:181
 msgid "_Width"
 msgstr "_Largura"
 
-#: ../src/ui/contextmenu.cpp:88 ../share/ui/menus.ui:186
+#: ../src/ui/contextmenu.cpp:88 ../src/ui/dialog/transformation.cpp:53
+#: ../share/ui/menus.ui:186
 msgid "_Height"
 msgstr "_Altura"
 
@@ -26187,7 +26204,7 @@ msgstr "Nova fonte de luz"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1447
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1566
-#: ../src/ui/dialog/guides.cpp:298 ../src/ui/dialog/transformation.cpp:80
+#: ../src/ui/dialog/guides.cpp:298 ../src/ui/dialog/transformation.cpp:78
 msgid "_Duplicate"
 msgstr "_Duplicar"
 
@@ -31041,7 +31058,7 @@ msgid "Rendering"
 msgstr "Renderização"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:3125
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1380
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1401
 msgid "Edit"
 msgstr "Editar"
 
@@ -31572,7 +31589,7 @@ msgstr "Modificar Posição do Nó"
 #: ../src/ui/dialog/knot-properties.cpp:97
 #: ../src/ui/dialog/layer-properties.cpp:213
 #: ../src/ui/dialog/lpe-powerstroke-properties.cpp:93
-#: ../src/ui/dialog/transformation.cpp:106
+#: ../src/ui/dialog/transformation.cpp:104
 msgid "_Move"
 msgstr "_Mover"
 
@@ -32408,89 +32425,89 @@ msgstr "Usado em %1"
 msgid "Used in inline attributes"
 msgstr "Usado em atributos embutidos"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:174
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:244
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:180
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:250
 #, fuzzy
 #| msgid "Set SVG Font attribute"
 msgctxt "Undo"
 msgid "Set SVG Font attribute"
 msgstr "Ajustar atributo de fonte SVG"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:327
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:338
 #, fuzzy
 #| msgid "Adjust kerning value"
 msgctxt "Undo"
 msgid "Adjust kerning value"
 msgstr "Ajustar valor de espaçamento"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:778
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:799
 #: ../share/extensions/setup_typography_canvas.py:69
 msgid "ascender"
 msgstr "ascendente"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:779
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:800
 #: ../share/extensions/setup_typography_canvas.py:70
 msgid "caps"
 msgstr "maiúsculas"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:780 ../share/ui/units.xml:162
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:801 ../share/ui/units.xml:162
 msgid "x-height"
 msgstr "altura do x"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:781
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:802
 #: ../share/extensions/setup_typography_canvas.py:68
 msgid "baseline"
 msgstr "linha de base"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:782
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:803
 #: ../share/extensions/setup_typography_canvas.py:72
 msgid "descender"
 msgstr "descendente"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:803
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:824
 #, fuzzy
 #| msgid "Set up typography canvas"
 msgctxt "Undo"
 msgid "Set up typography canvas"
 msgstr "Configurar tela de tipografia"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:835
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:856
 msgid "Font Attributes"
 msgstr "Atributos de Fonte"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:857
 msgid "Horizontal advance X:"
 msgstr "Avanço horizontal X:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:857
 msgid "Default glyph width for horizontal text"
 msgstr "Largura de glifo padrão para texto horizontal"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:858
 msgid "Horizontal origin X:"
 msgstr "Origem horizontal X:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:858
 msgid "Default X-coordinate of the origin of a glyph (for horizontal text)"
 msgstr "Coordenada X padrão da origem de um glifo (para texto horizontal)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:859
 msgid "Horizontal origin Y:"
 msgstr "Origem horizontal Y:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:859
 msgid "Default Y-coordinate of the origin of a glyph (for horizontal text)"
 msgstr "Coordenada Y padrão da origem de um glifo (para texto horizontal)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:860
 msgid "Font face attributes"
 msgstr "Atributos de face da fonte"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:861
 msgid "Family name:"
 msgstr "Nome da família:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:861
 msgid ""
 "Name of the font as it appears in font selectors and css font-family "
 "properties"
@@ -32498,288 +32515,288 @@ msgstr ""
 "Nome da fonte como aparece nos seletores de fontes e propriedades da família "
 "de fontes css"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:862
 #: ../share/extensions/setup_typography_canvas.inx:5
 msgid "Em-size:"
 msgstr "Tamanho por \"em\":"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:862
 msgid ""
 "Display units per <italic>em</italic> (nominally width of 'M' character)"
 msgstr ""
 "Unidades de exibição por <italic>em</italic> (largura nominal do caractere "
 "'M')"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:863
 #: ../share/extensions/setup_typography_canvas.inx:6
 msgid "Ascender:"
 msgstr "Ascendente:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:863
 msgid ""
 "Amount of space taken up by ascenders like the tall line on the letter 'h'"
 msgstr ""
 "Quantidade de espaço ocupada por ascendentes, como a linha alta da letra 'h'"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:864
 msgid "Caps height:"
 msgstr "Altura da maiúscula:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:864
 msgid ""
 "The height of a capital letter above the baseline like the letter 'H' or 'I'"
 msgstr ""
 "A altura de uma letra minúscula acima da linha de base, como a letra 'x'"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:865
 msgid "x-height:"
 msgstr "Altura do x:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:865
 msgid ""
 "The height of a lower-case letter above the baseline like the letter 'x'"
 msgstr ""
 "A altura de uma letra minúscula acima da linha de base, como a letra 'x'"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:866
 #: ../share/extensions/setup_typography_canvas.inx:9
 msgid "Descender:"
 msgstr "Descendente:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:866
 msgid "Amount of space taken up by descenders like the tail on the letter 'g'"
 msgstr ""
 "Quantidade de espaço ocupado pelos descendentes, como a cauda na letra 'g'"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:879
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:900
 msgid "Set up canvas"
 msgstr "Configurar tela"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1033
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1054
 #, fuzzy
 #| msgid "Add glyph"
 msgctxt "Undo"
 msgid "Add glyph"
 msgstr "Adicionar glifo"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1076
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1116
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1097
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1137
 msgid "Select a <b>path</b> to define the curves of a glyph"
 msgstr "Selecione um <b>caminho</b> para definir as curvas de um glifo"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1084
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1124
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1105
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1145
 msgid "The selected object does not have a <b>path</b> description."
 msgstr "O objeto selecionado não contém um <b>caminho</b>."
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1091
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1112
 msgid "No glyph selected in the SVGFonts dialog."
 msgstr "Nenhum glifo selecionado na janela de Fontes SVG."
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1101
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1136
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1122
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1157
 #, fuzzy
 #| msgid "Set glyph curves"
 msgctxt "Undo"
 msgid "Set glyph curves"
 msgstr "Definir curvas do glifo"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1148
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1169
 #, fuzzy
 #| msgid "Reset missing-glyph"
 msgctxt "Undo"
 msgid "Reset missing-glyph"
 msgstr "Restaurar glifos perdidos"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1180
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1201
 #, fuzzy
 #| msgid "Edit glyph name"
 msgctxt "Undo"
 msgid "Edit glyph name"
 msgstr "Editar nome do glifo"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1195
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1216
 #, fuzzy
 #| msgid "Set glyph unicode"
 msgctxt "Undo"
 msgid "Set glyph unicode"
 msgstr "Definir glifo unicode"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1214
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1235
 #, fuzzy
 #| msgid "Set glyph advance"
 msgctxt "Undo"
 msgid "Set glyph advance"
 msgstr "Definir o avanço do glifo"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1228
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1249
 #, fuzzy
 #| msgid "Remove font"
 msgctxt "Undo"
 msgid "Remove font"
 msgstr "Remover fonte"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1239
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1260
 #, fuzzy
 #| msgid "Remove glyph"
 msgctxt "Undo"
 msgid "Remove glyph"
 msgstr "Remover glifo"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1250
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1271
 #, fuzzy
 #| msgid "Remove kerning pair"
 msgctxt "Undo"
 msgid "Remove kerning pair"
 msgstr "Remover par de espaçamento"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1300
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
 #, fuzzy
 #| msgid "Toggle layer solo"
 msgctxt "Undo"
 msgid "Toggle layer solo"
 msgstr "Alternar visibilidade única da camada"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1342
 msgid "From selection"
 msgstr "Da seleção"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1335
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
 msgid "Missing glyph"
 msgstr "Glifo perdido"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1377
 msgid "Glyph"
 msgstr "Glifo"
 
 #
 # File: ../share/extensions/nicechart.inx, line: 54
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1361
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
 msgid "Characters"
 msgstr "Caracteres"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1362
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1383
 msgid "Unicode"
 msgstr "Unicode"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1363
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1384
 msgid "Advance"
 msgstr "Avançar"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1372
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1393
 msgid "Get curves"
 msgstr "Obter curvas"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1374
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1395
 msgid "Get curves from selection to replace current glyph"
 msgstr "Obter curvas da seleção para substituir o glifo atual"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1403
 msgid "Switch to a layer with the same name as current glyph"
 msgstr "Alternar para uma camada com o mesmo nome do glifo atual"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1385
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1406
 msgid "Sort glyphs"
 msgstr "Ordenar glifos"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1386
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1407
 msgid "Sort glyphs in Unicode order"
 msgstr "Classificar glifos na ordem Unicode"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1391
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1412
 msgid "Add new glyph"
 msgstr "Adicionar novo glifo"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1396
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1417
 msgid "Delete current glyph"
 msgstr "Excluir glifo atual"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1456
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1477
 msgid "Glyph list view"
 msgstr "Visualização de lista de glifos"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1462
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1483
 msgid "Glyph grid view"
 msgstr "Visualização de grade de glifos"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1541
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1594
 #, fuzzy
 #| msgid "Add kerning pair"
 msgctxt "Undo"
 msgid "Add kerning pair"
 msgstr "Adicionar par de espaçamento"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1545
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1598
 msgid "Add pair"
 msgstr "Adicionar par"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1548
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1601
 msgid "Remove pair"
 msgstr "Remover par"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1552
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1605
 msgid "Select glyphs:"
 msgstr "Selecionar glifos:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1559
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1612
 msgid "First glyph"
 msgstr "Primeiro glifo"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1560
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1613
 msgid "Second glyph"
 msgstr "Segundo glifo"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1570
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1623
 msgid "Kerning value:"
 msgstr "Valor do Espaçamento:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1637
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1690
 #, fuzzy
 #| msgid "Set font family"
 msgctxt "Undo"
 msgid "Set font family"
 msgstr "Definir nome da fonte"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1646
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1699
 msgid "font"
 msgstr "fonte"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1660
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1713
 #, fuzzy
 #| msgid "Add font"
 msgctxt "Undo"
 msgid "Add font"
 msgstr "Adicionar fonte"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1681
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1734
 msgid "_Fonts"
 msgstr "_Fontes"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1691
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1744
 #, fuzzy
 #| msgid "Set SVG font name"
 msgctxt "Undo"
 msgid "Set SVG font name"
 msgstr "Definir o nome da fonte SVG"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1699
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1752
 msgid "_Global settings"
 msgstr "Configurações _globais"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1700
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1753
 msgid "_Glyphs"
 msgstr "Glifos"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1701
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1754
 msgid "_Kerning"
 msgstr "_Distanciamento"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1717
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1718
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1770
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1771
 msgid "Sample text"
 msgstr "Texto exemplo"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1722
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1775
 msgid "Preview text:"
 msgstr "Texto para visualizar:"
 
@@ -32871,46 +32888,48 @@ msgstr "_Arranjar"
 msgid "Arrange selected objects"
 msgstr "Organizar os objetos selecionados"
 
-#: ../src/ui/dialog/transformation.cpp:49
-#: ../src/ui/dialog/transformation.cpp:59
-msgid "_Horizontal:"
+#: ../src/ui/dialog/transformation.cpp:47
+#: ../src/ui/dialog/transformation.cpp:57
+#, fuzzy
+#| msgid "_Horizontal:"
+msgid "_Horizontal"
 msgstr "_Horizontal:"
 
-#: ../src/ui/dialog/transformation.cpp:49
+#: ../src/ui/dialog/transformation.cpp:47
 msgid "Horizontal displacement (relative) or position (absolute)"
 msgstr "Deslocamento horizontal (relativo) ou posição (absoluta)"
 
-#: ../src/ui/dialog/transformation.cpp:51
-#: ../src/ui/dialog/transformation.cpp:61
-msgid "_Vertical:"
+#: ../src/ui/dialog/transformation.cpp:49
+#: ../src/ui/dialog/transformation.cpp:59
+#, fuzzy
+#| msgid "_Vertical:"
+msgid "_Vertical"
 msgstr "_Vertical:"
 
-#: ../src/ui/dialog/transformation.cpp:51
+#: ../src/ui/dialog/transformation.cpp:49
 msgid "Vertical displacement (relative) or position (absolute)"
 msgstr "Deslocamento vertical (relativo) ou posição (absoluta)"
 
-#: ../src/ui/dialog/transformation.cpp:53
+#: ../src/ui/dialog/transformation.cpp:51
 msgid "Horizontal size (absolute or percentage of current)"
 msgstr "Tamanho horizontal (absoluto ou percentual da corrente)"
 
-#: ../src/ui/dialog/transformation.cpp:55
-msgid "_Height:"
-msgstr "_Altura:"
-
-#: ../src/ui/dialog/transformation.cpp:55
+#: ../src/ui/dialog/transformation.cpp:53
 msgid "Vertical size (absolute or percentage of current)"
 msgstr "Tamanho vertical (absoluto ou percentual da corrente)"
 
-#: ../src/ui/dialog/transformation.cpp:57
-msgid "A_ngle:"
+#: ../src/ui/dialog/transformation.cpp:55
+#, fuzzy
+#| msgid "A_ngle:"
+msgid "A_ngle"
 msgstr "Ân_gulo:"
 
-#: ../src/ui/dialog/transformation.cpp:57
-#: ../src/ui/dialog/transformation.cpp:1030
+#: ../src/ui/dialog/transformation.cpp:55
+#: ../src/ui/dialog/transformation.cpp:758
 msgid "Rotation angle (positive = counterclockwise)"
 msgstr "Ângulo de giro (sentido positivo anti-horário)"
 
-#: ../src/ui/dialog/transformation.cpp:59
+#: ../src/ui/dialog/transformation.cpp:57
 msgid ""
 "Horizontal skew angle (positive = counterclockwise), or absolute "
 "displacement, or percentage displacement"
@@ -32918,7 +32937,7 @@ msgstr ""
 "Ângulo de inclinação horizontal (positivo = anti-horário), ou deslocamento "
 "absoluto, ou deslocamento percentual"
 
-#: ../src/ui/dialog/transformation.cpp:61
+#: ../src/ui/dialog/transformation.cpp:59
 msgid ""
 "Vertical skew angle (positive = clockwise), or absolute displacement, or "
 "percentage displacement"
@@ -32926,47 +32945,47 @@ msgstr ""
 "Ângulo de inclinação vertical (positivo = sentido horário), ou deslocamento "
 "absoluto, ou deslocamento percentual"
 
-#: ../src/ui/dialog/transformation.cpp:64
+#: ../src/ui/dialog/transformation.cpp:62
 msgid "Transformation matrix element A"
 msgstr "Matriz de transformação do elemento A"
 
-#: ../src/ui/dialog/transformation.cpp:65
+#: ../src/ui/dialog/transformation.cpp:63
 msgid "Transformation matrix element B"
 msgstr "Matriz de transformação do elemento B"
 
-#: ../src/ui/dialog/transformation.cpp:66
+#: ../src/ui/dialog/transformation.cpp:64
 msgid "Transformation matrix element C"
 msgstr "Matriz de transformação do elemento C"
 
-#: ../src/ui/dialog/transformation.cpp:67
+#: ../src/ui/dialog/transformation.cpp:65
 msgid "Transformation matrix element D"
 msgstr "Matriz de transformação do elemento D"
 
-#: ../src/ui/dialog/transformation.cpp:68
+#: ../src/ui/dialog/transformation.cpp:66
 msgid "Transformation matrix element E"
 msgstr "Matriz de transformação do elemento E"
 
-#: ../src/ui/dialog/transformation.cpp:70
+#: ../src/ui/dialog/transformation.cpp:68
 msgid "Transformation matrix element F"
 msgstr "Matriz de transformação do elemento F"
 
-#: ../src/ui/dialog/transformation.cpp:73
+#: ../src/ui/dialog/transformation.cpp:71
 msgid "Rela_tive move"
 msgstr "Movimento relativo"
 
-#: ../src/ui/dialog/transformation.cpp:74
+#: ../src/ui/dialog/transformation.cpp:72
 msgid "_Scale proportionally"
 msgstr "_Escalar proporcionalmente"
 
-#: ../src/ui/dialog/transformation.cpp:75
+#: ../src/ui/dialog/transformation.cpp:73
 msgid "Apply to each _object separately"
 msgstr "Aplicar a cada _objeto separadamente"
 
-#: ../src/ui/dialog/transformation.cpp:76
+#: ../src/ui/dialog/transformation.cpp:74
 msgid "Edit c_urrent matrix"
 msgstr "Editar matriz _atual"
 
-#: ../src/ui/dialog/transformation.cpp:91
+#: ../src/ui/dialog/transformation.cpp:89
 msgid ""
 "Add the specified relative displacement to the current position; otherwise, "
 "edit the current absolute position directly"
@@ -32974,11 +32993,11 @@ msgstr ""
 "Adicionar a especificação relativa do deslocamento à posição atual; se não, "
 "editar a posição absoluta atual diretamente"
 
-#: ../src/ui/dialog/transformation.cpp:94
+#: ../src/ui/dialog/transformation.cpp:92
 msgid "Preserve the width/height ratio of the scaled objects"
 msgstr "Preserve o relação largura/altura da escala dos objetos"
 
-#: ../src/ui/dialog/transformation.cpp:97
+#: ../src/ui/dialog/transformation.cpp:95
 msgid ""
 "Apply the scale/rotate/skew to each selected object separately; otherwise, "
 "transform the selection as a whole"
@@ -32986,7 +33005,7 @@ msgstr ""
 "Aplicar escala/rotação/inclinação a cada objeto selecionado separado; se "
 "desmarcado, transformar a seleção ao todo"
 
-#: ../src/ui/dialog/transformation.cpp:100
+#: ../src/ui/dialog/transformation.cpp:98
 msgid ""
 "Edit the current transform= matrix; otherwise, post-multiply transform= by "
 "this matrix"
@@ -32994,47 +33013,47 @@ msgstr ""
 "Editar a transformação atual= matriz; senão, transformação pós-"
 "multiplicação= por esta matriz"
 
-#: ../src/ui/dialog/transformation.cpp:110
+#: ../src/ui/dialog/transformation.cpp:108
 msgid "_Scale"
 msgstr "_Escalar"
 
-#: ../src/ui/dialog/transformation.cpp:114
+#: ../src/ui/dialog/transformation.cpp:112
 msgid "_Rotate"
 msgstr "_Rotacionar"
 
-#: ../src/ui/dialog/transformation.cpp:118
+#: ../src/ui/dialog/transformation.cpp:116
 msgid "Ske_w"
 msgstr "_Inclinar"
 
-#: ../src/ui/dialog/transformation.cpp:122
+#: ../src/ui/dialog/transformation.cpp:120
 msgid "Matri_x"
 msgstr "_Matriz"
 
-#: ../src/ui/dialog/transformation.cpp:152
+#: ../src/ui/dialog/transformation.cpp:150
 msgid "Reset the values on the current tab to defaults"
 msgstr "Restaurar os valores da tabela atual para os valores padrão"
 
-#: ../src/ui/dialog/transformation.cpp:158
+#: ../src/ui/dialog/transformation.cpp:156
 msgid "Duplicate selection and apply transformation to the copy"
 msgstr "Duplica a seleção e aplica a transformação à cópia"
 
-#: ../src/ui/dialog/transformation.cpp:164
+#: ../src/ui/dialog/transformation.cpp:162
 msgid "Apply transformation to selection"
 msgstr "Aplicar transformação à seleção"
 
-#: ../src/ui/dialog/transformation.cpp:312
+#: ../src/ui/dialog/transformation.cpp:307
 msgid "Rotate in a counterclockwise direction"
 msgstr "Rotacionar no sentido anti-horário"
 
-#: ../src/ui/dialog/transformation.cpp:316
+#: ../src/ui/dialog/transformation.cpp:311
 msgid "Rotate in a clockwise direction"
 msgstr "Rotacionar no sentido horário"
 
-#: ../src/ui/dialog/transformation.cpp:363
+#: ../src/ui/dialog/transformation.cpp:358
 msgid "E and F units"
 msgstr "Unidades E e F"
 
-#: ../src/ui/dialog/transformation.cpp:470
+#: ../src/ui/dialog/transformation.cpp:409
 msgid ""
 "<small><a href=\"https://www.w3.org/TR/SVG11/"
 "coords.html#TransformMatrixDefined\">2D transformation matrix</a> that "
@@ -33046,24 +33065,21 @@ msgstr ""
 "combina translação (E,F), dimensionamento (A,D ), rotação (A-D) e "
 "cisalhamento (B,C).</small>"
 
-#: ../src/ui/dialog/transformation.cpp:854
-#: ../src/ui/dialog/transformation.cpp:865
-#: ../src/ui/dialog/transformation.cpp:882
-#: ../src/ui/dialog/transformation.cpp:902
-#: ../src/ui/dialog/transformation.cpp:913
-#: ../src/ui/dialog/transformation.cpp:926
-#: ../src/ui/dialog/transformation.cpp:941
+#: ../src/ui/dialog/transformation.cpp:676
+#: ../src/util/transform-objects.cpp:174 ../src/util/transform-objects.cpp:195
+#: ../src/util/transform-objects.cpp:222 ../src/util/transform-objects.cpp:234
+#: ../src/util/transform-objects.cpp:250
 msgid "Transform matrix is singular, <b>not used</b>."
 msgstr "A matriz de transformação é singular, <b>não usada</b>."
 
-#: ../src/ui/dialog/transformation.cpp:959
+#: ../src/ui/dialog/transformation.cpp:687
 #, fuzzy
 #| msgid "Edit transformation matrix"
 msgctxt "Undo"
 msgid "Edit transformation matrix"
 msgstr "Editar matriz de transformação"
 
-#: ../src/ui/dialog/transformation.cpp:1037
+#: ../src/ui/dialog/transformation.cpp:765
 msgid "Rotation angle (positive = clockwise)"
 msgstr "Ângulo de rotação (positivo = sentido horário)"
 
@@ -55406,6 +55422,9 @@ msgstr "Metade da altura da fonte"
 #: ../share/ui/units.xml:184
 msgid "Percentage"
 msgstr "Percentual"
+
+#~ msgid "_Height:"
+#~ msgstr "_Altura:"
 
 #~ msgid "Theme decides"
 #~ msgstr "O tema decide"

@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-01-26 01:27+0000\n"
+"POT-Creation-Date: 2026-02-02 01:27+0000\n"
 "PO-Revision-Date: 2026-02-01 19:58+0000\n"
 "Last-Translator: Daniel Nylander <po@danielnylander.se>\n"
 "Language-Team: Swedish <https://translate.inkscape.org/projects/inkscape/"
@@ -7332,10 +7332,26 @@ msgstr ""
 "position"
 
 #: ../src/actions/actions-edit-window.cpp:67
+#, fuzzy
+#| msgid "Paste In Place"
+msgid "Paste On Page"
+msgstr "Klistra in på plats"
+
+#: ../src/actions/actions-edit-window.cpp:67
+#, fuzzy
+#| msgid ""
+#| "Paste objects from clipboard to the original position of the copied "
+#| "objects"
+msgid "Paste objects from clipboard into the same place on the selected page."
+msgstr ""
+"Klistra in objekt från urklipp till de kopierade objektens ursprungliga "
+"position"
+
+#: ../src/actions/actions-edit-window.cpp:68
 msgid "Next path effect parameter"
 msgstr "Effektparameter för nästa bana"
 
-#: ../src/actions/actions-edit-window.cpp:67 ../share/ui/toolbar-node.ui:423
+#: ../src/actions/actions-edit-window.cpp:68 ../share/ui/toolbar-node.ui:423
 msgid "Show next editable path effect parameter"
 msgstr "Visa nästa redigerbara parameter för baneffekt"
 
@@ -8134,7 +8150,7 @@ msgstr "Lås upp alla poster inne i valda objekt"
 
 #: ../src/actions/actions-layer.cpp:64
 #: ../src/ui/dialog/layer-properties.cpp:160
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:502
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:513
 #, fuzzy
 #| msgid "Add layer"
 msgctxt "Undo"
@@ -9076,8 +9092,8 @@ msgstr "Objektbeskäringsuppsättning"
 msgid ""
 "Apply clipping path to selection (using the topmost object as clipping path)"
 msgstr ""
-"Tillämpa beskärningsbana till markering "
-"(genom att använda det översta objektet som beskärningsbana)"
+"Tillämpa beskärningsbana till markering (genom att använda det översta "
+"objektet som beskärningsbana)"
 
 #: ../src/actions/actions-object.cpp:503
 msgid "Object Clip Set Inverse"
@@ -9104,8 +9120,8 @@ msgid ""
 "Create a self-clipping group to which objects (not contributing to the clip-"
 "path) can be added"
 msgstr ""
-"Skapa en självbeskärningsgrupp till vilken objekt "
-"(som inte bidrar till beskäringsbanan) kan läggas till"
+"Skapa en självbeskärningsgrupp till vilken objekt (som inte bidrar till "
+"beskäringsbanan) kan läggas till"
 
 #: ../src/actions/actions-object.cpp:506
 msgid "Object Mask Set"
@@ -9656,8 +9672,8 @@ msgid ""
 "Create exclusive OR of selected paths (those parts that belong to only one "
 "path)"
 msgstr ""
-"Skapa exklusivt ELLER av markerade banor "
-"(de delar som endast tillhör en bana)"
+"Skapa exklusivt ELLER av markerade banor (de delar som endast tillhör en "
+"bana)"
 
 #: ../src/actions/actions-paths.cpp:253
 msgid "Division"
@@ -10027,8 +10043,8 @@ msgid ""
 "Select all objects with the same object type (rect, arc, text, path, bitmap "
 "etc) as the selected objects"
 msgstr ""
-"Markera alla objekt med samma objekttyp "
-"(rektangel, båge, text, bana, rasterbild etc.) som de markerade objekten"
+"Markera alla objekt med samma objekttyp (rektangel, båge, text, bana, "
+"rasterbild etc.) som de markerade objekten"
 
 #: ../src/actions/actions-selection-window.cpp:133
 msgid "Invert Selection"
@@ -10281,8 +10297,8 @@ msgid ""
 "Annotate every non-path shape with their equivalent path string (not kept up "
 "to date)"
 msgstr ""
-"Annotera varje icke-banform med deras motsvarande bansträng "
-"(hålls inte uppdaterad)"
+"Annotera varje icke-banform med deras motsvarande bansträng (hålls inte "
+"uppdaterad)"
 
 #: ../src/actions/actions-svg-processing.cpp:723
 msgid "Clean up Document"
@@ -15951,7 +15967,7 @@ msgid "_Close"
 msgstr "Stän_g"
 
 #: ../src/extension/prefdialog/prefdialog.cpp:66
-#: ../src/ui/dialog/transformation.cpp:79
+#: ../src/ui/dialog/transformation.cpp:77
 msgid "_Apply"
 msgstr "_Tillämpa"
 
@@ -16859,11 +16875,11 @@ msgstr "(Inga inställningar)"
 msgid "%s..."
 msgstr "%s..."
 
-#: ../src/inkscape.cpp:352
+#: ../src/inkscape.cpp:353
 msgid "Untitled document"
 msgstr "Namnlöst dokument"
 
-#: ../src/inkscape.cpp:379
+#: ../src/inkscape.cpp:380
 msgid ""
 "Automatic backups of unsaved documents were done to the following "
 "locations:\n"
@@ -16871,7 +16887,7 @@ msgstr ""
 "Automatiska säkerhetskopior av osparade dokument gjordes på följande "
 "platser:\n"
 
-#: ../src/inkscape.cpp:380
+#: ../src/inkscape.cpp:381
 msgid "Automatic backup of the following documents failed:\n"
 msgstr "Automatisk säkerhetskopiering av följande dokument misslyckades:\n"
 
@@ -17278,8 +17294,8 @@ msgid ""
 "Turn the path into a fill between multiple other open paths (e.g. between "
 "paths with PowerStroke applied to them)"
 msgstr ""
-"Förvandla banan till en fyllning mellan flera andra öppna banor "
-"(t.ex. mellan banor med PowerStroke tillämpat på dem)"
+"Förvandla banan till en fyllning mellan flera andra öppna banor (t.ex. "
+"mellan banor med PowerStroke tillämpat på dem)"
 
 #: ../src/live_effects/effect.cpp:525
 msgctxt "path effect"
@@ -17513,8 +17529,8 @@ msgid ""
 "Turn the path into a fill between two other open paths (e.g. between two "
 "paths with PowerStroke applied to them)"
 msgstr ""
-"Förvandla banan till en fyllning mellan två andra öppna banor "
-"(t.ex. mellan två banor med PowerStroke tillämpat på dem)"
+"Förvandla banan till en fyllning mellan två andra öppna banor (t.ex. mellan "
+"två banor med PowerStroke tillämpat på dem)"
 
 #: ../src/live_effects/effect.cpp:825
 msgctxt "path effect"
@@ -17720,7 +17736,6 @@ msgstr "Bana längs vilken den ursprungliga banan ska böjas"
 
 #: ../src/live_effects/lpe-bendpath.cpp:69
 #: ../src/live_effects/lpe-patternalongpath.cpp:79
-#: ../src/ui/dialog/transformation.cpp:53
 msgid "_Width:"
 msgstr "_Bredd:"
 
@@ -20190,8 +20205,8 @@ msgid ""
 "- Steiner inellipse: (3 nodes) ellipse inside a triangle"
 msgstr ""
 "Metoder för att generera ellipsen\n"
-"- Automatisk ellips: anpassar sig till en cirkel (2, 3 eller 4 noder i banan)"
-" eller en ellips (minst 5 noder)\n"
+"- Automatisk ellips: anpassar sig till en cirkel (2, 3 eller 4 noder i "
+"banan) eller en ellips (minst 5 noder)\n"
 "- Tvinga cirkel: (minst 2 noder) skapar alltid en cirkel\n"
 "- Isometrisk cirkel: (3 noder) använd de två första segmenten som kanter\n"
 "- Perspektivcirkel: (4 noder) cirkel i en kvadrat i perspektivvy\n"
@@ -20711,7 +20726,8 @@ msgstr "Markera riktning:"
 
 #: ../src/live_effects/lpe-ruler.cpp:55
 msgid "Direction of marks (when viewing along the path from start to end)"
-msgstr "Markeringars riktning (när man tittar längs banan från start till slut)"
+msgstr ""
+"Markeringars riktning (när man tittar längs banan från start till slut)"
 
 #: ../src/live_effects/lpe-ruler.cpp:56
 msgid "_Offset:"
@@ -20856,8 +20872,8 @@ msgid ""
 "Maximum distance between ends of original and approximating paths (relative "
 "to maximum length)"
 msgstr ""
-"Maximalt avstånd mellan slut på original- och approximativa banor "
-"(relativt till maximal längd)"
+"Maximalt avstånd mellan slut på original- och approximativa banor (relativt "
+"till maximal längd)"
 
 #: ../src/live_effects/lpe-sketch.cpp:47
 msgid "Displacement size"
@@ -21551,7 +21567,7 @@ msgstr "Storlek för rotationshjälp"
 #: ../src/live_effects/lpe-transform_2pts.cpp:336
 #: ../src/ui/dialog/inkscape-preferences.cpp:3333
 #: ../src/ui/dialog/inkscape-preferences.cpp:3788
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1325
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1346
 #: ../src/ui/widget/preferences-widget.cpp:693
 #: ../share/ui/dialog-trace.glade:1173
 msgid "Reset"
@@ -21727,7 +21743,7 @@ msgstr "Synlig"
 #: ../src/ui/dialog/attrdialog.cpp:162
 #: ../src/ui/dialog/inkscape-preferences.cpp:3232
 #: ../src/ui/dialog/inkscape-preferences.cpp:3281
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1360
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1381
 #: ../src/ui/widget/gradient-selector.cpp:69
 #: ../share/ui/dialog-save-template.glade:18
 msgid "Name"
@@ -22039,7 +22055,7 @@ msgstr "%s; <i>filtrerad</i>"
 msgid "Line"
 msgstr "Linje"
 
-#: ../src/object/sp-lpe-item.cpp:285 ../src/object/sp-lpe-item.cpp:1261
+#: ../src/object/sp-lpe-item.cpp:285 ../src/object/sp-lpe-item.cpp:1263
 msgid "An exception occurred during execution of the Path Effect."
 msgstr "Ett undantag uppstod vid exekvering av baneffekten."
 
@@ -22945,7 +22961,7 @@ msgid "Move horizontally"
 msgstr "Flytta horisontellt"
 
 #: ../src/selection-chemistry.cpp:2237 ../src/selection-chemistry.cpp:2282
-#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:755
+#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:617
 #, fuzzy
 #| msgid "Move"
 msgctxt "Undo"
@@ -23046,8 +23062,8 @@ msgid ""
 "<b>Cannot find</b> the object to select (orphaned clone, offset, textpath, "
 "flowed text?)"
 msgstr ""
-"<b>Kan inte hitta</b> objektet att markera "
-"(föräldralös klon, förskjutning, textbana, flödande text?)"
+"<b>Kan inte hitta</b> objektet att markera (föräldralös klon, förskjutning, "
+"textbana, flödande text?)"
 
 #: ../src/selection-chemistry.cpp:2859
 msgid ""
@@ -23312,21 +23328,21 @@ msgid_plural "; <i>%d filtered objects</i> "
 msgstr[0] "; <i>%d filtrerat objekt</i> "
 msgstr[1] "; <i>%d filtrerade objekt</i> "
 
-#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:816
+#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:632
 #, fuzzy
 #| msgid "Scale"
 msgctxt "Undo"
 msgid "Scale"
 msgstr "Skala"
 
-#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:840
+#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:644
 #, fuzzy
 #| msgid "Rotate"
 msgctxt "Undo"
 msgid "Rotate"
 msgstr "Rotera"
 
-#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:934
+#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:669
 #, fuzzy
 #| msgid "Skew"
 msgctxt "Undo"
@@ -23686,11 +23702,13 @@ msgstr "_Stil"
 msgid "Si_ze"
 msgstr "St_orlek"
 
-#: ../src/ui/contextmenu.cpp:87 ../share/ui/menus.ui:181
+#: ../src/ui/contextmenu.cpp:87 ../src/ui/dialog/transformation.cpp:51
+#: ../share/ui/menus.ui:181
 msgid "_Width"
 msgstr "_Bredd"
 
-#: ../src/ui/contextmenu.cpp:88 ../share/ui/menus.ui:186
+#: ../src/ui/contextmenu.cpp:88 ../src/ui/dialog/transformation.cpp:53
+#: ../share/ui/menus.ui:186
 msgid "_Height"
 msgstr "_Höjd"
 
@@ -26198,7 +26216,7 @@ msgstr "Ny ljuskälla"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1447
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1566
-#: ../src/ui/dialog/guides.cpp:298 ../src/ui/dialog/transformation.cpp:80
+#: ../src/ui/dialog/guides.cpp:298 ../src/ui/dialog/transformation.cpp:78
 msgid "_Duplicate"
 msgstr "_Duplicera"
 
@@ -29339,8 +29357,8 @@ msgid ""
 "relative coordinates)"
 msgstr ""
 "Bandata ska skrivas: endast med absoluta koordinater, endast med relativa "
-"koordinater eller optimerad för stränglängd "
-"(blandade absoluta och relativa koordinater)"
+"koordinater eller optimerad för stränglängd (blandade absoluta och relativa "
+"koordinater)"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2398
 msgid "Force repeat commands"
@@ -29351,8 +29369,8 @@ msgid ""
 "Force repeating of the same path command (for example, 'L 1,2 L 3,4' instead "
 "of 'L 1,2 3,4')"
 msgstr ""
-"Tvinga upprepningar av samma bankommando "
-"(t.ex. \"L 1,2 L 3,4\" istället för \"L 1,2 3,4\")"
+"Tvinga upprepningar av samma bankommando (t.ex. \"L 1,2 L 3,4\" istället för "
+"\"L 1,2 3,4\")"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2401
 msgid "Numbers"
@@ -31009,7 +31027,7 @@ msgid "Rendering"
 msgstr "Rendering"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:3125
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1380
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1401
 msgid "Edit"
 msgstr "Redigera"
 
@@ -31539,7 +31557,7 @@ msgstr "Ändra knopposition"
 #: ../src/ui/dialog/knot-properties.cpp:97
 #: ../src/ui/dialog/layer-properties.cpp:213
 #: ../src/ui/dialog/lpe-powerstroke-properties.cpp:93
-#: ../src/ui/dialog/transformation.cpp:106
+#: ../src/ui/dialog/transformation.cpp:104
 msgid "_Move"
 msgstr "_Flytta"
 
@@ -32372,89 +32390,89 @@ msgstr "Används i %1"
 msgid "Used in inline attributes"
 msgstr "Används i inline-attribut"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:174
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:244
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:180
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:250
 #, fuzzy
 #| msgid "Set SVG Font attribute"
 msgctxt "Undo"
 msgid "Set SVG Font attribute"
 msgstr "Ställ in SVG-typsnittsattribut"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:327
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:338
 #, fuzzy
 #| msgid "Adjust kerning value"
 msgctxt "Undo"
 msgid "Adjust kerning value"
 msgstr "Justera värdet för kerning"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:778
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:799
 #: ../share/extensions/setup_typography_canvas.py:69
 msgid "ascender"
 msgstr "ascender"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:779
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:800
 #: ../share/extensions/setup_typography_canvas.py:70
 msgid "caps"
 msgstr "caps"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:780 ../share/ui/units.xml:162
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:801 ../share/ui/units.xml:162
 msgid "x-height"
 msgstr "x-height"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:781
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:802
 #: ../share/extensions/setup_typography_canvas.py:68
 msgid "baseline"
 msgstr "baseline"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:782
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:803
 #: ../share/extensions/setup_typography_canvas.py:72
 msgid "descender"
 msgstr "descender"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:803
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:824
 #, fuzzy
 #| msgid "Set up typography canvas"
 msgctxt "Undo"
 msgid "Set up typography canvas"
 msgstr "Konfigurera typografisk duk"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:835
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:856
 msgid "Font Attributes"
 msgstr "Typsnittsattribut"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:857
 msgid "Horizontal advance X:"
 msgstr "Horisontell förflyttning X:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:836
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:857
 msgid "Default glyph width for horizontal text"
 msgstr "Glyfbredd som standard för horisontell text"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:858
 msgid "Horizontal origin X:"
 msgstr "Horisontell origo X:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:837
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:858
 msgid "Default X-coordinate of the origin of a glyph (for horizontal text)"
 msgstr "X-koordinat som standard för en glyfs origo (för horisontell text)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:859
 msgid "Horizontal origin Y:"
 msgstr "Horisontell origo Y:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:838
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:859
 msgid "Default Y-coordinate of the origin of a glyph (for horizontal text)"
 msgstr "Y-koordinat som standard för en glyfs origo (för horisontell text)"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:839
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:860
 msgid "Font face attributes"
 msgstr "Font face-attribut"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:861
 msgid "Family name:"
 msgstr "Familjenamn:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:840
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:861
 msgid ""
 "Name of the font as it appears in font selectors and css font-family "
 "properties"
@@ -32462,285 +32480,285 @@ msgstr ""
 "Namnet på typsnittet som det visas i typsnittsväljare och font-family-"
 "egenskaper i css"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:862
 #: ../share/extensions/setup_typography_canvas.inx:5
 msgid "Em-size:"
 msgstr "Em-storlek:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:841
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:862
 msgid ""
 "Display units per <italic>em</italic> (nominally width of 'M' character)"
 msgstr "Skärmenheter per <italic>em</italic> (nominell bredd på tecknet \"M\")"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:863
 #: ../share/extensions/setup_typography_canvas.inx:6
 msgid "Ascender:"
 msgstr "Ascender:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:842
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:863
 msgid ""
 "Amount of space taken up by ascenders like the tall line on the letter 'h'"
 msgstr ""
 "Utrymme som upptas av stigande linjer, t.ex. den långa linjen på bokstaven "
 "'h'"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:864
 msgid "Caps height:"
 msgstr "Caps height:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:843
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:864
 msgid ""
 "The height of a capital letter above the baseline like the letter 'H' or 'I'"
 msgstr ""
 "Höjden på en versal bokstav över baslinjen, t.ex. bokstaven \"H\" eller “I”"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:865
 msgid "x-height:"
 msgstr "x-height:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:844
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:865
 msgid ""
 "The height of a lower-case letter above the baseline like the letter 'x'"
 msgstr "Höjden på en gemen bokstav över baslinjen, t.ex. bokstaven “x”"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:866
 #: ../share/extensions/setup_typography_canvas.inx:9
 msgid "Descender:"
 msgstr "Descender:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:845
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:866
 msgid "Amount of space taken up by descenders like the tail on the letter 'g'"
 msgstr ""
 "Mängden utrymme som tas upp av nedåtriktade tecken, t.ex. svansen på "
 "bokstaven 'g'"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:879
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:900
 msgid "Set up canvas"
 msgstr "Konfigurera duk"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1033
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1054
 #, fuzzy
 #| msgid "Add glyph"
 msgctxt "Undo"
 msgid "Add glyph"
 msgstr "Lägg till glyf"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1076
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1116
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1097
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1137
 msgid "Select a <b>path</b> to define the curves of a glyph"
 msgstr "Välj en <b>bana</b> för att definiera kurvorna för en glyf"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1084
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1124
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1105
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1145
 msgid "The selected object does not have a <b>path</b> description."
 msgstr "Det valda objektet har ingen beskrivning av <b>bana</b>."
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1091
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1112
 msgid "No glyph selected in the SVGFonts dialog."
 msgstr "Ingen glyf vald i SVGFonts-dialogen."
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1101
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1136
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1122
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1157
 #, fuzzy
 #| msgid "Set glyph curves"
 msgctxt "Undo"
 msgid "Set glyph curves"
 msgstr "Ställ in glyfkurvor"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1148
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1169
 #, fuzzy
 #| msgid "Reset missing-glyph"
 msgctxt "Undo"
 msgid "Reset missing-glyph"
 msgstr "Återställ missing-glyph"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1180
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1201
 #, fuzzy
 #| msgid "Edit glyph name"
 msgctxt "Undo"
 msgid "Edit glyph name"
 msgstr "Redigera glyfnamn"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1195
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1216
 #, fuzzy
 #| msgid "Set glyph unicode"
 msgctxt "Undo"
 msgid "Set glyph unicode"
 msgstr "Ange glyfens unicode"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1214
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1235
 #, fuzzy
 #| msgid "Set glyph advance"
 msgctxt "Undo"
 msgid "Set glyph advance"
 msgstr "Ställ in glyfförskjutning"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1228
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1249
 #, fuzzy
 #| msgid "Remove font"
 msgctxt "Undo"
 msgid "Remove font"
 msgstr "Ta bort typsnitt"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1239
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1260
 #, fuzzy
 #| msgid "Remove glyph"
 msgctxt "Undo"
 msgid "Remove glyph"
 msgstr "Ta bort glyf"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1250
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1271
 #, fuzzy
 #| msgid "Remove kerning pair"
 msgctxt "Undo"
 msgid "Remove kerning pair"
 msgstr "Ta bort kerningpar"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1300
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
 #, fuzzy
 #| msgid "Toggle layer solo"
 msgctxt "Undo"
 msgid "Toggle layer solo"
 msgstr "Växla layer solo"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1321
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1342
 msgid "From selection"
 msgstr "Från markering"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1335
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
 msgid "Missing glyph"
 msgstr "Saknar glyf"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1356
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1377
 msgid "Glyph"
 msgstr "Glyf"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1361
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
 msgid "Characters"
 msgstr "Tecken"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1362
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1383
 msgid "Unicode"
 msgstr "Unicode"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1363
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1384
 msgid "Advance"
 msgstr "Förflyttning"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1372
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1393
 msgid "Get curves"
 msgstr "Hämta kurvor"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1374
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1395
 msgid "Get curves from selection to replace current glyph"
 msgstr "Hämta kurvor från markering för att ersätta aktuell glyf"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1382
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1403
 msgid "Switch to a layer with the same name as current glyph"
 msgstr "Växla till ett lager med samma namn som den aktuella glyfen"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1385
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1406
 msgid "Sort glyphs"
 msgstr "Sortera glyfer"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1386
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1407
 msgid "Sort glyphs in Unicode order"
 msgstr "Sortera glyfer i Unicode-ordning"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1391
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1412
 msgid "Add new glyph"
 msgstr "Lägg till ny glyf"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1396
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1417
 msgid "Delete current glyph"
 msgstr "Ta bort aktuell glyf"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1456
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1477
 msgid "Glyph list view"
 msgstr "Glyf-listvy"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1462
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1483
 msgid "Glyph grid view"
 msgstr "Glyfrutnätsvy"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1541
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1594
 #, fuzzy
 #| msgid "Add kerning pair"
 msgctxt "Undo"
 msgid "Add kerning pair"
 msgstr "Lägg till kerningpar"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1545
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1598
 msgid "Add pair"
 msgstr "Lägg till par"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1548
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1601
 msgid "Remove pair"
 msgstr "Ta bort par"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1552
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1605
 msgid "Select glyphs:"
 msgstr "Välj glyfer:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1559
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1612
 msgid "First glyph"
 msgstr "Första glyfen"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1560
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1613
 msgid "Second glyph"
 msgstr "Andra glyfen"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1570
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1623
 msgid "Kerning value:"
 msgstr "Kerningvärde:"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1637
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1690
 #, fuzzy
 #| msgid "Set font family"
 msgctxt "Undo"
 msgid "Set font family"
 msgstr "Ställ in typsnittsfamilj"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1646
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1699
 msgid "font"
 msgstr "typsnitt"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1660
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1713
 #, fuzzy
 #| msgid "Add font"
 msgctxt "Undo"
 msgid "Add font"
 msgstr "Lägg till typsnitt"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1681
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1734
 msgid "_Fonts"
 msgstr "_Typsnitter"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1691
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1744
 #, fuzzy
 #| msgid "Set SVG font name"
 msgctxt "Undo"
 msgid "Set SVG font name"
 msgstr "Ställ in SVG-typsnittsnamn"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1699
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1752
 msgid "_Global settings"
 msgstr "_Globala inställningar"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1700
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1753
 msgid "_Glyphs"
 msgstr "Gly_fer"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1701
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1754
 msgid "_Kerning"
 msgstr "_Kerning"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1717
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1718
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1770
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1771
 msgid "Sample text"
 msgstr "Exempeltext"
 
-#: ../src/ui/dialog/svg-fonts-dialog.cpp:1722
+#: ../src/ui/dialog/svg-fonts-dialog.cpp:1775
 msgid "Preview text:"
 msgstr "Förhandsvisa text:"
 
@@ -32832,46 +32850,48 @@ msgstr "_Ordna"
 msgid "Arrange selected objects"
 msgstr "Ordna markerade objekt"
 
-#: ../src/ui/dialog/transformation.cpp:49
-#: ../src/ui/dialog/transformation.cpp:59
-msgid "_Horizontal:"
+#: ../src/ui/dialog/transformation.cpp:47
+#: ../src/ui/dialog/transformation.cpp:57
+#, fuzzy
+#| msgid "_Horizontal:"
+msgid "_Horizontal"
 msgstr "_Horisontell:"
 
-#: ../src/ui/dialog/transformation.cpp:49
+#: ../src/ui/dialog/transformation.cpp:47
 msgid "Horizontal displacement (relative) or position (absolute)"
 msgstr "Horisontell förflyttning (relativt) eller position (absolut)"
 
-#: ../src/ui/dialog/transformation.cpp:51
-#: ../src/ui/dialog/transformation.cpp:61
-msgid "_Vertical:"
+#: ../src/ui/dialog/transformation.cpp:49
+#: ../src/ui/dialog/transformation.cpp:59
+#, fuzzy
+#| msgid "_Vertical:"
+msgid "_Vertical"
 msgstr "_Vertikal:"
 
-#: ../src/ui/dialog/transformation.cpp:51
+#: ../src/ui/dialog/transformation.cpp:49
 msgid "Vertical displacement (relative) or position (absolute)"
 msgstr "Vertikal förflyttning (relativt) eller position (absolut)"
 
-#: ../src/ui/dialog/transformation.cpp:53
+#: ../src/ui/dialog/transformation.cpp:51
 msgid "Horizontal size (absolute or percentage of current)"
 msgstr "Horisontell storlek (absolut eller procentsats av aktuell)"
 
-#: ../src/ui/dialog/transformation.cpp:55
-msgid "_Height:"
-msgstr "_Höjd:"
-
-#: ../src/ui/dialog/transformation.cpp:55
+#: ../src/ui/dialog/transformation.cpp:53
 msgid "Vertical size (absolute or percentage of current)"
 msgstr "Vertikal storlek (absolut eller procentsats av aktuell)"
 
-#: ../src/ui/dialog/transformation.cpp:57
-msgid "A_ngle:"
+#: ../src/ui/dialog/transformation.cpp:55
+#, fuzzy
+#| msgid "A_ngle:"
+msgid "A_ngle"
 msgstr "V_inkel:"
 
-#: ../src/ui/dialog/transformation.cpp:57
-#: ../src/ui/dialog/transformation.cpp:1030
+#: ../src/ui/dialog/transformation.cpp:55
+#: ../src/ui/dialog/transformation.cpp:758
 msgid "Rotation angle (positive = counterclockwise)"
 msgstr "Rotationsvinkel (positiv = moturs)"
 
-#: ../src/ui/dialog/transformation.cpp:59
+#: ../src/ui/dialog/transformation.cpp:57
 msgid ""
 "Horizontal skew angle (positive = counterclockwise), or absolute "
 "displacement, or percentage displacement"
@@ -32879,7 +32899,7 @@ msgstr ""
 "Horisontell skevningsvinkel (positiv = moturs), eller absolut förflyttning, "
 "eller procentuell förflyttning"
 
-#: ../src/ui/dialog/transformation.cpp:61
+#: ../src/ui/dialog/transformation.cpp:59
 msgid ""
 "Vertical skew angle (positive = clockwise), or absolute displacement, or "
 "percentage displacement"
@@ -32887,47 +32907,47 @@ msgstr ""
 "Vertikal skevningsvinkel (positiv = medurs), eller absolut förflyttning, "
 "eller procentuell förflyttning"
 
-#: ../src/ui/dialog/transformation.cpp:64
+#: ../src/ui/dialog/transformation.cpp:62
 msgid "Transformation matrix element A"
 msgstr "Transformationsmatris element A"
 
-#: ../src/ui/dialog/transformation.cpp:65
+#: ../src/ui/dialog/transformation.cpp:63
 msgid "Transformation matrix element B"
 msgstr "Transformationsmatris element B"
 
-#: ../src/ui/dialog/transformation.cpp:66
+#: ../src/ui/dialog/transformation.cpp:64
 msgid "Transformation matrix element C"
 msgstr "Transformationsmatris element C"
 
-#: ../src/ui/dialog/transformation.cpp:67
+#: ../src/ui/dialog/transformation.cpp:65
 msgid "Transformation matrix element D"
 msgstr "Transformationsmatris element D"
 
-#: ../src/ui/dialog/transformation.cpp:68
+#: ../src/ui/dialog/transformation.cpp:66
 msgid "Transformation matrix element E"
 msgstr "Transformationsmatris element E"
 
-#: ../src/ui/dialog/transformation.cpp:70
+#: ../src/ui/dialog/transformation.cpp:68
 msgid "Transformation matrix element F"
 msgstr "Transformationsmatris element F"
 
-#: ../src/ui/dialog/transformation.cpp:73
+#: ../src/ui/dialog/transformation.cpp:71
 msgid "Rela_tive move"
 msgstr "Relati_v flytt"
 
-#: ../src/ui/dialog/transformation.cpp:74
+#: ../src/ui/dialog/transformation.cpp:72
 msgid "_Scale proportionally"
 msgstr "_Skala proportionerligt"
 
-#: ../src/ui/dialog/transformation.cpp:75
+#: ../src/ui/dialog/transformation.cpp:73
 msgid "Apply to each _object separately"
 msgstr "Tillämpa till varje _objekt separat"
 
-#: ../src/ui/dialog/transformation.cpp:76
+#: ../src/ui/dialog/transformation.cpp:74
 msgid "Edit c_urrent matrix"
 msgstr "Redigera a_ktuell matris"
 
-#: ../src/ui/dialog/transformation.cpp:91
+#: ../src/ui/dialog/transformation.cpp:89
 msgid ""
 "Add the specified relative displacement to the current position; otherwise, "
 "edit the current absolute position directly"
@@ -32935,11 +32955,11 @@ msgstr ""
 "Lägg till den specificerade relativa förflyttningen till den nuvarande "
 "positionen; annars, redigera den aktuella absoluta positionen direkt"
 
-#: ../src/ui/dialog/transformation.cpp:94
+#: ../src/ui/dialog/transformation.cpp:92
 msgid "Preserve the width/height ratio of the scaled objects"
 msgstr "Bevara bredd/höjd-förhållandet hos de skalade objekten"
 
-#: ../src/ui/dialog/transformation.cpp:97
+#: ../src/ui/dialog/transformation.cpp:95
 msgid ""
 "Apply the scale/rotate/skew to each selected object separately; otherwise, "
 "transform the selection as a whole"
@@ -32947,7 +32967,7 @@ msgstr ""
 "Tillämpa skalan/rotationen/snedningen till varje markerat objekt separat; "
 "annars, transformera markeringen som en helhet"
 
-#: ../src/ui/dialog/transformation.cpp:100
+#: ../src/ui/dialog/transformation.cpp:98
 msgid ""
 "Edit the current transform= matrix; otherwise, post-multiply transform= by "
 "this matrix"
@@ -32955,49 +32975,49 @@ msgstr ""
 "Redigera den aktuella transform=-matris; annars, efter-multiplicera "
 "transform= med denna matris"
 
-#: ../src/ui/dialog/transformation.cpp:110
+#: ../src/ui/dialog/transformation.cpp:108
 msgid "_Scale"
 msgstr "_Skala"
 
-#: ../src/ui/dialog/transformation.cpp:114
+#: ../src/ui/dialog/transformation.cpp:112
 msgid "_Rotate"
 msgstr "_Rotera"
 
-#: ../src/ui/dialog/transformation.cpp:118
+#: ../src/ui/dialog/transformation.cpp:116
 msgid "Ske_w"
 msgstr "Ske_v"
 
-#: ../src/ui/dialog/transformation.cpp:122
+#: ../src/ui/dialog/transformation.cpp:120
 msgid "Matri_x"
 msgstr "Matr_is"
 
-#: ../src/ui/dialog/transformation.cpp:152
+#: ../src/ui/dialog/transformation.cpp:150
 msgid "Reset the values on the current tab to defaults"
 msgstr "Återställ värdena på den aktuella fliken till standardvärden"
 
-#: ../src/ui/dialog/transformation.cpp:158
+#: ../src/ui/dialog/transformation.cpp:156
 #, fuzzy
 #| msgid "Duplicate selected objects and reapply last transformation"
 msgid "Duplicate selection and apply transformation to the copy"
 msgstr "Duplicera valda objekt och återanvänd den senaste transformationen"
 
-#: ../src/ui/dialog/transformation.cpp:164
+#: ../src/ui/dialog/transformation.cpp:162
 msgid "Apply transformation to selection"
 msgstr "Tillämpa transformation på markering"
 
-#: ../src/ui/dialog/transformation.cpp:312
+#: ../src/ui/dialog/transformation.cpp:307
 msgid "Rotate in a counterclockwise direction"
 msgstr "Rotera i motsols riktning"
 
-#: ../src/ui/dialog/transformation.cpp:316
+#: ../src/ui/dialog/transformation.cpp:311
 msgid "Rotate in a clockwise direction"
 msgstr "Rotera i medurs riktning"
 
-#: ../src/ui/dialog/transformation.cpp:363
+#: ../src/ui/dialog/transformation.cpp:358
 msgid "E and F units"
 msgstr "E- och F-enheter"
 
-#: ../src/ui/dialog/transformation.cpp:470
+#: ../src/ui/dialog/transformation.cpp:409
 msgid ""
 "<small><a href=\"https://www.w3.org/TR/SVG11/"
 "coords.html#TransformMatrixDefined\">2D transformation matrix</a> that "
@@ -33009,24 +33029,21 @@ msgstr ""
 "kombinerar translation (E,F), skalning (A,D), rotation (A-D) och klippning "
 "(B,C).</small>"
 
-#: ../src/ui/dialog/transformation.cpp:854
-#: ../src/ui/dialog/transformation.cpp:865
-#: ../src/ui/dialog/transformation.cpp:882
-#: ../src/ui/dialog/transformation.cpp:902
-#: ../src/ui/dialog/transformation.cpp:913
-#: ../src/ui/dialog/transformation.cpp:926
-#: ../src/ui/dialog/transformation.cpp:941
+#: ../src/ui/dialog/transformation.cpp:676
+#: ../src/util/transform-objects.cpp:174 ../src/util/transform-objects.cpp:195
+#: ../src/util/transform-objects.cpp:222 ../src/util/transform-objects.cpp:234
+#: ../src/util/transform-objects.cpp:250
 msgid "Transform matrix is singular, <b>not used</b>."
 msgstr "Transformationsmatrisen är singulär, <b>används inte</b>."
 
-#: ../src/ui/dialog/transformation.cpp:959
+#: ../src/ui/dialog/transformation.cpp:687
 #, fuzzy
 #| msgid "Edit transformation matrix"
 msgctxt "Undo"
 msgid "Edit transformation matrix"
 msgstr "Redigera transformationsmatris"
 
-#: ../src/ui/dialog/transformation.cpp:1037
+#: ../src/ui/dialog/transformation.cpp:765
 msgid "Rotation angle (positive = clockwise)"
 msgstr "Rotationsvinkel (positiv = medurs)"
 
@@ -33989,8 +34006,8 @@ msgid ""
 "<b>BSpline node</b> (%.3g power): drag to shape the path. (more: Shift, "
 "Ctrl, Alt)"
 msgstr ""
-"<b>BSpline-nod</b> (%.3g kraft): dra för att forma banan. "
-"(fler: Skift, Ctrl, Alt)"
+"<b>BSpline-nod</b> (%.3g kraft): dra för att forma banan. (fler: Skift, "
+"Ctrl, Alt)"
 
 #: ../src/ui/tool/node.cpp:1659
 #, c-format
@@ -38740,8 +38757,8 @@ msgstr ""
 msgid ""
 "Fill is solid unless a subpath is counterdirectional (fill-rule: nonzero)"
 msgstr ""
-"Fyllning är heltäckande förutom en underbana är motriktad "
-"(fyllningsregel: nonzero)"
+"Fyllning är heltäckande förutom en underbana är motriktad (fyllningsregel: "
+"nonzero)"
 
 #: ../src/ui/widget/paint-selector.cpp:207
 #, fuzzy
@@ -40978,8 +40995,8 @@ msgstr ""
 "och separerar dem med en bana (med potrace).\n"
 " * \"Automatisk kalkering\" använder autotrace-algoritmen med det givna "
 "alternativet.\n"
-" * \"Kalkering av mittlinje” försöker vektorisera en linjeritning "
-"(med autotrace).\n"
+" * \"Kalkering av mittlinje” försöker vektorisera en linjeritning (med "
+"autotrace).\n"
 " * \"Multifärg\"-alternativen delar upp bilden i ett antal skanningar, "
 "beroende på ljusstyrka, färgseparation eller gråtoner (med potrace) eller "
 "med autotrace-algoritmen, och skapar flera banor för dessa.\n"
@@ -44919,7 +44936,8 @@ msgstr ""
 
 #: ../share/ui/toolbar-tweak.ui:127
 msgid "Attract parts of paths towards cursor; with Shift from cursor"
-msgstr "Attrahera delar av banor mot muspekaren; med Skift bort från muspekaren"
+msgstr ""
+"Attrahera delar av banor mot muspekaren; med Skift bort från muspekaren"
 
 #: ../share/ui/toolbar-tweak.ui:138
 msgid "Roughen parts of paths"
@@ -46289,7 +46307,8 @@ msgstr "Gräns"
 
 #: ../share/extensions/clean_up_path.inx:18
 msgid "Join end nodes of separate subpaths where distance less than"
-msgstr "Sammanfoga slutnoder för separata underbanor där avståndet är mindre än"
+msgstr ""
+"Sammanfoga slutnoder för separata underbanor där avståndet är mindre än"
 
 #: ../share/extensions/clean_up_path.inx:20
 msgid "Allow reversing direction of subpaths"
@@ -47206,8 +47225,8 @@ msgid ""
 "(case insensitive and use comma ',' as separator)"
 msgstr ""
 "- AutoCAD Release 14 DXF-format.\n"
-"- Basenhetsparametern anger i vilken enhet koordinaterna matas ut "
-"(96 px = 1 in).\n"
+"- Basenhetsparametern anger i vilken enhet koordinaterna matas ut (96 px = 1 "
+"in).\n"
 "- Elementtyper som stöds\n"
 "    - banor (linjer och splines)\n"
 "    - rektanglar\n"
@@ -49771,11 +49790,11 @@ msgid ""
 "a shape (such as a path) is selected, the flowed text will flow into that "
 "shape instead of the page."
 msgstr ""
-"Denna effekt skapar den vanliga pseudolatinska platshållartexten "
-"\"Lorem Ipsum\". Om en flödande text är markerad läggs Lorem Ipsum till i "
-"den, annars skapas ett nytt objekt med flödande text i samma storlek som "
-"sidan i ett nytt lager. Om en form (t.ex. en bana) är markerad kommer den "
-"flödande texten att flöda in i den formen istället för på sidan."
+"Denna effekt skapar den vanliga pseudolatinska platshållartexten \"Lorem "
+"Ipsum\". Om en flödande text är markerad läggs Lorem Ipsum till i den, "
+"annars skapas ett nytt objekt med flödande text i samma storlek som sidan i "
+"ett nytt lager. Om en form (t.ex. en bana) är markerad kommer den flödande "
+"texten att flöda in i den formen istället för på sidan."
 
 #: ../share/extensions/markers_strokepaint.inx:3
 msgid "Color Markers"
@@ -50421,8 +50440,8 @@ msgstr ""
 "att fylla originalbanans område upp till värdet \"Områdesradie\".\n"
 "\n"
 "Konturerna börjar från \"1/2 D\" upp till \"Områdesbredd\" total bredd med "
-"\"D\" steg där D tas från närmaste verktygsdefinition "
-"(värdet \"Verktygsdiameter\").\n"
+"\"D\" steg där D tas från närmaste verktygsdefinition (värdet "
+"\"Verktygsdiameter\").\n"
 "Endast en förskjutning skapas om \"Områdesbredd\" är lika med \"1/2 D\".\n"
 "            "
 
@@ -50920,8 +50939,8 @@ msgstr ""
 "\n"
 "Orienteringspunkterna används för att beräkna banans transformation "
 "(förskjutning, skala, spegling, rotation i XY-planet).\n"
-"endast 3-punktsläge: lägg inte in alla tre i en linje "
-"(använd istället 2-punktsläge).\n"
+"endast 3-punktsläge: lägg inte in alla tre i en linje (använd istället 2-"
+"punktsläge).\n"
 "\n"
 "Du kan ändra värdena för Z-yta och Z-djup senare med hjälp av textverktyget "
 "(3:e koordinater).\n"
@@ -50932,8 +50951,8 @@ msgstr ""
 "Avgruppera inte orienteringspunkterna! Du kan välja dem genom att "
 "dubbelklicka för att komma in i gruppen eller genom Ctrl+klicka.\n"
 "\n"
-"Tryck nu på Tillämpa för att skapa kontrollpunkter "
-"(oberoende uppsättning för varje lager).\n"
+"Tryck nu på Tillämpa för att skapa kontrollpunkter (oberoende uppsättning "
+"för varje lager).\n"
 "            "
 
 #: ../share/extensions/other/gcodetools/gcodetools_lathe.inx:4
@@ -51013,16 +51032,16 @@ msgstr ""
 "\n"
 "Orienteringspunkterna används för att beräkna banans transformation "
 "(förskjutning, skala, spegling, rotation i XY-planet).\n"
-"endast 3-punktsläge: lägg inte alla tre i en linje "
-"(använd istället 2-punktsläge).\n"
+"endast 3-punktsläge: lägg inte alla tre i en linje (använd istället 2-"
+"punktsläge).\n"
 "Du kan ändra värdena för Z-yta och Z-djup senare med hjälp av textverktyget "
 "(3:e koordinater).\n"
 "Om det inte finns några orienteringspunkter i det aktuella lagret hämtas de "
 "från det övre lagret.\n"
 "Avgruppera inte orienteringspunkterna!\n"
 "Du kan välja dem genom att dubbelklicka för att gå in i gruppen eller genom "
-"Ctrl+klicka. Tryck nu på Tillämpa för att skapa kontrollpunkter "
-"(oberoende uppsättning för varje lager).\n"
+"Ctrl+klicka. Tryck nu på Tillämpa för att skapa kontrollpunkter (oberoende "
+"uppsättning för varje lager).\n"
 "      "
 
 #: ../share/extensions/other/gcodetools/gcodetools_orientation_points.inx:35
@@ -51207,9 +51226,9 @@ msgid ""
 "Gcodetools ver. 1.7\n"
 msgstr ""
 "\n"
-"Tillägget Gcodetools: konverterar banor till Gcode "
-"(med hjälp av cirkulär interpolation), gör förskjutningsbanor och graverar "
-"skarpa hörn med hjälp av koniska skärare.\n"
+"Tillägget Gcodetools: konverterar banor till Gcode (med hjälp av cirkulär "
+"interpolation), gör förskjutningsbanor och graverar skarpa hörn med hjälp av "
+"koniska skärare.\n"
 "Detta tillägg beräknar Gcode för banor med hjälp av cirkulär interpolation "
 "eller linjär rörelse när det behövs.\n"
 "\n"
@@ -52354,8 +52373,8 @@ msgid ""
 "prevent open paths. Set to 0.0 to omit command (default: 1.00)."
 msgstr ""
 "Avståndet i mm som kommer att klippas över startpunkten för banan för att "
-"förhindra öppna banor. Ställ in på 0,0 för att utelämna kommandot "
-"(standard: 1,00)."
+"förhindra öppna banor. Ställ in på 0,0 för att utelämna kommandot (standard: "
+"1,00)."
 
 #: ../share/extensions/plotter.inx:85
 msgid "Tool (knife) offset correction (mm):"
@@ -54691,12 +54710,12 @@ msgid ""
 "trace bitmaps and much more. We also aim to maintain a thriving user and "
 "developer community by using open, community-oriented development."
 msgstr ""
-"Inkscape har stöd för många avancerade SVG-funktioner "
-"(markörer, kloner, alfablandning etc.) och stor omsorg har lagts på att "
-"utforma ett strömlinjeformat gränssnitt. Det är mycket enkelt att redigera "
-"noder, utföra komplexa banoperationer, kalkera rasterbildar och mycket mer. "
-"Vi strävar också efter att upprätthålla en blomstrande användar- och "
-"utvecklargemenskap genom att använda öppen, gemenskapsorienterad utveckling."
+"Inkscape har stöd för många avancerade SVG-funktioner (markörer, kloner, "
+"alfablandning etc.) och stor omsorg har lagts på att utforma ett "
+"strömlinjeformat gränssnitt. Det är mycket enkelt att redigera noder, utföra "
+"komplexa banoperationer, kalkera rasterbildar och mycket mer. Vi strävar "
+"också efter att upprätthålla en blomstrande användar- och utvecklargemenskap "
+"genom att använda öppen, gemenskapsorienterad utveckling."
 
 #: ../org.inkscape.Inkscape.appdata.xml.in:48
 msgid "Editing a Flatpak Logo"
@@ -55226,6 +55245,9 @@ msgstr "Hälften av typsnittshöjden"
 #: ../share/ui/units.xml:184
 msgid "Percentage"
 msgstr "Procentsats"
+
+#~ msgid "_Height:"
+#~ msgstr "_Höjd:"
 
 #~ msgid "Theme decides"
 #~ msgstr "Temat bestämmer"
