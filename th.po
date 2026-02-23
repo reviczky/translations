@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-02-16 01:26+0000\n"
+"POT-Creation-Date: 2026-02-23 01:27+0000\n"
 "PO-Revision-Date: 2025-09-16 22:19+0700\n"
 "Last-Translator: Aefgh Threenine <aefgh39622@gmail.com>\n"
 "Language-Team: Thai\n"
@@ -2176,7 +2176,7 @@ msgstr "เส้นหยุด"
 #: ../src/extension/internal/filter/color.h:1403
 #: ../src/extension/internal/filter/color.h:1406
 #: ../src/ui/dialog/filter-effects-dialog.cpp:519
-#: ../share/ui/page-properties.glade:431 ../share/ui/pattern-edit.glade:494
+#: ../share/ui/page-properties.glade:431 ../share/ui/pattern-edit.glade:502
 #: ../share/ui/dialog-measure-tool-settings.ui:316
 #: ../share/ui/toolbar-node.ui:362 ../share/ui/toolbar-select.ui:354
 msgid "X"
@@ -9896,7 +9896,7 @@ msgstr "ย่อพาธที่เลือก"
 #: ../src/live_effects/lpe-sketch.cpp:35
 #: ../src/live_effects/lpe-transform_2pts.cpp:45
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1164
-#: ../share/ui/marker-popup.glade:315 ../share/ui/pattern-edit.glade:335
+#: ../share/ui/marker-popup.glade:315 ../share/ui/pattern-edit.glade:440
 #: ../share/ui/dash-selector.ui:33 ../share/ui/toolbar-gradient.ui:161
 #: ../share/ui/toolbar-measure.ui:293 ../share/ui/toolbar-spray.ui:345
 msgid "Offset"
@@ -10759,7 +10759,7 @@ msgstr "หมุนวัตถุที่เลือกตามองศา
 #: ../src/actions/actions-transform.cpp:145
 #: ../src/live_effects/lpe-measure-segments.cpp:84
 #: ../src/live_effects/lpe-sketch.cpp:55 ../share/ui/page-properties.glade:404
-#: ../share/ui/pattern-edit.glade:272 ../share/ui/toolbar-measure.ui:82
+#: ../share/ui/pattern-edit.glade:377 ../share/ui/toolbar-measure.ui:82
 #: ../share/ui/toolbar-pencil.ui:244 ../share/ui/toolbar-spray.ui:197
 #: ../share/extensions/interp_att_g.inx:10
 msgid "Scale"
@@ -11504,7 +11504,7 @@ msgstr "_A"
 #: ../src/extension/internal/filter/color.h:1404
 #: ../src/extension/internal/filter/color.h:1407
 #: ../src/ui/dialog/filter-effects-dialog.cpp:519
-#: ../share/ui/page-properties.glade:445 ../share/ui/pattern-edit.glade:508
+#: ../share/ui/page-properties.glade:445 ../share/ui/pattern-edit.glade:516
 #: ../share/ui/dialog-measure-tool-settings.ui:328
 #: ../share/ui/toolbar-node.ui:379 ../share/ui/toolbar-select.ui:371
 msgid "Y"
@@ -22540,7 +22540,7 @@ msgid "Linked Flowed Text"
 msgstr "ข้อความไหล"
 
 #: ../src/object/sp-flowtext.cpp:295 ../src/object/sp-text.cpp:361
-#: ../src/ui/tools/text-tool.cpp:1587
+#: ../src/ui/tools/text-tool.cpp:1590
 msgid " [truncated]"
 msgstr ""
 
@@ -23340,7 +23340,7 @@ msgstr ""
 msgid "<b>Nothing</b> was deleted."
 msgstr "<b>ไม่มีอะไร</b> ถูกลบ"
 
-#: ../src/selection-chemistry.cpp:379 ../src/ui/tools/text-tool.cpp:912
+#: ../src/selection-chemistry.cpp:379 ../src/ui/tools/text-tool.cpp:915
 #, fuzzy
 #| msgid "Delete"
 msgctxt "Undo"
@@ -24626,7 +24626,7 @@ msgstr ""
 msgid "No items found"
 msgstr "ไม่พบรายการ"
 
-#: ../src/ui/dialog/attrdialog.cpp:130 ../src/ui/tools/text-tool.cpp:1807
+#: ../src/ui/dialog/attrdialog.cpp:130 ../src/ui/tools/text-tool.cpp:1810
 #, fuzzy
 #| msgid "Type text"
 msgctxt "Undo"
@@ -25504,7 +25504,8 @@ msgstr "เลือกแฟ้มเพื่อนำเข้า"
 msgid "Convert"
 msgstr "เมตร"
 
-#: ../src/ui/dialog/color-item.cpp:429 ../src/ui/widget/paint-attribute.cpp:227
+#: ../src/ui/dialog/color-item.cpp:429 ../src/ui/dialog/fill-and-stroke.cpp:224
+#: ../src/ui/widget/paint-attribute.cpp:227
 #, fuzzy
 msgctxt "Undo"
 msgid "Delete swatch"
@@ -26338,7 +26339,7 @@ msgid "Spacing _Y:"
 msgstr "_ระยะห่างแกน Y:"
 
 #: ../src/ui/dialog/document-resources.cpp:175
-#: ../src/ui/widget/swatch-editor.cpp:436
+#: ../src/ui/widget/swatch-editor.cpp:437
 msgid "Export Color Palette"
 msgstr "ส่งออกจานสี"
 
@@ -26621,17 +26622,183 @@ msgctxt "take-input"
 msgid "..."
 msgstr "..."
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:52
+#: ../src/ui/dialog/fill-and-stroke.cpp:56
 msgid "_Fill"
 msgstr "สี_พื้น"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:53
+#: ../src/ui/dialog/fill-and-stroke.cpp:57
 msgid "Stroke _paint"
 msgstr "สีเ_ส้น"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:54
+#: ../src/ui/dialog/fill-and-stroke.cpp:58
 msgid "Stroke st_yle"
 msgstr "รูปแ_บบเส้น"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:94
+#: ../src/ui/widget/paint-selector.cpp:207
+#, fuzzy
+msgid "Recolor Selection"
+msgstr "ตัวเลือก"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:98
+#, fuzzy
+msgid "Recolor selection"
+msgstr "ตัวเลือก"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:123
+#: ../src/ui/widget/paint-attribute.cpp:393
+#: ../src/ui/widget/paint-attribute.cpp:405
+#, fuzzy
+msgctxt "Undo"
+msgid "Set pattern on fill"
+msgstr "สร้างการไล่ระดับสีในสีพื้น"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:123
+#: ../src/ui/widget/paint-attribute.cpp:393
+#: ../src/ui/widget/paint-attribute.cpp:405
+#, fuzzy
+msgctxt "Undo"
+msgid "Set pattern on stroke"
+msgstr "สร้างการไล่ระดับสีในสีพื้น"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:138
+#, fuzzy
+msgctxt "Undo"
+msgid "Set hatch on fill"
+msgstr "สร้างการไล่ระดับสีในสีพื้น"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:138
+#, fuzzy
+msgctxt "Undo"
+msgid "Set hatch on stroke"
+msgstr "สร้างการไล่ระดับสีในสีพื้น"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:154
+#: ../src/ui/widget/paint-attribute.cpp:417
+#, fuzzy
+msgctxt "Undo"
+msgid "Set gradient on fill"
+msgstr "สร้างการไล่ระดับสีในสีพื้น"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:154
+#: ../src/ui/widget/paint-attribute.cpp:417
+#, fuzzy
+msgctxt "Undo"
+msgid "Set gradient on stroke"
+msgstr "สร้างการไล่ระดับสีในสีพื้น"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:171
+#: ../src/ui/widget/paint-attribute.cpp:429
+#, fuzzy
+msgctxt "Undo"
+msgid "Set mesh on fill"
+msgstr "สร้างการไล่ระดับสีในสีพื้น"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:171
+#: ../src/ui/widget/paint-attribute.cpp:429
+#, fuzzy
+msgctxt "Undo"
+msgid "Set mesh on stroke"
+msgstr "สร้างการไล่ระดับสีในสีพื้น"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:198
+#: ../src/ui/dialog/fill-and-stroke.cpp:211
+#: ../src/ui/widget/paint-attribute.cpp:208
+#: ../src/ui/widget/paint-attribute.cpp:220
+#, fuzzy
+msgctxt "Undo"
+msgid "Set swatch on fill"
+msgstr "สร้างการไล่ระดับสีในสีพื้น"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:198
+#: ../src/ui/dialog/fill-and-stroke.cpp:211
+#: ../src/ui/widget/paint-attribute.cpp:208
+#: ../src/ui/widget/paint-attribute.cpp:220
+#, fuzzy
+msgctxt "Undo"
+msgid "Set swatch on stroke"
+msgstr "สร้างการไล่ระดับสีในสีพื้น"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:204
+#: ../src/ui/widget/paint-attribute.cpp:213
+#: ../src/ui/widget/swatch-selector.cpp:64
+#, fuzzy
+#| msgid "Change swatch color"
+msgctxt "Undo"
+msgid "Change swatch color"
+msgstr "เปลี่ยนสีในชุดสี"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:230
+#: ../src/ui/widget/paint-attribute.cpp:231
+#, fuzzy
+msgctxt "Undo"
+msgid "Rename swatch"
+msgstr "ตั้งค่า"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:246
+#: ../src/ui/widget/paint-attribute.cpp:376
+#, fuzzy
+msgctxt "Undo"
+msgid "Set fill color"
+msgstr "เลือกแฟ้มเพื่อนำเข้า"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:246
+#: ../src/ui/widget/paint-attribute.cpp:376
+#, fuzzy
+msgctxt "Undo"
+msgid "Set stroke color"
+msgstr "แปะสี"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:261
+#: ../src/ui/widget/paint-attribute.cpp:340
+#, fuzzy
+msgctxt "Undo"
+msgid "Change fill rule"
+msgstr "สร้างรูปก้นหอย"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:279
+#: ../src/ui/widget/paint-attribute.cpp:298
+#: ../src/ui/widget/selected-style.cpp:282
+#, fuzzy
+#| msgid "Remove fill"
+msgctxt "Undo"
+msgid "Remove fill"
+msgstr "ลบสีพื้นออก"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:279
+#: ../src/ui/widget/paint-attribute.cpp:298
+#: ../src/ui/widget/selected-style.cpp:290
+#, fuzzy
+msgctxt "Undo"
+msgid "Remove stroke"
+msgstr "แปะสี"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:289
+#: ../src/ui/widget/paint-attribute.cpp:490
+#: ../src/ui/widget/selected-style.cpp:298
+#, fuzzy
+msgctxt "Undo"
+msgid "Unset fill"
+msgstr "ลบสีพื้นออก"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:289
+#: ../src/ui/widget/paint-attribute.cpp:490
+#: ../src/ui/widget/selected-style.cpp:314
+#, fuzzy
+msgctxt "Undo"
+msgid "Unset stroke"
+msgstr " (เส้นวัตถุ)"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:312
+#: ../src/ui/dialog/fill-and-stroke.cpp:315
+#, fuzzy
+msgid "No object selected"
+msgstr "ไม่ได้เลือกเอกสาร"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:343
+#, fuzzy
+msgid "Multiple styles"
+msgstr "รูปแบบผสม"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:355
 #, fuzzy
@@ -33479,7 +33646,7 @@ msgid "AaBbCcIiPpQq12369$€¢?.;/()"
 msgstr "AaBbCcIiPpQq12369$€¢?.;/() วิญญูมุ่งรู้พิฆาตปื้นขี้ฝุ่นเลษฏุ"
 
 #: ../src/ui/dialog/text-edit.cpp:524 ../src/ui/dialog/text-edit.cpp:527
-#: ../src/ui/tools/text-tool.cpp:1431
+#: ../src/ui/tools/text-tool.cpp:1434
 #, fuzzy
 msgctxt "Undo"
 msgid "Set text style"
@@ -36867,7 +37034,7 @@ msgstr "<b>ข้อความไหล</b> (%d อักขระ)"
 msgid "Unicode (<b>Enter</b> to finish): %s: %s"
 msgstr "เลื่อน<b>ศูนย์กลาง</b> ไปยัง %s, %s"
 
-#: ../src/ui/tools/text-tool.cpp:351 ../src/ui/tools/text-tool.cpp:724
+#: ../src/ui/tools/text-tool.cpp:351 ../src/ui/tools/text-tool.cpp:727
 #, fuzzy
 msgid "Unicode (<b>Enter</b> to finish): "
 msgstr "เลื่อน<b>ศูนย์กลาง</b> ไปยัง %s, %s"
@@ -36908,115 +37075,115 @@ msgstr "กรอบมีขนาด<b>เล็กเกินไป</b>ส�
 msgid "Text spacing modification is not supported in SVG Flowtext"
 msgstr ""
 
-#: ../src/ui/tools/text-tool.cpp:709
+#: ../src/ui/tools/text-tool.cpp:712
 msgid "No-break space"
 msgstr ""
 
-#: ../src/ui/tools/text-tool.cpp:710
+#: ../src/ui/tools/text-tool.cpp:713
 #, fuzzy
 msgctxt "Undo"
 msgid "Insert no-break space"
 msgstr "ปิดพาธย่อย"
 
-#: ../src/ui/tools/text-tool.cpp:759
+#: ../src/ui/tools/text-tool.cpp:762
 #, fuzzy
 msgctxt "Undo"
 msgid "Make bold"
 msgstr "รูปหลายเหลี่ยม"
 
-#: ../src/ui/tools/text-tool.cpp:789
+#: ../src/ui/tools/text-tool.cpp:792
 #, fuzzy
 msgctxt "Undo"
 msgid "Make italic"
 msgstr "บานเย็น"
 
-#: ../src/ui/tools/text-tool.cpp:832
+#: ../src/ui/tools/text-tool.cpp:835
 #, fuzzy
 msgctxt "Undo"
 msgid "New line"
 msgstr "เรียงกึ่งกลาง"
 
-#: ../src/ui/tools/text-tool.cpp:874
+#: ../src/ui/tools/text-tool.cpp:877
 #, fuzzy
 msgctxt "Undo"
 msgid "Backspace"
 msgstr "_พื้นหลัง:"
 
-#: ../src/ui/tools/text-tool.cpp:927
+#: ../src/ui/tools/text-tool.cpp:930
 #, fuzzy
 msgctxt "Undo"
 msgid "Kern to the left"
 msgstr "ความยาว:"
 
-#: ../src/ui/tools/text-tool.cpp:954
+#: ../src/ui/tools/text-tool.cpp:957
 #, fuzzy
 #| msgid "Left to right"
 msgctxt "Undo"
 msgid "Kern to the right"
 msgstr "ซ้ายไปขวา"
 
-#: ../src/ui/tools/text-tool.cpp:981
+#: ../src/ui/tools/text-tool.cpp:984
 #, fuzzy
 msgctxt "Undo"
 msgid "Kern up"
 msgstr "_งานวาด"
 
-#: ../src/ui/tools/text-tool.cpp:1008
+#: ../src/ui/tools/text-tool.cpp:1011
 #, fuzzy
 msgctxt "Undo"
 msgid "Kern down"
 msgstr "_งานวาด"
 
-#: ../src/ui/tools/text-tool.cpp:1092
+#: ../src/ui/tools/text-tool.cpp:1095
 #, fuzzy
 msgctxt "Undo"
 msgid "Rotate counter-clockwise"
 msgstr "หมุนส่วนที่เลือก 90&#176; ทวนเข็มนาฬิกา"
 
-#: ../src/ui/tools/text-tool.cpp:1113
+#: ../src/ui/tools/text-tool.cpp:1116
 #, fuzzy
 msgctxt "Undo"
 msgid "Rotate clockwise"
 msgstr "หมุนโหนด"
 
-#: ../src/ui/tools/text-tool.cpp:1131
+#: ../src/ui/tools/text-tool.cpp:1134
 #, fuzzy
 msgctxt "Undo"
 msgid "Contract line spacing"
 msgstr "ระยะห่างบรรทัด:"
 
-#: ../src/ui/tools/text-tool.cpp:1138
+#: ../src/ui/tools/text-tool.cpp:1141
 #, fuzzy
 msgctxt "Undo"
 msgid "Contract letter spacing"
 msgstr "ระยะห่างบรรทัด:"
 
-#: ../src/ui/tools/text-tool.cpp:1157
+#: ../src/ui/tools/text-tool.cpp:1160
 #, fuzzy
 msgctxt "Undo"
 msgid "Expand line spacing"
 msgstr "ระยะห่างบรรทัด:"
 
-#: ../src/ui/tools/text-tool.cpp:1164
+#: ../src/ui/tools/text-tool.cpp:1167
 #, fuzzy
 msgctxt "Undo"
 msgid "Expand letter spacing"
 msgstr "ตั้งค่าระยะห่าง:"
 
-#: ../src/ui/tools/text-tool.cpp:1299
+#: ../src/ui/tools/text-tool.cpp:1302
 #, fuzzy
 msgctxt "Undo"
 msgid "Paste text"
 msgstr "วางรูปแบบ"
 
-#: ../src/ui/tools/text-tool.cpp:1584
+#: ../src/ui/tools/text-tool.cpp:1587
 #, fuzzy, c-format
 msgid "Type or edit text (%d character%s); <b>Enter</b> to start new line."
 msgid_plural ""
 "Type or edit text (%d characters%s); <b>Enter</b> to start new line."
 msgstr[0] "พิมพ์ข้อความ; กด <b>Enter</b> เพื่อขึ้นบรรทัดใหม่"
 
-#: ../src/ui/tools/text-tool.cpp:1585
+#: ../src/ui/tools/text-tool.cpp:1588
 #, fuzzy, c-format
 msgid ""
 "Type or edit flowed text (%d character%s); <b>Enter</b> to start new "
@@ -37026,7 +37193,7 @@ msgid_plural ""
 "paragraph."
 msgstr[0] "พิมพ์ข้อความไหล; กด <b>Enter</b> เพื่อขึ้นย่อหน้าใหม่"
 
-#: ../src/ui/tools/text-tool.cpp:1704 ../src/ui/tools/tool-data.cpp:58
+#: ../src/ui/tools/text-tool.cpp:1707 ../src/ui/tools/tool-data.cpp:58
 msgid ""
 "<b>Click</b> to select or create text, <b>drag</b> to create flowed text; "
 "then type."
@@ -38984,7 +39151,7 @@ msgid "Fill"
 msgstr "สีพื้น"
 
 #: ../src/ui/widget/paint-attribute.cpp:50 ../src/ui/widget/style-swatch.cpp:78
-#: ../src/ui/widget/style/paint-order.cpp:21 ../share/ui/pattern-edit.glade:551
+#: ../src/ui/widget/style/paint-order.cpp:21 ../share/ui/pattern-edit.glade:559
 #: ../share/extensions/frame.inx:22
 #: ../share/extensions/markers_strokepaint.inx:21
 msgid "Stroke"
@@ -39003,34 +39170,6 @@ msgstr "ซ่อนวัตถุ"
 msgctxt "Undo"
 msgid "Unhide object"
 msgstr "เลิกซ่อนวัตถุ"
-
-#: ../src/ui/widget/paint-attribute.cpp:208
-#: ../src/ui/widget/paint-attribute.cpp:220
-#, fuzzy
-msgctxt "Undo"
-msgid "Set swatch on fill"
-msgstr "สร้างการไล่ระดับสีในสีพื้น"
-
-#: ../src/ui/widget/paint-attribute.cpp:208
-#: ../src/ui/widget/paint-attribute.cpp:220
-#, fuzzy
-msgctxt "Undo"
-msgid "Set swatch on stroke"
-msgstr "สร้างการไล่ระดับสีในสีพื้น"
-
-#: ../src/ui/widget/paint-attribute.cpp:213
-#: ../src/ui/widget/swatch-selector.cpp:64
-#, fuzzy
-#| msgid "Change swatch color"
-msgctxt "Undo"
-msgid "Change swatch color"
-msgstr "เปลี่ยนสีในชุดสี"
-
-#: ../src/ui/widget/paint-attribute.cpp:231
-#, fuzzy
-msgctxt "Undo"
-msgid "Rename swatch"
-msgstr "ตั้งค่า"
 
 #: ../src/ui/widget/paint-attribute.cpp:263 ../share/ui/paint-inherit.ui:57
 #, fuzzy
@@ -39057,21 +39196,6 @@ msgstr "ความหนาของเส้น"
 msgid "No stroke"
 msgstr "ไม่วาดเส้น"
 
-#: ../src/ui/widget/paint-attribute.cpp:298
-#: ../src/ui/widget/selected-style.cpp:282
-#, fuzzy
-#| msgid "Remove fill"
-msgctxt "Undo"
-msgid "Remove fill"
-msgstr "ลบสีพื้นออก"
-
-#: ../src/ui/widget/paint-attribute.cpp:298
-#: ../src/ui/widget/selected-style.cpp:290
-#, fuzzy
-msgctxt "Undo"
-msgid "Remove stroke"
-msgstr "แปะสี"
-
 #: ../src/ui/widget/paint-attribute.cpp:329
 #, fuzzy
 msgctxt "Undo"
@@ -39084,62 +39208,6 @@ msgctxt "Undo"
 msgid "Set stroke opacity"
 msgstr "สีเ_ส้น"
 
-#: ../src/ui/widget/paint-attribute.cpp:340
-#, fuzzy
-msgctxt "Undo"
-msgid "Change fill rule"
-msgstr "สร้างรูปก้นหอย"
-
-#: ../src/ui/widget/paint-attribute.cpp:376
-#, fuzzy
-msgctxt "Undo"
-msgid "Set fill color"
-msgstr "เลือกแฟ้มเพื่อนำเข้า"
-
-#: ../src/ui/widget/paint-attribute.cpp:376
-#, fuzzy
-msgctxt "Undo"
-msgid "Set stroke color"
-msgstr "แปะสี"
-
-#: ../src/ui/widget/paint-attribute.cpp:393
-#: ../src/ui/widget/paint-attribute.cpp:405
-#, fuzzy
-msgctxt "Undo"
-msgid "Set pattern on fill"
-msgstr "สร้างการไล่ระดับสีในสีพื้น"
-
-#: ../src/ui/widget/paint-attribute.cpp:393
-#: ../src/ui/widget/paint-attribute.cpp:405
-#, fuzzy
-msgctxt "Undo"
-msgid "Set pattern on stroke"
-msgstr "สร้างการไล่ระดับสีในสีพื้น"
-
-#: ../src/ui/widget/paint-attribute.cpp:417
-#, fuzzy
-msgctxt "Undo"
-msgid "Set gradient on fill"
-msgstr "สร้างการไล่ระดับสีในสีพื้น"
-
-#: ../src/ui/widget/paint-attribute.cpp:417
-#, fuzzy
-msgctxt "Undo"
-msgid "Set gradient on stroke"
-msgstr "สร้างการไล่ระดับสีในสีพื้น"
-
-#: ../src/ui/widget/paint-attribute.cpp:429
-#, fuzzy
-msgctxt "Undo"
-msgid "Set mesh on fill"
-msgstr "สร้างการไล่ระดับสีในสีพื้น"
-
-#: ../src/ui/widget/paint-attribute.cpp:429
-#, fuzzy
-msgctxt "Undo"
-msgid "Set mesh on stroke"
-msgstr "สร้างการไล่ระดับสีในสีพื้น"
-
 #: ../src/ui/widget/paint-attribute.cpp:479
 #, fuzzy
 msgctxt "Undo"
@@ -39150,20 +39218,6 @@ msgstr "ลบสีพื้นออก"
 #, fuzzy
 msgctxt "Undo"
 msgid "Inherit stroke"
-msgstr " (เส้นวัตถุ)"
-
-#: ../src/ui/widget/paint-attribute.cpp:490
-#: ../src/ui/widget/selected-style.cpp:298
-#, fuzzy
-msgctxt "Undo"
-msgid "Unset fill"
-msgstr "ลบสีพื้นออก"
-
-#: ../src/ui/widget/paint-attribute.cpp:490
-#: ../src/ui/widget/selected-style.cpp:314
-#, fuzzy
-msgctxt "Undo"
-msgid "Unset stroke"
 msgstr " (เส้นวัตถุ)"
 
 #: ../src/ui/widget/paint-attribute.cpp:632
@@ -39280,11 +39334,6 @@ msgid ""
 "Fill is solid unless a subpath is counterdirectional (fill-rule: nonzero)"
 msgstr ""
 
-#: ../src/ui/widget/paint-selector.cpp:207
-#, fuzzy
-msgid "Recolor Selection"
-msgstr "ตัวเลือก"
-
 #: ../src/ui/widget/paint-selector.cpp:480
 msgid "<b>No objects</b>"
 msgstr "<b>ไม่มีวัตถุ</b>"
@@ -39317,13 +39366,13 @@ msgstr "ใช้<b>เครื่องมือแมช</b>เพื่อ�
 msgid "<b>Mesh fill</b>"
 msgstr "<b>สีพื้นเมช</b>"
 
-#: ../src/ui/widget/paint-selector.cpp:1030
+#: ../src/ui/widget/paint-selector.cpp:1031
 #, fuzzy
 #| msgid "Objects to Pattern"
 msgid "Recolor Pattern"
 msgstr "วัตถุไปเป็นลวดลาย"
 
-#: ../src/ui/widget/paint-selector.cpp:1176
+#: ../src/ui/widget/paint-selector.cpp:1177
 msgid "<b>Swatch fill</b>"
 msgstr "<b>สีพื้นชุดสี</b>"
 
@@ -39382,7 +39431,38 @@ msgctxt "Paint type"
 msgid "None"
 msgstr "ไม่มี"
 
-#: ../src/ui/widget/pattern-editor.cpp:78
+#: ../src/ui/widget/paint-switch.cpp:362
+#, fuzzy
+#| msgid "Color Matrix"
+msgid "Color Map"
+msgstr "เมทริกซ์สี"
+
+#: ../src/ui/widget/paint-switch.cpp:362 ../share/ui/paint-switch.ui:42
+#, fuzzy
+msgid "Show color map"
+msgstr "คัดลอกสี"
+
+#: ../src/ui/widget/paint-switch.cpp:366 ../share/ui/widget-recolor.ui:139
+#, fuzzy
+msgid "Color Wheel"
+msgstr "สี:"
+
+#: ../src/ui/widget/paint-switch.cpp:366 ../share/ui/paint-switch.ui:49
+#, fuzzy
+msgid "Show color wheel"
+msgstr "คัดลอกสี"
+
+#: ../src/ui/widget/paint-switch.cpp:370
+#, fuzzy
+msgid "Only Sliders"
+msgstr "มุม"
+
+#: ../src/ui/widget/paint-switch.cpp:370 ../share/ui/paint-switch.ui:57
+#, fuzzy
+msgid "Show color sliders only"
+msgstr "คัดลอกสี"
+
+#: ../src/ui/widget/pattern-editor.cpp:84
 msgid "Pattern color"
 msgstr "สีลวดลาย"
 
@@ -40138,21 +40218,21 @@ msgstr "ลบชั้นภาพ"
 msgid "The content of the shape"
 msgstr "แนวการวางหน้า:"
 
-#: ../src/ui/widget/swatch-editor.cpp:53
+#: ../src/ui/widget/swatch-editor.cpp:54
 #, fuzzy
 #| msgid "Removed unused swatches"
 msgctxt "Undo"
 msgid "Removed unused swatches"
 msgstr "ลบชุดสีที่ไม่ได้ใช้ออก"
 
-#: ../src/ui/widget/swatch-editor.cpp:417
+#: ../src/ui/widget/swatch-editor.cpp:418
 #, fuzzy
 #| msgid "Import swatches"
 msgctxt "Undo"
 msgid "Import swatches"
 msgstr "นำเข้าชุดสี"
 
-#: ../src/ui/widget/swatch-editor.cpp:447
+#: ../src/ui/widget/swatch-editor.cpp:448
 msgid "Inkscape swatch list"
 msgstr "รายชื่อชุดสีใน Inkscape"
 
@@ -42528,18 +42608,18 @@ msgstr "มุม"
 
 #: ../share/ui/marker-popup.glade:301 ../share/ui/object-attributes.glade:117
 #: ../share/ui/object-attributes.glade:130
-#: ../share/ui/object-attributes.glade:979 ../share/ui/pattern-edit.glade:319
+#: ../share/ui/object-attributes.glade:979 ../share/ui/pattern-edit.glade:424
 #: ../share/ui/statusbar.ui:166
 msgid "°"
 msgstr ""
 
-#: ../share/ui/marker-popup.glade:325 ../share/ui/pattern-edit.glade:344
+#: ../share/ui/marker-popup.glade:325 ../share/ui/pattern-edit.glade:449
 #, fuzzy
 msgctxt "Offset X"
 msgid "X"
 msgstr "X"
 
-#: ../share/ui/marker-popup.glade:337 ../share/ui/pattern-edit.glade:356
+#: ../share/ui/marker-popup.glade:337 ../share/ui/pattern-edit.glade:461
 #, fuzzy
 msgctxt "Offset Y"
 msgid "Y"
@@ -42754,7 +42834,7 @@ msgstr "ระ_ยะห่างแกน X:"
 msgid "Kerning"
 msgstr "_งานวาด"
 
-#: ../share/ui/object-attributes.glade:848 ../share/ui/pattern-edit.glade:309
+#: ../share/ui/object-attributes.glade:848 ../share/ui/pattern-edit.glade:414
 #: ../share/ui/toolbar-spray.ui:176
 #, fuzzy
 msgid "Rotation"
@@ -42992,43 +43072,43 @@ msgstr "ขนาดอักษร:"
 msgid "Pattern fill"
 msgstr "การเติมด้วยลวดลาย"
 
-#: ../share/ui/pattern-edit.glade:281
-#, fuzzy
-msgctxt "Scale X"
-msgid "X"
-msgstr "X"
-
-#: ../share/ui/pattern-edit.glade:294
-#, fuzzy
-msgctxt "Scale Y"
-msgid "Y"
-msgstr "Y:"
-
-#. A gap between pattern tiles
-#: ../share/ui/pattern-edit.glade:369
-#, fuzzy
-msgctxt "pattern tile gap"
-msgid "Gap"
-msgstr "จัดกลุ่ม"
-
-#: ../share/ui/pattern-edit.glade:399
+#: ../share/ui/pattern-edit.glade:298
 #, fuzzy
 msgid "Apply color to the current pattern"
 msgstr "ลดชั้นภาพปัจจุบันลงไปด้านหลัง"
 
-#: ../share/ui/pattern-edit.glade:441
+#: ../share/ui/pattern-edit.glade:340
 msgid ""
 "You can change Scale, Position and Rotation of this pattern by dragging "
 "handles on canvas."
 msgstr ""
 
 #. This is a hint that shows up when pattern name is blank
-#: ../share/ui/pattern-edit.glade:460
+#: ../share/ui/pattern-edit.glade:359
 #, fuzzy
 msgid "name"
 msgstr "เ_ปลี่ยนชื่อ"
 
-#: ../share/ui/pattern-edit.glade:530
+#: ../share/ui/pattern-edit.glade:386
+#, fuzzy
+msgctxt "Scale X"
+msgid "X"
+msgstr "X"
+
+#: ../share/ui/pattern-edit.glade:399
+#, fuzzy
+msgctxt "Scale Y"
+msgid "Y"
+msgstr "Y:"
+
+#. A gap between pattern tiles
+#: ../share/ui/pattern-edit.glade:474
+#, fuzzy
+msgctxt "pattern tile gap"
+msgid "Gap"
+msgstr "จัดกลุ่ม"
+
+#: ../share/ui/pattern-edit.glade:538
 msgid "Pitch"
 msgstr ""
 
@@ -44250,20 +44330,10 @@ msgstr "%"
 msgid "Set path fill rule"
 msgstr "แปะสี"
 
-#: ../share/ui/paint-switch.ui:42
+#: ../share/ui/paint-switch.ui:75
 #, fuzzy
-msgid "Show color map"
-msgstr "คัดลอกสี"
-
-#: ../share/ui/paint-switch.ui:49
-#, fuzzy
-msgid "Show color wheel"
-msgstr "คัดลอกสี"
-
-#: ../share/ui/paint-switch.ui:57
-#, fuzzy
-msgid "Show color sliders only"
-msgstr "คัดลอกสี"
+msgid "Color Pickers"
+msgstr "สี:"
 
 #: ../share/ui/statusbar.ui:75
 msgid ""
@@ -45833,11 +45903,6 @@ msgstr "ขยา_ย 2:1"
 #, fuzzy
 msgid "Color List"
 msgstr "สีของเงา"
-
-#: ../share/ui/widget-recolor.ui:139
-#, fuzzy
-msgid "Color Wheel"
-msgstr "สี:"
 
 #: ../share/ui/widget-recolor.ui:159
 #, fuzzy
@@ -58230,10 +58295,6 @@ msgstr "เปอร์เซ็นต์"
 #, c-format
 #~ msgid "Could not export to filename %s.\n"
 #~ msgstr "ไม่สามารถส่งออกเป็นชื่อแฟ้ม %s\n"
-
-#, fuzzy
-#~ msgid "No effect selected"
-#~ msgstr "ไม่ได้เลือกเอกสาร"
 
 #, fuzzy
 #~ msgid "Flood Color:"

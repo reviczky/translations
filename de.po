@@ -26,7 +26,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-02-16 01:26+0000\n"
+"POT-Creation-Date: 2026-02-23 01:27+0000\n"
 "PO-Revision-Date: 2025-12-14 02:55+0000\n"
 "Last-Translator: Maren Hachmann "
 "<moini@users.noreply.translate.inkscape.org>\n"
@@ -2223,7 +2223,7 @@ msgstr "Senkrechter Strich"
 #: ../src/extension/internal/filter/color.h:1403
 #: ../src/extension/internal/filter/color.h:1406
 #: ../src/ui/dialog/filter-effects-dialog.cpp:519
-#: ../share/ui/page-properties.glade:431 ../share/ui/pattern-edit.glade:494
+#: ../share/ui/page-properties.glade:431 ../share/ui/pattern-edit.glade:502
 #: ../share/ui/dialog-measure-tool-settings.ui:316
 #: ../share/ui/toolbar-node.ui:362 ../share/ui/toolbar-select.ui:354
 msgid "X"
@@ -10006,7 +10006,7 @@ msgstr "Gewählte Pfade schrumpfen"
 #: ../src/live_effects/lpe-sketch.cpp:35
 #: ../src/live_effects/lpe-transform_2pts.cpp:45
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1164
-#: ../share/ui/marker-popup.glade:315 ../share/ui/pattern-edit.glade:335
+#: ../share/ui/marker-popup.glade:315 ../share/ui/pattern-edit.glade:440
 #: ../share/ui/dash-selector.ui:33 ../share/ui/toolbar-gradient.ui:161
 #: ../share/ui/toolbar-measure.ui:293 ../share/ui/toolbar-spray.ui:345
 msgid "Offset"
@@ -10908,7 +10908,7 @@ msgstr "Gewählte Objekte drehen (°)"
 #: ../src/actions/actions-transform.cpp:145
 #: ../src/live_effects/lpe-measure-segments.cpp:84
 #: ../src/live_effects/lpe-sketch.cpp:55 ../share/ui/page-properties.glade:404
-#: ../share/ui/pattern-edit.glade:272 ../share/ui/toolbar-measure.ui:82
+#: ../share/ui/pattern-edit.glade:377 ../share/ui/toolbar-measure.ui:82
 #: ../share/ui/toolbar-pencil.ui:244 ../share/ui/toolbar-spray.ui:197
 #: ../share/extensions/interp_att_g.inx:10
 msgid "Scale"
@@ -11766,7 +11766,7 @@ msgstr "_A:"
 #: ../src/extension/internal/filter/color.h:1404
 #: ../src/extension/internal/filter/color.h:1407
 #: ../src/ui/dialog/filter-effects-dialog.cpp:519
-#: ../share/ui/page-properties.glade:445 ../share/ui/pattern-edit.glade:508
+#: ../share/ui/page-properties.glade:445 ../share/ui/pattern-edit.glade:516
 #: ../share/ui/dialog-measure-tool-settings.ui:328
 #: ../share/ui/toolbar-node.ui:379 ../share/ui/toolbar-select.ui:371
 msgid "Y"
@@ -22496,7 +22496,7 @@ msgid "Linked Flowed Text"
 msgstr "Verknüpfter Fließtext"
 
 #: ../src/object/sp-flowtext.cpp:295 ../src/object/sp-text.cpp:361
-#: ../src/ui/tools/text-tool.cpp:1587
+#: ../src/ui/tools/text-tool.cpp:1590
 msgid " [truncated]"
 msgstr " [abgeschnitten]"
 
@@ -23297,7 +23297,7 @@ msgstr "XML-Fragment für den RDF-Abschnitt „Lizenz“"
 msgid "<b>Nothing</b> was deleted."
 msgstr "Es wurde <b>nichts</b> gelöscht."
 
-#: ../src/selection-chemistry.cpp:379 ../src/ui/tools/text-tool.cpp:912
+#: ../src/selection-chemistry.cpp:379 ../src/ui/tools/text-tool.cpp:915
 #, fuzzy
 #| msgid "Delete"
 msgctxt "Undo"
@@ -24647,7 +24647,7 @@ msgstr ""
 msgid "No items found"
 msgstr "Keine Objekte gefunden"
 
-#: ../src/ui/dialog/attrdialog.cpp:130 ../src/ui/tools/text-tool.cpp:1807
+#: ../src/ui/dialog/attrdialog.cpp:130 ../src/ui/tools/text-tool.cpp:1810
 #, fuzzy
 #| msgid "Type text"
 msgctxt "Undo"
@@ -25556,7 +25556,8 @@ msgstr "Farbe anheften"
 msgid "Convert"
 msgstr "Konvertieren"
 
-#: ../src/ui/dialog/color-item.cpp:429 ../src/ui/widget/paint-attribute.cpp:227
+#: ../src/ui/dialog/color-item.cpp:429 ../src/ui/dialog/fill-and-stroke.cpp:224
+#: ../src/ui/widget/paint-attribute.cpp:227
 #, fuzzy
 #| msgid "Delete swatch"
 msgctxt "Undo"
@@ -26400,7 +26401,7 @@ msgid "Spacing _Y:"
 msgstr "Abstand _Y:"
 
 #: ../src/ui/dialog/document-resources.cpp:175
-#: ../src/ui/widget/swatch-editor.cpp:436
+#: ../src/ui/widget/swatch-editor.cpp:437
 msgid "Export Color Palette"
 msgstr "Farbpalette exportieren"
 
@@ -26692,17 +26693,204 @@ msgctxt "take-input"
 msgid "..."
 msgstr "…"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:52
+#: ../src/ui/dialog/fill-and-stroke.cpp:56
 msgid "_Fill"
 msgstr "_Füllung"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:53
+#: ../src/ui/dialog/fill-and-stroke.cpp:57
 msgid "Stroke _paint"
 msgstr "_Farbe der Kontur"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:54
+#: ../src/ui/dialog/fill-and-stroke.cpp:58
 msgid "Stroke st_yle"
 msgstr "_Muster der Kontur"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:94
+#: ../src/ui/widget/paint-selector.cpp:207
+#, fuzzy
+#| msgid "Color Selector"
+msgid "Recolor Selection"
+msgstr "Farbwähler"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:98
+#, fuzzy
+#| msgid "Color Selector"
+msgid "Recolor selection"
+msgstr "Farbwähler"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:123
+#: ../src/ui/widget/paint-attribute.cpp:393
+#: ../src/ui/widget/paint-attribute.cpp:405
+#, fuzzy
+#| msgid "Set pattern on fill"
+msgctxt "Undo"
+msgid "Set pattern on fill"
+msgstr "Muster für die Füllung setzen"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:123
+#: ../src/ui/widget/paint-attribute.cpp:393
+#: ../src/ui/widget/paint-attribute.cpp:405
+#, fuzzy
+#| msgid "Set pattern on stroke"
+msgctxt "Undo"
+msgid "Set pattern on stroke"
+msgstr "Muster für die Kontur setzen"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:138
+#, fuzzy
+#| msgid "Set mesh on fill"
+msgctxt "Undo"
+msgid "Set hatch on fill"
+msgstr "Verlaufsgitter für die Füllung setzen"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:138
+#, fuzzy
+#| msgid "Set mesh on stroke"
+msgctxt "Undo"
+msgid "Set hatch on stroke"
+msgstr "Verlaufsgitter für die Kontur setzen"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:154
+#: ../src/ui/widget/paint-attribute.cpp:417
+#, fuzzy
+#| msgid "Set gradient on fill"
+msgctxt "Undo"
+msgid "Set gradient on fill"
+msgstr "Farbverlauf für die Füllung setzen"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:154
+#: ../src/ui/widget/paint-attribute.cpp:417
+#, fuzzy
+#| msgid "Set gradient on stroke"
+msgctxt "Undo"
+msgid "Set gradient on stroke"
+msgstr "Farbverlauf für die Kontur setzen"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:171
+#: ../src/ui/widget/paint-attribute.cpp:429
+#, fuzzy
+#| msgid "Set mesh on fill"
+msgctxt "Undo"
+msgid "Set mesh on fill"
+msgstr "Verlaufsgitter für die Füllung setzen"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:171
+#: ../src/ui/widget/paint-attribute.cpp:429
+#, fuzzy
+#| msgid "Set mesh on stroke"
+msgctxt "Undo"
+msgid "Set mesh on stroke"
+msgstr "Verlaufsgitter für die Kontur setzen"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:198
+#: ../src/ui/dialog/fill-and-stroke.cpp:211
+#: ../src/ui/widget/paint-attribute.cpp:208
+#: ../src/ui/widget/paint-attribute.cpp:220
+#, fuzzy
+#| msgid "Set mesh on fill"
+msgctxt "Undo"
+msgid "Set swatch on fill"
+msgstr "Verlaufsgitter für die Füllung setzen"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:198
+#: ../src/ui/dialog/fill-and-stroke.cpp:211
+#: ../src/ui/widget/paint-attribute.cpp:208
+#: ../src/ui/widget/paint-attribute.cpp:220
+#, fuzzy
+#| msgid "Set mesh on stroke"
+msgctxt "Undo"
+msgid "Set swatch on stroke"
+msgstr "Verlaufsgitter für die Kontur setzen"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:204
+#: ../src/ui/widget/paint-attribute.cpp:213
+#: ../src/ui/widget/swatch-selector.cpp:64
+#, fuzzy
+#| msgid "Change swatch color"
+msgctxt "Undo"
+msgid "Change swatch color"
+msgstr "Farbmuster-Farbe ändern"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:230
+#: ../src/ui/widget/paint-attribute.cpp:231
+#, fuzzy
+#| msgid "Pin swatch"
+msgctxt "Undo"
+msgid "Rename swatch"
+msgstr "Farbe anheften"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:246
+#: ../src/ui/widget/paint-attribute.cpp:376
+#, fuzzy
+#| msgid "Set fill color"
+msgctxt "Undo"
+msgid "Set fill color"
+msgstr "Füllungsfarbe setzen"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:246
+#: ../src/ui/widget/paint-attribute.cpp:376
+#, fuzzy
+#| msgid "Set stroke color"
+msgctxt "Undo"
+msgid "Set stroke color"
+msgstr "Farbe der Kontur setzen"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:261
+#: ../src/ui/widget/paint-attribute.cpp:340
+#, fuzzy
+#| msgid "Change fill rule"
+msgctxt "Undo"
+msgid "Change fill rule"
+msgstr "Füllungsregel ändern"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:279
+#: ../src/ui/widget/paint-attribute.cpp:298
+#: ../src/ui/widget/selected-style.cpp:282
+#, fuzzy
+#| msgid "Remove fill"
+msgctxt "Undo"
+msgid "Remove fill"
+msgstr "Füllung entfernen"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:279
+#: ../src/ui/widget/paint-attribute.cpp:298
+#: ../src/ui/widget/selected-style.cpp:290
+#, fuzzy
+#| msgid "Remove stroke"
+msgctxt "Undo"
+msgid "Remove stroke"
+msgstr "Kontur entfernen"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:289
+#: ../src/ui/widget/paint-attribute.cpp:490
+#: ../src/ui/widget/selected-style.cpp:298
+#, fuzzy
+#| msgid "Unset fill"
+msgctxt "Undo"
+msgid "Unset fill"
+msgstr "Füllung aufheben"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:289
+#: ../src/ui/widget/paint-attribute.cpp:490
+#: ../src/ui/widget/selected-style.cpp:314
+#, fuzzy
+#| msgid "Unset stroke"
+msgctxt "Undo"
+msgid "Unset stroke"
+msgstr "Kontur aufheben"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:312
+#: ../src/ui/dialog/fill-and-stroke.cpp:315
+#, fuzzy
+#| msgid "No effect selected"
+msgid "No object selected"
+msgstr "Kein Effekt gewählt"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:343
+#, fuzzy
+#| msgid "Multiple stops"
+msgid "Multiple styles"
+msgstr "Mehrere Zwischenfarben"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:355
 msgid "Select color"
@@ -33716,7 +33904,7 @@ msgid "AaBbCcIiPpQq12369$€¢?.;/()"
 msgstr "AaBbCcIiPpQqÜü12369$€ß?.;/()"
 
 #: ../src/ui/dialog/text-edit.cpp:524 ../src/ui/dialog/text-edit.cpp:527
-#: ../src/ui/tools/text-tool.cpp:1431
+#: ../src/ui/tools/text-tool.cpp:1434
 #, fuzzy
 #| msgid "Set text style"
 msgctxt "Undo"
@@ -37305,7 +37493,7 @@ msgstr "Unicode-Zeichen einfügen"
 msgid "Unicode (<b>Enter</b> to finish): %s: %s"
 msgstr "Unicode (<b>Eingabe</b> zum Abschliessen): %s: %s"
 
-#: ../src/ui/tools/text-tool.cpp:351 ../src/ui/tools/text-tool.cpp:724
+#: ../src/ui/tools/text-tool.cpp:351 ../src/ui/tools/text-tool.cpp:727
 msgid "Unicode (<b>Enter</b> to finish): "
 msgstr "Unicode (<b>Eingabe</b> zum Abschliessen): "
 
@@ -37351,123 +37539,123 @@ msgstr ""
 msgid "Text spacing modification is not supported in SVG Flowtext"
 msgstr ""
 
-#: ../src/ui/tools/text-tool.cpp:709
+#: ../src/ui/tools/text-tool.cpp:712
 msgid "No-break space"
 msgstr "Untrennbares Leerzeichen"
 
-#: ../src/ui/tools/text-tool.cpp:710
+#: ../src/ui/tools/text-tool.cpp:713
 #, fuzzy
 #| msgid "Insert no-break space"
 msgctxt "Undo"
 msgid "Insert no-break space"
 msgstr "Untrennbares Leerzeichen einfügen"
 
-#: ../src/ui/tools/text-tool.cpp:759
+#: ../src/ui/tools/text-tool.cpp:762
 #, fuzzy
 #| msgid "Make bold"
 msgctxt "Undo"
 msgid "Make bold"
 msgstr "Fett"
 
-#: ../src/ui/tools/text-tool.cpp:789
+#: ../src/ui/tools/text-tool.cpp:792
 #, fuzzy
 #| msgid "Make italic"
 msgctxt "Undo"
 msgid "Make italic"
 msgstr "Kursiv"
 
-#: ../src/ui/tools/text-tool.cpp:832
+#: ../src/ui/tools/text-tool.cpp:835
 #, fuzzy
 #| msgid "New line"
 msgctxt "Undo"
 msgid "New line"
 msgstr "Neue Zeile"
 
-#: ../src/ui/tools/text-tool.cpp:874
+#: ../src/ui/tools/text-tool.cpp:877
 #, fuzzy
 #| msgid "Backspace"
 msgctxt "Undo"
 msgid "Backspace"
 msgstr "Rückschritt"
 
-#: ../src/ui/tools/text-tool.cpp:927
+#: ../src/ui/tools/text-tool.cpp:930
 #, fuzzy
 #| msgid "Kern to the left"
 msgctxt "Undo"
 msgid "Kern to the left"
 msgstr "Unterschneidung nach links"
 
-#: ../src/ui/tools/text-tool.cpp:954
+#: ../src/ui/tools/text-tool.cpp:957
 #, fuzzy
 #| msgid "Kern to the right"
 msgctxt "Undo"
 msgid "Kern to the right"
 msgstr "Unterschneidung nach rechts"
 
-#: ../src/ui/tools/text-tool.cpp:981
+#: ../src/ui/tools/text-tool.cpp:984
 #, fuzzy
 #| msgid "Kern up"
 msgctxt "Undo"
 msgid "Kern up"
 msgstr "Unterschneidung nach oben"
 
-#: ../src/ui/tools/text-tool.cpp:1008
+#: ../src/ui/tools/text-tool.cpp:1011
 #, fuzzy
 #| msgid "Kern down"
 msgctxt "Undo"
 msgid "Kern down"
 msgstr "Unterschneidung nach unten"
 
-#: ../src/ui/tools/text-tool.cpp:1092
+#: ../src/ui/tools/text-tool.cpp:1095
 #, fuzzy
 #| msgid "Rotate counterclockwise"
 msgctxt "Undo"
 msgid "Rotate counter-clockwise"
 msgstr "Entgegen Uhrzeigersinn drehen"
 
-#: ../src/ui/tools/text-tool.cpp:1113
+#: ../src/ui/tools/text-tool.cpp:1116
 #, fuzzy
 #| msgid "Rotate clockwise"
 msgctxt "Undo"
 msgid "Rotate clockwise"
 msgstr "Im Uhrzeigersinn drehen"
 
-#: ../src/ui/tools/text-tool.cpp:1131
+#: ../src/ui/tools/text-tool.cpp:1134
 #, fuzzy
 #| msgid "Contract line spacing"
 msgctxt "Undo"
 msgid "Contract line spacing"
 msgstr "Zeilenabstand vermindern"
 
-#: ../src/ui/tools/text-tool.cpp:1138
+#: ../src/ui/tools/text-tool.cpp:1141
 #, fuzzy
 #| msgid "Contract letter spacing"
 msgctxt "Undo"
 msgid "Contract letter spacing"
 msgstr "Zeichenabstand vermindern"
 
-#: ../src/ui/tools/text-tool.cpp:1157
+#: ../src/ui/tools/text-tool.cpp:1160
 #, fuzzy
 #| msgid "Expand line spacing"
 msgctxt "Undo"
 msgid "Expand line spacing"
 msgstr "Zeilenabstand vergrößern"
 
-#: ../src/ui/tools/text-tool.cpp:1164
+#: ../src/ui/tools/text-tool.cpp:1167
 #, fuzzy
 #| msgid "Expand letter spacing"
 msgctxt "Undo"
 msgid "Expand letter spacing"
 msgstr "Zeichenabstand vergrößern"
 
-#: ../src/ui/tools/text-tool.cpp:1299
+#: ../src/ui/tools/text-tool.cpp:1302
 #, fuzzy
 #| msgid "Paste text"
 msgctxt "Undo"
 msgid "Paste text"
 msgstr "Text einfügen"
 
-#: ../src/ui/tools/text-tool.cpp:1584
+#: ../src/ui/tools/text-tool.cpp:1587
 #, c-format
 msgid "Type or edit text (%d character%s); <b>Enter</b> to start new line."
 msgid_plural ""
@@ -37479,7 +37667,7 @@ msgstr[1] ""
 "Text eintippen oder bearbeiten (%d Zeichen%s); <b>Eingabe</b>, um eine neue "
 "Zeile zu beginnen."
 
-#: ../src/ui/tools/text-tool.cpp:1585
+#: ../src/ui/tools/text-tool.cpp:1588
 #, c-format
 msgid ""
 "Type or edit flowed text (%d character%s); <b>Enter</b> to start new "
@@ -37494,7 +37682,7 @@ msgstr[1] ""
 "Fließtext schreiben (%d Zeichen%s); <b>Eingabe</b>, um einen neuen Absatz zu "
 "beginnen."
 
-#: ../src/ui/tools/text-tool.cpp:1704 ../src/ui/tools/tool-data.cpp:58
+#: ../src/ui/tools/text-tool.cpp:1707 ../src/ui/tools/tool-data.cpp:58
 msgid ""
 "<b>Click</b> to select or create text, <b>drag</b> to create flowed text; "
 "then type."
@@ -39459,7 +39647,7 @@ msgid "Fill"
 msgstr "Füllung"
 
 #: ../src/ui/widget/paint-attribute.cpp:50 ../src/ui/widget/style-swatch.cpp:78
-#: ../src/ui/widget/style/paint-order.cpp:21 ../share/ui/pattern-edit.glade:551
+#: ../src/ui/widget/style/paint-order.cpp:21 ../share/ui/pattern-edit.glade:559
 #: ../share/extensions/frame.inx:22
 #: ../share/extensions/markers_strokepaint.inx:21
 msgid "Stroke"
@@ -39478,37 +39666,6 @@ msgstr "Objekte ausblenden"
 msgctxt "Undo"
 msgid "Unhide object"
 msgstr "Ausgeblendete Objekte anzeigen"
-
-#: ../src/ui/widget/paint-attribute.cpp:208
-#: ../src/ui/widget/paint-attribute.cpp:220
-#, fuzzy
-#| msgid "Set mesh on fill"
-msgctxt "Undo"
-msgid "Set swatch on fill"
-msgstr "Verlaufsgitter für die Füllung setzen"
-
-#: ../src/ui/widget/paint-attribute.cpp:208
-#: ../src/ui/widget/paint-attribute.cpp:220
-#, fuzzy
-#| msgid "Set mesh on stroke"
-msgctxt "Undo"
-msgid "Set swatch on stroke"
-msgstr "Verlaufsgitter für die Kontur setzen"
-
-#: ../src/ui/widget/paint-attribute.cpp:213
-#: ../src/ui/widget/swatch-selector.cpp:64
-#, fuzzy
-#| msgid "Change swatch color"
-msgctxt "Undo"
-msgid "Change swatch color"
-msgstr "Farbmuster-Farbe ändern"
-
-#: ../src/ui/widget/paint-attribute.cpp:231
-#, fuzzy
-#| msgid "Pin swatch"
-msgctxt "Undo"
-msgid "Rename swatch"
-msgstr "Farbe anheften"
 
 #: ../src/ui/widget/paint-attribute.cpp:263 ../share/ui/paint-inherit.ui:57
 #, fuzzy
@@ -39541,22 +39698,6 @@ msgstr "Zwischenfarbe hinzufügen"
 msgid "No stroke"
 msgstr "Keine Kontur"
 
-#: ../src/ui/widget/paint-attribute.cpp:298
-#: ../src/ui/widget/selected-style.cpp:282
-#, fuzzy
-#| msgid "Remove fill"
-msgctxt "Undo"
-msgid "Remove fill"
-msgstr "Füllung entfernen"
-
-#: ../src/ui/widget/paint-attribute.cpp:298
-#: ../src/ui/widget/selected-style.cpp:290
-#, fuzzy
-#| msgid "Remove stroke"
-msgctxt "Undo"
-msgid "Remove stroke"
-msgstr "Kontur entfernen"
-
 #: ../src/ui/widget/paint-attribute.cpp:329
 #, fuzzy
 #| msgid "Fill opacity:"
@@ -39571,71 +39712,6 @@ msgctxt "Undo"
 msgid "Set stroke opacity"
 msgstr "Deckkraft der Kontur:"
 
-#: ../src/ui/widget/paint-attribute.cpp:340
-#, fuzzy
-#| msgid "Change fill rule"
-msgctxt "Undo"
-msgid "Change fill rule"
-msgstr "Füllungsregel ändern"
-
-#: ../src/ui/widget/paint-attribute.cpp:376
-#, fuzzy
-#| msgid "Set fill color"
-msgctxt "Undo"
-msgid "Set fill color"
-msgstr "Füllungsfarbe setzen"
-
-#: ../src/ui/widget/paint-attribute.cpp:376
-#, fuzzy
-#| msgid "Set stroke color"
-msgctxt "Undo"
-msgid "Set stroke color"
-msgstr "Farbe der Kontur setzen"
-
-#: ../src/ui/widget/paint-attribute.cpp:393
-#: ../src/ui/widget/paint-attribute.cpp:405
-#, fuzzy
-#| msgid "Set pattern on fill"
-msgctxt "Undo"
-msgid "Set pattern on fill"
-msgstr "Muster für die Füllung setzen"
-
-#: ../src/ui/widget/paint-attribute.cpp:393
-#: ../src/ui/widget/paint-attribute.cpp:405
-#, fuzzy
-#| msgid "Set pattern on stroke"
-msgctxt "Undo"
-msgid "Set pattern on stroke"
-msgstr "Muster für die Kontur setzen"
-
-#: ../src/ui/widget/paint-attribute.cpp:417
-#, fuzzy
-#| msgid "Set gradient on fill"
-msgctxt "Undo"
-msgid "Set gradient on fill"
-msgstr "Farbverlauf für die Füllung setzen"
-
-#: ../src/ui/widget/paint-attribute.cpp:417
-#, fuzzy
-#| msgid "Set gradient on stroke"
-msgctxt "Undo"
-msgid "Set gradient on stroke"
-msgstr "Farbverlauf für die Kontur setzen"
-
-#: ../src/ui/widget/paint-attribute.cpp:429
-#, fuzzy
-#| msgid "Set mesh on fill"
-msgctxt "Undo"
-msgid "Set mesh on fill"
-msgstr "Verlaufsgitter für die Füllung setzen"
-
-#: ../src/ui/widget/paint-attribute.cpp:429
-#, fuzzy
-#| msgid "Set mesh on stroke"
-msgctxt "Undo"
-msgid "Set mesh on stroke"
-msgstr "Verlaufsgitter für die Kontur setzen"
-
 #: ../src/ui/widget/paint-attribute.cpp:479
 #, fuzzy
 #| msgid "Invert fill"
@@ -39649,22 +39725,6 @@ msgstr "Füllung invertieren"
 msgctxt "Undo"
 msgid "Inherit stroke"
 msgstr "Kontur invertieren"
-
-#: ../src/ui/widget/paint-attribute.cpp:490
-#: ../src/ui/widget/selected-style.cpp:298
-#, fuzzy
-#| msgid "Unset fill"
-msgctxt "Undo"
-msgid "Unset fill"
-msgstr "Füllung aufheben"
-
-#: ../src/ui/widget/paint-attribute.cpp:490
-#: ../src/ui/widget/selected-style.cpp:314
-#, fuzzy
-#| msgid "Unset stroke"
-msgctxt "Undo"
-msgid "Unset stroke"
-msgstr "Kontur aufheben"
 
 #: ../src/ui/widget/paint-attribute.cpp:632
 #, fuzzy
@@ -39793,12 +39853,6 @@ msgstr ""
 "Vollständige Füllung, solange kein Pfadabschnitt in entgegengesetzter "
 "Richtung verläuft (Füllregel: nonzero)"
 
-#: ../src/ui/widget/paint-selector.cpp:207
-#, fuzzy
-#| msgid "Color Selector"
-msgid "Recolor Selection"
-msgstr "Farbwähler"
-
 #: ../src/ui/widget/paint-selector.cpp:480
 msgid "<b>No objects</b>"
 msgstr "<b>Keine Objekte</b>"
@@ -39833,13 +39887,13 @@ msgstr ""
 msgid "<b>Mesh fill</b>"
 msgstr "<b>Verlaufsgitter</b>"
 
-#: ../src/ui/widget/paint-selector.cpp:1030
+#: ../src/ui/widget/paint-selector.cpp:1031
 #, fuzzy
 #| msgid "Objects to Pattern"
 msgid "Recolor Pattern"
 msgstr "Objekte in Füllmuster umwandeln"
 
-#: ../src/ui/widget/paint-selector.cpp:1176
+#: ../src/ui/widget/paint-selector.cpp:1177
 msgid "<b>Swatch fill</b>"
 msgstr "<b>Farbmuster</b>"
 
@@ -39915,7 +39969,43 @@ msgctxt "Paint type"
 msgid "None"
 msgstr "Keine"
 
-#: ../src/ui/widget/pattern-editor.cpp:78
+#: ../src/ui/widget/paint-switch.cpp:362
+#, fuzzy
+#| msgid "Color Matrix"
+msgid "Color Map"
+msgstr "Farbmatrix"
+
+#: ../src/ui/widget/paint-switch.cpp:362 ../share/ui/paint-switch.ui:42
+#, fuzzy
+#| msgid "Show color labels"
+msgid "Show color map"
+msgstr "Farbnamen anzeigen"
+
+#: ../src/ui/widget/paint-switch.cpp:366 ../share/ui/widget-recolor.ui:139
+#, fuzzy
+#| msgid "Color Wheel"
+msgid "Color Wheel"
+msgstr "Farbrad"
+
+#: ../src/ui/widget/paint-switch.cpp:366 ../share/ui/paint-switch.ui:49
+#, fuzzy
+#| msgid "Show color labels"
+msgid "Show color wheel"
+msgstr "Farbnamen anzeigen"
+
+#: ../src/ui/widget/paint-switch.cpp:370
+#, fuzzy
+#| msgid "Only numbers"
+msgid "Only Sliders"
+msgstr "Nur Zahlen"
+
+#: ../src/ui/widget/paint-switch.cpp:370 ../share/ui/paint-switch.ui:57
+#, fuzzy
+#| msgid "Show color labels"
+msgid "Show color sliders only"
+msgstr "Farbnamen anzeigen"
+
+#: ../src/ui/widget/pattern-editor.cpp:84
 msgid "Pattern color"
 msgstr "Musterfarbe"
 
@@ -40746,21 +40836,21 @@ msgstr "Linien hinter der Sphäre verstecken"
 msgid "The content of the shape"
 msgstr "Länge der Verjüngung am Ende des Pfades"
 
-#: ../src/ui/widget/swatch-editor.cpp:53
+#: ../src/ui/widget/swatch-editor.cpp:54
 #, fuzzy
 #| msgid "Remove unused IDs"
 msgctxt "Undo"
 msgid "Removed unused swatches"
 msgstr "Unbenutzte IDs entfernen"
 
-#: ../src/ui/widget/swatch-editor.cpp:417
+#: ../src/ui/widget/swatch-editor.cpp:418
 #, fuzzy
 #| msgid "Import Pages"
 msgctxt "Undo"
 msgid "Import swatches"
 msgstr "Seiten importiert"
 
-#: ../src/ui/widget/swatch-editor.cpp:447
+#: ../src/ui/widget/swatch-editor.cpp:448
 #, fuzzy
 #| msgid "Inkscape license"
 msgid "Inkscape swatch list"
@@ -43177,19 +43267,19 @@ msgstr "Konstanter Winkel:"
 
 #: ../share/ui/marker-popup.glade:301 ../share/ui/object-attributes.glade:117
 #: ../share/ui/object-attributes.glade:130
-#: ../share/ui/object-attributes.glade:979 ../share/ui/pattern-edit.glade:319
+#: ../share/ui/object-attributes.glade:979 ../share/ui/pattern-edit.glade:424
 #: ../share/ui/statusbar.ui:166
 msgid "°"
 msgstr ""
 
-#: ../share/ui/marker-popup.glade:325 ../share/ui/pattern-edit.glade:344
+#: ../share/ui/marker-popup.glade:325 ../share/ui/pattern-edit.glade:449
 #, fuzzy
 #| msgid "X"
 msgctxt "Offset X"
 msgid "X"
 msgstr "X"
 
-#: ../share/ui/marker-popup.glade:337 ../share/ui/pattern-edit.glade:356
+#: ../share/ui/marker-popup.glade:337 ../share/ui/pattern-edit.glade:461
 #, fuzzy
 #| msgid "Y"
 msgctxt "Offset Y"
@@ -43417,7 +43507,7 @@ msgstr "Abstand"
 msgid "Kerning"
 msgstr "_Unterschneidung"
 
-#: ../share/ui/object-attributes.glade:848 ../share/ui/pattern-edit.glade:309
+#: ../share/ui/object-attributes.glade:848 ../share/ui/pattern-edit.glade:414
 #: ../share/ui/toolbar-spray.ui:176
 #, fuzzy
 #| msgctxt "Variable font axis"
@@ -43668,14 +43758,29 @@ msgstr "Kachelgröße:"
 msgid "Pattern fill"
 msgstr "Musterfüllung"
 
-#: ../share/ui/pattern-edit.glade:281
+#: ../share/ui/pattern-edit.glade:298
+msgid "Apply color to the current pattern"
+msgstr "Das aktuelle Muster in dieser Farbe einfärben"
+
+#: ../share/ui/pattern-edit.glade:340
+msgid ""
+"You can change Scale, Position and Rotation of this pattern by dragging "
+"handles on canvas."
+msgstr ""
+
+#. This is a hint that shows up when pattern name is blank
+#: ../share/ui/pattern-edit.glade:359
+msgid "name"
+msgstr "Unbenannt"
+
+#: ../share/ui/pattern-edit.glade:386
 #, fuzzy
 #| msgid "X"
 msgctxt "Scale X"
 msgid "X"
 msgstr "X"
 
-#: ../share/ui/pattern-edit.glade:294
+#: ../share/ui/pattern-edit.glade:399
 #, fuzzy
 #| msgid "Y"
 msgctxt "Scale Y"
@@ -43683,29 +43788,14 @@ msgid "Y"
 msgstr "Y:"
 
 #. A gap between pattern tiles
-#: ../share/ui/pattern-edit.glade:369
+#: ../share/ui/pattern-edit.glade:474
 #, fuzzy
 #| msgid "Gap"
 msgctxt "pattern tile gap"
 msgid "Gap"
 msgstr "Lücke"
 
-#: ../share/ui/pattern-edit.glade:399
-msgid "Apply color to the current pattern"
-msgstr "Das aktuelle Muster in dieser Farbe einfärben"
-
-#: ../share/ui/pattern-edit.glade:441
-msgid ""
-"You can change Scale, Position and Rotation of this pattern by dragging "
-"handles on canvas."
-msgstr ""
-
-#. This is a hint that shows up when pattern name is blank
-#: ../share/ui/pattern-edit.glade:460
-msgid "name"
-msgstr "Unbenannt"
-
-#: ../share/ui/pattern-edit.glade:530
+#: ../share/ui/pattern-edit.glade:538
 msgid "Pitch"
 msgstr ""
 
@@ -44963,23 +45053,11 @@ msgstr "%"
 msgid "Set path fill rule"
 msgstr "Pfadfarbe auf Rot setzen:"
 
-#: ../share/ui/paint-switch.ui:42
+#: ../share/ui/paint-switch.ui:75
 #, fuzzy
-#| msgid "Show color labels"
-msgid "Show color map"
-msgstr "Farbnamen anzeigen"
-
-#: ../share/ui/paint-switch.ui:49
-#, fuzzy
-#| msgid "Show color labels"
-msgid "Show color wheel"
-msgstr "Farbnamen anzeigen"
-
-#: ../share/ui/paint-switch.ui:57
-#, fuzzy
-#| msgid "Show color labels"
-msgid "Show color sliders only"
-msgstr "Farbnamen anzeigen"
+#| msgid "Color Markers"
+msgid "Color Pickers"
+msgstr "Knotenmarkierungen einfärben"
 
 #: ../share/ui/statusbar.ui:75
 msgid ""
@@ -46545,12 +46623,6 @@ msgstr "Zoomfaktor 2:1"
 #| msgid "Color Shift"
 msgid "Color List"
 msgstr "Farbverschiebung"
-
-#: ../share/ui/widget-recolor.ui:139
-#, fuzzy
-#| msgid "Color Wheel"
-msgid "Color Wheel"
-msgstr "Farbrad"
 
 #: ../share/ui/widget-recolor.ui:159
 #, fuzzy
@@ -59551,9 +59623,6 @@ msgstr "Prozent"
 
 #~ msgid "Image File"
 #~ msgstr "Bilddatei"
-
-#~ msgid "No effect selected"
-#~ msgstr "Kein Effekt gewählt"
 
 #~ msgid "Effect parameters"
 #~ msgstr "Effektparameter"

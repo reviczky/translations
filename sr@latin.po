@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-02-16 01:26+0000\n"
+"POT-Creation-Date: 2026-02-23 01:27+0000\n"
 "PO-Revision-Date: 2009-07-09 22:04+0100\n"
 "Last-Translator: Aleksandar Marković <alleksandar.markovic@gmail.com>\n"
 "Language-Team: Serbian <gnom@prevod.org>\n"
@@ -2419,7 +2419,7 @@ msgstr "_Zaustavi"
 #: ../src/extension/internal/filter/color.h:1403
 #: ../src/extension/internal/filter/color.h:1406
 #: ../src/ui/dialog/filter-effects-dialog.cpp:519
-#: ../share/ui/page-properties.glade:431 ../share/ui/pattern-edit.glade:494
+#: ../share/ui/page-properties.glade:431 ../share/ui/pattern-edit.glade:502
 #: ../share/ui/dialog-measure-tool-settings.ui:316
 #: ../share/ui/toolbar-node.ui:362 ../share/ui/toolbar-select.ui:354
 msgid "X"
@@ -10673,7 +10673,7 @@ msgstr "Sužava izabranu liniju ka unutra"
 #: ../src/live_effects/lpe-sketch.cpp:35
 #: ../src/live_effects/lpe-transform_2pts.cpp:45
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1164
-#: ../share/ui/marker-popup.glade:315 ../share/ui/pattern-edit.glade:335
+#: ../share/ui/marker-popup.glade:315 ../share/ui/pattern-edit.glade:440
 #: ../share/ui/dash-selector.ui:33 ../share/ui/toolbar-gradient.ui:161
 #: ../share/ui/toolbar-measure.ui:293 ../share/ui/toolbar-spray.ui:345
 msgid "Offset"
@@ -11661,7 +11661,7 @@ msgstr "Pravi liniju nazubljenu na izabranim čvorovima"
 #: ../src/actions/actions-transform.cpp:145
 #: ../src/live_effects/lpe-measure-segments.cpp:84
 #: ../src/live_effects/lpe-sketch.cpp:55 ../share/ui/page-properties.glade:404
-#: ../share/ui/pattern-edit.glade:272 ../share/ui/toolbar-measure.ui:82
+#: ../share/ui/pattern-edit.glade:377 ../share/ui/toolbar-measure.ui:82
 #: ../share/ui/toolbar-pencil.ui:244 ../share/ui/toolbar-spray.ui:197
 #: ../share/extensions/interp_att_g.inx:10
 msgid "Scale"
@@ -12499,7 +12499,7 @@ msgstr "_A"
 #: ../src/extension/internal/filter/color.h:1404
 #: ../src/extension/internal/filter/color.h:1407
 #: ../src/ui/dialog/filter-effects-dialog.cpp:519
-#: ../share/ui/page-properties.glade:445 ../share/ui/pattern-edit.glade:508
+#: ../share/ui/page-properties.glade:445 ../share/ui/pattern-edit.glade:516
 #: ../share/ui/dialog-measure-tool-settings.ui:328
 #: ../share/ui/toolbar-node.ui:379 ../share/ui/toolbar-select.ui:371
 msgid "Y"
@@ -23746,7 +23746,7 @@ msgid "Linked Flowed Text"
 msgstr "Uklopljeni tekst"
 
 #: ../src/object/sp-flowtext.cpp:295 ../src/object/sp-text.cpp:361
-#: ../src/ui/tools/text-tool.cpp:1587
+#: ../src/ui/tools/text-tool.cpp:1590
 #, fuzzy
 msgid " [truncated]"
 msgstr "Zasečena kocka"
@@ -24562,7 +24562,7 @@ msgstr "XML delovi za RDF deo licence."
 msgid "<b>Nothing</b> was deleted."
 msgstr "<b>Ništa</b> nije obrisano."
 
-#: ../src/selection-chemistry.cpp:379 ../src/ui/tools/text-tool.cpp:912
+#: ../src/selection-chemistry.cpp:379 ../src/ui/tools/text-tool.cpp:915
 #, fuzzy
 #| msgid "Delete"
 msgctxt "Undo"
@@ -25923,7 +25923,7 @@ msgstr ""
 msgid "No items found"
 msgstr "Nema pronađenih objekata"
 
-#: ../src/ui/dialog/attrdialog.cpp:130 ../src/ui/tools/text-tool.cpp:1807
+#: ../src/ui/dialog/attrdialog.cpp:130 ../src/ui/tools/text-tool.cpp:1810
 #, fuzzy
 #| msgid "Type text"
 msgctxt "Undo"
@@ -26833,7 +26833,8 @@ msgstr "Bojom _popune"
 msgid "Convert"
 msgstr "Pretvori"
 
-#: ../src/ui/dialog/color-item.cpp:429 ../src/ui/widget/paint-attribute.cpp:227
+#: ../src/ui/dialog/color-item.cpp:429 ../src/ui/dialog/fill-and-stroke.cpp:224
+#: ../src/ui/widget/paint-attribute.cpp:227
 #, fuzzy
 msgctxt "Undo"
 msgid "Delete swatch"
@@ -27720,7 +27721,7 @@ msgid "Spacing _Y:"
 msgstr "Ra_zmak Y:"
 
 #: ../src/ui/dialog/document-resources.cpp:175
-#: ../src/ui/widget/swatch-editor.cpp:436
+#: ../src/ui/widget/swatch-editor.cpp:437
 #, fuzzy
 msgid "Export Color Palette"
 msgstr "Izvezi kao GIMP paletu"
@@ -28032,18 +28033,194 @@ msgctxt "take-input"
 msgid "..."
 msgstr "..."
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:52
+#: ../src/ui/dialog/fill-and-stroke.cpp:56
 #, fuzzy
 msgid "_Fill"
 msgstr "Popuna"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:53
+#: ../src/ui/dialog/fill-and-stroke.cpp:57
 msgid "Stroke _paint"
 msgstr "Boja _linije"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:54
+#: ../src/ui/dialog/fill-and-stroke.cpp:58
 msgid "Stroke st_yle"
 msgstr "S_til linije"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:94
+#: ../src/ui/widget/paint-selector.cpp:207
+#, fuzzy
+msgid "Recolor Selection"
+msgstr "Izbornik"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:98
+#, fuzzy
+msgid "Recolor selection"
+msgstr "Izbornik"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:123
+#: ../src/ui/widget/paint-attribute.cpp:393
+#: ../src/ui/widget/paint-attribute.cpp:405
+#, fuzzy
+#| msgid "Set pattern on fill"
+msgctxt "Undo"
+msgid "Set pattern on fill"
+msgstr "Ispuni šarom"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:123
+#: ../src/ui/widget/paint-attribute.cpp:393
+#: ../src/ui/widget/paint-attribute.cpp:405
+#, fuzzy
+#| msgid "Set pattern on stroke"
+msgctxt "Undo"
+msgid "Set pattern on stroke"
+msgstr "Postavljena šara linije"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:138
+#, fuzzy
+msgctxt "Undo"
+msgid "Set hatch on fill"
+msgstr "Ispuni šarom"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:138
+#, fuzzy
+msgctxt "Undo"
+msgid "Set hatch on stroke"
+msgstr "Postavljena šara linije"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:154
+#: ../src/ui/widget/paint-attribute.cpp:417
+#, fuzzy
+#| msgid "Set gradient on fill"
+msgctxt "Undo"
+msgid "Set gradient on fill"
+msgstr "Postavljen preliv za popunu"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:154
+#: ../src/ui/widget/paint-attribute.cpp:417
+#, fuzzy
+#| msgid "Set gradient on stroke"
+msgctxt "Undo"
+msgid "Set gradient on stroke"
+msgstr "Postavljen preliv za liniji"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:171
+#: ../src/ui/widget/paint-attribute.cpp:429
+#, fuzzy
+msgctxt "Undo"
+msgid "Set mesh on fill"
+msgstr "Ispuni šarom"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:171
+#: ../src/ui/widget/paint-attribute.cpp:429
+#, fuzzy
+msgctxt "Undo"
+msgid "Set mesh on stroke"
+msgstr "Postavljena šara linije"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:198
+#: ../src/ui/dialog/fill-and-stroke.cpp:211
+#: ../src/ui/widget/paint-attribute.cpp:208
+#: ../src/ui/widget/paint-attribute.cpp:220
+#, fuzzy
+msgctxt "Undo"
+msgid "Set swatch on fill"
+msgstr "Ispuni šarom"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:198
+#: ../src/ui/dialog/fill-and-stroke.cpp:211
+#: ../src/ui/widget/paint-attribute.cpp:208
+#: ../src/ui/widget/paint-attribute.cpp:220
+#, fuzzy
+msgctxt "Undo"
+msgid "Set swatch on stroke"
+msgstr "Postavljena šara linije"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:204
+#: ../src/ui/widget/paint-attribute.cpp:213
+#: ../src/ui/widget/swatch-selector.cpp:64
+#, fuzzy
+msgctxt "Undo"
+msgid "Change swatch color"
+msgstr "Promenjena boja stanice preliva"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:230
+#: ../src/ui/widget/paint-attribute.cpp:231
+#, fuzzy
+msgctxt "Undo"
+msgid "Rename swatch"
+msgstr "Nacrt"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:246
+#: ../src/ui/widget/paint-attribute.cpp:376
+#, fuzzy
+#| msgid "Set fill color"
+msgctxt "Undo"
+msgid "Set fill color"
+msgstr "Postavljena boja popune"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:246
+#: ../src/ui/widget/paint-attribute.cpp:376
+#, fuzzy
+#| msgid "Set stroke color"
+msgctxt "Undo"
+msgid "Set stroke color"
+msgstr "Postavljena boja linije"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:261
+#: ../src/ui/widget/paint-attribute.cpp:340
+#, fuzzy
+#| msgid "Change fill rule"
+msgctxt "Undo"
+msgid "Change fill rule"
+msgstr "Promenjen način popune"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:279
+#: ../src/ui/widget/paint-attribute.cpp:298
+#: ../src/ui/widget/selected-style.cpp:282
+#, fuzzy
+#| msgid "Remove fill"
+msgctxt "Undo"
+msgid "Remove fill"
+msgstr "Ukloni popunu"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:279
+#: ../src/ui/widget/paint-attribute.cpp:298
+#: ../src/ui/widget/selected-style.cpp:290
+#, fuzzy
+#| msgid "Remove stroke"
+msgctxt "Undo"
+msgid "Remove stroke"
+msgstr "Ukloni liniju"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:289
+#: ../src/ui/widget/paint-attribute.cpp:490
+#: ../src/ui/widget/selected-style.cpp:298
+#, fuzzy
+#| msgid "Unset fill"
+msgctxt "Undo"
+msgid "Unset fill"
+msgstr "Resetuj popunu"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:289
+#: ../src/ui/widget/paint-attribute.cpp:490
+#: ../src/ui/widget/selected-style.cpp:314
+#, fuzzy
+#| msgid "Unset stroke"
+msgctxt "Undo"
+msgid "Unset stroke"
+msgstr "Resetuj liniju"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:312
+#: ../src/ui/dialog/fill-and-stroke.cpp:315
+#, fuzzy
+#| msgid "No effect selected"
+msgid "No object selected"
+msgstr "Niste izabrali efekat"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:343
+#, fuzzy
+msgid "Multiple styles"
+msgstr "Više stilova"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:355
 #, fuzzy
@@ -35121,7 +35298,7 @@ msgid "AaBbCcIiPpQq12369$€¢?.;/()"
 msgstr "abvgdđšžčćljnjdž ABVGDĐŠŽČĆLjNjDž abcčćdđ ABCČĆDĐ"
 
 #: ../src/ui/dialog/text-edit.cpp:524 ../src/ui/dialog/text-edit.cpp:527
-#: ../src/ui/tools/text-tool.cpp:1431
+#: ../src/ui/tools/text-tool.cpp:1434
 #, fuzzy
 #| msgid "Set text style"
 msgctxt "Undo"
@@ -38700,7 +38877,7 @@ msgstr "Umetni unikod znak"
 msgid "Unicode (<b>Enter</b> to finish): %s: %s"
 msgstr "Unikod (<b>Enter</b> za završavanje): %s: %s"
 
-#: ../src/ui/tools/text-tool.cpp:351 ../src/ui/tools/text-tool.cpp:724
+#: ../src/ui/tools/text-tool.cpp:351 ../src/ui/tools/text-tool.cpp:727
 msgid "Unicode (<b>Enter</b> to finish): "
 msgstr "Unikod (<b>Enter</b> za završavanje): "
 
@@ -38745,123 +38922,123 @@ msgstr ""
 msgid "Text spacing modification is not supported in SVG Flowtext"
 msgstr ""
 
-#: ../src/ui/tools/text-tool.cpp:709
+#: ../src/ui/tools/text-tool.cpp:712
 msgid "No-break space"
 msgstr "Neprekidajući razmak"
 
-#: ../src/ui/tools/text-tool.cpp:710
+#: ../src/ui/tools/text-tool.cpp:713
 #, fuzzy
 #| msgid "Insert no-break space"
 msgctxt "Undo"
 msgid "Insert no-break space"
 msgstr "Umetnut neprekidajući razmak"
 
-#: ../src/ui/tools/text-tool.cpp:759
+#: ../src/ui/tools/text-tool.cpp:762
 #, fuzzy
 #| msgid "Make bold"
 msgctxt "Undo"
 msgid "Make bold"
 msgstr "Načinjeno podebljanim"
 
-#: ../src/ui/tools/text-tool.cpp:789
+#: ../src/ui/tools/text-tool.cpp:792
 #, fuzzy
 #| msgid "Make italic"
 msgctxt "Undo"
 msgid "Make italic"
 msgstr "Načinjeno kurzivnim"
 
-#: ../src/ui/tools/text-tool.cpp:832
+#: ../src/ui/tools/text-tool.cpp:835
 #, fuzzy
 #| msgid "New line"
 msgctxt "Undo"
 msgid "New line"
 msgstr "Novi red"
 
-#: ../src/ui/tools/text-tool.cpp:874
+#: ../src/ui/tools/text-tool.cpp:877
 #, fuzzy
 #| msgid "Backspace"
 msgctxt "Undo"
 msgid "Backspace"
 msgstr "Obrisan zadnji karakter"
 
-#: ../src/ui/tools/text-tool.cpp:927
+#: ../src/ui/tools/text-tool.cpp:930
 #, fuzzy
 #| msgid "Kern to the left"
 msgctxt "Undo"
 msgid "Kern to the left"
 msgstr "Razmak u levo"
 
-#: ../src/ui/tools/text-tool.cpp:954
+#: ../src/ui/tools/text-tool.cpp:957
 #, fuzzy
 #| msgid "Kern to the right"
 msgctxt "Undo"
 msgid "Kern to the right"
 msgstr "Razmak u desno"
 
-#: ../src/ui/tools/text-tool.cpp:981
+#: ../src/ui/tools/text-tool.cpp:984
 #, fuzzy
 #| msgid "Kern up"
 msgctxt "Undo"
 msgid "Kern up"
 msgstr "Razmak na gore"
 
-#: ../src/ui/tools/text-tool.cpp:1008
+#: ../src/ui/tools/text-tool.cpp:1011
 #, fuzzy
 #| msgid "Kern down"
 msgctxt "Undo"
 msgid "Kern down"
 msgstr "Razmak na dole"
 
-#: ../src/ui/tools/text-tool.cpp:1092
+#: ../src/ui/tools/text-tool.cpp:1095
 #, fuzzy
 #| msgid "Rotate counterclockwise"
 msgctxt "Undo"
 msgid "Rotate counter-clockwise"
 msgstr "Rotirano u levo"
 
-#: ../src/ui/tools/text-tool.cpp:1113
+#: ../src/ui/tools/text-tool.cpp:1116
 #, fuzzy
 #| msgid "Rotate clockwise"
 msgctxt "Undo"
 msgid "Rotate clockwise"
 msgstr "Rotirano u desno"
 
-#: ../src/ui/tools/text-tool.cpp:1131
+#: ../src/ui/tools/text-tool.cpp:1134
 #, fuzzy
 #| msgid "Contract line spacing"
 msgctxt "Undo"
 msgid "Contract line spacing"
 msgstr "Smanjen razmak između linija"
 
-#: ../src/ui/tools/text-tool.cpp:1138
+#: ../src/ui/tools/text-tool.cpp:1141
 #, fuzzy
 #| msgid "Contract letter spacing"
 msgctxt "Undo"
 msgid "Contract letter spacing"
 msgstr "Smanjen razmak između karaktera"
 
-#: ../src/ui/tools/text-tool.cpp:1157
+#: ../src/ui/tools/text-tool.cpp:1160
 #, fuzzy
 #| msgid "Expand line spacing"
 msgctxt "Undo"
 msgid "Expand line spacing"
 msgstr "Povećan razmak između linija"
 
-#: ../src/ui/tools/text-tool.cpp:1164
+#: ../src/ui/tools/text-tool.cpp:1167
 #, fuzzy
 #| msgid "Expand letter spacing"
 msgctxt "Undo"
 msgid "Expand letter spacing"
 msgstr "Povećan razmak između karaktera"
 
-#: ../src/ui/tools/text-tool.cpp:1299
+#: ../src/ui/tools/text-tool.cpp:1302
 #, fuzzy
 #| msgid "Paste text"
 msgctxt "Undo"
 msgid "Paste text"
 msgstr "Prenet tekst"
 
-#: ../src/ui/tools/text-tool.cpp:1584
+#: ../src/ui/tools/text-tool.cpp:1587
 #, fuzzy, c-format
 msgid "Type or edit text (%d character%s); <b>Enter</b> to start new line."
 msgid_plural ""
@@ -38870,7 +39047,7 @@ msgstr[0] "Kucajte ili uredite tekst (%d karaktera); <b>Enter</b> za novi red."
 msgstr[1] "Kucajte ili uredite tekst (%d karaktera); <b>Enter</b> za novi red."
 msgstr[2] "Kucajte ili uredite tekst (%d karaktera); <b>Enter</b> za novi red."
 
-#: ../src/ui/tools/text-tool.cpp:1585
+#: ../src/ui/tools/text-tool.cpp:1588
 #, fuzzy, c-format
 msgid ""
 "Type or edit flowed text (%d character%s); <b>Enter</b> to start new "
@@ -38888,7 +39065,7 @@ msgstr[2] ""
 "Kucajte ili uredite uklopljeni tekst (%d karaktera); <b>Enter</b> za novi "
 "paragraf."
 
-#: ../src/ui/tools/text-tool.cpp:1704 ../src/ui/tools/tool-data.cpp:58
+#: ../src/ui/tools/text-tool.cpp:1707 ../src/ui/tools/tool-data.cpp:58
 msgid ""
 "<b>Click</b> to select or create text, <b>drag</b> to create flowed text; "
 "then type."
@@ -40921,7 +41098,7 @@ msgid "Fill"
 msgstr "Popuna"
 
 #: ../src/ui/widget/paint-attribute.cpp:50 ../src/ui/widget/style-swatch.cpp:78
-#: ../src/ui/widget/style/paint-order.cpp:21 ../share/ui/pattern-edit.glade:551
+#: ../src/ui/widget/style/paint-order.cpp:21 ../share/ui/pattern-edit.glade:559
 #: ../share/extensions/frame.inx:22
 #: ../share/extensions/markers_strokepaint.inx:21
 #, fuzzy
@@ -40941,33 +41118,6 @@ msgstr "Objekat sakriven"
 msgctxt "Undo"
 msgid "Unhide object"
 msgstr "Objekat prikazan"
-
-#: ../src/ui/widget/paint-attribute.cpp:208
-#: ../src/ui/widget/paint-attribute.cpp:220
-#, fuzzy
-msgctxt "Undo"
-msgid "Set swatch on fill"
-msgstr "Ispuni šarom"
-
-#: ../src/ui/widget/paint-attribute.cpp:208
-#: ../src/ui/widget/paint-attribute.cpp:220
-#, fuzzy
-msgctxt "Undo"
-msgid "Set swatch on stroke"
-msgstr "Postavljena šara linije"
-
-#: ../src/ui/widget/paint-attribute.cpp:213
-#: ../src/ui/widget/swatch-selector.cpp:64
-#, fuzzy
-msgctxt "Undo"
-msgid "Change swatch color"
-msgstr "Promenjena boja stanice preliva"
-
-#: ../src/ui/widget/paint-attribute.cpp:231
-#, fuzzy
-msgctxt "Undo"
-msgid "Rename swatch"
-msgstr "Nacrt"
 
 #: ../src/ui/widget/paint-attribute.cpp:263 ../share/ui/paint-inherit.ui:57
 #, fuzzy
@@ -40998,22 +41148,6 @@ msgstr "Dodaj stanicu boje"
 msgid "No stroke"
 msgstr "Nema linije"
 
-#: ../src/ui/widget/paint-attribute.cpp:298
-#: ../src/ui/widget/selected-style.cpp:282
-#, fuzzy
-#| msgid "Remove fill"
-msgctxt "Undo"
-msgid "Remove fill"
-msgstr "Ukloni popunu"
-
-#: ../src/ui/widget/paint-attribute.cpp:298
-#: ../src/ui/widget/selected-style.cpp:290
-#, fuzzy
-#| msgid "Remove stroke"
-msgctxt "Undo"
-msgid "Remove stroke"
-msgstr "Ukloni liniju"
-
 #: ../src/ui/widget/paint-attribute.cpp:329
 #, fuzzy
 msgctxt "Undo"
@@ -41025,69 +41159,6 @@ msgstr "Providnost popune/ %"
 msgctxt "Undo"
 msgid "Set stroke opacity"
 msgstr "Providnost linije / %"
-
-#: ../src/ui/widget/paint-attribute.cpp:340
-#, fuzzy
-#| msgid "Change fill rule"
-msgctxt "Undo"
-msgid "Change fill rule"
-msgstr "Promenjen način popune"
-
-#: ../src/ui/widget/paint-attribute.cpp:376
-#, fuzzy
-#| msgid "Set fill color"
-msgctxt "Undo"
-msgid "Set fill color"
-msgstr "Postavljena boja popune"
-
-#: ../src/ui/widget/paint-attribute.cpp:376
-#, fuzzy
-#| msgid "Set stroke color"
-msgctxt "Undo"
-msgid "Set stroke color"
-msgstr "Postavljena boja linije"
-
-#: ../src/ui/widget/paint-attribute.cpp:393
-#: ../src/ui/widget/paint-attribute.cpp:405
-#, fuzzy
-#| msgid "Set pattern on fill"
-msgctxt "Undo"
-msgid "Set pattern on fill"
-msgstr "Ispuni šarom"
-
-#: ../src/ui/widget/paint-attribute.cpp:393
-#: ../src/ui/widget/paint-attribute.cpp:405
-#, fuzzy
-#| msgid "Set pattern on stroke"
-msgctxt "Undo"
-msgid "Set pattern on stroke"
-msgstr "Postavljena šara linije"
-
-#: ../src/ui/widget/paint-attribute.cpp:417
-#, fuzzy
-#| msgid "Set gradient on fill"
-msgctxt "Undo"
-msgid "Set gradient on fill"
-msgstr "Postavljen preliv za popunu"
-
-#: ../src/ui/widget/paint-attribute.cpp:417
-#, fuzzy
-#| msgid "Set gradient on stroke"
-msgctxt "Undo"
-msgid "Set gradient on stroke"
-msgstr "Postavljen preliv za liniji"
-
-#: ../src/ui/widget/paint-attribute.cpp:429
-#, fuzzy
-msgctxt "Undo"
-msgid "Set mesh on fill"
-msgstr "Ispuni šarom"
-
-#: ../src/ui/widget/paint-attribute.cpp:429
-#, fuzzy
-msgctxt "Undo"
-msgid "Set mesh on stroke"
-msgstr "Postavljena šara linije"
 
 #: ../src/ui/widget/paint-attribute.cpp:479
 #, fuzzy
@@ -41102,22 +41173,6 @@ msgstr "Izvrni popunu"
 msgctxt "Undo"
 msgid "Inherit stroke"
 msgstr "Izvrni liniju"
-
-#: ../src/ui/widget/paint-attribute.cpp:490
-#: ../src/ui/widget/selected-style.cpp:298
-#, fuzzy
-#| msgid "Unset fill"
-msgctxt "Undo"
-msgid "Unset fill"
-msgstr "Resetuj popunu"
-
-#: ../src/ui/widget/paint-attribute.cpp:490
-#: ../src/ui/widget/selected-style.cpp:314
-#, fuzzy
-#| msgid "Unset stroke"
-msgctxt "Undo"
-msgid "Unset stroke"
-msgstr "Resetuj liniju"
 
 #: ../src/ui/widget/paint-attribute.cpp:632
 #, fuzzy
@@ -41241,11 +41296,6 @@ msgstr ""
 "Popuna je jednobojna ukoliko pripadajuća linija nije izvrnuta (fill-rule: "
 "nonzero)"
 
-#: ../src/ui/widget/paint-selector.cpp:207
-#, fuzzy
-msgid "Recolor Selection"
-msgstr "Izbornik"
-
 #: ../src/ui/widget/paint-selector.cpp:480
 #, fuzzy
 msgid "<b>No objects</b>"
@@ -41285,12 +41335,12 @@ msgstr ""
 msgid "<b>Mesh fill</b>"
 msgstr "Postavi za popunu"
 
-#: ../src/ui/widget/paint-selector.cpp:1030
+#: ../src/ui/widget/paint-selector.cpp:1031
 #, fuzzy
 msgid "Recolor Pattern"
 msgstr "Objekat u _šaru"
 
-#: ../src/ui/widget/paint-selector.cpp:1176
+#: ../src/ui/widget/paint-selector.cpp:1177
 #, fuzzy
 msgid "<b>Swatch fill</b>"
 msgstr "Postavi za popunu"
@@ -41359,7 +41409,38 @@ msgctxt "Paint type"
 msgid "None"
 msgstr "Ništa"
 
-#: ../src/ui/widget/pattern-editor.cpp:78
+#: ../src/ui/widget/paint-switch.cpp:362
+#, fuzzy
+#| msgid "Color Matrix"
+msgid "Color Map"
+msgstr "Matrica boja"
+
+#: ../src/ui/widget/paint-switch.cpp:362 ../share/ui/paint-switch.ui:42
+#, fuzzy
+msgid "Show color map"
+msgstr "Boja meseca"
+
+#: ../src/ui/widget/paint-switch.cpp:366 ../share/ui/widget-recolor.ui:139
+#, fuzzy
+msgid "Color Wheel"
+msgstr "Boje:"
+
+#: ../src/ui/widget/paint-switch.cpp:366 ../share/ui/paint-switch.ui:49
+#, fuzzy
+msgid "Show color wheel"
+msgstr "Boja meseca"
+
+#: ../src/ui/widget/paint-switch.cpp:370
+#, fuzzy
+msgid "Only Sliders"
+msgstr "Ugao olovke"
+
+#: ../src/ui/widget/paint-switch.cpp:370 ../share/ui/paint-switch.ui:57
+#, fuzzy
+msgid "Show color sliders only"
+msgstr "Boja meseca"
+
+#: ../src/ui/widget/pattern-editor.cpp:84
 #, fuzzy
 msgid "Pattern color"
 msgstr "Umetni boju"
@@ -42207,19 +42288,19 @@ msgstr "Sloj sakriven"
 msgid "The content of the shape"
 msgstr "Orijentacija ugradnog elementa"
 
-#: ../src/ui/widget/swatch-editor.cpp:53
+#: ../src/ui/widget/swatch-editor.cpp:54
 #, fuzzy
 msgctxt "Undo"
 msgid "Removed unused swatches"
 msgstr "Ukloni crvenu"
 
-#: ../src/ui/widget/swatch-editor.cpp:417
+#: ../src/ui/widget/swatch-editor.cpp:418
 #, fuzzy
 msgctxt "Undo"
 msgid "Import swatches"
 msgstr "Ugradi slike"
 
-#: ../src/ui/widget/swatch-editor.cpp:447
+#: ../src/ui/widget/swatch-editor.cpp:448
 #, fuzzy
 msgid "Inkscape swatch list"
 msgstr "Inkscape: _Osnove"
@@ -44757,19 +44838,19 @@ msgstr "Ugao olovke"
 
 #: ../share/ui/marker-popup.glade:301 ../share/ui/object-attributes.glade:117
 #: ../share/ui/object-attributes.glade:130
-#: ../share/ui/object-attributes.glade:979 ../share/ui/pattern-edit.glade:319
+#: ../share/ui/object-attributes.glade:979 ../share/ui/pattern-edit.glade:424
 #: ../share/ui/statusbar.ui:166
 msgid "°"
 msgstr ""
 
-#: ../share/ui/marker-popup.glade:325 ../share/ui/pattern-edit.glade:344
+#: ../share/ui/marker-popup.glade:325 ../share/ui/pattern-edit.glade:449
 #, fuzzy
 #| msgid "X"
 msgctxt "Offset X"
 msgid "X"
 msgstr "X"
 
-#: ../share/ui/marker-popup.glade:337 ../share/ui/pattern-edit.glade:356
+#: ../share/ui/marker-popup.glade:337 ../share/ui/pattern-edit.glade:461
 #, fuzzy
 #| msgid "Y"
 msgctxt "Offset Y"
@@ -44996,7 +45077,7 @@ msgstr "Razmak"
 msgid "Kerning"
 msgstr "_Razmak"
 
-#: ../share/ui/object-attributes.glade:848 ../share/ui/pattern-edit.glade:309
+#: ../share/ui/object-attributes.glade:848 ../share/ui/pattern-edit.glade:414
 #: ../share/ui/toolbar-spray.ui:176
 #, fuzzy
 #| msgid "_Rotation"
@@ -45239,14 +45320,31 @@ msgstr "Veličina tačke"
 msgid "Pattern fill"
 msgstr "Ispuna šarom"
 
-#: ../share/ui/pattern-edit.glade:281
+#: ../share/ui/pattern-edit.glade:298
+#, fuzzy
+msgid "Apply color to the current pattern"
+msgstr "Prikazuje samo trenutni sloj"
+
+#: ../share/ui/pattern-edit.glade:340
+msgid ""
+"You can change Scale, Position and Rotation of this pattern by dragging "
+"handles on canvas."
+msgstr ""
+
+#. This is a hint that shows up when pattern name is blank
+#: ../share/ui/pattern-edit.glade:359
+#, fuzzy
+msgid "name"
+msgstr "_Preimenuj"
+
+#: ../share/ui/pattern-edit.glade:386
 #, fuzzy
 #| msgid "X"
 msgctxt "Scale X"
 msgid "X"
 msgstr "X"
 
-#: ../share/ui/pattern-edit.glade:294
+#: ../share/ui/pattern-edit.glade:399
 #, fuzzy
 #| msgid "Y"
 msgctxt "Scale Y"
@@ -45254,30 +45352,13 @@ msgid "Y"
 msgstr "Y"
 
 #. A gap between pattern tiles
-#: ../share/ui/pattern-edit.glade:369
+#: ../share/ui/pattern-edit.glade:474
 #, fuzzy
 msgctxt "pattern tile gap"
 msgid "Gap"
 msgstr "Dijagram"
 
-#: ../share/ui/pattern-edit.glade:399
-#, fuzzy
-msgid "Apply color to the current pattern"
-msgstr "Prikazuje samo trenutni sloj"
-
-#: ../share/ui/pattern-edit.glade:441
-msgid ""
-"You can change Scale, Position and Rotation of this pattern by dragging "
-"handles on canvas."
-msgstr ""
-
-#. This is a hint that shows up when pattern name is blank
-#: ../share/ui/pattern-edit.glade:460
-#, fuzzy
-msgid "name"
-msgstr "_Preimenuj"
-
-#: ../share/ui/pattern-edit.glade:530
+#: ../share/ui/pattern-edit.glade:538
 msgid "Pitch"
 msgstr ""
 
@@ -46562,20 +46643,10 @@ msgstr "%"
 msgid "Set path fill rule"
 msgstr "Uklanja boju linije"
 
-#: ../share/ui/paint-switch.ui:42
+#: ../share/ui/paint-switch.ui:75
 #, fuzzy
-msgid "Show color map"
-msgstr "Boja meseca"
-
-#: ../share/ui/paint-switch.ui:49
-#, fuzzy
-msgid "Show color wheel"
-msgstr "Boja meseca"
-
-#: ../share/ui/paint-switch.ui:57
-#, fuzzy
-msgid "Show color sliders only"
-msgstr "Boja meseca"
+msgid "Color Pickers"
+msgstr "Trake u boji"
 
 #: ../share/ui/statusbar.ui:75
 msgid ""
@@ -48232,11 +48303,6 @@ msgstr "Postavi _razmeru na 2:1"
 #, fuzzy
 msgid "Color List"
 msgstr "Obojeno senčenje"
-
-#: ../share/ui/widget-recolor.ui:139
-#, fuzzy
-msgid "Color Wheel"
-msgstr "Boje:"
 
 #: ../share/ui/widget-recolor.ui:159
 msgid "Live Preview"
@@ -61243,9 +61309,6 @@ msgstr "Procenat"
 
 #~ msgid "This SVG filter effect is not yet implemented in Inkscape."
 #~ msgstr "Ovaj SVG filter još uvek nije ugrađen u Inkscape."
-
-#~ msgid "No effect selected"
-#~ msgstr "Niste izabrali efekat"
 
 #~ msgid "Effect parameters"
 #~ msgstr "Parametri efekta"

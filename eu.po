@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape 0.91\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-02-16 01:26+0000\n"
+"POT-Creation-Date: 2026-02-23 01:27+0000\n"
 "PO-Revision-Date: 2023-11-11 05:01+0100\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -2225,7 +2225,7 @@ msgstr "Gelditu"
 #: ../src/extension/internal/filter/color.h:1403
 #: ../src/extension/internal/filter/color.h:1406
 #: ../src/ui/dialog/filter-effects-dialog.cpp:519
-#: ../share/ui/page-properties.glade:431 ../share/ui/pattern-edit.glade:494
+#: ../share/ui/page-properties.glade:431 ../share/ui/pattern-edit.glade:502
 #: ../share/ui/dialog-measure-tool-settings.ui:316
 #: ../share/ui/toolbar-node.ui:362 ../share/ui/toolbar-select.ui:354
 msgid "X"
@@ -10044,7 +10044,7 @@ msgstr "Laburtu hautatutako bideak"
 #: ../src/live_effects/lpe-sketch.cpp:35
 #: ../src/live_effects/lpe-transform_2pts.cpp:45
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1164
-#: ../share/ui/marker-popup.glade:315 ../share/ui/pattern-edit.glade:335
+#: ../share/ui/marker-popup.glade:315 ../share/ui/pattern-edit.glade:440
 #: ../share/ui/dash-selector.ui:33 ../share/ui/toolbar-gradient.ui:161
 #: ../share/ui/toolbar-measure.ui:293 ../share/ui/toolbar-spray.ui:345
 msgid "Offset"
@@ -10967,7 +10967,7 @@ msgstr "Biratu hautatutako objektuak graduetan"
 #: ../src/actions/actions-transform.cpp:145
 #: ../src/live_effects/lpe-measure-segments.cpp:84
 #: ../src/live_effects/lpe-sketch.cpp:55 ../share/ui/page-properties.glade:404
-#: ../share/ui/pattern-edit.glade:272 ../share/ui/toolbar-measure.ui:82
+#: ../share/ui/pattern-edit.glade:377 ../share/ui/toolbar-measure.ui:82
 #: ../share/ui/toolbar-pencil.ui:244 ../share/ui/toolbar-spray.ui:197
 #: ../share/extensions/interp_att_g.inx:10
 msgid "Scale"
@@ -11823,7 +11823,7 @@ msgstr "_A:"
 #: ../src/extension/internal/filter/color.h:1404
 #: ../src/extension/internal/filter/color.h:1407
 #: ../src/ui/dialog/filter-effects-dialog.cpp:519
-#: ../share/ui/page-properties.glade:445 ../share/ui/pattern-edit.glade:508
+#: ../share/ui/page-properties.glade:445 ../share/ui/pattern-edit.glade:516
 #: ../share/ui/dialog-measure-tool-settings.ui:328
 #: ../share/ui/toolbar-node.ui:379 ../share/ui/toolbar-select.ui:371
 msgid "Y"
@@ -22439,7 +22439,7 @@ msgid "Linked Flowed Text"
 msgstr "Estekatutako testu mugikorra"
 
 #: ../src/object/sp-flowtext.cpp:295 ../src/object/sp-text.cpp:361
-#: ../src/ui/tools/text-tool.cpp:1587
+#: ../src/ui/tools/text-tool.cpp:1590
 msgid " [truncated]"
 msgstr " [trunkatua]"
 
@@ -23215,7 +23215,7 @@ msgstr "XML zatia RDF lizentziako atalarentzat"
 msgid "<b>Nothing</b> was deleted."
 msgstr "<b>Ezer ez</b> da ezabatu."
 
-#: ../src/selection-chemistry.cpp:379 ../src/ui/tools/text-tool.cpp:912
+#: ../src/selection-chemistry.cpp:379 ../src/ui/tools/text-tool.cpp:915
 #, fuzzy
 #| msgid "Delete"
 msgctxt "Undo"
@@ -24539,7 +24539,7 @@ msgid "No items found"
 msgstr ""
 "Ezin da esteka askatu. Begiratu 'Klonak askatzea' ezarpena zure hobespenetan."
 
-#: ../src/ui/dialog/attrdialog.cpp:130 ../src/ui/tools/text-tool.cpp:1807
+#: ../src/ui/dialog/attrdialog.cpp:130 ../src/ui/tools/text-tool.cpp:1810
 #, fuzzy
 #| msgid "Type text"
 msgctxt "Undo"
@@ -25439,7 +25439,8 @@ msgstr "Iltzatu kolorea"
 msgid "Convert"
 msgstr "Bihurtu"
 
-#: ../src/ui/dialog/color-item.cpp:429 ../src/ui/widget/paint-attribute.cpp:227
+#: ../src/ui/dialog/color-item.cpp:429 ../src/ui/dialog/fill-and-stroke.cpp:224
+#: ../src/ui/widget/paint-attribute.cpp:227
 #, fuzzy
 #| msgid "Delete swatch"
 msgctxt "Undo"
@@ -26283,7 +26284,7 @@ msgid "Spacing _Y:"
 msgstr "_Y tartea:"
 
 #: ../src/ui/dialog/document-resources.cpp:175
-#: ../src/ui/widget/swatch-editor.cpp:436
+#: ../src/ui/widget/swatch-editor.cpp:437
 msgid "Export Color Palette"
 msgstr "Esportatu kolore paleta"
 
@@ -26583,17 +26584,204 @@ msgctxt "take-input"
 msgid "..."
 msgstr "..."
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:52
+#: ../src/ui/dialog/fill-and-stroke.cpp:56
 msgid "_Fill"
 msgstr "Be_tegarria"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:53
+#: ../src/ui/dialog/fill-and-stroke.cpp:57
 msgid "Stroke _paint"
 msgstr "Trazuaren _margoa"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:54
+#: ../src/ui/dialog/fill-and-stroke.cpp:58
 msgid "Stroke st_yle"
 msgstr "Trazuaren e_stiloa"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:94
+#: ../src/ui/widget/paint-selector.cpp:207
+#, fuzzy
+#| msgid "Color Selector"
+msgid "Recolor Selection"
+msgstr "Kolore-hautatzailea"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:98
+#, fuzzy
+#| msgid "Color Selector"
+msgid "Recolor selection"
+msgstr "Kolore-hautatzailea"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:123
+#: ../src/ui/widget/paint-attribute.cpp:393
+#: ../src/ui/widget/paint-attribute.cpp:405
+#, fuzzy
+#| msgid "Set pattern on fill"
+msgctxt "Undo"
+msgid "Set pattern on fill"
+msgstr "Ezarri eredua betegarrian"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:123
+#: ../src/ui/widget/paint-attribute.cpp:393
+#: ../src/ui/widget/paint-attribute.cpp:405
+#, fuzzy
+#| msgid "Set pattern on stroke"
+msgctxt "Undo"
+msgid "Set pattern on stroke"
+msgstr "Ezarri eredua trazuan"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:138
+#, fuzzy
+#| msgid "Set mesh on fill"
+msgctxt "Undo"
+msgid "Set hatch on fill"
+msgstr "Ezarri sarea betegarrian"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:138
+#, fuzzy
+#| msgid "Set mesh on stroke"
+msgctxt "Undo"
+msgid "Set hatch on stroke"
+msgstr "Ezarri sarea trazuan"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:154
+#: ../src/ui/widget/paint-attribute.cpp:417
+#, fuzzy
+#| msgid "Set gradient on fill"
+msgctxt "Undo"
+msgid "Set gradient on fill"
+msgstr "Ezarri gradientea betegarrian"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:154
+#: ../src/ui/widget/paint-attribute.cpp:417
+#, fuzzy
+#| msgid "Set gradient on stroke"
+msgctxt "Undo"
+msgid "Set gradient on stroke"
+msgstr "Ezarri gradientea trazuan"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:171
+#: ../src/ui/widget/paint-attribute.cpp:429
+#, fuzzy
+#| msgid "Set mesh on fill"
+msgctxt "Undo"
+msgid "Set mesh on fill"
+msgstr "Ezarri sarea betegarrian"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:171
+#: ../src/ui/widget/paint-attribute.cpp:429
+#, fuzzy
+#| msgid "Set mesh on stroke"
+msgctxt "Undo"
+msgid "Set mesh on stroke"
+msgstr "Ezarri sarea trazuan"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:198
+#: ../src/ui/dialog/fill-and-stroke.cpp:211
+#: ../src/ui/widget/paint-attribute.cpp:208
+#: ../src/ui/widget/paint-attribute.cpp:220
+#, fuzzy
+#| msgid "Set mesh on fill"
+msgctxt "Undo"
+msgid "Set swatch on fill"
+msgstr "Ezarri sarea betegarrian"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:198
+#: ../src/ui/dialog/fill-and-stroke.cpp:211
+#: ../src/ui/widget/paint-attribute.cpp:208
+#: ../src/ui/widget/paint-attribute.cpp:220
+#, fuzzy
+#| msgid "Set mesh on stroke"
+msgctxt "Undo"
+msgid "Set swatch on stroke"
+msgstr "Ezarri sarea trazuan"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:204
+#: ../src/ui/widget/paint-attribute.cpp:213
+#: ../src/ui/widget/swatch-selector.cpp:64
+#, fuzzy
+#| msgid "Change swatch color"
+msgctxt "Undo"
+msgid "Change swatch color"
+msgstr "Aldatu kolore-laginaren kolorea"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:230
+#: ../src/ui/widget/paint-attribute.cpp:231
+#, fuzzy
+#| msgid "Pin swatch"
+msgctxt "Undo"
+msgid "Rename swatch"
+msgstr "Iltzatu lagina"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:246
+#: ../src/ui/widget/paint-attribute.cpp:376
+#, fuzzy
+#| msgid "Set fill color"
+msgctxt "Undo"
+msgid "Set fill color"
+msgstr "Ezarri kolorea"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:246
+#: ../src/ui/widget/paint-attribute.cpp:376
+#, fuzzy
+#| msgid "Set stroke color"
+msgctxt "Undo"
+msgid "Set stroke color"
+msgstr "Ezarri trazuaren kolorea"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:261
+#: ../src/ui/widget/paint-attribute.cpp:340
+#, fuzzy
+#| msgid "Change fill rule"
+msgctxt "Undo"
+msgid "Change fill rule"
+msgstr "Aldatu betegarriaren erregela"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:279
+#: ../src/ui/widget/paint-attribute.cpp:298
+#: ../src/ui/widget/selected-style.cpp:282
+#, fuzzy
+#| msgid "Remove fill"
+msgctxt "Undo"
+msgid "Remove fill"
+msgstr "Kendu betegarria"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:279
+#: ../src/ui/widget/paint-attribute.cpp:298
+#: ../src/ui/widget/selected-style.cpp:290
+#, fuzzy
+#| msgid "Remove stroke"
+msgctxt "Undo"
+msgid "Remove stroke"
+msgstr "Kendu trazua"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:289
+#: ../src/ui/widget/paint-attribute.cpp:490
+#: ../src/ui/widget/selected-style.cpp:298
+#, fuzzy
+#| msgid "Unset fill"
+msgctxt "Undo"
+msgid "Unset fill"
+msgstr "Kendu betegarria"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:289
+#: ../src/ui/widget/paint-attribute.cpp:490
+#: ../src/ui/widget/selected-style.cpp:314
+#, fuzzy
+#| msgid "Unset stroke"
+msgctxt "Undo"
+msgid "Unset stroke"
+msgstr "Kendu trazua"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:312
+#: ../src/ui/dialog/fill-and-stroke.cpp:315
+#, fuzzy
+#| msgid "No effect selected"
+msgid "No object selected"
+msgstr "Ez da efekturik hautatu"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:343
+#, fuzzy
+#| msgid "Multiple stops"
+msgid "Multiple styles"
+msgstr "Geldiune anitz"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:355
 msgid "Select color"
@@ -33583,7 +33771,7 @@ msgid "AaBbCcIiPpQq12369$€¢?.;/()"
 msgstr "AaBbCcIiPpQqÑñ12369$€¢?.;/()"
 
 #: ../src/ui/dialog/text-edit.cpp:524 ../src/ui/dialog/text-edit.cpp:527
-#: ../src/ui/tools/text-tool.cpp:1431
+#: ../src/ui/tools/text-tool.cpp:1434
 #, fuzzy
 #| msgid "Set text style"
 msgctxt "Undo"
@@ -37180,7 +37368,7 @@ msgstr "Txertatu Unicode karakterea"
 msgid "Unicode (<b>Enter</b> to finish): %s: %s"
 msgstr "Unicode (<b>Enter</b> amaitzeko): %s, %s"
 
-#: ../src/ui/tools/text-tool.cpp:351 ../src/ui/tools/text-tool.cpp:724
+#: ../src/ui/tools/text-tool.cpp:351 ../src/ui/tools/text-tool.cpp:727
 msgid "Unicode (<b>Enter</b> to finish): "
 msgstr "Unicode (<b>Enter</b> amaitzeko): "
 
@@ -37226,123 +37414,123 @@ msgstr ""
 msgid "Text spacing modification is not supported in SVG Flowtext"
 msgstr ""
 
-#: ../src/ui/tools/text-tool.cpp:709
+#: ../src/ui/tools/text-tool.cpp:712
 msgid "No-break space"
 msgstr "Zuriune zatiezina"
 
-#: ../src/ui/tools/text-tool.cpp:710
+#: ../src/ui/tools/text-tool.cpp:713
 #, fuzzy
 #| msgid "Insert no-break space"
 msgctxt "Undo"
 msgid "Insert no-break space"
 msgstr "Txertatu zuriune zatiezina"
 
-#: ../src/ui/tools/text-tool.cpp:759
+#: ../src/ui/tools/text-tool.cpp:762
 #, fuzzy
 #| msgid "Make bold"
 msgctxt "Undo"
 msgid "Make bold"
 msgstr "Lodia"
 
-#: ../src/ui/tools/text-tool.cpp:789
+#: ../src/ui/tools/text-tool.cpp:792
 #, fuzzy
 #| msgid "Make italic"
 msgctxt "Undo"
 msgid "Make italic"
 msgstr "Etzana"
 
-#: ../src/ui/tools/text-tool.cpp:832
+#: ../src/ui/tools/text-tool.cpp:835
 #, fuzzy
 #| msgid "New line"
 msgctxt "Undo"
 msgid "New line"
 msgstr "Lerro berria"
 
-#: ../src/ui/tools/text-tool.cpp:874
+#: ../src/ui/tools/text-tool.cpp:877
 #, fuzzy
 #| msgid "Backspace"
 msgctxt "Undo"
 msgid "Backspace"
 msgstr "Atzera-tekla"
 
-#: ../src/ui/tools/text-tool.cpp:927
+#: ../src/ui/tools/text-tool.cpp:930
 #, fuzzy
 #| msgid "Kern to the left"
 msgctxt "Undo"
 msgid "Kern to the left"
 msgstr "Karaktere-tartea ezkerrera"
 
-#: ../src/ui/tools/text-tool.cpp:954
+#: ../src/ui/tools/text-tool.cpp:957
 #, fuzzy
 #| msgid "Kern to the right"
 msgctxt "Undo"
 msgid "Kern to the right"
 msgstr "Karaktere-tartea eskuinera"
 
-#: ../src/ui/tools/text-tool.cpp:981
+#: ../src/ui/tools/text-tool.cpp:984
 #, fuzzy
 #| msgid "Kern up"
 msgctxt "Undo"
 msgid "Kern up"
 msgstr "Karaktere-tartea gora"
 
-#: ../src/ui/tools/text-tool.cpp:1008
+#: ../src/ui/tools/text-tool.cpp:1011
 #, fuzzy
 #| msgid "Kern down"
 msgctxt "Undo"
 msgid "Kern down"
 msgstr "Karaktere-tartea behera"
 
-#: ../src/ui/tools/text-tool.cpp:1092
+#: ../src/ui/tools/text-tool.cpp:1095
 #, fuzzy
 #| msgid "Rotate counterclockwise"
 msgctxt "Undo"
 msgid "Rotate counter-clockwise"
 msgstr "Biratu ezkerrera"
 
-#: ../src/ui/tools/text-tool.cpp:1113
+#: ../src/ui/tools/text-tool.cpp:1116
 #, fuzzy
 #| msgid "Rotate clockwise"
 msgctxt "Undo"
 msgid "Rotate clockwise"
 msgstr "Biratu eskuinera"
 
-#: ../src/ui/tools/text-tool.cpp:1131
+#: ../src/ui/tools/text-tool.cpp:1134
 #, fuzzy
 #| msgid "Contract line spacing"
 msgctxt "Undo"
 msgid "Contract line spacing"
 msgstr "Murriztu lerro arteko tartea"
 
-#: ../src/ui/tools/text-tool.cpp:1138
+#: ../src/ui/tools/text-tool.cpp:1141
 #, fuzzy
 #| msgid "Contract letter spacing"
 msgctxt "Undo"
 msgid "Contract letter spacing"
 msgstr "Murriztu hizki arteko tartea"
 
-#: ../src/ui/tools/text-tool.cpp:1157
+#: ../src/ui/tools/text-tool.cpp:1160
 #, fuzzy
 #| msgid "Expand line spacing"
 msgctxt "Undo"
 msgid "Expand line spacing"
 msgstr "Zabaldu lerro arteko tartea"
 
-#: ../src/ui/tools/text-tool.cpp:1164
+#: ../src/ui/tools/text-tool.cpp:1167
 #, fuzzy
 #| msgid "Expand letter spacing"
 msgctxt "Undo"
 msgid "Expand letter spacing"
 msgstr "Zabaldu hizki arteko tartea"
 
-#: ../src/ui/tools/text-tool.cpp:1299
+#: ../src/ui/tools/text-tool.cpp:1302
 #, fuzzy
 #| msgid "Paste text"
 msgctxt "Undo"
 msgid "Paste text"
 msgstr "Itsatsi testua"
 
-#: ../src/ui/tools/text-tool.cpp:1584
+#: ../src/ui/tools/text-tool.cpp:1587
 #, c-format
 msgid "Type or edit text (%d character%s); <b>Enter</b> to start new line."
 msgid_plural ""
@@ -37354,7 +37542,7 @@ msgstr[1] ""
 "Idatzi edo editatu testua ('%2$s' %1$d karaktere); <b>Sartu</b> lerro berria "
 "hasteko."
 
-#: ../src/ui/tools/text-tool.cpp:1585
+#: ../src/ui/tools/text-tool.cpp:1588
 #, c-format
 msgid ""
 "Type or edit flowed text (%d character%s); <b>Enter</b> to start new "
@@ -37369,7 +37557,7 @@ msgstr[1] ""
 "Idatzi edo editatu testu mugikorra ('%2$s' %1$d karaktere); <b>Sartu</b> "
 "paragrafo berria hasteko."
 
-#: ../src/ui/tools/text-tool.cpp:1704 ../src/ui/tools/tool-data.cpp:58
+#: ../src/ui/tools/text-tool.cpp:1707 ../src/ui/tools/tool-data.cpp:58
 msgid ""
 "<b>Click</b> to select or create text, <b>drag</b> to create flowed text; "
 "then type."
@@ -39406,7 +39594,7 @@ msgid "Fill"
 msgstr "Bete"
 
 #: ../src/ui/widget/paint-attribute.cpp:50 ../src/ui/widget/style-swatch.cpp:78
-#: ../src/ui/widget/style/paint-order.cpp:21 ../share/ui/pattern-edit.glade:551
+#: ../src/ui/widget/style/paint-order.cpp:21 ../share/ui/pattern-edit.glade:559
 #: ../share/extensions/frame.inx:22
 #: ../share/extensions/markers_strokepaint.inx:21
 msgid "Stroke"
@@ -39425,37 +39613,6 @@ msgstr "Ezkutatu objektua"
 msgctxt "Undo"
 msgid "Unhide object"
 msgstr "Erakutsi objektua"
-
-#: ../src/ui/widget/paint-attribute.cpp:208
-#: ../src/ui/widget/paint-attribute.cpp:220
-#, fuzzy
-#| msgid "Set mesh on fill"
-msgctxt "Undo"
-msgid "Set swatch on fill"
-msgstr "Ezarri sarea betegarrian"
-
-#: ../src/ui/widget/paint-attribute.cpp:208
-#: ../src/ui/widget/paint-attribute.cpp:220
-#, fuzzy
-#| msgid "Set mesh on stroke"
-msgctxt "Undo"
-msgid "Set swatch on stroke"
-msgstr "Ezarri sarea trazuan"
-
-#: ../src/ui/widget/paint-attribute.cpp:213
-#: ../src/ui/widget/swatch-selector.cpp:64
-#, fuzzy
-#| msgid "Change swatch color"
-msgctxt "Undo"
-msgid "Change swatch color"
-msgstr "Aldatu kolore-laginaren kolorea"
-
-#: ../src/ui/widget/paint-attribute.cpp:231
-#, fuzzy
-#| msgid "Pin swatch"
-msgctxt "Undo"
-msgid "Rename swatch"
-msgstr "Iltzatu lagina"
 
 #: ../src/ui/widget/paint-attribute.cpp:263 ../share/ui/paint-inherit.ui:57
 #, fuzzy
@@ -39488,22 +39645,6 @@ msgstr "Gehitu etena"
 msgid "No stroke"
 msgstr "Trazurik gabe"
 
-#: ../src/ui/widget/paint-attribute.cpp:298
-#: ../src/ui/widget/selected-style.cpp:282
-#, fuzzy
-#| msgid "Remove fill"
-msgctxt "Undo"
-msgid "Remove fill"
-msgstr "Kendu betegarria"
-
-#: ../src/ui/widget/paint-attribute.cpp:298
-#: ../src/ui/widget/selected-style.cpp:290
-#, fuzzy
-#| msgid "Remove stroke"
-msgctxt "Undo"
-msgid "Remove stroke"
-msgstr "Kendu trazua"
-
 #: ../src/ui/widget/paint-attribute.cpp:329
 #, fuzzy
 #| msgid "Fill opacity:"
@@ -39518,71 +39659,6 @@ msgctxt "Undo"
 msgid "Set stroke opacity"
 msgstr "Trazuaren opakutasuna:"
 
-#: ../src/ui/widget/paint-attribute.cpp:340
-#, fuzzy
-#| msgid "Change fill rule"
-msgctxt "Undo"
-msgid "Change fill rule"
-msgstr "Aldatu betegarriaren erregela"
-
-#: ../src/ui/widget/paint-attribute.cpp:376
-#, fuzzy
-#| msgid "Set fill color"
-msgctxt "Undo"
-msgid "Set fill color"
-msgstr "Ezarri kolorea"
-
-#: ../src/ui/widget/paint-attribute.cpp:376
-#, fuzzy
-#| msgid "Set stroke color"
-msgctxt "Undo"
-msgid "Set stroke color"
-msgstr "Ezarri trazuaren kolorea"
-
-#: ../src/ui/widget/paint-attribute.cpp:393
-#: ../src/ui/widget/paint-attribute.cpp:405
-#, fuzzy
-#| msgid "Set pattern on fill"
-msgctxt "Undo"
-msgid "Set pattern on fill"
-msgstr "Ezarri eredua betegarrian"
-
-#: ../src/ui/widget/paint-attribute.cpp:393
-#: ../src/ui/widget/paint-attribute.cpp:405
-#, fuzzy
-#| msgid "Set pattern on stroke"
-msgctxt "Undo"
-msgid "Set pattern on stroke"
-msgstr "Ezarri eredua trazuan"
-
-#: ../src/ui/widget/paint-attribute.cpp:417
-#, fuzzy
-#| msgid "Set gradient on fill"
-msgctxt "Undo"
-msgid "Set gradient on fill"
-msgstr "Ezarri gradientea betegarrian"
-
-#: ../src/ui/widget/paint-attribute.cpp:417
-#, fuzzy
-#| msgid "Set gradient on stroke"
-msgctxt "Undo"
-msgid "Set gradient on stroke"
-msgstr "Ezarri gradientea trazuan"
-
-#: ../src/ui/widget/paint-attribute.cpp:429
-#, fuzzy
-#| msgid "Set mesh on fill"
-msgctxt "Undo"
-msgid "Set mesh on fill"
-msgstr "Ezarri sarea betegarrian"
-
-#: ../src/ui/widget/paint-attribute.cpp:429
-#, fuzzy
-#| msgid "Set mesh on stroke"
-msgctxt "Undo"
-msgid "Set mesh on stroke"
-msgstr "Ezarri sarea trazuan"
-
 #: ../src/ui/widget/paint-attribute.cpp:479
 #, fuzzy
 #| msgid "Invert fill"
@@ -39596,22 +39672,6 @@ msgstr "Alderantzikatu betegarria"
 msgctxt "Undo"
 msgid "Inherit stroke"
 msgstr "Alderantzikatu trazua"
-
-#: ../src/ui/widget/paint-attribute.cpp:490
-#: ../src/ui/widget/selected-style.cpp:298
-#, fuzzy
-#| msgid "Unset fill"
-msgctxt "Undo"
-msgid "Unset fill"
-msgstr "Kendu betegarria"
-
-#: ../src/ui/widget/paint-attribute.cpp:490
-#: ../src/ui/widget/selected-style.cpp:314
-#, fuzzy
-#| msgid "Unset stroke"
-msgctxt "Undo"
-msgid "Unset stroke"
-msgstr "Kendu trazua"
 
 #: ../src/ui/widget/paint-attribute.cpp:632
 #, fuzzy
@@ -39740,12 +39800,6 @@ msgstr ""
 "Betegarria lisoa da azpibide bat aurkako noranzkokoa ez bada (betetze-araua: "
 "zero ez denean)"
 
-#: ../src/ui/widget/paint-selector.cpp:207
-#, fuzzy
-#| msgid "Color Selector"
-msgid "Recolor Selection"
-msgstr "Kolore-hautatzailea"
-
 #: ../src/ui/widget/paint-selector.cpp:480
 msgid "<b>No objects</b>"
 msgstr "<b>Objekturik ez</b>"
@@ -39778,13 +39832,13 @@ msgstr "Erabili <b>'Sarea' tresna</b> sarea aldatzeko."
 msgid "<b>Mesh fill</b>"
 msgstr "<b>Sare-betegarria</b>"
 
-#: ../src/ui/widget/paint-selector.cpp:1030
+#: ../src/ui/widget/paint-selector.cpp:1031
 #, fuzzy
 #| msgid "Objects to Pattern"
 msgid "Recolor Pattern"
 msgstr "Objektuak eredu"
 
-#: ../src/ui/widget/paint-selector.cpp:1176
+#: ../src/ui/widget/paint-selector.cpp:1177
 msgid "<b>Swatch fill</b>"
 msgstr "<b>Paletaren betegarria</b>"
 
@@ -39858,7 +39912,43 @@ msgctxt "Paint type"
 msgid "None"
 msgstr "Bat ere ez"
 
-#: ../src/ui/widget/pattern-editor.cpp:78
+#: ../src/ui/widget/paint-switch.cpp:362
+#, fuzzy
+#| msgid "Color Matrix"
+msgid "Color Map"
+msgstr "Koloreen matrizea"
+
+#: ../src/ui/widget/paint-switch.cpp:362 ../share/ui/paint-switch.ui:42
+#, fuzzy
+#| msgid "Show color labels"
+msgid "Show color map"
+msgstr "Erakutsi koloreen etiketak"
+
+#: ../src/ui/widget/paint-switch.cpp:366 ../share/ui/widget-recolor.ui:139
+#, fuzzy
+#| msgid "Color Wheel"
+msgid "Color Wheel"
+msgstr "Kolore-gurpila"
+
+#: ../src/ui/widget/paint-switch.cpp:366 ../share/ui/paint-switch.ui:49
+#, fuzzy
+#| msgid "Show color labels"
+msgid "Show color wheel"
+msgstr "Erakutsi koloreen etiketak"
+
+#: ../src/ui/widget/paint-switch.cpp:370
+#, fuzzy
+#| msgid "Only numbers"
+msgid "Only Sliders"
+msgstr "Zenbakiak soilik"
+
+#: ../src/ui/widget/paint-switch.cpp:370 ../share/ui/paint-switch.ui:57
+#, fuzzy
+#| msgid "Show color labels"
+msgid "Show color sliders only"
+msgstr "Erakutsi koloreen etiketak"
+
+#: ../src/ui/widget/pattern-editor.cpp:84
 msgid "Pattern color"
 msgstr "Eredu-kolorea"
 
@@ -40682,21 +40772,21 @@ msgstr "Ezkutatu marrak esferaren atzean"
 msgid "The content of the shape"
 msgstr "Konoaren amaierako kokalekua"
 
-#: ../src/ui/widget/swatch-editor.cpp:53
+#: ../src/ui/widget/swatch-editor.cpp:54
 #, fuzzy
 #| msgid "Remove unused IDs"
 msgctxt "Undo"
 msgid "Removed unused swatches"
 msgstr "Kendu erabili gabeko IDak"
 
-#: ../src/ui/widget/swatch-editor.cpp:417
+#: ../src/ui/widget/swatch-editor.cpp:418
 #, fuzzy
 #| msgid "Import Pages"
 msgctxt "Undo"
 msgid "Import swatches"
 msgstr "Inportatu orriak"
 
-#: ../src/ui/widget/swatch-editor.cpp:447
+#: ../src/ui/widget/swatch-editor.cpp:448
 #, fuzzy
 #| msgid "Inkscape license"
 msgid "Inkscape swatch list"
@@ -43115,21 +43205,21 @@ msgstr "Angelu finkoa:"
 
 #: ../share/ui/marker-popup.glade:301 ../share/ui/object-attributes.glade:117
 #: ../share/ui/object-attributes.glade:130
-#: ../share/ui/object-attributes.glade:979 ../share/ui/pattern-edit.glade:319
+#: ../share/ui/object-attributes.glade:979 ../share/ui/pattern-edit.glade:424
 #: ../share/ui/statusbar.ui:166
 #, fuzzy
 #| msgid "0°"
 msgid "°"
 msgstr "0°"
 
-#: ../share/ui/marker-popup.glade:325 ../share/ui/pattern-edit.glade:344
+#: ../share/ui/marker-popup.glade:325 ../share/ui/pattern-edit.glade:449
 #, fuzzy
 #| msgid "X"
 msgctxt "Offset X"
 msgid "X"
 msgstr "X"
 
-#: ../share/ui/marker-popup.glade:337 ../share/ui/pattern-edit.glade:356
+#: ../share/ui/marker-popup.glade:337 ../share/ui/pattern-edit.glade:461
 #, fuzzy
 #| msgid "Y"
 msgctxt "Offset Y"
@@ -43356,7 +43446,7 @@ msgstr "Tarteak"
 msgid "Kerning"
 msgstr "_Karaktere-tartea"
 
-#: ../share/ui/object-attributes.glade:848 ../share/ui/pattern-edit.glade:309
+#: ../share/ui/object-attributes.glade:848 ../share/ui/pattern-edit.glade:414
 #: ../share/ui/toolbar-spray.ui:176
 #, fuzzy
 #| msgid "_Rotation"
@@ -43604,14 +43694,31 @@ msgstr "Lauza-tamaina:"
 msgid "Pattern fill"
 msgstr "Eredua (betegarria)"
 
-#: ../share/ui/pattern-edit.glade:281
+#: ../share/ui/pattern-edit.glade:298
+msgid "Apply color to the current pattern"
+msgstr "Aplikatu kolorea uneko ereduari"
+
+#: ../share/ui/pattern-edit.glade:340
+msgid ""
+"You can change Scale, Position and Rotation of this pattern by dragging "
+"handles on canvas."
+msgstr ""
+
+#. This is a hint that shows up when pattern name is blank
+#: ../share/ui/pattern-edit.glade:359
+#, fuzzy
+#| msgid "R_ename"
+msgid "name"
+msgstr "Aldatu _izena"
+
+#: ../share/ui/pattern-edit.glade:386
 #, fuzzy
 #| msgid "X"
 msgctxt "Scale X"
 msgid "X"
 msgstr "X"
 
-#: ../share/ui/pattern-edit.glade:294
+#: ../share/ui/pattern-edit.glade:399
 #, fuzzy
 #| msgid "Y"
 msgctxt "Scale Y"
@@ -43619,31 +43726,14 @@ msgid "Y"
 msgstr "Y"
 
 #. A gap between pattern tiles
-#: ../share/ui/pattern-edit.glade:369
+#: ../share/ui/pattern-edit.glade:474
 #, fuzzy
 #| msgid "Gap"
 msgctxt "pattern tile gap"
 msgid "Gap"
 msgstr "Tartea"
 
-#: ../share/ui/pattern-edit.glade:399
-msgid "Apply color to the current pattern"
-msgstr "Aplikatu kolorea uneko ereduari"
-
-#: ../share/ui/pattern-edit.glade:441
-msgid ""
-"You can change Scale, Position and Rotation of this pattern by dragging "
-"handles on canvas."
-msgstr ""
-
-#. This is a hint that shows up when pattern name is blank
-#: ../share/ui/pattern-edit.glade:460
-#, fuzzy
-#| msgid "R_ename"
-msgid "name"
-msgstr "Aldatu _izena"
-
-#: ../share/ui/pattern-edit.glade:530
+#: ../share/ui/pattern-edit.glade:538
 msgid "Pitch"
 msgstr ""
 
@@ -44900,23 +44990,11 @@ msgstr "%"
 msgid "Set path fill rule"
 msgstr "Ezarri trazuaren kolorea gorrira:"
 
-#: ../share/ui/paint-switch.ui:42
+#: ../share/ui/paint-switch.ui:75
 #, fuzzy
-#| msgid "Show color labels"
-msgid "Show color map"
-msgstr "Erakutsi koloreen etiketak"
-
-#: ../share/ui/paint-switch.ui:49
-#, fuzzy
-#| msgid "Show color labels"
-msgid "Show color wheel"
-msgstr "Erakutsi koloreen etiketak"
-
-#: ../share/ui/paint-switch.ui:57
-#, fuzzy
-#| msgid "Show color labels"
-msgid "Show color sliders only"
-msgstr "Erakutsi koloreen etiketak"
+#| msgid "Color Markers"
+msgid "Color Pickers"
+msgstr "Koloreen markatzaileak"
 
 #: ../share/ui/statusbar.ui:75
 msgid ""
@@ -46496,12 +46574,6 @@ msgstr "Zooma 2-1"
 #| msgid "Color Shift"
 msgid "Color List"
 msgstr "Kolorearen desplazamendua"
-
-#: ../share/ui/widget-recolor.ui:139
-#, fuzzy
-#| msgid "Color Wheel"
-msgid "Color Wheel"
-msgstr "Kolore-gurpila"
 
 #: ../share/ui/widget-recolor.ui:159
 #, fuzzy
@@ -59583,9 +59655,6 @@ msgstr "Ehunekoa"
 
 #~ msgid "Image File"
 #~ msgstr "Irudiaren fitxategia"
-
-#~ msgid "No effect selected"
-#~ msgstr "Ez da efekturik hautatu"
 
 #~ msgid "Effect parameters"
 #~ msgstr "Efektuaren parametroak"
