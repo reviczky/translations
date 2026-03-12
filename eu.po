@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: inkscape 0.91\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
 "POT-Creation-Date: 2026-03-09 01:27+0000\n"
-"PO-Revision-Date: 2026-03-12 02:55+0000\n"
+"PO-Revision-Date: 2026-03-12 21:11+0000\n"
 "Last-Translator: Asier Saratsua Garmendia <asier.sarasua@gmail.com>\n"
 "Language-Team: Basque <https://translate.inkscape.org/projects/inkscape/"
 "master/inkscape/eu/>\n"
@@ -413,7 +413,7 @@ msgstr "Txarrantxa"
 
 #: ../build/share/filters/filters.svg.h:100
 msgid "Gray bevelled wires with drop shadows"
-msgstr "Hari alakatu grisak, itzal tantekin"
+msgstr "Hari alakatu grisak itzal lausoekin"
 
 #: ../build/share/filters/filters.svg.h:102
 msgid "Swiss Cheese"
@@ -6211,6 +6211,9 @@ msgid ""
 "does not work on grayscale, allowed are 1..256; default is 0, that means not "
 "color reduction is done."
 msgstr ""
+"color-count <sinatu gabea>: bit-mapa bat zenbat koloretara murriztuko den, "
+"ez du funtzionatzen gris-eskaletan, 1..256 onartzen dira; lehenespena 0 da, "
+"horrek esan nahi du ez dela kolore-murrizketarik egongo."
 
 #: ../src/3rdparty/autotrace/include/autotrace/autotrace.h:131
 msgid ""
@@ -6218,12 +6221,17 @@ msgid ""
 "than this, it is considered a corner, even if it is within `corner-surround' "
 "pixels of another corner; default is 60. "
 msgstr ""
+"corner-always-threshold <angelua-graduetan>: pixel bateko angelua hau baino "
+"txikiagoa bada, izkinatzat hartzen da, baita beste izkina batetik `corner-"
+"surround' pixel baino gutxiagora badago ere; lehenespena 60 da. "
 
 #: ../src/3rdparty/autotrace/include/autotrace/autotrace.h:137
 msgid ""
 "corner-surround <unsigned>: number of pixels on either side of a point to "
 "consider when determining if that point is a corner; default is 4. "
 msgstr ""
+"corner-surround <sinatu gabea>: puntu bat izkinatzat hartzeko puntu horren "
+"alboetako batean egon behar duen pixel kopurua; lehenespena 4 da. "
 
 #: ../src/3rdparty/autotrace/include/autotrace/autotrace.h:143
 msgid ""
@@ -6231,6 +6239,9 @@ msgid ""
 "successor(s) meet at an angle smaller than this, it's a corner; default is "
 "100. "
 msgstr ""
+"corner-threshold <angelua-graduetan>: pixel batek, bere aurrekoek eta bere "
+"atzekoek hau baino txikiagoa den angelu batekin bat egiten badute, izkina "
+"bat da; lehenespena 100 da. "
 
 #: ../src/3rdparty/autotrace/include/autotrace/autotrace.h:149
 msgid ""
@@ -6243,6 +6254,8 @@ msgid ""
 "filter-iterations <unsigned>: smooth the curve this many times before "
 "fitting; default is 4."
 msgstr ""
+"filter-iterations <sinatu gabea>: leundu kurba honenbeste aldiz doitu baino "
+"lehen; lehenespena 4 da."
 
 #: ../src/3rdparty/autotrace/include/autotrace/autotrace.h:159
 msgid ""
@@ -14921,7 +14934,7 @@ msgstr "Elurra erori da objektuaren gainean"
 
 #: ../src/extension/internal/filter/shadows.h:66 ../src/filter-enums.cpp:30
 msgid "Drop Shadow"
-msgstr "Jaregin itzala"
+msgstr "Itzal lausoa"
 
 #: ../src/extension/internal/filter/shadows.h:70
 msgid "Blur radius (px)"
@@ -14961,7 +14974,7 @@ msgstr "Erabili objektuaren kolorea"
 
 #: ../src/extension/internal/filter/shadows.h:93
 msgid "Colorizable Drop shadow"
-msgstr "Jaregindako itzal koloreztagarria"
+msgstr "Itzal lauso koloreztagarria"
 
 #: ../src/extension/internal/filter/textures.h:64
 msgid "Ink Blot"
@@ -18508,6 +18521,9 @@ msgid ""
 "Transformations only, original path data, path with Live Path Effects, or "
 "Spiro/BSpline shapes only."
 msgstr ""
+"Aukeratu zein bide-geometria sinkronizatuko den jatorrizko objektuarekin: "
+"Eraldaketak soilik, jatorrizko bide-datuak, bidea LPEekin edo Spiro/BSpline "
+"formak soilik."
 
 #: ../src/live_effects/lpe-clone-original.cpp:54
 #, fuzzy
@@ -21039,12 +21055,16 @@ msgid ""
 "Add nodes to path evenly. Choose <b>Segment size</b> method from the "
 "dropdown to use this subdivision method."
 msgstr ""
+"Gehitu nodoak bideari modu erregularrean. Aukeratu <b>Segmentu-tamaina</b> "
+"metodoa goitibeherakoan azpizatiketa-metodo hau erabiltzeko."
 
 #: ../src/live_effects/lpe-roughen.cpp:54
 msgid ""
 "Add nodes between existing nodes. Choose <b>Number of segments</b> method "
 "from the dropdown to use this subdivision method."
 msgstr ""
+"Gehitu nodoak lehendik dauden nodoen artean. Aukeratu <b>Segmentu-tamaina</"
+"b> metodoa goitibeherakoan azpizatiketa-metodo hau erabiltzeko."
 
 #: ../src/live_effects/lpe-roughen.cpp:55
 msgid "Displace ←→"
@@ -21085,6 +21105,8 @@ msgid ""
 "Uncheck to use this LPE for just adding nodes, without roughening; useful "
 "for further interactive processing."
 msgstr ""
+"Desmarkatu hau LPE hau nodoak gehitzeko soilik erabiltzeko, forma laztu gabe;"
+" erabilgarria geroagoko prozesatze interaktiborako."
 
 #: ../src/live_effects/lpe-roughen.cpp:60
 msgid "Fixed displacement"
@@ -21206,7 +21228,7 @@ msgstr "_Markatu distantzia:"
 
 #: ../src/live_effects/lpe-ruler.cpp:53
 msgid "Rotate marks (-180° to 180°)"
-msgstr ""
+msgstr "Biratu markak (-180° eta 180°)"
 
 #: ../src/live_effects/lpe-ruler.cpp:54
 msgid "Shift marks _by:"
@@ -21273,6 +21295,8 @@ msgid ""
 "Change number of repeats of simplifying operation. Useful for complex paths "
 "that need to be significantly simplified. "
 msgstr ""
+"Aldatu soiltze-eragiketaren errepikatze kopurua. Erabilgarria asko soiltzea "
+"behar duten bide konplexuetarako. "
 
 #: ../src/live_effects/lpe-simplify.cpp:28
 msgid "Drag slider to set the amount of simplification"
@@ -21290,7 +21314,7 @@ msgstr "Heldulekuaren tamaina"
 
 #: ../src/live_effects/lpe-simplify.cpp:31
 msgid "Size of the handles in the effect visualization (not editable)"
-msgstr ""
+msgstr "Heldulekuen tamaina efektuaren bisualizazioan (ez da editagarria)"
 
 #: ../src/live_effects/lpe-simplify.cpp:32
 #, fuzzy
@@ -21302,6 +21326,8 @@ msgstr "Bideak soiltzen (bakoitza bere aldetik)"
 msgid ""
 "Simplify each path individually. This maintains detail in complex shapes."
 msgstr ""
+"Soildu bide bakoitza bere aldetik. Horrela, xehetasunak mantenduko dira "
+"forma konplexuetan."
 
 #: ../src/live_effects/lpe-simplify.cpp:34
 msgid "Just coalesce"
@@ -21542,7 +21568,7 @@ msgstr "Erdia"
 
 #: ../src/live_effects/lpe-taperstroke.cpp:94
 msgid "Clamp"
-msgstr ""
+msgstr "Bridatu"
 
 #: ../src/live_effects/lpe-taperstroke.cpp:102
 msgid "Select subpath:"
@@ -25473,7 +25499,7 @@ msgstr "Sartu %1 bat..."
 
 #: ../src/ui/dialog/command-palette.cpp:1055
 msgid "Enter search term to search for a command"
-msgstr ""
+msgstr "Sartu bilaketa-terminoa komando bat bilatzeko"
 
 #: ../src/ui/dialog/command-palette.cpp:1085
 msgid "Enter action argument"
@@ -25605,7 +25631,7 @@ msgstr "_Hobespenak"
 
 #: ../src/ui/dialog/dialog-data.cpp:69
 msgid "_Debugger"
-msgstr ""
+msgstr "_Araztailea"
 
 #: ../src/ui/dialog/dialog-data.cpp:71
 msgid "Prototype"
@@ -25846,12 +25872,12 @@ msgstr "Txandakatu orrialde etiketa estiloa"
 #: ../src/ui/dialog/document-properties.cpp:534
 msgctxt "Undo"
 msgid "Toggle system coordinate Y axis orientation"
-msgstr ""
+msgstr "Aldatu sistema-koordenatuaren ardatzaren orientazioa"
 
 #: ../src/ui/dialog/document-properties.cpp:537
 msgctxt "Undo"
 msgid "Toggle system coordinate origin correction"
-msgstr ""
+msgstr "Aldatu sistema-koordenatuaren jatorrizko zuzenketa"
 
 #: ../src/ui/dialog/document-properties.cpp:572
 msgid "<b>Guides</b>"
@@ -25997,7 +26023,7 @@ msgstr "Gorde sareta"
 
 #: ../src/ui/dialog/document-properties.cpp:1408
 msgid "There are no grids defined."
-msgstr ""
+msgstr "Ez da saretarik definitu."
 
 #: ../src/ui/dialog/document-properties.cpp:1622
 #, fuzzy
@@ -26243,7 +26269,7 @@ msgstr "Lerrokatu"
 
 #: ../src/ui/dialog/document-properties.cpp:1881
 msgid "Align grid origin relative to active page."
-msgstr ""
+msgstr "Lerrokatu saretaren jatorria orri aktiboarekiko."
 
 #: ../src/ui/dialog/document-properties.cpp:1913
 #, fuzzy
@@ -26414,7 +26440,7 @@ msgstr "Ez da elementurik hautatu."
 
 #: ../src/ui/dialog/export-batch.cpp:719
 msgid "Can not save to a directory that is actually a file."
-msgstr ""
+msgstr "Ezin da gorde fitxategi bat den direktorio batean."
 
 #: ../src/ui/dialog/export-batch.cpp:724
 #, c-format
@@ -26422,6 +26448,8 @@ msgid ""
 "<span weight=\"bold\" size=\"larger\">Directory \"%s\" doesn't exist. Create "
 "it now?</span>"
 msgstr ""
+"<span weight=\"bold\" size=\"larger\">\"%s\" direktorioa ez da existitzen. "
+"Sortu orain?</span>"
 
 #: ../src/ui/dialog/export-batch.cpp:855 ../src/ui/dialog/export-single.cpp:724
 msgid "Exporting %1"
@@ -26773,7 +26801,7 @@ msgstr "Hautatu kolorea"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:465
 msgid "Define subregion"
-msgstr ""
+msgstr "Definitu azpieskualdea"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:474
 msgid "Position X"
@@ -26886,7 +26914,7 @@ msgstr "Irteera interpolatua duten geralekuen zerrenda"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1170
 msgid "List of discrete values for a step function"
-msgstr ""
+msgstr "Balio diskretuen zerrenda urrats-funtzio baterako"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1259
 #, fuzzy
@@ -27064,7 +27092,7 @@ msgid ""
 "drop shadow effect."
 msgstr ""
 "Sarrera uniformeki lausotzen du. Normalean desplazamenduarekin erabiltzen da "
-"itzalduraren efektua sortzeko."
+"itzal lausoaren efektua sortzeko."
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2802
 msgid ""
@@ -27079,8 +27107,8 @@ msgid ""
 "Offsets the input by an user-defined amount. Commonly used for drop shadow "
 "effects."
 msgstr ""
-"Sarrera desplazatzen du erabiltzaileak definitutako kantitate batean. Itzal-"
-"efektuetan erabiltzen da."
+"Sarrera desplazatzen du erabiltzaileak definitutako kantitate batean. Itzal "
+"lausoaren efektuetan erabiltzen da."
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2806
 msgid ""
@@ -27104,6 +27132,8 @@ msgid ""
 "Creates a drop shadow of the input image. Combines offset, blur, and "
 "compositing in a single convenient primitive."
 msgstr ""
+"Sarrerako irudiaren itzal lauso bat sortzen du. Desplazamendua, lausotzea "
+"eta konposizioa jatorrizko bakar batean konbinatzen ditu."
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:2812
 msgid ""
@@ -29212,7 +29242,7 @@ msgstr "Gaitu atxikitze-adierazlea"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:1725
 msgid "Set whether the GTK interface animations are enabled"
-msgstr ""
+msgstr "Ezarri GTK interfazearen animazioak gaituko diren ala ez"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:1730
 msgid "Status bar"
@@ -29286,11 +29316,11 @@ msgstr ""
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:1750
 msgid "Show drop shadow"
-msgstr "Erakutsi itzala"
+msgstr "Erakutsi itzal lausoa"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:1751
 msgid "Control visibility of drop shadow for Inkscape cursors."
-msgstr "Kontrolatu Inkscape kurtsoreen itzalaren ikusgaitasuna."
+msgstr "Kontrolatu Inkscape kurtsoreen itzal lausoaren ikusgaitasuna."
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:1754
 msgid "Theme"
@@ -29556,7 +29586,7 @@ msgstr "Erakutsi elkargune ezkutuak"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2051
 msgid "Set what shows when loading the program normally."
-msgstr ""
+msgstr "Ezarri zer erakutsiko den programa normal kargatzean."
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2054
 msgid "Dialogs are hidden in taskbar"
@@ -29715,7 +29745,7 @@ msgstr "Elkarrizketa-koadroen izenak bistaratuko dira nahiko lekurik badago"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2116
 msgid "Active tab only"
-msgstr ""
+msgstr "Fitxa aktiboa soilik"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2116
 #, fuzzy
@@ -29777,7 +29807,7 @@ msgstr "Aldatu argiak eta itzalak bereizita"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2133
 msgid "Unified font browser"
-msgstr ""
+msgstr "Letra-tipoen arakatzaile bateratua"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2133
 #, fuzzy
@@ -30566,7 +30596,7 @@ msgstr ""
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2604
 msgid "Limit Undo Size:"
-msgstr ""
+msgstr "Mugatu desegiteen tamaina:"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2605
 msgid ""
@@ -43657,7 +43687,7 @@ msgstr "Edizioan eta esportazioan orriaren atzeko planoan erabilitako kolorea"
 
 #: ../share/ui/page-properties.glade:755
 msgid "Page border and drop shadow color"
-msgstr "Orri-ertzaren eta itzalaren kolorea"
+msgstr "Orri-ertzaren eta itzal lausoaren kolorea"
 
 #: ../share/ui/page-properties.glade:767
 msgid "Desk background color surrounding pages"
@@ -51629,7 +51659,7 @@ msgstr "Alderantzikatu kolore-eskema"
 
 #: ../share/extensions/nicechart.inx:77
 msgid "Drop shadow"
-msgstr "Jaregin itzala"
+msgstr "Itzal lausoa"
 
 #: ../share/extensions/nicechart.inx:80
 msgid "Show values"
