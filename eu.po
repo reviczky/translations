@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: inkscape 0.91\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
 "POT-Creation-Date: 2026-03-09 01:27+0000\n"
-"PO-Revision-Date: 2026-03-15 02:55+0000\n"
+"PO-Revision-Date: 2026-03-16 01:27+0000\n"
 "Last-Translator: Asier Saratsua Garmendia <asier.sarasua@gmail.com>\n"
 "Language-Team: Basque <https://translate.inkscape.org/projects/inkscape/"
 "master/inkscape/eu/>\n"
@@ -163,7 +163,7 @@ msgstr "Ausaz nahastu barneko tinta zuzentzaile zuria"
 
 #: ../build/share/filters/filters.svg.h:26
 msgid "Ink Bleed"
-msgstr "Tinta jarioa"
+msgstr "Tintaren jarioa"
 
 #: ../build/share/filters/filters.svg.h:27
 #: ../build/share/filters/filters.svg.h:31
@@ -1421,7 +1421,7 @@ msgstr "Gouache"
 
 #: ../build/share/filters/filters.svg.h:496
 msgid "Partly opaque water color effect with bleed"
-msgstr "Ur kolore pixka bat opakoaren efektua koskarekin"
+msgstr "Urmargo partzialki opakua jarioarekin"
 
 #: ../build/share/filters/filters.svg.h:498
 msgid "Alpha Engraving"
@@ -8294,8 +8294,6 @@ msgid "Show all layers"
 msgstr "Erakutsi geruza guztiak"
 
 #: ../src/actions/actions-layer.cpp:184 ../src/ui/dialog/objects.cpp:1285
-#, fuzzy
-#| msgid "Hide other layers"
 msgctxt "Undo"
 msgid "Hide other layers"
 msgstr "Ezkutatu beste geruzak"
@@ -9179,7 +9177,7 @@ msgstr "Kendu maskara hautapenetik"
 
 #: ../src/actions/actions-object.cpp:510
 msgid "Object Rotate 90"
-msgstr "Biratu objektua 90 gradu"
+msgstr "Biratu objektua 90°"
 
 #: ../src/actions/actions-object.cpp:510
 msgid "Rotate selection 90° clockwise"
@@ -9187,7 +9185,7 @@ msgstr "Biratu hautapena 90° erlojuaren noranzkoan"
 
 #: ../src/actions/actions-object.cpp:511
 msgid "Object Rotate 90 CCW"
-msgstr "Biratu objektua 90 EKN"
+msgstr "Biratu objektua 90° kontrako noranzkoan"
 
 #: ../src/actions/actions-object.cpp:511
 msgid "Rotate selection 90° counter-clockwise"
@@ -10233,14 +10231,12 @@ msgid "Attempt to remove all transforms from all shapes"
 msgstr "Forma guzietako eraldaketa guztiak kentzeko saiakera"
 
 #: ../src/actions/actions-svg-processing.cpp:709
-#, fuzzy
 msgid "Remove Marker Context Paint"
-msgstr "Kendu karaktere-tarte bikotea"
+msgstr "Kendu markatzailearen testuinguru-margoa"
 
 #: ../src/actions/actions-svg-processing.cpp:709
-#, fuzzy
 msgid "Remove context paints from markers"
-msgstr "Kendu testua bidetik"
+msgstr "Kendu testuinguru-margoak markatzaileetatik"
 
 #: ../src/actions/actions-svg-processing.cpp:711
 msgid "Insert Text Fallback"
@@ -10319,6 +10315,8 @@ msgid ""
 "Annotate every non-path shape with their equivalent path string (not kept up "
 "to date)"
 msgstr ""
+"Jarri oharra bide ez diren forma guztiei beren bide-kate baliokidearekin "
+"(ez da eguneratuta mantentzen)"
 
 #: ../src/actions/actions-svg-processing.cpp:723
 msgid "Clean up Document"
@@ -10329,8 +10327,6 @@ msgid "Remove unused definitions (gradients, etc.)"
 msgstr "Kendu erabili gabeko definizioak (gradienteak, etab.)"
 
 #: ../src/actions/actions-text.cpp:70
-#, fuzzy
-#| msgid "Text"
 msgctxt "Action Section"
 msgid "Text"
 msgstr "Testua"
@@ -10353,15 +10349,15 @@ msgstr "Kendu testua bidetik"
 
 #: ../src/actions/actions-text.cpp:77
 msgid "Flow into Frame"
-msgstr "Egokitu markoan"
+msgstr "Isuri markoan"
 
 #: ../src/actions/actions-text.cpp:77
 msgid ""
 "Put text into a frame (path or shape), creating a flowed text linked to the "
 "frame object"
 msgstr ""
-"Jarri testua markoan (bidean edo forman), markoa objektura estekatutako "
-"testu mugikorra sortuz"
+"Jarri testua markoan (bidean edo forman), marko-objektura estekatutako testu "
+"isuria sortuz"
 
 #: ../src/actions/actions-text.cpp:78
 msgid "Set Subtraction Frames"
@@ -10372,12 +10368,12 @@ msgid ""
 "Flow text around a frame (path or shape), only available for SVG 2.0 Flow "
 "text."
 msgstr ""
-"Egokitu testua marko (bide edo forma) baten inguruan, SVG 2.0 testu "
-"egokituan soilik erabilgarri."
+"Isuri testua marko (bide edo forma) baten inguruan, SVG 2.0 testu isurian "
+"soilik erabilgarri."
 
 #: ../src/actions/actions-text.cpp:79
 msgid "Unflow"
-msgstr "Desegin egokitzea"
+msgstr "Desegin isurtzea"
 
 #: ../src/actions/actions-text.cpp:79
 msgid "Remove text from frame (creates a single-line text object)"
@@ -10389,7 +10385,7 @@ msgstr "Bihurtu testu"
 
 #: ../src/actions/actions-text.cpp:80
 msgid "Convert flowed text to regular text object (preserves appearance)"
-msgstr "Bihurtu testu mugikorra testu-objektu arruntean (itxura mantentzen du)"
+msgstr "Bihurtu testu isuria testu-objektu arrunt (itxura mantentzen du)"
 
 #: ../src/actions/actions-text.cpp:81
 msgid "Convert to Glyphs"
@@ -10631,25 +10627,19 @@ msgstr ""
 "Txandakatu Tanta-zenbatzeko tresna eta erabilitako azken tresnaren artean"
 
 #: ../src/actions/actions-transform.cpp:126
-#, fuzzy
-#| msgid "Reapply Transforms"
 msgctxt "Undo"
 msgid "Reapply Transforms"
-msgstr "Aplikatu berriro transformazioa"
+msgstr "Aplikatu berriro eraldaketak"
 
 #: ../src/actions/actions-transform.cpp:135
-#, fuzzy
-#| msgid "Rotate Page 90°"
 msgctxt "Undo"
 msgid "Rotate Page"
-msgstr "Biratu orrialdea 90°"
+msgstr "Biratu orrialdea"
 
 #: ../src/actions/actions-transform.cpp:138
-#, fuzzy
-#| msgid "Transforms"
 msgctxt "Action Section"
 msgid "Transform"
-msgstr "Eraldaketak"
+msgstr "Eraldaketa"
 
 #: ../src/actions/actions-transform.cpp:143
 msgid "Translate"
@@ -10708,59 +10698,40 @@ msgid "Grow/shrink selected objects relative to zoom level"
 msgstr "Handitu/uzkurtu hautatutako objektuak zoom-mailaren arabera"
 
 #: ../src/actions/actions-transform.cpp:149
-#, fuzzy
-#| msgid "Export selected objects"
 msgid "Rotate selected objects"
-msgstr "Esportatu hautatutako objektuak"
+msgstr "Biratu hautatutako objektuak"
 
 #: ../src/actions/actions-transform.cpp:150
-#, fuzzy
-#| msgid "Rotate tweak"
 msgid "Rotate Step"
-msgstr "Biratu doikuntza"
+msgstr "Biraketa-urratsa"
 
 #: ../src/actions/actions-transform.cpp:150
-#, fuzzy
-#| msgid "Grow/shrink selected objects by multiple of step value"
 msgid "Rotate selected objects by multiple of step value"
-msgstr ""
-"Handitu/uzkurtu hautatutako objektuak urrats-balio baten anizkoitzak "
-"erabilita"
+msgstr "Biratu hautatutako objektuak urrats-balio baten anizkoitzak erabilita"
 
 #: ../src/actions/actions-transform.cpp:151
-#, fuzzy
 msgid "Rotate Screen"
-msgstr "Aldatu gradientearen izena"
+msgstr "Biratu pantaila"
 
 #: ../src/actions/actions-transform.cpp:151
-#, fuzzy
-#| msgid "Grow/shrink selected objects relative to zoom level"
 msgid "Rotate selected objects relative to zoom level"
-msgstr "Handitu/uzkurtu hautatutako objektuak zoom-mailaren arabera"
+msgstr "Biratu hautatutako objektuak zoom-mailaren arabera"
 
 #: ../src/actions/actions-transform.cpp:152
-#, fuzzy
-#| msgid "Object Rotate 90"
 msgid "Object Rotate 90°"
-msgstr "Biratu objektua 90 gradu"
+msgstr "Biratu objektua 90°"
 
 #: ../src/actions/actions-transform.cpp:152
-#, fuzzy
-#| msgid "Rotate selection 90° clockwise"
 msgid "Rotate selected objects 90° clockwise"
-msgstr "Biratu hautapena 90° erlojuaren noranzkoan"
+msgstr "Biratu hautatutako objektuak 90° erlojuaren noranzkoan"
 
 #: ../src/actions/actions-transform.cpp:153
-#, fuzzy
-#| msgid "Object Rotate 90 CCW"
 msgid "Object Rotate 90° CCW"
-msgstr "Biratu objektua 90 EKN"
+msgstr "Biratu objektua 90° kontrako noranzkoan"
 
 #: ../src/actions/actions-transform.cpp:153
-#, fuzzy
-#| msgid "Rotate selection 90° counter-clockwise"
 msgid "Rotate selected objects 90° counter-clockwise"
-msgstr "Biratu hautapena 90° erlojuaren noranzkoaren aurka"
+msgstr "Biratu hautatutako objektuak 90° erlojuaren noranzkoaren aurka"
 
 #: ../src/actions/actions-transform.cpp:155
 msgid "Remove Transforms"
@@ -10839,11 +10810,9 @@ msgstr ""
 "gunean."
 
 #: ../src/actions/actions-tutorial.cpp:53
-#, fuzzy
-#| msgid "Tutorials"
 msgctxt "Action Section"
 msgid "Tutorial"
-msgstr "Tutorialak"
+msgstr "Tutoriala"
 
 #: ../src/actions/actions-tutorial.cpp:58
 msgid "Inkscape: Basic"
@@ -11055,8 +11024,6 @@ msgid "Toggle wide or narrow screen setup"
 msgstr "Txandakatu pantaila-konfigurazio zabala eta estua"
 
 #: ../src/actions/actions-view-window.cpp:59
-#, fuzzy
-#| msgid "View"
 msgctxt "Action Section"
 msgid "View"
 msgstr "Ikusi"
@@ -11086,36 +11053,26 @@ msgid "Switch to the next document window"
 msgstr "Aldatu hurrengo dokumentuaren leihora"
 
 #: ../src/actions/actions-view-window.cpp:67
-#, fuzzy
-#| msgid "Next page:"
 msgid "Next Tab"
-msgstr "Hurrengo orrialdea:"
+msgstr "Hurrengo fitxa"
 
 #: ../src/actions/actions-view-window.cpp:67
-#, fuzzy
-#| msgid "Switch to the next document window"
 msgid "Switch to the next document tab"
-msgstr "Aldatu hurrengo dokumentuaren leihora"
+msgstr "Joan hurrengo dokumentuaren fitxara"
 
 #: ../src/actions/actions-view-window.cpp:68
-#, fuzzy
-#| msgid "Previous page:"
 msgid "Previous Tab"
-msgstr "Aurreko orrialdea:"
+msgstr "Aurreko fitxa"
 
 #: ../src/actions/actions-view-window.cpp:68
-#, fuzzy
-#| msgid "Switch to the previous document window"
 msgid "Switch to the previous document tab"
-msgstr "Aldatu aurreko dokumentuaren leihora"
+msgstr "Joan aurreko dokumentuaren fitxara"
 
 #: ../src/actions/actions-window.cpp:88
 msgid "Enter comma-separated string for x, y, width, height"
 msgstr "Sartu komaz bereizitako katea ondokoetarako, x, y, zabalera, altuera"
 
 #: ../src/actions/actions-window.cpp:92
-#, fuzzy
-#| msgid "Window"
 msgctxt "Action Section"
 msgid "Window"
 msgstr "Leihoa"
@@ -11174,10 +11131,8 @@ msgstr ""
 "Huts egin du automatikoki gordetzean. %s fitxategia ezin izan da gorde."
 
 #: ../src/colors/spaces/components.cpp:31
-#, fuzzy
-#| msgid "_R:"
 msgid "_R"
-msgstr "_R:"
+msgstr "_R"
 
 #: ../src/colors/spaces/components.cpp:31
 #: ../src/extension/internal/filter/bumps.h:90
@@ -11191,10 +11146,8 @@ msgid "Red"
 msgstr "Gorria"
 
 #: ../src/colors/spaces/components.cpp:32
-#, fuzzy
-#| msgid "_G:"
 msgid "_G"
-msgstr "_G:"
+msgstr "_G"
 
 #: ../src/colors/spaces/components.cpp:32
 #: ../src/extension/internal/filter/bumps.h:91
@@ -11209,10 +11162,8 @@ msgstr "Berdea"
 
 #: ../src/colors/spaces/components.cpp:33
 #: ../src/colors/spaces/components.cpp:138
-#, fuzzy
-#| msgid "_B:"
 msgid "_B"
-msgstr "_B:"
+msgstr "_B"
 
 #: ../src/colors/spaces/components.cpp:33
 #: ../src/extension/internal/filter/bumps.h:92
@@ -11227,48 +11178,34 @@ msgid "Blue"
 msgstr "Urdina"
 
 #: ../src/colors/spaces/components.cpp:39
-#, fuzzy
-#| msgid "_H<sub>OK</sub>:"
 msgid "<sub>l</sub>_R"
-msgstr "_H<sub>OK</sub>:"
+msgstr "<sub>l</sub>_R"
 
 #: ../src/colors/spaces/components.cpp:39
-#, fuzzy
-#| msgid "Linear B"
 msgid "Linear Red"
-msgstr "B lineala"
+msgstr "Gorri lineala"
 
 #: ../src/colors/spaces/components.cpp:40
-#, fuzzy
-#| msgid "_H<sub>OK</sub>:"
 msgid "<sub>l</sub>_G"
-msgstr "_H<sub>OK</sub>:"
+msgstr "<sub>l</sub>_G"
 
 #: ../src/colors/spaces/components.cpp:40
-#, fuzzy
-#| msgid "Linear gradient"
 msgid "Linear Green"
-msgstr "Gradiente lineala"
+msgstr "Berde lineala"
 
 #: ../src/colors/spaces/components.cpp:41
-#, fuzzy
-#| msgid "_H<sub>OK</sub>:"
 msgid "<sub>l</sub>_B"
-msgstr "_H<sub>OK</sub>:"
+msgstr "<sub>l</sub>_B"
 
 #: ../src/colors/spaces/components.cpp:41
-#, fuzzy
-#| msgid "Linear B"
 msgid "Linear Blue"
-msgstr "B lineala"
+msgstr "Urdin lineala"
 
 #: ../src/colors/spaces/components.cpp:47
 #: ../src/colors/spaces/components.cpp:55
 #: ../src/colors/spaces/components.cpp:106
-#, fuzzy
-#| msgid "_H:"
 msgid "_H"
-msgstr "_H:"
+msgstr "_H"
 
 #: ../src/colors/spaces/components.cpp:47
 #: ../src/colors/spaces/components.cpp:55
@@ -11284,10 +11221,8 @@ msgstr "Ñabardura"
 
 #: ../src/colors/spaces/components.cpp:48
 #: ../src/colors/spaces/components.cpp:56
-#, fuzzy
-#| msgid "_S:"
 msgid "_S"
-msgstr "_S:"
+msgstr "_S"
 
 #: ../src/colors/spaces/components.cpp:48
 #: ../src/colors/spaces/components.cpp:56
@@ -11308,10 +11243,8 @@ msgstr "Saturazioa"
 #: ../src/colors/spaces/components.cpp:104
 #: ../src/colors/spaces/components.cpp:112
 #: ../src/colors/spaces/components.cpp:136
-#, fuzzy
-#| msgid "_L:"
 msgid "_L"
-msgstr "_L:"
+msgstr "_L"
 
 #: ../src/colors/spaces/components.cpp:49
 #: ../src/colors/spaces/components.cpp:82
@@ -11333,10 +11266,8 @@ msgstr "Argitasuna"
 
 #: ../src/colors/spaces/components.cpp:57
 #: ../src/colors/spaces/components.cpp:114
-#, fuzzy
-#| msgid "_V:"
 msgid "_V"
-msgstr "_V:"
+msgstr "_V"
 
 #: ../src/colors/spaces/components.cpp:57
 #: ../src/colors/spaces/components.cpp:98 ../src/ui/dialog/attrdialog.cpp:181
@@ -11347,30 +11278,22 @@ msgstr "Balioa"
 #: ../src/colors/spaces/components.cpp:63
 #: ../src/colors/spaces/components.cpp:72
 #: ../src/colors/spaces/components.cpp:105
-#, fuzzy
-#| msgid "_C:"
 msgid "_C"
-msgstr "_C:"
+msgstr "_C"
 
 #: ../src/colors/spaces/components.cpp:63
 #: ../src/colors/spaces/components.cpp:72
-#, fuzzy
-#| msgid "Cyan"
 msgctxt "CMYK"
 msgid "Cyan"
 msgstr "Cyana"
 
 #: ../src/colors/spaces/components.cpp:64
 #: ../src/colors/spaces/components.cpp:73
-#, fuzzy
-#| msgid "_M:"
 msgid "_M"
-msgstr "_M:"
+msgstr "_M"
 
 #: ../src/colors/spaces/components.cpp:64
 #: ../src/colors/spaces/components.cpp:73
-#, fuzzy
-#| msgid "Magenta"
 msgctxt "CMYK"
 msgid "Magenta"
 msgstr "Magenta"
@@ -11378,146 +11301,104 @@ msgstr "Magenta"
 #: ../src/colors/spaces/components.cpp:65
 #: ../src/colors/spaces/components.cpp:74
 #: ../src/colors/spaces/components.cpp:144
-#, fuzzy
-#| msgid "_Y:"
 msgid "_Y"
-msgstr "_Y:"
+msgstr "_Y"
 
 #: ../src/colors/spaces/components.cpp:65
 #: ../src/colors/spaces/components.cpp:74
-#, fuzzy
-#| msgid "Yellow"
 msgctxt "CMYK"
 msgid "Yellow"
 msgstr "Horia"
 
 #: ../src/colors/spaces/components.cpp:66
-#, fuzzy
-#| msgid "_K:"
 msgid "_K"
-msgstr "_K:"
+msgstr "_K"
 
 #: ../src/colors/spaces/components.cpp:66
-#, fuzzy
-#| msgid "Black"
 msgctxt "CMYK"
 msgid "Black"
 msgstr "Beltza"
 
 #: ../src/colors/spaces/components.cpp:80
-#, fuzzy
-#| msgid "_H*:"
 msgid "_H*"
-msgstr "_H*:"
+msgstr "_H*"
 
 #: ../src/colors/spaces/components.cpp:81
-#, fuzzy
-#| msgid "_S*:"
 msgid "_S*"
-msgstr "_S*:"
+msgstr "_S*"
 
 #: ../src/colors/spaces/components.cpp:82
-#, fuzzy
-#| msgid "_L*:"
 msgid "_L*"
-msgstr "_L*:"
+msgstr "_L*"
 
 #: ../src/colors/spaces/components.cpp:88
 #: ../src/colors/spaces/components.cpp:96
 #: ../src/colors/spaces/components.cpp:130
-#, fuzzy
-#| msgid "_H<sub>OK</sub>:"
 msgid "_H<sub>ok</sub>"
-msgstr "_H<sub>OK</sub>:"
+msgstr "_H<sub>ok</sub>"
 
 #: ../src/colors/spaces/components.cpp:89
 #: ../src/colors/spaces/components.cpp:97
-#, fuzzy
-#| msgid "_S<sub>OK</sub>:"
 msgid "_S<sub>ok</sub>"
-msgstr "_S<sub>OK</sub>:"
+msgstr "_S<sub>ok</sub>"
 
 #: ../src/colors/spaces/components.cpp:90
 #: ../src/colors/spaces/components.cpp:120
 #: ../src/colors/spaces/components.cpp:128
-#, fuzzy
-#| msgid "_L<sub>OK</sub>:"
 msgid "_L<sub>ok</sub>"
-msgstr "_L<sub>OK</sub>:"
+msgstr "_L<sub>ok</sub>"
 
 #: ../src/colors/spaces/components.cpp:98
-#, fuzzy
-#| msgid "_L<sub>OK</sub>:"
 msgid "_V<sub>ok</sub>"
-msgstr "_L<sub>OK</sub>:"
+msgstr "_V<sub>ok</sub>"
 
 #: ../src/colors/spaces/components.cpp:104
 #: ../src/colors/spaces/components.cpp:112
-#, fuzzy
-#| msgid "Luminance to Alpha"
 msgid "Luminance"
-msgstr "Luminantzia alfara"
+msgstr "Luminantzia"
 
 #: ../src/colors/spaces/components.cpp:105
 #: ../src/colors/spaces/components.cpp:129
-#, fuzzy
-#| msgid "Chrome"
 msgid "Chroma"
-msgstr "Kromatu"
+msgstr "Kroma"
 
 #: ../src/colors/spaces/components.cpp:113
 msgid "_U"
 msgstr "_U"
 
 #: ../src/colors/spaces/components.cpp:113
-#, fuzzy
-#| msgid "Chrome"
 msgid "Chroma U"
-msgstr "Kromatu"
+msgstr "Kroma U"
 
 #: ../src/colors/spaces/components.cpp:114
-#, fuzzy
-#| msgid "Chrome"
 msgid "Chroma V"
-msgstr "Kromatu"
+msgstr "Kroma V"
 
 #: ../src/colors/spaces/components.cpp:121
-#, fuzzy
-#| msgid "_H<sub>OK</sub>:"
 msgid "_A<sub>ok</sub>"
-msgstr "_H<sub>OK</sub>:"
+msgstr "_A<sub>ok</sub>"
 
 #: ../src/colors/spaces/components.cpp:121
 #: ../src/colors/spaces/components.cpp:137
-#, fuzzy
-#| msgid "Component Transfer"
 msgid "Component A"
-msgstr "Osagaien transferentzia"
+msgstr "A osagaia"
 
 #: ../src/colors/spaces/components.cpp:122
-#, fuzzy
-#| msgid "_H<sub>OK</sub>:"
 msgid "_B<sub>ok</sub>"
-msgstr "_H<sub>OK</sub>:"
+msgstr "_B<sub>ok</sub>"
 
 #: ../src/colors/spaces/components.cpp:122
 #: ../src/colors/spaces/components.cpp:138
-#, fuzzy
-#| msgid "Component Transfer"
 msgid "Component B"
-msgstr "Osagaien transferentzia"
+msgstr "B osagaia"
 
 #: ../src/colors/spaces/components.cpp:129
-#, fuzzy
-#| msgid "_H<sub>OK</sub>:"
 msgid "_C<sub>ok</sub>"
-msgstr "_H<sub>OK</sub>:"
+msgstr "_C<sub>ok</sub>"
 
 #: ../src/colors/spaces/components.cpp:137
-#, fuzzy
-#| msgid "_A:"
 msgid "_A"
-msgstr "_A:"
+msgstr "_A"
 
 #: ../src/colors/spaces/components.cpp:144
 #: ../src/extension/internal/filter/color.h:1294
@@ -11534,27 +11415,20 @@ msgid "Y"
 msgstr "Y"
 
 #: ../src/colors/spaces/components.cpp:145
-#, fuzzy
-#| msgid "Co_lor"
 msgid "C_r"
-msgstr "Ko_lorea"
+msgstr "C_r"
 
 #: ../src/colors/spaces/components.cpp:145
-#, fuzzy
-#| msgid "Club"
 msgid "Cb"
-msgstr "Kluba"
+msgstr "Cb"
 
 #: ../src/colors/spaces/components.cpp:146
 msgid "C_b"
-msgstr ""
+msgstr "C_b"
 
 #: ../src/colors/spaces/components.cpp:146
-#, fuzzy
-#| msgctxt "Symbol"
-#| msgid "Car"
 msgid "Cr"
-msgstr "Autoa"
+msgstr "Cr"
 
 #: ../src/colors/spaces/components.cpp:176 ../src/ui/dialog/clonetiler.cpp:839
 msgid "G"
@@ -11565,11 +11439,9 @@ msgid "Gray"
 msgstr "Grisa"
 
 #: ../src/colors/spaces/components.cpp:250
-#, fuzzy
-#| msgid "_A:"
 msgctxt "Transparency (alpha)"
 msgid "_A"
-msgstr "_A:"
+msgstr "_A"
 
 #: ../src/colors/spaces/components.cpp:250
 #: ../src/extension/internal/filter/color.h:168
@@ -11588,16 +11460,12 @@ msgid "<b>Current layer is locked</b>. Unlock it to be able to draw on it."
 msgstr "<b>Uneko geruza blokeatuta dago</b>. Desblokeatu bertan marrazteko."
 
 #: ../src/desktop-events.cpp:244
-#, fuzzy
-#| msgid "Move guide"
 msgctxt "Undo"
 msgid "Move guide"
 msgstr "Aldatu gida lekuz"
 
 #: ../src/desktop-events.cpp:253 ../src/desktop-events.cpp:310
 #: ../src/ui/dialog/guides.cpp:147
-#, fuzzy
-#| msgid "Delete guide"
 msgctxt "Undo"
 msgid "Delete guide"
 msgstr "Ezabatu gida"
@@ -11633,40 +11501,28 @@ msgid "Unrecognized color '%1'"
 msgstr "Ezagutzen ez den kolorea: '%1'"
 
 #: ../src/display/control/ctrl-handle-styling.cpp:151
-#, fuzzy
-#| msgid "Invalid property set"
 msgid "Invalid opacity '%1'"
-msgstr "Baliogabeko propietate multzoa"
+msgstr "Baliogabeko opakutasuna: '%1'"
 
 #: ../src/display/control/ctrl-handle-styling.cpp:160
-#, fuzzy
-#| msgid "Invalid property set"
 msgid "Invalid opacity units '%1'"
-msgstr "Baliogabeko propietate multzoa"
+msgstr "Baliogabeko opakutasun-unitateak: '%1'"
 
 #: ../src/display/control/ctrl-handle-styling.cpp:164
-#, fuzzy
-#| msgid "Opacity range (%)"
 msgid "Opacity '%1' out of range"
-msgstr "Opakutasunaren barrutia (%)"
+msgstr "'%1' opakutasuna barrutiz kanpo"
 
 #: ../src/display/control/ctrl-handle-styling.cpp:175
-#, fuzzy
-#| msgctxt "Palette"
-#| msgid "Invalid line "
 msgid "Invalid width '%1'"
-msgstr "Lerro baliogabea"
+msgstr "Baliogabeko zabalera: '%1'"
 
 #: ../src/display/control/ctrl-handle-styling.cpp:182
 msgid "Invalid width units '%1'"
 msgstr "Zabalera-unitate baliogabea: '%1'"
 
 #: ../src/display/control/ctrl-handle-styling.cpp:192
-#, fuzzy
-#| msgctxt "Palette"
-#| msgid "Invalid line "
 msgid "Invalid scale '%1'"
-msgstr "Lerro baliogabea"
+msgstr "Baliogabeko eskala: '%1'"
 
 #: ../src/display/control/ctrl-handle-styling.cpp:201
 msgid "Invalid scale units '%1'"
@@ -11895,14 +11751,12 @@ msgid "page margin center"
 msgstr "orrialdearen marjinaren erdigunea"
 
 #: ../src/display/control/snap-indicator.cpp:99
-#, fuzzy
 msgid "page bleed border"
-msgstr "orriaren ertza"
+msgstr "orriaren hondo galduaren ertza"
 
 #: ../src/display/control/snap-indicator.cpp:100
-#, fuzzy
 msgid "page bleed corner"
-msgstr "orriaren izkina"
+msgstr "orriaren hondo galduaren izkina"
 
 #: ../src/display/control/snap-indicator.cpp:101
 msgid "object midpoint"
@@ -12038,17 +11892,14 @@ msgid "OK"
 msgstr "Ados"
 
 #: ../src/document-update.cpp:633
-#, fuzzy
-#| msgid "Update Document"
 msgctxt "Undo"
 msgid "Update Document"
 msgstr "Eguneratu dokumentua"
 
 #: ../src/document-update.cpp:761
-#, fuzzy
 msgctxt "Undo"
 msgid "Convert Pages to SVG2"
-msgstr "Bihurtu formak bide"
+msgstr "Bihurtu orrialdeak SVG2"
 
 #: ../src/document.cpp:843
 #, c-format
@@ -12070,16 +11921,12 @@ msgid "Unnamed document %d"
 msgstr "%d. dokumentu izengabea"
 
 #: ../src/event-log.cpp:37
-#, fuzzy
-#| msgid "Theme changes"
 msgid "[No more changes]"
-msgstr "Gai-aldaketak"
+msgstr "[Aldaketa gehiagorik ez]"
 
 #: ../src/event-log.cpp:185
-#, fuzzy
-#| msgid "Text: Change rotate"
 msgid "[Changes forgotten]"
-msgstr "Testua: aldatu biraketa"
+msgstr "[Aldaketak ahaztu dira]"
 
 #: ../src/extension/dependency.cpp:342
 msgid "Dependency"
@@ -12124,10 +11971,8 @@ msgid "no implementation was defined for the extension."
 msgstr "ez da hedapenaren inplementaziorik definitu."
 
 #: ../src/extension/extension.cpp:274
-#, fuzzy
-#| msgid "a dependency was not met."
 msgid "a dependency was not met. %1"
-msgstr "ez da mendekotasunik bete."
+msgstr "mendekotasun bat ez da bete. %a"
 
 #: ../src/extension/extension.cpp:296
 msgid "Extension \"%1\" failed to load because %2"
@@ -12139,10 +11984,8 @@ msgid "Could not create extension error log file '%s'"
 msgstr "Ezin izan da hedapenaren errore-egunkariko '%s' fitxategia sortu"
 
 #: ../src/extension/implementation/script.cpp:309
-#, fuzzy
-#| msgid "New document %d"
 msgid "New document %1"
-msgstr "%d dokumentu berria"
+msgstr "Dokumentu berria: %1"
 
 #: ../src/extension/implementation/script.cpp:650
 msgid "The output from the extension could not be parsed."
@@ -12871,7 +12714,7 @@ msgstr ""
 #: ../src/extension/internal/cairo-ps-out.cpp:341
 #: ../src/extension/internal/cairo-renderer-pdf-out.cpp:235
 msgid "The page bleed can be set with the Page tool."
-msgstr "Orrialdearen koska Orrialdea tresna bidez ezar daiteke."
+msgstr "Orrialdearen hondo galdua 'Orrialdea' tresna bidez ezar daiteke."
 
 #: ../src/extension/internal/cairo-ps-out.cpp:302
 #: ../share/extensions/ps_input.inx:16
@@ -14913,53 +14756,41 @@ msgid "Don't ask again"
 msgstr "Ez galdetu berriro"
 
 #: ../src/extension/internal/gif.cpp:34
-#, fuzzy
-#| msgctxt "Font feature"
-#| msgid "Default Fractions"
 msgid "Default frame duration (ms)"
-msgstr "Zatiki lehenetsiak"
+msgstr "Fotogramen iraupen lehenetsia (ms)"
 
 #: ../src/extension/internal/gif.cpp:35
 msgid "Note: frame duration accuracy is 10 ms."
 msgstr "Oharra: fotograma-iraupenaren doitasuna 10 ms-koa da."
 
 #: ../src/extension/internal/gif.cpp:36
-#, fuzzy
-#| msgid "Bit Depth"
 msgid "Bit depth (1-8)"
-msgstr "Bit-sakonera"
+msgstr "Bit-sakonera (1-8)"
 
 #: ../src/extension/internal/gif.cpp:37
-#, fuzzy
-#| msgid "Dither"
 msgid "Dithering"
-msgstr "Bilbatu"
+msgstr "Bilbatzea"
 
 #: ../src/extension/internal/gif.cpp:39
 msgid "To save animated GIF go to:"
 msgstr "GIF animatuak gordetzeko, joan hona:"
 
 #: ../src/extension/internal/gif.cpp:40
-#, fuzzy
-#| msgid "Export File Name"
 msgid "'Export - Single File - Page'"
-msgstr "Esportazioaren fitxategi-izena"
+msgstr "'Esportatu - Fitxategi bakarra - Orrialdea'"
 
 #: ../src/extension/internal/gif.cpp:44
-#, fuzzy
-#| msgid "TIFF (*.tiff)"
 msgid "GIF (*.gif)"
-msgstr "TIFF (*.tiff)"
+msgstr "GIF (*.gif)"
 
 #: ../src/extension/internal/gif.cpp:45
 msgid "Graphics Interchange Format"
 msgstr "Graphics Interchange Format"
 
 #: ../src/extension/internal/gif.cpp:64
-#, fuzzy, c-format
-#| msgid "Failed to create the page file."
+#, c-format
 msgid "Failed to create file '%s'"
-msgstr "Ezin izan da orrialde-fitxategia sortu."
+msgstr "Ezin izan da '%s' fitxategia sortu"
 
 #: ../src/extension/internal/gif.cpp:92 ../src/ui/dialog/print.cpp:247
 msgid "Failed to set CairoRenderContext"
@@ -15154,10 +14985,8 @@ msgstr "Kapsulatu irudiak"
 
 #: ../src/extension/internal/pdfinput/pdf-input.h:30
 #: ../share/ui/extension-pdfinput.glade:310
-#, fuzzy
-#| msgid "Convert strokes to paths"
 msgid "Convert Colors to sRGB"
-msgstr "Bihurtu trazuak bide"
+msgstr "Bihurtu koloreak sRGBra"
 
 #: ../src/extension/internal/pdfinput/pdf-input.h:31
 #: ../share/ui/extension-pdfinput.glade:323
@@ -15169,16 +14998,12 @@ msgid "Approximation Precision:"
 msgstr "Hurbilketa-doitasuna:"
 
 #: ../src/extension/internal/pdfinput/pdf-input.h:33
-#, fuzzy
-#| msgid "Rendering:"
 msgid "Font Rendering:"
-msgstr "Errendatzea:"
+msgstr "Letra-errendatzea:"
 
 #: ../src/extension/internal/pdfinput/pdf-input.h:34
-#, fuzzy
-#| msgid "Rendering"
 msgid "Render Missing"
-msgstr "Errendatzea"
+msgstr "Errendatzea falta da"
 
 #: ../src/extension/internal/pdfinput/pdf-input.h:35
 #: ../share/ui/extension-pdfinput.glade:85
@@ -15216,58 +15041,45 @@ msgstr "Bat ere ez"
 
 #: ../src/extension/internal/pdfinput/pdf-input.h:43
 #: ../share/ui/extension-pdfinput.glade:16
-#, fuzzy
 msgid "Media Box"
-msgstr "orrialde-koadroa"
+msgstr "Multimedia-koadroa"
 
 #: ../src/extension/internal/pdfinput/pdf-input.h:44
 #: ../share/ui/extension-pdfinput.glade:20
-#, fuzzy
 msgid "Crop Box"
-msgstr "Klipatu hona:"
+msgstr "Mozte-koadroa"
 
 #: ../src/extension/internal/pdfinput/pdf-input.h:45
 #: ../share/ui/extension-pdfinput.glade:24
-#, fuzzy
 msgid "Trim Box"
-msgstr "inprimatze-koadroa"
+msgstr "Kimatze-koadroa"
 
 #: ../src/extension/internal/pdfinput/pdf-input.h:46
 #: ../share/ui/extension-pdfinput.glade:28
-#, fuzzy
 msgid "Bleed Box"
-msgstr "koskatze-koadroa"
+msgstr "Hondo galduaren koadroa"
 
 #: ../src/extension/internal/pdfinput/pdf-input.h:47
 #: ../share/ui/extension-pdfinput.glade:32
-#, fuzzy
 msgid "Art Box"
-msgstr "3D koadroa"
+msgstr "Arte-koadroa"
 
 #: ../src/extension/internal/pdfinput/pdf-input.h:49
-#, fuzzy
-#| msgid "Group ID:"
 msgid "Group by:"
-msgstr "Taldearen IDa:"
+msgstr "Taldekatu honen arabera:"
 
 #: ../src/extension/internal/pdfinput/pdf-input.h:50
-#, fuzzy
-#| msgid "Object"
 msgid "PDF XObject"
-msgstr "Objektua"
+msgstr "PDF XObject"
 
 #: ../src/extension/internal/pdfinput/pdf-input.h:51
 #: ../share/ui/extension-pdfinput.glade:124
-#, fuzzy
-#| msgid "Layer"
 msgid "PDF Layer"
-msgstr "Geruza"
+msgstr "PDF geruza"
 
 #: ../src/extension/internal/pdfoutput/pdf-output.cpp:141
-#, fuzzy
-#| msgid "PDF 1.5"
 msgid "PDF 1.7"
-msgstr "PDF 1.5"
+msgstr "PDF 1.7"
 
 #: ../src/extension/internal/png-output.cpp:52
 msgid "Portable Network Graphic"
@@ -15354,10 +15166,8 @@ msgid "Antialias"
 msgstr "Antialiasa"
 
 #: ../src/extension/internal/png-output.cpp:85
-#, fuzzy
-#| msgid "JPEG (*.jpg)"
 msgid "PNG (*.png)"
-msgstr "JPEG (*.jpg)"
+msgstr "PNG (*.png)"
 
 #: ../src/extension/internal/png-output.cpp:86
 msgid "Default raster graphic export"
@@ -15384,10 +15194,8 @@ msgid "Select page:"
 msgstr "Hautatu orrialdea:"
 
 #: ../src/extension/internal/rvng-import-dialog.cpp:58
-#, fuzzy
-#| msgid "out of %i"
 msgid "out of %1"
-msgstr "%i-(e)tik kanpo"
+msgstr "%1-(e)tik kanpo"
 
 #: ../src/extension/internal/rvng-import-dialog.cpp:130
 msgid "No preview"
@@ -16216,16 +16024,13 @@ msgid "Document not reverted."
 msgstr "Dokumentua ez da leheneratu."
 
 #: ../src/file.cpp:189
-#, fuzzy, c-format
-#| msgid ""
-#| "No Inkscape extension found to save document (%s).  This may have been "
-#| "caused by an unknown filename extension."
+#, c-format
 msgid ""
 "No Inkscape extension found to save document (%s).  This may have been "
 "caused by an unknown or missing filename extension."
 msgstr ""
 "Ez da Inkscapen luzapenik aurkitu dokumentua gordetzeko (%s).  Beharbada "
-"fitxategi-izenaren luzapen ezezagun batek eragingo zuen hau."
+"fitxategi-izenaren luzapena ezezaguna da edo falta da."
 
 #: ../src/file.cpp:190 ../src/file.cpp:195 ../src/file.cpp:200
 #: ../src/file.cpp:204 ../src/file.cpp:208 ../src/file.cpp:217
@@ -16298,15 +16103,11 @@ msgid "Failed to load the requested file %s"
 msgstr "Ezin izan da eskatutako %s fitxategia kargatu"
 
 #: ../src/file.cpp:666
-#, fuzzy
-#| msgid "Import Pages"
 msgctxt "Undo"
 msgid "Import Pages"
-msgstr "Inportatu orriak"
+msgstr "Inportatu orrialdeak"
 
 #: ../src/file.cpp:705
-#, fuzzy
-#| msgid "Import"
 msgctxt "Undo"
 msgid "Import"
 msgstr "Inportatu"
@@ -16498,29 +16299,21 @@ msgid "Mesh gradient <b>tensor</b>"
 msgstr "Sare-gradientearen <b>tentsorea</b>"
 
 #: ../src/gradient-drag.cpp:542
-#, fuzzy
-#| msgid "Added patch row or column"
 msgctxt "Undo"
 msgid "Added patch row or column"
 msgstr "Adabakiaren errenkada edo zutabea gehituta"
 
 #: ../src/gradient-drag.cpp:848
-#, fuzzy
-#| msgid "Merge gradient handles"
 msgctxt "Undo"
 msgid "Merge gradient handles"
 msgstr "Batu gradientearen heldulekuak"
 
 #: ../src/gradient-drag.cpp:1159
-#, fuzzy
-#| msgid "Move gradient handle"
 msgctxt "Undo"
 msgid "Move gradient handle"
 msgstr "Aldatu lekuz gradientearen heldulekua"
 
 #: ../src/gradient-drag.cpp:1217
-#, fuzzy
-#| msgid "Delete gradient stop"
 msgctxt "Undo"
 msgid "Delete gradient stop"
 msgstr "Ezabatu gradientearen etena"
@@ -16528,8 +16321,6 @@ msgstr "Ezabatu gradientearen etena"
 #: ../src/gradient-drag.cpp:1265 ../src/ui/dialog/color-item.cpp:484
 #: ../src/ui/tools/gradient-tool.cpp:272 ../src/ui/tools/gradient-tool.cpp:325
 #: ../src/ui/tools/gradient-tool.cpp:399
-#, fuzzy
-#| msgid "Add gradient stop"
 msgctxt "Undo"
 msgid "Add gradient stop"
 msgstr "Gehitu gradientearen etena"
@@ -16587,38 +16378,27 @@ msgstr[1] ""
 "ekin fokua banatzeko"
 
 #: ../src/gradient-drag.cpp:2807
-#, fuzzy
-#| msgid "Move gradient handle(s)"
 msgctxt "Undo"
 msgid "Move gradient handle(s)"
 msgstr "Aldatu lekuz gradientearen heldulekuak"
 
 #: ../src/gradient-drag.cpp:2839
-#, fuzzy
-#| msgid "Move gradient mid stop(s)"
 msgctxt "Undo"
 msgid "Move gradient mid stop(s)"
-msgstr "Ezabatu gradientearen tarteko etenak"
+msgstr "Ezabatu gradientearen tarteko etena(k)"
 
 #: ../src/gradient-drag.cpp:3192
-#, fuzzy
-#| msgid "Delete gradient stop(s)"
 msgctxt "Undo"
 msgid "Delete gradient stop(s)"
-msgstr "Ezabatu gradientearen etenak"
+msgstr "Ezabatu gradientearen etena(k)"
 
 #: ../src/id-clash.cpp:502
-#, fuzzy
-#| msgctxt "Palette"
-#| msgid "Invalid line "
 msgid "Invalid empty ID"
-msgstr "Lerro baliogabea"
+msgstr "Baliogabeko ID hutsa"
 
 #: ../src/id-clash.cpp:506
-#, fuzzy
-#| msgid "Ignore words with digits"
 msgid "ID cannot start with a digit"
-msgstr "Ezikusi egin digitudun hitzei"
+msgstr "IDak ezin du digitu batekin hasi"
 
 #: ../src/id-clash.cpp:509
 msgid "ID cannot start with a period"
@@ -16629,16 +16409,12 @@ msgid "ID cannot start with a dash"
 msgstr "IDak ezin du marra batekin hasi"
 
 #: ../src/id-clash.cpp:515
-#, fuzzy
-#| msgid "Insert Unicode character"
 msgid "ID starts with an invalid character"
-msgstr "Txertatu Unicode karakterea"
+msgstr "IDa baliogabeko karaktere batekin hasten da"
 
 #: ../src/id-clash.cpp:515
-#, fuzzy
-#| msgid "Indentation characters:"
 msgid "ID contains invalid characters"
-msgstr "Koskatze-karaktereak:"
+msgstr "IDak baliogabeko karaktereak ditu"
 
 #: ../src/inkscape-application.cpp:348
 msgid "Broken links have been changed to point to existing files."
@@ -16697,10 +16473,8 @@ msgid "Print user data directory"
 msgstr "Inprimatu erabiltzaile-datuen direktorioa"
 
 #: ../src/inkscape-application.cpp:640
-#, fuzzy
-#| msgid "List all available actions"
 msgid "List all available input file extensions"
-msgstr "Zerrendatu ekintza erabilgarri guztiak"
+msgstr "Sarrerako fitxategi-luzapen erabilgarrien zerrenda"
 
 #: ../src/inkscape-application.cpp:641
 msgid ""
@@ -16711,10 +16485,8 @@ msgstr ""
 "aplikazio IDa duena"
 
 #: ../src/inkscape-application.cpp:642
-#, fuzzy
-#| msgid "Don't show any arrows"
 msgid "Don't load any extensions"
-msgstr "Ez erakutsi gezirik"
+msgstr "Ez kargatu luzapenak"
 
 #: ../src/inkscape-application.cpp:645
 msgid "File import"
@@ -16755,10 +16527,8 @@ msgid "STRATEGY"
 msgstr "ESTRATEGIA"
 
 #: ../src/inkscape-application.cpp:650
-#, fuzzy
-#| msgid "Convert all guides to Gimp guides."
 msgid "Convert all colors to sRGB on import"
-msgstr "Bihurtu gida guztiak GIMP gida."
+msgstr "Bihurtu kolore guztiak sRGB sistemara inportatzean"
 
 #: ../src/inkscape-application.cpp:651
 msgid "How SVG groups are created from the PDF [xobject|layer]"
@@ -16999,10 +16769,8 @@ msgid "Antialias level for PNG export (0 to 3); default is 2"
 msgstr "PNG esportatzeko ertzak-leuntzeko maila (0...3); lehenetsia 2"
 
 #: ../src/inkscape-application.cpp:694
-#, fuzzy
-#| msgid "Create directory, if it does not exists"
 msgid "Attempt to make the export directory if it doesn't exist."
-msgstr "Sortu direktorioa, ez bada existitzen"
+msgstr "Saiatu esportazioko direktorioa sortzen, ez bada existitzen."
 
 #
 # File: ../src/inkscape-application.cpp, line: 579
@@ -17045,10 +16813,8 @@ msgstr ""
 "Marrazkiaren edo objektuaren altuera (--query-id aukerarekin adierazi bada)"
 
 #: ../src/inkscape-application.cpp:704
-#, fuzzy
-#| msgid "Number of rows in new mesh"
 msgid "Number of pages in the opened file."
-msgstr "Sare berriko errenkada kopurua"
+msgstr "Irekitako fitxategiaren orrialde kopurua"
 
 #
 # File: ../src/inkscape-application.cpp, line: 588
@@ -17301,12 +17067,12 @@ msgid "Interpolate Sub-Paths"
 msgstr "Interpolatu azpibideak"
 
 #: ../src/live_effects/effect.cpp:244
-#, fuzzy
-#| msgid "Create a stepwise transition between the 2 subpaths of a path"
 msgid ""
 "Create a smooth transition between the two subpaths of a path, blending "
 "their shapes together in steps."
-msgstr "Sortu trantsizio mailakatua bide baten bi azpibideren artean."
+msgstr ""
+"Sortu trantsizio leuna bide baten bi azpibideren artean, beren formak "
+"urratsez urrats nahastuz."
 
 #: ../src/live_effects/effect.cpp:255
 msgctxt "path effect"
@@ -17571,13 +17337,12 @@ msgid "Corners"
 msgstr "Izkinak"
 
 #: ../src/live_effects/effect.cpp:571
-#, fuzzy
 msgid ""
 "Fillet/Chamfer: Adjust the shape of a path's corners, rounding them to a "
 "specified radius, or cutting them off"
 msgstr ""
-"Doitu bide baten izkinen forma, erradio zehatz batera biribilduta, edo haiek "
-"moztuta."
+"Biribiltzea/Alaka: Doitu bide baten izkinen forma, erradio zehatz batera "
+"biribilduta, edo haiek moztuta"
 
 #: ../src/live_effects/effect.cpp:582
 msgctxt "path effect"
@@ -17682,13 +17447,12 @@ msgid "Circle"
 msgstr "Zirkulua"
 
 #: ../src/live_effects/effect.cpp:714
-#, fuzzy
 msgid ""
 "Draw a circle by center and radius, where the first node of the path is the "
 "center, and the last determines its radius"
 msgstr ""
-"Marraztu zirkulu bat, bidearen lehen nodoa zentroa izanik eta azkenak "
-"erradioa zehazten duelarik."
+"Marraztu zirkulu bat zentroa eta erradioa erabiliz, bidearen lehen nodoa "
+"zentroa izanik eta azkenak erradioa zehazten duelarik."
 
 #: ../src/live_effects/effect.cpp:725
 msgctxt "path effect"
@@ -17796,10 +17560,9 @@ msgstr ""
 "angeluaren parametroa erabilita."
 
 #: ../src/live_effects/effect.cpp:853
-#, fuzzy
 msgctxt "path effect"
 msgid "Lattice Deformation Legacy"
-msgstr "Bilbaduraren deformazioa 2"
+msgstr "Bilbaduraren deformazio zaharra"
 
 #: ../src/live_effects/effect.cpp:856
 msgid "Deform an object using a 4x4 grid"
@@ -18153,14 +17916,12 @@ msgid "Change only selected nodes"
 msgstr "Aldatu hautatutako nodoak soilik"
 
 #: ../src/live_effects/lpe-bspline.cpp:40
-#, fuzzy
 msgid "Uniform BSpline"
-msgstr "Zarata uniformea"
+msgstr "BSpline uniformea"
 
 #: ../src/live_effects/lpe-bspline.cpp:40
-#, fuzzy
 msgid "Uniform bspline"
-msgstr "Eskala uniformea"
+msgstr "Bspline uniformea"
 
 #: ../src/live_effects/lpe-bspline.cpp:41
 msgid "Change weight %:"
@@ -18179,31 +17940,23 @@ msgid "Make cusp"
 msgstr "Egin goierpina"
 
 #: ../src/live_effects/lpe-bspline.cpp:140
-#, fuzzy
-#| msgid "Change to default weight"
 msgctxt "Undo"
 msgid "Change to default weight"
 msgstr "Aldatu pisu lehenetsira"
 
 #: ../src/live_effects/lpe-bspline.cpp:147
-#, fuzzy
-#| msgid "Change to 0 weight"
 msgctxt "Undo"
 msgid "Change to 0 weight"
 msgstr "Aldatu 0 pisura"
 
 #: ../src/live_effects/lpe-bspline.cpp:154
-#, fuzzy
-#| msgid "Change scalar parameter"
 msgctxt "Undo"
 msgid "Change scalar parameter"
-msgstr "Aldatu eskalar parametroa"
+msgstr "Aldatu parametro eskalarra"
 
 #: ../src/live_effects/lpe-clone-original.cpp:43
-#, fuzzy
-#| msgid "Transformation"
 msgid "Transformation Only"
-msgstr "Eraldatzea"
+msgstr "Eraldatzea soilik"
 
 #: ../src/live_effects/lpe-clone-original.cpp:44
 msgid "Original Shape + LPEs"
@@ -18218,16 +17971,12 @@ msgid "Spiro or BSpline Only"
 msgstr "Spiro edo BSpline soilik"
 
 #: ../src/live_effects/lpe-clone-original.cpp:52
-#, fuzzy
-#| msgid "Linked objects:"
 msgid "Linked Object:"
-msgstr "Estekatutako objektuak:"
+msgstr "Estekatutako objektua:"
 
 #: ../src/live_effects/lpe-clone-original.cpp:52
-#, fuzzy
-#| msgid "Select the object to which the selected clone is linked"
 msgid "Select the object to use as the source for original data."
-msgstr "Hautatu objektua, hautatutako klona estekatuta duena"
+msgstr "Hautatu jatorrizko datuen iturburu gisa erabiliko den objektua."
 
 #: ../src/live_effects/lpe-clone-original.cpp:53
 #: ../share/ui/object-attributes.glade:327 ../share/ui/toolbar-pencil.ui:230
@@ -18245,8 +17994,6 @@ msgstr ""
 "formak soilik."
 
 #: ../src/live_effects/lpe-clone-original.cpp:54
-#, fuzzy
-#| msgid "Allow Transforms"
 msgid "Allow Transformations"
 msgstr "Onartu eraldaketak"
 
@@ -18260,32 +18007,26 @@ msgid "Attributes"
 msgstr "Atributuak"
 
 #: ../src/live_effects/lpe-clone-original.cpp:55
-#, fuzzy
-#| msgid ""
-#| "Attributes of the original that the clone should copy, written as a comma-"
-#| "separated list; e.g. 'transform, style, clip-path, X, Y'."
 msgid ""
 "Attributes of the original object that the clone should copy, written as a "
 "comma-separated list e.g. 'transform, style, clip-path, X, Y'."
 msgstr ""
-"Jatorrizkoaren atributuak, klonak kopiatu beharko lituzkeenak, komaz "
-"bereizitako balio zerrenda gisa; adib. 'transform, style, clip-path, X, Y'."
+"Klonak jatorrizko objektutik kopiatu beharkolituzkeen atributuak, komaz "
+"bereizitako balioen zerrenda gisa; adibidez 'transform, style, clip-path, X, "
+"Y'."
 
 #: ../src/live_effects/lpe-clone-original.cpp:57
 msgid "CSS Properties"
 msgstr "CSS propietateak"
 
 #: ../src/live_effects/lpe-clone-original.cpp:58
-#, fuzzy
-#| msgid ""
-#| "CSS properties of the original that the clone should copy, written as a "
-#| "comma-separated list; e.g. 'fill, filter, opacity'."
 msgid ""
 "Specify which CSS properties the clone should copy from the original object, "
 "using a comma-separated list (for example: 'fill, filter, opacity')."
 msgstr ""
-"Jatorrizkoaren CSS propietateak, klonak kopiatu behar lituzkeenak, komaz "
-"bereizitako balioen zerrenda gisa; adibidez 'fill, filter, opacity'."
+"Zehaztu klonak jatorrizko objektutik zein CSS propietate kopiatu behar "
+"lituzkeen, komaz bereizitako balioen zerrenda gisa "
+"(adibidez 'fill, filter, opacity')."
 
 #: ../src/live_effects/lpe-clone-original.cpp:139
 msgid "Unlink Shape - Transformation Only"
@@ -19152,8 +18893,6 @@ msgstr ""
 "guztiak aldatzeko, Ctrl + klik berrezarri eta gurutze guztiak aldatzeko"
 
 #: ../src/live_effects/lpe-knot.cpp:699
-#, fuzzy
-#| msgid "Change knot crossing"
 msgctxt "Undo"
 msgid "Change knot crossing"
 msgstr "Aldatu korapilo-gurutzea"
@@ -19874,12 +19613,6 @@ msgstr ""
 "lehenetsiak ezartzeko aukera beheko aldean."
 
 #: ../src/live_effects/lpe-measure-segments.cpp:834
-#, fuzzy
-#| msgid ""
-#| "<b><big>IMPORTANT</big></b>\n"
-#| "This LPE is added with a old LPE\n"
-#| "We keep your settings but advice you to remove and re-add to get better "
-#| "meassuring\n"
 msgid ""
 "<b><big>IMPORTANT</big></b>\n"
 "This LPE was added in an older version.\n"
@@ -19887,9 +19620,8 @@ msgid ""
 "results.\n"
 msgstr ""
 "<b><big>GARRANTZITSUA</big></b>\n"
-"LPE hori LPE zahar batekin gehitu da\n"
-"Zure ezarpenak mantenduko ditugu, baina neurketa hobea lortzeko kentzea eta "
-"berriz gehitzea gomendatzen dizugu\n"
+"LPE hori LPEbertsio zahar batekin gehitu zen.\n"
+"LPEa mantenduko da, baina hobe da hura kendu eta berriro gehitzea.\n"
 
 #: ../src/live_effects/lpe-mirror_symmetry.cpp:46
 msgid "Vertical page center"
@@ -20000,16 +19732,12 @@ msgid "Adjust center point of mirror line"
 msgstr "Doitu ispilu-marraren erdiko puntua"
 
 #: ../src/live_effects/lpe-mirror_symmetry.cpp:70
-#, fuzzy
-#| msgid "Reverse path"
 msgid "Reverse mirrored path"
-msgstr "Alderantzikatu bidea"
+msgstr "Alderantzikatu ispilatutako bidea"
 
 #: ../src/live_effects/lpe-mirror_symmetry.cpp:70
-#, fuzzy
-#| msgid "Reverse the direction of the gradient"
 msgid "Reverse the direction of the mirrored path."
-msgstr "Alderantzikatu gradientearen noranzkoa"
+msgstr "Alderantzikatu ispilatutako bidearen noranzkoa."
 
 #: ../src/live_effects/lpe-mirror_symmetry.cpp:181
 msgid "Vertical center"
@@ -20021,19 +19749,15 @@ msgstr "Erdigune horizontala"
 
 #: ../src/live_effects/lpe-mirror_symmetry.cpp:197
 #: ../src/live_effects/lpe-slice.cpp:156
-#, fuzzy
-#| msgid "Center Vertical"
 msgctxt "Undo"
 msgid "Center Vertical"
-msgstr "Erdiratze bertikala"
+msgstr "Erdiratu bertikalean"
 
 #: ../src/live_effects/lpe-mirror_symmetry.cpp:204
 #: ../src/live_effects/lpe-slice.cpp:163
-#, fuzzy
-#| msgid "Center Horizontal"
 msgctxt "Undo"
 msgid "Center Horizontal"
-msgstr "Erdiratze horizontala"
+msgstr "Erdiratu horizontalean"
 
 #: ../src/live_effects/lpe-offset.cpp:77
 msgid "Live update"
@@ -20051,8 +19775,6 @@ msgstr "Puntuaren desplazamendua"
 #: ../src/live_effects/parameter/nodesatellitesarray.cpp:362
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:292
 #: ../src/ui/knot/knot-holder.cpp:318
-#, fuzzy
-#| msgid "Move handle"
 msgctxt "Undo"
 msgid "Move handle"
 msgstr "Aldatu lekuz heldulekua"
@@ -20539,9 +20261,8 @@ msgid "Randomness"
 msgstr "Ausazkotasuna"
 
 #: ../src/live_effects/lpe-rough-hatches.cpp:214
-#, fuzzy
 msgid "Global variation of distance between hatches, in %."
-msgstr "Itzaleztaduren arteko distantziaren aldakuntza (%)."
+msgstr "Itzaleztaduren arteko distantziaren aldakuntza globala (%)."
 
 #: ../src/live_effects/lpe-rough-hatches.cpp:215
 msgid "Growth"
@@ -20604,23 +20325,23 @@ msgid "↑↓ Random: Bottom"
 msgstr "↑↓ Ausaz: Behean"
 
 #: ../src/live_effects/lpe-rough-hatches.cpp:222
-#, fuzzy
 msgid ""
 "Randomly moves 'bottom' half-turns up and down to produce magnitude "
 "variations."
 msgstr ""
-"Mugitu ausaz 'beheko' biraketa erdiak magnitudearen aldakuntza sortzeko."
+"Ausaz mugitzen du 'beheko' biraketa erdiak gora eta behera magnitude-"
+"aldakuntza sortzeko."
 
 #: ../src/live_effects/lpe-rough-hatches.cpp:223
 msgid "↑↓ Random: Top"
 msgstr "↑↓ Ausaz: Goian"
 
 #: ../src/live_effects/lpe-rough-hatches.cpp:223
-#, fuzzy
 msgid ""
 "Randomly moves 'top' half-turns up and down to produce magnitude variations."
 msgstr ""
-"Mugitu ausaz 'goiko' biraketa erdiak magnitudearen aldakuntza sortzeko."
+"Ausaz mugitzen ditu 'goiko' biraketa erdiak gora eta behera, magnitude-"
+"aldakuntzak sortzeko."
 
 #: ../src/live_effects/lpe-rough-hatches.cpp:224
 msgid "←→ Random: Bottom"
@@ -20651,18 +20372,16 @@ msgid "Rand. Smooth: Bottom"
 msgstr "Ausaz leuna: Behean"
 
 #: ../src/live_effects/lpe-rough-hatches.cpp:226
-#, fuzzy
 msgid "Randomness of 'bottom' half-turns' smoothness"
-msgstr "Leuntasunaren ausazko 'beheko' biraketa erdiak"
+msgstr "'Beheko' biraketa erdien leuntasunaren ausazkotasuna"
 
 #: ../src/live_effects/lpe-rough-hatches.cpp:227
 msgid "Rand. Smooth: Top"
 msgstr "Ausaz leuna: Goian"
 
 #: ../src/live_effects/lpe-rough-hatches.cpp:227
-#, fuzzy
 msgid "Randomness of 'top' half-turns' smoothness"
-msgstr "Leuntasunaren ausazko 'goiko' biraketa erdiak"
+msgstr "'Goiko' biraketa erdien leuntasunaren ausazkotasuna"
 
 #: ../src/live_effects/lpe-rough-hatches.cpp:229
 msgid "Vary stroke width"
@@ -20677,7 +20396,6 @@ msgid "Bend hatches"
 msgstr "Okertu itzaleztadurak"
 
 #: ../src/live_effects/lpe-rough-hatches.cpp:230
-#, fuzzy
 msgid "Add a global bending to the hatches (slower)"
 msgstr "Gehitu okerdura globala itzaleztadurei (motelagoa)"
 
@@ -20806,14 +20524,12 @@ msgid "Global randomize"
 msgstr "Ausazkotze globala"
 
 #: ../src/live_effects/lpe-roughen.cpp:57
-#, fuzzy
 msgid "Global displacement in all directions"
-msgstr "Desplazamendu maximoa Xean"
+msgstr "Desplazamendu globala norabide guztietan"
 
 #: ../src/live_effects/lpe-roughen.cpp:58
-#, fuzzy
 msgid "Options for handle direction"
-msgstr "Delaunay triangelaketaren aukerak"
+msgstr "Helduleku-norabidearen aukerak"
 
 #: ../src/live_effects/lpe-roughen.cpp:59
 msgid "Apply displacement"
@@ -20924,9 +20640,8 @@ msgstr ""
 "luzeraren %"
 
 #: ../src/live_effects/lpe-ruler.cpp:48
-#, fuzzy
 msgid "Major mar_k gap:"
-msgstr "Urrats _nagusiak:"
+msgstr "Marka _nagusien tartea:"
 
 #: ../src/live_effects/lpe-ruler.cpp:50
 #, no-c-format
@@ -20943,10 +20658,8 @@ msgid "Draw a major mark every ... steps"
 msgstr "Marraztu marka nagusia ... urratsetik behin"
 
 #: ../src/live_effects/lpe-ruler.cpp:53
-#, fuzzy
-#| msgid "_Mark distance:"
 msgid "Mark angle:"
-msgstr "_Markatu distantzia:"
+msgstr "Markaren angelua:"
 
 #: ../src/live_effects/lpe-ruler.cpp:53
 msgid "Rotate marks (-180° to 180°)"
@@ -21025,7 +20738,6 @@ msgid "Drag slider to set the amount of simplification"
 msgstr "Arrastatu graduatzailea sinplifikazio-maila ezartzeko"
 
 #: ../src/live_effects/lpe-simplify.cpp:29
-#, fuzzy
 msgid "Max degree difference on handles to perform smoothing"
 msgstr "Heldulekuen gradu-diferentzia maximoa leuntzea gauzatzeko"
 
@@ -21039,10 +20751,8 @@ msgid "Size of the handles in the effect visualization (not editable)"
 msgstr "Heldulekuen tamaina efektuaren bisualizazioan (ez da editagarria)"
 
 #: ../src/live_effects/lpe-simplify.cpp:32
-#, fuzzy
-#| msgid "Simplifying paths (separately)"
 msgid "Simplify paths separately"
-msgstr "Bideak soiltzen (bakoitza bere aldetik)"
+msgstr "Soildu bideak banaka"
 
 #: ../src/live_effects/lpe-simplify.cpp:32
 msgid ""
@@ -21610,7 +21320,6 @@ msgid "Offset rows"
 msgstr "Desplazatu errenkadak"
 
 #: ../src/live_effects/lpe-tiling.cpp:825
-#, fuzzy
 msgid "Offset columns"
 msgstr "Desplazatu zutabeak"
 
@@ -21967,19 +21676,15 @@ msgid "Paste path"
 msgstr "Itsatsi bidea"
 
 #: ../src/live_effects/parameter/path.cpp:563
-#, fuzzy
-#| msgid "Paste path parameter"
 msgctxt "Undo"
 msgid "Paste path parameter"
-msgstr "Itsatsi bidearen parametroa"
+msgstr "Itsatsi bide-parametroa"
 
 #: ../src/live_effects/parameter/path.cpp:590
 #: ../src/live_effects/parameter/patharray.cpp:135
-#, fuzzy
-#| msgid "Link path parameter to path"
 msgctxt "Undo"
 msgid "Link path parameter to path"
-msgstr "Estekatu bidearen parametroa bidera"
+msgstr "Estekatu bide-parametroa bideari"
 
 #: ../src/live_effects/parameter/patharray.cpp:104
 msgid "Visible"
@@ -21997,8 +21702,6 @@ msgid "Name"
 msgstr "Izena"
 
 #: ../src/live_effects/parameter/patharray.cpp:146
-#, fuzzy
-#| msgid "Toggle path parameter visibility"
 msgctxt "Undo"
 msgid "Toggle path parameter visibility"
 msgstr "Txandakatu bide-parametroaren ikusgaitasuna"
@@ -22020,32 +21723,24 @@ msgid "Move Up"
 msgstr "Mugitu gora"
 
 #: ../src/live_effects/parameter/patharray.cpp:250
-#, fuzzy
-#| msgid "Move path up"
 msgctxt "Undo"
 msgid "Move path up"
 msgstr "Mugitu bidea gora"
 
 #: ../src/live_effects/parameter/patharray.cpp:274
-#, fuzzy
-#| msgid "Move path down"
 msgctxt "Undo"
 msgid "Move path down"
 msgstr "Mugitu bidea behera"
 
 #: ../src/live_effects/parameter/patharray.cpp:286
-#, fuzzy
-#| msgid "Remove path"
 msgctxt "Undo"
 msgid "Remove path"
 msgstr "Kendu bidea"
 
 #: ../src/live_effects/parameter/patharray.cpp:326
-#, fuzzy
-#| msgid "Link patharray parameter to path"
 msgctxt "Undo"
 msgid "Link patharray parameter to path"
-msgstr "Estekatu bide-matrizea bidearekin"
+msgstr "Estekatu bide-matrizearen parametroa bideari"
 
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:342
 #: ../src/live_effects/parameter/powerstrokepointarray.cpp:358
@@ -22060,11 +21755,9 @@ msgstr ""
 "abiarazten du."
 
 #: ../src/live_effects/parameter/satellite.cpp:161
-#, fuzzy
-#| msgid "Link item parameter to path"
 msgctxt "Undo"
 msgid "Link item parameter to path"
-msgstr "Estekatu elementu-parametroa bidearekin"
+msgstr "Estekatu elementu-parametroa bideari"
 
 #: ../src/live_effects/parameter/satellite.cpp:279
 msgid "Link to item on clipboard"
@@ -22076,39 +21769,29 @@ msgid "Active"
 msgstr "Aktiboa"
 
 #: ../src/live_effects/parameter/satellitearray.cpp:176
-#, fuzzy
-#| msgid "Active switched"
 msgctxt "Undo"
 msgid "Active switched"
-msgstr "Aktiboa trukatuta"
+msgstr "Aktiboa trukatu da"
 
 #: ../src/live_effects/parameter/satellitearray.cpp:254
-#, fuzzy
-#| msgid "Move item %1"
 msgctxt "Undo"
 msgid "Move item up"
-msgstr "Mugitu %1 elementua"
+msgstr "Mugitu elementua gora"
 
 #: ../src/live_effects/parameter/satellitearray.cpp:254
-#, fuzzy
-#| msgid "Move item down"
 msgctxt "Undo"
 msgid "Move item down"
 msgstr "Mugitu elementua behera"
 
 #: ../src/live_effects/parameter/satellitearray.cpp:274
-#, fuzzy
-#| msgid "Remove item"
 msgctxt "Undo"
 msgid "Remove item"
-msgstr "Ezabatu elementua"
+msgstr "Kendu elementua"
 
 #: ../src/live_effects/parameter/satellitearray.cpp:325
-#, fuzzy
-#| msgid "Link itemarray parameter to item"
 msgctxt "Undo"
 msgid "Link itemarray parameter to item"
-msgstr "Estekatu elementu-matrizea elementuarekin"
+msgstr "Estekatu elementu-matrizearen parametroa elementuari"
 
 #: ../src/live_effects/parameter/satellitearray.cpp:362
 msgid "Remove Item"
@@ -22152,7 +21835,7 @@ msgstr "Elipsea"
 #. TRANSLATORS: "Flow region" is an area where text is allowed to flow
 #: ../src/object/sp-flowregion.cpp:168
 msgid "Flow Region"
-msgstr "Area mugikorra"
+msgstr "Isurtze-area"
 
 #. TRANSLATORS: A region "cut out of" a flow region; text is not allowed to flow inside the
 #. * flow excluded region.  flowRegionExclude in SVG 1.2: see
@@ -22160,15 +21843,15 @@ msgstr "Area mugikorra"
 #. * http://www.w3.org/TR/2004/WD-SVG12-20041027/flow.html#flowRegionExclude-elem.
 #: ../src/object/sp-flowregion.cpp:302
 msgid "Flow Excluded Region"
-msgstr "Baztertu area mugikorra"
+msgstr "Isurtzetik baztertutako area"
 
 #: ../src/object/sp-flowtext.cpp:287
 msgid "Flowed Text"
-msgstr "Testu mugikorra"
+msgstr "Testu isuria"
 
 #: ../src/object/sp-flowtext.cpp:289
 msgid "Linked Flowed Text"
-msgstr "Estekatutako testu mugikorra"
+msgstr "Estekatutako testu isuria"
 
 #: ../src/object/sp-flowtext.cpp:295 ../src/object/sp-text.cpp:361
 #: ../src/ui/tools/text-tool.cpp:1590
@@ -22195,15 +21878,11 @@ msgid "Modular Grid"
 msgstr "Sareta modularra"
 
 #: ../src/object/sp-guide.cpp:289
-#, fuzzy
-#| msgid "Create Guides Around the Current Page"
 msgctxt "Undo"
 msgid "Create Guides Around the Current Page"
 msgstr "Sortu gidak uneko orrialdearen inguruan"
 
 #: ../src/object/sp-guide.cpp:301
-#, fuzzy
-#| msgid "Delete All Guides"
 msgctxt "Undo"
 msgid "Delete All Guides"
 msgstr "Ezabatu gida guztiak"
@@ -22213,16 +21892,13 @@ msgid "Deleted"
 msgstr "Ezabatuta"
 
 #: ../src/object/sp-guide.cpp:502
-#, fuzzy
-#| msgid ""
-#| "<b>Shift+drag</b> to rotate, <b>Ctrl+drag</b> to move origin, <b>Del</b> "
-#| "to delete"
 msgid ""
 "<b>Shift+drag</b> to rotate, <b>Ctrl+drag</b> to move origin, <b>Del</b> to "
 "delete; <b>double-click</b> to edit this guide's properties"
 msgstr ""
 "<b>Shift + arrastatu</b> biratzeko, <b>Ctrl + arrastatu</b> jatorria "
-"mugitzeko, <b>Del</b> ezabatzeko"
+"mugitzeko, <b>Del</b> ezabatzeko;<b>klik bikoitza</b> gida honen "
+"propietateak editatzeko"
 
 #: ../src/object/sp-guide.cpp:507
 #, c-format
@@ -22340,10 +22016,10 @@ msgid ", path effect: %s"
 msgstr ", bidearen efektua: %s"
 
 #: ../src/object/sp-path.cpp:80
-#, fuzzy, c-format
+#, c-format
 msgid "%i node%s"
 msgid_plural "%i nodes%s"
-msgstr[0] "%i nodo%s"
+msgstr[0] "Nodo%s %i"
 msgstr[1] "%i nodo%s"
 
 #: ../src/object/sp-polygon.cpp:222
@@ -22380,11 +22056,11 @@ msgid "Polygon"
 msgstr "Poligonoa"
 
 #: ../src/object/sp-star.cpp:233
-#, fuzzy, c-format
+#, c-format
 msgid "with %d vertex"
 msgid_plural "with %d vertices"
-msgstr[0] "erpin %d-ekin"
-msgstr[1] "erpin %d-ekin"
+msgstr[0] "Erpin %dekin"
+msgstr[1] "%d erpinekin"
 
 #: ../src/object/sp-switch.cpp:68
 msgid "Conditional Group"
@@ -22483,8 +22159,6 @@ msgid "Combining paths..."
 msgstr "Bideak konbinatzea..."
 
 #: ../src/path-chemistry.cpp:189
-#, fuzzy
-#| msgid "Combine"
 msgctxt "Undo"
 msgid "Combine"
 msgstr "Konbinatu"
@@ -22502,8 +22176,6 @@ msgid "Breaking apart paths..."
 msgstr "Bideak banatzea..."
 
 #: ../src/path-chemistry.cpp:295
-#, fuzzy
-#| msgid "Break apart"
 msgctxt "Undo"
 msgid "Break apart"
 msgstr "Deskonbinatu"
@@ -22521,8 +22193,6 @@ msgid "Converting objects to paths..."
 msgstr "Bihurtu objektuak bide..."
 
 #: ../src/path-chemistry.cpp:336
-#, fuzzy
-#| msgid "Object to path"
 msgctxt "Undo"
 msgid "Object to path"
 msgstr "Objektua bide"
@@ -22540,8 +22210,6 @@ msgid "Reversing paths..."
 msgstr "Alderantzikatu bidea..."
 
 #: ../src/path-chemistry.cpp:721
-#, fuzzy
-#| msgid "Reverse path"
 msgctxt "Undo"
 msgid "Reverse path"
 msgstr "Alderantzikatu bidea"
@@ -22551,43 +22219,31 @@ msgid "<b>No paths</b> to reverse in the selection."
 msgstr "Ez dago <b>biderik</b> hautapenean alderantzikatzeko."
 
 #: ../src/path/path-boolop.cpp:48
-#, fuzzy
-#| msgid "Union"
 msgctxt "Undo"
 msgid "Union"
-msgstr "Bilketa"
+msgstr "Batuketa"
 
 #: ../src/path/path-boolop.cpp:53
-#, fuzzy
-#| msgid "Intersection"
 msgctxt "Undo"
 msgid "Intersection"
 msgstr "Elkargunea"
 
 #: ../src/path/path-boolop.cpp:58
-#, fuzzy
-#| msgid "Difference"
 msgctxt "Undo"
 msgid "Difference"
 msgstr "Diferentzia"
 
 #: ../src/path/path-boolop.cpp:63
-#, fuzzy
-#| msgid "Exclusion"
 msgctxt "Undo"
 msgid "Exclusion"
 msgstr "Esklusioa"
 
 #: ../src/path/path-boolop.cpp:68
-#, fuzzy
-#| msgid "Division"
 msgctxt "Undo"
 msgid "Division"
 msgstr "Zatiketa"
 
 #: ../src/path/path-boolop.cpp:73
-#, fuzzy
-#| msgid "Cut path"
 msgctxt "Undo"
 msgid "Cut path"
 msgstr "Ebaki bidea"
@@ -22597,19 +22253,18 @@ msgid "Select <b>at least 1 path</b> to perform a boolean union."
 msgstr "Hautatu <b>gutxienez bide bat</b> bilketa boolearra egiteko."
 
 #: ../src/path/path-boolop.cpp:370
-#, fuzzy
-#| msgid "Select <b>at least 2 paths</b> to perform a boolean operation."
 msgid ""
 "Select <b>at least 2 paths</b> to perform an intersection or symmetric "
 "difference."
-msgstr "Hautatu <b>gutxienez bi bide</b> eragiketa boolearra egiteko."
+msgstr ""
+"Hautatu <b>gutxienez bi bide</b> diferentzia simetrikoko elkargunea sortzeko."
 
 #: ../src/path/path-boolop.cpp:377
-#, fuzzy
-#| msgid "Select <b>at least 2 paths</b> to perform a boolean operation."
 msgid ""
 "Select <b>exactly 2 paths</b> to perform difference, division, or path cut."
-msgstr "Hautatu <b>gutxienez bi bide</b> eragiketa boolearra egiteko."
+msgstr ""
+"Hautatu <b>gutxienez bi bide</b> diferentzia, zatiketa edo bide-ebakuntza "
+"gauzatzeko."
 
 #: ../src/path/path-object-set.cpp:34
 msgid "Select <b>stroked path(s)</b> to convert stroke to path."
@@ -22620,19 +22275,15 @@ msgid "<b>No stroked paths</b> in the selection."
 msgstr "<b>Ez dago trazutako biderik</b> hautapenean."
 
 #: ../src/path/path-object-set.cpp:69
-#, fuzzy
-#| msgid "Convert stroke to path"
 msgctxt "Undo"
 msgid "Convert stroke to path"
-msgstr "Bihurtu trazua bidean"
+msgstr "Bihurtu trazua bide"
 
 #: ../src/path/path-object-set.cpp:81
 msgid "Select <b>path(s)</b> to simplify."
 msgstr "Hautatu soildu beharreko <b>bideak</b>."
 
 #: ../src/path/path-object-set.cpp:129
-#, fuzzy
-#| msgid "Simplify"
 msgctxt "Undo"
 msgid "Simplify"
 msgstr "Soildu"
@@ -22651,15 +22302,11 @@ msgid "Selected object is <b>not a path</b>, cannot inset/outset."
 msgstr "Hautatutako objektua <b>ez da bidea</b>, ezin da laburtu/luzatu."
 
 #: ../src/path/path-offset.cpp:188 ../src/path/path-offset.cpp:253
-#, fuzzy
-#| msgid "Create linked offset"
 msgctxt "Undo"
 msgid "Create linked offset"
 msgstr "Sortu desplazamendu estekatua"
 
 #: ../src/path/path-offset.cpp:189 ../src/path/path-offset.cpp:254
-#, fuzzy
-#| msgid "Create dynamic offset"
 msgctxt "Undo"
 msgid "Create dynamic offset"
 msgstr "Sortu desplazamendu dinamikoa"
@@ -22669,18 +22316,14 @@ msgid "Select <b>path(s)</b> to inset/outset."
 msgstr "Hautatu <b>bidea(k)</b> laburtzeko/luzatzeko."
 
 #: ../src/path/path-offset.cpp:443
-#, fuzzy
-#| msgid "Outset path"
 msgctxt "Undo"
 msgid "Outset path"
 msgstr "Luzatu bidea"
 
 #: ../src/path/path-offset.cpp:443
-#, fuzzy
-#| msgid "Inset path"
 msgctxt "Undo"
 msgid "Inset path"
-msgstr "Laburtu bideak"
+msgstr "Laburtu bidea"
 
 #: ../src/path/path-offset.cpp:446
 msgid "<b>No paths</b> to inset/outset in the selection."
@@ -22948,8 +22591,6 @@ msgid "<b>Nothing</b> was deleted."
 msgstr "<b>Ezer ez</b> da ezabatu."
 
 #: ../src/selection-chemistry.cpp:379 ../src/ui/tools/text-tool.cpp:915
-#, fuzzy
-#| msgid "Delete"
 msgctxt "Undo"
 msgid "Delete"
 msgstr "Ezabatu"
@@ -22959,8 +22600,6 @@ msgid "Select <b>object(s)</b> to duplicate."
 msgstr "Hautatu <b>objektua(k)</b> bikoizteko."
 
 #: ../src/selection-chemistry.cpp:597 ../src/selection-chemistry.cpp:601
-#, fuzzy
-#| msgid "Duplicate"
 msgctxt "Undo"
 msgid "Duplicate"
 msgstr "Bikoiztu"
@@ -22971,8 +22610,6 @@ msgid "%s copy"
 msgstr "%s(r)en kopia"
 
 #: ../src/selection-chemistry.cpp:633
-#, fuzzy
-#| msgid "Delete all"
 msgctxt "Undo"
 msgid "Delete all"
 msgstr "Ezabatu denak"
@@ -22994,8 +22631,6 @@ msgid "Objects in selection must have the same grandparents."
 msgstr "Hautapeneko objektuek aiton-amona berak izan behar dituzte."
 
 #: ../src/selection-chemistry.cpp:863
-#, fuzzy
-#| msgid "Pop selection from group"
 msgctxt "Undo"
 msgid "Pop selection from group"
 msgstr "Atera hautapena taldetik"
@@ -23021,15 +22656,11 @@ msgstr ""
 "beheratu."
 
 #: ../src/selection-chemistry.cpp:1051
-#, fuzzy
-#| msgid "Raise"
 msgctxt "Undo"
 msgid "Raise"
 msgstr "Goratu"
 
 #: ../src/selection-chemistry.cpp:1075
-#, fuzzy
-#| msgid "Raise to top"
 msgctxt "Undo"
 msgid "Raise to top"
 msgstr "Eraman goraino"
@@ -23039,8 +22670,6 @@ msgid "Select <b>object(s)</b> to lower."
 msgstr "Hautatu <b>objektuak</b> beheratzeko."
 
 #: ../src/selection-chemistry.cpp:1127
-#, fuzzy
-#| msgid "Lower"
 msgctxt "Undo"
 msgid "Lower"
 msgstr "Beheratu"
@@ -23050,8 +22679,6 @@ msgid "Select <b>object(s)</b> to lower to bottom."
 msgstr "Hautatu <b>objektuak</b> beheraino eramateko."
 
 #: ../src/selection-chemistry.cpp:1162
-#, fuzzy
-#| msgid "Lower to bottom"
 msgctxt "Undo"
 msgid "Lower to bottom"
 msgstr "Eraman beheraino"
@@ -23065,12 +22692,9 @@ msgid "We hit top."
 msgstr "Goialdera iritsi gara."
 
 #: ../src/selection-chemistry.cpp:1186
-#, fuzzy
-#| msgctxt "Undo action"
-#| msgid "stack up"
 msgctxt "Undo"
 msgid "stack up"
-msgstr "pilatu gorantz"
+msgstr "Pilatu gorantz"
 
 #: ../src/selection-chemistry.cpp:1192
 msgid "Select <b>object(s)</b> to stack down."
@@ -23081,37 +22705,26 @@ msgid "We hit bottom."
 msgstr "Behealdera iritsi gara."
 
 #: ../src/selection-chemistry.cpp:1210
-#, fuzzy
-#| msgctxt "Undo action"
-#| msgid "stack down"
 msgctxt "Undo"
 msgid "stack down"
-msgstr "pilatu beherantz"
+msgstr "Pilatu beherantz"
 
 #: ../src/selection-chemistry.cpp:1221
-#, fuzzy
-#| msgid "Cut text"
 msgctxt "Undo"
 msgid "Cut text"
 msgstr "Ebaki testua"
 
 #: ../src/selection-chemistry.cpp:1297
-#, fuzzy
-#| msgid "Paste"
 msgctxt "Undo"
 msgid "Paste"
 msgstr "Itsatsi"
 
 #: ../src/selection-chemistry.cpp:1305
-#, fuzzy
-#| msgid "Paste style"
 msgctxt "Undo"
 msgid "Paste style"
 msgstr "Itsatsi estiloa"
 
 #: ../src/selection-chemistry.cpp:1313
-#, fuzzy
-#| msgid "Paste live path effect"
 msgctxt "Undo"
 msgid "Paste live path effect"
 msgstr "Itsatsi zuzeneko bide-efektua"
@@ -23122,8 +22735,6 @@ msgstr "Hautatu <b>objektua(k)</b> hortik zuzeneko bide-efektua kentzeko."
 
 #: ../src/selection-chemistry.cpp:1343
 #: ../src/ui/dialog/object-attributes.cpp:315
-#, fuzzy
-#| msgid "Remove live path effect"
 msgctxt "Undo"
 msgid "Remove live path effect"
 msgstr "Kendu zuzeneko bide-efektua"
@@ -23135,22 +22746,16 @@ msgstr "Hautatu <b>objektua(k)</b> hortik iragazkiak kentzeko."
 #: ../src/selection-chemistry.cpp:1372
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1802
 #: ../src/ui/dialog/object-attributes.cpp:704
-#, fuzzy
-#| msgid "Remove filter"
 msgctxt "Undo"
 msgid "Remove filter"
 msgstr "Kendu iragazkia"
 
 #: ../src/selection-chemistry.cpp:1381
-#, fuzzy
-#| msgid "Paste size"
 msgctxt "Undo"
 msgid "Paste size"
 msgstr "Itsatsi tamaina"
 
 #: ../src/selection-chemistry.cpp:1389
-#, fuzzy
-#| msgid "Paste size separately"
 msgctxt "Undo"
 msgid "Paste size separately"
 msgstr "Itsatsi tamaina bereizita"
@@ -23160,8 +22765,6 @@ msgid "Select <b>object(s)</b> to move to the layer above."
 msgstr "Hautatu <b>objektuak</b> gaineko geruzara igotzeko."
 
 #: ../src/selection-chemistry.cpp:1444
-#, fuzzy
-#| msgid "Raise to next layer"
 msgctxt "Undo"
 msgid "Raise to next layer"
 msgstr "Goratu hurrengo geruzara"
@@ -23175,8 +22778,6 @@ msgid "Select <b>object(s)</b> to move to the layer below."
 msgstr "Hautatu <b>objektuak</b> beheko geruzara jaisteko."
 
 #: ../src/selection-chemistry.cpp:1490
-#, fuzzy
-#| msgid "Lower to previous layer"
 msgctxt "Undo"
 msgid "Lower to previous layer"
 msgstr "Beheratu aurreko geruzara"
@@ -23194,44 +22795,32 @@ msgid "Cannot transform an embedded SVG."
 msgstr "Ezin da kapsulatutako SVGa eraldatu."
 
 #: ../src/selection-chemistry.cpp:1829
-#, fuzzy
-#| msgid "Remove transform"
 msgctxt "Undo"
 msgid "Remove transform"
 msgstr "Kendu eraldaketa"
 
 #: ../src/selection-chemistry.cpp:2233
-#, fuzzy
-#| msgid "Move vertically"
 msgctxt "Undo"
 msgid "Move vertically"
 msgstr "Lekuz aldatu bertikalean"
 
 #: ../src/selection-chemistry.cpp:2235
-#, fuzzy
-#| msgid "Move horizontally"
 msgctxt "Undo"
 msgid "Move horizontally"
 msgstr "Lekuz aldatu horizontalean"
 
 #: ../src/selection-chemistry.cpp:2237 ../src/selection-chemistry.cpp:2282
 #: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:617
-#, fuzzy
-#| msgid "Move"
 msgctxt "Undo"
 msgid "Move"
 msgstr "Lekuz aldatu"
 
 #: ../src/selection-chemistry.cpp:2278
-#, fuzzy
-#| msgid "Move vertically by pixels"
 msgctxt "Undo"
 msgid "Move vertically by pixels"
 msgstr "Lekuz aldatu bertikalean pixelen arabera"
 
 #: ../src/selection-chemistry.cpp:2280
-#, fuzzy
-#| msgid "Move horizontally by pixels"
 msgctxt "Undo"
 msgid "Move horizontally by pixels"
 msgstr "Lekuz aldatu horizontalean pixelen arabera"
@@ -23245,8 +22834,6 @@ msgid "Select an <b>object</b> to clone."
 msgstr "Hautatu <b>objektua</b> klonatzeko."
 
 #: ../src/selection-chemistry.cpp:2577
-#, fuzzy
-#| msgid "Clone"
 msgctxt "Undo"
 msgid "Clone"
 msgstr "Klonatu"
@@ -23264,8 +22851,6 @@ msgid "<b>No clones to relink</b> in the selection."
 msgstr "<b>Ez dago klonik berriro estekatzeko</b> hautapenean."
 
 #: ../src/selection-chemistry.cpp:2654
-#, fuzzy
-#| msgid "Relink clone"
 msgctxt "Undo"
 msgid "Relink clone"
 msgstr "Estekatu berriro klona"
@@ -23279,8 +22864,6 @@ msgid "<b>No clones to unlink</b> in the selection."
 msgstr "Ez dago <b>klonik independente bihurtzeko</b> hautapenean."
 
 #: ../src/selection-chemistry.cpp:2744
-#, fuzzy
-#| msgid "Unlink clone"
 msgctxt "Undo"
 msgid "Unlink clone"
 msgstr "Askatu klona"
@@ -23301,8 +22884,6 @@ msgstr ""
 "- Steiner inelipsea: (3 nodo) elipsea triangelu baten barruan"
 
 #: ../src/selection-chemistry.cpp:2781
-#, fuzzy
-#| msgid "Unlink clone recursively"
 msgctxt "Undo"
 msgid "Unlink clone recursively"
 msgstr "Askatu klona modu errekurtsiboan"
@@ -23315,15 +22896,15 @@ msgid ""
 msgstr ""
 "Hautatu <b>klon</b> bat bere jatorrira joateko. Hautatu <b>desplazamendu-"
 "esteka</b> bere iturburura joateko. Hautatu <b>testua bidean</b> bidera "
-"joateko. Hautatu <b>testu mugikorra</b> bere markora joateko."
+"joateko. Hautatu <b>testu isuria</b> bere markora joateko."
 
 #: ../src/selection-chemistry.cpp:2852
 msgid ""
 "<b>Cannot find</b> the object to select (orphaned clone, offset, textpath, "
 "flowed text?)"
 msgstr ""
-"<b>Ezin da aurkitu</b> objektua hautatzeko (klon, desplazamendu edo testu-"
-"bide zurtza?)"
+"<b>Ezin da aurkitu</b> objektua hautatzeko "
+"(klon umezurtza, desplazamendua, testu-bidea, testu isuria?)"
 
 #: ../src/selection-chemistry.cpp:2859
 msgid ""
@@ -23334,15 +22915,11 @@ msgstr ""
 "(&lt;definizioak&gt;en dago)"
 
 #: ../src/selection-chemistry.cpp:2975
-#, fuzzy
-#| msgid "Fill between many"
 msgctxt "Undo"
 msgid "Fill between many"
 msgstr "Bete bat baino gehiagoren artean"
 
 #: ../src/selection-chemistry.cpp:2977
-#, fuzzy
-#| msgid "Clone original"
 msgctxt "Undo"
 msgid "Clone original"
 msgstr "Klonatu jatorrizkoa"
@@ -23356,8 +22933,6 @@ msgid "Select <b>object(s)</b> to convert to marker."
 msgstr "Hautatu <b>objektua(k)</b> markatzaile bihurtzeko."
 
 #: ../src/selection-chemistry.cpp:3059
-#, fuzzy
-#| msgid "Objects to marker"
 msgctxt "Undo"
 msgid "Objects to marker"
 msgstr "Objektuak markatzaile"
@@ -23367,8 +22942,6 @@ msgid "Select <b>object(s)</b> to convert to guides."
 msgstr "Hautatu <b>objektua(k)</b> gida bihurtzeko."
 
 #: ../src/selection-chemistry.cpp:3103
-#, fuzzy
-#| msgid "Objects to guides"
 msgctxt "Undo"
 msgid "Objects to guides"
 msgstr "Objektuak gida"
@@ -23378,15 +22951,11 @@ msgid "Select <b>objects</b> to convert to symbol."
 msgstr "Hautatu <b>objektua(k)</b> ikurrera bihurtzeko."
 
 #: ../src/selection-chemistry.cpp:3251
-#, fuzzy
-#| msgid "Group to symbol"
 msgctxt "Undo"
 msgid "Group to symbol"
-msgstr "Taldea ikurrera"
+msgstr "Taldea ikur"
 
 #: ../src/selection-chemistry.cpp:3268
-#, fuzzy
-#| msgid "unSymbol all selected symbols"
 msgctxt "Undo"
 msgid "unSymbol all selected symbols"
 msgstr "Kendu ikur izaera hautatutako ikur guztiei"
@@ -23396,8 +22965,6 @@ msgid "Select <b>object(s)</b> to convert to pattern."
 msgstr "Hautatu <b>objektua(k)</b> eredu bihurtzeko."
 
 #: ../src/selection-chemistry.cpp:3364
-#, fuzzy
-#| msgid "Objects to pattern"
 msgctxt "Undo"
 msgid "Objects to pattern"
 msgstr "Objektuak eredu"
@@ -23412,8 +22979,6 @@ msgid "<b>No pattern fills</b> in the selection."
 msgstr "Ez dago <b>betetze-eredurik</b> hautapenean."
 
 #: ../src/selection-chemistry.cpp:3436
-#, fuzzy
-#| msgid "Pattern to objects"
 msgctxt "Undo"
 msgid "Pattern to objects"
 msgstr "Eredua objektu"
@@ -23427,8 +22992,6 @@ msgid "Rendering bitmap..."
 msgstr "Bit-mapa errendatzen..."
 
 #: ../src/selection-chemistry.cpp:3552
-#, fuzzy
-#| msgid "Create bitmap"
 msgctxt "Undo"
 msgid "Create bitmap"
 msgstr "Sortu bit-mapa"
@@ -23438,19 +23001,14 @@ msgid "Select <b>object(s)</b> to create clippath or mask from."
 msgstr "Hautatu <b>objektua(k)</b> mozketa-bidea edo maskara sortzeko."
 
 #: ../src/selection-chemistry.cpp:3656
-#, fuzzy
-#| msgid "Create Clip Group"
 msgctxt "Undo"
 msgid "Create Clip Group"
 msgstr "Sortu klip taldea"
 
 #: ../src/selection-chemistry.cpp:3695
-#, fuzzy
-#| msgctxt "Palette"
-#| msgid "Chameleon 1"
 msgctxt "Undo"
 msgid "Chameleon Fill"
-msgstr "1. kameleoia"
+msgstr "Kameleoi-betegarria"
 
 #: ../src/selection-chemistry.cpp:3723
 msgid "Select mask object and <b>object(s)</b> to apply clippath or mask to."
@@ -23467,15 +23025,11 @@ msgid "Select <b>object(s)</b> to fit canvas to."
 msgstr "Hautatu <b>objektua(k)</b> oihala doitzeko."
 
 #: ../src/selection-chemistry.cpp:4005
-#, fuzzy
-#| msgid "Fit Page to Selection"
 msgctxt "Undo"
 msgid "Fit Page to Selection"
-msgstr "Doitu orria hautapenera"
+msgstr "Doitu orrialdea hautapenera"
 
 #: ../src/selection-chemistry.cpp:4076
-#, fuzzy
-#| msgid "Swap fill and stroke of an object"
 msgctxt "Undo"
 msgid "Swap fill and stroke of an object"
 msgstr "Trukatu objektu baten betegarria eta trazua"
@@ -23485,18 +23039,14 @@ msgid "Select <b>path(s)</b> to create fill between."
 msgstr "Hautatu <b>bideak</b> haien artean betegarriak sortzeko."
 
 #: ../src/selection-chemistry.cpp:4149
-#, fuzzy
-#| msgid "Create linked fill object between paths"
 msgctxt "Undo"
 msgid "Create linked fill object between paths"
 msgstr "Sortu estekatutako betegarri-objektua bideen artean"
 
 #: ../src/selection-chemistry.cpp:4418
-#, fuzzy
-#| msgid "Unhid selected items."
 msgctxt "Undo"
 msgid "Transform selected items"
-msgstr "Erakutsi hautatutako elementuak."
+msgstr "Eraldatu hautatutako elementuak"
 
 #: ../src/selection-describer.cpp:115
 msgid "root"
@@ -23589,36 +23139,26 @@ msgstr[0] "; <i>iragazitako objektu %d</i> "
 msgstr[1] "; <i>iragazitako %d objektu</i> "
 
 #: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:632
-#, fuzzy
-#| msgid "Scale"
 msgctxt "Undo"
 msgid "Scale"
 msgstr "Eskala"
 
 #: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:644
-#, fuzzy
-#| msgid "Rotate"
 msgctxt "Undo"
 msgid "Rotate"
 msgstr "Biratu"
 
 #: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:669
-#, fuzzy
-#| msgid "Skew"
 msgctxt "Undo"
 msgid "Skew"
 msgstr "Okertu"
 
 #: ../src/seltrans.cpp:509
-#, fuzzy
-#| msgid "Set center"
 msgctxt "Undo"
 msgid "Set center"
 msgstr "Ezarri zentroa"
 
 #: ../src/seltrans.cpp:661
-#, fuzzy
-#| msgid "Stamp"
 msgctxt "Undo"
 msgid "Stamp"
 msgstr "Estanpatu"
@@ -23680,8 +23220,6 @@ msgstr ""
 "zentratzeko, horizontalean egin ordez."
 
 #: ../src/seltrans.cpp:882
-#, fuzzy
-#| msgid "Reset center"
 msgctxt "Undo"
 msgid "Reset center"
 msgstr "Berrezarri zentroa"
@@ -23733,11 +23271,9 @@ msgstr ""
 
 #: ../src/text-chemistry.cpp:96
 msgid "The flowed text(s) must be <b>visible</b> in order to be put on a path."
-msgstr "Testu mugikorra(k) <b>ikusgai</b> egon behar dira bidean jartzeko."
+msgstr "Testu isuriek <b>ikusgai</b> egon behar dute bidean jartzeko."
 
 #: ../src/text-chemistry.cpp:170
-#, fuzzy
-#| msgid "Put text on path"
 msgctxt "Undo"
 msgid "Put text on path"
 msgstr "Jarri testua bidean"
@@ -23751,8 +23287,6 @@ msgid "<b>No texts-on-paths</b> in the selection."
 msgstr "<b>Ez dago 'testurik bidean'</b> hautapenean."
 
 #: ../src/text-chemistry.cpp:200
-#, fuzzy
-#| msgid "Remove text from path"
 msgctxt "Undo"
 msgid "Remove text from path"
 msgstr "Kendu testua bidetik"
@@ -23762,77 +23296,65 @@ msgid "Select <b>text(s)</b> to remove kerns from."
 msgstr "Hautatu <b>testua(k)</b> karaktere-tartea kentzeko."
 
 #: ../src/text-chemistry.cpp:260
-#, fuzzy
-#| msgid "Remove manual kerns"
 msgctxt "Undo"
 msgid "Remove manual kerns"
 msgstr "Kendu eskuzko karaktere-tarteak"
 
 #: ../src/text-chemistry.cpp:290
-#, fuzzy
-#| msgid "Flow text subtract shape"
 msgctxt "Undo"
 msgid "Flow text subtract shape"
-msgstr "Testu egokituaren kenketarako forma"
+msgstr "Testu isuriaren kenketarako forma"
 
 #: ../src/text-chemistry.cpp:293
 msgid "Subtraction not available for SVG 1.2 Flowed text."
-msgstr "Kenketa ez dago erabilgarri SVG 1.2 testu egokiturako."
+msgstr "Kenketa ez dago erabilgarri SVG 1.2 testu isurirarko."
 
 #: ../src/text-chemistry.cpp:313
 msgid ""
 "Select <b>a text</b> and one or more <b>paths or shapes</b> to flow text."
 msgstr ""
 "Hautatu<b>testu bat</b> eta <b>bide edo forma</b> bat ego gehiago testu "
-"egokitua markoan egokitzeko."
+"isuria markoan egokitzeko."
 
 #: ../src/text-chemistry.cpp:347 ../src/text-chemistry.cpp:414
-#, fuzzy
-#| msgid "Flow text into shape"
 msgctxt "Undo"
 msgid "Flow text into shape"
-msgstr "Testu mugikorra forman"
+msgstr "Isuri testua forman"
 
 #: ../src/text-chemistry.cpp:436
 msgid "Select <b>a flowed text</b> to unflow it."
-msgstr "Hautatu<b>testu mugikorra</b> isurketatik ateratzeko."
+msgstr "Hautatu<b>testu isuria</b> isurketatik ateratzeko."
 
 #: ../src/text-chemistry.cpp:555
-#, fuzzy
-#| msgid "Unflow flowed text"
 msgctxt "Undo"
 msgid "Unflow flowed text"
-msgstr "Askatu testua mugikorretik"
+msgstr "Kendu isurtzea testu isuriari"
 
 #: ../src/text-chemistry.cpp:675
 msgid "Select <b>text(s)</b> to convert to glyphs."
 msgstr "Hautatu <b>objektua(k)</b> glifo bihurtzeko."
 
 #: ../src/text-chemistry.cpp:678
-#, fuzzy
-#| msgid "Convert text to glyphs"
 msgctxt "Undo"
 msgid "Convert text to glyphs"
-msgstr "Testua glifo bihurtzea"
+msgstr "Bihurtu testua glifo"
 
 #: ../src/text-chemistry.cpp:692
 msgid "Select <b>flowed text(s)</b> to convert."
-msgstr "Hautatu<b>testu mugikorra(k)</b> bihurtzeko."
+msgstr "Hautatu<b>testu isuria(k)</b> bihurtzeko."
 
 #: ../src/text-chemistry.cpp:731
-#, fuzzy
-#| msgid "Convert flowed text to text"
 msgctxt "Undo"
 msgid "Convert flowed text to text"
-msgstr "Bihurtu testu mugikorra testuan"
+msgstr "Bihurtu testu isuria testu"
 
 #: ../src/text-chemistry.cpp:737
 msgid "Flowed text(s) must be <b>visible</b> in order to be converted."
-msgstr "Testu mugikorrak <b>ikusgai</b> egon behar dira bihurtzeko."
+msgstr "Testu isuriek <b>ikusgai</b> egon behar dute bihurtzeko."
 
 #: ../src/text-chemistry.cpp:742
 msgid "<b>No flowed text(s)</b> to convert in the selection."
-msgstr "<b>Ez dago testu mugikorrik</b> bihurtzeko hautapenean."
+msgstr "<b>Ez dago testu isuririk</b> bihurtzeko hautapenean."
 
 #: ../src/text-editing.cpp:38
 msgid "You cannot edit <b>cloned character data</b>."
@@ -23875,8 +23397,6 @@ msgid "Trace: Starting trace..."
 msgstr "Bektorizatu: bektorizatzen hasten..."
 
 #: ../src/trace/trace.cpp:535
-#, fuzzy
-#| msgid "Trace bitmap"
 msgctxt "Undo"
 msgid "Trace bitmap"
 msgstr "Bektorizatu bit-mapa"
@@ -23978,10 +23498,8 @@ msgid "Height Separately"
 msgstr "Altuera bereizita"
 
 #: ../src/ui/contextmenu.cpp:92
-#, fuzzy
-#| msgid "P_aste..."
 msgid "Paste..."
-msgstr "It_satsi..."
+msgstr "Itsatsi..."
 
 #: ../src/ui/contextmenu.cpp:184
 msgid "_New Page"
@@ -24035,9 +23553,8 @@ msgid "_Trace Bitmap..."
 msgstr "_Bektorizatu bit-mapa..."
 
 #: ../src/ui/contextmenu.cpp:239
-#, fuzzy
 msgid "Crop Image to Clip"
-msgstr "Moztu ebaki beharreko irudia"
+msgstr "Moztu irudia klipa sortzeko"
 
 #: ../src/ui/contextmenu.cpp:243
 msgid "Extract Image..."
@@ -24208,22 +23725,16 @@ msgid "_Unlock All Layers"
 msgstr "Desblokeat_u geruza guztiak"
 
 #: ../src/ui/contextmenu.cpp:414
-#, fuzzy
-#| msgid "Unhid objects"
 msgctxt "Undo"
 msgid "Unhid objects"
 msgstr "Erakutsi objektuak"
 
 #: ../src/ui/contextmenu.cpp:414
-#, fuzzy
-#| msgid "Unlocked objects"
 msgctxt "Undo"
 msgid "Unlocked objects"
 msgstr "Desblokeatutako objektuak"
 
 #: ../src/ui/desktop/document-check.cpp:47
-#, fuzzy
-#| msgid "Save document"
 msgid "Save Document"
 msgstr "Gorde dokumentua"
 
@@ -24272,8 +23783,6 @@ msgstr ""
 "Ezin da esteka askatu. Begiratu 'Klonak askatzea' ezarpena zure hobespenetan."
 
 #: ../src/ui/dialog/attrdialog.cpp:130 ../src/ui/tools/text-tool.cpp:1810
-#, fuzzy
-#| msgid "Type text"
 msgctxt "Undo"
 msgid "Type text"
 msgstr "Idatzi testua"
@@ -24291,8 +23800,6 @@ msgid "Attribute Value"
 msgstr "Atributuaren balioa"
 
 #: ../src/ui/dialog/attrdialog.cpp:508
-#, fuzzy
-#| msgid "Delete attribute"
 msgctxt "Undo"
 msgid "Delete attribute"
 msgstr "Ezabatu atributua"
@@ -24311,15 +23818,11 @@ msgstr ""
 "gordetzeko."
 
 #: ../src/ui/dialog/attrdialog.cpp:726
-#, fuzzy
-#| msgid "Rename attribute"
 msgctxt "Undo"
 msgid "Rename attribute"
 msgstr "Aldatu atributuaren izena"
 
 #: ../src/ui/dialog/attrdialog.cpp:764
-#, fuzzy
-#| msgid "Change attribute value"
 msgctxt "Undo"
 msgid "Change attribute value"
 msgstr "Aldatu atributuaren balioa"
@@ -24357,22 +23860,16 @@ msgid "Images"
 msgstr "Irudiak"
 
 #: ../src/ui/dialog/choose-file-utils.cpp:64
-#, fuzzy
-#| msgid "Bitmap"
 msgid "Bitmaps"
-msgstr "Bit-mapa"
+msgstr "Bit-mapak"
 
 #: ../src/ui/dialog/choose-file-utils.cpp:68
-#, fuzzy
-#| msgid "Vector"
 msgid "Vectors"
-msgstr "Bektorea"
+msgstr "Bektoreak"
 
 #: ../src/ui/dialog/choose-file-utils.cpp:175
-#, fuzzy
-#| msgid "Compressed plain SVG (*.svgz)"
 msgid "Compressed SVG (.svgz)"
-msgstr "Konprimitutako SVG soila (*.svgz)"
+msgstr "Konprimatutako SVGa (.svgz)"
 
 #: ../src/ui/dialog/choose-file.cpp:174
 msgid "All Supported Formats"
@@ -24738,7 +24235,7 @@ msgstr "Hasierako kolorea: "
 
 #: ../src/ui/dialog/clonetiler.cpp:663
 msgid "Initial color of tiled clones"
-msgstr "Mosaiko klonatuen hasierako kolorea"
+msgstr "Klon-lauzen hasierako kolorea"
 
 #: ../src/ui/dialog/clonetiler.cpp:664
 msgid ""
@@ -24947,7 +24444,7 @@ msgstr ""
 
 #: ../src/ui/dialog/clonetiler.cpp:982
 msgid "Apply to tiled clones:"
-msgstr "Aplikatu mosaiko klonatuei:"
+msgstr "Aplikatu klon-lauzei:"
 
 #: ../src/ui/dialog/clonetiler.cpp:1001
 msgid "How many rows in the tiling"
@@ -25021,8 +24518,7 @@ msgstr " _Kendu "
 #: ../src/ui/dialog/clonetiler.cpp:1175
 msgid "Remove existing tiled clones of the selected object (siblings only)"
 msgstr ""
-"Kendu existitzen diren mosaiko-klonak hautapeneko objektutik (senideak "
-"soilik)"
+"Kendu existitzen diren klon-lauzak hautapeneko objektutik (ahaideak soilik)"
 
 #: ../src/ui/dialog/clonetiler.cpp:1182
 msgid " R_eset "
@@ -25048,33 +24544,29 @@ msgstr "<small>Objektu bat baino gehiago hautatuta.</small>"
 #: ../src/ui/dialog/clonetiler.cpp:1238
 #, c-format
 msgid "<small>Object has <b>%d</b> tiled clones.</small>"
-msgstr "<small>Objektuak <b>%d</b> klon mosaiko ditu.</small>"
+msgstr "<small>Objektuak <b>%d</b> klon-lauza ditu.</small>"
 
 #: ../src/ui/dialog/clonetiler.cpp:1243
 msgid "<small>Object has no tiled clones.</small>"
-msgstr "<small>Objektuak ez du klon mosaikorik.</small>"
+msgstr "<small>Objektuak ez du klon-lauzarik.</small>"
 
 #: ../src/ui/dialog/clonetiler.cpp:1952
 msgid "Select <b>one object</b> whose tiled clones to unclump."
-msgstr "Hautatu <b>objektu bat</b> bere klonak sakabanatzeko."
+msgstr "Hautatu <b>objektu bat</b> bere klon-lauzak sakabanatzeko."
 
 #: ../src/ui/dialog/clonetiler.cpp:1970
-#, fuzzy
-#| msgid "Unclump tiled clones"
 msgctxt "Undo"
 msgid "Unclump tiled clones"
-msgstr "Sakabanatu mosaiko klonatuak"
+msgstr "Sakabanatu klon-lauzak"
 
 #: ../src/ui/dialog/clonetiler.cpp:1997
 msgid "Select <b>one object</b> whose tiled clones to remove."
-msgstr "Hautatu<b>objektua</b> bere klonatutako mosaikoak kentzeko."
+msgstr "Hautatu<b>objektua</b> bere klon-lauzak kentzeko."
 
 #: ../src/ui/dialog/clonetiler.cpp:2016
-#, fuzzy
-#| msgid "Delete tiled clones"
 msgctxt "Undo"
 msgid "Delete tiled clones"
-msgstr "Ezabatu mosaiko klonatuak"
+msgstr "Ezabatu klon-lauzak"
 
 #: ../src/ui/dialog/clonetiler.cpp:2067
 msgid ""
@@ -25084,14 +24576,12 @@ msgstr "Hainbat objektu klonatzeko, <b>elkartu</b> eta <b>konatu taldea</b>."
 
 #: ../src/ui/dialog/clonetiler.cpp:2075
 msgid "<small>Creating tiled clones...</small>"
-msgstr "<small>Klon lauzatuak sortzen...</small>"
+msgstr "<small>Klon-lauzak sortzen...</small>"
 
 #: ../src/ui/dialog/clonetiler.cpp:2458
-#, fuzzy
-#| msgid "Create tiled clones"
 msgctxt "Undo"
 msgid "Create tiled clones"
-msgstr "Sortu mosaiko klonatuak"
+msgstr "Sortu klon-lauzak"
 
 #: ../src/ui/dialog/clonetiler.cpp:2633
 msgid "<small>Per row:</small>"
@@ -25118,32 +24608,24 @@ msgstr ""
 "egin</b> trazua ezartzeko"
 
 #: ../src/ui/dialog/color-item.cpp:330
-#, fuzzy
-#| msgid "Set stroke color to none"
 msgctxt "Undo"
 msgid "Set stroke color to none"
-msgstr "Ezarri trazuaren kolorea hutsarekin"
+msgstr "Kendu ezarpena trazu-koloreari"
 
 #: ../src/ui/dialog/color-item.cpp:330
-#, fuzzy
-#| msgid "Set fill color to none"
 msgctxt "Undo"
 msgid "Set fill color to none"
-msgstr "Ezarri betegarriaren kolorea hutsarekin"
+msgstr "Kendu ezarpena betegarri-koloreari"
 
 #: ../src/ui/dialog/color-item.cpp:333 ../src/ui/dialog/color-item.cpp:339
-#, fuzzy
-#| msgid "Set stroke color from swatch"
 msgctxt "Undo"
 msgid "Set stroke color from swatch"
-msgstr "Ezarri trazu-kolorea paleta batetik"
+msgstr "Ezarri trazu-kolorea laginetik"
 
 #: ../src/ui/dialog/color-item.cpp:333 ../src/ui/dialog/color-item.cpp:339
-#, fuzzy
-#| msgid "Set fill color from swatch"
 msgctxt "Undo"
 msgid "Set fill color from swatch"
-msgstr "Ezarri betegarriaren kolorea paletatik"
+msgstr "Ezarri betegarri-kolorea laginetik"
 
 #. TRANSLATORS: An item in context menu on a colour in the swatches
 #: ../src/ui/dialog/color-item.cpp:361
@@ -25173,25 +24655,19 @@ msgstr "Bihurtu"
 
 #: ../src/ui/dialog/color-item.cpp:429 ../src/ui/dialog/fill-and-stroke.cpp:224
 #: ../src/ui/widget/paint-attribute.cpp:227
-#, fuzzy
-#| msgid "Delete swatch"
 msgctxt "Undo"
 msgid "Delete swatch"
-msgstr "Ezabatu paleta"
+msgstr "Ezabatu lagina"
 
 #: ../src/ui/dialog/color-item.cpp:465
-#, fuzzy
-#| msgid "Pin swatch"
 msgctxt "Undo"
 msgid "Pin swatch"
-msgstr "Iltzatu lagina"
+msgstr "Finkatu lagina"
 
 #: ../src/ui/dialog/color-item.cpp:465
-#, fuzzy
-#| msgid "Unpin swatch"
 msgctxt "Undo"
 msgid "Unpin swatch"
-msgstr "Laginari itzea kendu"
+msgstr "Askatu lagina"
 
 #: ../src/ui/dialog/command-palette.cpp:523
 msgid "boolean"
@@ -25308,16 +24784,12 @@ msgid "Filter _Editor"
 msgstr "Iragazkien _editorea"
 
 #: ../src/ui/dialog/dialog-data.cpp:51
-#, fuzzy
-#| msgid "_Extensions Gallery"
 msgid "_Extension Gallery"
-msgstr "_Hedapen galeria"
+msgstr "_Hedapenen galeria"
 
 #: ../src/ui/dialog/dialog-data.cpp:52
-#, fuzzy
-#| msgid "Create Tiled Clones"
 msgid "Tiled Clones"
-msgstr "Sortu lauza-klonak"
+msgstr "Klon-lauzak"
 
 #: ../src/ui/dialog/dialog-data.cpp:55
 msgid "S_ymbols"
@@ -25365,22 +24837,16 @@ msgid "Basic"
 msgstr "Oinarrizkoa"
 
 #: ../src/ui/dialog/dialog-data.h:38
-#, fuzzy
-#| msgid "Typography"
 msgid "Text & Typography"
-msgstr "Tipografia"
+msgstr "Testua eta tipografia"
 
 #: ../src/ui/dialog/dialog-data.h:39
-#, fuzzy
-#| msgid "List Actions"
 msgid "Effects & Actions"
-msgstr "Zerrendatu ekintzak"
+msgstr "Efektuak eta ekintzak"
 
 #: ../src/ui/dialog/dialog-data.h:40
-#, fuzzy
-#| msgid "Offsets"
 msgid "Assets"
-msgstr "Desplazamenduak"
+msgstr "Aktiboak"
 
 #: ../src/ui/dialog/dialog-data.h:41
 #: ../src/ui/dialog/inkscape-preferences.cpp:2026
@@ -25495,101 +24961,74 @@ msgstr "Lizentzia"
 
 #: ../src/ui/dialog/document-properties.cpp:309
 #: ../src/ui/toolbar/page-toolbar.cpp:389
-#, fuzzy
-#| msgid "Set page size"
 msgctxt "Undo"
 msgid "Set page size"
-msgstr "Ezarri orriaren tamaina"
+msgstr "Ezarri orrialde-tamaina"
 
 #: ../src/ui/dialog/document-properties.cpp:320
-#, fuzzy
-#| msgid "Set viewbox position"
 msgctxt "Undo"
 msgid "Set viewbox position"
 msgstr "Ezarri bista-koadroaren posizioa"
 
 #: ../src/ui/dialog/document-properties.cpp:332
-#, fuzzy
-#| msgid "Set viewbox size"
 msgctxt "Undo"
 msgid "Set viewbox size"
 msgstr "Ezarri bista-koadroaren tamaina"
 
 #: ../src/ui/dialog/document-properties.cpp:384
-#, fuzzy
-#| msgid "Set page scale"
 msgctxt "Undo"
 msgid "Set page scale"
-msgstr "Ezarri orriaren eskala"
+msgstr "Ezarri orrialdearen eskala"
 
 #: ../src/ui/dialog/document-properties.cpp:464
-#, fuzzy
-#| msgid "Desk color"
 msgctxt "Undo"
 msgid "Desk color"
 msgstr "Mahaigainaren kolorea"
 
 #: ../src/ui/dialog/document-properties.cpp:467
-#, fuzzy
-#| msgid "Background color"
 msgctxt "Undo"
 msgid "Background color"
 msgstr "Atzeko planoaren kolorea"
 
 #: ../src/ui/dialog/document-properties.cpp:470
-#, fuzzy
-#| msgid "Border color"
 msgctxt "Undo"
 msgid "Border color"
 msgstr "Ertzaren kolorea"
 
 #: ../src/ui/dialog/document-properties.cpp:513
-#, fuzzy
-#| msgid "Toggle checkerboard"
 msgctxt "Undo"
 msgid "Toggle checkerboard"
 msgstr "Txandakatu xake-taula"
 
 #: ../src/ui/dialog/document-properties.cpp:516
-#, fuzzy
-#| msgid "Toggle page border"
 msgctxt "Undo"
 msgid "Toggle page border"
-msgstr "Txandakatu orri-ertza"
+msgstr "Txandakatu orrialde-ertza"
 
 #: ../src/ui/dialog/document-properties.cpp:519
-#, fuzzy
-#| msgid "Toggle border on top"
 msgctxt "Undo"
 msgid "Toggle border on top"
 msgstr "Txandakatu goiko ertza"
 
 #: ../src/ui/dialog/document-properties.cpp:522
-#, fuzzy
-#| msgid "Toggle page shadow"
 msgctxt "Undo"
 msgid "Toggle page shadow"
-msgstr "Txandakatu orri-itzala"
+msgstr "Txandakatu orrialde-itzala"
 
 #: ../src/ui/dialog/document-properties.cpp:525
-#, fuzzy
-#| msgid "Toggle anti-aliasing"
 msgctxt "Undo"
 msgid "Toggle anti-aliasing"
 msgstr "Txandakatu antialiasinga"
 
 #: ../src/ui/dialog/document-properties.cpp:528
-#, fuzzy
 msgctxt "Undo"
 msgid "Toggle clip to page mode"
-msgstr "Txandakatu orri-ertzari atxikitzea"
+msgstr "Txandakatu orrialde-ertzari atxikitzea"
 
 #: ../src/ui/dialog/document-properties.cpp:531
-#, fuzzy
-#| msgid "Toggle page label style"
 msgctxt "Undo"
 msgid "Toggle page label style"
-msgstr "Txandakatu orrialde etiketa estiloa"
+msgstr "Txandakatu orrialdearen etiketa-estiloa"
 
 #: ../src/ui/dialog/document-properties.cpp:534
 msgctxt "Undo"
@@ -25606,15 +25045,11 @@ msgid "<b>Guides</b>"
 msgstr "<b>Gidak</b>"
 
 #: ../src/ui/dialog/document-properties.cpp:685
-#, fuzzy
-#| msgid "Link Color Profile"
 msgctxt "Undo"
 msgid "Link Color Profile"
 msgstr "Estekatu kolore-profila"
 
 #: ../src/ui/dialog/document-properties.cpp:735
-#, fuzzy
-#| msgid "Remove linked color profile"
 msgctxt "Undo"
 msgid "Remove linked color profile"
 msgstr "Kendu estekatutako kolore-profila"
@@ -25693,63 +25128,47 @@ msgid "<b>License</b>"
 msgstr "<b>Lizentzia</b>"
 
 #: ../src/ui/dialog/document-properties.cpp:1087
-#, fuzzy
-#| msgid "Add external script..."
 msgctxt "Undo"
 msgid "Add external script..."
 msgstr "Gehitu kanpoko scripta..."
 
 #: ../src/ui/dialog/document-properties.cpp:1101
-#, fuzzy
-#| msgid "JavaScript"
 msgid "JavaScript Files"
-msgstr "JavaScript"
+msgstr "JavaScript fitxategiak"
 
 #: ../src/ui/dialog/document-properties.cpp:1105
 msgid "Select a script to load"
 msgstr "Hautatu script bat kargatzeko"
 
 #: ../src/ui/dialog/document-properties.cpp:1128
-#, fuzzy
-#| msgid "Add embedded script..."
 msgctxt "Undo"
 msgid "Add embedded script..."
 msgstr "Gehitu kapsulatutako scripta..."
 
 #: ../src/ui/dialog/document-properties.cpp:1160
-#, fuzzy
-#| msgid "Remove external script"
 msgctxt "Undo"
 msgid "Remove external script"
 msgstr "Kendu kanpoko scripta"
 
 #: ../src/ui/dialog/document-properties.cpp:1188
-#, fuzzy
-#| msgid "Remove embedded script"
 msgctxt "Undo"
 msgid "Remove embedded script"
 msgstr "Kendu kapsulatutako scripta"
 
 #: ../src/ui/dialog/document-properties.cpp:1285
-#, fuzzy
-#| msgid "Edit embedded script"
 msgctxt "Undo"
 msgid "Edit embedded script"
 msgstr "Editatu kapsulatutako scripta"
 
 #: ../src/ui/dialog/document-properties.cpp:1397
-#, fuzzy
-#| msgid "Save Grid"
 msgid "New Grid"
-msgstr "Gorde sareta"
+msgstr "Sareta berria"
 
 #: ../src/ui/dialog/document-properties.cpp:1408
 msgid "There are no grids defined."
 msgstr "Ez da saretarik definitu."
 
 #: ../src/ui/dialog/document-properties.cpp:1622
-#, fuzzy
-#| msgid "Create new grid"
 msgctxt "Undo"
 msgid "Create new grid"
 msgstr "Sortu sareta berria"
@@ -25806,10 +25225,8 @@ msgid "Align to page:"
 msgstr "Lerrokatu orrialdera:"
 
 #: ../src/ui/dialog/document-properties.cpp:1724
-#, fuzzy
-#| msgid "Keep aspect ratio"
 msgid "Set angle from aspect ratio:"
-msgstr "Mantendu aspektu-erlazioa"
+msgstr "Ezarri angelua aspektu-erlaziotik:"
 
 #: ../src/ui/dialog/document-properties.cpp:1734
 #: ../share/ui/object-properties.ui:94
@@ -25887,10 +25304,8 @@ msgstr "_X marjna:"
 
 #: ../src/ui/dialog/document-properties.cpp:1797
 #: ../src/ui/dialog/inkscape-preferences.cpp:2262
-#, fuzzy
-#| msgid "Right margin"
 msgid "Right and left margins"
-msgstr "Eskuineko marjina"
+msgstr "Eskuineko eta ezkerreko marjinak"
 
 #: ../src/ui/dialog/document-properties.cpp:1800
 msgid "M_argin Y:"
@@ -25898,10 +25313,8 @@ msgstr "Y m_arjina:"
 
 #: ../src/ui/dialog/document-properties.cpp:1800
 #: ../src/ui/dialog/inkscape-preferences.cpp:2263
-#, fuzzy
-#| msgid "Bottom margin"
 msgid "Top and bottom margins"
-msgstr "Beheko marjina"
+msgstr "Goiko eta beheko marjinak"
 
 #: ../src/ui/dialog/document-properties.cpp:1804
 msgid "An_gle X:"
@@ -25922,16 +25335,12 @@ msgid "Angle of z-axis"
 msgstr "Z ardatzaren angelua"
 
 #: ../src/ui/dialog/document-properties.cpp:1808
-#, fuzzy
-#| msgid "Border color"
 msgid "Grid color"
-msgstr "Ertzaren kolorea"
+msgstr "Sareta-kolorea"
 
 #: ../src/ui/dialog/document-properties.cpp:1809
-#, fuzzy
-#| msgid "Color of the minor grid lines"
 msgid "Color of the grid lines"
-msgstr "2. mailako saretako marren kolorea"
+msgstr "Sareta-marren kolorea"
 
 #: ../src/ui/dialog/document-properties.cpp:1823
 msgid "Major grid line e_very:"
@@ -25942,27 +25351,21 @@ msgid "Number of lines"
 msgstr "Lerro kopurua"
 
 #: ../src/ui/dialog/document-properties.cpp:1827
-#, fuzzy
-#| msgid "Change index of knot"
 msgctxt "Undo"
 msgid "Change grid units"
-msgstr "Aldatu korapiloaren indizea"
+msgstr "Aldatu sareta-unitateak"
 
 #: ../src/ui/dialog/document-properties.cpp:1828
 #: ../src/ui/dialog/document-properties.cpp:1829
 #: ../src/ui/dialog/document-properties.cpp:1833
-#, fuzzy
-#| msgid "Page dimensions"
 msgctxt "Undo"
 msgid "Change grid dimensions"
-msgstr "Orriaren dimentsioak"
+msgstr "Aldatu sareta-dimentsioak"
 
 #: ../src/ui/dialog/document-properties.cpp:1830
-#, fuzzy
-#| msgid "Change gradient stop color"
 msgctxt "Undo"
 msgid "Change grid color"
-msgstr "Aldatu gradientearen etenaren kolorea"
+msgstr "Aldatu sareta-kolorea"
 
 #: ../src/ui/dialog/document-properties.cpp:1831
 #, fuzzy
@@ -34426,7 +33829,7 @@ msgstr ""
 
 #: ../src/ui/shape-editor-knotholders.cpp:2953
 msgid "Drag to resize the <b>flowed text frame</b>"
-msgstr "Arrastatu <b>testu-marko mugikorra</b> tamainaz aldatzeko"
+msgstr "Arrastatu <b>testu isuriaren markoa</b> tamainaz aldatzeko"
 
 #: ../src/ui/shortcuts.cpp:603
 msgid "Inkscape shortcuts (*.xml)"
@@ -35261,11 +34664,9 @@ msgid "Relabel Page"
 msgstr "Aldatu orriaren etiketa"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:263
-#, fuzzy
-#| msgid "Edit page bleed"
 msgctxt "Undo"
 msgid "Edit page bleed"
-msgstr "Editatu orrialdearen koska"
+msgstr "Editatu orrialdearen hondo galdua"
 
 #: ../src/ui/toolbar/page-toolbar.cpp:278
 #: ../src/ui/toolbar/page-toolbar.cpp:296
@@ -37161,7 +36562,7 @@ msgstr "Unicode (<b>Enter</b> amaitzeko): "
 #: ../src/ui/tools/text-tool.cpp:422
 #, c-format
 msgid "<b>Flowed text frame</b>: %s &#215; %s"
-msgstr "<b>Testu-marko mugikorra</b>: %s &#215; %s"
+msgstr "<b>Testu isuriaren markoa</b>: %s &#215; %s"
 
 #: ../src/ui/tools/text-tool.cpp:495
 #, fuzzy, c-format
@@ -37179,22 +36580,20 @@ msgstr "Idatzi testua; <b>Enter</b> lerro berria hasteko."
 
 #: ../src/ui/tools/text-tool.cpp:570
 msgid "Flowed text is created."
-msgstr "Testu mugikorra sortu da."
+msgstr "Testu isuria sortu da."
 
 #: ../src/ui/tools/text-tool.cpp:571
-#, fuzzy
-#| msgid "Create flowed text"
 msgctxt "Undo"
 msgid "Create flowed text"
-msgstr "Sortu testu mugikorra"
+msgstr "Sortu testu isuria"
 
 #: ../src/ui/tools/text-tool.cpp:574
 msgid ""
 "The frame is <b>too small</b> for the current font size. Flowed text not "
 "created."
 msgstr ""
-"Markoa <b>txikiegia</b> da uneko letra-tamainarentzako. Ez da testu "
-"mugikorra sortu."
+"Markoa <b>txikiegia</b> da uneko letra-tamainarentzako. Ez da testu isuria "
+"sortu."
 
 #: ../src/ui/tools/text-tool.cpp:583
 msgid "Text spacing modification is not supported in SVG Flowtext"
@@ -37337,8 +36736,8 @@ msgid_plural ""
 "Type or edit flowed text (%d characters%s); <b>Enter</b> to start new "
 "paragraph."
 msgstr[0] ""
-"Idatzi edo editatu testu mugikorra ('%2$s' karaktere %1$d); <b>Sartu</b> "
-"paragrafo berria hasteko."
+"Idatzi edo editatu testu isuria (%d karaktere%s); <b>Enter</b> paragrafo "
+"berria hasteko."
 msgstr[1] ""
 "Idatzi edo editatu testu mugikorra ('%2$s' %1$d karaktere); <b>Sartu</b> "
 "paragrafo berria hasteko."
@@ -37349,7 +36748,7 @@ msgid ""
 "then type."
 msgstr ""
 "<b>Egin klik</b> testua hautatzeko edo sortzeko, <b>arrastatu</b> testu "
-"mugikorra sortzeko; eta, ondoren, idatzi."
+"isuria sortzeko; eta, ondoren, idatzi."
 
 #: ../src/ui/tools/tool-base.cpp:660
 msgid "<b>Space+mouse move</b> to pan canvas"
@@ -38704,17 +38103,13 @@ msgid "Controls corner roundness"
 msgstr "Kolore-itsutasuna"
 
 #: ../src/ui/widget/font-variations.cpp:117
-#, fuzzy
-#| msgid "Ink Bleed"
 msgctxt "Variable font axis"
 msgid "Bleed"
-msgstr "Tinta jarioa"
+msgstr "Hondo galdua"
 
 #: ../src/ui/widget/font-variations.cpp:117
-#, fuzzy
-#| msgid "Convert selection:"
 msgid "Controls ink bleed effect"
-msgstr "Bihurtu hautapena:"
+msgstr "Tintaren jarioaren efektua kontrolatzen du"
 
 #: ../src/ui/widget/font-variations.cpp:119
 #, fuzzy
@@ -43224,7 +42619,7 @@ msgstr "Lerrokatu eskuinean"
 
 #: ../share/ui/object-attributes.glade:766 ../share/ui/toolbar-text.ui:203
 msgid "Justify (only flowed text)"
-msgstr "Justifikatu (soilik testu mugikorra)"
+msgstr "Justifikatu (testu isuria soilik)"
 
 #: ../share/ui/object-attributes.glade:784
 #, fuzzy
@@ -44006,7 +43401,7 @@ msgstr "Sortu _klona"
 
 #: ../share/ui/menus.ui:232
 msgid "Create Tiled Clones..."
-msgstr "Sortu mosaiko-klonak..."
+msgstr "Sortu klon-lauzak..."
 
 #: ../share/ui/menus.ui:238
 msgid "Unlin_k Clone"
@@ -44345,11 +43740,11 @@ msgstr "Eraman _beheraino"
 
 #: ../share/ui/menus.ui:904
 msgid "Rotate 90° CW"
-msgstr "Biratu 90° EN"
+msgstr "Biratu 90° aldeko noranzkoan"
 
 #: ../share/ui/menus.ui:910
 msgid "Rotate 90° CCW"
-msgstr "Biratu 90° EKN"
+msgstr "Biratu 90° kontrako noranzkoan"
 
 #: ../share/ui/menus.ui:916
 msgid "Flip _Horizontal"
@@ -44475,7 +43870,7 @@ msgstr "_Kendu bidetik"
 
 #: ../share/ui/menus.ui:1134
 msgid "_Flow into Frame"
-msgstr "_Isuri markora"
+msgstr "_Isuri markoan"
 
 #: ../share/ui/menus.ui:1139
 msgid "Set _Subtraction Frames"
@@ -45643,7 +45038,7 @@ msgstr "adib. 1.2mm 2mm"
 
 #: ../share/ui/toolbar-page.ui:318
 msgid "Page Bleed"
-msgstr "Orrialde-koska"
+msgstr "Orrialdearen hondo galdua"
 
 #: ../share/ui/toolbar-paintbucket.ui:23
 msgid "Fill by"
@@ -46647,8 +46042,6 @@ msgid ""
 "If you are unable to identify the object in question, please contact "
 "technical support for help."
 msgstr ""
-"Ezin da testua prozesatu. Beharbada klonatutako testuaren esteka askatu "
-"beharko duzu."
 
 #: ../share/extensions/hpgl2_input.py:98
 msgid "Unsupported commands encountered. The following commands were ignored:"
@@ -47401,7 +46794,8 @@ msgstr "Ez dago hautapenak pilaketa egiteko."
 #: ../share/extensions/scribus_export_pdf.py:93
 msgid "You need at least 7mm bleed to show cutting marks or color marks"
 msgstr ""
-"Gutxienez 7 mm koska behar da ebakitzeko markak edo kolore-markak erakusteko"
+"Gutxienez 7 mm-ko hondo galdua behar da ebakitzeko markak edo kolore-markak "
+"erakusteko"
 
 #: ../share/extensions/scribus_export_pdf.py:152
 msgid "Could not detect Scribus version ()"
@@ -47454,8 +46848,8 @@ msgstr ""
 msgid ""
 "Element {} uses a flow region that is not a rectangle. First unflow text."
 msgstr ""
-"{} elementuak laukizuzena ez den egokitze-eskualdea erabiltzen du. "
-"Lehenengo, desegin testuaren egokitzea."
+"{} elementuak laukizuzena ez den isurtze-eskualdea erabiltzen du. Lehenengo, "
+"desegin testuaren isurtzea."
 
 #: ../share/extensions/triangle.py:126
 msgid "Invalid Triangle Specifications."
@@ -51003,7 +50397,7 @@ msgstr "Paragrafoen luzeraren fluktuazioa (sententziak):"
 
 #: ../share/extensions/lorem_ipsum.inx:10
 msgid "Use SVG2 flowed text"
-msgstr "Erabili SVG2 testu egokitua"
+msgstr "Erabili SVG2 testu isuria"
 
 #: ../share/extensions/lorem_ipsum.inx:13
 msgid ""
@@ -51014,10 +50408,10 @@ msgid ""
 "shape instead of the page."
 msgstr ""
 "Efektu honek \"Lorem Ipsum\" leku-markaren testu estandarra sortzen du. "
-"Testu mugikorra hautatzen bada, Lorem Ipsum berari gehituko zaio, bestela "
-"testu-objektu mugikorra, orriaren tamaina, berria sortuko da geruza berrian. "
-"Forma bat (esaterako bide bat) hautatzen bada, testu mugikorra forma horren "
-"barruan kokatuko da, orrian kokatu ordez."
+"Testu isuria hautatzen bada, Lorem Ipsum berari gehituko zaio, bestela testu-"
+"objektu isuria, orriaren tamaina, berria sortuko da geruza berrian. Forma "
+"bat (esaterako bide bat) hautatzen bada, testu isuria forma horren barruan "
+"kokatuko da, orrian kokatu ordez."
 
 #: ../share/extensions/markers_strokepaint.inx:3
 msgid "Color Markers"
@@ -53241,7 +52635,7 @@ msgstr "Azalaren loditasunaren neurria:"
 
 #: ../share/extensions/perfectboundcover.inx:28
 msgid "Bleed (in):"
-msgstr "Koska (hazbete):"
+msgstr "Hondo galdua (hazbeteak):"
 
 #: ../share/extensions/perfectboundcover.inx:29
 msgid "Note: Bond Weight # calculations are a best-guess estimate."
@@ -53822,7 +53216,7 @@ msgstr "Mozketa markak"
 
 #: ../share/extensions/printing_marks.inx:9
 msgid "Bleed Marks"
-msgstr "Koskaren markatzaileak"
+msgstr "Hondo galduaren markatzaileak"
 
 #: ../share/extensions/printing_marks.inx:10
 msgid "Registration Marks"
@@ -53850,7 +53244,7 @@ msgstr "Ezarri mozketa-markak:"
 
 #: ../share/extensions/printing_marks.inx:28
 msgid "Bleed Margin"
-msgstr "Koskaren marjina"
+msgstr "Hondo galduaren marjina"
 
 #: ../share/extensions/ps_input.inx:3
 msgid "PostScript Input"
@@ -54510,7 +53904,7 @@ msgstr "PDF izenburua (derrigorrezkoa PDF/X bertsioetarako):"
 
 #: ../share/extensions/scribus_export_pdf.inx:15
 msgid "Bleed added around the document (mm):"
-msgstr "Dokumentuaren inguruko koska (mm):"
+msgstr "Dokumentuaren inguruko hondo galdua (mm):"
 
 #: ../share/extensions/scribus_export_pdf.inx:15
 msgid ""
@@ -54522,7 +53916,7 @@ msgstr ""
 
 #: ../share/extensions/scribus_export_pdf.inx:16
 msgid "Show bleed marks"
-msgstr "Erabili koska-markak"
+msgstr "Erakutsi hondo galduaren markak"
 
 #: ../share/extensions/scribus_export_pdf.inx:17
 msgid "Show color reference"
@@ -54941,7 +54335,7 @@ msgstr "Ultra mehea (5mm)"
 
 #: ../share/extensions/template_dvd_cover.inx:16
 msgid "DVD cover bleed (mm):"
-msgstr "DVD azalaren koskatzea (mm):"
+msgstr "DVD azalaren hondo galdua (mm):"
 
 #: ../share/extensions/template_dvd_cover.inx:19
 msgid "Various Sizes"
@@ -55021,7 +54415,7 @@ msgstr "minuskulak"
 
 #: ../share/extensions/text_merge.inx:21
 msgid "Flow text"
-msgstr "Egokitu testua"
+msgstr "Isuri testua"
 
 #: ../share/extensions/text_merge.inx:22
 msgid "Keep style"
@@ -55084,7 +54478,7 @@ msgid ""
 "elements."
 msgstr ""
 "Hedapen honek testu-elementu estandarrekin funtzionatzen du, bai SVG2 zein "
-"SVG1.2 testu egokituko elementuekin bai eskuzko karaktere-tarteekin. Ez du "
+"SVG1.2 testu isuriko elementuekin bai eskuzko karaktere-tarteekin. Ez du "
 "funtzionatzen TextPath elementuekin."
 
 #: ../share/extensions/text_split.inx:21
@@ -55097,7 +54491,7 @@ msgstr ""
 "Kontuan izan hedapenak hitz/letra bakoitzaren kokalekuaren gutxi gora-"
 "beherako kalkulu bat erabiltzen duela. Beste idazketa modu bat duten testuak "
 "(adibidez, tb-rl) prozesatzen ditu, baina gaizki lerrokatuta agertu "
-"daitezke. Testu egokitu zaharreko (flowroot elementuetako) lerro-jauzi "
+"daitezke. Testu isuri zaharreko (flowroot elementuetako) lerro-jauzi "
 "automatikoei ez ikusiarena egiten zaie."
 
 #: ../share/extensions/text_titlecase.inx:3
@@ -55910,9 +55304,8 @@ msgid "Pattern editor"
 msgstr "Ereduaren desplazamendua"
 
 #: ../org.inkscape.Inkscape.appdata.xml.in:71
-#, fuzzy
 msgid "Pages margins and bleed"
-msgstr "Orriaren marjinak"
+msgstr "Orrialdeen marjinak eta hondo galdua"
 
 #: ../org.inkscape.Inkscape.appdata.xml.in:72
 #, fuzzy
@@ -56128,9 +55521,8 @@ msgid ""
 msgstr ""
 
 #: ../org.inkscape.Inkscape.appdata.xml.in:137
-#, fuzzy
 msgid "Browser-compatible flowed text"
-msgstr "Sortu testu mugikorra"
+msgstr "Nabigatzaileekin bateragarria den testu isuria"
 
 #: ../org.inkscape.Inkscape.appdata.xml.in:138
 msgid ""
