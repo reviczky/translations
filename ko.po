@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 잉크스케이프 한국어 번역\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-04-06 01:26+0000\n"
+"POT-Creation-Date: 2026-04-13 01:26+0000\n"
 "PO-Revision-Date: 2025-07-30 00:12+0900\n"
 "Last-Translator: Junghee Lee <daemul72@gmail.com>\n"
 "Language-Team: 이정희 <daemul72@gmail.com>\n"
@@ -7488,7 +7488,7 @@ msgid ""
 msgstr "새 경로를 만들고, 복제 원본 LPE를 적용하고, 선택한 경로를 참조합니다"
 
 #: ../src/actions/actions-edit.cpp:314 ../src/selection-chemistry.cpp:382
-#: ../src/ui/dialog/color-item.cpp:409 ../src/ui/tools/text-tool.cpp:898
+#: ../src/ui/dialog/color-item.cpp:409 ../src/ui/tools/text-tool.cpp:906
 msgid "Delete"
 msgstr "삭제하기"
 
@@ -8044,7 +8044,7 @@ msgstr "모든 레이어 숨김"
 msgid "Show all layers"
 msgstr "모든 레이어 표시"
 
-#: ../src/actions/actions-layer.cpp:184 ../src/ui/dialog/objects.cpp:1225
+#: ../src/actions/actions-layer.cpp:184 ../src/ui/dialog/objects.cpp:1233
 msgid "Hide other layers"
 msgstr "다른 레이어 숨김"
 
@@ -8056,7 +8056,7 @@ msgstr "모든 레이어 잠금"
 msgid "Unlock all layers"
 msgstr "모든 레이어 잠금 해제"
 
-#: ../src/actions/actions-layer.cpp:227 ../src/ui/dialog/objects.cpp:1292
+#: ../src/actions/actions-layer.cpp:227 ../src/ui/dialog/objects.cpp:1300
 msgid "Lock other layers"
 msgstr "다른 레이어 잠금"
 
@@ -8377,7 +8377,7 @@ msgid "Remove overlaps"
 msgstr "겹침 제거하기"
 
 #: ../src/actions/actions-object-align.cpp:769
-#: ../src/actions/actions-object.cpp:373
+#: ../src/actions/actions-object.cpp:399
 #, fuzzy
 #| msgid "Object"
 msgctxt "Action Section"
@@ -8683,53 +8683,57 @@ msgstr ""
 msgid "Enter two comma-separated numbers: horizontal,vertical"
 msgstr "쉼표로 분리된 두 개의 숫자 입력하기: 가로, 세로"
 
-#: ../src/actions/actions-object.cpp:192
+#: ../src/actions/actions-object.cpp:194
 msgid "Set clipping path"
 msgstr "오려내기 경로 지정"
 
-#: ../src/actions/actions-object.cpp:203
+#: ../src/actions/actions-object.cpp:205
 msgid "Set Inverse Clip(LPE)"
 msgstr "역방향 클립 지정하기 (LPE)"
 
-#: ../src/actions/actions-object.cpp:214
+#: ../src/actions/actions-object.cpp:216
 msgid "Release clipping path"
 msgstr "오려내기 경로 해제"
 
-#: ../src/actions/actions-object.cpp:232
+#: ../src/actions/actions-object.cpp:234
 msgid "Set mask"
 msgstr "마스크 지정"
 
-#: ../src/actions/actions-object.cpp:243
+#: ../src/actions/actions-object.cpp:245
 msgid "Set Inverse Mask (LPE)"
 msgstr "역방향 마스크 지정하기 (LPE)"
 
-#: ../src/actions/actions-object.cpp:254
+#: ../src/actions/actions-object.cpp:256
 msgid "Release mask"
 msgstr "마스크 해제"
 
-#: ../src/actions/actions-object.cpp:297
+#: ../src/actions/actions-object.cpp:299
 msgid "Flip horizontally"
 msgstr "가로로 뒤집기"
 
-#: ../src/actions/actions-object.cpp:320
+#: ../src/actions/actions-object.cpp:322
 msgid "Flip vertically"
 msgstr "세로로 뒤집기"
 
-#: ../src/actions/actions-object.cpp:348
+#: ../src/actions/actions-object.cpp:347
+msgid "Turn stars upright"
+msgstr ""
+
+#: ../src/actions/actions-object.cpp:374
 msgid "Remove Live Path Effect"
 msgstr "실시간 경로 효과 제거하기"
 
-#: ../src/actions/actions-object.cpp:351
+#: ../src/actions/actions-object.cpp:377
 #: ../src/ui/dialog/livepatheffect-editor.cpp:462
 #: ../src/ui/dialog/livepatheffect-editor.cpp:470
 msgid "Create and apply path effect"
 msgstr "경로 효과 만들기 및 적용"
 
-#: ../src/actions/actions-object.cpp:378
+#: ../src/actions/actions-object.cpp:404
 msgid "Set Attribute"
 msgstr "속성 지정"
 
-#: ../src/actions/actions-object.cpp:378
+#: ../src/actions/actions-object.cpp:404
 msgid ""
 "Set or update an attribute of selected objects; usage: object-set-"
 "attribute:attribute name, attribute value;"
@@ -8737,11 +8741,11 @@ msgstr ""
 "선택한 객체의 속성 지정 또는 업데이트; 사용법: object-set-"
 "attribute:attribute name, attribute value;"
 
-#: ../src/actions/actions-object.cpp:379
+#: ../src/actions/actions-object.cpp:405
 msgid "Set Property"
 msgstr "특성 지정"
 
-#: ../src/actions/actions-object.cpp:379
+#: ../src/actions/actions-object.cpp:405
 msgid ""
 "Set or update a property on selected objects; usage: object-set-"
 "property:property name, property value;"
@@ -8749,136 +8753,146 @@ msgstr ""
 "선택한 객체의 속성 지정 또는 업데이트; 사용법: object-set-property:property "
 "name, property value;"
 
-#: ../src/actions/actions-object.cpp:381
+#: ../src/actions/actions-object.cpp:407
 msgid "Unlink Clones"
 msgstr "복제하기 링크해제"
 
-#: ../src/actions/actions-object.cpp:381
+#: ../src/actions/actions-object.cpp:407
 msgid "Unlink clones and symbols"
 msgstr "복제하기 및 기호 링크해제"
 
-#: ../src/actions/actions-object.cpp:382
+#: ../src/actions/actions-object.cpp:408
 msgid "Object To Path"
 msgstr "객체를 경로로"
 
-#: ../src/actions/actions-object.cpp:382
+#: ../src/actions/actions-object.cpp:408
 msgid "Convert shapes to paths"
 msgstr "모양을 패스로 변환"
 
-#: ../src/actions/actions-object.cpp:383
+#: ../src/actions/actions-object.cpp:409
 msgid "Add Corners LPE"
 msgstr "모서리 LPE 추가하기"
 
-#: ../src/actions/actions-object.cpp:383
+#: ../src/actions/actions-object.cpp:409
 msgid "Add Corners Live Path Effect to path"
 msgstr "경로에 모서리 라이브 경로 효과 추가하기"
 
-#: ../src/actions/actions-object.cpp:384
+#: ../src/actions/actions-object.cpp:410
 msgid "Stroke to Path"
 msgstr "자획을 경로로"
 
-#: ../src/actions/actions-object.cpp:384
+#: ../src/actions/actions-object.cpp:410
 msgid "Convert strokes to paths"
 msgstr "자획을 경로로 변환"
 
-#: ../src/actions/actions-object.cpp:386
+#: ../src/actions/actions-object.cpp:412
 msgid "Object Clip Set"
 msgstr "객체 클립 세트"
 
-#: ../src/actions/actions-object.cpp:386
+#: ../src/actions/actions-object.cpp:412
 msgid ""
 "Apply clipping path to selection (using the topmost object as clipping path)"
 msgstr ""
 "오려내기 경로를 선택 영역에 적용 (최상위 객체를 클리핑 경로로 사용합니다)"
 
-#: ../src/actions/actions-object.cpp:387
+#: ../src/actions/actions-object.cpp:413
 msgid "Object Clip Set Inverse"
 msgstr "객체 클립 세트 반전하기"
 
-#: ../src/actions/actions-object.cpp:387
+#: ../src/actions/actions-object.cpp:413
 msgid "Apply inverse clipping path to selection (Power Clip LPE)"
 msgstr "선택항목에 역방향 클리핑 경로 적용하기 (파워 클립 LPE)"
 
-#: ../src/actions/actions-object.cpp:388
+#: ../src/actions/actions-object.cpp:414
 msgid "Object Clip Release"
 msgstr "객체 클립 해제하기"
 
-#: ../src/actions/actions-object.cpp:388
+#: ../src/actions/actions-object.cpp:414
 msgid "Remove clipping path from selection"
 msgstr "선택 항목에서 오려내기 경로 제거하기"
 
-#: ../src/actions/actions-object.cpp:389
+#: ../src/actions/actions-object.cpp:415
 msgid "Object Clip Set Group"
 msgstr "객체 클립 세트 그룹"
 
-#: ../src/actions/actions-object.cpp:389
+#: ../src/actions/actions-object.cpp:415
 msgid ""
 "Create a self-clipping group to which objects (not contributing to the clip-"
 "path) can be added"
 msgstr ""
 "객체(클립 경로에 기여하지 않음)를 추가할 수 있는 자체 오려내기 그룹 만들기"
 
-#: ../src/actions/actions-object.cpp:390
+#: ../src/actions/actions-object.cpp:416
 msgid "Object Mask Set"
 msgstr "객체 마스크 세트"
 
-#: ../src/actions/actions-object.cpp:390
+#: ../src/actions/actions-object.cpp:416
 msgid "Apply mask to selection (using the topmost object as mask)"
 msgstr "선택 영역에 마스크 적용 (맨 위 객체를 마스크로 사용)"
 
-#: ../src/actions/actions-object.cpp:391
+#: ../src/actions/actions-object.cpp:417
 msgid "Object Mask Set Inverse"
 msgstr "객체 마스크 세트 반전하기"
 
-#: ../src/actions/actions-object.cpp:391
+#: ../src/actions/actions-object.cpp:417
 msgid "Apply inverse mask to selection (Power Mask LPE)"
 msgstr "선택항목에 역방향 마스크 적용하기 (파워 마스크 LPE)"
 
-#: ../src/actions/actions-object.cpp:392
+#: ../src/actions/actions-object.cpp:418
 msgid "Object Mask Release"
 msgstr "객체 마스크 해제하기"
 
-#: ../src/actions/actions-object.cpp:392
+#: ../src/actions/actions-object.cpp:418
 msgid "Remove mask from selection"
 msgstr "선택 항목에서 마스크 제거하기"
 
-#: ../src/actions/actions-object.cpp:394
+#: ../src/actions/actions-object.cpp:420
 msgid "Object Rotate 90"
 msgstr "객체 90° 회전하기"
 
-#: ../src/actions/actions-object.cpp:394 ../share/ui/toolbar-select.ui:227
+#: ../src/actions/actions-object.cpp:420 ../share/ui/toolbar-select.ui:227
 msgid "Rotate selection 90° clockwise"
 msgstr "선택 항목을 시계방향으로 90° 회전 합니다"
 
-#: ../src/actions/actions-object.cpp:395
+#: ../src/actions/actions-object.cpp:421
 msgid "Object Rotate 90 CCW"
 msgstr "객체 90° CCW 회전하기"
 
-#: ../src/actions/actions-object.cpp:395 ../share/ui/toolbar-select.ui:207
+#: ../src/actions/actions-object.cpp:421 ../share/ui/toolbar-select.ui:207
 msgid "Rotate selection 90° counter-clockwise"
 msgstr "선택 항목을 시계반대방향으로 90° 회전합니다"
 
-#: ../src/actions/actions-object.cpp:396
+#: ../src/actions/actions-object.cpp:422
 msgid "Object Flip Horizontal"
 msgstr "객체 가로 뒤집기"
 
-#: ../src/actions/actions-object.cpp:396 ../share/ui/toolbar-select.ui:247
+#: ../src/actions/actions-object.cpp:422 ../share/ui/toolbar-select.ui:247
 msgid "Flip selected objects horizontally"
 msgstr "선택한 객체를 가로로 뒤집습니다"
 
-#: ../src/actions/actions-object.cpp:397
+#: ../src/actions/actions-object.cpp:423
 msgid "Object Flip Vertical"
 msgstr "객체 세로 뒤집기"
 
-#: ../src/actions/actions-object.cpp:397 ../share/ui/toolbar-select.ui:266
+#: ../src/actions/actions-object.cpp:423 ../share/ui/toolbar-select.ui:266
 msgid "Flip selected objects vertically"
 msgstr "선택한 객체를 세로로 뒤집습니다"
 
-#: ../src/actions/actions-object.cpp:404
+#: ../src/actions/actions-object.cpp:424
+msgid "Object Star Turn Upright"
+msgstr ""
+
+#: ../src/actions/actions-object.cpp:424
+#, fuzzy
+#| msgid "Create stars and polygons"
+msgid "Turn stars and polygons upright"
+msgstr "별 및 다각형 만들기"
+
+#: ../src/actions/actions-object.cpp:431
 msgid "Enter comma-separated string for attribute name, attribute value"
 msgstr "특성 이름, 특성 값에 대해 쉼표로 분리된 문자열 입력하기"
 
-#: ../src/actions/actions-object.cpp:405
+#: ../src/actions/actions-object.cpp:432
 msgid "Enter comma-separated string for property name, property value"
 msgstr "속성 이름, 속성 값에 대해 쉼표로 분리된 문자열 입력하기"
 
@@ -9486,7 +9500,7 @@ msgid "Ungroup"
 msgstr "그룹 해제"
 
 #: ../src/actions/actions-selection-object.cpp:69
-#: ../src/ui/dialog/object-attributes.cpp:373
+#: ../src/ui/dialog/object-attributes.cpp:352
 msgid "Anchor"
 msgstr "앵커"
 
@@ -10101,7 +10115,7 @@ msgstr ""
 "<b>Ctrl</b> 키를 누릅니다. <b>화살표 키</b>는 너비(왼쪽/오른쪽)와 각도(위/아"
 "래)를 조정합니다."
 
-#: ../src/actions/actions-tools.cpp:99 ../src/ui/tools/text-tool.cpp:1663
+#: ../src/actions/actions-tools.cpp:99 ../src/ui/tools/text-tool.cpp:1677
 msgid ""
 "<b>Click</b> to select or create text, <b>drag</b> to create flowed text; "
 "then type."
@@ -12787,7 +12801,7 @@ msgstr "배경:"
 #: ../src/extension/internal/filter/bumps.h:328
 #: ../src/extension/internal/filter/transparency.h:59
 #: ../src/filter-enums.cpp:32 ../src/object/sp-image.cpp:512
-#: ../src/ui/dialog/object-attributes.cpp:355
+#: ../src/ui/dialog/object-attributes.cpp:334
 msgid "Image"
 msgstr "이미지"
 
@@ -14341,7 +14355,7 @@ msgid "Replace by closest-named installed font"
 msgstr "가장 가까운 이름의 설치된 글꼴로 바꾸기"
 
 #: ../src/extension/internal/pdfinput/pdf-input.cpp:392
-#: ../src/ui/tools/text-tool.cpp:179
+#: ../src/ui/tools/text-tool.cpp:187
 msgid "Delete text"
 msgstr "텍스트 삭제하기"
 
@@ -21094,7 +21108,7 @@ msgstr "현"
 msgid "Arc"
 msgstr "원호"
 
-#: ../src/object/sp-ellipse.cpp:428 ../src/ui/dialog/object-attributes.cpp:571
+#: ../src/object/sp-ellipse.cpp:428 ../src/ui/dialog/object-attributes.cpp:550
 #: ../src/ui/toolbar/pencil-toolbar.cpp:206 ../share/extensions/frame.inx:7
 msgid "Ellipse"
 msgstr "타원"
@@ -21121,7 +21135,7 @@ msgid "Linked Flowed Text"
 msgstr "링크된 흐름 텍스트"
 
 #: ../src/object/sp-flowtext.cpp:296 ../src/object/sp-text.cpp:370
-#: ../src/ui/tools/text-tool.cpp:1546
+#: ../src/ui/tools/text-tool.cpp:1560
 msgid " [truncated]"
 msgstr " [끝을 평면으로 자른]"
 
@@ -21288,7 +21302,7 @@ msgstr "좁히기"
 msgid "Page %d"
 msgstr "페이지 %d장"
 
-#: ../src/object/sp-path.cpp:52 ../src/ui/dialog/object-attributes.cpp:828
+#: ../src/object/sp-path.cpp:52 ../src/ui/dialog/object-attributes.cpp:807
 msgid "Path"
 msgstr "경로"
 
@@ -21311,7 +21325,7 @@ msgstr "<b>다각형</b>"
 msgid "<b>Polyline</b>"
 msgstr "<b>다각선</b>"
 
-#: ../src/object/sp-rect.cpp:246 ../src/ui/dialog/object-attributes.cpp:483
+#: ../src/object/sp-rect.cpp:246 ../src/ui/dialog/object-attributes.cpp:462
 #: ../share/extensions/frame.inx:6
 msgid "Rectangle"
 msgstr "사각형"
@@ -21328,7 +21342,7 @@ msgstr "나선형"
 msgid "with %3f turns"
 msgstr "%3f 회전으로"
 
-#: ../src/object/sp-star.cpp:236 ../src/ui/dialog/object-attributes.cpp:701
+#: ../src/object/sp-star.cpp:236 ../src/ui/dialog/object-attributes.cpp:680
 msgid "Star"
 msgstr "별"
 
@@ -22912,7 +22926,7 @@ msgstr ""
 msgid "No items found"
 msgstr "항목을 찾을 수 없음"
 
-#: ../src/ui/dialog/attrdialog.cpp:157 ../src/ui/tools/text-tool.cpp:1746
+#: ../src/ui/dialog/attrdialog.cpp:157 ../src/ui/tools/text-tool.cpp:1760
 msgid "Type text"
 msgstr "텍스트 입력"
 
@@ -26905,7 +26919,7 @@ msgstr "구간: "
 msgid "Append"
 msgstr "덧붙이기"
 
-#: ../src/ui/dialog/glyphs.cpp:591
+#: ../src/ui/dialog/glyphs.cpp:594
 msgid "Append text"
 msgstr "텍스트 덧붙이기"
 
@@ -31429,25 +31443,25 @@ msgstr "선택항목 없음"
 msgid "Removed live path effect"
 msgstr "실시간 경로 효과 제거됨"
 
-#: ../src/ui/dialog/object-attributes.cpp:325
-#: ../src/ui/dialog/object-attributes.cpp:336
-#: ../src/ui/dialog/object-attributes.cpp:347
+#: ../src/ui/dialog/object-attributes.cpp:304
+#: ../src/ui/dialog/object-attributes.cpp:315
+#: ../src/ui/dialog/object-attributes.cpp:326
 msgid "Change object attribute"
 msgstr "객체 특성 변경하기"
 
-#: ../src/ui/dialog/object-attributes.cpp:524
+#: ../src/ui/dialog/object-attributes.cpp:503
 msgid "Add fillet/chamfer effect"
 msgstr "모깎기/모따기 효과 추가하기"
 
-#: ../src/ui/dialog/object-attributes.cpp:667
+#: ../src/ui/dialog/object-attributes.cpp:646
 msgid "Change arc type"
 msgstr "호 유형 변경하기"
 
-#: ../src/ui/dialog/object-attributes.cpp:928
+#: ../src/ui/dialog/object-attributes.cpp:907
 msgid "Nodes: "
 msgstr "노드: "
 
-#: ../src/ui/dialog/object-attributes.cpp:948
+#: ../src/ui/dialog/object-attributes.cpp:927
 msgid "Change path"
 msgstr "경로 변경하기"
 
@@ -31569,7 +31583,7 @@ msgstr "이미지 DPI 지정"
 msgid "Set object description"
 msgstr "객체 설명 지정"
 
-#: ../src/ui/dialog/object-properties.cpp:477 ../src/ui/dialog/objects.cpp:900
+#: ../src/ui/dialog/object-properties.cpp:477 ../src/ui/dialog/objects.cpp:903
 msgid "Set item highlight color"
 msgstr "아이템 강조 색상 지정하기"
 
@@ -31597,26 +31611,26 @@ msgstr "객체 숨김 해제"
 msgid "Highlight color"
 msgstr "강조 색상"
 
-#: ../src/ui/dialog/objects.cpp:805
+#: ../src/ui/dialog/objects.cpp:808
 #: ../src/ui/widget/object-composite-settings.cpp:161
 #: ../src/ui/widget/selected-style.cpp:659
 #: ../src/ui/widget/selected-style.cpp:1065
 msgid "Change opacity"
 msgstr "불투명도 변경"
 
-#: ../src/ui/dialog/objects.cpp:840
+#: ../src/ui/dialog/objects.cpp:843
 msgid "Change blend mode"
 msgstr "혼합 모드 변경하기"
 
-#: ../src/ui/dialog/objects.cpp:1238 ../src/ui/dialog/objects.cpp:1559
+#: ../src/ui/dialog/objects.cpp:1246 ../src/ui/dialog/objects.cpp:1567
 msgid "Toggle item visibility"
 msgstr "항목 표시 여부 전환하기"
 
-#: ../src/ui/dialog/objects.cpp:1305 ../src/ui/dialog/objects.cpp:1563
+#: ../src/ui/dialog/objects.cpp:1313 ../src/ui/dialog/objects.cpp:1571
 msgid "Toggle item locking"
 msgstr "아이템 잠금 전환하기"
 
-#: ../src/ui/dialog/objects.cpp:1501
+#: ../src/ui/dialog/objects.cpp:1509
 msgid ""
 "<b>Hold ALT</b> while hovering over item to highlight, <b>hold SHIFT</b> and "
 "click to hide/lock all."
@@ -31624,11 +31638,11 @@ msgstr ""
 "<b>ALT 키를 누른 상태</b>에서 항목 위로 마우스를 가져가 강조 표시하고, "
 "<b>SHIFT 키를 누른 상태</b>에서 클릭: 모두 숨기거나 잠급니다."
 
-#: ../src/ui/dialog/objects.cpp:1739
+#: ../src/ui/dialog/objects.cpp:1747
 msgid "Rename object"
 msgstr "객체 이름변경"
 
-#: ../src/ui/dialog/objects.cpp:1911
+#: ../src/ui/dialog/objects.cpp:1919
 msgid "Move items"
 msgstr "항목 이동하기"
 
@@ -32272,7 +32286,7 @@ msgid "Collections"
 msgstr "모음"
 
 #: ../src/ui/dialog/text-edit.cpp:525 ../src/ui/dialog/text-edit.cpp:528
-#: ../src/ui/tools/text-tool.cpp:1407
+#: ../src/ui/tools/text-tool.cpp:1415
 msgid "Set text style"
 msgstr "텍스트 스타일 지정"
 
@@ -35534,58 +35548,58 @@ msgstr ""
 msgid "Create star"
 msgstr "별 만들기"
 
-#: ../src/ui/tools/text-tool.cpp:287
+#: ../src/ui/tools/text-tool.cpp:295
 msgid "Create text"
 msgstr "텍스트 만들기"
 
-#: ../src/ui/tools/text-tool.cpp:310
+#: ../src/ui/tools/text-tool.cpp:318
 msgid "Non-printable character"
 msgstr "인쇄할 수 없는 문자"
 
-#: ../src/ui/tools/text-tool.cpp:324
+#: ../src/ui/tools/text-tool.cpp:332
 msgid "Insert Unicode character"
 msgstr "유니코드 문자 삽입"
 
-#: ../src/ui/tools/text-tool.cpp:357
+#: ../src/ui/tools/text-tool.cpp:365
 #, c-format
 msgid "Unicode (<b>Enter</b> to finish): %s: %s"
 msgstr "유니코드 (마치려면 <b>Enter</b>): %s: %s"
 
-#: ../src/ui/tools/text-tool.cpp:359 ../src/ui/tools/text-tool.cpp:732
+#: ../src/ui/tools/text-tool.cpp:367 ../src/ui/tools/text-tool.cpp:740
 msgid "Unicode (<b>Enter</b> to finish): "
 msgstr "유니코드 (마치려면 <b>Enter</b>): "
 
-#: ../src/ui/tools/text-tool.cpp:429
+#: ../src/ui/tools/text-tool.cpp:437
 #, c-format
 msgid "<b>Flowed text frame</b>: %s &#215; %s"
 msgstr "<b>흐름 텍스트 프레임</b>: %s &#215; %s"
 
-#: ../src/ui/tools/text-tool.cpp:495
+#: ../src/ui/tools/text-tool.cpp:503
 msgid "<b>Click</b> to edit the text, <b>drag</b> to select part of the text."
 msgstr ""
 "<b>클릭</b>하여 텍스트를 편집하고, <b>드래그</b>하여 텍스트의 일부를 선택합니"
 "다."
 
-#: ../src/ui/tools/text-tool.cpp:499
+#: ../src/ui/tools/text-tool.cpp:507
 msgid ""
 "<b>Click</b> to edit the flowed text, <b>drag</b> to select part of the text."
 msgstr ""
 "흐름 텍스트를 편집하려면 <b>클릭</b>하고 텍스트의 일부를 선택하려면 <b>드래그"
 "</b>하십시오."
 
-#: ../src/ui/tools/text-tool.cpp:554
+#: ../src/ui/tools/text-tool.cpp:562
 msgid "Type text; <b>Enter</b> to start new line."
 msgstr "텍스트 입력; 새 줄을 시작하려면 <b>Enter</b> 키를 누릅니다."
 
-#: ../src/ui/tools/text-tool.cpp:572
+#: ../src/ui/tools/text-tool.cpp:580
 msgid "Flowed text is created."
 msgstr "흐름 텍스트가 생성됩니다."
 
-#: ../src/ui/tools/text-tool.cpp:573
+#: ../src/ui/tools/text-tool.cpp:581
 msgid "Create flowed text"
 msgstr "흐름 텍스트 만들기"
 
-#: ../src/ui/tools/text-tool.cpp:576
+#: ../src/ui/tools/text-tool.cpp:584
 msgid ""
 "The frame is <b>too small</b> for the current font size. Flowed text not "
 "created."
@@ -35593,75 +35607,75 @@ msgstr ""
 "프레임이 현재 글꼴 크기에 비해 <b>너무 작습니다</b>. 흐름 텍스트가 작성되지 "
 "않았습니다."
 
-#: ../src/ui/tools/text-tool.cpp:717
+#: ../src/ui/tools/text-tool.cpp:725
 msgid "No-break space"
 msgstr "줄바꿈 없는 공백"
 
-#: ../src/ui/tools/text-tool.cpp:718
+#: ../src/ui/tools/text-tool.cpp:726
 msgid "Insert no-break space"
 msgstr "줄바꿈 없는 공백 삽입"
 
-#: ../src/ui/tools/text-tool.cpp:756
+#: ../src/ui/tools/text-tool.cpp:764
 msgid "Make bold"
 msgstr "굵게 표시"
 
-#: ../src/ui/tools/text-tool.cpp:775
+#: ../src/ui/tools/text-tool.cpp:783
 msgid "Make italic"
 msgstr "기울임꼴 표시"
 
-#: ../src/ui/tools/text-tool.cpp:818
+#: ../src/ui/tools/text-tool.cpp:826
 msgid "New line"
 msgstr "새 줄"
 
-#: ../src/ui/tools/text-tool.cpp:860
+#: ../src/ui/tools/text-tool.cpp:868
 msgid "Backspace"
 msgstr "백스페이스"
 
-#: ../src/ui/tools/text-tool.cpp:915
+#: ../src/ui/tools/text-tool.cpp:923
 msgid "Kern to the left"
 msgstr "왼쪽으로 글자이동"
 
-#: ../src/ui/tools/text-tool.cpp:941
+#: ../src/ui/tools/text-tool.cpp:949
 msgid "Kern to the right"
 msgstr "오른쪽으로 글자이동"
 
-#: ../src/ui/tools/text-tool.cpp:967
+#: ../src/ui/tools/text-tool.cpp:975
 msgid "Kern up"
 msgstr "위쪽으로 글자이동"
 
-#: ../src/ui/tools/text-tool.cpp:993
+#: ../src/ui/tools/text-tool.cpp:1001
 msgid "Kern down"
 msgstr "아래쪽으로 글자이동"
 
-#: ../src/ui/tools/text-tool.cpp:1074
+#: ../src/ui/tools/text-tool.cpp:1082
 msgid "Rotate counterclockwise"
 msgstr "시계반대방향으로 회전"
 
-#: ../src/ui/tools/text-tool.cpp:1095
+#: ../src/ui/tools/text-tool.cpp:1103
 msgid "Rotate clockwise"
 msgstr "시계방향으로 회전"
 
-#: ../src/ui/tools/text-tool.cpp:1113
+#: ../src/ui/tools/text-tool.cpp:1121
 msgid "Contract line spacing"
 msgstr "줄 간격두기 축소"
 
-#: ../src/ui/tools/text-tool.cpp:1120
+#: ../src/ui/tools/text-tool.cpp:1128
 msgid "Contract letter spacing"
 msgstr "글자 간격두기 축소"
 
-#: ../src/ui/tools/text-tool.cpp:1139
+#: ../src/ui/tools/text-tool.cpp:1147
 msgid "Expand line spacing"
 msgstr "줄 간격두기 확대"
 
-#: ../src/ui/tools/text-tool.cpp:1146
+#: ../src/ui/tools/text-tool.cpp:1154
 msgid "Expand letter spacing"
 msgstr "글자 간격두기 확대"
 
-#: ../src/ui/tools/text-tool.cpp:1282
+#: ../src/ui/tools/text-tool.cpp:1290
 msgid "Paste text"
 msgstr "텍스트 붙여넣기"
 
-#: ../src/ui/tools/text-tool.cpp:1543
+#: ../src/ui/tools/text-tool.cpp:1557
 #, c-format
 msgid "Type or edit text (%d character%s); <b>Enter</b> to start new line."
 msgid_plural ""
@@ -35670,7 +35684,7 @@ msgstr[0] ""
 "텍스트 입력 또는 편집(%d개 문자%s); 새 줄을 시작하려면 <b>Enter</b> 키를 누르"
 "십시오."
 
-#: ../src/ui/tools/text-tool.cpp:1544
+#: ../src/ui/tools/text-tool.cpp:1558
 #, c-format
 msgid ""
 "Type or edit flowed text (%d character%s); <b>Enter</b> to start new "
@@ -39695,9 +39709,9 @@ msgstr "별 대신 정다각형 (핸들 1개 포함)"
 msgid "Star instead of a regular polygon (with one handle)"
 msgstr "정다각형 대신 별 (핸들 1개 포함)"
 
-#: ../share/ui/object-attributes.glade:879
-msgid "Level shape"
-msgstr "레벨 도형"
+#: ../share/ui/object-attributes.glade:879 ../share/ui/toolbar-star.ui:275
+msgid "Turn star or polygon upright"
+msgstr ""
 
 #: ../share/ui/object-attributes.glade:905
 msgid "Spoke ratio:"
@@ -41748,7 +41762,7 @@ msgstr "모퉁이:"
 msgid "Spoke Ratio:"
 msgstr "스포크 비율:"
 
-#: ../share/ui/toolbar-star.ui:275
+#: ../share/ui/toolbar-star.ui:293
 msgid "Reset all parameters to their default values"
 msgstr "모든 매개변수를 기본값으로 재설정합니다"
 
@@ -51842,6 +51856,9 @@ msgstr "반각"
 #: ../share/ui/units.xml:99
 msgid "Half of font height"
 msgstr "글꼴 높이의 절반"
+
+#~ msgid "Level shape"
+#~ msgstr "레벨 도형"
 
 #~ msgid "Deleting nodes preserves shape"
 #~ msgstr "노드를 삭제하면 모양이 유지됩니다"

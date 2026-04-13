@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: hu\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-04-06 01:26+0000\n"
+"POT-Creation-Date: 2026-04-13 01:26+0000\n"
 "PO-Revision-Date: 2026-03-11 02:55+0000\n"
 "Last-Translator: Gyuris Gellért <jobel@ujevangelizacio.hu>\n"
 "Language-Team: Hungarian <https://translate.inkscape.org/projects/inkscape/"
@@ -7499,7 +7499,7 @@ msgstr ""
 "klónra, és hivatkozás beállítása a kijelölt útvonalra"
 
 #: ../src/actions/actions-edit.cpp:314 ../src/selection-chemistry.cpp:382
-#: ../src/ui/dialog/color-item.cpp:409 ../src/ui/tools/text-tool.cpp:898
+#: ../src/ui/dialog/color-item.cpp:409 ../src/ui/tools/text-tool.cpp:906
 msgid "Delete"
 msgstr "Törlés"
 
@@ -8042,7 +8042,7 @@ msgstr "Összes fólia elrejtése"
 msgid "Show all layers"
 msgstr "Összes fólia mutatása"
 
-#: ../src/actions/actions-layer.cpp:184 ../src/ui/dialog/objects.cpp:1225
+#: ../src/actions/actions-layer.cpp:184 ../src/ui/dialog/objects.cpp:1233
 msgid "Hide other layers"
 msgstr "Más rétegek elrejtése"
 
@@ -8054,7 +8054,7 @@ msgstr "Minden réteget zárol"
 msgid "Unlock all layers"
 msgstr "Minden réteg feloldása"
 
-#: ../src/actions/actions-layer.cpp:227 ../src/ui/dialog/objects.cpp:1292
+#: ../src/actions/actions-layer.cpp:227 ../src/ui/dialog/objects.cpp:1300
 msgid "Lock other layers"
 msgstr "Más rétegek zárolása"
 
@@ -8373,7 +8373,7 @@ msgid "Remove overlaps"
 msgstr "Átfedések eltávolítása"
 
 #: ../src/actions/actions-object-align.cpp:769
-#: ../src/actions/actions-object.cpp:373
+#: ../src/actions/actions-object.cpp:399
 msgctxt "Action Section"
 msgid "Object"
 msgstr "Objektum"
@@ -8677,53 +8677,57 @@ msgstr ""
 msgid "Enter two comma-separated numbers: horizontal,vertical"
 msgstr "Adjon meg két, vesszővel elválasztott számot: vízszintes,függőleges"
 
-#: ../src/actions/actions-object.cpp:192
+#: ../src/actions/actions-object.cpp:194
 msgid "Set clipping path"
 msgstr "Vágóútvonal beállítása"
 
-#: ../src/actions/actions-object.cpp:203
+#: ../src/actions/actions-object.cpp:205
 msgid "Set Inverse Clip(LPE)"
 msgstr "Inverz vágás beállítása (élő útvonaleffektus)"
 
-#: ../src/actions/actions-object.cpp:214
+#: ../src/actions/actions-object.cpp:216
 msgid "Release clipping path"
 msgstr "Vágóútvonal eltávolítása"
 
-#: ../src/actions/actions-object.cpp:232
+#: ../src/actions/actions-object.cpp:234
 msgid "Set mask"
 msgstr "Maszk beállítása"
 
-#: ../src/actions/actions-object.cpp:243
+#: ../src/actions/actions-object.cpp:245
 msgid "Set Inverse Mask (LPE)"
 msgstr "Inverz maszk beállítása (élő útvonaleffektus)"
 
-#: ../src/actions/actions-object.cpp:254
+#: ../src/actions/actions-object.cpp:256
 msgid "Release mask"
 msgstr "Maszk eltávolítása"
 
-#: ../src/actions/actions-object.cpp:297
+#: ../src/actions/actions-object.cpp:299
 msgid "Flip horizontally"
 msgstr "Vízszintes tükrözés"
 
-#: ../src/actions/actions-object.cpp:320
+#: ../src/actions/actions-object.cpp:322
 msgid "Flip vertically"
 msgstr "Függőleges tükrözés"
 
-#: ../src/actions/actions-object.cpp:348
+#: ../src/actions/actions-object.cpp:347
+msgid "Turn stars upright"
+msgstr ""
+
+#: ../src/actions/actions-object.cpp:374
 msgid "Remove Live Path Effect"
 msgstr "Élő útvonaleffektus eltávolítása"
 
-#: ../src/actions/actions-object.cpp:351
+#: ../src/actions/actions-object.cpp:377
 #: ../src/ui/dialog/livepatheffect-editor.cpp:462
 #: ../src/ui/dialog/livepatheffect-editor.cpp:470
 msgid "Create and apply path effect"
 msgstr "Útvonaleffektus létrehozása és alkalmazása"
 
-#: ../src/actions/actions-object.cpp:378
+#: ../src/actions/actions-object.cpp:404
 msgid "Set Attribute"
 msgstr "Attribútum beállítása"
 
-#: ../src/actions/actions-object.cpp:378
+#: ../src/actions/actions-object.cpp:404
 msgid ""
 "Set or update an attribute of selected objects; usage: object-set-"
 "attribute:attribute name, attribute value;"
@@ -8731,11 +8735,11 @@ msgstr ""
 "A kijelölt objektumok attribútumának beállítása vagy módosítása; alkalmazás: "
 "object-set-attribute:attribute name, attribute value;"
 
-#: ../src/actions/actions-object.cpp:379
+#: ../src/actions/actions-object.cpp:405
 msgid "Set Property"
 msgstr "Tulajdonság beállítása"
 
-#: ../src/actions/actions-object.cpp:379
+#: ../src/actions/actions-object.cpp:405
 msgid ""
 "Set or update a property on selected objects; usage: object-set-"
 "property:property name, property value;"
@@ -8743,71 +8747,71 @@ msgstr ""
 "A kijelölt objektumok tulajdonságának beállítása vagy módosítása;; "
 "alkalmazás: object-set-property:property name, property value;"
 
-#: ../src/actions/actions-object.cpp:381
+#: ../src/actions/actions-object.cpp:407
 msgid "Unlink Clones"
 msgstr "Klónok lekapcsolása"
 
-#: ../src/actions/actions-object.cpp:381
+#: ../src/actions/actions-object.cpp:407
 msgid "Unlink clones and symbols"
 msgstr "Klónok és szimbólumok lekapcsolása"
 
-#: ../src/actions/actions-object.cpp:382
+#: ../src/actions/actions-object.cpp:408
 msgid "Object To Path"
 msgstr "Objektum útvonallá"
 
-#: ../src/actions/actions-object.cpp:382
+#: ../src/actions/actions-object.cpp:408
 msgid "Convert shapes to paths"
 msgstr "Alakzatok útvonalakká konvertálása"
 
-#: ../src/actions/actions-object.cpp:383
+#: ../src/actions/actions-object.cpp:409
 msgid "Add Corners LPE"
 msgstr "Csúcsok élő útvonaleffektus hozzáadása"
 
-#: ../src/actions/actions-object.cpp:383
+#: ../src/actions/actions-object.cpp:409
 msgid "Add Corners Live Path Effect to path"
 msgstr "Csúcsok élő útvonaleffektus hozzáadása az útvonalhoz"
 
-#: ../src/actions/actions-object.cpp:384
+#: ../src/actions/actions-object.cpp:410
 msgid "Stroke to Path"
 msgstr "Körvonal útvonallá"
 
-#: ../src/actions/actions-object.cpp:384
+#: ../src/actions/actions-object.cpp:410
 msgid "Convert strokes to paths"
 msgstr "Körvonalak útvonalakká konvertálása"
 
-#: ../src/actions/actions-object.cpp:386
+#: ../src/actions/actions-object.cpp:412
 msgid "Object Clip Set"
 msgstr "Objektumvágás beállítása"
 
-#: ../src/actions/actions-object.cpp:386
+#: ../src/actions/actions-object.cpp:412
 msgid ""
 "Apply clipping path to selection (using the topmost object as clipping path)"
 msgstr ""
 "Vágóútvonal alkalmazása a kijelölésre (a legfelül levő objektumot használva "
 "vágóútvonalként)"
 
-#: ../src/actions/actions-object.cpp:387
+#: ../src/actions/actions-object.cpp:413
 msgid "Object Clip Set Inverse"
 msgstr "Inverz objektumvágás beállítása"
 
-#: ../src/actions/actions-object.cpp:387
+#: ../src/actions/actions-object.cpp:413
 msgid "Apply inverse clipping path to selection (Power Clip LPE)"
 msgstr ""
 "Inverz vágóútvonal alkalmazása a kijelölésre (Okos vágás élő útvonaleffektus)"
 
-#: ../src/actions/actions-object.cpp:388
+#: ../src/actions/actions-object.cpp:414
 msgid "Object Clip Release"
 msgstr "Objektumvágás eltávolítása"
 
-#: ../src/actions/actions-object.cpp:388
+#: ../src/actions/actions-object.cpp:414
 msgid "Remove clipping path from selection"
 msgstr "Vágóútvonal eltávolítása a kijelölésről"
 
-#: ../src/actions/actions-object.cpp:389
+#: ../src/actions/actions-object.cpp:415
 msgid "Object Clip Set Group"
 msgstr "Objektumvágó csoport beállítása"
 
-#: ../src/actions/actions-object.cpp:389
+#: ../src/actions/actions-object.cpp:415
 msgid ""
 "Create a self-clipping group to which objects (not contributing to the clip-"
 "path) can be added"
@@ -8815,73 +8819,83 @@ msgstr ""
 "Önmetsző csoport létrehozása, amelyhez (a vágóútvonalhoz nem hozzájáruló) "
 "objektumok adhatók hozzá"
 
-#: ../src/actions/actions-object.cpp:390
+#: ../src/actions/actions-object.cpp:416
 msgid "Object Mask Set"
 msgstr "Objektummaszk beállítása"
 
-#: ../src/actions/actions-object.cpp:390
+#: ../src/actions/actions-object.cpp:416
 msgid "Apply mask to selection (using the topmost object as mask)"
 msgstr ""
 "Maszk alkalmazása a kijelölésre (a legfelül levő objektumot használva "
 "maszkként)"
 
-#: ../src/actions/actions-object.cpp:391
+#: ../src/actions/actions-object.cpp:417
 msgid "Object Mask Set Inverse"
 msgstr "Inverz objektummaszk beállítása"
 
-#: ../src/actions/actions-object.cpp:391
+#: ../src/actions/actions-object.cpp:417
 msgid "Apply inverse mask to selection (Power Mask LPE)"
 msgstr ""
 "Inverz maszk alkalmazása a kijelölésre (Okos maszk élő útvonaleffektus)"
 
-#: ../src/actions/actions-object.cpp:392
+#: ../src/actions/actions-object.cpp:418
 msgid "Object Mask Release"
 msgstr "Objektummaszk eltávolítása"
 
-#: ../src/actions/actions-object.cpp:392
+#: ../src/actions/actions-object.cpp:418
 msgid "Remove mask from selection"
 msgstr "Maszk eltávolítása a kijelölésről"
 
-#: ../src/actions/actions-object.cpp:394
+#: ../src/actions/actions-object.cpp:420
 msgid "Object Rotate 90"
 msgstr "Objektumforgatás 90"
 
-#: ../src/actions/actions-object.cpp:394 ../share/ui/toolbar-select.ui:227
+#: ../src/actions/actions-object.cpp:420 ../share/ui/toolbar-select.ui:227
 msgid "Rotate selection 90° clockwise"
 msgstr "A kijelölés elforgatása az óramutató járásának irányában 90 fokkal"
 
-#: ../src/actions/actions-object.cpp:395
+#: ../src/actions/actions-object.cpp:421
 msgid "Object Rotate 90 CCW"
 msgstr "Objektumforgatás 90 óramutató járásával ellentétesen"
 
-#: ../src/actions/actions-object.cpp:395 ../share/ui/toolbar-select.ui:207
+#: ../src/actions/actions-object.cpp:421 ../share/ui/toolbar-select.ui:207
 msgid "Rotate selection 90° counter-clockwise"
 msgstr ""
 "A kijelölés elforgatása az óramutató járásával ellentétes irányban 90 fokkal"
 
-#: ../src/actions/actions-object.cpp:396
+#: ../src/actions/actions-object.cpp:422
 msgid "Object Flip Horizontal"
 msgstr "Objektumtükrözés vízszintesen"
 
-#: ../src/actions/actions-object.cpp:396 ../share/ui/toolbar-select.ui:247
+#: ../src/actions/actions-object.cpp:422 ../share/ui/toolbar-select.ui:247
 msgid "Flip selected objects horizontally"
 msgstr "A kijelölt objektumok vízszintes tükrözése"
 
-#: ../src/actions/actions-object.cpp:397
+#: ../src/actions/actions-object.cpp:423
 msgid "Object Flip Vertical"
 msgstr "Objektumtükrözés függőlegesen"
 
-#: ../src/actions/actions-object.cpp:397 ../share/ui/toolbar-select.ui:266
+#: ../src/actions/actions-object.cpp:423 ../share/ui/toolbar-select.ui:266
 msgid "Flip selected objects vertically"
 msgstr "A kijelölt objektumok függőleges tükrözése"
 
-#: ../src/actions/actions-object.cpp:404
+#: ../src/actions/actions-object.cpp:424
+msgid "Object Star Turn Upright"
+msgstr ""
+
+#: ../src/actions/actions-object.cpp:424
+#, fuzzy
+#| msgid "Create stars and polygons"
+msgid "Turn stars and polygons upright"
+msgstr "Csillagok és sokszögek rajzolása"
+
+#: ../src/actions/actions-object.cpp:431
 msgid "Enter comma-separated string for attribute name, attribute value"
 msgstr ""
 "Adja meg vesszővel elválasztott karakterlánccal az attribútum nevét és "
 "értékét"
 
-#: ../src/actions/actions-object.cpp:405
+#: ../src/actions/actions-object.cpp:432
 msgid "Enter comma-separated string for property name, property value"
 msgstr ""
 "Adja meg vesszővel elválasztott karakterlánccal a tulajdonság nevét és "
@@ -9507,7 +9521,7 @@ msgid "Ungroup"
 msgstr "Csoport szétbontása"
 
 #: ../src/actions/actions-selection-object.cpp:69
-#: ../src/ui/dialog/object-attributes.cpp:373
+#: ../src/ui/dialog/object-attributes.cpp:352
 msgid "Anchor"
 msgstr "Horgony"
 
@@ -10141,7 +10155,7 @@ msgstr ""
 "b>. <b>Nyíl billentyűkkel</b>: szélesség állítása (balra/jobbra), szög "
 "állítása (fel/le)."
 
-#: ../src/actions/actions-tools.cpp:99 ../src/ui/tools/text-tool.cpp:1663
+#: ../src/actions/actions-tools.cpp:99 ../src/ui/tools/text-tool.cpp:1677
 msgid ""
 "<b>Click</b> to select or create text, <b>drag</b> to create flowed text; "
 "then type."
@@ -12835,7 +12849,7 @@ msgstr "Háttér:"
 #: ../src/extension/internal/filter/bumps.h:328
 #: ../src/extension/internal/filter/transparency.h:59
 #: ../src/filter-enums.cpp:32 ../src/object/sp-image.cpp:512
-#: ../src/ui/dialog/object-attributes.cpp:355
+#: ../src/ui/dialog/object-attributes.cpp:334
 msgid "Image"
 msgstr "Kép"
 
@@ -14398,7 +14412,7 @@ msgstr ""
 "Betűkészlet helyettesítése a legközelebbi nevű telepített betűkészlettel"
 
 #: ../src/extension/internal/pdfinput/pdf-input.cpp:392
-#: ../src/ui/tools/text-tool.cpp:179
+#: ../src/ui/tools/text-tool.cpp:187
 msgid "Delete text"
 msgstr "Szöveg törlése"
 
@@ -21375,7 +21389,7 @@ msgstr "Húr"
 msgid "Arc"
 msgstr "Ív"
 
-#: ../src/object/sp-ellipse.cpp:428 ../src/ui/dialog/object-attributes.cpp:571
+#: ../src/object/sp-ellipse.cpp:428 ../src/ui/dialog/object-attributes.cpp:550
 #: ../src/ui/toolbar/pencil-toolbar.cpp:206 ../share/extensions/frame.inx:7
 msgid "Ellipse"
 msgstr "Ellipszis"
@@ -21402,7 +21416,7 @@ msgid "Linked Flowed Text"
 msgstr "Kapcsolt tördelt szöveg"
 
 #: ../src/object/sp-flowtext.cpp:296 ../src/object/sp-text.cpp:370
-#: ../src/ui/tools/text-tool.cpp:1546
+#: ../src/ui/tools/text-tool.cpp:1560
 msgid " [truncated]"
 msgstr " [csonkított]"
 
@@ -21568,7 +21582,7 @@ msgstr "zsugorítva"
 msgid "Page %d"
 msgstr "%d. oldal"
 
-#: ../src/object/sp-path.cpp:52 ../src/ui/dialog/object-attributes.cpp:828
+#: ../src/object/sp-path.cpp:52 ../src/ui/dialog/object-attributes.cpp:807
 msgid "Path"
 msgstr "Útvonal"
 
@@ -21592,7 +21606,7 @@ msgstr "<b>Sokszög</b>"
 msgid "<b>Polyline</b>"
 msgstr "<b>Kapcsolódó vonalak</b>"
 
-#: ../src/object/sp-rect.cpp:246 ../src/ui/dialog/object-attributes.cpp:483
+#: ../src/object/sp-rect.cpp:246 ../src/ui/dialog/object-attributes.cpp:462
 #: ../share/extensions/frame.inx:6
 msgid "Rectangle"
 msgstr "Téglalap"
@@ -21609,7 +21623,7 @@ msgstr "Spirál"
 msgid "with %3f turns"
 msgstr "%3f fordulattal"
 
-#: ../src/object/sp-star.cpp:236 ../src/ui/dialog/object-attributes.cpp:701
+#: ../src/object/sp-star.cpp:236 ../src/ui/dialog/object-attributes.cpp:680
 msgid "Star"
 msgstr "Csillag"
 
@@ -23233,7 +23247,7 @@ msgstr ""
 msgid "No items found"
 msgstr "Nincsenek talált elemek"
 
-#: ../src/ui/dialog/attrdialog.cpp:157 ../src/ui/tools/text-tool.cpp:1746
+#: ../src/ui/dialog/attrdialog.cpp:157 ../src/ui/tools/text-tool.cpp:1760
 msgid "Type text"
 msgstr "Szöveg gépelése"
 
@@ -27273,7 +27287,7 @@ msgstr "Tartomány: "
 msgid "Append"
 msgstr "Hozzáfűzés"
 
-#: ../src/ui/dialog/glyphs.cpp:591
+#: ../src/ui/dialog/glyphs.cpp:594
 msgid "Append text"
 msgstr "Szöveg hozzáfűzése"
 
@@ -31940,25 +31954,25 @@ msgstr "Nincs kijelölés"
 msgid "Removed live path effect"
 msgstr "Eltávolított élő útvonaleffektus"
 
-#: ../src/ui/dialog/object-attributes.cpp:325
-#: ../src/ui/dialog/object-attributes.cpp:336
-#: ../src/ui/dialog/object-attributes.cpp:347
+#: ../src/ui/dialog/object-attributes.cpp:304
+#: ../src/ui/dialog/object-attributes.cpp:315
+#: ../src/ui/dialog/object-attributes.cpp:326
 msgid "Change object attribute"
 msgstr "Objektum attribútumának módosítása"
 
-#: ../src/ui/dialog/object-attributes.cpp:524
+#: ../src/ui/dialog/object-attributes.cpp:503
 msgid "Add fillet/chamfer effect"
 msgstr "Lekerekítés/letörés effektus hozzáadása"
 
-#: ../src/ui/dialog/object-attributes.cpp:667
+#: ../src/ui/dialog/object-attributes.cpp:646
 msgid "Change arc type"
 msgstr "Körív típusának módosítása"
 
-#: ../src/ui/dialog/object-attributes.cpp:928
+#: ../src/ui/dialog/object-attributes.cpp:907
 msgid "Nodes: "
 msgstr "Csomópontok: "
 
-#: ../src/ui/dialog/object-attributes.cpp:948
+#: ../src/ui/dialog/object-attributes.cpp:927
 msgid "Change path"
 msgstr "Útvonal módosítása"
 
@@ -32084,7 +32098,7 @@ msgstr "Kép DPI-jének beállítása"
 msgid "Set object description"
 msgstr "Objektumleírás beállítása"
 
-#: ../src/ui/dialog/object-properties.cpp:477 ../src/ui/dialog/objects.cpp:900
+#: ../src/ui/dialog/object-properties.cpp:477 ../src/ui/dialog/objects.cpp:903
 msgid "Set item highlight color"
 msgstr "Elemek kijelölési színének beállítása"
 
@@ -32112,26 +32126,26 @@ msgstr "Objektum felfedése"
 msgid "Highlight color"
 msgstr "Kijelölési szín"
 
-#: ../src/ui/dialog/objects.cpp:805
+#: ../src/ui/dialog/objects.cpp:808
 #: ../src/ui/widget/object-composite-settings.cpp:161
 #: ../src/ui/widget/selected-style.cpp:659
 #: ../src/ui/widget/selected-style.cpp:1065
 msgid "Change opacity"
 msgstr "Átlátszatlanság módosítása"
 
-#: ../src/ui/dialog/objects.cpp:840
+#: ../src/ui/dialog/objects.cpp:843
 msgid "Change blend mode"
 msgstr "Színkeverési mód módosítása"
 
-#: ../src/ui/dialog/objects.cpp:1238 ../src/ui/dialog/objects.cpp:1559
+#: ../src/ui/dialog/objects.cpp:1246 ../src/ui/dialog/objects.cpp:1567
 msgid "Toggle item visibility"
 msgstr "Elem láthatóságának átváltása"
 
-#: ../src/ui/dialog/objects.cpp:1305 ../src/ui/dialog/objects.cpp:1563
+#: ../src/ui/dialog/objects.cpp:1313 ../src/ui/dialog/objects.cpp:1571
 msgid "Toggle item locking"
 msgstr "Elem zárolásának átváltása"
 
-#: ../src/ui/dialog/objects.cpp:1501
+#: ../src/ui/dialog/objects.cpp:1509
 msgid ""
 "<b>Hold ALT</b> while hovering over item to highlight, <b>hold SHIFT</b> and "
 "click to hide/lock all."
@@ -32139,11 +32153,11 @@ msgstr ""
 "<b>ALT billentyű lenyomva</b> az elem felett: kiemelés, <b>SHIFT billentyű "
 "lenyomva</b> és kattintás: összes elrejtése/zárolása."
 
-#: ../src/ui/dialog/objects.cpp:1739
+#: ../src/ui/dialog/objects.cpp:1747
 msgid "Rename object"
 msgstr "Objektum átnevezése"
 
-#: ../src/ui/dialog/objects.cpp:1911
+#: ../src/ui/dialog/objects.cpp:1919
 msgid "Move items"
 msgstr "Elemek mozgatása"
 
@@ -32797,7 +32811,7 @@ msgid "Collections"
 msgstr "Gyűjtemények"
 
 #: ../src/ui/dialog/text-edit.cpp:525 ../src/ui/dialog/text-edit.cpp:528
-#: ../src/ui/tools/text-tool.cpp:1407
+#: ../src/ui/tools/text-tool.cpp:1415
 msgid "Set text style"
 msgstr "Szövegstílus beállítása"
 
@@ -36141,59 +36155,59 @@ msgstr ""
 msgid "Create star"
 msgstr "Csillag létrehozása"
 
-#: ../src/ui/tools/text-tool.cpp:287
+#: ../src/ui/tools/text-tool.cpp:295
 msgid "Create text"
 msgstr "Szöveg létrehozása"
 
-#: ../src/ui/tools/text-tool.cpp:310
+#: ../src/ui/tools/text-tool.cpp:318
 msgid "Non-printable character"
 msgstr "Nem nyomtatható karakter"
 
-#: ../src/ui/tools/text-tool.cpp:324
+#: ../src/ui/tools/text-tool.cpp:332
 msgid "Insert Unicode character"
 msgstr "Unicode-karakter beszúrása"
 
-#: ../src/ui/tools/text-tool.cpp:357
+#: ../src/ui/tools/text-tool.cpp:365
 #, c-format
 msgid "Unicode (<b>Enter</b> to finish): %s: %s"
 msgstr "Unicode (befejezés: <b>Enter</b>): %s: %s"
 
-#: ../src/ui/tools/text-tool.cpp:359 ../src/ui/tools/text-tool.cpp:732
+#: ../src/ui/tools/text-tool.cpp:367 ../src/ui/tools/text-tool.cpp:740
 msgid "Unicode (<b>Enter</b> to finish): "
 msgstr "Unicode (befejezés: <b>Enter</b>): "
 
-#: ../src/ui/tools/text-tool.cpp:429
+#: ../src/ui/tools/text-tool.cpp:437
 #, c-format
 msgid "<b>Flowed text frame</b>: %s &#215; %s"
 msgstr "<b>Tördelt szöveg kerete</b>: %s &#215; %s"
 
-#: ../src/ui/tools/text-tool.cpp:495
+#: ../src/ui/tools/text-tool.cpp:503
 msgid "<b>Click</b> to edit the text, <b>drag</b> to select part of the text."
 msgstr ""
 "A szöveg szerkesztése: <b>kattintással</b>. A szöveg egy részének "
 "kijelölése: <b>húzással</b>."
 
-#: ../src/ui/tools/text-tool.cpp:499
+#: ../src/ui/tools/text-tool.cpp:507
 msgid ""
 "<b>Click</b> to edit the flowed text, <b>drag</b> to select part of the text."
 msgstr ""
 "A tördelt szöveg szerkesztése: <b>kattintással</b>. A szöveg egy részének "
 "kijelölése: <b>húzással</b>."
 
-#: ../src/ui/tools/text-tool.cpp:554
+#: ../src/ui/tools/text-tool.cpp:562
 msgid "Type text; <b>Enter</b> to start new line."
 msgstr ""
 "Gépelje be a szöveget. Új sort az <b>Enter</b> billentyűvel lehet kezdeni."
 
-#: ../src/ui/tools/text-tool.cpp:572
+#: ../src/ui/tools/text-tool.cpp:580
 msgid "Flowed text is created."
 msgstr "Tördelt szöveg létrehozva."
 
-#: ../src/ui/tools/text-tool.cpp:573
+#: ../src/ui/tools/text-tool.cpp:581
 msgid "Create flowed text"
 msgstr "Tördelt szöveg létrehozása"
 
-#: ../src/ui/tools/text-tool.cpp:576
+#: ../src/ui/tools/text-tool.cpp:584
 msgid ""
 "The frame is <b>too small</b> for the current font size. Flowed text not "
 "created."
@@ -36201,75 +36215,75 @@ msgstr ""
 "A keret <b>túl kicsi</b> a jelenlegi betűmérethez viszonyítva. A tördelt "
 "szöveg nem lett létrehozva."
 
-#: ../src/ui/tools/text-tool.cpp:717
+#: ../src/ui/tools/text-tool.cpp:725
 msgid "No-break space"
 msgstr "Nem törhető szóköz"
 
-#: ../src/ui/tools/text-tool.cpp:718
+#: ../src/ui/tools/text-tool.cpp:726
 msgid "Insert no-break space"
 msgstr "Nem törhető szóköz beszúrása"
 
-#: ../src/ui/tools/text-tool.cpp:756
+#: ../src/ui/tools/text-tool.cpp:764
 msgid "Make bold"
 msgstr "Félkövérré tevés"
 
-#: ../src/ui/tools/text-tool.cpp:775
+#: ../src/ui/tools/text-tool.cpp:783
 msgid "Make italic"
 msgstr "Dőltté tevés"
 
-#: ../src/ui/tools/text-tool.cpp:818
+#: ../src/ui/tools/text-tool.cpp:826
 msgid "New line"
 msgstr "Új sor"
 
-#: ../src/ui/tools/text-tool.cpp:860
+#: ../src/ui/tools/text-tool.cpp:868
 msgid "Backspace"
 msgstr "Visszatörlés"
 
-#: ../src/ui/tools/text-tool.cpp:915
+#: ../src/ui/tools/text-tool.cpp:923
 msgid "Kern to the left"
 msgstr "Alávágás balra"
 
-#: ../src/ui/tools/text-tool.cpp:941
+#: ../src/ui/tools/text-tool.cpp:949
 msgid "Kern to the right"
 msgstr "Alávágás jobbra"
 
-#: ../src/ui/tools/text-tool.cpp:967
+#: ../src/ui/tools/text-tool.cpp:975
 msgid "Kern up"
 msgstr "Alávágás felfelé"
 
-#: ../src/ui/tools/text-tool.cpp:993
+#: ../src/ui/tools/text-tool.cpp:1001
 msgid "Kern down"
 msgstr "Alávágás lefelé"
 
-#: ../src/ui/tools/text-tool.cpp:1074
+#: ../src/ui/tools/text-tool.cpp:1082
 msgid "Rotate counterclockwise"
 msgstr "Elforgatás az óramutató járásával ellentétes irányban"
 
-#: ../src/ui/tools/text-tool.cpp:1095
+#: ../src/ui/tools/text-tool.cpp:1103
 msgid "Rotate clockwise"
 msgstr "Elforgatás az óramutató járásának irányában"
 
-#: ../src/ui/tools/text-tool.cpp:1113
+#: ../src/ui/tools/text-tool.cpp:1121
 msgid "Contract line spacing"
 msgstr "Sortávolság csökkentése"
 
-#: ../src/ui/tools/text-tool.cpp:1120
+#: ../src/ui/tools/text-tool.cpp:1128
 msgid "Contract letter spacing"
 msgstr "Betűtávolság csökkentése"
 
-#: ../src/ui/tools/text-tool.cpp:1139
+#: ../src/ui/tools/text-tool.cpp:1147
 msgid "Expand line spacing"
 msgstr "Sortávolság növelése"
 
-#: ../src/ui/tools/text-tool.cpp:1146
+#: ../src/ui/tools/text-tool.cpp:1154
 msgid "Expand letter spacing"
 msgstr "Betűtávolság növelése"
 
-#: ../src/ui/tools/text-tool.cpp:1282
+#: ../src/ui/tools/text-tool.cpp:1290
 msgid "Paste text"
 msgstr "Szöveg beillesztése"
 
-#: ../src/ui/tools/text-tool.cpp:1543
+#: ../src/ui/tools/text-tool.cpp:1557
 #, c-format
 msgid "Type or edit text (%d character%s); <b>Enter</b> to start new line."
 msgid_plural ""
@@ -36281,7 +36295,7 @@ msgstr[1] ""
 "Gépelje be vagy módosítsa a szöveget (%d karakter%s). Új sort az <b>Enter</"
 "b> billentyűvel lehet kezdeni."
 
-#: ../src/ui/tools/text-tool.cpp:1544
+#: ../src/ui/tools/text-tool.cpp:1558
 #, c-format
 msgid ""
 "Type or edit flowed text (%d character%s); <b>Enter</b> to start new "
@@ -40339,9 +40353,9 @@ msgstr "Csillag helyett (1 fogantyúval rendelkező) szabályos sokszög"
 msgid "Star instead of a regular polygon (with one handle)"
 msgstr "Szabályos sokszög helyett (1 fogantyúval rendelkező) csillag"
 
-#: ../share/ui/object-attributes.glade:879
-msgid "Level shape"
-msgstr "Alakzat szintje"
+#: ../share/ui/object-attributes.glade:879 ../share/ui/toolbar-star.ui:275
+msgid "Turn star or polygon upright"
+msgstr ""
 
 #: ../share/ui/object-attributes.glade:905
 msgid "Spoke ratio:"
@@ -42447,7 +42461,7 @@ msgstr "Csúcsok:"
 msgid "Spoke Ratio:"
 msgstr "Ágarány:"
 
-#: ../share/ui/toolbar-star.ui:275
+#: ../share/ui/toolbar-star.ui:293
 msgid "Reset all parameters to their default values"
 msgstr "Minden paraméter alapértelmezett értékre történő visszaállítása"
 
@@ -52730,6 +52744,9 @@ msgstr "fél em"
 #: ../share/ui/units.xml:99
 msgid "Half of font height"
 msgstr "A betűméret fele"
+
+#~ msgid "Level shape"
+#~ msgstr "Alakzat szintje"
 
 #~ msgid "Deleting nodes preserves shape"
 #~ msgstr "Csomópontok törlése megőrzi az alakot"
