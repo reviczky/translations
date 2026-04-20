@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
 "POT-Creation-Date: 2026-04-20 01:26+0000\n"
-"PO-Revision-Date: 2026-04-10 21:03+0000\n"
+"PO-Revision-Date: 2026-04-20 07:44+0000\n"
 "Last-Translator: Wen-Wei Kao <ltlnx@disroot.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://"
 "translate.inkscape.org/projects/inkscape/1-4-x/inkscape/zh_Hant/>\n"
@@ -7222,18 +7222,12 @@ msgid ""
 msgstr "從剪貼簿裡將物件貼到原來的位置"
 
 #: ../src/actions/actions-edit-window.cpp:67
-#, fuzzy
-#| msgid "Paste In Place"
 msgid "Paste On Page"
-msgstr "貼在原處"
+msgstr "貼在頁面上"
 
 #: ../src/actions/actions-edit-window.cpp:67
-#, fuzzy
-#| msgid ""
-#| "Paste objects from clipboard to the original position of the copied "
-#| "objects"
 msgid "Paste objects from clipboard into the same place on the selected page."
-msgstr "從剪貼簿裡將物件貼到原來的位置"
+msgstr "從剪貼簿裡將物件貼到目前頁面上原來的位置。"
 
 #: ../src/actions/actions-edit-window.cpp:68
 msgid "Next path effect parameter"
@@ -8621,7 +8615,7 @@ msgstr "垂直翻轉"
 
 #: ../src/actions/actions-object.cpp:347
 msgid "Turn stars upright"
-msgstr ""
+msgstr "將星形轉正"
 
 #: ../src/actions/actions-object.cpp:374
 msgid "Remove Live Path Effect"
@@ -8779,16 +8773,12 @@ msgid "Flip selected objects vertically"
 msgstr "垂直翻轉選取的物件"
 
 #: ../src/actions/actions-object.cpp:424
-#, fuzzy
-#| msgid "Create stars and polygons"
 msgid "Turn Stars/Polygons Upright"
-msgstr "建立星形與多邊形"
+msgstr "將星形與多邊形轉正"
 
 #: ../src/actions/actions-object.cpp:424
-#, fuzzy
-#| msgid "Create stars and polygons"
 msgid "Turn stars and polygons upright"
-msgstr "建立星形與多邊形"
+msgstr "將星形與多邊形轉正"
 
 #: ../src/actions/actions-object.cpp:431
 msgid "Enter comma-separated string for attribute name, attribute value"
@@ -39000,7 +38990,7 @@ msgstr "星形而非規則多邊形 (具有一個控制點)"
 
 #: ../share/ui/object-attributes.glade:879 ../share/ui/toolbar-star.ui:275
 msgid "Turn star or polygon upright"
-msgstr ""
+msgstr "將星形或多邊形轉正"
 
 #: ../share/ui/object-attributes.glade:905
 msgid "Spoke ratio:"
@@ -46922,16 +46912,13 @@ msgid ""
 "      "
 msgstr ""
 "\n"
-"方向點用來計算路徑的變形 (XY 平面的偏移、縮放、鏡射、旋轉)。\n"
+"方向點用來計算路徑的變形（XY 平面的偏移、縮放、鏡射、旋轉）。\n"
 "僅在 3 點模式情況下: 不要將三點全都放進同一條路徑裡 (請改用 2 點模式)。\n"
-"\n"
 "你之後可以使用文字工具修改 Z 表面、Z 深度的數值 (第三坐標)。\n"
-"\n"
 "若目前圖層裡面沒有方向點則會從上一個圖層取得。\n"
-"\n"
-"千萬不要將方向點解除群組！你可以點擊兩下或 Ctrl+點擊 來選取方向點。\n"
-"\n"
-"現在按套用可建立控制點 (每個圖層都是獨立設定)。\n"
+"千萬不要將方向點解除群組！\n"
+"你可以點擊兩下或 Ctrl+點擊 來選取方向點。按下套用即可建立控制點（每個圖層都是"
+"獨立設定）。\n"
 "      "
 
 #: ../share/extensions/other/gcodetools/gcodetools_orientation_points.inx:35
@@ -47085,8 +47072,8 @@ msgstr ""
 "\n"
 "選擇的刀具類型會填入合適的預設值。你之後可以用文字工具變更這些數值。\n"
 "\n"
-"程式會使用在目前圖層裡最上面 (排列順序) 的刀具。如果目前的圖層裡面沒\n"
-"有刀具會從上面圖層取得。\n"
+"程式會使用在目前圖層裡最上面 (排列順序) 的刀具。如果目前的圖層裡面沒有刀具會"
+"從上面圖層取得。\n"
 "\n"
 "按套用可建立新刀具。\n"
 "            "
@@ -47573,10 +47560,8 @@ msgid ""
 "scales.\n"
 "First derivatives are always determined numerically."
 msgstr ""
-"呼叫此擴充功能前請先選取一個矩形，\n"
-"此矩形會決定 X 和 Y 的比例。\n"
-"\n"
-"永遠以數字決定第一個衍生物件。"
+"呼叫此擴充功能前請先選取一個矩形，此矩形會決定 X 和 Y 的比例。\n"
+"第一個衍生物件會以數字順序決定。"
 
 #: ../share/extensions/param_curves.inx:43
 msgid ""
@@ -47882,9 +47867,8 @@ msgstr "像素貼齊"
 msgid ""
 "Snap selected paths, images, and rectangles to pixel boundaries. Strokes "
 "with a non-zero odd width are snapped to midpoints, so they align correctly"
-msgstr ""
-"將選取的路徑、影像和矩形貼齊到像素邊緣。如果邊框寬度為非零的奇數則會貼齊中"
-"點，以便能正確地對齊。"
+msgstr "將選取的路徑、影像和矩形貼齊到像素邊緣。如果邊框寬度為非零的奇數則會貼齊中點"
+"，以便能正確地對齊"
 
 #: ../share/extensions/pixelsnap.inx:7
 msgid ""
@@ -48075,8 +48059,7 @@ msgstr "繪圖機在 Y 軸方向移動 1 英寸時移動的步階數 (預設:「
 msgid ""
 "The number of the pen (tool) to use (standard: '1'). Can also be defined in "
 "the layer name (e.g. 'Pen 1')"
-msgstr ""
-"要使用的筆號（刀具）（標準：「1」）。在圖層名稱中也可以定義（如「Pen 1」）。"
+msgstr "要使用的筆號（刀具）（標準：「1」）。在圖層名稱中也可以定義（如「Pen 1」）"
 
 #: ../share/extensions/plotter.inx:69
 msgid ""
@@ -48715,7 +48698,7 @@ msgstr "QR 碼的內容物，通常是網路連結。"
 msgid ""
 "With 'Auto', the extension will choose the best size, depending upon the "
 "length of the text and the selected error correction level."
-msgstr "選擇「自動」會讓這個擴充功能由文字長度和錯誤修正等級決定適當大小"
+msgstr "選擇「自動」會讓這個擴充功能由文字長度和錯誤修正等級決定適當大小。"
 
 #: ../share/extensions/render_barcode_qrcode.inx:49
 msgid ""
@@ -48755,10 +48738,8 @@ msgid ""
 "'Bytes array': can encode any text, 'Only numbers': can only encode numbers, "
 "'ALPHAnum': can only encode capital letters and some symbols, sufficient for "
 "most web urls."
-msgstr ""
-"「位元陣列」：可以編碼任何文字。\n"
-"「僅數字」：僅能編碼數字。\n"
-"「ALPHAnum」：僅能編碼大寫字母與某些符號，足夠大部分網路連結使用"
+msgstr "「位元陣列」：可以編碼任何文字。「僅數字」：僅能編碼數字。「ALPHAnum」：僅能"
+"編碼大寫字母與某些符號，足夠大部分網路連結使用。"
 
 #: ../share/extensions/render_barcode_qrcode.inx:56
 msgid "Bytes array"
@@ -48770,7 +48751,7 @@ msgstr "僅數字"
 
 #: ../share/extensions/render_barcode_qrcode.inx:66
 msgid "Invert QR code:"
-msgstr "反轉 QR 碼顏色"
+msgstr "反轉 QR 碼顏色："
 
 #: ../share/extensions/render_barcode_qrcode.inx:66
 msgid "Invert the colors, may fail for symbols option"
@@ -50523,7 +50504,7 @@ msgstr "可選取數值型變形的原點"
 
 #: ../org.inkscape.Inkscape.appdata.xml.in:126
 msgid "Single dialog for alignment options"
-msgstr "包含所有對齊選項的單一對話窗"
+msgstr "將對齊選項化為單一對話窗"
 
 #: ../org.inkscape.Inkscape.appdata.xml.in:127
 msgid "Gradient editing in Fill and Stroke dialog"
@@ -50643,9 +50624,8 @@ msgstr "新的路徑特效對話窗"
 msgid ""
 "New Corners (Fillet/chamfer) LPE, (lossless) Boolean Operation LPE "
 "(experimental), Offset LPE and Measure Segments LPE (and more!)"
-msgstr ""
-"新增頂角（圓角/倒角）LPE、（無損）布林運算 LPE、偏移 LPE 與量測線段 LPE 等"
-"等！"
+msgstr "新增頂角（圓角/倒角）LPE、（無損）布林運算 LPE、偏移 LPE 與量測線段 LPE 等等"
+"！"
 
 #: ../org.inkscape.Inkscape.appdata.xml.in:171
 msgid ""
@@ -50672,9 +50652,8 @@ msgid ""
 "Extensions programming interface updated, with many new options - Note: this "
 "introduces breaking changes, some third-party extensions will have to be "
 "updated to work with Inkscape 1.0"
-msgstr ""
-"擴充功能 API 更新，提供許多新選項 - 注意：這會帶來破壞性的變更，某些第三方擴"
-"充程式必須更新才能與 Inkscape 1.0 搭配使用。"
+msgstr "擴充功能 API 更新，提供許多新選項 - 注意：這會帶來破壞性的變更，某些第三方擴"
+"充程式必須更新才能與 Inkscape 1.0 搭配使用"
 
 #: ../org.inkscape.Inkscape.appdata.xml.in:176
 msgid "Python 3 support for extensions"
