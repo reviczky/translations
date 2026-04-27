@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
 "POT-Creation-Date: 2026-04-27 01:27+0000\n"
-"PO-Revision-Date: 2026-04-27 07:57+0000\n"
+"PO-Revision-Date: 2026-04-27 09:26+0000\n"
 "Last-Translator: Kaya ZEREN <kayazeren@gmail.com>\n"
 "Language-Team: Turkish <https://translate.inkscape.org/projects/inkscape/"
 "1-4-x/inkscape/tr/>\n"
@@ -16553,8 +16553,9 @@ msgid ""
 "Make the path curl like wire, using Spiro B-Splines. This effect is usually "
 "used directly on the canvas with the Spiro mode of the drawing tools."
 msgstr ""
-"Yolu sarmal B-Splines kullanarak kablo gibi kıvırır. Bu etki genellikle "
-"çizim araçlarının sarmal kipiyle doğrudan tuval üzerinde kullanılır."
+"Yolu sarmal B-Spline eğirileri kullanarak kablo gibi kıvırır. Bu etki "
+"genellikle çizim araçlarının sarmal kipiyle doğrudan tuval üzerinde "
+"kullanılır."
 
 #: ../src/live_effects/effect.cpp:227
 msgctxt "path effect"
@@ -39064,37 +39065,35 @@ msgid ""
 "  4) If your goal is to get few nodes and good precision, manual tracing is "
 "always best."
 msgstr ""
-"Bu iletişim kutusu, bir tarama çizgili grafiği kendiliğinden vektör "
+"Bu iletişim kutusu, bir tarama çizgili grafiği otomatik olarak vektör "
 "yollarına dönüştürmenizi sağlar. Farklı kullanım gereksinimleri için çeşitli "
 "seçenekler vardır:\n"
 " * \"Parlaklık kesme\", eşik değerinden daha koyu olan alanları algılar ve "
-"onları çevreleyen bir yol oluşturur (potrace kullanarak).\n"
+"onları çevreleyen bir yol oluşturur (potrace ile).\n"
 " * \"Kenar algılama\", belirtilen eşik değerinden daha büyük olan "
 "değişiklikleri renk örneklerinin parlaklığında algılar ve onları ayırmak "
 "için yollar oluşturur (potrace kullanarak).\n"
-" * \"Renk nicemlemesi\", görseli verilen renk sayısına ayırır ve onları bir "
-"yol ile ayırır (potrace kullanarak).\n"
-" * \"Kendiliğinden vektörleştir\", belirtilen seçenek ile kendiliğinden "
+" * \"Renk nicelemesi\", görseli verilen renk sayısına ayırır ve onları bir "
+"yol ile ayırır (potrace ile).\n"
+" * \"Otomatik vektörleştirme\", belirtilen seçenek ile otomatik "
 "vektörleştirme algoritmasını kullanır.\n"
-" * \"Merkez çizgisi izleme\", bir çizgiyi vektörleştirmeye çalışır "
-"(kendiliğinden vektörleştirme ile).\n"
+" * \"Orta çizgiyi izleme\", bir çizgiyi vektörleştirmeye çalışır "
+"(otomatik vektörleştirme ile).\n"
 " * \"Çok renkli\", seçenekleri görseli parlaklığına, renk ayrımına veya gri "
-"düzeylerine göre belirli bir sayıda taramaya ayırır (potrace kullanarak). Ek "
-"olarak kendiliğinden vektörleştirme etme algoritması da kullanılabilir ve "
-"bunlar için birkaç yol oluşturur.\n"
-" * \"Piksel sanatı\" sekmesi, piksel tanıma için bir algoritma "
-"kullanılmasını sağlar veya piksel sanatı görsellerin vektörleştirilmesi için "
-"kullanılır.\n"
+"düzeylerine göre belirli bir sayıda taramaya ayırır (potrace ile). Ek olarak "
+"otomatik vektörleştirme algoritması da kullanılabilir ve bunlar için birkaç "
+"yol oluşturur.\n"
+" * \"Pixel Art\" sekmesi, piksel tanıma için bir algoritma kullanılmasını "
+"sağlar veya Pixel Art görsellerin vektörleştirilmesi için kullanılır.\n"
 "\n"
 " * NOT:\n"
 "  1) Vektörleştirmeden önce çalışmanızı kaydedin\n"
-"  2) Piksel sayınıza dikkat edin: \"Piksel sanatını vektörleştir\", her "
-"piksel için bir yol oluşturur. Piksel sanatı olmayan görseller için "
-"önerilmez.\n"
-"  3) Kendiliğinden vektörleştirme potrace yönteminden daha yavaştır ve büyük "
+"  2) Piksel sayınıza dikkat edin: \"Pixel Art vektörleştir\", her piksel "
+"için bir yol oluşturur. Pixel Art olmayan görseller için önerilmez.\n"
+"  3) Otomatik vektörleştirme potrace yönteminden daha yavaştır ve büyük "
 "görseller için önerilmez. Karşıtlığı artırmak için görsellerinizi ön "
 "işlemeye tabi tutmanız önerilir.\n"
-"  4) Amacınız yalnızca birkaç düğüm ve yüksek kesinlik ise el ile "
+"  4) Amacınız yalnızca birkaç düğüm ve yüksek kesinlik elde etmek ise el ile "
 "vektörleştirmek her zaman en iyisidir."
 
 #: ../share/ui/dialog-trace.glade:164 ../share/ui/dialog-trace.glade:709
@@ -39162,11 +39161,11 @@ msgstr "Renk nicemlemesi"
 
 #: ../share/ui/dialog-trace.glade:410
 msgid "Autotrace"
-msgstr "Kendiliğinden vektörleştir"
+msgstr "Otomatik vektörleştirme"
 
 #: ../share/ui/dialog-trace.glade:411
 msgid "Centerline tracing (autotrace)"
-msgstr "Merkez hat vektörleştirme (kendiliğinden vektörleştir)"
+msgstr "Orta çizgi vektörleştirme (otomatik vektörleştirme)"
 
 #: ../share/ui/dialog-trace.glade:424 ../share/ui/dialog-trace.glade:611
 msgid "Detection mode:"
@@ -39213,7 +39212,7 @@ msgstr "Griler"
 
 #: ../share/ui/dialog-trace.glade:587
 msgid "Autotrace (slower)"
-msgstr "Kendiliğinden vektörleştirme (daha yavaş)"
+msgstr "Otomatik vektörleştirme (daha yavaş)"
 
 #: ../share/ui/dialog-trace.glade:600
 msgid "Scans"
@@ -39290,11 +39289,11 @@ msgstr "Pencerenin yarıçapı incelendi"
 
 #: ../share/ui/dialog-trace.glade:989
 msgid " Heuristics:"
-msgstr " Sezgisel yöntemler:"
+msgstr " Sezgiseller:"
 
 #: ../share/ui/dialog-trace.glade:1056
 msgid "B-splines"
-msgstr "B-Spline ögeleri"
+msgstr "B-Spline eğrileri"
 
 #: ../share/ui/dialog-trace.glade:1059
 msgid "Preserve staircasing artifacts"
@@ -39322,7 +39321,7 @@ msgstr "Pencere yarıçapı"
 
 #: ../share/ui/dialog-trace.glade:1151
 msgid "Pixel art"
-msgstr "Piksel sanatı"
+msgstr "Pixel Art"
 
 #: ../share/ui/dialog-trace.glade:1197
 msgid "Live updates"
