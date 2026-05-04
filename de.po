@@ -26,7 +26,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-04-27 01:27+0000\n"
+"POT-Creation-Date: 2026-05-04 01:26+0000\n"
 "PO-Revision-Date: 2026-04-20 20:39+0000\n"
 "Last-Translator: Maren Hachmann "
 "<moini@users.noreply.translate.inkscape.org>\n"
@@ -12375,17 +12375,17 @@ msgid "Could not create extension error log file '%s'"
 msgstr ""
 "Fehlerprotokolldatei für Erweiterungen „%s“ konnte nicht erzeugt werden."
 
-#: ../src/extension/implementation/script.cpp:309
+#: ../src/extension/implementation/script.cpp:312
 #, fuzzy
 #| msgid "New document %d"
 msgid "New document %1"
 msgstr "Neues Dokument %d"
 
-#: ../src/extension/implementation/script.cpp:650
+#: ../src/extension/implementation/script.cpp:698
 msgid "The output from the extension could not be parsed."
 msgstr "Die Ausgabe der Erweiterung konnte nicht gelesen werden."
 
-#: ../src/extension/implementation/script.cpp:872
+#: ../src/extension/implementation/script.cpp:920
 msgid ""
 "Inkscape has received additional data from the script executed.  The script "
 "did not return an error, but this may indicate the results will not be as "
@@ -15506,7 +15506,7 @@ msgstr "Ebene"
 #: ../src/extension/internal/pdfoutput/pdf-output.cpp:141
 #, fuzzy
 #| msgid "PDF 1.5"
-msgid "PDF 1.7"
+msgid "PDF 2.0"
 msgstr "PDF 1.5"
 
 #: ../src/extension/internal/png-output.cpp:52
@@ -22728,7 +22728,7 @@ msgstr "Text in einer Form"
 
 #: ../src/object/sp-text.cpp:342 ../src/ui/dialog/object-attributes.cpp:1662
 #: ../share/extensions/hershey.inx:124 ../share/extensions/lorem_ipsum.inx:19
-#: ../share/extensions/pdflatex.inx:27
+#: ../share/extensions/mojibake.inx:23 ../share/extensions/pdflatex.inx:27
 #: ../share/extensions/render_alphabetsoup.inx:12
 #: ../share/extensions/replace_font.inx:29
 #: ../share/extensions/text_braille.inx:8
@@ -46872,10 +46872,15 @@ msgstr "Ungültiger Barcodetyp: {}.{}"
 msgid "Barcode module is missing barcode class: {}.{}"
 msgstr "Im Barcodemodul fehlt die Barcodeklasse {}.{}"
 
-#: ../share/extensions/clean_up_path.py:150
-#, python-brace-format
+#: ../share/extensions/clean_up_path.py:107
+#, fuzzy, python-brace-format
+#| msgid ""
+#| "{nInkEffect} selected elements have an\n"
+#| "                inkscape:path-effect applied. These elements will be\n"
+#| "                ignored to avoid confusing results. Apply Paths->Object\n"
+#| "                to path (Shift+Ctrl+C) and retry ."
 msgid ""
-"{nInkEffect} selected elements have an\n"
+"{num_patheffect} selected elements have an\n"
 "                inkscape:path-effect applied. These elements will be\n"
 "                ignored to avoid confusing results. Apply Paths->Object\n"
 "                to path (Shift+Ctrl+C) and retry ."
@@ -47347,7 +47352,7 @@ msgstr ""
 "%s ist nicht vom Tpye: image/png, image/jpeg, image/bmp, image/gif, image/"
 "tiff, or image/x-icon"
 
-#: ../share/extensions/inkex/elements/_parser.py:109
+#: ../share/extensions/inkex/elements/_parser.py:110
 msgid ""
 "A parsing error occurred, which means you are likely working with a non-"
 "conformant SVG file. The following errors were found:\n"
@@ -47356,12 +47361,12 @@ msgstr ""
 "bedeutet, dass es sich womöglich um eine nicht zum SVG-Standard kompatible "
 "Datei handelt. Folgende Fehler wurden gefunden:\n"
 
-#: ../share/extensions/inkex/elements/_parser.py:116
+#: ../share/extensions/inkex/elements/_parser.py:117
 #, python-brace-format
 msgid "{error_message}. Line {line_number}, column {column_number}"
 msgstr "{error_message}. Zeile {line_number}, Spalte {column_number}"
 
-#: ../share/extensions/inkex/elements/_parser.py:125
+#: ../share/extensions/inkex/elements/_parser.py:126
 msgid ""
 "\n"
 "Processing will continue; however we encourage you to fix your file manually."
@@ -48039,7 +48044,7 @@ msgstr "Einheit der maximalen Segmentlänge:"
 msgid "Number of segments:"
 msgstr "Anzahl der Segmente"
 
-#: ../share/extensions/addnodes.inx:22 ../share/extensions/clean_up_path.inx:42
+#: ../share/extensions/addnodes.inx:22 ../share/extensions/clean_up_path.inx:38
 #: ../share/extensions/convert2dashes.inx:8 ../share/extensions/flatten.inx:9
 #: ../share/extensions/fractalize.inx:10
 #: ../share/extensions/inset_shadow.inx:15
@@ -48084,95 +48089,87 @@ msgstr "Bereinigen"
 
 #: ../share/extensions/clean_up_path.inx:8
 msgid ""
-"\n"
 "Clean up path by removing duplicate nodes and joining close nodes from "
-"selected paths.\n"
-"\n"
-"            "
+"selected paths."
 msgstr ""
 
-#: ../share/extensions/clean_up_path.inx:12
+#: ../share/extensions/clean_up_path.inx:10
 msgid ""
 "Interpolate nodes of segments with total length less than specified length"
 msgstr ""
 
-#: ../share/extensions/clean_up_path.inx:13
+#: ../share/extensions/clean_up_path.inx:11
 #, fuzzy
 #| msgid "Maximum segment length:"
 msgid "Minimum segment length"
 msgstr "Maximale Segmentlänge:"
 
-#: ../share/extensions/clean_up_path.inx:14
+#: ../share/extensions/clean_up_path.inx:12
 msgid "Remove subpaths with total length less than specified length"
 msgstr ""
 
-#: ../share/extensions/clean_up_path.inx:15
+#: ../share/extensions/clean_up_path.inx:13
 #, fuzzy
 #| msgid "Minimum stitch length [%]"
 msgid "Minimum subpath length"
 msgstr "Minimale Stichlänge [%]"
 
-#: ../share/extensions/clean_up_path.inx:16
+#: ../share/extensions/clean_up_path.inx:14
 msgid "Close subpaths where start and end node have a distance of less than"
 msgstr ""
 
+#: ../share/extensions/clean_up_path.inx:15
 #: ../share/extensions/clean_up_path.inx:17
-#: ../share/extensions/clean_up_path.inx:19
 msgid "Limit"
 msgstr ""
 
-#: ../share/extensions/clean_up_path.inx:18
+#: ../share/extensions/clean_up_path.inx:16
 msgid "Join end nodes of separate subpaths where distance less than"
 msgstr ""
 
-#: ../share/extensions/clean_up_path.inx:20
+#: ../share/extensions/clean_up_path.inx:18
 msgid "Allow reversing direction of subpaths"
 msgstr ""
 
-#: ../share/extensions/clean_up_path.inx:21
+#: ../share/extensions/clean_up_path.inx:19
 #, fuzzy
 #| msgid "Join subpaths"
-msgid "Join subpaths by"
+msgid "Join / merge subpaths by"
 msgstr "Unterpfade verbinden"
 
-#: ../share/extensions/clean_up_path.inx:22
+#: ../share/extensions/clean_up_path.inx:20
 #, fuzzy
 #| msgid "Interpolate none"
 msgid "interpolating nodes"
 msgstr "Keine Interpolation"
 
-#: ../share/extensions/clean_up_path.inx:23
+#: ../share/extensions/clean_up_path.inx:21
 #, fuzzy
 #| msgid "Straighten segments"
 msgid "adding straight line segment"
 msgstr "Segmente begradigen"
 
-#: ../share/extensions/clean_up_path.inx:25
-msgid ""
-"\n"
-"Unit as defined in document (File->Document Properties).\n"
-"            "
+#: ../share/extensions/clean_up_path.inx:24
+msgid "All parameters in user units (as defined in File->Document Properties)."
 msgstr ""
 
-#: ../share/extensions/clean_up_path.inx:29
+#: ../share/extensions/clean_up_path.inx:27
 #, fuzzy
 #| msgctxt "Symbol"
 #| msgid "Information"
 msgid "Information"
 msgstr "Information"
 
-#: ../share/extensions/clean_up_path.inx:30
+#: ../share/extensions/clean_up_path.inx:28
 msgid ""
-"\n"
-"Originally created to clean up paths for cutters/plotters by removing "
-"excessive nodes or small gaps.\n"
+"Intended to clean up paths for cutters/plotters by removing excessive nodes "
+"or small gaps.\n"
 "\n"
 "True duplicate nodes (exact same coordinates) and subpaths with zero length "
 "will always be removed.\n"
 "To join paths, make sure that the paths to consider are already combined "
 "(subpath of the same path).\n"
-"To combine paths, select them and press Ctrl+K. \n"
-"            "
+"To combine paths, select them and click Path->Combine."
 msgstr ""
 
 #: ../share/extensions/color_blackandwhite.inx:3
@@ -51405,7 +51402,6 @@ msgstr ""
 #: ../share/extensions/layout_nup.inx:65
 #: ../share/extensions/perfectboundcover.inx:34
 #: ../share/extensions/printing_marks.inx:40
-#: ../share/extensions/svgcalendar.inx:21
 msgid "Layout"
 msgstr "Layout"
 
@@ -51768,6 +51764,48 @@ msgstr ""
 #: ../share/extensions/merge_styles.inx:8
 msgid "New Class Name:"
 msgstr "Neuer Klassenname:"
+
+#: ../share/extensions/mojibake.inx:4
+msgid "Mojibake"
+msgstr ""
+
+#: ../share/extensions/mojibake.inx:6
+#, fuzzy
+#| msgid "Character encoding:"
+msgid "Source encoding:"
+msgstr "Zeichenkodierung:"
+
+#: ../share/extensions/mojibake.inx:7 ../share/extensions/mojibake.inx:15
+msgid "UTF-8"
+msgstr ""
+
+#: ../share/extensions/mojibake.inx:8 ../share/extensions/mojibake.inx:14
+#, fuzzy
+#| msgid "S_hift"
+msgid "Shift-JIS"
+msgstr "Versc_hiebung"
+
+#: ../share/extensions/mojibake.inx:9 ../share/extensions/mojibake.inx:16
+msgid "EUC-JP"
+msgstr ""
+
+#: ../share/extensions/mojibake.inx:10 ../share/extensions/mojibake.inx:17
+#, fuzzy
+#| msgid "Windows"
+msgid "Windows-1252"
+msgstr "Fenster"
+
+#: ../share/extensions/mojibake.inx:11 ../share/extensions/mojibake.inx:18
+#, fuzzy
+#| msgid "RGB"
+msgid "GBK"
+msgstr "RGB"
+
+#: ../share/extensions/mojibake.inx:13
+#, fuzzy
+#| msgid "Character encoding:"
+msgid "Target encoding:"
+msgstr "Zeichenkodierung:"
 
 #: ../share/extensions/new_glyph_layer.inx:3
 msgid "2 - Add Glyph Layer"
@@ -55216,6 +55254,14 @@ msgstr "Sonnabend und Sonntag"
 msgid "Saturday"
 msgstr "Samstag"
 
+# !!! used for too many different things, translation difficult...
+#: ../share/extensions/svgcalendar.inx:21
+#, fuzzy
+#| msgid "Layout"
+msgctxt "Calendar Layout"
+msgid "Layout"
+msgstr "Layout"
+
 #: ../share/extensions/svgcalendar.inx:22
 msgid "Automatically set size and position"
 msgstr "Automatisches Setzen von Größe und Position"
@@ -56973,6 +57019,11 @@ msgstr "en (Halbgeviert)"
 #: ../share/ui/units.xml:184
 msgid "Percentage"
 msgstr "Prozent"
+
+#, fuzzy
+#~| msgid "PDF 1.5"
+#~ msgid "PDF 1.7"
+#~ msgstr "PDF 1.5"
 
 #~ msgid "lg1p$"
 #~ msgstr "lg1p$"

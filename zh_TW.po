@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-04-27 01:27+0000\n"
+"POT-Creation-Date: 2026-05-04 01:26+0000\n"
 "PO-Revision-Date: 2026-04-20 07:44+0000\n"
 "Last-Translator: Wen-Wei Kao <ltlnx@disroot.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://"
@@ -11979,15 +11979,15 @@ msgstr "無法載入「%1」擴充功能，因為 %2"
 msgid "Could not create extension error log file '%s'"
 msgstr "無法建立擴充功能的錯誤日誌檔「%s」"
 
-#: ../src/extension/implementation/script.cpp:309
+#: ../src/extension/implementation/script.cpp:312
 msgid "New document %1"
 msgstr "新文件 %1"
 
-#: ../src/extension/implementation/script.cpp:650
+#: ../src/extension/implementation/script.cpp:698
 msgid "The output from the extension could not be parsed."
 msgstr "無法解析擴充功能的輸出訊息。"
 
-#: ../src/extension/implementation/script.cpp:872
+#: ../src/extension/implementation/script.cpp:920
 msgid ""
 "Inkscape has received additional data from the script executed.  The script "
 "did not return an error, but this may indicate the results will not be as "
@@ -15057,7 +15057,7 @@ msgstr "圖層"
 #: ../src/extension/internal/pdfoutput/pdf-output.cpp:141
 #, fuzzy
 #| msgid "PDF 1.5"
-msgid "PDF 1.7"
+msgid "PDF 2.0"
 msgstr "PDF 1.5"
 
 # the translation of PNG is referenced from https://zh.wikipedia.org/wiki/PNG
@@ -21800,7 +21800,7 @@ msgstr "文字填入形狀"
 
 #: ../src/object/sp-text.cpp:342 ../src/ui/dialog/object-attributes.cpp:1662
 #: ../share/extensions/hershey.inx:124 ../share/extensions/lorem_ipsum.inx:19
-#: ../share/extensions/pdflatex.inx:27
+#: ../share/extensions/mojibake.inx:23 ../share/extensions/pdflatex.inx:27
 #: ../share/extensions/render_alphabetsoup.inx:12
 #: ../share/extensions/replace_font.inx:29
 #: ../share/extensions/text_braille.inx:8
@@ -44756,10 +44756,15 @@ msgstr "無效的條碼類型：{}.{}"
 msgid "Barcode module is missing barcode class: {}.{}"
 msgstr "條碼模組缺乏條碼類別：{}.{}"
 
-#: ../share/extensions/clean_up_path.py:150
-#, python-brace-format
+#: ../share/extensions/clean_up_path.py:107
+#, fuzzy, python-brace-format
+#| msgid ""
+#| "{nInkEffect} selected elements have an\n"
+#| "                inkscape:path-effect applied. These elements will be\n"
+#| "                ignored to avoid confusing results. Apply Paths->Object\n"
+#| "                to path (Shift+Ctrl+C) and retry ."
 msgid ""
-"{nInkEffect} selected elements have an\n"
+"{num_patheffect} selected elements have an\n"
 "                inkscape:path-effect applied. These elements will be\n"
 "                ignored to avoid confusing results. Apply Paths->Object\n"
 "                to path (Shift+Ctrl+C) and retry ."
@@ -45176,18 +45181,18 @@ msgid ""
 "or image/x-icon"
 msgstr "%s 不是 png、jpeg、bmp、gif、tiff 或 x-icon 圖片格式"
 
-#: ../share/extensions/inkex/elements/_parser.py:109
+#: ../share/extensions/inkex/elements/_parser.py:110
 msgid ""
 "A parsing error occurred, which means you are likely working with a non-"
 "conformant SVG file. The following errors were found:\n"
 msgstr "解讀時發生錯誤，此檔案可能為不合規的 SVG 檔案。下列是找到的問題：\n"
 
-#: ../share/extensions/inkex/elements/_parser.py:116
+#: ../share/extensions/inkex/elements/_parser.py:117
 #, python-brace-format
 msgid "{error_message}. Line {line_number}, column {column_number}"
 msgstr "{error_message}。第 {line_number} 列，第 {column_number} 行"
 
-#: ../share/extensions/inkex/elements/_parser.py:125
+#: ../share/extensions/inkex/elements/_parser.py:126
 msgid ""
 "\n"
 "Processing will continue; however we encourage you to fix your file manually."
@@ -45822,7 +45827,7 @@ msgstr "最大線段長度單位："
 msgid "Number of segments:"
 msgstr "線段數量："
 
-#: ../share/extensions/addnodes.inx:22 ../share/extensions/clean_up_path.inx:42
+#: ../share/extensions/addnodes.inx:22 ../share/extensions/clean_up_path.inx:38
 #: ../share/extensions/convert2dashes.inx:8 ../share/extensions/flatten.inx:9
 #: ../share/extensions/fractalize.inx:10
 #: ../share/extensions/inset_shadow.inx:15
@@ -45867,95 +45872,87 @@ msgstr "清理"
 
 #: ../share/extensions/clean_up_path.inx:8
 msgid ""
-"\n"
 "Clean up path by removing duplicate nodes and joining close nodes from "
-"selected paths.\n"
-"\n"
-"            "
+"selected paths."
 msgstr ""
 
-#: ../share/extensions/clean_up_path.inx:12
+#: ../share/extensions/clean_up_path.inx:10
 msgid ""
 "Interpolate nodes of segments with total length less than specified length"
 msgstr ""
 
-#: ../share/extensions/clean_up_path.inx:13
+#: ../share/extensions/clean_up_path.inx:11
 #, fuzzy
 #| msgid "Maximum segment length:"
 msgid "Minimum segment length"
 msgstr "最大線段長度："
 
-#: ../share/extensions/clean_up_path.inx:14
+#: ../share/extensions/clean_up_path.inx:12
 msgid "Remove subpaths with total length less than specified length"
 msgstr ""
 
-#: ../share/extensions/clean_up_path.inx:15
+#: ../share/extensions/clean_up_path.inx:13
 #, fuzzy
 #| msgid "Minimum stitch length [%]"
 msgid "Minimum subpath length"
 msgstr "最小縫合長度 [%]"
 
-#: ../share/extensions/clean_up_path.inx:16
+#: ../share/extensions/clean_up_path.inx:14
 msgid "Close subpaths where start and end node have a distance of less than"
 msgstr ""
 
+#: ../share/extensions/clean_up_path.inx:15
 #: ../share/extensions/clean_up_path.inx:17
-#: ../share/extensions/clean_up_path.inx:19
 msgid "Limit"
 msgstr ""
 
-#: ../share/extensions/clean_up_path.inx:18
+#: ../share/extensions/clean_up_path.inx:16
 msgid "Join end nodes of separate subpaths where distance less than"
 msgstr ""
 
-#: ../share/extensions/clean_up_path.inx:20
+#: ../share/extensions/clean_up_path.inx:18
 msgid "Allow reversing direction of subpaths"
 msgstr ""
 
-#: ../share/extensions/clean_up_path.inx:21
+#: ../share/extensions/clean_up_path.inx:19
 #, fuzzy
 #| msgid "Join subpaths"
-msgid "Join subpaths by"
+msgid "Join / merge subpaths by"
 msgstr "接合子路徑"
 
-#: ../share/extensions/clean_up_path.inx:22
+#: ../share/extensions/clean_up_path.inx:20
 #, fuzzy
 #| msgid "Interpolation steps:"
 msgid "interpolating nodes"
 msgstr "內插階層數："
 
-#: ../share/extensions/clean_up_path.inx:23
+#: ../share/extensions/clean_up_path.inx:21
 #, fuzzy
 #| msgid "Straighten segments"
 msgid "adding straight line segment"
 msgstr "拉直線段"
 
-#: ../share/extensions/clean_up_path.inx:25
-msgid ""
-"\n"
-"Unit as defined in document (File->Document Properties).\n"
-"            "
+#: ../share/extensions/clean_up_path.inx:24
+msgid "All parameters in user units (as defined in File->Document Properties)."
 msgstr ""
 
-#: ../share/extensions/clean_up_path.inx:29
+#: ../share/extensions/clean_up_path.inx:27
 #, fuzzy
 #| msgctxt "Symbol"
 #| msgid "Information"
 msgid "Information"
 msgstr "資訊"
 
-#: ../share/extensions/clean_up_path.inx:30
+#: ../share/extensions/clean_up_path.inx:28
 msgid ""
-"\n"
-"Originally created to clean up paths for cutters/plotters by removing "
-"excessive nodes or small gaps.\n"
+"Intended to clean up paths for cutters/plotters by removing excessive nodes "
+"or small gaps.\n"
 "\n"
 "True duplicate nodes (exact same coordinates) and subpaths with zero length "
 "will always be removed.\n"
 "To join paths, make sure that the paths to consider are already combined "
 "(subpath of the same path).\n"
-"To combine paths, select them and press Ctrl+K. \n"
-"            "
+"To combine paths, select them and click Path->Combine."
 msgstr ""
 
 #: ../share/extensions/color_blackandwhite.inx:3
@@ -49034,7 +49031,6 @@ msgstr ""
 #: ../share/extensions/layout_nup.inx:65
 #: ../share/extensions/perfectboundcover.inx:34
 #: ../share/extensions/printing_marks.inx:40
-#: ../share/extensions/svgcalendar.inx:21
 msgid "Layout"
 msgstr "版面"
 
@@ -49384,6 +49380,48 @@ msgstr ""
 #: ../share/extensions/merge_styles.inx:8
 msgid "New Class Name:"
 msgstr "新類別名稱："
+
+#: ../share/extensions/mojibake.inx:4
+msgid "Mojibake"
+msgstr ""
+
+#: ../share/extensions/mojibake.inx:6
+#, fuzzy
+#| msgid "Character encoding:"
+msgid "Source encoding:"
+msgstr "字元編碼："
+
+#: ../share/extensions/mojibake.inx:7 ../share/extensions/mojibake.inx:15
+msgid "UTF-8"
+msgstr ""
+
+#: ../share/extensions/mojibake.inx:8 ../share/extensions/mojibake.inx:14
+#, fuzzy
+#| msgid "Shift"
+msgid "Shift-JIS"
+msgstr "Shift"
+
+#: ../share/extensions/mojibake.inx:9 ../share/extensions/mojibake.inx:16
+msgid "EUC-JP"
+msgstr ""
+
+#: ../share/extensions/mojibake.inx:10 ../share/extensions/mojibake.inx:17
+#, fuzzy
+#| msgid "Windows"
+msgid "Windows-1252"
+msgstr "視窗"
+
+#: ../share/extensions/mojibake.inx:11 ../share/extensions/mojibake.inx:18
+#, fuzzy
+#| msgid "RGB"
+msgid "GBK"
+msgstr "RGB"
+
+#: ../share/extensions/mojibake.inx:13
+#, fuzzy
+#| msgid "Character encoding:"
+msgid "Target encoding:"
+msgstr "字元編碼："
 
 #: ../share/extensions/new_glyph_layer.inx:3
 msgid "2 - Add Glyph Layer"
@@ -52666,6 +52704,13 @@ msgstr "星期六和星期日"
 msgid "Saturday"
 msgstr "星期六"
 
+#: ../share/extensions/svgcalendar.inx:21
+#, fuzzy
+#| msgid "Layout"
+msgctxt "Calendar Layout"
+msgid "Layout"
+msgstr "版面"
+
 #: ../share/extensions/svgcalendar.inx:22
 msgid "Automatically set size and position"
 msgstr "自動設定大小和位置"
@@ -54326,6 +54371,11 @@ msgstr "字型高度的一半"
 #: ../share/ui/units.xml:184
 msgid "Percentage"
 msgstr "百分比"
+
+#, fuzzy
+#~| msgid "PDF 1.5"
+#~ msgid "PDF 1.7"
+#~ msgstr "PDF 1.5"
 
 #~ msgid "lg1p$"
 #~ msgstr "lg1p$"
