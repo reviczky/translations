@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: inkscape 0.91\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
 "POT-Creation-Date: 2026-05-04 01:26+0000\n"
-"PO-Revision-Date: 2026-05-06 18:55+0000\n"
+"PO-Revision-Date: 2026-05-06 20:31+0000\n"
 "Last-Translator: Asier Saratsua Garmendia <asier.sarasua@gmail.com>\n"
 "Language-Team: Basque <https://translate.inkscape.org/projects/inkscape/"
 "master/inkscape/eu/>\n"
@@ -11825,7 +11825,7 @@ msgid ""
 "The appearance of elements such as clips, masks, filters, and clones\n"
 "is most important. <b>(Choose if unsure.)</b>"
 msgstr ""
-"Klipen, maskaren, iragazkien, klonen eta antzeko elementuen itxura\n"
+"Klipen, maskaren, iragazkien, klonen eta beste elementu batzuen itxura\n"
 "garrantzitsua da. <b>(Hautatu seguru ez bazaude.)</b>"
 
 #: ../src/document-update.cpp:324
@@ -30486,16 +30486,12 @@ msgstr "Eskemaren bistaratzen-moduan objektuek duten kolorea hautatzen du."
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2962
 #: ../src/ui/dialog/inkscape-preferences.cpp:2963
-#, fuzzy
-#| msgid "Grid color:"
 msgid "Clips color:"
-msgstr "Saretaren kolorea:"
+msgstr "Klipen kolorea:"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2963
-#, fuzzy
-#| msgid "Defines the color of the light source"
 msgid "Selects the color of the clips in Outline display mode"
-msgstr "Argi-iturriaren kolorea definitzen du"
+msgstr "Eskemen bistaratze-moduan klipek duten kolorea hautatzen du"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2964
 #: ../src/ui/dialog/inkscape-preferences.cpp:2965
@@ -31029,13 +31025,12 @@ msgstr ""
 #: ../src/ui/dialog/inkscape-preferences.cpp:3210
 #: ../src/ui/dialog/inkscape-preferences.cpp:3211
 msgid "Outline mode wireframe color:"
-msgstr ""
+msgstr "Eskeman-moduan burdina-hariaren kolorea:"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:3211
-#, fuzzy
-#| msgid "Switch to outline (wireframe) display mode"
 msgid "Selects the color of the image wireframe in Outline display mode"
-msgstr "Aldatu eskema (burdin-haria) bistaratzeko modura"
+msgstr ""
+"Eskemaren bistaratze-moduan irudiaren burdina-hariaren kolorea hautatzen du"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:3213
 msgid "Imported Images"
@@ -44304,22 +44299,17 @@ msgid "Barcode module is missing barcode class: {}.{}"
 msgstr "Barra-kodeen moduluak barra-kode klasea falta du: {}.{}"
 
 #: ../share/extensions/clean_up_path.py:107
-#, fuzzy, python-brace-format
-#| msgid ""
-#| "{nInkEffect} selected elements have an\n"
-#| "                inkscape:path-effect applied. These elements will be\n"
-#| "                ignored to avoid confusing results. Apply Paths->Object\n"
-#| "                to path (Shift+Ctrl+C) and retry ."
+#, python-brace-format
 msgid ""
 "{num_patheffect} selected elements have an\n"
 "                inkscape:path-effect applied. These elements will be\n"
 "                ignored to avoid confusing results. Apply Paths->Object\n"
 "                to path (Shift+Ctrl+C) and retry ."
 msgstr ""
-"{nInkEffect} hautatutako elementuek inkscape:path-effect\n"
+"{num_patheffect} hautatutako elementuek inkscape:path-effect\n"
 "                dute aplikatuta. Elementu horiei ez ikusiarena\n"
 "                egingo zaie emaitzak nahastea eragozteko. Aplikatu\n"
-"                'Bideak ->Objektua bide' (Shift+Ctrl+C) eta saiatu berriro."
+"                'Bideak->Objektua bide' (Shift+Ctrl+C) eta saiatu berriro."
 
 #: ../share/extensions/color_randomize.py:84
 msgid "Ignoring unusual opacity value: {}"
@@ -45554,18 +45544,6 @@ msgid "Information"
 msgstr "Informazioa"
 
 #: ../share/extensions/clean_up_path.inx:28
-#, fuzzy
-#| msgid ""
-#| "\n"
-#| "Originally created to clean up paths for cutters/plotters by removing "
-#| "excessive nodes or small gaps.\n"
-#| "\n"
-#| "True duplicate nodes (exact same coordinates) and subpaths with zero "
-#| "length will always be removed.\n"
-#| "To join paths, make sure that the paths to consider are already combined "
-#| "(subpath of the same path).\n"
-#| "To combine paths, select them and press Ctrl+K. \n"
-#| "            "
 msgid ""
 "Intended to clean up paths for cutters/plotters by removing excessive nodes "
 "or small gaps.\n"
@@ -45576,16 +45554,14 @@ msgid ""
 "(subpath of the same path).\n"
 "To combine paths, select them and click Path->Combine."
 msgstr ""
-"\n"
-"Jatorriz fresa/marrazleetarako bideak garbitzeko sortua, gehiegizko nodoak "
-"edo tarte txikiak kentzeko.\n"
+"Fresetarako/marrazleetarako bideak garbitzeko sortua, gehiegizko nodoak edo "
+"tarte txikiak kentzeko.\n"
 "\n"
 "Benetako nodo bikoiztuak (koordenatu zehatz berak) eta zero luzera duten "
 "azpibideak beti kenduko dira.\n"
 "Bideak elkartzeko, ziurtatu kontuan hartuko diren bideak jadanik konbinatuta "
 "daudela (bide bereko azpibideak direla).\n"
-"Bideak konbinatzeko, hautatu haiek eta sakatu Ctrl+K. \n"
-"            "
+"Bideak konbinatzeko, hautatu haiek eta sakatu 'Bidea->Konbinatu'."
 
 #: ../share/extensions/color_blackandwhite.inx:3
 msgid "Black and White"
@@ -53725,7 +53701,7 @@ msgstr ""
 
 #: ../share/extensions/wireframe_sphere.inx:3
 msgid "Wireframe Sphere"
-msgstr "Esferaren burdin-haria"
+msgstr "Burdina-harizko esfera"
 
 #: ../share/extensions/wireframe_sphere.inx:5
 msgid "Lines of latitude:"
