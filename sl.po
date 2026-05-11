@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Inkscape master\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
 "POT-Creation-Date: 2026-05-11 01:26+0000\n"
-"PO-Revision-Date: 2026-03-26 21:23+0000\n"
+"PO-Revision-Date: 2026-05-11 16:40+0000\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian <https://translate.inkscape.org/projects/inkscape/"
 "master/inkscape/sl/>\n"
@@ -17,8 +17,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || "
-"n%100==4 ? 3 : 0);\n"
+"Plural-Forms: nplurals=4; plural="
+"(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n%100==4 ? 3 : 0);\n"
 "X-Generator: Weblate 5.14.3\n"
 "X-Launchpad-Export-Date: 2016-12-29 00:28+0000\n"
 "X-Poedit-SourceCharset: UTF-8\n"
@@ -6174,7 +6174,7 @@ msgid ""
 "does not work on grayscale, allowed are 1..256; default is 0, that means not "
 "color reduction is done."
 msgstr ""
-"color-count <nepreznačeno>: število barv v barvni bitni sliki, na katere je "
+"color-count <nepredznačeno>: število barv v barvni bitni sliki, na katere je "
 "reducirana slika, ne deluje na sivinskih slikah, dovoljene vrednosti so "
 "1..256; privzeta vrednost je 0, to pomeni, da ni opravljena nobena redukcija "
 "barv."
@@ -6185,6 +6185,9 @@ msgid ""
 "than this, it is considered a corner, even if it is within `corner-surround' "
 "pixels of another corner; default is 60. "
 msgstr ""
+"corner-always-threshold <kot-v-stopinjah>: če je kot pri slik. točki manjši "
+"od te vrednosti, se smatra za oglišče, četudi je v dosegu `corner-surround' "
+"slik. točk drugega oglišča; privzeta vrednost je 60. "
 
 #: ../src/3rdparty/autotrace/include/autotrace/autotrace.h:137
 msgid ""
@@ -7429,7 +7432,7 @@ msgstr "Prilepi na stran"
 
 #: ../src/actions/actions-edit-window.cpp:67
 msgid "Paste objects from clipboard into the same place on the selected page."
-msgstr "Prilepite predmete iz odložišča na isto mesto na izbrani strani."
+msgstr "Prilepi predmete iz odložišča na isto mesto na izbrani strani."
 
 #: ../src/actions/actions-edit-window.cpp:68
 msgid "Next path effect parameter"
@@ -8953,9 +8956,10 @@ msgid "Flip vertically"
 msgstr "Prevrni navpično"
 
 #: ../src/actions/actions-object.cpp:454
+#, fuzzy
 msgctxt "Undo"
 msgid "Turn stars upright"
-msgstr ""
+msgstr "Obrni zvezde navzgor"
 
 #: ../src/actions/actions-object.cpp:487
 msgctxt "Undo"
@@ -9173,13 +9177,13 @@ msgstr "Navpično prevrni izbrane predmete"
 #, fuzzy
 #| msgid "Create stars and polygons"
 msgid "Turn Stars/Polygons Upright"
-msgstr "Rišite zvezde in mnogokotnike"
+msgstr "Obrni zvezde/mnogokotnike navzgor"
 
 #: ../src/actions/actions-object.cpp:540
 #, fuzzy
 #| msgid "Create stars and polygons"
 msgid "Turn stars and polygons upright"
-msgstr "Rišite zvezde in mnogokotnike"
+msgstr "Obrni zvezde in mnogokotnike navzgor"
 
 #: ../src/actions/actions-object.cpp:547
 msgid "Enter comma-separated string for attribute name, attribute value"
@@ -15009,10 +15013,8 @@ msgid "PDF Layer"
 msgstr "Plast PDF"
 
 #: ../src/extension/internal/pdfoutput/pdf-output.cpp:141
-#, fuzzy
-#| msgid "PDF 1.5"
 msgid "PDF 2.0"
-msgstr "PDF 1.5"
+msgstr "PDF 2.0"
 
 #: ../src/extension/internal/png-output.cpp:52
 msgid "Portable Network Graphic"
@@ -30307,16 +30309,12 @@ msgstr "Način prikaza"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2960
 #: ../src/ui/dialog/inkscape-preferences.cpp:2961
-#, fuzzy
-#| msgid "Use object's color"
 msgid "Objects color:"
-msgstr "Uporabi barvo predmeta"
+msgstr "Barva predmetov:"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2961
-#, fuzzy
-#| msgid "Selects the color used for showing the path outline"
 msgid "Selects the color of the objects in Outline display mode"
-msgstr "Izbere barvo za prikaz orisa poti."
+msgstr "Izbere barvo predmetov v načinu prikaza orisa."
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2962
 #: ../src/ui/dialog/inkscape-preferences.cpp:2963
@@ -30333,10 +30331,8 @@ msgstr "Določa barvo svetlobnega vira"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2964
 #: ../src/ui/dialog/inkscape-preferences.cpp:2965
-#, fuzzy
-#| msgid "Day color:"
 msgid "Masks color:"
-msgstr "Barva dneva:"
+msgstr "Barva mask:"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2965
 #, fuzzy
@@ -32915,16 +32911,12 @@ msgid "Scroll through objects under the cursor"
 msgstr "Pomikaj se po predmetih pod kazalcem"
 
 #: ../src/ui/modifiers.cpp:101
-#, fuzzy
-#| msgid "Duplicate effect"
 msgid "Duplicate selection on drag"
-msgstr "Podvoji učinek"
+msgstr "Podvoji izbor ob vleki"
 
 #: ../src/ui/modifiers.cpp:102
-#, fuzzy
-#| msgid "Duplicate selection and apply transformation to the copy"
 msgid "Duplicate selection when starting a drag"
-msgstr "Podvoji izbor in ponovno uveljavi preoblikovanje na kopiji"
+msgstr "Podvoji izbor ob začetku vlečenja"
 
 #: ../src/ui/modifiers.cpp:105
 msgid "Move one axis only"
@@ -35080,10 +35072,9 @@ msgid "Not selected"
 msgstr "Ni izbrano"
 
 #: ../src/ui/tools/measure-tool.cpp:1437
-#, fuzzy, c++-format
-#| msgid "Cut Path"
+#, c++-format
 msgid "Sub Path {}"
-msgstr "Izreži pot"
+msgstr "Podpot {}"
 
 #: ../src/ui/tools/measure-tool.cpp:1441
 msgid "Press 'CTRL' to measure into group"
@@ -41215,8 +41206,9 @@ msgstr ""
 "                "
 
 #: ../share/ui/object-attributes.glade:313 ../share/ui/toolbar-star.ui:188
+#, fuzzy
 msgid "Turn star or polygon upright"
-msgstr ""
+msgstr "Obrnite zvezdo ali mnogokotnik navzgor"
 
 #: ../share/ui/object-attributes.glade:348
 msgid "Spoke ratio"
@@ -42750,10 +42742,8 @@ msgid "Show labels"
 msgstr "Pokaži oznake"
 
 #: ../share/ui/textpath-popover-box.ui:22
-#, fuzzy
-#| msgid "Offset (%)"
 msgid "Start Offset (%)"
-msgstr "Zamik (%)"
+msgstr "Začetni zamik (%)"
 
 #: ../share/ui/textpath-popover-box.ui:30
 msgid "Adjust the startOffset attribute of the textPath"
@@ -42764,7 +42754,7 @@ msgstr ""
 #, fuzzy
 #| msgid "Flip side"
 msgid "Flip"
-msgstr "Prevrni stranico"
+msgstr "Prevrni"
 
 #: ../share/ui/textpath-popover-box.ui:52
 msgid "Set the side of the textPath to left"
@@ -45377,10 +45367,8 @@ msgid "Allow reversing direction of subpaths"
 msgstr "Dovoli preobračanje smeri podpoti"
 
 #: ../share/extensions/clean_up_path.inx:19
-#, fuzzy
-#| msgid "Join subpaths by"
 msgid "Join / merge subpaths by"
-msgstr "Spoji podpoti z"
+msgstr "Združi/spoji podpoti z"
 
 #: ../share/extensions/clean_up_path.inx:20
 msgid "interpolating nodes"
@@ -48979,23 +48967,19 @@ msgstr "Kodna tabela znakov:"
 
 #: ../share/extensions/mojibake.inx:7 ../share/extensions/mojibake.inx:15
 msgid "UTF-8"
-msgstr ""
+msgstr "UTF-8"
 
 #: ../share/extensions/mojibake.inx:8 ../share/extensions/mojibake.inx:14
-#, fuzzy
-#| msgid "Shift"
 msgid "Shift-JIS"
-msgstr "Dvigalka"
+msgstr "Shift-JIS"
 
 #: ../share/extensions/mojibake.inx:9 ../share/extensions/mojibake.inx:16
 msgid "EUC-JP"
-msgstr ""
+msgstr "EUC-JP"
 
 #: ../share/extensions/mojibake.inx:10 ../share/extensions/mojibake.inx:17
-#, fuzzy
-#| msgid "Windows"
 msgid "Windows-1252"
-msgstr "Okna"
+msgstr "Windows-1252"
 
 #: ../share/extensions/mojibake.inx:11 ../share/extensions/mojibake.inx:18
 #, fuzzy
@@ -49007,7 +48991,7 @@ msgstr "RGB"
 #, fuzzy
 #| msgid "Character encoding:"
 msgid "Target encoding:"
-msgstr "Kodna tabela znakov:"
+msgstr "Ciljna kodna tabela:"
 
 #: ../share/extensions/new_glyph_layer.inx:3
 msgid "2 - Add Glyph Layer"
@@ -52393,8 +52377,6 @@ msgid "Saturday"
 msgstr "Sobota"
 
 #: ../share/extensions/svgcalendar.inx:21
-#, fuzzy
-#| msgid "Layout"
 msgctxt "Calendar Layout"
 msgid "Layout"
 msgstr "Postavitev"
@@ -53804,16 +53786,12 @@ msgid "Much improved text line-height settings"
 msgstr "Močno izboljšane nastavitve višine vrstice besedila"
 
 #: ../org.inkscape.Inkscape.appdata.xml.in:136
-#, fuzzy
-#| msgid ""
-#| "Variable fonts support (only if compiled with pango library version &gt;= "
-#| "1.41.1)"
 msgid ""
 "Variable fonts support (only if compiled with pango library version >= "
 "1.41.1)"
 msgstr ""
-"Podpora spremenljivim pisavam (samo če je preveden z različico knjižnice "
-"Pango &gt;= 1.41.1)"
+"Podpora spremenljivim pisavam "
+"(samo če je preveden z različico knjižnice Pango >= 1.41.1)"
 
 #: ../org.inkscape.Inkscape.appdata.xml.in:137
 msgid "Browser-compatible flowed text"
