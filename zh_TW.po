@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-05-04 01:26+0000\n"
+"POT-Creation-Date: 2026-05-11 01:26+0000\n"
 "PO-Revision-Date: 2026-04-20 07:44+0000\n"
 "Last-Translator: Wen-Wei Kao <ltlnx@disroot.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://"
@@ -14279,7 +14279,7 @@ msgid "Clean-up"
 msgstr "清理"
 
 #: ../src/extension/internal/filter/paint.h:244
-#: ../src/live_effects/lpe-sketch.cpp:59 ../src/ui/tools/measure-tool.cpp:1436
+#: ../src/live_effects/lpe-sketch.cpp:59 ../src/ui/tools/measure-tool.cpp:1439
 #: ../src/ui/tools/measure-tool.h:76
 #: ../share/ui/dialog-measure-tool-settings.ui:206
 #: ../share/ui/dialog-measure-tool-settings.ui:340
@@ -35177,30 +35177,30 @@ msgstr ""
 msgid "<b>Select Segment</b> by clicking to measure against the baseline."
 msgstr ""
 
-#: ../src/ui/tools/measure-tool.cpp:1428
+#: ../src/ui/tools/measure-tool.cpp:1431
 msgid "Selected"
 msgstr "已選取"
 
-#: ../src/ui/tools/measure-tool.cpp:1428
+#: ../src/ui/tools/measure-tool.cpp:1431
 msgid "Not selected"
 msgstr "未選取"
 
-#: ../src/ui/tools/measure-tool.cpp:1434
-#, fuzzy
+#: ../src/ui/tools/measure-tool.cpp:1437
+#, fuzzy, c++-format
 #| msgid "Cut Path"
 msgid "Sub Path {}"
 msgstr "剪切"
 
-#: ../src/ui/tools/measure-tool.cpp:1438
+#: ../src/ui/tools/measure-tool.cpp:1441
 msgid "Press 'CTRL' to measure into group"
 msgstr "按著「CTRL」鍵可在群組中測量"
 
-#: ../src/ui/tools/measure-tool.cpp:1716 ../src/ui/tools/measure-tool.cpp:1718
+#: ../src/ui/tools/measure-tool.cpp:1719 ../src/ui/tools/measure-tool.cpp:1721
 #, c-format
 msgid "Crossing %lu"
 msgstr "交叉點 %lu"
 
-#: ../src/ui/tools/measure-tool.cpp:1934
+#: ../src/ui/tools/measure-tool.cpp:1937
 msgid ""
 "\n"
 "Intersection segments lengths:\n"
@@ -35208,7 +35208,7 @@ msgstr ""
 "\n"
 "交會線段長度：\n"
 
-#: ../src/ui/tools/measure-tool.cpp:1946
+#: ../src/ui/tools/measure-tool.cpp:1949
 msgid ""
 "\n"
 "Info about the shape under the pointer:\n"
@@ -35216,7 +35216,7 @@ msgstr ""
 "\n"
 "游標底下形狀的資訊：\n"
 
-#: ../src/ui/tools/measure-tool.cpp:1986
+#: ../src/ui/tools/measure-tool.cpp:1989
 msgid "The measurements have been copied to the clipboard"
 msgstr "已將測量結果複製至剪貼簿"
 
@@ -43283,11 +43283,23 @@ msgctxt "Swatch names"
 msgid "Show labels"
 msgstr "顯示色彩標籤"
 
+#: ../share/ui/textpath-popover-box.ui:22
+#, fuzzy
+#| msgid "Offset (%)"
+msgid "Start Offset (%)"
+msgstr "偏移 (%)"
+
 #: ../share/ui/textpath-popover-box.ui:30
 #, fuzzy
 #| msgid "Adjust the point of attachment of the tangent"
 msgid "Adjust the startOffset attribute of the textPath"
 msgstr "調整正切的附著點"
+
+#: ../share/ui/textpath-popover-box.ui:42
+#, fuzzy
+#| msgid "Flip side"
+msgid "Flip"
+msgstr "翻轉側邊"
 
 #: ../share/ui/textpath-popover-box.ui:52
 #, fuzzy
@@ -44756,24 +44768,6 @@ msgstr "無效的條碼類型：{}.{}"
 msgid "Barcode module is missing barcode class: {}.{}"
 msgstr "條碼模組缺乏條碼類別：{}.{}"
 
-#: ../share/extensions/clean_up_path.py:107
-#, fuzzy, python-brace-format
-#| msgid ""
-#| "{nInkEffect} selected elements have an\n"
-#| "                inkscape:path-effect applied. These elements will be\n"
-#| "                ignored to avoid confusing results. Apply Paths->Object\n"
-#| "                to path (Shift+Ctrl+C) and retry ."
-msgid ""
-"{num_patheffect} selected elements have an\n"
-"                inkscape:path-effect applied. These elements will be\n"
-"                ignored to avoid confusing results. Apply Paths->Object\n"
-"                to path (Shift+Ctrl+C) and retry ."
-msgstr ""
-"{nInkEffect} 選取的物件已套用\n"
-"                inkscape:path-effect。這些物件將會被\n"
-"                忽略，以免產生令人困惑的結果。請套用「路徑\n"
-"                -> 物件轉成路徑」（Shift+Ctrl+C）後重試。"
-
 #: ../share/extensions/color_randomize.py:84
 msgid "Ignoring unusual opacity value: {}"
 msgstr "已忽略不尋常的不透明度：{}"
@@ -45281,19 +45275,9 @@ msgstr ""
 "\n"
 "投影片 {0!s}："
 
-#: ../share/extensions/jessyink_summary.py:67
-#, python-brace-format
-msgid "{prefix}Layer name: {node.label}"
-msgstr "{prefix}圖層名稱：{node.label}"
-
 #: ../share/extensions/jessyink_summary.py:82
 msgid "{0}Transition {1}: {2} ({3!s} s)"
 msgstr "{0}轉出特效 {1}：{2} ({3!s} s)"
-
-#: ../share/extensions/jessyink_summary.py:88
-#, python-brace-format
-msgid "{prefix}Transition {transition}: {name}"
-msgstr "{prefix}轉入特效 {transition}：{name}"
 
 #: ../share/extensions/jessyink_summary.py:95
 #, python-brace-format
@@ -45744,11 +45728,6 @@ msgstr "執行 Typst 編譯期間發生異常： "
 msgid "No svg has been produced by compilation: "
 msgstr "編譯完後沒有 SVG 產生： "
 
-#: ../share/extensions/typst_formula.py:69
-#, python-brace-format
-msgid "Expected file name was: {svg_file}."
-msgstr "預期的檔案名稱為：{svg_file}。"
-
 #: ../share/extensions/voronoi_diagram.py:163
 msgid "Please select objects!"
 msgstr "請選取物件！"
@@ -45768,11 +45747,6 @@ msgstr "你必須最少選取兩個元素。"
 msgid ""
 "You must to select some \"Slicer rectangles\" or other \"Layout groups\"."
 msgstr "您必須選取一些「切片矩形」或其他「版面群組」。"
-
-#: ../share/extensions/webslicer_create_group.py:50
-#, python-brace-format
-msgid "The element \"{key}\" is not in the Web Slicer layer"
-msgstr "「{key}」元素不在 Web Slicer 圖層中"
 
 #: ../share/extensions/webslicer_export.py:44
 msgid "You must give a directory to export the slices."
@@ -53825,12 +53799,12 @@ msgid "The Inkscape Community"
 msgstr "Inkscape 社群"
 
 #: ../org.inkscape.Inkscape.appdata.xml.in:14
-#: ../org.inkscape.Inkscape.desktop.template:5
+#: ../org.inkscape.Inkscape.desktop.template:4
 msgid "Inkscape"
 msgstr "Inkscape"
 
 #: ../org.inkscape.Inkscape.appdata.xml.in:15
-#: ../org.inkscape.Inkscape.desktop.template:6
+#: ../org.inkscape.Inkscape.desktop.template:5
 msgid "Vector Graphics Editor"
 msgstr "向量繪圖軟體"
 
@@ -54079,8 +54053,12 @@ msgid "Much improved text line-height settings"
 msgstr ""
 
 #: ../org.inkscape.Inkscape.appdata.xml.in:136
+#, fuzzy
+#| msgid ""
+#| "Variable fonts support (only if compiled with pango library version &gt;= "
+#| "1.41.1)"
 msgid ""
-"Variable fonts support (only if compiled with pango library version &gt;= "
+"Variable fonts support (only if compiled with pango library version >= "
 "1.41.1)"
 msgstr "可變字型支援（只有在用 Pango 函式庫 &gt;= 1.41.1 版時顯示）"
 
@@ -54196,15 +54174,15 @@ msgstr ""
 msgid "And many more bugfixes!"
 msgstr ""
 
-#: ../org.inkscape.Inkscape.desktop.template:8
+#: ../org.inkscape.Inkscape.desktop.template:7
 msgid "Create and edit Scalable Vector Graphics images"
 msgstr "建立和編輯可縮放向量繪圖圖形"
 
-#: ../org.inkscape.Inkscape.desktop.template:9
+#: ../org.inkscape.Inkscape.desktop.template:8
 msgid "image;editor;vector;drawing;"
 msgstr "影像;編輯器;向量;圖畫;"
 
-#: ../org.inkscape.Inkscape.desktop.template:21
+#: ../org.inkscape.Inkscape.desktop.template:20
 msgid "Open a New Window"
 msgstr "開啟新視窗"
 
@@ -54371,6 +54349,39 @@ msgstr "字型高度的一半"
 #: ../share/ui/units.xml:184
 msgid "Percentage"
 msgstr "百分比"
+
+#, fuzzy, python-brace-format
+#~| msgid ""
+#~| "{nInkEffect} selected elements have an\n"
+#~| "                inkscape:path-effect applied. These elements will be\n"
+#~| "                ignored to avoid confusing results. Apply Paths->Object\n"
+#~| "                to path (Shift+Ctrl+C) and retry ."
+#~ msgid ""
+#~ "{num_patheffect} selected elements have an\n"
+#~ "                inkscape:path-effect applied. These elements will be\n"
+#~ "                ignored to avoid confusing results. Apply Paths->Object\n"
+#~ "                to path (Shift+Ctrl+C) and retry ."
+#~ msgstr ""
+#~ "{nInkEffect} 選取的物件已套用\n"
+#~ "                inkscape:path-effect。這些物件將會被\n"
+#~ "                忽略，以免產生令人困惑的結果。請套用「路徑\n"
+#~ "                -> 物件轉成路徑」（Shift+Ctrl+C）後重試。"
+
+#, python-brace-format
+#~ msgid "{prefix}Layer name: {node.label}"
+#~ msgstr "{prefix}圖層名稱：{node.label}"
+
+#, python-brace-format
+#~ msgid "{prefix}Transition {transition}: {name}"
+#~ msgstr "{prefix}轉入特效 {transition}：{name}"
+
+#, python-brace-format
+#~ msgid "Expected file name was: {svg_file}."
+#~ msgstr "預期的檔案名稱為：{svg_file}。"
+
+#, python-brace-format
+#~ msgid "The element \"{key}\" is not in the Web Slicer layer"
+#~ msgstr "「{key}」元素不在 Web Slicer 圖層中"
 
 #, fuzzy
 #~| msgid "PDF 1.5"
@@ -55071,16 +55082,6 @@ msgstr "百分比"
 
 #~ msgid "No changes need to be saved."
 #~ msgstr "沒有任何改變需要儲存。"
-
-#, fuzzy
-#~| msgid "Offset (%)"
-#~ msgid "Start Offset (%)"
-#~ msgstr "偏移 (%)"
-
-#, fuzzy
-#~| msgid "Flip side"
-#~ msgid "Flip"
-#~ msgstr "翻轉側邊"
 
 #~ msgid "Pills diagonal"
 #~ msgstr "對角線膠囊狀"

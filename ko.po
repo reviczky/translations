@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 잉크스케이프 한국어 번역\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-05-04 01:26+0000\n"
+"POT-Creation-Date: 2026-05-11 01:26+0000\n"
 "PO-Revision-Date: 2025-07-30 00:12+0900\n"
 "Last-Translator: Junghee Lee <daemul72@gmail.com>\n"
 "Language-Team: 이정희 <daemul72@gmail.com>\n"
@@ -14456,7 +14456,7 @@ msgid "Clean-up"
 msgstr "정리"
 
 #: ../src/extension/internal/filter/paint.h:244
-#: ../src/live_effects/lpe-sketch.cpp:59 ../src/ui/tools/measure-tool.cpp:1436
+#: ../src/live_effects/lpe-sketch.cpp:59 ../src/ui/tools/measure-tool.cpp:1439
 #: ../src/ui/tools/measure-tool.h:76
 #: ../share/ui/dialog-measure-tool-settings.ui:206
 #: ../share/ui/dialog-measure-tool-settings.ui:340
@@ -35766,30 +35766,30 @@ msgstr ""
 msgid "<b>Select Segment</b> by clicking to measure against the baseline."
 msgstr ""
 
-#: ../src/ui/tools/measure-tool.cpp:1428
+#: ../src/ui/tools/measure-tool.cpp:1431
 msgid "Selected"
 msgstr "선택됨"
 
-#: ../src/ui/tools/measure-tool.cpp:1428
+#: ../src/ui/tools/measure-tool.cpp:1431
 msgid "Not selected"
 msgstr "선택되지 않음"
 
-#: ../src/ui/tools/measure-tool.cpp:1434
-#, fuzzy
+#: ../src/ui/tools/measure-tool.cpp:1437
+#, fuzzy, c++-format
 #| msgid "Cut Path"
 msgid "Sub Path {}"
 msgstr "경로 잘라내기"
 
-#: ../src/ui/tools/measure-tool.cpp:1438
+#: ../src/ui/tools/measure-tool.cpp:1441
 msgid "Press 'CTRL' to measure into group"
 msgstr "그룹으로 측정하려면 'CTRL' 키를 누릅니다"
 
-#: ../src/ui/tools/measure-tool.cpp:1716 ../src/ui/tools/measure-tool.cpp:1718
+#: ../src/ui/tools/measure-tool.cpp:1719 ../src/ui/tools/measure-tool.cpp:1721
 #, c-format
 msgid "Crossing %lu"
 msgstr "교차점 %lu"
 
-#: ../src/ui/tools/measure-tool.cpp:1934
+#: ../src/ui/tools/measure-tool.cpp:1937
 #, fuzzy
 #| msgid "Maximum segment length:"
 msgid ""
@@ -35797,13 +35797,13 @@ msgid ""
 "Intersection segments lengths:\n"
 msgstr "최대 선분 길이:"
 
-#: ../src/ui/tools/measure-tool.cpp:1946
+#: ../src/ui/tools/measure-tool.cpp:1949
 msgid ""
 "\n"
 "Info about the shape under the pointer:\n"
 msgstr ""
 
-#: ../src/ui/tools/measure-tool.cpp:1986
+#: ../src/ui/tools/measure-tool.cpp:1989
 msgid "The measurements have been copied to the clipboard"
 msgstr ""
 
@@ -44054,11 +44054,23 @@ msgctxt "Swatch names"
 msgid "Show labels"
 msgstr "색상 레이블 표시하기"
 
+#: ../share/ui/textpath-popover-box.ui:22
+#, fuzzy
+#| msgid "Offset (%)"
+msgid "Start Offset (%)"
+msgstr "오프셋 (%)"
+
 #: ../share/ui/textpath-popover-box.ui:30
 #, fuzzy
 #| msgid "Adjust the point of attachment of the tangent"
 msgid "Adjust the startOffset attribute of the textPath"
 msgstr "접선의 부착점 조정"
+
+#: ../share/ui/textpath-popover-box.ui:42
+#, fuzzy
+#| msgid "Flip side"
+msgid "Flip"
+msgstr "옆면 뒤집기"
 
 #: ../share/ui/textpath-popover-box.ui:52
 #, fuzzy
@@ -45550,15 +45562,6 @@ msgstr "잘못된 바코드 유형: {}.{}"
 msgid "Barcode module is missing barcode class: {}.{}"
 msgstr "바코드 모듈에 바코드 클래스가 없습니다: {}.{}"
 
-#: ../share/extensions/clean_up_path.py:107
-#, python-brace-format
-msgid ""
-"{num_patheffect} selected elements have an\n"
-"                inkscape:path-effect applied. These elements will be\n"
-"                ignored to avoid confusing results. Apply Paths->Object\n"
-"                to path (Shift+Ctrl+C) and retry ."
-msgstr ""
-
 #: ../share/extensions/color_randomize.py:84
 msgid "Ignoring unusual opacity value: {}"
 msgstr "비정상적인 불투명도 값 무시: {}"
@@ -46092,19 +46095,9 @@ msgstr ""
 "\n"
 "슬라이드 {0!s}:"
 
-#: ../share/extensions/jessyink_summary.py:67
-#, python-brace-format
-msgid "{prefix}Layer name: {node.label}"
-msgstr "{prefix}레이어 이름: {node.label}"
-
 #: ../share/extensions/jessyink_summary.py:82
 msgid "{0}Transition {1}: {2} ({3!s} s)"
 msgstr "{0}트랜지션 {1}: {2} ({3!s} s)"
-
-#: ../share/extensions/jessyink_summary.py:88
-#, python-brace-format
-msgid "{prefix}Transition {transition}: {name}"
-msgstr "{prefix}전환 {transition}: {name}"
 
 #: ../share/extensions/jessyink_summary.py:95
 #, python-brace-format
@@ -46568,11 +46561,6 @@ msgstr "typst 컴파일 중 예외 상황이 발생했습니다: "
 msgid "No svg has been produced by compilation: "
 msgstr "컴파일로 SVG가 생성되지 않았습니다: "
 
-#: ../share/extensions/typst_formula.py:69
-#, python-brace-format
-msgid "Expected file name was: {svg_file}."
-msgstr "예상된 파일 이름은: {svg_file}."
-
 #: ../share/extensions/voronoi_diagram.py:163
 msgid "Please select objects!"
 msgstr "객체를 선택하십시오!"
@@ -46595,11 +46583,6 @@ msgid ""
 "You must to select some \"Slicer rectangles\" or other \"Layout groups\"."
 msgstr ""
 "일부 \"슬라이서 사각형\" 또는 기타 \"레이아웃 그룹\"을 선택해야 합니다."
-
-#: ../share/extensions/webslicer_create_group.py:50
-#, python-brace-format
-msgid "The element \"{key}\" is not in the Web Slicer layer"
-msgstr "\"{key}\" 요소가 웹 슬라이서 레이어에 없습니다"
 
 #: ../share/extensions/webslicer_export.py:44
 msgid "You must give a directory to export the slices."
@@ -54790,12 +54773,12 @@ msgid "The Inkscape Community"
 msgstr "Inkscape 커뮤니티"
 
 #: ../org.inkscape.Inkscape.appdata.xml.in:14
-#: ../org.inkscape.Inkscape.desktop.template:5
+#: ../org.inkscape.Inkscape.desktop.template:4
 msgid "Inkscape"
 msgstr "잉크스케이프"
 
 #: ../org.inkscape.Inkscape.appdata.xml.in:15
-#: ../org.inkscape.Inkscape.desktop.template:6
+#: ../org.inkscape.Inkscape.desktop.template:5
 msgid "Vector Graphics Editor"
 msgstr "벡터 그래픽 편집기"
 
@@ -55062,7 +55045,7 @@ msgstr "텍스트 줄-높이 설정이 훨씬 개선됨"
 #| "Variable fonts support (only if compiled with pango library version &gt;= "
 #| "1.41.1)"
 msgid ""
-"Variable fonts support (only if compiled with pango library version &gt;= "
+"Variable fonts support (only if compiled with pango library version >= "
 "1.41.1)"
 msgstr ""
 "가변 글꼴 지원 (pango 라이브러리 버전 &gt;= 1.41.1로 컴파일된 경우에만)"
@@ -55172,17 +55155,17 @@ msgstr "기여를 더 쉽게 하기 위해 Gitlab으로 마이그레이션"
 msgid "And many more bugfixes!"
 msgstr "및 더 많은 버그수정!"
 
-#: ../org.inkscape.Inkscape.desktop.template:8
+#: ../org.inkscape.Inkscape.desktop.template:7
 msgid "Create and edit Scalable Vector Graphics images"
 msgstr "확장 가능한 벡터 그래픽 이미지 만들기 및 편집"
 
-#: ../org.inkscape.Inkscape.desktop.template:9
+#: ../org.inkscape.Inkscape.desktop.template:8
 msgid "image;editor;vector;drawing;"
 msgstr ""
 "image;editor;vector;drawing;이미지;편집기;벡터;그리기;그림그리기;도면;도안;그"
 "림;사진;"
 
-#: ../org.inkscape.Inkscape.desktop.template:21
+#: ../org.inkscape.Inkscape.desktop.template:20
 msgid "Open a New Window"
 msgstr "새 창 열기"
 
@@ -55349,6 +55332,22 @@ msgstr "글꼴 높이의 절반"
 #: ../share/ui/units.xml:184
 msgid "Percentage"
 msgstr "백분율"
+
+#, python-brace-format
+#~ msgid "{prefix}Layer name: {node.label}"
+#~ msgstr "{prefix}레이어 이름: {node.label}"
+
+#, python-brace-format
+#~ msgid "{prefix}Transition {transition}: {name}"
+#~ msgstr "{prefix}전환 {transition}: {name}"
+
+#, python-brace-format
+#~ msgid "Expected file name was: {svg_file}."
+#~ msgstr "예상된 파일 이름은: {svg_file}."
+
+#, python-brace-format
+#~ msgid "The element \"{key}\" is not in the Web Slicer layer"
+#~ msgstr "\"{key}\" 요소가 웹 슬라이서 레이어에 없습니다"
 
 #, fuzzy
 #~| msgid "PDF 1.5"
@@ -56043,16 +56042,6 @@ msgstr "백분율"
 
 #~ msgid "No changes need to be saved."
 #~ msgstr "변경 사항을 저장할 필요가 없습니다."
-
-#, fuzzy
-#~| msgid "Offset (%)"
-#~ msgid "Start Offset (%)"
-#~ msgstr "오프셋 (%)"
-
-#, fuzzy
-#~| msgid "Flip side"
-#~ msgid "Flip"
-#~ msgstr "옆면 뒤집기"
 
 #~ msgid "Pills diagonal"
 #~ msgstr "둥근 모서리 직사각형 대각선"

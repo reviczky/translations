@@ -57,7 +57,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape 1.0\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-05-04 01:26+0000\n"
+"POT-Creation-Date: 2026-05-11 01:26+0000\n"
 "PO-Revision-Date: 2026-05-09 19:41+0000\n"
 "Last-Translator: Stephan Paternotte <stephan@paternottes.net>\n"
 "Language-Team: Dutch <https://translate.inkscape.org/projects/inkscape/"
@@ -14376,7 +14376,7 @@ msgid "Clean-up"
 msgstr "Opschonen"
 
 #: ../src/extension/internal/filter/paint.h:244
-#: ../src/live_effects/lpe-sketch.cpp:59 ../src/ui/tools/measure-tool.cpp:1436
+#: ../src/live_effects/lpe-sketch.cpp:59 ../src/ui/tools/measure-tool.cpp:1439
 #: ../src/ui/tools/measure-tool.h:76
 #: ../share/ui/dialog-measure-tool-settings.ui:206
 #: ../share/ui/dialog-measure-tool-settings.ui:340
@@ -35438,28 +35438,29 @@ msgid "<b>Select Segment</b> by clicking to measure against the baseline."
 msgstr ""
 "<b>Selecteer Segment</b> door te klikken om te meten t.o.v. de basislijn."
 
-#: ../src/ui/tools/measure-tool.cpp:1428
+#: ../src/ui/tools/measure-tool.cpp:1431
 msgid "Selected"
 msgstr "Geselecteerd"
 
-#: ../src/ui/tools/measure-tool.cpp:1428
+#: ../src/ui/tools/measure-tool.cpp:1431
 msgid "Not selected"
 msgstr "Niets geselecteerd"
 
-#: ../src/ui/tools/measure-tool.cpp:1434
+#: ../src/ui/tools/measure-tool.cpp:1437
+#, c++-format
 msgid "Sub Path {}"
 msgstr "Sub-pad {}"
 
-#: ../src/ui/tools/measure-tool.cpp:1438
+#: ../src/ui/tools/measure-tool.cpp:1441
 msgid "Press 'CTRL' to measure into group"
 msgstr "Druk op 'CTRL' om in de groep te meten"
 
-#: ../src/ui/tools/measure-tool.cpp:1716 ../src/ui/tools/measure-tool.cpp:1718
+#: ../src/ui/tools/measure-tool.cpp:1719 ../src/ui/tools/measure-tool.cpp:1721
 #, c-format
 msgid "Crossing %lu"
 msgstr "Kruising %lu"
 
-#: ../src/ui/tools/measure-tool.cpp:1934
+#: ../src/ui/tools/measure-tool.cpp:1937
 msgid ""
 "\n"
 "Intersection segments lengths:\n"
@@ -35467,7 +35468,7 @@ msgstr ""
 "\n"
 "Lengtes van snijsegmenten:\n"
 
-#: ../src/ui/tools/measure-tool.cpp:1946
+#: ../src/ui/tools/measure-tool.cpp:1949
 msgid ""
 "\n"
 "Info about the shape under the pointer:\n"
@@ -35475,7 +35476,7 @@ msgstr ""
 "\n"
 "Informatie over de vorm onder de aanwijzer:\n"
 
-#: ../src/ui/tools/measure-tool.cpp:1986
+#: ../src/ui/tools/measure-tool.cpp:1989
 msgid "The measurements have been copied to the clipboard"
 msgstr "De afmetingen zijn gekopieerd naar het klembord"
 
@@ -43108,11 +43109,23 @@ msgctxt "Swatch names"
 msgid "Show labels"
 msgstr "Labels weergeven"
 
+#: ../share/ui/textpath-popover-box.ui:22
+#, fuzzy
+#| msgid "Offset (%)"
+msgid "Start Offset (%)"
+msgstr "Afstand (%)"
+
 #
 # File: ../src/live_effects/lpe-tangent_to_curve.cpp, line: 104
 #: ../share/ui/textpath-popover-box.ui:30
 msgid "Adjust the startOffset attribute of the textPath"
 msgstr "Startpunt van tekstpad bijstellen"
+
+#: ../share/ui/textpath-popover-box.ui:42
+#, fuzzy
+#| msgid "Flip side"
+msgid "Flip"
+msgstr "Andere zijde"
 
 #: ../share/ui/textpath-popover-box.ui:52
 msgid "Set the side of the textPath to left"
@@ -44565,20 +44578,6 @@ msgstr "Ongeldig type streepjescode: {}.{}"
 msgid "Barcode module is missing barcode class: {}.{}"
 msgstr "Barcodemodule mist barcodeklasse: {}.{}"
 
-#: ../share/extensions/clean_up_path.py:107
-#, python-brace-format
-msgid ""
-"{num_patheffect} selected elements have an\n"
-"                inkscape:path-effect applied. These elements will be\n"
-"                ignored to avoid confusing results. Apply Paths->Object\n"
-"                to path (Shift+Ctrl+C) and retry ."
-msgstr ""
-"{num_patheffect} geselecteerde elementen hebben een\n"
-"                inkscape:pad-effect toegepast. Deze elementen worden\n"
-"                genegeerd om verwarrende resultaten te voorkomen.\n"
-"                Gebruik Paden->Object op pad (Shift+Ctrl+C) en probeer "
-"opnieuw ."
-
 #: ../share/extensions/color_randomize.py:84
 msgid "Ignoring unusual opacity value: {}"
 msgstr "Ongebruikelijke dekkingswaarde negeren: {}"
@@ -45150,19 +45149,9 @@ msgstr ""
 "\n"
 "Dia {0!s}:"
 
-#: ../share/extensions/jessyink_summary.py:67
-#, python-brace-format
-msgid "{prefix}Layer name: {node.label}"
-msgstr "{prefix}Naam van de laag: {node.label}"
-
 #: ../share/extensions/jessyink_summary.py:82
 msgid "{0}Transition {1}: {2} ({3!s} s)"
 msgstr "{0}Transitie {1}: {2} ({3!s} s)"
-
-#: ../share/extensions/jessyink_summary.py:88
-#, python-brace-format
-msgid "{prefix}Transition {transition}: {name}"
-msgstr "{prefix}Effect bij tonen {transition}: {name}"
 
 #: ../share/extensions/jessyink_summary.py:95
 #, python-brace-format
@@ -45639,11 +45628,6 @@ msgstr "Een uitzondering deed zich voor tijdens het samenstellen van typst: "
 msgid "No svg has been produced by compilation: "
 msgstr "Er is geen svg geproduceerd door compilatie: "
 
-#: ../share/extensions/typst_formula.py:69
-#, python-brace-format
-msgid "Expected file name was: {svg_file}."
-msgstr "De verwachte bestandsnaam was: {svg_file}."
-
 #: ../share/extensions/voronoi_diagram.py:163
 msgid "Please select objects!"
 msgstr "Selecteer objecten!"
@@ -45666,11 +45650,6 @@ msgid ""
 "You must to select some \"Slicer rectangles\" or other \"Layout groups\"."
 msgstr ""
 "Je moet enkele \"kniprechthoeken\" of andere \"Lay-outgroepen\" selecteren."
-
-#: ../share/extensions/webslicer_create_group.py:50
-#, python-brace-format
-msgid "The element \"{key}\" is not in the Web Slicer layer"
-msgstr "Het element \"{key}\" maakt geen deel uit van de Web Slicer laag"
 
 #: ../share/extensions/webslicer_export.py:44
 msgid "You must give a directory to export the slices."
@@ -45830,8 +45809,8 @@ msgstr "toevoegen van recht lijnstuk"
 #: ../share/extensions/clean_up_path.inx:24
 msgid "All parameters in user units (as defined in File->Document Properties)."
 msgstr ""
-"Alle parameters in gebruikerseenheden "
-"(zoals gedefinieerd in Bestand->Documenteigenschappen)."
+"Alle parameters in gebruikerseenheden (zoals gedefinieerd in Bestand-"
+">Documenteigenschappen)."
 
 #: ../share/extensions/clean_up_path.inx:27
 msgid "Information"
@@ -54039,12 +54018,12 @@ msgid "The Inkscape Community"
 msgstr "De Inkscape-gemeenschap"
 
 #: ../org.inkscape.Inkscape.appdata.xml.in:14
-#: ../org.inkscape.Inkscape.desktop.template:5
+#: ../org.inkscape.Inkscape.desktop.template:4
 msgid "Inkscape"
 msgstr "Inkscape"
 
 #: ../org.inkscape.Inkscape.appdata.xml.in:15
-#: ../org.inkscape.Inkscape.desktop.template:6
+#: ../org.inkscape.Inkscape.desktop.template:5
 msgid "Vector Graphics Editor"
 msgstr "Vector tekenprogramma"
 
@@ -54308,8 +54287,12 @@ msgid "Much improved text line-height settings"
 msgstr "Sterk verbeterde instellingen voor de hoogte van tekstregels"
 
 #: ../org.inkscape.Inkscape.appdata.xml.in:136
+#, fuzzy
+#| msgid ""
+#| "Variable fonts support (only if compiled with pango library version &gt;= "
+#| "1.41.1)"
 msgid ""
-"Variable fonts support (only if compiled with pango library version &gt;= "
+"Variable fonts support (only if compiled with pango library version >= "
 "1.41.1)"
 msgstr ""
 "Ondersteuning voor variabele lettertypen (alleen indien gecompileerd met "
@@ -54426,15 +54409,15 @@ msgstr "Migratie naar Gitlab om bijdragen makkelijker te maken"
 msgid "And many more bugfixes!"
 msgstr "En nog veel meer probleemoplossingen!"
 
-#: ../org.inkscape.Inkscape.desktop.template:8
+#: ../org.inkscape.Inkscape.desktop.template:7
 msgid "Create and edit Scalable Vector Graphics images"
 msgstr "Scalable Vector Graphics-afbeeldingen maken en bewerken"
 
-#: ../org.inkscape.Inkscape.desktop.template:9
+#: ../org.inkscape.Inkscape.desktop.template:8
 msgid "image;editor;vector;drawing;"
 msgstr "image;editor;vector;drawing;"
 
-#: ../org.inkscape.Inkscape.desktop.template:21
+#: ../org.inkscape.Inkscape.desktop.template:20
 msgid "Open a New Window"
 msgstr "Nieuw venster openen"
 
@@ -54627,6 +54610,35 @@ msgstr "Halve lettertypehoogte"
 #: ../share/ui/units.xml:184
 msgid "Percentage"
 msgstr "Percentage"
+
+#, python-brace-format
+#~ msgid ""
+#~ "{num_patheffect} selected elements have an\n"
+#~ "                inkscape:path-effect applied. These elements will be\n"
+#~ "                ignored to avoid confusing results. Apply Paths->Object\n"
+#~ "                to path (Shift+Ctrl+C) and retry ."
+#~ msgstr ""
+#~ "{num_patheffect} geselecteerde elementen hebben een\n"
+#~ "                inkscape:pad-effect toegepast. Deze elementen worden\n"
+#~ "                genegeerd om verwarrende resultaten te voorkomen.\n"
+#~ "                Gebruik Paden->Object op pad (Shift+Ctrl+C) en probeer "
+#~ "opnieuw ."
+
+#, python-brace-format
+#~ msgid "{prefix}Layer name: {node.label}"
+#~ msgstr "{prefix}Naam van de laag: {node.label}"
+
+#, python-brace-format
+#~ msgid "{prefix}Transition {transition}: {name}"
+#~ msgstr "{prefix}Effect bij tonen {transition}: {name}"
+
+#, python-brace-format
+#~ msgid "Expected file name was: {svg_file}."
+#~ msgstr "De verwachte bestandsnaam was: {svg_file}."
+
+#, python-brace-format
+#~ msgid "The element \"{key}\" is not in the Web Slicer layer"
+#~ msgstr "Het element \"{key}\" maakt geen deel uit van de Web Slicer laag"
 
 #~ msgid "PDF 1.7"
 #~ msgstr "PDF 1.7"
@@ -55318,16 +55330,6 @@ msgstr "Percentage"
 
 #~ msgid "No changes need to be saved."
 #~ msgstr "Er zijn geen wijzigingen die opgeslagen hoeven te worden."
-
-#, fuzzy
-#~| msgid "Offset (%)"
-#~ msgid "Start Offset (%)"
-#~ msgstr "Afstand (%)"
-
-#, fuzzy
-#~| msgid "Flip side"
-#~ msgid "Flip"
-#~ msgstr "Andere zijde"
 
 #~ msgid "Pills diagonal"
 #~ msgstr "Pillen diagonaal"

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-05-04 01:26+0000\n"
+"POT-Creation-Date: 2026-05-11 01:26+0000\n"
 "PO-Revision-Date: 2023-11-08 19:47+0900\n"
 "Last-Translator: PBS <pbs3141@gmail.com>\n"
 "Language: en_GB\n"
@@ -14676,7 +14676,7 @@ msgid "Clean-up"
 msgstr "Clean-up"
 
 #: ../src/extension/internal/filter/paint.h:244
-#: ../src/live_effects/lpe-sketch.cpp:59 ../src/ui/tools/measure-tool.cpp:1436
+#: ../src/live_effects/lpe-sketch.cpp:59 ../src/ui/tools/measure-tool.cpp:1439
 #: ../src/ui/tools/measure-tool.h:76
 #: ../share/ui/dialog-measure-tool-settings.ui:206
 #: ../share/ui/dialog-measure-tool-settings.ui:340
@@ -36337,30 +36337,30 @@ msgstr ""
 msgid "<b>Select Segment</b> by clicking to measure against the baseline."
 msgstr ""
 
-#: ../src/ui/tools/measure-tool.cpp:1428
+#: ../src/ui/tools/measure-tool.cpp:1431
 msgid "Selected"
 msgstr "Selected"
 
-#: ../src/ui/tools/measure-tool.cpp:1428
+#: ../src/ui/tools/measure-tool.cpp:1431
 msgid "Not selected"
 msgstr "Not selected"
 
-#: ../src/ui/tools/measure-tool.cpp:1434
-#, fuzzy
+#: ../src/ui/tools/measure-tool.cpp:1437
+#, fuzzy, c++-format
 #| msgid "Cut Path"
 msgid "Sub Path {}"
 msgstr "Cut Path"
 
-#: ../src/ui/tools/measure-tool.cpp:1438
+#: ../src/ui/tools/measure-tool.cpp:1441
 msgid "Press 'CTRL' to measure into group"
 msgstr "Press 'CTRL' to measure into group"
 
-#: ../src/ui/tools/measure-tool.cpp:1716 ../src/ui/tools/measure-tool.cpp:1718
+#: ../src/ui/tools/measure-tool.cpp:1719 ../src/ui/tools/measure-tool.cpp:1721
 #, c-format
 msgid "Crossing %lu"
 msgstr "Crossing %lu"
 
-#: ../src/ui/tools/measure-tool.cpp:1934
+#: ../src/ui/tools/measure-tool.cpp:1937
 #, fuzzy
 #| msgid "Maximum segment length:"
 msgid ""
@@ -36368,13 +36368,13 @@ msgid ""
 "Intersection segments lengths:\n"
 msgstr "Maximum segment length:"
 
-#: ../src/ui/tools/measure-tool.cpp:1946
+#: ../src/ui/tools/measure-tool.cpp:1949
 msgid ""
 "\n"
 "Info about the shape under the pointer:\n"
 msgstr ""
 
-#: ../src/ui/tools/measure-tool.cpp:1986
+#: ../src/ui/tools/measure-tool.cpp:1989
 msgid "The measurements have been copied to the clipboard"
 msgstr ""
 
@@ -44826,11 +44826,23 @@ msgctxt "Swatch names"
 msgid "Show labels"
 msgstr "Show colour labels"
 
+#: ../share/ui/textpath-popover-box.ui:22
+#, fuzzy
+#| msgid "Offset (%)"
+msgid "Start Offset (%)"
+msgstr "Offset (%)"
+
 #: ../share/ui/textpath-popover-box.ui:30
 #, fuzzy
 #| msgid "Adjust the point of attachment of the tangent"
 msgid "Adjust the startOffset attribute of the textPath"
 msgstr "Adjust the point of attachment of the tangent"
+
+#: ../share/ui/textpath-popover-box.ui:42
+#, fuzzy
+#| msgid "Flip side"
+msgid "Flip"
+msgstr "Flip side"
 
 #: ../share/ui/textpath-popover-box.ui:52
 #, fuzzy
@@ -46364,15 +46376,6 @@ msgstr "Invalid type of barcode: {}.{}"
 msgid "Barcode module is missing barcode class: {}.{}"
 msgstr "Barcode module is missing barcode class: {}.{}"
 
-#: ../share/extensions/clean_up_path.py:107
-#, python-brace-format
-msgid ""
-"{num_patheffect} selected elements have an\n"
-"                inkscape:path-effect applied. These elements will be\n"
-"                ignored to avoid confusing results. Apply Paths->Object\n"
-"                to path (Shift+Ctrl+C) and retry ."
-msgstr ""
-
 #: ../share/extensions/color_randomize.py:84
 msgid "Ignoring unusual opacity value: {}"
 msgstr "Ignoring unusual opacity value: {}"
@@ -46909,19 +46912,9 @@ msgstr ""
 "\n"
 "Slide {0!s}:"
 
-#: ../share/extensions/jessyink_summary.py:67
-#, python-brace-format
-msgid "{prefix}Layer name: {node.label}"
-msgstr "{prefix}Layer name: {node.label}"
-
 #: ../share/extensions/jessyink_summary.py:82
 msgid "{0}Transition {1}: {2} ({3!s} s)"
 msgstr "{0}Transition {1}: {2} ({3!s} s)"
-
-#: ../share/extensions/jessyink_summary.py:88
-#, python-brace-format
-msgid "{prefix}Transition {transition}: {name}"
-msgstr "{prefix}Transition {transition}: {name}"
 
 #: ../share/extensions/jessyink_summary.py:95
 #, python-brace-format
@@ -47390,11 +47383,6 @@ msgstr "An exception occurred during LaTeX compilation: "
 msgid "No svg has been produced by compilation: "
 msgstr ""
 
-#: ../share/extensions/typst_formula.py:69
-#, python-brace-format
-msgid "Expected file name was: {svg_file}."
-msgstr ""
-
 #: ../share/extensions/voronoi_diagram.py:163
 msgid "Please select objects!"
 msgstr "Please select objects!"
@@ -47417,11 +47405,6 @@ msgid ""
 "You must to select some \"Slicer rectangles\" or other \"Layout groups\"."
 msgstr ""
 "You must to select some \"Slicer rectangles\" or other \"Layout groups\"."
-
-#: ../share/extensions/webslicer_create_group.py:50
-#, python-brace-format
-msgid "The element \"{key}\" is not in the Web Slicer layer"
-msgstr "The element \"{key}\" is not in the Web Slicer layer"
 
 #: ../share/extensions/webslicer_export.py:44
 msgid "You must give a directory to export the slices."
@@ -55712,12 +55695,12 @@ msgid "The Inkscape Community"
 msgstr "The Inkscape Community"
 
 #: ../org.inkscape.Inkscape.appdata.xml.in:14
-#: ../org.inkscape.Inkscape.desktop.template:5
+#: ../org.inkscape.Inkscape.desktop.template:4
 msgid "Inkscape"
 msgstr "Inkscape"
 
 #: ../org.inkscape.Inkscape.appdata.xml.in:15
-#: ../org.inkscape.Inkscape.desktop.template:6
+#: ../org.inkscape.Inkscape.desktop.template:5
 msgid "Vector Graphics Editor"
 msgstr "Vector Graphics Editor"
 
@@ -55985,7 +55968,7 @@ msgstr "Much improved text line-height settings"
 #| "Variable fonts support (only if compiled with pango library version &gt;= "
 #| "1.41.1)"
 msgid ""
-"Variable fonts support (only if compiled with pango library version &gt;= "
+"Variable fonts support (only if compiled with pango library version >= "
 "1.41.1)"
 msgstr ""
 "Variable fonts support (only if compiled with pango library version &gt;= "
@@ -56096,15 +56079,15 @@ msgstr "Migration to Gitlab to make contribution easier"
 msgid "And many more bugfixes!"
 msgstr "And many more bugfixes!"
 
-#: ../org.inkscape.Inkscape.desktop.template:8
+#: ../org.inkscape.Inkscape.desktop.template:7
 msgid "Create and edit Scalable Vector Graphics images"
 msgstr "Create and edit Scalable Vector Graphics images"
 
-#: ../org.inkscape.Inkscape.desktop.template:9
+#: ../org.inkscape.Inkscape.desktop.template:8
 msgid "image;editor;vector;drawing;"
 msgstr "image;editor;vector;drawing;"
 
-#: ../org.inkscape.Inkscape.desktop.template:21
+#: ../org.inkscape.Inkscape.desktop.template:20
 msgid "Open a New Window"
 msgstr "Open a New Window"
 
@@ -56288,6 +56271,18 @@ msgstr "Half of font height"
 #: ../share/ui/units.xml:184
 msgid "Percentage"
 msgstr "Percentage"
+
+#, python-brace-format
+#~ msgid "{prefix}Layer name: {node.label}"
+#~ msgstr "{prefix}Layer name: {node.label}"
+
+#, python-brace-format
+#~ msgid "{prefix}Transition {transition}: {name}"
+#~ msgstr "{prefix}Transition {transition}: {name}"
+
+#, python-brace-format
+#~ msgid "The element \"{key}\" is not in the Web Slicer layer"
+#~ msgstr "The element \"{key}\" is not in the Web Slicer layer"
 
 #, fuzzy
 #~| msgid "PDF 1.5"
@@ -56989,16 +56984,6 @@ msgstr "Percentage"
 
 #~ msgid "No changes need to be saved."
 #~ msgstr "No changes need to be saved."
-
-#, fuzzy
-#~| msgid "Offset (%)"
-#~ msgid "Start Offset (%)"
-#~ msgstr "Offset (%)"
-
-#, fuzzy
-#~| msgid "Flip side"
-#~ msgid "Flip"
-#~ msgstr "Flip side"
 
 #, fuzzy
 #~| msgctxt "Font feature"

@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape 0.91\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-05-04 01:26+0000\n"
+"POT-Creation-Date: 2026-05-11 01:26+0000\n"
 "PO-Revision-Date: 2026-05-06 20:31+0000\n"
 "Last-Translator: Asier Saratsua Garmendia <asier.sarasua@gmail.com>\n"
 "Language-Team: Basque <https://translate.inkscape.org/projects/inkscape/"
@@ -14320,7 +14320,7 @@ msgid "Clean-up"
 msgstr "Garbiketa"
 
 #: ../src/extension/internal/filter/paint.h:244
-#: ../src/live_effects/lpe-sketch.cpp:59 ../src/ui/tools/measure-tool.cpp:1436
+#: ../src/live_effects/lpe-sketch.cpp:59 ../src/ui/tools/measure-tool.cpp:1439
 #: ../src/ui/tools/measure-tool.h:76
 #: ../share/ui/dialog-measure-tool-settings.ui:206
 #: ../share/ui/dialog-measure-tool-settings.ui:340
@@ -35205,28 +35205,29 @@ msgid "<b>Select Segment</b> by clicking to measure against the baseline."
 msgstr ""
 "<b>Hautatu segmentua</b> klik eginez oinarri-lerroaren aurka neurtzeko."
 
-#: ../src/ui/tools/measure-tool.cpp:1428
+#: ../src/ui/tools/measure-tool.cpp:1431
 msgid "Selected"
 msgstr "Hautatua"
 
-#: ../src/ui/tools/measure-tool.cpp:1428
+#: ../src/ui/tools/measure-tool.cpp:1431
 msgid "Not selected"
 msgstr "Hautatu gabea"
 
-#: ../src/ui/tools/measure-tool.cpp:1434
+#: ../src/ui/tools/measure-tool.cpp:1437
+#, c++-format
 msgid "Sub Path {}"
 msgstr "{} azpibidea"
 
-#: ../src/ui/tools/measure-tool.cpp:1438
+#: ../src/ui/tools/measure-tool.cpp:1441
 msgid "Press 'CTRL' to measure into group"
 msgstr "Sakatu 'Ctrl' taldearen barruan neurtzeko"
 
-#: ../src/ui/tools/measure-tool.cpp:1716 ../src/ui/tools/measure-tool.cpp:1718
+#: ../src/ui/tools/measure-tool.cpp:1719 ../src/ui/tools/measure-tool.cpp:1721
 #, c-format
 msgid "Crossing %lu"
 msgstr "%lu gurutzatzen"
 
-#: ../src/ui/tools/measure-tool.cpp:1934
+#: ../src/ui/tools/measure-tool.cpp:1937
 msgid ""
 "\n"
 "Intersection segments lengths:\n"
@@ -35234,7 +35235,7 @@ msgstr ""
 "\n"
 "Segmentu-luzeren elkargunea:\n"
 
-#: ../src/ui/tools/measure-tool.cpp:1946
+#: ../src/ui/tools/measure-tool.cpp:1949
 msgid ""
 "\n"
 "Info about the shape under the pointer:\n"
@@ -35242,7 +35243,7 @@ msgstr ""
 "\n"
 "Erakuslearen azpiko formari buruzko informazioa:\n"
 
-#: ../src/ui/tools/measure-tool.cpp:1986
+#: ../src/ui/tools/measure-tool.cpp:1989
 msgid "The measurements have been copied to the clipboard"
 msgstr "Neurketak arbelean kopiatu dira"
 
@@ -42858,9 +42859,21 @@ msgctxt "Swatch names"
 msgid "Show labels"
 msgstr "Erakutsi etiketak"
 
+#: ../share/ui/textpath-popover-box.ui:22
+#, fuzzy
+#| msgid "Offset (%)"
+msgid "Start Offset (%)"
+msgstr "Desplazamendua (%)"
+
 #: ../share/ui/textpath-popover-box.ui:30
 msgid "Adjust the startOffset attribute of the textPath"
 msgstr "Doitu testu-bidearen hasierako desplazamenduaren atributua"
+
+#: ../share/ui/textpath-popover-box.ui:42
+#, fuzzy
+#| msgid "Flip side"
+msgid "Flip"
+msgstr "Irauli aldea"
 
 #: ../share/ui/textpath-popover-box.ui:52
 msgid "Set the side of the textPath to left"
@@ -44298,19 +44311,6 @@ msgstr "Barra-kode mota baliogabea: {}.{}"
 msgid "Barcode module is missing barcode class: {}.{}"
 msgstr "Barra-kodeen moduluak barra-kode klasea falta du: {}.{}"
 
-#: ../share/extensions/clean_up_path.py:107
-#, python-brace-format
-msgid ""
-"{num_patheffect} selected elements have an\n"
-"                inkscape:path-effect applied. These elements will be\n"
-"                ignored to avoid confusing results. Apply Paths->Object\n"
-"                to path (Shift+Ctrl+C) and retry ."
-msgstr ""
-"{num_patheffect} hautatutako elementuek inkscape:path-effect\n"
-"                dute aplikatuta. Elementu horiei ez ikusiarena\n"
-"                egingo zaie emaitzak nahastea eragozteko. Aplikatu\n"
-"                'Bideak->Objektua bide' (Shift+Ctrl+C) eta saiatu berriro."
-
 #: ../share/extensions/color_randomize.py:84
 msgid "Ignoring unusual opacity value: {}"
 msgstr "Opakutasun-balio arraroari ez ikusiarena egiten: {}"
@@ -44859,19 +44859,9 @@ msgstr ""
 "\n"
 "{0!s}. diapositiba:"
 
-#: ../share/extensions/jessyink_summary.py:67
-#, python-brace-format
-msgid "{prefix}Layer name: {node.label}"
-msgstr "{prefix}Geruza-izena: {node.label}"
-
 #: ../share/extensions/jessyink_summary.py:82
 msgid "{0}Transition {1}: {2} ({3!s} s)"
 msgstr "{0}{1} trantsizioa: {2} ({3!s} s)"
-
-#: ../share/extensions/jessyink_summary.py:88
-#, python-brace-format
-msgid "{prefix}Transition {transition}: {name}"
-msgstr "{prefix}{transition} trantsizioa: {name}"
 
 #: ../share/extensions/jessyink_summary.py:95
 #, python-brace-format
@@ -45347,11 +45337,6 @@ msgstr "Salbuespena gertatu da typst konpilazioan: "
 msgid "No svg has been produced by compilation: "
 msgstr "Konpilazioak ez du SVGrik ekoiztu: "
 
-#: ../share/extensions/typst_formula.py:69
-#, python-brace-format
-msgid "Expected file name was: {svg_file}."
-msgstr "Honako fitxategi-izena espero zen: {svg_file}."
-
 #: ../share/extensions/voronoi_diagram.py:163
 msgid "Please select objects!"
 msgstr "Hautatu objektuak"
@@ -45374,11 +45359,6 @@ msgid ""
 "You must to select some \"Slicer rectangles\" or other \"Layout groups\"."
 msgstr ""
 "'Laukizuzen zatitzaile' edo beste 'Geruzen taldeak' bat hautatu behar duzu."
-
-#: ../share/extensions/webslicer_create_group.py:50
-#, python-brace-format
-msgid "The element \"{key}\" is not in the Web Slicer layer"
-msgstr "\"{key}\" elementua ez dago web-xerratzailea den geruzan"
 
 #: ../share/extensions/webslicer_export.py:44
 msgid "You must give a directory to export the slices."
@@ -45536,8 +45516,8 @@ msgstr "marra zuzeneko segmentua gehitzen"
 #: ../share/extensions/clean_up_path.inx:24
 msgid "All parameters in user units (as defined in File->Document Properties)."
 msgstr ""
-"Parametro guztiak erabiltzaile-unitatetan "
-"('Fitxategia->Dokumentu-propietateak' aukeran definitu den moduan)."
+"Parametro guztiak erabiltzaile-unitatetan ('Fitxategia->Dokumentu-"
+"propietateak' aukeran definitu den moduan)."
 
 #: ../share/extensions/clean_up_path.inx:27
 msgid "Information"
@@ -53724,12 +53704,12 @@ msgid "The Inkscape Community"
 msgstr "Inkscape komunitatea"
 
 #: ../org.inkscape.Inkscape.appdata.xml.in:14
-#: ../org.inkscape.Inkscape.desktop.template:5
+#: ../org.inkscape.Inkscape.desktop.template:4
 msgid "Inkscape"
 msgstr "Inkscape"
 
 #: ../org.inkscape.Inkscape.appdata.xml.in:15
-#: ../org.inkscape.Inkscape.desktop.template:6
+#: ../org.inkscape.Inkscape.desktop.template:5
 msgid "Vector Graphics Editor"
 msgstr "Grafiko bektorialen editorea"
 
@@ -53994,8 +53974,12 @@ msgid "Much improved text line-height settings"
 msgstr "Testuen lerro-altuera ezartzeko aukera hobeak"
 
 #: ../org.inkscape.Inkscape.appdata.xml.in:136
+#, fuzzy
+#| msgid ""
+#| "Variable fonts support (only if compiled with pango library version &gt;= "
+#| "1.41.1)"
 msgid ""
-"Variable fonts support (only if compiled with pango library version &gt;= "
+"Variable fonts support (only if compiled with pango library version >= "
 "1.41.1)"
 msgstr ""
 "Letra-tipo aldakorren euskarria (pango liburutegiaren >= 1.41.1 "
@@ -54109,15 +54093,15 @@ msgstr "GitLab-era migratu da kodea, ekarpenak errazteko"
 msgid "And many more bugfixes!"
 msgstr "Eta akatsen konponketa gehiago!"
 
-#: ../org.inkscape.Inkscape.desktop.template:8
+#: ../org.inkscape.Inkscape.desktop.template:7
 msgid "Create and edit Scalable Vector Graphics images"
 msgstr "Sortu eta editatu Grafiko Bektorial Eskalakor (SVG) formatuko irudiak"
 
-#: ../org.inkscape.Inkscape.desktop.template:9
+#: ../org.inkscape.Inkscape.desktop.template:8
 msgid "image;editor;vector;drawing;"
 msgstr "irudia;editorea;bektoriala;marrazkia;"
 
-#: ../org.inkscape.Inkscape.desktop.template:21
+#: ../org.inkscape.Inkscape.desktop.template:20
 msgid "Open a New Window"
 msgstr "Ireki leiho berria"
 
@@ -54306,6 +54290,34 @@ msgstr "Letra-altueraren erdia"
 #: ../share/ui/units.xml:184
 msgid "Percentage"
 msgstr "Ehunekoa"
+
+#, python-brace-format
+#~ msgid ""
+#~ "{num_patheffect} selected elements have an\n"
+#~ "                inkscape:path-effect applied. These elements will be\n"
+#~ "                ignored to avoid confusing results. Apply Paths->Object\n"
+#~ "                to path (Shift+Ctrl+C) and retry ."
+#~ msgstr ""
+#~ "{num_patheffect} hautatutako elementuek inkscape:path-effect\n"
+#~ "                dute aplikatuta. Elementu horiei ez ikusiarena\n"
+#~ "                egingo zaie emaitzak nahastea eragozteko. Aplikatu\n"
+#~ "                'Bideak->Objektua bide' (Shift+Ctrl+C) eta saiatu berriro."
+
+#, python-brace-format
+#~ msgid "{prefix}Layer name: {node.label}"
+#~ msgstr "{prefix}Geruza-izena: {node.label}"
+
+#, python-brace-format
+#~ msgid "{prefix}Transition {transition}: {name}"
+#~ msgstr "{prefix}{transition} trantsizioa: {name}"
+
+#, python-brace-format
+#~ msgid "Expected file name was: {svg_file}."
+#~ msgstr "Honako fitxategi-izena espero zen: {svg_file}."
+
+#, python-brace-format
+#~ msgid "The element \"{key}\" is not in the Web Slicer layer"
+#~ msgstr "\"{key}\" elementua ez dago web-xerratzailea den geruzan"
 
 #~ msgid "PDF 1.7"
 #~ msgstr "PDF 1.7"
@@ -55001,16 +55013,6 @@ msgstr "Ehunekoa"
 
 #~ msgid "No changes need to be saved."
 #~ msgstr "Ez dago gordetzeko aldaketarik."
-
-#, fuzzy
-#~| msgid "Offset (%)"
-#~ msgid "Start Offset (%)"
-#~ msgstr "Desplazamendua (%)"
-
-#, fuzzy
-#~| msgid "Flip side"
-#~ msgid "Flip"
-#~ msgstr "Irauli aldea"
 
 #, fuzzy
 #~| msgctxt "Font feature"
