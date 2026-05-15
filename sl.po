@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Inkscape master\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
 "POT-Creation-Date: 2026-05-11 01:26+0000\n"
-"PO-Revision-Date: 2026-05-15 21:45+0000\n"
+"PO-Revision-Date: 2026-05-16 00:08+0000\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian <https://translate.inkscape.org/projects/inkscape/"
 "master/inkscape/sl/>\n"
@@ -6203,6 +6203,9 @@ msgid ""
 "successor(s) meet at an angle smaller than this, it's a corner; default is "
 "100. "
 msgstr ""
+"corner-threshold <kot-v-stopinjah>: če se slikovna točka, njen(i) predhodnik"
+"(i) in njen(i) naslednik(i) srečajo pod kotom, manjšem od podanega, gre za "
+"oglišče; privzeta vrednost je 100. "
 
 #: ../src/3rdparty/autotrace/include/autotrace/autotrace.h:149
 msgid ""
@@ -6235,6 +6238,8 @@ msgid ""
 "remove-adjacent-corners: remove corners that are adjacent; default doesn't "
 "remove."
 msgstr ""
+"remove-adjacent-corners: odstrani oglišča, ki so soležna; privzeto jih ne "
+"odstrani."
 
 #: ../src/3rdparty/autotrace/include/autotrace/autotrace.h:176
 msgid ""
@@ -6249,10 +6254,11 @@ msgstr ""
 #: ../src/3rdparty/autotrace/include/autotrace/autotrace.h:186
 msgid "despeckle-tightness <real>: 0.0..8.0; default is 2.0. "
 msgstr ""
+"despeckle-tightness <realno-število>: 0,0..8,0; privzeta vrednost je 2,0. "
 
 #: ../src/3rdparty/autotrace/include/autotrace/autotrace.h:190
 msgid "noise-removal <real>: 1.0..0.0; default is 0.99. "
-msgstr "noise-removal <realno št.>: 1,0..0,0; privzeta vrednost je 0,99. "
+msgstr "noise-removal <realno-število>: 1,0..0,0; privzeta vrednost je 0,99. "
 
 #: ../src/3rdparty/autotrace/include/autotrace/autotrace.h:194
 msgid "centerline: trace a character's centerline, rather than its outline. "
@@ -8958,7 +8964,6 @@ msgid "Flip vertically"
 msgstr "Prevrni navpično"
 
 #: ../src/actions/actions-object.cpp:454
-#, fuzzy
 msgctxt "Undo"
 msgid "Turn stars upright"
 msgstr "Obrni zvezde navzgor"
@@ -9176,14 +9181,10 @@ msgid "Flip selected objects vertically"
 msgstr "Navpično prevrni izbrane predmete"
 
 #: ../src/actions/actions-object.cpp:540
-#, fuzzy
-#| msgid "Create stars and polygons"
 msgid "Turn Stars/Polygons Upright"
 msgstr "Obrni zvezde/mnogokotnike navzgor"
 
 #: ../src/actions/actions-object.cpp:540
-#, fuzzy
-#| msgid "Create stars and polygons"
 msgid "Turn stars and polygons upright"
 msgstr "Obrni zvezde in mnogokotnike navzgor"
 
@@ -30304,10 +30305,8 @@ msgstr ""
 "Polmer krožnega območja okoli kazalca miške v načinu rentgenskih žarkov"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2959
-#, fuzzy
-#| msgid "Display mode"
 msgid "Outline display mode"
-msgstr "Način prikaza"
+msgstr "Način prikaza orisa"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2960
 #: ../src/ui/dialog/inkscape-preferences.cpp:2961
@@ -30323,13 +30322,13 @@ msgstr "Izbere barvo predmetov v načinu prikaza orisa."
 #, fuzzy
 #| msgid "Grid color:"
 msgid "Clips color:"
-msgstr "Barva mreže:"
+msgstr "Barva izrezkov/posnetkov:"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2963
 #, fuzzy
 #| msgid "Defines the color of the light source"
 msgid "Selects the color of the clips in Outline display mode"
-msgstr "Določa barvo svetlobnega vira"
+msgstr "Določa barvo posnetkov/izrezkov v orisnem načinu prikaza"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2964
 #: ../src/ui/dialog/inkscape-preferences.cpp:2965
@@ -30337,10 +30336,8 @@ msgid "Masks color:"
 msgstr "Barva mask:"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2965
-#, fuzzy
-#| msgid "Render part of the canvas in outline mode"
 msgid "Selects the color of the masks in Outline display mode"
-msgstr "Upodobi del platna v orisnem načinu"
+msgstr "Izbere barvo mask v orisnem načinu prikaza"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2969
 msgid "Outline overlay opacity:"
@@ -30854,12 +30851,14 @@ msgstr ""
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:3210
 #: ../src/ui/dialog/inkscape-preferences.cpp:3211
+#, fuzzy
 msgid "Outline mode wireframe color:"
-msgstr ""
+msgstr "Barva žičnega modela orisnega načina:"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:3211
+#, fuzzy
 msgid "Selects the color of the image wireframe in Outline display mode"
-msgstr ""
+msgstr "Izbere barvo slikovnega žičnega modela v orisnem načinu prikaza"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:3213
 msgid "Imported Images"
@@ -31632,7 +31631,7 @@ msgstr "Spremeni pot"
 #, fuzzy
 #| msgid "line midpoint"
 msgid "Polyline points"
-msgstr "Vmesna točka črte"
+msgstr "Točke mnogočrte"
 
 #: ../src/ui/dialog/object-attributes.cpp:1992
 #: ../src/ui/dialog/object-attributes.cpp:2015
@@ -31640,7 +31639,7 @@ msgstr "Vmesna točka črte"
 #| msgid "Change isolation"
 msgctxt "Undo"
 msgid "Change polyline"
-msgstr "Spremeni izolacijo"
+msgstr "Spremeni mnogočrto"
 
 #: ../src/ui/dialog/object-attributes.cpp:2000
 msgid "Polygon points"
@@ -35050,20 +35049,20 @@ msgid "Add global measure line"
 msgstr "Dodaj globalno merilno črto"
 
 #: ../src/ui/tools/measure-tool.cpp:1362
-#, fuzzy
-#| msgid "<b>No paths</b> to reverse in the selection."
 msgid "<b>Select Angle</b> to measure against the baseline."
-msgstr "V izbiri <b>ni poti</b>, ki bi jih lahko obrnil."
+msgstr "<b>Izberi kot</b>: za merjenje glede na osnovnico."
 
 #: ../src/ui/tools/measure-tool.cpp:1396
 msgid ""
 "<b>Select Curve</b> by clicking or SHIFT+click to select just the one "
 "segment."
 msgstr ""
+"<b>Izberi krivuljo</b>: s klikom ali DVIGALKO+klikom za izbor samo enega "
+"odseka."
 
 #: ../src/ui/tools/measure-tool.cpp:1398
 msgid "<b>Select Segment</b> by clicking to measure against the baseline."
-msgstr ""
+msgstr "<b>Izberi odsek</b>: s klikom za merjenje glede na osnovnico."
 
 #: ../src/ui/tools/measure-tool.cpp:1431
 msgid "Selected"
@@ -35642,14 +35641,13 @@ msgid "Move the objects even if the mouse is not over the selected object."
 msgstr "Premakni predmete, tudi če miška ni nad izbranim predmetom."
 
 #: ../src/ui/tools/shortcuts.cpp:26
-#, fuzzy
-#| msgid "Open Objects"
 msgid "Scale Objects"
-msgstr "Odpri pogovorno okno Predmeti"
+msgstr "Spremeni velikost predmetov"
 
 #: ../src/ui/tools/shortcuts.cpp:26
 msgid "Resize or scale selected objects without using the scaling handles."
 msgstr ""
+"Spremeni velikost ali skalira izbrane predmete brez rabe ročic za skaliranje."
 
 #: ../src/ui/tools/shortcuts.cpp:27
 msgid "Rotate Objects"
@@ -38562,8 +38560,8 @@ msgid ""
 "to adjust lightness"
 msgstr ""
 "Prilagajanje <b>odtenka</b>: je bilo %.3g, zdaj je <b>%.3g</b> (razl. %.3g); "
-"s <b>krmilko</b> prilagodite nasičenost, z <b>dvigalko</b> prilagodite alfo, "
-"brez spremenilnih tipk prilagodite svetlost."
+"s <b>krmilko</b> prilagodite nasičenost, z <b>izmenjalko</b> prilagodite "
+"alfo, s <b>krmilko</b> prilagodite svetlost."
 
 #: ../src/ui/widget/selected-style.cpp:1167
 #: ../src/ui/widget/selected-style.cpp:1179
@@ -41208,7 +41206,6 @@ msgstr ""
 "                "
 
 #: ../share/ui/object-attributes.glade:313 ../share/ui/toolbar-star.ui:188
-#, fuzzy
 msgid "Turn star or polygon upright"
 msgstr "Obrnite zvezdo ali mnogokotnik navzgor"
 
@@ -42753,8 +42750,6 @@ msgstr ""
 "Prilagodi atribut začetnega odmika (startOffset) besedilne poti (textPath)"
 
 #: ../share/ui/textpath-popover-box.ui:42
-#, fuzzy
-#| msgid "Flip side"
 msgid "Flip"
 msgstr "Prevrni"
 
@@ -45315,22 +45310,12 @@ msgid "Clean up path"
 msgstr "Počisti pot"
 
 #: ../share/extensions/clean_up_path.inx:8
-#, fuzzy
-#| msgid ""
-#| "\n"
-#| "Clean up path by removing duplicate nodes and joining close nodes from "
-#| "selected paths.\n"
-#| "\n"
-#| "            "
 msgid ""
 "Clean up path by removing duplicate nodes and joining close nodes from "
 "selected paths."
 msgstr ""
-"\n"
-"Očistite pot tako, da odstranite podvojena vozlišča in združite bližnja "
-"vozlišča iz izbranih poti.\n"
-"\n"
-"            "
+"Počistite pot tako, da odstranite podvojena vozlišča in združite bližnja "
+"vozlišča iz izbranih poti."
 
 #: ../share/extensions/clean_up_path.inx:10
 msgid ""
@@ -45381,34 +45366,16 @@ msgid "adding straight line segment"
 msgstr "dodajanje odseka ravne črte"
 
 #: ../share/extensions/clean_up_path.inx:24
-#, fuzzy
-#| msgid ""
-#| "\n"
-#| "Unit as defined in document (File->Document Properties).\n"
-#| "            "
 msgid "All parameters in user units (as defined in File->Document Properties)."
 msgstr ""
-"\n"
-"Enota, kot je določena v dokumentu (Datoteka > Lastnosti dokumenta).\n"
-"            "
+"Vsi parametri v uporabniško določenih enotah "
+"(kot je določeno pod Datoteka > Lastnosti dokumenta)."
 
 #: ../share/extensions/clean_up_path.inx:27
 msgid "Information"
 msgstr "Podatki"
 
 #: ../share/extensions/clean_up_path.inx:28
-#, fuzzy
-#| msgid ""
-#| "\n"
-#| "Originally created to clean up paths for cutters/plotters by removing "
-#| "excessive nodes or small gaps.\n"
-#| "\n"
-#| "True duplicate nodes (exact same coordinates) and subpaths with zero "
-#| "length will always be removed.\n"
-#| "To join paths, make sure that the paths to consider are already combined "
-#| "(subpath of the same path).\n"
-#| "To combine paths, select them and press Ctrl+K. \n"
-#| "            "
 msgid ""
 "Intended to clean up paths for cutters/plotters by removing excessive nodes "
 "or small gaps.\n"
@@ -45419,7 +45386,6 @@ msgid ""
 "(subpath of the same path).\n"
 "To combine paths, select them and click Path->Combine."
 msgstr ""
-"\n"
 "Prvotno ustvarjeno za čiščenje poti za rezalnike / risalnike z odstranitvijo "
 "odvečnih vozlišč ali majhnih vrzeli.\n"
 "\n"
@@ -45427,9 +45393,7 @@ msgstr ""
 "ničelno dolžino bodo vedno odstranjeni.\n"
 "Če želite združiti poti, se prepričajte, da so poti, ki jih je treba "
 "upoštevati, že združene (podpot iste poti).\n"
-"Če želite združiti poti, jih izberite in pritisnite kombinacijo tipk "
-"krmilka+K. \n"
-"            "
+"Če želite združiti poti, jih izberite in kliknite Pot > Združi."
 
 #: ../share/extensions/color_blackandwhite.inx:3
 msgid "Black and White"
@@ -48984,14 +48948,10 @@ msgid "Windows-1252"
 msgstr "Windows-1252"
 
 #: ../share/extensions/mojibake.inx:11 ../share/extensions/mojibake.inx:18
-#, fuzzy
-#| msgid "RGB"
 msgid "GBK"
-msgstr "RGB"
+msgstr "GBK"
 
 #: ../share/extensions/mojibake.inx:13
-#, fuzzy
-#| msgid "Character encoding:"
 msgid "Target encoding:"
 msgstr "Ciljna kodna tabela:"
 
