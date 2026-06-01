@@ -22,7 +22,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-05-25 01:26+0000\n"
+"POT-Creation-Date: 2026-06-01 01:28+0000\n"
 "PO-Revision-Date: 2025-12-15 02:55+0000\n"
 "Last-Translator: WimPum <n1v0x.5127e@gmail.com>\n"
 "Language-Team: Japanese <https://translate.inkscape.org/projects/inkscape/"
@@ -8085,7 +8085,7 @@ msgstr "SVG 2 仕様書"
 
 #. TRANSLATORS: 'en' is an ISO 639-1 language code.
 #. Replace with language code for your language, i.e. the name of your .po file
-#: ../src/actions/actions-help-url.cpp:136 ../src/file.cpp:516
+#: ../src/actions/actions-help-url.cpp:136 ../src/file.cpp:523
 #: ../src/io/resource.cpp:182 ../src/io/resource.cpp:187
 msgid "en"
 msgstr "en"
@@ -16113,11 +16113,11 @@ msgstr "閉じる(_C)"
 msgid "_Apply"
 msgstr "適用(_A)"
 
-#: ../src/extension/prefdialog/prefdialog.cpp:212
+#: ../src/extension/prefdialog/prefdialog.cpp:209
 msgid "Live preview"
 msgstr "ライブプレビュー"
 
-#: ../src/extension/prefdialog/prefdialog.cpp:212
+#: ../src/extension/prefdialog/prefdialog.cpp:209
 msgid "Is the effect previewed live on canvas?"
 msgstr "キャンバス上でのエフェクトのライブプレビューを有効にしますか?"
 
@@ -16133,51 +16133,41 @@ msgstr ""
 msgid "Other"
 msgstr "その他"
 
-#: ../src/file.cpp:131
+#: ../src/file.cpp:132
 msgid "Document not saved yet.  Cannot revert."
 msgstr "ドキュメントが保存されていません。復帰できません。"
 
-#: ../src/file.cpp:137
+#: ../src/file.cpp:138
 msgid "Changes will be lost! Are you sure you want to reload document %1?"
 msgstr "変更は失われます! 本当に %1 を読み込み直しますか?"
 
-#: ../src/file.cpp:151
+#: ../src/file.cpp:152
 msgid "Document reverted."
 msgstr "ドキュメントを復帰しました。"
 
-#: ../src/file.cpp:153
+#: ../src/file.cpp:154
 msgid "Document not reverted."
 msgstr "ドキュメントは復帰されませんでした。"
 
-#: ../src/file.cpp:189
-#, c-format
-msgid ""
-"No Inkscape extension found to save document (%s).  This may have been "
-"caused by an unknown or missing filename extension."
-msgstr ""
-"ドキュメント (%s) を保存するための Inkscape エクステンションが見つかりません"
-"でした。これは、ファイル名拡張子が不明または欠落していることが原因の可能性が"
-"あります。"
-
-#: ../src/file.cpp:190 ../src/file.cpp:195 ../src/file.cpp:200
-#: ../src/file.cpp:204 ../src/file.cpp:208 ../src/file.cpp:217
-#: ../src/file.cpp:223
-msgid "Document not saved."
-msgstr "ドキュメントは保存されません。"
-
-#: ../src/file.cpp:194
+#: ../src/file.cpp:190
 #, c-format
 msgid ""
 "File %s is write protected. Please remove write protection and try again."
 msgstr ""
 "ファイル %s は書き込み禁止になっています。書き込み禁止を解除してください。"
 
-#: ../src/file.cpp:199 ../src/file.cpp:222
+#: ../src/file.cpp:191 ../src/file.cpp:196 ../src/file.cpp:200
+#: ../src/file.cpp:204 ../src/file.cpp:213 ../src/file.cpp:219
+#: ../src/file.cpp:353
+msgid "Document not saved."
+msgstr "ドキュメントは保存されません。"
+
+#: ../src/file.cpp:195 ../src/file.cpp:218
 #, c-format
 msgid "File %s could not be saved."
 msgstr "ファイル %s を保存できませんでした。"
 
-#: ../src/file.cpp:207
+#: ../src/file.cpp:203
 #, c-format
 msgid ""
 "File could not be saved:\n"
@@ -16186,7 +16176,7 @@ msgstr ""
 "ファイルを保存できませんでした:\n"
 "ID '%s' のオブジェクトが見つかりません。"
 
-#: ../src/file.cpp:214
+#: ../src/file.cpp:210
 #, c-format
 msgid ""
 "File %s could not be saved.\n"
@@ -16199,39 +16189,49 @@ msgstr ""
 "外部エクステンションから下記の追加情報が返されました:\n"
 "'%s'"
 
-#: ../src/file.cpp:244 ../src/file.cpp:246
+#: ../src/file.cpp:240 ../src/file.cpp:242
 msgid "Document saved."
 msgstr "ドキュメントを保存しました。"
 
-#: ../src/file.cpp:287 ../src/ui/dialog/inkscape-preferences.cpp:2368
+#: ../src/file.cpp:300 ../src/ui/dialog/inkscape-preferences.cpp:2368
 msgid "drawing"
 msgstr "描画"
 
-#: ../src/file.cpp:301
+#: ../src/file.cpp:322
 msgid "Select file to save a copy to"
 msgstr "コピーの保存先の選択"
 
-#: ../src/file.cpp:302
+#: ../src/file.cpp:323
 msgid "Select file to save to"
 msgstr "ファイルの保存先の選択"
 
-#: ../src/file.cpp:398
+#: ../src/file.cpp:352
+#, c-format
+msgid ""
+"No Inkscape extension found to save document (%s).  This may have been "
+"caused by an unknown or missing filename extension."
+msgstr ""
+"ドキュメント (%s) を保存するための Inkscape エクステンションが見つかりません"
+"でした。これは、ファイル名拡張子が不明または欠落していることが原因の可能性が"
+"あります。"
+
+#: ../src/file.cpp:405
 msgid "Saving document..."
 msgstr "ドキュメントを保存しています..."
 
-#: ../src/file.cpp:650 ../src/inkscape-application.cpp:802
+#: ../src/file.cpp:657 ../src/inkscape-application.cpp:802
 #, c-format
 msgid "Failed to load the requested file %s"
 msgstr "要求されたファイル %s の読み込みに失敗しました"
 
-#: ../src/file.cpp:669
+#: ../src/file.cpp:676
 #, fuzzy
 #| msgid "Import Pages"
 msgctxt "Undo"
 msgid "Import Pages"
 msgstr "ページをインポート"
 
-#: ../src/file.cpp:708
+#: ../src/file.cpp:715
 #, fuzzy
 #| msgid "Import"
 msgctxt "Undo"

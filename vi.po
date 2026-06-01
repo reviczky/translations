@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-05-25 01:26+0000\n"
+"POT-Creation-Date: 2026-06-01 01:28+0000\n"
 "PO-Revision-Date: 2026-02-07 23:29+0000\n"
 "Last-Translator: Hoang Tran <hoangduytran1960@googlemail.com>\n"
 "Language-Team: Vietnamese <https://translate.inkscape.org/projects/inkscape/"
@@ -8205,7 +8205,7 @@ msgstr "Đặc Tả Kỹ Thuật SVG 2"
 # TRANSLATORS: 'en' is an ISO 639-1 language code.
 #. TRANSLATORS: 'en' is an ISO 639-1 language code.
 #. Replace with language code for your language, i.e. the name of your .po file
-#: ../src/actions/actions-help-url.cpp:136 ../src/file.cpp:516
+#: ../src/actions/actions-help-url.cpp:136 ../src/file.cpp:523
 #: ../src/io/resource.cpp:182 ../src/io/resource.cpp:187
 msgid "en"
 msgstr "vn"
@@ -16396,11 +16396,11 @@ msgstr "Đóng"
 msgid "_Apply"
 msgstr "Áp dụng"
 
-#: ../src/extension/prefdialog/prefdialog.cpp:212
+#: ../src/extension/prefdialog/prefdialog.cpp:209
 msgid "Live preview"
 msgstr "Duyệt thảo trực tiếp"
 
-#: ../src/extension/prefdialog/prefdialog.cpp:212
+#: ../src/extension/prefdialog/prefdialog.cpp:209
 msgid "Is the effect previewed live on canvas?"
 msgstr "Hiệu ứng có được duyệt thảo trực tuyến trên khung vẽ hay không?"
 
@@ -16416,42 +16416,24 @@ msgstr ""
 msgid "Other"
 msgstr "Cái Khác"
 
-#: ../src/file.cpp:131
+#: ../src/file.cpp:132
 msgid "Document not saved yet.  Cannot revert."
 msgstr "Tài liệu chưa được lưu. Không thể hoàn trở lại được."
 
-#: ../src/file.cpp:137
+#: ../src/file.cpp:138
 msgid "Changes will be lost! Are you sure you want to reload document %1?"
 msgstr ""
 "Các theo dõi sẽ bị thất lạc! Bạn có thực sự muốn nạp lại tài liệu %1 không?"
 
-#: ../src/file.cpp:151
+#: ../src/file.cpp:152
 msgid "Document reverted."
 msgstr "Tài liệu đã hoàn trả trở lại."
 
-#: ../src/file.cpp:153
+#: ../src/file.cpp:154
 msgid "Document not reverted."
 msgstr "Tài liệu không được hoàn trả trở lại."
 
-#: ../src/file.cpp:189
-#, fuzzy, c-format
-#| msgid ""
-#| "No Inkscape extension found to save document (%s).  This may have been "
-#| "caused by an unknown filename extension."
-msgid ""
-"No Inkscape extension found to save document (%s).  This may have been "
-"caused by an unknown or missing filename extension."
-msgstr ""
-"Không tìm thấy định dạng Inkscape để lưu tài liệu (%s). Có thể do một đuôi "
-"định dạng tập tin chưa biết."
-
-#: ../src/file.cpp:190 ../src/file.cpp:195 ../src/file.cpp:200
-#: ../src/file.cpp:204 ../src/file.cpp:208 ../src/file.cpp:217
-#: ../src/file.cpp:223
-msgid "Document not saved."
-msgstr "Tài liệu chưa được lưu."
-
-#: ../src/file.cpp:194
+#: ../src/file.cpp:190
 #, c-format
 msgid ""
 "File %s is write protected. Please remove write protection and try again."
@@ -16459,12 +16441,18 @@ msgstr ""
 "Tập tin %s vốn được bảo vệ không cho phép viết lên. Xin hãy bỏ chế độ chống "
 "viết đè rồi thử lại."
 
-#: ../src/file.cpp:199 ../src/file.cpp:222
+#: ../src/file.cpp:191 ../src/file.cpp:196 ../src/file.cpp:200
+#: ../src/file.cpp:204 ../src/file.cpp:213 ../src/file.cpp:219
+#: ../src/file.cpp:353
+msgid "Document not saved."
+msgstr "Tài liệu chưa được lưu."
+
+#: ../src/file.cpp:195 ../src/file.cpp:218
 #, c-format
 msgid "File %s could not be saved."
 msgstr "Không thể lưu tập tin %s được."
 
-#: ../src/file.cpp:207
+#: ../src/file.cpp:203
 #, c-format
 msgid ""
 "File could not be saved:\n"
@@ -16473,7 +16461,7 @@ msgstr ""
 "Tập Tin không thể lưu được:\n"
 "Không tìm thấy đối tượng nào có ID '%s' cả."
 
-#: ../src/file.cpp:214
+#: ../src/file.cpp:210
 #, c-format
 msgid ""
 "File %s could not be saved.\n"
@@ -16486,39 +16474,51 @@ msgstr ""
 "Các thông tin bổ sung sau đây được định dạng:\n"
 "'%s' thông báo cho biết"
 
-#: ../src/file.cpp:244 ../src/file.cpp:246
+#: ../src/file.cpp:240 ../src/file.cpp:242
 msgid "Document saved."
 msgstr "Tài liệu đã được lưu."
 
-#: ../src/file.cpp:287 ../src/ui/dialog/inkscape-preferences.cpp:2368
+#: ../src/file.cpp:300 ../src/ui/dialog/inkscape-preferences.cpp:2368
 msgid "drawing"
 msgstr "bản vẽ"
 
-#: ../src/file.cpp:301
+#: ../src/file.cpp:322
 msgid "Select file to save a copy to"
 msgstr "Chọn tập tin để lưu một bản sao vào đó"
 
-#: ../src/file.cpp:302
+#: ../src/file.cpp:323
 msgid "Select file to save to"
 msgstr "Chọn tập tin để lưu vào đó"
 
-#: ../src/file.cpp:398
+#: ../src/file.cpp:352
+#, fuzzy, c-format
+#| msgid ""
+#| "No Inkscape extension found to save document (%s).  This may have been "
+#| "caused by an unknown filename extension."
+msgid ""
+"No Inkscape extension found to save document (%s).  This may have been "
+"caused by an unknown or missing filename extension."
+msgstr ""
+"Không tìm thấy định dạng Inkscape để lưu tài liệu (%s). Có thể do một đuôi "
+"định dạng tập tin chưa biết."
+
+#: ../src/file.cpp:405
 msgid "Saving document..."
 msgstr "Đang lưu tài liệu..."
 
-#: ../src/file.cpp:650 ../src/inkscape-application.cpp:802
+#: ../src/file.cpp:657 ../src/inkscape-application.cpp:802
 #, c-format
 msgid "Failed to load the requested file %s"
 msgstr "Thất bại trong việc nạp tập tin yêu cầu %s"
 
-#: ../src/file.cpp:669
+#: ../src/file.cpp:676
 #, fuzzy
 #| msgid "Import Pages"
 msgctxt "Undo"
 msgid "Import Pages"
 msgstr "Nhập Khẩu các Trang"
 
-#: ../src/file.cpp:708
+#: ../src/file.cpp:715
 #, fuzzy
 #| msgid "Import"
 msgctxt "Undo"

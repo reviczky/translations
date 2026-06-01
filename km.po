@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: km\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-05-25 01:26+0000\n"
+"POT-Creation-Date: 2026-06-01 01:28+0000\n"
 "PO-Revision-Date: 2011-03-03 13:56+0700\n"
 "Last-Translator: Khoem Sokhem <khoemsokhem@khmeros.info>\n"
 "Language-Team: Khmer <support@khmeros.info>\n"
@@ -8753,7 +8753,7 @@ msgstr "សេចក្ដី​បញ្ជាក់​របស់ SVG 1.1"
 
 #. TRANSLATORS: 'en' is an ISO 639-1 language code.
 #. Replace with language code for your language, i.e. the name of your .po file
-#: ../src/actions/actions-help-url.cpp:136 ../src/file.cpp:516
+#: ../src/actions/actions-help-url.cpp:136 ../src/file.cpp:523
 #: ../src/io/resource.cpp:182 ../src/io/resource.cpp:187
 msgid "en"
 msgstr "km"
@@ -17422,11 +17422,11 @@ msgstr " បិទ"
 msgid "_Apply"
 msgstr "អនុវត្ត​ ៖"
 
-#: ../src/extension/prefdialog/prefdialog.cpp:212
+#: ../src/extension/prefdialog/prefdialog.cpp:209
 msgid "Live preview"
 msgstr "ការ​មើល​ឡើងវិញ​ផ្ទាល់​ៗ"
 
-#: ../src/extension/prefdialog/prefdialog.cpp:212
+#: ../src/extension/prefdialog/prefdialog.cpp:209
 msgid "Is the effect previewed live on canvas?"
 msgstr "តើ​មាន​បែប​ផែន​ដែល​បាន​ជា​មុន​ផ្ទាល់​ៗ​នៅ​លើ​ផ្ទាំង​កំណាត់​ទេ ?"
 
@@ -17440,24 +17440,75 @@ msgstr ""
 msgid "Other"
 msgstr "ផ្សេងៗ"
 
-#: ../src/file.cpp:131
+#: ../src/file.cpp:132
 msgid "Document not saved yet.  Cannot revert."
 msgstr "មិន​ទាន់​រក្សា​ទុក​ឯកសារ​នៅ​ឡើយ​ទេ ​​។ មិន​អាច​ត្រឡប់​ទៅ​ដើម​បាន​ទេ ។"
 
-#: ../src/file.cpp:137
+#: ../src/file.cpp:138
 #, fuzzy
 msgid "Changes will be lost! Are you sure you want to reload document %1?"
 msgstr "ការ​ផ្លាស់ប្ដូរ​នឹង​បាត់បង់! តើ​អ្នក​ប្រាកដ​ជា​ចង់​ផ្ទុក​ឯកសារ %s ឡើងវិញ​ឬ ?"
 
-#: ../src/file.cpp:151
+#: ../src/file.cpp:152
 msgid "Document reverted."
 msgstr "ឯកសារ​ត្រូវ​បាន​ត្រឡប់ ។"
 
-#: ../src/file.cpp:153
+#: ../src/file.cpp:154
 msgid "Document not reverted."
 msgstr "ឯកសារ​មិន​ត្រូវ​បាន​ត្រឡប់ ។"
 
-#: ../src/file.cpp:189
+#: ../src/file.cpp:190
+#, c-format
+msgid ""
+"File %s is write protected. Please remove write protection and try again."
+msgstr ""
+"ឯកសារ %s ត្រូវ​បាន​ការពារ​មិន​ឲ្យ​សរសេរ​​ចូល ។ សូម​យក​ការ​ការពារ​សរសេរ​ចូល​ចេញ ហើយ​ព្យាយាម​ម្ដង​ទៀត ។"
+
+#: ../src/file.cpp:191 ../src/file.cpp:196 ../src/file.cpp:200
+#: ../src/file.cpp:204 ../src/file.cpp:213 ../src/file.cpp:219
+#: ../src/file.cpp:353
+msgid "Document not saved."
+msgstr "ឯកសារ​មិន​ត្រូវ​បាន​រក្សា​ទុក ។"
+
+#: ../src/file.cpp:195 ../src/file.cpp:218
+#, c-format
+msgid "File %s could not be saved."
+msgstr "មិន​អាច​រក្សា​ទុក​ឯកសារ​ %s បាន​ទេ ។"
+
+#: ../src/file.cpp:203
+#, c-format
+msgid ""
+"File could not be saved:\n"
+"No object with ID '%s' found."
+msgstr ""
+
+#: ../src/file.cpp:210
+#, c-format
+msgid ""
+"File %s could not be saved.\n"
+"\n"
+"The following additional information was returned by the output extension:\n"
+"'%s'"
+msgstr ""
+
+#: ../src/file.cpp:240 ../src/file.cpp:242
+msgid "Document saved."
+msgstr "ឯកសារ​ត្រូវ​បាន​រក្សា​ទុក ។"
+
+#: ../src/file.cpp:300 ../src/ui/dialog/inkscape-preferences.cpp:2368
+#, fuzzy
+msgid "drawing"
+msgstr "គំនូរ %s"
+
+#: ../src/file.cpp:322
+msgid "Select file to save a copy to"
+msgstr "ជ្រើស​ឯកសារ ដើម្បី​រក្សា​ទុក​ច្បាប់​ចម្លង​ទៅ"
+
+#: ../src/file.cpp:323
+msgid "Select file to save to"
+msgstr "ជ្រើស​ឯកសារ ដើម្បី​រក្សា​ទុក​ទៅ"
+
+#: ../src/file.cpp:352
 #, fuzzy, c-format
 #| msgid ""
 #| "No Inkscape extension found to save document (%s).  This may have been "
@@ -17469,73 +17520,22 @@ msgstr ""
 "រក​មិន​ឃើញ​ផ្នែក​បន្ថែម​របស់​ Inkscape សម្រាប់​​រក្សា​ទុក​ឯកសារ​ (%s) នោះ​ទេ ។ វា​អាច​បណ្ដាល​មក​ពី​មិន​"
 "ស្គាល់​កន្ទុយ​ឈ្មោះ​ឯកសារ​ ។"
 
-#: ../src/file.cpp:190 ../src/file.cpp:195 ../src/file.cpp:200
-#: ../src/file.cpp:204 ../src/file.cpp:208 ../src/file.cpp:217
-#: ../src/file.cpp:223
-msgid "Document not saved."
-msgstr "ឯកសារ​មិន​ត្រូវ​បាន​រក្សា​ទុក ។"
-
-#: ../src/file.cpp:194
-#, c-format
-msgid ""
-"File %s is write protected. Please remove write protection and try again."
-msgstr ""
-"ឯកសារ %s ត្រូវ​បាន​ការពារ​មិន​ឲ្យ​សរសេរ​​ចូល ។ សូម​យក​ការ​ការពារ​សរសេរ​ចូល​ចេញ ហើយ​ព្យាយាម​ម្ដង​ទៀត ។"
-
-#: ../src/file.cpp:199 ../src/file.cpp:222
-#, c-format
-msgid "File %s could not be saved."
-msgstr "មិន​អាច​រក្សា​ទុក​ឯកសារ​ %s បាន​ទេ ។"
-
-#: ../src/file.cpp:207
-#, c-format
-msgid ""
-"File could not be saved:\n"
-"No object with ID '%s' found."
-msgstr ""
-
-#: ../src/file.cpp:214
-#, c-format
-msgid ""
-"File %s could not be saved.\n"
-"\n"
-"The following additional information was returned by the output extension:\n"
-"'%s'"
-msgstr ""
-
-#: ../src/file.cpp:244 ../src/file.cpp:246
-msgid "Document saved."
-msgstr "ឯកសារ​ត្រូវ​បាន​រក្សា​ទុក ។"
-
-#: ../src/file.cpp:287 ../src/ui/dialog/inkscape-preferences.cpp:2368
-#, fuzzy
-msgid "drawing"
-msgstr "គំនូរ %s"
-
-#: ../src/file.cpp:301
-msgid "Select file to save a copy to"
-msgstr "ជ្រើស​ឯកសារ ដើម្បី​រក្សា​ទុក​ច្បាប់​ចម្លង​ទៅ"
-
-#: ../src/file.cpp:302
-msgid "Select file to save to"
-msgstr "ជ្រើស​ឯកសារ ដើម្បី​រក្សា​ទុក​ទៅ"
-
-#: ../src/file.cpp:398
+#: ../src/file.cpp:405
 msgid "Saving document..."
 msgstr "កំពុង​រក្សាទុក​ឯកសារ..."
 
-#: ../src/file.cpp:650 ../src/inkscape-application.cpp:802
+#: ../src/file.cpp:657 ../src/inkscape-application.cpp:802
 #, c-format
 msgid "Failed to load the requested file %s"
 msgstr "បាន​បរាជ័យ​ក្នុង​ការ​ផ្ទុក​ឯកសារ​ដែល​បាន​ស្នើ %s"
 
-#: ../src/file.cpp:669
+#: ../src/file.cpp:676
 #, fuzzy
 msgctxt "Undo"
 msgid "Import Pages"
 msgstr "បង្កប់​រូបភាព"
 
-#: ../src/file.cpp:708
+#: ../src/file.cpp:715
 #, fuzzy
 #| msgid "Import"
 msgctxt "Undo"

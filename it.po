@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Inkscape 1.3.0\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-05-25 01:26+0000\n"
+"POT-Creation-Date: 2026-06-01 01:28+0000\n"
 "PO-Revision-Date: 2026-05-22 09:55+0000\n"
 "Last-Translator: marco riva <oelimar@mail.com>\n"
 "Language-Team: Italian <https://translate.inkscape.org/projects/inkscape/"
@@ -8280,7 +8280,7 @@ msgstr "Specifiche SVG 2"
 
 #. TRANSLATORS: 'en' is an ISO 639-1 language code.
 #. Replace with language code for your language, i.e. the name of your .po file
-#: ../src/actions/actions-help-url.cpp:136 ../src/file.cpp:516
+#: ../src/actions/actions-help-url.cpp:136 ../src/file.cpp:523
 #: ../src/io/resource.cpp:182 ../src/io/resource.cpp:187
 msgid "en"
 msgstr "it"
@@ -16433,11 +16433,11 @@ msgstr "_Chiudi"
 msgid "_Apply"
 msgstr "_Applica"
 
-#: ../src/extension/prefdialog/prefdialog.cpp:212
+#: ../src/extension/prefdialog/prefdialog.cpp:209
 msgid "Live preview"
 msgstr "Anteprima diretta"
 
-#: ../src/extension/prefdialog/prefdialog.cpp:212
+#: ../src/extension/prefdialog/prefdialog.cpp:209
 msgid "Is the effect previewed live on canvas?"
 msgstr "Aggiornamento in tempo reale degli effetti sul disegno?"
 
@@ -16453,52 +16453,42 @@ msgstr ""
 msgid "Other"
 msgstr "Altro"
 
-#: ../src/file.cpp:131
+#: ../src/file.cpp:132
 msgid "Document not saved yet.  Cannot revert."
 msgstr "Documento non ancora salvato. Impossibile ricaricarlo."
 
-#: ../src/file.cpp:137
+#: ../src/file.cpp:138
 msgid "Changes will be lost! Are you sure you want to reload document %1?"
 msgstr ""
 "Le modifiche andranno perdute! Sicuri di voler ricaricare il documento %1?"
 
-#: ../src/file.cpp:151
+#: ../src/file.cpp:152
 msgid "Document reverted."
 msgstr "Documento ricaricato."
 
-#: ../src/file.cpp:153
+#: ../src/file.cpp:154
 msgid "Document not reverted."
 msgstr "Documento non ricaricato."
 
-#: ../src/file.cpp:189
-#, c-format
-msgid ""
-"No Inkscape extension found to save document (%s).  This may have been "
-"caused by an unknown or missing filename extension."
-msgstr ""
-"Non è stata trovata alcuna estensione di Inkscape per salvare il documento "
-"(%s). Ciò potrebbe esser stato causato da un'estensione sconosciuta del nome "
-"del file."
-
-#: ../src/file.cpp:190 ../src/file.cpp:195 ../src/file.cpp:200
-#: ../src/file.cpp:204 ../src/file.cpp:208 ../src/file.cpp:217
-#: ../src/file.cpp:223
-msgid "Document not saved."
-msgstr "Documento non salvato."
-
-#: ../src/file.cpp:194
+#: ../src/file.cpp:190
 #, c-format
 msgid ""
 "File %s is write protected. Please remove write protection and try again."
 msgstr ""
 "Il file %s è protetto dalla scrittura. Rimuovere la protezione e riprovare."
 
-#: ../src/file.cpp:199 ../src/file.cpp:222
+#: ../src/file.cpp:191 ../src/file.cpp:196 ../src/file.cpp:200
+#: ../src/file.cpp:204 ../src/file.cpp:213 ../src/file.cpp:219
+#: ../src/file.cpp:353
+msgid "Document not saved."
+msgstr "Documento non salvato."
+
+#: ../src/file.cpp:195 ../src/file.cpp:218
 #, c-format
 msgid "File %s could not be saved."
 msgstr "Impossibile salvare il file %s."
 
-#: ../src/file.cpp:207
+#: ../src/file.cpp:203
 #, c-format
 msgid ""
 "File could not be saved:\n"
@@ -16507,7 +16497,7 @@ msgstr ""
 "Impossibile salvare il file:\n"
 "Nessun oggetto con ID '%s' trovato."
 
-#: ../src/file.cpp:214
+#: ../src/file.cpp:210
 #, c-format
 msgid ""
 "File %s could not be saved.\n"
@@ -16520,39 +16510,49 @@ msgstr ""
 "L'estensione di output ha riportato le seguenti informazioni:\n"
 "'%s'"
 
-#: ../src/file.cpp:244 ../src/file.cpp:246
+#: ../src/file.cpp:240 ../src/file.cpp:242
 msgid "Document saved."
 msgstr "Documento salvato."
 
-#: ../src/file.cpp:287 ../src/ui/dialog/inkscape-preferences.cpp:2368
+#: ../src/file.cpp:300 ../src/ui/dialog/inkscape-preferences.cpp:2368
 msgid "drawing"
 msgstr "disegno"
 
-#: ../src/file.cpp:301
+#: ../src/file.cpp:322
 msgid "Select file to save a copy to"
 msgstr "Seleziona il file in cui salvare una copia"
 
-#: ../src/file.cpp:302
+#: ../src/file.cpp:323
 msgid "Select file to save to"
 msgstr "Seleziona il file da salvare"
 
-#: ../src/file.cpp:398
+#: ../src/file.cpp:352
+#, c-format
+msgid ""
+"No Inkscape extension found to save document (%s).  This may have been "
+"caused by an unknown or missing filename extension."
+msgstr ""
+"Non è stata trovata alcuna estensione di Inkscape per salvare il documento "
+"(%s). Ciò potrebbe esser stato causato da un'estensione sconosciuta del nome "
+"del file."
+
+#: ../src/file.cpp:405
 msgid "Saving document..."
 msgstr "Salvataggio del documento..."
 
-#: ../src/file.cpp:650 ../src/inkscape-application.cpp:802
+#: ../src/file.cpp:657 ../src/inkscape-application.cpp:802
 #, c-format
 msgid "Failed to load the requested file %s"
 msgstr "Caricamento del file richiesto %s fallito"
 
-#: ../src/file.cpp:669
+#: ../src/file.cpp:676
 #, fuzzy
 #| msgid "Import Pages"
 msgctxt "Undo"
 msgid "Import Pages"
 msgstr "Importa pagine"
 
-#: ../src/file.cpp:708
+#: ../src/file.cpp:715
 #, fuzzy
 #| msgid "Import"
 msgctxt "Undo"

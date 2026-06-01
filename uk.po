@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: uk\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-05-25 01:26+0000\n"
+"POT-Creation-Date: 2026-06-01 01:28+0000\n"
 "PO-Revision-Date: 2026-04-18 09:27+0000\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <https://translate.inkscape.org/projects/inkscape/"
@@ -8154,7 +8154,7 @@ msgstr "Специфікація SVG 2"
 
 #. TRANSLATORS: 'en' is an ISO 639-1 language code.
 #. Replace with language code for your language, i.e. the name of your .po file
-#: ../src/actions/actions-help-url.cpp:136 ../src/file.cpp:516
+#: ../src/actions/actions-help-url.cpp:136 ../src/file.cpp:523
 #: ../src/io/resource.cpp:182 ../src/io/resource.cpp:187
 msgid "en"
 msgstr "uk"
@@ -16174,11 +16174,11 @@ msgstr "_Закрити"
 msgid "_Apply"
 msgstr "_Застосувати"
 
-#: ../src/extension/prefdialog/prefdialog.cpp:212
+#: ../src/extension/prefdialog/prefdialog.cpp:209
 msgid "Live preview"
 msgstr "Перегляд у дії"
 
-#: ../src/extension/prefdialog/prefdialog.cpp:212
+#: ../src/extension/prefdialog/prefdialog.cpp:209
 msgid "Is the effect previewed live on canvas?"
 msgstr "Визначає, чи буде показано параметри ефекту наживо на полотні"
 
@@ -16194,40 +16194,25 @@ msgstr ""
 msgid "Other"
 msgstr "Інше"
 
-#: ../src/file.cpp:131
+#: ../src/file.cpp:132
 msgid "Document not saved yet.  Cannot revert."
 msgstr ""
 "Документ ще не був збережений. Неможливо повернутись до попереднього стану."
 
-#: ../src/file.cpp:137
+#: ../src/file.cpp:138
 msgid "Changes will be lost! Are you sure you want to reload document %1?"
 msgstr ""
 "Зміни буде втрачено! Ви впевнені, що бажаєте перезавантажити документ %1?"
 
-#: ../src/file.cpp:151
+#: ../src/file.cpp:152
 msgid "Document reverted."
 msgstr "Документ повернуто до попереднього стану."
 
-#: ../src/file.cpp:153
+#: ../src/file.cpp:154
 msgid "Document not reverted."
 msgstr "Документ не повернуто до попереднього стану."
 
-#: ../src/file.cpp:189
-#, c-format
-msgid ""
-"No Inkscape extension found to save document (%s).  This may have been "
-"caused by an unknown or missing filename extension."
-msgstr ""
-"Не знайдено модуль збереження документа (%s). Можливо, невідомий або "
-"пропущений суфікс назви файла."
-
-#: ../src/file.cpp:190 ../src/file.cpp:195 ../src/file.cpp:200
-#: ../src/file.cpp:204 ../src/file.cpp:208 ../src/file.cpp:217
-#: ../src/file.cpp:223
-msgid "Document not saved."
-msgstr "Документ не збережено."
-
-#: ../src/file.cpp:194
+#: ../src/file.cpp:190
 #, c-format
 msgid ""
 "File %s is write protected. Please remove write protection and try again."
@@ -16235,12 +16220,18 @@ msgstr ""
 "Файл %s захищено від запису. Будь ласка, зніміть захист від запису і "
 "повторіть спробу."
 
-#: ../src/file.cpp:199 ../src/file.cpp:222
+#: ../src/file.cpp:191 ../src/file.cpp:196 ../src/file.cpp:200
+#: ../src/file.cpp:204 ../src/file.cpp:213 ../src/file.cpp:219
+#: ../src/file.cpp:353
+msgid "Document not saved."
+msgstr "Документ не збережено."
+
+#: ../src/file.cpp:195 ../src/file.cpp:218
 #, c-format
 msgid "File %s could not be saved."
 msgstr "Файл %s неможливо зберегти."
 
-#: ../src/file.cpp:207
+#: ../src/file.cpp:203
 #, c-format
 msgid ""
 "File could not be saved:\n"
@@ -16249,7 +16240,7 @@ msgstr ""
 "Не вдалося зберегти файл:\n"
 "Не знайдено об'єкта з ідентифікатором «%s»."
 
-#: ../src/file.cpp:214
+#: ../src/file.cpp:210
 #, c-format
 msgid ""
 "File %s could not be saved.\n"
@@ -16262,39 +16253,48 @@ msgstr ""
 "Розширенням виведення даних повернено такі додаткові відомості:\n"
 "'%s'"
 
-#: ../src/file.cpp:244 ../src/file.cpp:246
+#: ../src/file.cpp:240 ../src/file.cpp:242
 msgid "Document saved."
 msgstr "Документ збережено."
 
-#: ../src/file.cpp:287 ../src/ui/dialog/inkscape-preferences.cpp:2368
+#: ../src/file.cpp:300 ../src/ui/dialog/inkscape-preferences.cpp:2368
 msgid "drawing"
 msgstr "рисунок"
 
-#: ../src/file.cpp:301
+#: ../src/file.cpp:322
 msgid "Select file to save a copy to"
 msgstr "Виберіть файл для збереження копії"
 
-#: ../src/file.cpp:302
+#: ../src/file.cpp:323
 msgid "Select file to save to"
 msgstr "Виберіть файл для збереження"
 
-#: ../src/file.cpp:398
+#: ../src/file.cpp:352
+#, c-format
+msgid ""
+"No Inkscape extension found to save document (%s).  This may have been "
+"caused by an unknown or missing filename extension."
+msgstr ""
+"Не знайдено модуль збереження документа (%s). Можливо, невідомий або "
+"пропущений суфікс назви файла."
+
+#: ../src/file.cpp:405
 msgid "Saving document..."
 msgstr "Збереження документа…"
 
-#: ../src/file.cpp:650 ../src/inkscape-application.cpp:802
+#: ../src/file.cpp:657 ../src/inkscape-application.cpp:802
 #, c-format
 msgid "Failed to load the requested file %s"
 msgstr "Не вдається завантажити потрібний файл %s"
 
-#: ../src/file.cpp:669
+#: ../src/file.cpp:676
 #, fuzzy
 #| msgid "Import Pages"
 msgctxt "Undo"
 msgid "Import Pages"
 msgstr "Імпортувати сторінки"
 
-#: ../src/file.cpp:708
+#: ../src/file.cpp:715
 #, fuzzy
 #| msgid "Import"
 msgctxt "Undo"

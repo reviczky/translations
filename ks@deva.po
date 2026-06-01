@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-05-25 01:26+0000\n"
+"POT-Creation-Date: 2026-06-01 01:28+0000\n"
 "PO-Revision-Date: 2013-09-26 07:10+0530\n"
 "Last-Translator: \n"
 "Language-Team: Kashmiri\n"
@@ -8743,7 +8743,7 @@ msgstr "SVG 1.1 सपेसिफ़िकेशन "
 
 #. TRANSLATORS: 'en' is an ISO 639-1 language code.
 #. Replace with language code for your language, i.e. the name of your .po file
-#: ../src/actions/actions-help-url.cpp:136 ../src/file.cpp:516
+#: ../src/actions/actions-help-url.cpp:136 ../src/file.cpp:523
 #: ../src/io/resource.cpp:182 ../src/io/resource.cpp:187
 msgid "en"
 msgstr "ks@deva"
@@ -17448,11 +17448,11 @@ msgstr "बंद कॲरीव"
 msgid "_Apply"
 msgstr "फ़िलटर लऑगीव "
 
-#: ../src/extension/prefdialog/prefdialog.cpp:212
+#: ../src/extension/prefdialog/prefdialog.cpp:209
 msgid "Live preview"
 msgstr "लायव नुमऑईश "
 
-#: ../src/extension/prefdialog/prefdialog.cpp:212
+#: ../src/extension/prefdialog/prefdialog.cpp:209
 msgid "Is the effect previewed live on canvas?"
 msgstr "असर छा लायव यवान हावनअ. कयनवासस पयठ "
 
@@ -17466,24 +17466,74 @@ msgstr ""
 msgid "Other"
 msgstr "बाक़ि "
 
-#: ../src/file.cpp:131
+#: ../src/file.cpp:132
 msgid "Document not saved yet.  Cannot revert."
 msgstr "डाकयोमेंट आव नअ. वीन सेव  करनअ.। वापस हेकीव नी  फिरथि."
 
-#: ../src/file.cpp:137
+#: ../src/file.cpp:138
 #, fuzzy
 msgid "Changes will be lost! Are you sure you want to reload document %1?"
 msgstr "तबदीलि गसअी  गऑब! तोहीअ. छीव  यक़ीन तोवहि छुह  %s डाकयोमेयंट रीलोड  करुन?  "
 
-#: ../src/file.cpp:151
+#: ../src/file.cpp:152
 msgid "Document reverted."
 msgstr "डाकयोमेयंट आव वापस फिरनहअ. "
 
-#: ../src/file.cpp:153
+#: ../src/file.cpp:154
 msgid "Document not reverted."
 msgstr "डाकयोमेयंट आव नअ. वापस फिरनहअ. "
 
-#: ../src/file.cpp:189
+#: ../src/file.cpp:190
+#, c-format
+msgid ""
+"File %s is write protected. Please remove write protection and try again."
+msgstr "फ़ाएल %s छअ. राएट प्रोटेयकटिड। प्रोटेयक्शन कॲरीव नेबर नहअ. बेयी. कॲरीव कोशिश "
+
+#: ../src/file.cpp:191 ../src/file.cpp:196 ../src/file.cpp:200
+#: ../src/file.cpp:204 ../src/file.cpp:213 ../src/file.cpp:219
+#: ../src/file.cpp:353
+msgid "Document not saved."
+msgstr "डाकयोमेयंटट गव नअ. सेव। "
+
+#: ../src/file.cpp:195 ../src/file.cpp:218
+#, c-format
+msgid "File %s could not be saved."
+msgstr "फ़ाएल %s हद चह नअ. सेव करथि "
+
+#: ../src/file.cpp:203
+#, c-format
+msgid ""
+"File could not be saved:\n"
+"No object with ID '%s' found."
+msgstr ""
+
+#: ../src/file.cpp:210
+#, c-format
+msgid ""
+"File %s could not be saved.\n"
+"\n"
+"The following additional information was returned by the output extension:\n"
+"'%s'"
+msgstr ""
+
+#: ../src/file.cpp:240 ../src/file.cpp:242
+msgid "Document saved."
+msgstr "डाकयोमेयंट गोव सेव "
+
+#: ../src/file.cpp:300 ../src/ui/dialog/inkscape-preferences.cpp:2368
+#, fuzzy
+msgid "drawing"
+msgstr "बनावान %s "
+
+#: ../src/file.cpp:322
+msgid "Select file to save a copy to"
+msgstr "फ़ाएल झऑरीव तमीउक नक़ल तअ न सेव करनअ. खआतरअ. "
+
+#: ../src/file.cpp:323
+msgid "Select file to save to"
+msgstr "फ़ाएल झऑरीव यतअन सेव करनअ. खऑतरअ "
+
+#: ../src/file.cpp:352
 #, fuzzy, c-format
 #| msgid ""
 #| "No Inkscape extension found to save document (%s).  This may have been "
@@ -17495,72 +17545,22 @@ msgstr ""
 "कहनि तअ.इनकसकेयप अेयकसटेंकशन आव सेव(%s) नअ. लबनअ. डाकयोमेयंट यी कह गसथि करनअ. "
 "खऑतरअ.। तअ. नामोवलोम फ़ाएल नाव अेयकसटेयंकशन सीत। "
 
-#: ../src/file.cpp:190 ../src/file.cpp:195 ../src/file.cpp:200
-#: ../src/file.cpp:204 ../src/file.cpp:208 ../src/file.cpp:217
-#: ../src/file.cpp:223
-msgid "Document not saved."
-msgstr "डाकयोमेयंटट गव नअ. सेव। "
-
-#: ../src/file.cpp:194
-#, c-format
-msgid ""
-"File %s is write protected. Please remove write protection and try again."
-msgstr "फ़ाएल %s छअ. राएट प्रोटेयकटिड। प्रोटेयक्शन कॲरीव नेबर नहअ. बेयी. कॲरीव कोशिश "
-
-#: ../src/file.cpp:199 ../src/file.cpp:222
-#, c-format
-msgid "File %s could not be saved."
-msgstr "फ़ाएल %s हद चह नअ. सेव करथि "
-
-#: ../src/file.cpp:207
-#, c-format
-msgid ""
-"File could not be saved:\n"
-"No object with ID '%s' found."
-msgstr ""
-
-#: ../src/file.cpp:214
-#, c-format
-msgid ""
-"File %s could not be saved.\n"
-"\n"
-"The following additional information was returned by the output extension:\n"
-"'%s'"
-msgstr ""
-
-#: ../src/file.cpp:244 ../src/file.cpp:246
-msgid "Document saved."
-msgstr "डाकयोमेयंट गोव सेव "
-
-#: ../src/file.cpp:287 ../src/ui/dialog/inkscape-preferences.cpp:2368
-#, fuzzy
-msgid "drawing"
-msgstr "बनावान %s "
-
-#: ../src/file.cpp:301
-msgid "Select file to save a copy to"
-msgstr "फ़ाएल झऑरीव तमीउक नक़ल तअ न सेव करनअ. खआतरअ. "
-
-#: ../src/file.cpp:302
-msgid "Select file to save to"
-msgstr "फ़ाएल झऑरीव यतअन सेव करनअ. खऑतरअ "
-
-#: ../src/file.cpp:398
+#: ../src/file.cpp:405
 msgid "Saving document..."
 msgstr "डाकयोमेयंट सेव करान..."
 
-#: ../src/file.cpp:650 ../src/inkscape-application.cpp:802
+#: ../src/file.cpp:657 ../src/inkscape-application.cpp:802
 #, c-format
 msgid "Failed to load the requested file %s"
 msgstr "लोड गसनस %s मनगनअ. आमझ फ़ाएल मनज़ नाकाम "
 
-#: ../src/file.cpp:669
+#: ../src/file.cpp:676
 #, fuzzy
 msgctxt "Undo"
 msgid "Import Pages"
 msgstr "जोडीव शकलअ."
 
-#: ../src/file.cpp:708
+#: ../src/file.cpp:715
 #, fuzzy
 #| msgid "Import"
 msgctxt "Undo"
