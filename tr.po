@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-06-08 01:31+0000\n"
+"POT-Creation-Date: 2026-06-15 01:26+0000\n"
 "PO-Revision-Date: 2026-05-19 04:21+0000\n"
 "Last-Translator: Kaya ZEREN <kayazeren@gmail.com>\n"
 "Language-Team: Turkish <https://translate.inkscape.org/projects/inkscape/"
@@ -1197,7 +1197,7 @@ msgstr "Siyah ışık"
 #: ../src/extension/internal/filter/shadows.h:82
 #: ../src/extension/internal/filter/transparency.h:363
 #: ../src/ui/dialog/clonetiler.cpp:815 ../src/ui/dialog/clonetiler.cpp:956
-#: ../src/ui/dialog/document-properties.cpp:194
+#: ../src/ui/dialog/document-properties.cpp:195
 #: ../share/extensions/color_blackandwhite.inx:9
 #: ../share/extensions/color_brighter.inx:8
 #: ../share/extensions/color_custom.inx:30
@@ -7410,7 +7410,7 @@ msgid "Lock All Guides"
 msgstr "Tüm kılavuzları kilitle"
 
 #: ../src/actions/actions-edit-document.cpp:93
-#: ../src/ui/dialog/document-properties.cpp:173
+#: ../src/ui/dialog/document-properties.cpp:174
 #: ../src/ui/widget/canvas-grid.cpp:102
 msgid "Toggle lock of all guides in the document"
 msgstr "Belgedeki tüm kılavuzların kilidini açar ya da kapatır"
@@ -7924,9 +7924,9 @@ msgid "Window-File"
 msgstr "Pencere-Dosya"
 
 #: ../src/actions/actions-file-window.cpp:146
-#: ../src/ui/dialog/document-properties.cpp:897
+#: ../src/ui/dialog/document-properties.cpp:898
 #: ../src/ui/dialog/inkscape-preferences.cpp:3192
-#: ../share/ui/toolbar-commands.ui:14 ../share/ui/widget-recolor.ui:50
+#: ../share/ui/toolbar-commands.ui:14 ../share/ui/widget-recolor.ui:51
 msgid "New"
 msgstr "Yeni"
 
@@ -8309,7 +8309,7 @@ msgctxt "Undo"
 msgid "Show all layers"
 msgstr "Tüm katmanlar gösterildi"
 
-#: ../src/actions/actions-layer.cpp:184 ../src/ui/dialog/objects.cpp:1287
+#: ../src/actions/actions-layer.cpp:184 ../src/ui/dialog/objects.cpp:1286
 msgctxt "Undo"
 msgid "Hide other layers"
 msgstr "Diğer katmanlar gizlendi"
@@ -8324,7 +8324,7 @@ msgctxt "Undo"
 msgid "Unlock all layers"
 msgstr "Tüm katmanların kilidi açıldı"
 
-#: ../src/actions/actions-layer.cpp:227 ../src/ui/dialog/objects.cpp:1381
+#: ../src/actions/actions-layer.cpp:227 ../src/ui/dialog/objects.cpp:1380
 msgctxt "Undo"
 msgid "Lock other layers"
 msgstr "Diğer katmanlar kilitlendi"
@@ -8567,17 +8567,17 @@ msgstr "Grubu katmana dönüştür"
 msgid "Convert the group to a layer"
 msgstr "Grubu bir katmana dönüştürür"
 
-#: ../src/actions/actions-layer.cpp:505 ../src/ui/contextmenu.cpp:327
+#: ../src/actions/actions-layer.cpp:505 ../src/ui/contextmenu.cpp:328
 msgid "Enter Group"
 msgstr "Gruba gir"
 
 #: ../src/actions/actions-layer.cpp:505
-#: ../src/ui/dialog/object-attributes.cpp:2037
-#: ../src/ui/dialog/object-attributes.cpp:2055
+#: ../src/ui/dialog/object-attributes.cpp:1942
+#: ../src/ui/dialog/object-attributes.cpp:1960
 msgid "Enter group"
 msgstr "Gruba girer"
 
-#: ../src/actions/actions-layer.cpp:506 ../src/ui/contextmenu.cpp:293
+#: ../src/actions/actions-layer.cpp:506 ../src/ui/contextmenu.cpp:294
 msgid "Exit Group"
 msgstr "Gruptan çık"
 
@@ -9557,7 +9557,9 @@ msgid "Enter integer number 2 or 3 for PS Level"
 msgstr "PS düzeyi için 2 ya da 3 tam sayısını yazın"
 
 #: ../src/actions/actions-output.cpp:318
-msgid "Enter string for PDF Version, e.g. 1.4 or 1.5"
+#, fuzzy
+#| msgid "Enter string for PDF Version, e.g. 1.4 or 1.5"
+msgid "Enter string for PDF Version, e.g. 2.0"
 msgstr "PDF sürümü dizgesini yazın, örnek: 1.4 ya da 1.5"
 
 #: ../src/actions/actions-output.cpp:319
@@ -9615,72 +9617,100 @@ msgctxt "Undo"
 msgid "New Automatic Page"
 msgstr "Yeni kendiliğinden sayfa eklendi"
 
-#: ../src/actions/actions-pages.cpp:47 ../src/ui/tools/pages-tool.cpp:433
+#: ../src/actions/actions-pages.cpp:36
+#, fuzzy
+#| msgctxt "Undo"
+#| msgid "Duplicate layer"
+msgctxt "Undo"
+msgid "Duplicate Page"
+msgstr "Katman çoğaltıldı"
+
+#: ../src/actions/actions-pages.cpp:63 ../src/ui/tools/pages-tool.cpp:433
 msgctxt "Undo"
 msgid "Delete Page"
 msgstr "Sayfa silindi"
 
-#: ../src/actions/actions-pages.cpp:65
+#: ../src/actions/actions-pages.cpp:81
 msgctxt "Undo"
 msgid "Shift Page Backwards"
 msgstr "Sayfa geriye kaydırıldı"
 
-#: ../src/actions/actions-pages.cpp:75
+#: ../src/actions/actions-pages.cpp:91
 msgctxt "Undo"
 msgid "Shift Page Forwards"
 msgstr "Sayfa ileriye kaydırıldı"
 
-#: ../src/actions/actions-pages.cpp:95
+#: ../src/actions/actions-pages.cpp:111
 #: ../src/actions/actions-selection-object.cpp:145
 msgctxt "Action Section"
 msgid "Page"
 msgstr "Sayfa"
 
-#: ../src/actions/actions-pages.cpp:100 ../src/actions/actions-pages.cpp:131
+#: ../src/actions/actions-pages.cpp:115 ../src/actions/actions-pages.cpp:147
 msgid "New Page"
 msgstr "Yeni sayfa"
 
-#: ../src/actions/actions-pages.cpp:100
+#: ../src/actions/actions-pages.cpp:115
 msgid "Create a new page"
 msgstr "Yeni bir sayfa oluşturur"
 
-#: ../src/actions/actions-pages.cpp:101 ../src/actions/actions-pages.cpp:132
+#: ../src/actions/actions-pages.cpp:116 ../src/actions/actions-pages.cpp:148
+#: ../src/ui/contextmenu.cpp:185
+#, fuzzy
+#| msgctxt "Undo"
+#| msgid "Duplicate layer"
+msgid "Duplicate Page"
+msgstr "Katman çoğaltıldı"
+
+#: ../src/actions/actions-pages.cpp:116
+#, fuzzy
+#| msgid "Delete the selected page"
+msgid "Duplicate the selected page"
+msgstr "Seçilmiş sayfayı siler"
+
+#: ../src/actions/actions-pages.cpp:117 ../src/actions/actions-pages.cpp:149
 msgid "Delete Page"
 msgstr "Sayfayı sil"
 
-#: ../src/actions/actions-pages.cpp:101
+#: ../src/actions/actions-pages.cpp:117
 msgid "Delete the selected page"
 msgstr "Seçilmiş sayfayı siler"
 
-#: ../src/actions/actions-pages.cpp:102
+#: ../src/actions/actions-pages.cpp:118
 msgid "Move Objects with Page"
 msgstr "Nesneler sayfa ile taşınsın"
 
-#: ../src/actions/actions-pages.cpp:102
+#: ../src/actions/actions-pages.cpp:118
 msgid "Move overlapping objects as the page is moved"
 msgstr "Sayfa taşındığında örtüşen nesneleri taşır"
 
-#: ../src/actions/actions-pages.cpp:103
+#: ../src/actions/actions-pages.cpp:119
 msgid "Move Before Previous"
 msgstr "Öncekinin önüne taşı"
 
-#: ../src/actions/actions-pages.cpp:103
+#: ../src/actions/actions-pages.cpp:119
 msgid "Move page backwards in the page order"
 msgstr "Sayfayı sıralamada geriye taşır"
 
-#: ../src/actions/actions-pages.cpp:104
+#: ../src/actions/actions-pages.cpp:120
 msgid "Move After Next"
 msgstr "Sonrakinin arkasına taşı"
 
-#: ../src/actions/actions-pages.cpp:104
+#: ../src/actions/actions-pages.cpp:120
 msgid "Move page forwards in the page order"
 msgstr "Sayfayı sıralamada ileriye taşır"
 
-#: ../src/actions/actions-pages.cpp:131
+#: ../src/actions/actions-pages.cpp:147
 msgid "Create a new page and center view on it"
 msgstr "Yeni bir sayfa oluşturur ve görünümü ortalar"
 
-#: ../src/actions/actions-pages.cpp:132
+#: ../src/actions/actions-pages.cpp:148
+#, fuzzy
+#| msgid "Delete the selected page and center view on next page"
+msgid "Duplicate the selected page and center view on the duplicate"
+msgstr "Seçilmiş sayfayı siler ve bir sonraki sayfayı ortalar"
+
+#: ../src/actions/actions-pages.cpp:149
 msgid "Delete the selected page and center view on next page"
 msgstr "Seçilmiş sayfayı siler ve bir sonraki sayfayı ortalar"
 
@@ -9920,7 +9950,7 @@ msgid "Anchor"
 msgstr "Bağlantı kuruldu"
 
 #: ../src/actions/actions-selection-object.cpp:141
-#: ../src/ui/dialog/document-properties.cpp:565
+#: ../src/ui/dialog/document-properties.cpp:566
 msgctxt "Undo"
 msgid "Resize page to fit"
 msgstr "Sayfa sığacak şekilde boyutlandırıldı"
@@ -11510,7 +11540,7 @@ msgid "Move guide"
 msgstr "Kılavuz taşındı"
 
 #: ../src/desktop-events.cpp:253 ../src/desktop-events.cpp:310
-#: ../src/ui/dialog/guides.cpp:147
+#: ../src/ui/dialog/guides.cpp:149
 msgctxt "Undo"
 msgid "Delete guide"
 msgstr "Kılavuz silindi"
@@ -12503,7 +12533,7 @@ msgstr "Matlık"
 
 #: ../src/extension/internal/bitmap/opacity.cpp:42
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3194
-#: ../src/ui/dialog/objects.cpp:831
+#: ../src/ui/dialog/objects.cpp:833
 msgid "Opacity:"
 msgstr "Matlık:"
 
@@ -13852,7 +13882,7 @@ msgstr "Basit karıştırma"
 #: ../src/extension/internal/filter/color.h:1586
 #: ../src/extension/internal/filter/paint.h:595
 #: ../src/extension/internal/filter/paint.h:854
-#: ../src/ui/dialog/objects.cpp:832
+#: ../src/ui/dialog/objects.cpp:834
 msgid "Blend mode:"
 msgstr "Karıştırma kipi:"
 
@@ -14605,7 +14635,7 @@ msgstr "Dış"
 #: ../src/ui/widget/dash-selector.cpp:313
 #: ../src/ui/widget/page-properties.cpp:106
 #: ../src/ui/widget/page-properties.cpp:354 ../share/ui/dialog-export.glade:90
-#: ../share/ui/toolbar-page.ui:82 ../share/extensions/color_custom.inx:3
+#: ../share/ui/toolbar-page.ui:94 ../share/extensions/color_custom.inx:3
 #: ../share/extensions/markers_strokepaint.inx:15
 #: ../share/extensions/restack.inx:19
 msgid "Custom"
@@ -14886,7 +14916,7 @@ msgid "Render"
 msgstr "Görselleştirme"
 
 #: ../src/extension/internal/grid.cpp:205
-#: ../src/ui/dialog/document-properties.cpp:193
+#: ../src/ui/dialog/document-properties.cpp:194
 #: ../src/ui/dialog/inkscape-preferences.cpp:2299
 #: ../share/extensions/grid_cartesian.inx:66
 #: ../share/extensions/grid_isometric.inx:18
@@ -14929,7 +14959,7 @@ msgstr "OpenDocument çizim dosyası"
 #: ../src/extension/internal/pdfinput/pdf-input.cpp:167
 #: ../src/extension/internal/rvng-import-dialog.cpp:68
 #: ../src/extension/prefdialog/prefdialog.cpp:66
-#: ../src/ui/dialog/guides.cpp:297
+#: ../src/ui/dialog/guides.cpp:299
 msgid "_OK"
 msgstr "_Tamam"
 
@@ -14942,7 +14972,7 @@ msgstr "PDF içe aktarma ayarları"
 #: ../src/extension/prefdialog/prefdialog.cpp:65
 #: ../src/ui/desktop/document-check.cpp:49
 #: ../src/ui/dialog/calligraphic-profile-rename.cpp:51
-#: ../src/ui/dialog/guides.cpp:300 ../src/ui/dialog/layer-properties.cpp:37
+#: ../src/ui/dialog/guides.cpp:302 ../src/ui/dialog/layer-properties.cpp:37
 #: ../src/ui/dialog/lpe-fillet-chamfer-properties.cpp:16
 #: ../src/ui/dialog/lpe-powerstroke-properties.cpp:25
 #: ../src/ui/interface.cpp:82
@@ -15344,7 +15374,7 @@ msgid "Custom"
 msgstr "Özel"
 
 #: ../src/extension/internal/template-from-file.cpp:119
-#: ../src/ui/dialog/document-properties.cpp:889
+#: ../src/ui/dialog/document-properties.cpp:890
 #: ../share/ui/dialog-export.glade:519 ../share/ui/dialog-export.glade:821
 msgid "Filename"
 msgstr "Dosya adı"
@@ -16010,7 +16040,7 @@ msgid "_Close"
 msgstr "_Kapat"
 
 #: ../src/extension/prefdialog/prefdialog.cpp:66
-#: ../src/ui/dialog/transformation.cpp:77
+#: ../src/ui/dialog/transformation.cpp:79
 msgid "_Apply"
 msgstr "_Uygula"
 
@@ -18479,8 +18509,7 @@ msgid "Enable the top and bottom deformation paths"
 msgstr "Üst ve alt biçim bozulması yollarını etkinleştirir"
 
 #: ../src/live_effects/lpe-extrude.cpp:26
-#: ../src/live_effects/lpe-roughen.cpp:58
-#: ../share/ui/object-attributes.glade:875 ../share/extensions/restack.inx:10
+#: ../src/live_effects/lpe-roughen.cpp:58 ../share/extensions/restack.inx:10
 msgid "Direction"
 msgstr "Yön"
 
@@ -19245,7 +19274,6 @@ msgstr "Ölçümlerin rengini ve matlığını ayarlayın"
 
 #: ../src/live_effects/lpe-measure-segments.cpp:76
 #: ../src/ui/dialog/document-resources.cpp:925
-#: ../share/ui/object-attributes.glade:646
 msgid "Font"
 msgstr "Yazı tipi"
 
@@ -20805,7 +20833,7 @@ msgid "Simplify just coalesce"
 msgstr "Yalnızca birleşmeyi sadeleştirir"
 
 #: ../src/live_effects/lpe-sketch.cpp:34
-#: ../src/ui/dialog/object-attributes.cpp:2276
+#: ../src/ui/dialog/object-attributes.cpp:2181
 msgid "Strokes"
 msgstr "Kontur sayısı"
 
@@ -22107,9 +22135,9 @@ msgstr "Kendiliğinden sarmalanmış yazı"
 msgid "Text in-a-shape"
 msgstr "Bir şeklin içindeki metin"
 
-#: ../src/object/sp-text.cpp:342 ../src/ui/dialog/object-attributes.cpp:1662
-#: ../share/extensions/hershey.inx:124 ../share/extensions/lorem_ipsum.inx:19
-#: ../share/extensions/mojibake.inx:23 ../share/extensions/pdflatex.inx:27
+#: ../src/object/sp-text.cpp:342 ../share/extensions/hershey.inx:124
+#: ../share/extensions/lorem_ipsum.inx:19 ../share/extensions/mojibake.inx:23
+#: ../share/extensions/pdflatex.inx:27
 #: ../share/extensions/render_alphabetsoup.inx:12
 #: ../share/extensions/replace_font.inx:29
 #: ../share/extensions/text_braille.inx:8
@@ -22157,7 +22185,7 @@ msgid "Symbol"
 msgstr "Simge"
 
 #: ../src/object/sp-use.cpp:259 ../src/ui/dialog/livepatheffect-editor.cpp:558
-#: ../src/ui/dialog/object-attributes.cpp:2107
+#: ../src/ui/dialog/object-attributes.cpp:2012
 msgid "Clone"
 msgstr "Klonla"
 
@@ -22836,7 +22864,7 @@ msgid "Move horizontally"
 msgstr "Yatay taşındı"
 
 #: ../src/selection-chemistry.cpp:2231 ../src/selection-chemistry.cpp:2276
-#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:617
+#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:619
 msgctxt "Undo"
 msgid "Move"
 msgstr "Taşındı"
@@ -23154,17 +23182,17 @@ msgid_plural "; <i>%d filtered objects</i> "
 msgstr[0] "; <i>%d nesne süzüldü</i> "
 msgstr[1] "; <i>%d nesne süzüldü</i> "
 
-#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:632
+#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:634
 msgctxt "Undo"
 msgid "Scale"
 msgstr "Ölçeklendi"
 
-#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:644
+#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:646
 msgctxt "Undo"
 msgid "Rotate"
 msgstr "Döndürüldü"
 
-#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:669
+#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:671
 msgctxt "Undo"
 msgid "Skew"
 msgstr "Eğildi"
@@ -23499,12 +23527,12 @@ msgstr "_Stil"
 msgid "Si_ze"
 msgstr "_Boyut"
 
-#: ../src/ui/contextmenu.cpp:87 ../src/ui/dialog/transformation.cpp:51
+#: ../src/ui/contextmenu.cpp:87 ../src/ui/dialog/transformation.cpp:53
 #: ../share/ui/menus.ui:181
 msgid "_Width"
 msgstr "_Genişlik"
 
-#: ../src/ui/contextmenu.cpp:88 ../src/ui/dialog/transformation.cpp:53
+#: ../src/ui/contextmenu.cpp:88 ../src/ui/dialog/transformation.cpp:55
 #: ../share/ui/menus.ui:186
 msgid "_Height"
 msgstr "Yük_seklik"
@@ -23529,231 +23557,231 @@ msgstr "Yapıştır..."
 msgid "_New Page"
 msgstr "_Yeni sayfa"
 
-#: ../src/ui/contextmenu.cpp:188
+#: ../src/ui/contextmenu.cpp:189
 msgid "_Delete Page"
 msgstr "_Sayfayı sil"
 
-#: ../src/ui/contextmenu.cpp:189
+#: ../src/ui/contextmenu.cpp:190
 msgid "Move Page _Backward"
 msgstr "Sayfayı _geri taşı"
 
-#: ../src/ui/contextmenu.cpp:190
+#: ../src/ui/contextmenu.cpp:191
 msgid "Move Page _Forward"
 msgstr "Sayfayı i_leri taşı"
 
-#: ../src/ui/contextmenu.cpp:211 ../share/ui/toolbar-commands.ui:448
+#: ../src/ui/contextmenu.cpp:212 ../share/ui/toolbar-commands.ui:448
 msgid "Document Properties..."
 msgstr "Belge özellikleri..."
 
-#: ../src/ui/contextmenu.cpp:218 ../share/ui/menus.ui:219
+#: ../src/ui/contextmenu.cpp:219 ../share/ui/menus.ui:219
 msgid "Duplic_ate"
 msgstr "Ç_oğalt"
 
-#: ../src/ui/contextmenu.cpp:219
+#: ../src/ui/contextmenu.cpp:220
 msgid "_Clone"
 msgstr "_Klonla"
 
-#: ../src/ui/contextmenu.cpp:220
+#: ../src/ui/contextmenu.cpp:221
 #: ../src/ui/dialog/calligraphic-profile-rename.cpp:55
-#: ../src/ui/dialog/guides.cpp:299 ../share/ui/menus.ui:272
+#: ../src/ui/dialog/guides.cpp:301 ../share/ui/menus.ui:272
 msgid "_Delete"
 msgstr "Si_l"
 
-#: ../src/ui/contextmenu.cpp:226 ../share/ui/menus.ui:665
+#: ../src/ui/contextmenu.cpp:227 ../share/ui/menus.ui:665
 #: ../share/ui/menus.ui:770
 msgid "Layers and Objects..."
 msgstr "Katmanlar ve nesneler..."
 
-#: ../src/ui/contextmenu.cpp:228 ../share/ui/menus.ui:782
+#: ../src/ui/contextmenu.cpp:229 ../share/ui/menus.ui:782
 msgid "_Object Properties..."
 msgstr "_Nesne özellikleri..."
 
-#: ../src/ui/contextmenu.cpp:231 ../share/ui/menus.ui:776
+#: ../src/ui/contextmenu.cpp:232 ../share/ui/menus.ui:776
 msgid "_Fill and Stroke..."
 msgstr "_Dolgu ve kontur..."
 
-#: ../src/ui/contextmenu.cpp:236 ../share/ui/menus.ui:971
+#: ../src/ui/contextmenu.cpp:237 ../share/ui/menus.ui:971
 msgid "_Trace Bitmap..."
 msgstr "_Bit eşlemi vektörleştir..."
 
-#: ../src/ui/contextmenu.cpp:239
+#: ../src/ui/contextmenu.cpp:240
 msgid "Crop Image to Clip"
 msgstr "Görseli kırpıntıya kırp"
 
-#: ../src/ui/contextmenu.cpp:243
+#: ../src/ui/contextmenu.cpp:244
 msgid "Extract Image..."
 msgstr "Görseli ayıkla..."
 
-#: ../src/ui/contextmenu.cpp:246
+#: ../src/ui/contextmenu.cpp:247
 msgid "Embed Image"
 msgstr "Görseli göm"
 
-#: ../src/ui/contextmenu.cpp:247 ../src/ui/contextmenu.cpp:253
+#: ../src/ui/contextmenu.cpp:248 ../src/ui/contextmenu.cpp:254
 msgid "Edit Externally..."
 msgstr "Dışarıda düzenle..."
 
-#: ../src/ui/contextmenu.cpp:258 ../share/ui/menus.ui:1112
+#: ../src/ui/contextmenu.cpp:259 ../share/ui/menus.ui:1112
 msgid "_Text and Font..."
 msgstr "_Yazı ve yazı tipi..."
 
-#: ../src/ui/contextmenu.cpp:259 ../share/ui/menus.ui:1171
+#: ../src/ui/contextmenu.cpp:260 ../share/ui/menus.ui:1171
 msgid "Check Spellin_g..."
 msgstr "Ya_zım denetimi..."
 
-#: ../src/ui/contextmenu.cpp:269 ../share/ui/menus.ui:292
+#: ../src/ui/contextmenu.cpp:270 ../share/ui/menus.ui:292
 msgid "Fill _and Stroke"
 msgstr "Dolgu _ve kontur"
 
-#: ../src/ui/contextmenu.cpp:270 ../share/ui/menus.ui:297
+#: ../src/ui/contextmenu.cpp:271 ../share/ui/menus.ui:297
 msgid "_Fill Color"
 msgstr "_Dolgu rengi"
 
-#: ../src/ui/contextmenu.cpp:271 ../share/ui/menus.ui:302
+#: ../src/ui/contextmenu.cpp:272 ../share/ui/menus.ui:302
 msgid "_Stroke Color"
 msgstr "_Kontur rengi"
 
-#: ../src/ui/contextmenu.cpp:272 ../share/ui/menus.ui:307
+#: ../src/ui/contextmenu.cpp:273 ../share/ui/menus.ui:307
 msgid "Stroke St_yle"
 msgstr "Kontur st_ili"
 
-#: ../src/ui/contextmenu.cpp:273 ../share/ui/menus.ui:312
+#: ../src/ui/contextmenu.cpp:274 ../share/ui/menus.ui:312
 msgid "_Object Type"
 msgstr "_Nesne türü"
 
-#: ../src/ui/contextmenu.cpp:274 ../share/ui/menus.ui:289
+#: ../src/ui/contextmenu.cpp:275 ../share/ui/menus.ui:289
 msgid "Select Sa_me"
 msgstr "Ay_nılarını seç"
 
-#: ../src/ui/contextmenu.cpp:279
+#: ../src/ui/contextmenu.cpp:280
 msgid "_Move to Layer..."
 msgstr "_Katmana taşı..."
 
-#: ../src/ui/contextmenu.cpp:280
+#: ../src/ui/contextmenu.cpp:281
 msgid "Create Anchor (Hyperlink)"
 msgstr "Bağlantı oluştur (hyperlink)"
 
-#: ../src/ui/contextmenu.cpp:281 ../share/ui/menus.ui:802
+#: ../src/ui/contextmenu.cpp:282 ../share/ui/menus.ui:802
 msgid "_Group"
 msgstr "_Grupla"
 
-#: ../src/ui/contextmenu.cpp:283 ../share/ui/menus.ui:807
+#: ../src/ui/contextmenu.cpp:284 ../share/ui/menus.ui:807
 msgid "_Ungroup"
 msgstr "_Grubu çöz"
 
-#: ../src/ui/contextmenu.cpp:284
+#: ../src/ui/contextmenu.cpp:285
 msgid "Enter Group %1"
 msgstr "%1 grubuna gir"
 
-#: ../src/ui/contextmenu.cpp:288
+#: ../src/ui/contextmenu.cpp:289
 msgid "Group to Layer"
 msgstr "Grubu katmana"
 
-#: ../src/ui/contextmenu.cpp:294
+#: ../src/ui/contextmenu.cpp:295
 msgid "_Pop Selection out of Group"
 msgstr "_Seçimi grubun dışına çıkar"
 
-#: ../src/ui/contextmenu.cpp:301
+#: ../src/ui/contextmenu.cpp:302
 msgid "Set Cl_ip"
 msgstr "Kırpma ay_arla"
 
-#: ../src/ui/contextmenu.cpp:304
+#: ../src/ui/contextmenu.cpp:305
 msgid "Release C_lip"
 msgstr "Kırpmayı b_ırak"
 
-#: ../src/ui/contextmenu.cpp:306 ../share/ui/menus.ui:834
+#: ../src/ui/contextmenu.cpp:307 ../share/ui/menus.ui:834
 msgid "Set Clip G_roup"
 msgstr "Kırpma grubu o_luştur"
 
-#: ../src/ui/contextmenu.cpp:309
+#: ../src/ui/contextmenu.cpp:310
 msgid "Set Mask"
 msgstr "Maske ayarla"
 
-#: ../src/ui/contextmenu.cpp:312
+#: ../src/ui/contextmenu.cpp:313
 msgid "Release Mask"
 msgstr "Maskeyi bırak"
 
-#: ../src/ui/contextmenu.cpp:318
+#: ../src/ui/contextmenu.cpp:319
 msgid "Hide Selected Objects"
 msgstr "Seçilmiş nesneleri gizle"
 
-#: ../src/ui/contextmenu.cpp:319
+#: ../src/ui/contextmenu.cpp:320
 msgid "Lock Selected Objects"
 msgstr "Seçilmiş nesneleri kilitle"
 
-#: ../src/ui/contextmenu.cpp:325
+#: ../src/ui/contextmenu.cpp:326
 msgid "_Open Link in Browser"
 msgstr "_Bağlantıyı tarayıcıda aç"
 
-#: ../src/ui/contextmenu.cpp:326
+#: ../src/ui/contextmenu.cpp:327
 msgid "_Remove Link"
 msgstr "Bağlantıyı _kaldır"
 
-#: ../src/ui/contextmenu.cpp:335
+#: ../src/ui/contextmenu.cpp:336
 msgid "Unhide Objects Below Cursor"
 msgstr "İmlecin altındaki nesneleri göster"
 
-#: ../src/ui/contextmenu.cpp:338
+#: ../src/ui/contextmenu.cpp:339
 msgid "Unlock Objects Below Cursor"
 msgstr "İmlecin altındaki nesnelerin kilidini aç"
 
-#: ../src/ui/contextmenu.cpp:345 ../share/ui/menus.ui:673
+#: ../src/ui/contextmenu.cpp:346 ../share/ui/menus.ui:673
 msgid "_Add Layer..."
 msgstr "_Katman ekle..."
 
-#: ../src/ui/contextmenu.cpp:346
+#: ../src/ui/contextmenu.cpp:347
 msgid "D_uplicate Layer"
 msgstr "K_atmanı çoğalt"
 
-#: ../src/ui/contextmenu.cpp:347
+#: ../src/ui/contextmenu.cpp:348
 msgid "_Delete Layer"
 msgstr "Ka_tmanı sil"
 
-#: ../src/ui/contextmenu.cpp:348 ../share/ui/menus.ui:678
+#: ../src/ui/contextmenu.cpp:349 ../share/ui/menus.ui:678
 msgid "Re_name Layer..."
 msgstr "Katmanı _yeniden adlandır..."
 
-#: ../src/ui/contextmenu.cpp:349
+#: ../src/ui/contextmenu.cpp:350
 msgid "Layer to _Group"
 msgstr "Katmandan _gruba"
 
-#: ../src/ui/contextmenu.cpp:353 ../share/ui/menus.ui:735
+#: ../src/ui/contextmenu.cpp:354 ../share/ui/menus.ui:735
 msgid "_Raise Layer"
 msgstr "Ka_tmanı bir üste taşı"
 
-#: ../src/ui/contextmenu.cpp:354 ../share/ui/menus.ui:741
+#: ../src/ui/contextmenu.cpp:355 ../share/ui/menus.ui:741
 msgid "_Lower Layer"
 msgstr "_Katmanı bir alta taşı"
 
-#: ../src/ui/contextmenu.cpp:358
+#: ../src/ui/contextmenu.cpp:359
 msgid "_Hide/Show Other Layers"
 msgstr "_Diğer katmanları göster/gizle"
 
-#: ../src/ui/contextmenu.cpp:359
+#: ../src/ui/contextmenu.cpp:360
 msgid "_Hide All Layers"
 msgstr "_Tüm katmanları gizle"
 
-#: ../src/ui/contextmenu.cpp:360
+#: ../src/ui/contextmenu.cpp:361
 msgid "_Show All Layers"
 msgstr "Tüm katmanları _göster"
 
-#: ../src/ui/contextmenu.cpp:364
+#: ../src/ui/contextmenu.cpp:365
 msgid "_Lock/Unlock Other Layers"
 msgstr "Diğer katmanları _kilitle/kilidini aç"
 
-#: ../src/ui/contextmenu.cpp:365
+#: ../src/ui/contextmenu.cpp:366
 msgid "_Lock All Layers"
 msgstr "Tü_m katmanları kilitle"
 
-#: ../src/ui/contextmenu.cpp:366
+#: ../src/ui/contextmenu.cpp:367
 msgid "_Unlock All Layers"
 msgstr "Tüm katmanların kilidini _aç"
 
-#: ../src/ui/contextmenu.cpp:414
+#: ../src/ui/contextmenu.cpp:415
 msgctxt "Undo"
 msgid "Unhid objects"
 msgstr "Nesneler görünür yapıldı"
 
-#: ../src/ui/contextmenu.cpp:414
+#: ../src/ui/contextmenu.cpp:415
 msgctxt "Undo"
 msgid "Unlocked objects"
 msgstr "Nesnelerin kilidi açıldı"
@@ -24896,321 +24924,321 @@ msgstr "Panoyu kapat"
 msgid "Dialog Window"
 msgstr "İletişim kutusu"
 
-#: ../src/ui/dialog/document-properties.cpp:134
+#: ../src/ui/dialog/document-properties.cpp:135
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1451
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1567
 msgid "_Remove"
 msgstr "_Kaldır"
 
-#: ../src/ui/dialog/document-properties.cpp:172
+#: ../src/ui/dialog/document-properties.cpp:173
 msgid "Show _guides"
 msgstr "Kılavuzları _göster"
 
-#: ../src/ui/dialog/document-properties.cpp:172
+#: ../src/ui/dialog/document-properties.cpp:173
 msgid "Show or hide guides"
 msgstr "Kılavuzları gösterir ya da gizler"
 
-#: ../src/ui/dialog/document-properties.cpp:173
+#: ../src/ui/dialog/document-properties.cpp:174
 msgid "Lock all guides"
 msgstr "Tüm kılavuzları kilitle"
 
-#: ../src/ui/dialog/document-properties.cpp:174
+#: ../src/ui/dialog/document-properties.cpp:175
 msgid "Guide co_lor:"
 msgstr "Kılavuz re_ngi:"
 
-#: ../src/ui/dialog/document-properties.cpp:174
+#: ../src/ui/dialog/document-properties.cpp:175
 msgid "Guideline color"
 msgstr "Kılavuz çizgisinin rengi"
 
-#: ../src/ui/dialog/document-properties.cpp:174
+#: ../src/ui/dialog/document-properties.cpp:175
 msgid "Color of guidelines"
 msgstr "Kılavuz çizgilerinin rengi"
 
-#: ../src/ui/dialog/document-properties.cpp:175
+#: ../src/ui/dialog/document-properties.cpp:176
 msgid "_Highlight color:"
 msgstr "_Vurgu rengi:"
 
-#: ../src/ui/dialog/document-properties.cpp:175
+#: ../src/ui/dialog/document-properties.cpp:176
 msgid "Highlighted guideline color"
 msgstr "Vurgulanan kılavuz çizgisinin rengi"
 
-#: ../src/ui/dialog/document-properties.cpp:176
+#: ../src/ui/dialog/document-properties.cpp:177
 msgid "Color of a guideline when it is under mouse"
 msgstr "Farenin altındaki kılavuz çizgilerinin rengi"
 
-#: ../src/ui/dialog/document-properties.cpp:177
+#: ../src/ui/dialog/document-properties.cpp:178
 msgid "Create guides around the current page"
 msgstr "Geçerli sayfanın etrafında kılavuzlar oluştur"
 
-#: ../src/ui/dialog/document-properties.cpp:178
+#: ../src/ui/dialog/document-properties.cpp:179
 msgid "Delete all guides"
 msgstr "Tüm kılavuzları sil"
 
-#: ../src/ui/dialog/document-properties.cpp:191
+#: ../src/ui/dialog/document-properties.cpp:192
 #: ../share/ui/page-properties.glade:684
 msgid "Display"
 msgstr "Görüntüle"
 
-#: ../src/ui/dialog/document-properties.cpp:192 ../share/ui/toolbar-snap.ui:781
+#: ../src/ui/dialog/document-properties.cpp:193 ../share/ui/toolbar-snap.ui:781
 msgid "Guides"
 msgstr "Kılavuzlar"
 
-#: ../src/ui/dialog/document-properties.cpp:195
+#: ../src/ui/dialog/document-properties.cpp:196
 msgid "Scripting"
 msgstr "Betikler"
 
-#: ../src/ui/dialog/document-properties.cpp:196
+#: ../src/ui/dialog/document-properties.cpp:197
 #: ../src/ui/dialog/document-resources.cpp:942
 #: ../share/ui/dialog-document-resources.glade:67
 msgid "Metadata"
 msgstr "Üst veriler"
 
-#: ../src/ui/dialog/document-properties.cpp:197
+#: ../src/ui/dialog/document-properties.cpp:198
 #: ../src/ui/dialog/document-resources.cpp:941
 #: ../share/ui/inkscape-about.glade:189
 msgid "License"
 msgstr "Lisans"
 
-#: ../src/ui/dialog/document-properties.cpp:311
-#: ../src/ui/toolbar/page-toolbar.cpp:389
+#: ../src/ui/dialog/document-properties.cpp:312
+#: ../src/ui/toolbar/page-toolbar.cpp:390
 msgctxt "Undo"
 msgid "Set page size"
 msgstr "Sayfa boyutu ayarlandı"
 
-#: ../src/ui/dialog/document-properties.cpp:322
+#: ../src/ui/dialog/document-properties.cpp:323
 msgctxt "Undo"
 msgid "Set viewbox position"
 msgstr "Görünüm kutusu konumu ayarlandı"
 
-#: ../src/ui/dialog/document-properties.cpp:334
+#: ../src/ui/dialog/document-properties.cpp:335
 msgctxt "Undo"
 msgid "Set viewbox size"
 msgstr "Görünüm kutusu boyutu ayarlandı"
 
-#: ../src/ui/dialog/document-properties.cpp:386
+#: ../src/ui/dialog/document-properties.cpp:387
 msgctxt "Undo"
 msgid "Set page scale"
 msgstr "Sayfa ölçeği ayarlandı"
 
-#: ../src/ui/dialog/document-properties.cpp:466
+#: ../src/ui/dialog/document-properties.cpp:467
 msgctxt "Undo"
 msgid "Desk color"
 msgstr "Masa rengi uygulandı"
 
-#: ../src/ui/dialog/document-properties.cpp:469
+#: ../src/ui/dialog/document-properties.cpp:470
 msgctxt "Undo"
 msgid "Background color"
 msgstr "Arka plan rengi uygulandı"
 
-#: ../src/ui/dialog/document-properties.cpp:472
+#: ../src/ui/dialog/document-properties.cpp:473
 msgctxt "Undo"
 msgid "Border color"
 msgstr "Kenarlık rengi uygulandı"
 
-#: ../src/ui/dialog/document-properties.cpp:515
+#: ../src/ui/dialog/document-properties.cpp:516
 msgctxt "Undo"
 msgid "Toggle checkerboard"
 msgstr "Dama tahtası açıldı/kapatıldı"
 
-#: ../src/ui/dialog/document-properties.cpp:518
+#: ../src/ui/dialog/document-properties.cpp:519
 msgctxt "Undo"
 msgid "Toggle page border"
 msgstr "Sayfa kenarlığı açıldı/kapatıldı"
 
-#: ../src/ui/dialog/document-properties.cpp:521
+#: ../src/ui/dialog/document-properties.cpp:522
 msgctxt "Undo"
 msgid "Toggle border on top"
 msgstr "Üst kenarlık açıldı/kapatıldı"
 
-#: ../src/ui/dialog/document-properties.cpp:524
+#: ../src/ui/dialog/document-properties.cpp:525
 msgctxt "Undo"
 msgid "Toggle page shadow"
 msgstr "Sayfa gölgesi açıldı/kapatıldı"
 
-#: ../src/ui/dialog/document-properties.cpp:527
+#: ../src/ui/dialog/document-properties.cpp:528
 msgctxt "Undo"
 msgid "Toggle anti-aliasing"
 msgstr "Kenar yumuşatma açıldı/kapatıldı"
 
-#: ../src/ui/dialog/document-properties.cpp:530
+#: ../src/ui/dialog/document-properties.cpp:531
 msgctxt "Undo"
 msgid "Toggle clip to page mode"
 msgstr "Kırpmadan sayfa kipine geç"
 
-#: ../src/ui/dialog/document-properties.cpp:533
+#: ../src/ui/dialog/document-properties.cpp:534
 msgctxt "Undo"
 msgid "Toggle page label style"
 msgstr "Sayfa etiketi stili açıldı/kapatıldı"
 
-#: ../src/ui/dialog/document-properties.cpp:536
+#: ../src/ui/dialog/document-properties.cpp:537
 msgctxt "Undo"
 msgid "Toggle system coordinate Y axis orientation"
 msgstr "Sistem koordinatı Y ekseni doğrultusu tersine çevrildi"
 
-#: ../src/ui/dialog/document-properties.cpp:539
+#: ../src/ui/dialog/document-properties.cpp:540
 msgctxt "Undo"
 msgid "Toggle system coordinate origin correction"
 msgstr "Sistem koordinatı merkez düzeltmesi tersine çevrildi"
 
-#: ../src/ui/dialog/document-properties.cpp:574
+#: ../src/ui/dialog/document-properties.cpp:575
 msgid "<b>Guides</b>"
 msgstr "<b>Kılavuzlar</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:687
+#: ../src/ui/dialog/document-properties.cpp:688
 msgctxt "Undo"
 msgid "Link Color Profile"
 msgstr "Renk profili bağlandı"
 
-#: ../src/ui/dialog/document-properties.cpp:737
+#: ../src/ui/dialog/document-properties.cpp:738
 msgctxt "Undo"
 msgid "Remove linked color profile"
 msgstr "Bağlantılı renk profili kaldırıldı"
 
-#: ../src/ui/dialog/document-properties.cpp:755
+#: ../src/ui/dialog/document-properties.cpp:756
 msgid "<b>Linked Color Profiles:</b>"
 msgstr "<b>Bağlantılı renk profilleri:</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:757
+#: ../src/ui/dialog/document-properties.cpp:758
 msgid "<b>Available Color Profiles:</b>"
 msgstr "<b>Kullanılabilecek renk profilleri:</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:759
+#: ../src/ui/dialog/document-properties.cpp:760
 msgid "Unlink Profile"
 msgstr "Profil bağlantısını kaldır"
 
-#: ../src/ui/dialog/document-properties.cpp:811
+#: ../src/ui/dialog/document-properties.cpp:812
 msgid "Profile Name"
 msgstr "Profil adı"
 
-#: ../src/ui/dialog/document-properties.cpp:834
+#: ../src/ui/dialog/document-properties.cpp:835
 msgid "External scripts"
 msgstr "Dış betikler"
 
-#: ../src/ui/dialog/document-properties.cpp:835
+#: ../src/ui/dialog/document-properties.cpp:836
 msgid "Embedded scripts"
 msgstr "Gömülü betikler"
 
-#: ../src/ui/dialog/document-properties.cpp:839
+#: ../src/ui/dialog/document-properties.cpp:840
 msgid "<b>External script files:</b>"
 msgstr "<b>Dış betik dosyaları:</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:841
+#: ../src/ui/dialog/document-properties.cpp:842
 msgid "Add the current file name or browse for a file"
 msgstr "Güncel dosya adını ekle veya bir dosyaya göz at"
 
-#: ../src/ui/dialog/document-properties.cpp:844
-#: ../src/ui/dialog/document-properties.cpp:900
+#: ../src/ui/dialog/document-properties.cpp:845
+#: ../src/ui/dialog/document-properties.cpp:901
 msgid "Remove"
 msgstr "Kaldır"
 
-#: ../src/ui/dialog/document-properties.cpp:895
+#: ../src/ui/dialog/document-properties.cpp:896
 msgid "<b>Embedded script files:</b>"
 msgstr "<b>Gömülü betik dosyaları:</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:939
+#: ../src/ui/dialog/document-properties.cpp:940
 msgid "Script ID"
 msgstr "Betik kimliği"
 
-#: ../src/ui/dialog/document-properties.cpp:945
+#: ../src/ui/dialog/document-properties.cpp:946
 msgid "<b>Content:</b>"
 msgstr "<b>İçerik:</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:1009
+#: ../src/ui/dialog/document-properties.cpp:1010
 msgid "<b>Dublin Core Entities</b>"
 msgstr "<b>Dublin Core varlıkları</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:1037
+#: ../src/ui/dialog/document-properties.cpp:1038
 msgid "_Save as default"
 msgstr "Öntanımlı _olarak kaydet"
 
-#: ../src/ui/dialog/document-properties.cpp:1038
+#: ../src/ui/dialog/document-properties.cpp:1039
 msgid "Save this metadata as the default metadata"
 msgstr "Bu üst verileri öntanımlı üst veriler olarak kaydeder"
 
-#: ../src/ui/dialog/document-properties.cpp:1039
+#: ../src/ui/dialog/document-properties.cpp:1040
 msgid "Use _default"
 msgstr "Öntanımlıları _kullan"
 
-#: ../src/ui/dialog/document-properties.cpp:1040
+#: ../src/ui/dialog/document-properties.cpp:1041
 msgid "Use the previously saved default metadata here"
 msgstr "Daha önce kaydedilmiş öntanımlı üst verileri burada kullanır"
 
-#: ../src/ui/dialog/document-properties.cpp:1054
+#: ../src/ui/dialog/document-properties.cpp:1055
 msgid "<b>License</b>"
 msgstr "<b>Lisans</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:1089
+#: ../src/ui/dialog/document-properties.cpp:1090
 msgctxt "Undo"
 msgid "Add external script..."
 msgstr "Dış betik eklendi..."
 
-#: ../src/ui/dialog/document-properties.cpp:1103
+#: ../src/ui/dialog/document-properties.cpp:1104
 msgid "JavaScript Files"
 msgstr "JavaScript dosyaları"
 
-#: ../src/ui/dialog/document-properties.cpp:1107
+#: ../src/ui/dialog/document-properties.cpp:1108
 msgid "Select a script to load"
 msgstr "Yüklenecek bir komut dosyası seçin"
 
-#: ../src/ui/dialog/document-properties.cpp:1130
+#: ../src/ui/dialog/document-properties.cpp:1131
 msgctxt "Undo"
 msgid "Add embedded script..."
 msgstr "Gömülü betik eklendi..."
 
-#: ../src/ui/dialog/document-properties.cpp:1162
+#: ../src/ui/dialog/document-properties.cpp:1163
 msgctxt "Undo"
 msgid "Remove external script"
 msgstr "Dış betik kaldırıldı"
 
-#: ../src/ui/dialog/document-properties.cpp:1190
+#: ../src/ui/dialog/document-properties.cpp:1191
 msgctxt "Undo"
 msgid "Remove embedded script"
 msgstr "Gömülü betik kaldırıldı"
 
-#: ../src/ui/dialog/document-properties.cpp:1287
+#: ../src/ui/dialog/document-properties.cpp:1288
 msgctxt "Undo"
 msgid "Edit embedded script"
 msgstr "Gömülü betik düzenlendi"
 
-#: ../src/ui/dialog/document-properties.cpp:1399
+#: ../src/ui/dialog/document-properties.cpp:1400
 msgid "New Grid"
 msgstr "Yeni ızgara"
 
-#: ../src/ui/dialog/document-properties.cpp:1410
+#: ../src/ui/dialog/document-properties.cpp:1411
 msgid "There are no grids defined."
 msgstr "Tanımlanmış bir ızgara yok."
 
-#: ../src/ui/dialog/document-properties.cpp:1624
+#: ../src/ui/dialog/document-properties.cpp:1625
 msgctxt "Undo"
 msgid "Create new grid"
 msgstr "Yeni ızgara oluşturuldu"
 
-#: ../src/ui/dialog/document-properties.cpp:1659
+#: ../src/ui/dialog/document-properties.cpp:1660
 msgctxt "Grid"
 msgid "Rectangular"
 msgstr "Dikdörtgen"
 
-#: ../src/ui/dialog/document-properties.cpp:1660
+#: ../src/ui/dialog/document-properties.cpp:1661
 msgctxt "Grid"
 msgid "Axonometric"
 msgstr "Aksonometrik"
 
-#: ../src/ui/dialog/document-properties.cpp:1661
+#: ../src/ui/dialog/document-properties.cpp:1662
 msgctxt "Grid"
 msgid "Modular"
 msgstr "Modüler"
 
 #
 # File: ../src/display/canvas-grid.cpp, line: 306
-#: ../src/ui/dialog/document-properties.cpp:1686
+#: ../src/ui/dialog/document-properties.cpp:1687
 msgid "Makes the grid available for working with on the canvas."
 msgstr "Izgarayı tuvalin üzerinde kullanılabilir yapar."
 
-#: ../src/ui/dialog/document-properties.cpp:1690
+#: ../src/ui/dialog/document-properties.cpp:1691
 msgid "Snap to visible _grid lines only"
 msgstr "Yalnızca görünen _ızgara çizgilerine yapıştır"
 
-#: ../src/ui/dialog/document-properties.cpp:1691
+#: ../src/ui/dialog/document-properties.cpp:1692
 msgid ""
 "When zoomed out, not all grid lines will be displayed. Only the visible ones "
 "will be snapped to"
@@ -25218,7 +25246,7 @@ msgstr ""
 "Uzaklaştırıldığında, tüm ızgara çizgileri gösterilmez. Yalnızca görünür "
 "olanlara yapışılır"
 
-#: ../src/ui/dialog/document-properties.cpp:1695
+#: ../src/ui/dialog/document-properties.cpp:1696
 msgid ""
 "Determines whether the grid is displayed or not. Objects are still snapped "
 "to invisible grids."
@@ -25226,23 +25254,23 @@ msgstr ""
 "Kılavuzun görüntülenip görüntülenmeyeceğini belirler. Nesneler hala görünmez "
 "ızgaralara yapışır."
 
-#: ../src/ui/dialog/document-properties.cpp:1711
+#: ../src/ui/dialog/document-properties.cpp:1712
 msgid "_Show dots instead of lines"
 msgstr "Çizgiler yerine _noktalarla göster"
 
-#: ../src/ui/dialog/document-properties.cpp:1711
+#: ../src/ui/dialog/document-properties.cpp:1712
 msgid "If set, displays dots at gridpoints instead of gridlines"
 msgstr "Açıldığında, ızgaraları çizgiler yerine noktalar olarak gösterir"
 
-#: ../src/ui/dialog/document-properties.cpp:1715
+#: ../src/ui/dialog/document-properties.cpp:1716
 msgid "Align to page:"
 msgstr "Sayfaya hizala:"
 
-#: ../src/ui/dialog/document-properties.cpp:1726
+#: ../src/ui/dialog/document-properties.cpp:1727
 msgid "Set angle from aspect ratio:"
 msgstr "Açıyı en boy oranından ayarla:"
 
-#: ../src/ui/dialog/document-properties.cpp:1736
+#: ../src/ui/dialog/document-properties.cpp:1737
 #: ../share/ui/object-properties.ui:94
 msgid "Set"
 msgstr "Ayarla"
@@ -25250,7 +25278,7 @@ msgstr "Ayarla"
 #. TRANSLATORS: Axonometric grid looks like a pattern of parallelograms. Their width to height proportions
 #. can be manipulated by changing angles in the axonometric grid. This DX/DY ratio does just that.
 #. Pressing "Set" button will calculate grid angles to produce parallelograms with requested widh to height ratio.
-#: ../src/ui/dialog/document-properties.cpp:1743
+#: ../src/ui/dialog/document-properties.cpp:1744
 msgid ""
 "Automatically calculate angles from width to height ratio\n"
 "of a single grid parallelogram"
@@ -25258,99 +25286,99 @@ msgstr ""
 "Tek bir ızgara paralelkenarın genişlik/yükseklik oranından\n"
 "açıları kendiliğinden hesaplar"
 
-#: ../src/ui/dialog/document-properties.cpp:1778
+#: ../src/ui/dialog/document-properties.cpp:1779
 msgid "Grid _units:"
 msgstr "Izgara _birimleri:"
 
-#: ../src/ui/dialog/document-properties.cpp:1780
+#: ../src/ui/dialog/document-properties.cpp:1781
 msgid "_Origin X:"
 msgstr "Merkezin _x değeri:"
 
-#: ../src/ui/dialog/document-properties.cpp:1780
+#: ../src/ui/dialog/document-properties.cpp:1781
 #: ../src/ui/dialog/inkscape-preferences.cpp:2219
 #: ../src/ui/dialog/inkscape-preferences.cpp:2234
 #: ../src/ui/dialog/inkscape-preferences.cpp:2266
 msgid "X coordinate of grid origin"
 msgstr "Izgara merkezinin x koordinatı"
 
-#: ../src/ui/dialog/document-properties.cpp:1783
+#: ../src/ui/dialog/document-properties.cpp:1784
 msgid "O_rigin Y:"
 msgstr "Merkezin _y değeri:"
 
-#: ../src/ui/dialog/document-properties.cpp:1783
+#: ../src/ui/dialog/document-properties.cpp:1784
 #: ../src/ui/dialog/inkscape-preferences.cpp:2220
 #: ../src/ui/dialog/inkscape-preferences.cpp:2235
 #: ../src/ui/dialog/inkscape-preferences.cpp:2267
 msgid "Y coordinate of grid origin"
 msgstr "Izgara merkezinin y koordinatı"
 
-#: ../src/ui/dialog/document-properties.cpp:1786
-#: ../src/ui/dialog/document-properties.cpp:2046
+#: ../src/ui/dialog/document-properties.cpp:1787
+#: ../src/ui/dialog/document-properties.cpp:2058
 #: ../src/ui/dialog/inkscape-preferences.cpp:2221
 msgid "Distance between vertical grid lines"
 msgstr "Dikey ızgara çizgileri arasındaki uzaklık"
 
-#: ../src/ui/dialog/document-properties.cpp:1789
-#: ../src/ui/dialog/document-properties.cpp:2048
+#: ../src/ui/dialog/document-properties.cpp:1790
+#: ../src/ui/dialog/document-properties.cpp:2060
 #: ../src/ui/dialog/inkscape-preferences.cpp:2222
 msgid "Distance between horizontal grid lines"
 msgstr "Yatay ızgara çizgileri arasındaki uzaklık"
 
-#: ../src/ui/dialog/document-properties.cpp:1793
+#: ../src/ui/dialog/document-properties.cpp:1794
 msgid "Gap _X:"
 msgstr "_X aralığı:"
 
-#: ../src/ui/dialog/document-properties.cpp:1793
+#: ../src/ui/dialog/document-properties.cpp:1794
 #: ../src/ui/dialog/inkscape-preferences.cpp:2270
 msgid "Horizontal distance between blocks"
 msgstr "Bloklar arasındaki yatay uzaklık"
 
-#: ../src/ui/dialog/document-properties.cpp:1796
+#: ../src/ui/dialog/document-properties.cpp:1797
 msgid "Gap _Y:"
 msgstr "_Y aralığı:"
 
-#: ../src/ui/dialog/document-properties.cpp:1796
+#: ../src/ui/dialog/document-properties.cpp:1797
 #: ../src/ui/dialog/inkscape-preferences.cpp:2271
 msgid "Vertical distance between blocks"
 msgstr "Bloklar arasındaki dikey uzaklık"
 
-#: ../src/ui/dialog/document-properties.cpp:1799
+#: ../src/ui/dialog/document-properties.cpp:1800
 msgid "_Margin X:"
 msgstr "X kenar _boşluğu:"
 
-#: ../src/ui/dialog/document-properties.cpp:1799
+#: ../src/ui/dialog/document-properties.cpp:1800
 #: ../src/ui/dialog/inkscape-preferences.cpp:2272
 msgid "Right and left margins"
 msgstr "Sağ ve sol kenar boşlukları"
 
-#: ../src/ui/dialog/document-properties.cpp:1802
+#: ../src/ui/dialog/document-properties.cpp:1803
 msgid "M_argin Y:"
 msgstr "Y kenar b_oşluğu:"
 
-#: ../src/ui/dialog/document-properties.cpp:1802
+#: ../src/ui/dialog/document-properties.cpp:1803
 #: ../src/ui/dialog/inkscape-preferences.cpp:2273
 msgid "Top and bottom margins"
 msgstr "Üst ve alt kenar boşlukları"
 
-#: ../src/ui/dialog/document-properties.cpp:1806
+#: ../src/ui/dialog/document-properties.cpp:1807
 msgid "An_gle of X:"
 msgstr "X açı_sı:"
 
-#: ../src/ui/dialog/document-properties.cpp:1806
+#: ../src/ui/dialog/document-properties.cpp:1807
 #: ../src/ui/dialog/inkscape-preferences.cpp:2242
 msgid "Angle of x-axis relative to horizontal direction"
 msgstr "X yönündeki perspektif çizgilerinin açısı"
 
-#: ../src/ui/dialog/document-properties.cpp:1808
+#: ../src/ui/dialog/document-properties.cpp:1809
 msgid "Ang_le of Z:"
 msgstr "_Z açısı:"
 
-#: ../src/ui/dialog/document-properties.cpp:1808
+#: ../src/ui/dialog/document-properties.cpp:1809
 #: ../src/ui/dialog/inkscape-preferences.cpp:2244
 msgid "Angle of z-axis relative to horizontal direction"
 msgstr "Z yönündeki perspektif çizgilerinin açısı"
 
-#: ../src/ui/dialog/document-properties.cpp:1810
+#: ../src/ui/dialog/document-properties.cpp:1811
 #: ../src/ui/dialog/inkscape-preferences.cpp:2246
 msgid ""
 "If set, y-axis will be vertical. Otherwise, it will be calculated from x and "
@@ -25358,107 +25386,107 @@ msgid ""
 msgstr ""
 "Ayarlandığında, Y ekseni dikey olur. Yoksa, X ve Z açılarından hesaplanır."
 
-#: ../src/ui/dialog/document-properties.cpp:1813
+#: ../src/ui/dialog/document-properties.cpp:1814
 msgid "Grid color"
 msgstr "Izgara rengi"
 
-#: ../src/ui/dialog/document-properties.cpp:1814
+#: ../src/ui/dialog/document-properties.cpp:1815
 msgid "Color of the grid lines"
 msgstr "Izgara çizgilerinin rengi"
 
-#: ../src/ui/dialog/document-properties.cpp:1828
+#: ../src/ui/dialog/document-properties.cpp:1829
 msgid "Major grid line e_very:"
 msgstr "_Büyük ızgara çizgisi sıklığı:"
 
-#: ../src/ui/dialog/document-properties.cpp:1828
+#: ../src/ui/dialog/document-properties.cpp:1829
 msgid "Number of lines"
 msgstr "Satır sayısı"
 
-#: ../src/ui/dialog/document-properties.cpp:1832
+#: ../src/ui/dialog/document-properties.cpp:1833
 msgctxt "Undo"
 msgid "Change grid units"
 msgstr "Izgara birimleri değiştirildi"
 
-#: ../src/ui/dialog/document-properties.cpp:1833
 #: ../src/ui/dialog/document-properties.cpp:1834
 #: ../src/ui/dialog/document-properties.cpp:1835
-#: ../src/ui/dialog/document-properties.cpp:1839
+#: ../src/ui/dialog/document-properties.cpp:1836
+#: ../src/ui/dialog/document-properties.cpp:1840
 msgctxt "Undo"
 msgid "Change grid dimensions"
 msgstr "Izgara boyutları değiştirildi"
 
-#: ../src/ui/dialog/document-properties.cpp:1836
+#: ../src/ui/dialog/document-properties.cpp:1837
 msgctxt "Undo"
 msgid "Change grid color"
 msgstr "Izgara rengi değiştirildi"
 
-#: ../src/ui/dialog/document-properties.cpp:1837
+#: ../src/ui/dialog/document-properties.cpp:1838
 msgctxt "Undo"
 msgid "Change grid number of lines"
 msgstr "Izgara satır sayısı değiştirildi"
 
-#: ../src/ui/dialog/document-properties.cpp:1855
+#: ../src/ui/dialog/document-properties.cpp:1856
 msgid "Swap axes"
 msgstr "Ekenleri değiştir"
 
-#: ../src/ui/dialog/document-properties.cpp:1856
+#: ../src/ui/dialog/document-properties.cpp:1857
 msgid "Swap axonometric grid axes"
 msgstr "Aksonometrik ızgara eksenlerini değiştir"
 
-#: ../src/ui/dialog/document-properties.cpp:1889
+#: ../src/ui/dialog/document-properties.cpp:1890
 msgid "Delete this grid"
 msgstr "Bu ızgarayı sil"
 
-#: ../src/ui/dialog/document-properties.cpp:1893
+#: ../src/ui/dialog/document-properties.cpp:1894
 msgctxt "Undo"
 msgid "Remove grid"
 msgstr "Izgara kaldırıldı"
 
-#: ../src/ui/dialog/document-properties.cpp:1909
+#: ../src/ui/dialog/document-properties.cpp:1910
 msgctxt "popup-align-grid-origin"
 msgid "Align"
 msgstr "Hizala"
 
-#: ../src/ui/dialog/document-properties.cpp:1910
+#: ../src/ui/dialog/document-properties.cpp:1911
 msgid "Align grid origin relative to active page."
 msgstr "Izgara merkezini etkin sayfaya göre hizalar."
 
-#: ../src/ui/dialog/document-properties.cpp:1942
+#: ../src/ui/dialog/document-properties.cpp:1943
 msgid "Change to a different grid type."
 msgstr "Izgara türünü değiştirir."
 
-#: ../src/ui/dialog/document-properties.cpp:2045
+#: ../src/ui/dialog/document-properties.cpp:2057
 msgid "Block _width:"
 msgstr "Blok _genişliği:"
 
-#: ../src/ui/dialog/document-properties.cpp:2045
+#: ../src/ui/dialog/document-properties.cpp:2057
 msgid "Spacing _X:"
 msgstr "_X aralığı:"
 
-#: ../src/ui/dialog/document-properties.cpp:2046
+#: ../src/ui/dialog/document-properties.cpp:2058
 #: ../src/ui/dialog/inkscape-preferences.cpp:2268
 msgid "Width of grid modules"
 msgstr "Izgara modüllerinin genişliği"
 
-#: ../src/ui/dialog/document-properties.cpp:2047
+#: ../src/ui/dialog/document-properties.cpp:2059
 msgid "Spacing _Y:"
 msgstr "_Y aralığı:"
 
-#: ../src/ui/dialog/document-properties.cpp:2051
+#: ../src/ui/dialog/document-properties.cpp:2063
 msgid "_Height:"
 msgstr "_Yükseklik:"
 
-#: ../src/ui/dialog/document-properties.cpp:2052
+#: ../src/ui/dialog/document-properties.cpp:2064
 #: ../src/ui/dialog/inkscape-preferences.cpp:2237
 msgid "Height of grid cell, vertical distance between grid intersections"
 msgstr ""
 "Izgara hücresinin yüksekliği, ızgara kesişimleri arasındaki dikey uzaklık"
 
-#: ../src/ui/dialog/document-properties.cpp:2055
+#: ../src/ui/dialog/document-properties.cpp:2067
 msgid "Block _height:"
 msgstr "_Blok yüksekliği:"
 
-#: ../src/ui/dialog/document-properties.cpp:2056
+#: ../src/ui/dialog/document-properties.cpp:2068
 #: ../src/ui/dialog/inkscape-preferences.cpp:2269
 msgid "Height of grid modules"
 msgstr "Izgara modüllerinin yüksekliği"
@@ -26081,7 +26109,7 @@ msgstr "Yeni ışık kaynağı uygulandı"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1447
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1566
-#: ../src/ui/dialog/guides.cpp:298 ../src/ui/dialog/transformation.cpp:78
+#: ../src/ui/dialog/guides.cpp:300 ../src/ui/dialog/transformation.cpp:80
 msgid "_Duplicate"
 msgstr "Ç_oğalt"
 
@@ -27128,64 +27156,64 @@ msgstr "_Seçim kutusuna sığdır"
 msgid "_Set spacing:"
 msgstr "_Aralığı ayarla:"
 
-#: ../src/ui/dialog/guides.cpp:39
+#: ../src/ui/dialog/guides.cpp:41
 msgid "Lo_cked"
 msgstr "Ki_litli"
 
-#: ../src/ui/dialog/guides.cpp:40
+#: ../src/ui/dialog/guides.cpp:42
 msgid "Rela_tive change"
 msgstr "_Göreli değişim"
 
-#: ../src/ui/dialog/guides.cpp:41
+#: ../src/ui/dialog/guides.cpp:43
 msgctxt "Guides"
 msgid "_X:"
 msgstr "_X:"
 
-#: ../src/ui/dialog/guides.cpp:42
+#: ../src/ui/dialog/guides.cpp:44
 msgctxt "Guides"
 msgid "_Y:"
 msgstr "_Y:"
 
-#: ../src/ui/dialog/guides.cpp:43
+#: ../src/ui/dialog/guides.cpp:45
 msgid "_Label:"
 msgstr "_Etiket:"
 
-#: ../src/ui/dialog/guides.cpp:43
+#: ../src/ui/dialog/guides.cpp:45
 msgid "Optionally give this guideline a name"
 msgstr "İsteğe bağlı olarak bu kılavuza bir ad verin"
 
-#: ../src/ui/dialog/guides.cpp:44
+#: ../src/ui/dialog/guides.cpp:46
 msgid "_Angle:"
 msgstr "_Açı:"
 
-#: ../src/ui/dialog/guides.cpp:48
+#: ../src/ui/dialog/guides.cpp:50
 msgid "Lock the movement of guides"
 msgstr "Kılavuzların hareketini kilitle"
 
-#: ../src/ui/dialog/guides.cpp:50
+#: ../src/ui/dialog/guides.cpp:52
 msgid "Move and/or rotate the guide relative to current settings"
 msgstr "Geçerli ayarlara göre kılavuzu taşı ve/veya döndür"
 
-#: ../src/ui/dialog/guides.cpp:96
+#: ../src/ui/dialog/guides.cpp:98
 msgctxt "Undo"
 msgid "Set guide properties"
 msgstr "Kılavuz özellikleri ayarlandı"
 
-#: ../src/ui/dialog/guides.cpp:154
+#: ../src/ui/dialog/guides.cpp:156
 msgctxt "Undo"
 msgid "Duplicate guide"
 msgstr "Kılavuz çoğaltıldı"
 
-#: ../src/ui/dialog/guides.cpp:159
+#: ../src/ui/dialog/guides.cpp:161
 msgid "Guideline"
 msgstr "Kılavuz çizgisi"
 
-#: ../src/ui/dialog/guides.cpp:313
+#: ../src/ui/dialog/guides.cpp:315
 #, c-format
 msgid "Guideline ID: %s"
 msgstr "Kılavuz çizgisi kimliği: %s"
 
-#: ../src/ui/dialog/guides.cpp:319
+#: ../src/ui/dialog/guides.cpp:321
 #, c-format
 msgid "Current: %s"
 msgstr "Geçerli: %s"
@@ -29158,7 +29186,7 @@ msgstr ""
 "girinti olmaması için 0 olarak ayarlayın"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2405
-#: ../src/ui/dialog/object-attributes.cpp:1945
+#: ../src/ui/dialog/object-attributes.cpp:1850
 msgid "Path data"
 msgstr "Yol verileri"
 
@@ -31424,7 +31452,7 @@ msgstr "Düğüm konumunu değiştir"
 #: ../src/ui/dialog/knot-properties.cpp:97
 #: ../src/ui/dialog/layer-properties.cpp:213
 #: ../src/ui/dialog/lpe-powerstroke-properties.cpp:93
-#: ../src/ui/dialog/transformation.cpp:104
+#: ../src/ui/dialog/transformation.cpp:106
 msgid "_Move"
 msgstr "_Taşı"
 
@@ -31790,64 +31818,54 @@ msgctxt "Undo"
 msgid "Change arc type"
 msgstr "Yay türü değiştirildi"
 
-#: ../src/ui/dialog/object-attributes.cpp:1664
-#: ../share/extensions/layers2svgfont.inx:8
-#: ../share/extensions/new_glyph_layer.inx:9
-#: ../share/extensions/next_glyph_layer.inx:8
-#: ../share/extensions/previous_glyph_layer.inx:8
-#: ../share/extensions/setup_typography_canvas.inx:13
-#: ../share/extensions/svgfont2layers.inx:9
-msgid "Typography"
-msgstr "Yazı görünümü"
-
-#: ../src/ui/dialog/object-attributes.cpp:1699
+#: ../src/ui/dialog/object-attributes.cpp:1671
 msgctxt "<text> on path"
 msgid "on path"
 msgstr "şu yolda"
 
-#: ../src/ui/dialog/object-attributes.cpp:1908
+#: ../src/ui/dialog/object-attributes.cpp:1813
 msgctxt "Number of path nodes follows"
 msgid "Nodes: "
 msgstr "Düğüm sayısı: "
 
-#: ../src/ui/dialog/object-attributes.cpp:1968
+#: ../src/ui/dialog/object-attributes.cpp:1873
 msgctxt "Undo"
 msgid "Change path"
 msgstr "Yol değiştirildi"
 
-#: ../src/ui/dialog/object-attributes.cpp:1977
+#: ../src/ui/dialog/object-attributes.cpp:1882
 msgid "Polyline points"
 msgstr "Çok parçalı çizgi noktaları"
 
-#: ../src/ui/dialog/object-attributes.cpp:1992
-#: ../src/ui/dialog/object-attributes.cpp:2015
+#: ../src/ui/dialog/object-attributes.cpp:1897
+#: ../src/ui/dialog/object-attributes.cpp:1920
 msgctxt "Undo"
 msgid "Change polyline"
 msgstr "Çok parçalı çizgi değiştirildi"
 
-#: ../src/ui/dialog/object-attributes.cpp:2000
+#: ../src/ui/dialog/object-attributes.cpp:1905
 msgid "Polygon points"
 msgstr "Çokgen noktaları"
 
-#: ../src/ui/dialog/object-attributes.cpp:2036
+#: ../src/ui/dialog/object-attributes.cpp:1941
 msgid "Group"
 msgstr "Grup"
 
-#: ../src/ui/dialog/object-attributes.cpp:2039
-#: ../src/ui/dialog/object-attributes.cpp:2056
+#: ../src/ui/dialog/object-attributes.cpp:1944
+#: ../src/ui/dialog/object-attributes.cpp:1961
 msgid "Enter into this group to select objects"
 msgstr "Nesneleri seçmek için bu grubun içine girin"
 
-#: ../src/ui/dialog/object-attributes.cpp:2043
-#: ../src/ui/dialog/object-attributes.cpp:2060
+#: ../src/ui/dialog/object-attributes.cpp:1948
+#: ../src/ui/dialog/object-attributes.cpp:1965
 msgid "Elements"
 msgstr "Bileşenler"
 
-#: ../src/ui/dialog/object-attributes.cpp:2047
+#: ../src/ui/dialog/object-attributes.cpp:1952
 msgid "Remove style"
 msgstr "Stili kaldır"
 
-#: ../src/ui/dialog/object-attributes.cpp:2048
+#: ../src/ui/dialog/object-attributes.cpp:1953
 msgid ""
 "Remove style from group elements\n"
 "to override it with group style"
@@ -31855,32 +31873,32 @@ msgstr ""
 "Grup stilini değiştirmek için\n"
 "stili grup bileşenlerinden kaldırın"
 
-#: ../src/ui/dialog/object-attributes.cpp:2077
+#: ../src/ui/dialog/object-attributes.cpp:1982
 msgctxt "Undo"
 msgid "Removed style"
 msgstr "Stil kaldırıldı"
 
-#: ../src/ui/dialog/object-attributes.cpp:2108
-#: ../src/ui/dialog/object-attributes.cpp:2136
+#: ../src/ui/dialog/object-attributes.cpp:2013
+#: ../src/ui/dialog/object-attributes.cpp:2041
 msgid "Go to"
 msgstr "Şuraya git"
 
-#: ../src/ui/dialog/object-attributes.cpp:2110
-#: ../src/ui/dialog/object-attributes.cpp:2137
+#: ../src/ui/dialog/object-attributes.cpp:2015
+#: ../src/ui/dialog/object-attributes.cpp:2042
 msgid "Select original object"
 msgstr "Asıl nesneyi seçin"
 
-#: ../src/ui/dialog/object-attributes.cpp:2118
-#: ../src/ui/dialog/object-attributes.cpp:2128
-#: ../src/ui/dialog/object-attributes.cpp:2147 ../share/ui/widget-recolor.ui:28
+#: ../src/ui/dialog/object-attributes.cpp:2023
+#: ../src/ui/dialog/object-attributes.cpp:2033
+#: ../src/ui/dialog/object-attributes.cpp:2052 ../share/ui/widget-recolor.ui:28
 msgid "Original"
 msgstr "Asıl"
 
-#: ../src/ui/dialog/object-attributes.cpp:2121
+#: ../src/ui/dialog/object-attributes.cpp:2026
 msgid "Steal style"
 msgstr "Stili çal"
 
-#: ../src/ui/dialog/object-attributes.cpp:2122
+#: ../src/ui/dialog/object-attributes.cpp:2027
 msgid ""
 "Remove style from the original element\n"
 "and place it on this clone"
@@ -31888,77 +31906,77 @@ msgstr ""
 "Stili asıl bileşenden kaldırın ve\n"
 "bu klon üzerine yerleştirin"
 
-#: ../src/ui/dialog/object-attributes.cpp:2129
+#: ../src/ui/dialog/object-attributes.cpp:2034
 msgid "Link this clone to original element"
 msgstr "Bu klonu asıl bileşen ile bağla"
 
-#: ../src/ui/dialog/object-attributes.cpp:2148
+#: ../src/ui/dialog/object-attributes.cpp:2053
 msgid "Link to"
 msgstr "Şuraya bağla"
 
-#: ../src/ui/dialog/object-attributes.cpp:2183
+#: ../src/ui/dialog/object-attributes.cpp:2088
 msgctxt "Undo"
 msgid "Transferred style"
 msgstr "Stil aktarıldı"
 
-#: ../src/ui/dialog/object-attributes.cpp:2268
+#: ../src/ui/dialog/object-attributes.cpp:2173
 msgid "Types"
 msgstr "Türler"
 
-#: ../src/ui/dialog/object-attributes.cpp:2272
+#: ../src/ui/dialog/object-attributes.cpp:2177
 msgid "Fills"
 msgstr "Dolgular"
 
-#: ../src/ui/dialog/object-attributes.cpp:2280
+#: ../src/ui/dialog/object-attributes.cpp:2185
 msgid "Stroke widths"
 msgstr "Kontur genişlikleri"
 
-#: ../src/ui/dialog/object-attributes.cpp:2304
+#: ../src/ui/dialog/object-attributes.cpp:2209
 msgctxt "Undo"
 msgid "stroke width"
 msgstr "Kontur genişliği ayarlandı"
 
-#: ../src/ui/dialog/object-attributes.cpp:2315
+#: ../src/ui/dialog/object-attributes.cpp:2220
 msgid "%1 Object"
 msgid_plural "%1 Objects"
 msgstr[0] "%1 nesne"
 msgstr[1] "Nesne"
 
-#: ../src/ui/dialog/object-attributes.cpp:2453
+#: ../src/ui/dialog/object-attributes.cpp:2358
 msgid "Defaults"
 msgstr "Öntanımlılar"
 
-#: ../src/ui/dialog/objects.cpp:864 ../src/ui/widget/selected-style.cpp:571
+#: ../src/ui/dialog/objects.cpp:869 ../src/ui/widget/selected-style.cpp:571
 #: ../src/ui/widget/selected-style.cpp:978
 msgctxt "Undo"
 msgid "Change opacity"
 msgstr "Matlık değiştirildi"
 
-#: ../src/ui/dialog/objects.cpp:901
+#: ../src/ui/dialog/objects.cpp:906
 msgctxt "Undo"
 msgid "Change blend mode"
 msgstr "Karıştırma kipi değiştirildi"
 
-#: ../src/ui/dialog/objects.cpp:1302 ../src/ui/dialog/objects.cpp:1679
+#: ../src/ui/dialog/objects.cpp:1301 ../src/ui/dialog/objects.cpp:1678
 msgctxt "Undo"
 msgid "Toggle item visibility"
 msgstr "Ögenin görünürlüğünü tersine çevrildi"
 
-#: ../src/ui/dialog/objects.cpp:1351
+#: ../src/ui/dialog/objects.cpp:1350
 msgid "Highlight Color"
 msgstr "Vurgu rengi"
 
-#: ../src/ui/dialog/objects.cpp:1357
+#: ../src/ui/dialog/objects.cpp:1356
 msgctxt "Undo"
 msgid "Set item highlight color"
 msgstr "Öge vurgulama rengi ayarlandı"
 
-#: ../src/ui/dialog/objects.cpp:1396 ../src/ui/dialog/objects.cpp:1683
+#: ../src/ui/dialog/objects.cpp:1395 ../src/ui/dialog/objects.cpp:1682
 msgctxt "Undo"
 msgid "Toggle item locking"
 msgstr "Ögenin kilit durumu tersine çevrildi"
 
-#: ../src/ui/dialog/objects.cpp:1608
+#: ../src/ui/dialog/objects.cpp:1607
 msgid ""
 "<b>Hold ALT</b> while hovering over item to highlight, <b>hold SHIFT</b> and "
 "click to hide/lock all."
@@ -31966,12 +31984,12 @@ msgstr ""
 "Ögeyi vurgulamak için üzerine gelirken <b>ALT tuşunu basılı tutun</b>, "
 "tümünü gizlemek/kilitlemek için <b>SHIFT tuşunu basılı tutun</b> ve tıklayın."
 
-#: ../src/ui/dialog/objects.cpp:1891
+#: ../src/ui/dialog/objects.cpp:1890
 msgctxt "Undo"
 msgid "Rename object"
 msgstr "Nesne yeniden adlandırıldı"
 
-#: ../src/ui/dialog/objects.cpp:2065
+#: ../src/ui/dialog/objects.cpp:2064
 msgctxt "Undo"
 msgid "Move items"
 msgstr "Ögeler taşındı"
@@ -32620,42 +32638,42 @@ msgstr "_Düzenle"
 msgid "Arrange selected objects"
 msgstr "Seçilmiş nesneleri düzenle"
 
-#: ../src/ui/dialog/transformation.cpp:47
-#: ../src/ui/dialog/transformation.cpp:57
+#: ../src/ui/dialog/transformation.cpp:49
+#: ../src/ui/dialog/transformation.cpp:59
 msgid "_Horizontal"
 msgstr "_Yatay"
 
-#: ../src/ui/dialog/transformation.cpp:47
+#: ../src/ui/dialog/transformation.cpp:49
 msgid "Horizontal displacement (relative) or position (absolute)"
 msgstr "Yatay yer değiştirme (göreli) ya da konum (mutlak)"
 
-#: ../src/ui/dialog/transformation.cpp:49
-#: ../src/ui/dialog/transformation.cpp:59
+#: ../src/ui/dialog/transformation.cpp:51
+#: ../src/ui/dialog/transformation.cpp:61
 msgid "_Vertical"
 msgstr "_Dikey"
 
-#: ../src/ui/dialog/transformation.cpp:49
+#: ../src/ui/dialog/transformation.cpp:51
 msgid "Vertical displacement (relative) or position (absolute)"
 msgstr "Dikey yer değiştirme (göreli) ya da konum (mutlak)"
 
-#: ../src/ui/dialog/transformation.cpp:51
+#: ../src/ui/dialog/transformation.cpp:53
 msgid "Horizontal size (absolute or percentage of current)"
 msgstr "Yatay boyut (mutlak ya da geçerlinin yüzdesi)"
 
-#: ../src/ui/dialog/transformation.cpp:53
+#: ../src/ui/dialog/transformation.cpp:55
 msgid "Vertical size (absolute or percentage of current)"
 msgstr "Dikey boyut (mutlak ya da geçerlinin yüzdesi)"
 
-#: ../src/ui/dialog/transformation.cpp:55
+#: ../src/ui/dialog/transformation.cpp:57
 msgid "A_ngle"
 msgstr "_Açı"
 
-#: ../src/ui/dialog/transformation.cpp:55
-#: ../src/ui/dialog/transformation.cpp:758
+#: ../src/ui/dialog/transformation.cpp:57
+#: ../src/ui/dialog/transformation.cpp:760
 msgid "Rotation angle (positive = counterclockwise)"
 msgstr "Dönme açısı (pozitif = sola)"
 
-#: ../src/ui/dialog/transformation.cpp:57
+#: ../src/ui/dialog/transformation.cpp:59
 msgid ""
 "Horizontal skew angle (positive = counterclockwise), or absolute "
 "displacement, or percentage displacement"
@@ -32663,7 +32681,7 @@ msgstr ""
 "Yatay eğim açısı (pozitif = sola) ya da mutlak yer değiştirme ya da yüzde "
 "yer değiştirme"
 
-#: ../src/ui/dialog/transformation.cpp:59
+#: ../src/ui/dialog/transformation.cpp:61
 msgid ""
 "Vertical skew angle (positive = clockwise), or absolute displacement, or "
 "percentage displacement"
@@ -32671,47 +32689,47 @@ msgstr ""
 "Dikey eğim açısı (pozitif = sağa) ya da mutlak yer değiştirme ya da yüzde "
 "yer değiştirme"
 
-#: ../src/ui/dialog/transformation.cpp:62
+#: ../src/ui/dialog/transformation.cpp:64
 msgid "Transformation matrix element A"
 msgstr "Dönüşüm matrisi elemanı A"
 
-#: ../src/ui/dialog/transformation.cpp:63
+#: ../src/ui/dialog/transformation.cpp:65
 msgid "Transformation matrix element B"
 msgstr "Dönüşüm matrisi elemanı B"
 
-#: ../src/ui/dialog/transformation.cpp:64
+#: ../src/ui/dialog/transformation.cpp:66
 msgid "Transformation matrix element C"
 msgstr "Dönüşüm matrisi elemanı C"
 
-#: ../src/ui/dialog/transformation.cpp:65
+#: ../src/ui/dialog/transformation.cpp:67
 msgid "Transformation matrix element D"
 msgstr "Dönüşüm matrisi elemanı D"
 
-#: ../src/ui/dialog/transformation.cpp:66
+#: ../src/ui/dialog/transformation.cpp:68
 msgid "Transformation matrix element E"
 msgstr "Dönüşüm matrisi elemanı E"
 
-#: ../src/ui/dialog/transformation.cpp:68
+#: ../src/ui/dialog/transformation.cpp:70
 msgid "Transformation matrix element F"
 msgstr "Dönüşüm matrisi elemanı F"
 
-#: ../src/ui/dialog/transformation.cpp:71
+#: ../src/ui/dialog/transformation.cpp:73
 msgid "Rela_tive move"
 msgstr "_Göreli taşıma"
 
-#: ../src/ui/dialog/transformation.cpp:72
+#: ../src/ui/dialog/transformation.cpp:74
 msgid "_Scale proportionally"
 msgstr "_Orantılı olarak ölçekle"
 
-#: ../src/ui/dialog/transformation.cpp:73
+#: ../src/ui/dialog/transformation.cpp:75
 msgid "Apply to each _object separately"
 msgstr "Her _nesneye ayrı ayrı uygula"
 
-#: ../src/ui/dialog/transformation.cpp:74
+#: ../src/ui/dialog/transformation.cpp:76
 msgid "Edit c_urrent matrix"
 msgstr "Geçerli m_atrisi düzenle"
 
-#: ../src/ui/dialog/transformation.cpp:89
+#: ../src/ui/dialog/transformation.cpp:91
 msgid ""
 "Add the specified relative displacement to the current position; otherwise, "
 "edit the current absolute position directly"
@@ -32719,11 +32737,11 @@ msgstr ""
 "Belirtilen göreli yer değiştirmeyi güncel konuma ekler; diğer durumda, "
 "güncel mutlak konumu doğrudan düzenler"
 
-#: ../src/ui/dialog/transformation.cpp:92
+#: ../src/ui/dialog/transformation.cpp:94
 msgid "Preserve the width/height ratio of the scaled objects"
 msgstr "Ölçeklenen nesnelerin genişlik/yükseklik oranını koru"
 
-#: ../src/ui/dialog/transformation.cpp:95
+#: ../src/ui/dialog/transformation.cpp:97
 msgid ""
 "Apply the scale/rotate/skew to each selected object separately; otherwise, "
 "transform the selection as a whole"
@@ -32731,7 +32749,7 @@ msgstr ""
 "Ölçekleme/döndürme/eğme işlemlerini seçilmiş her nesneye ayrı ayrı uygular; "
 "diğer durumda seçimi bir bütün olarak dönüştürür"
 
-#: ../src/ui/dialog/transformation.cpp:98
+#: ../src/ui/dialog/transformation.cpp:100
 msgid ""
 "Edit the current transform= matrix; otherwise, post-multiply transform= by "
 "this matrix"
@@ -32739,47 +32757,47 @@ msgstr ""
 "Geçerli transform= matrix değerini düzenler; diğer durumda, bu matris "
 "tarafından post-multiply transform= kullanılır"
 
-#: ../src/ui/dialog/transformation.cpp:108
+#: ../src/ui/dialog/transformation.cpp:110
 msgid "_Scale"
 msgstr "Ö_lçekle"
 
-#: ../src/ui/dialog/transformation.cpp:112
+#: ../src/ui/dialog/transformation.cpp:114
 msgid "_Rotate"
 msgstr "_Döndür"
 
-#: ../src/ui/dialog/transformation.cpp:116
+#: ../src/ui/dialog/transformation.cpp:118
 msgid "Ske_w"
 msgstr "_Eğ"
 
-#: ../src/ui/dialog/transformation.cpp:120
+#: ../src/ui/dialog/transformation.cpp:122
 msgid "Matri_x"
 msgstr "_Matris"
 
-#: ../src/ui/dialog/transformation.cpp:150
+#: ../src/ui/dialog/transformation.cpp:152
 msgid "Reset the values on the current tab to defaults"
 msgstr "Geçerli sekmedeki değerleri öntanımlı ayarlara sıfırla"
 
-#: ../src/ui/dialog/transformation.cpp:156
+#: ../src/ui/dialog/transformation.cpp:158
 msgid "Duplicate selection and apply transformation to the copy"
 msgstr "Seçimi çoğalt ve kopyaya dönüşümü uygula"
 
-#: ../src/ui/dialog/transformation.cpp:162
+#: ../src/ui/dialog/transformation.cpp:164
 msgid "Apply transformation to selection"
 msgstr "Seçime dönüşüm uygula"
 
-#: ../src/ui/dialog/transformation.cpp:307
+#: ../src/ui/dialog/transformation.cpp:309
 msgid "Rotate in a counterclockwise direction"
 msgstr "Sola döndür"
 
-#: ../src/ui/dialog/transformation.cpp:311
+#: ../src/ui/dialog/transformation.cpp:313
 msgid "Rotate in a clockwise direction"
 msgstr "Sağa döndür"
 
-#: ../src/ui/dialog/transformation.cpp:358
+#: ../src/ui/dialog/transformation.cpp:360
 msgid "E and F units"
 msgstr "E ve F birimleri"
 
-#: ../src/ui/dialog/transformation.cpp:409
+#: ../src/ui/dialog/transformation.cpp:411
 msgid ""
 "<small><a href=\"https://www.w3.org/TR/SVG11/"
 "coords.html#TransformMatrixDefined\">2D transformation matrix</a> that "
@@ -32790,19 +32808,19 @@ msgstr ""
 "coords.html#TransformMatrixDefined\">2B dönüşüm matrisi</a>, öteleme (E,F), "
 "ölçekleme (A,D), döndürme (A-D) ve kesmeyi (B,C) birleştirir</small>"
 
-#: ../src/ui/dialog/transformation.cpp:676
+#: ../src/ui/dialog/transformation.cpp:678
 #: ../src/util/transform-objects.cpp:174 ../src/util/transform-objects.cpp:195
 #: ../src/util/transform-objects.cpp:222 ../src/util/transform-objects.cpp:234
 #: ../src/util/transform-objects.cpp:250
 msgid "Transform matrix is singular, <b>not used</b>."
 msgstr "Dönüşüm matrisi tekil, <b>kullanılmaz</b>."
 
-#: ../src/ui/dialog/transformation.cpp:687
+#: ../src/ui/dialog/transformation.cpp:689
 msgctxt "Undo"
 msgid "Edit transformation matrix"
 msgstr "Dönüşüm matrisi düzenlendi"
 
-#: ../src/ui/dialog/transformation.cpp:765
+#: ../src/ui/dialog/transformation.cpp:767
 msgid "Rotation angle (positive = clockwise)"
 msgstr "Dönme açısı (pozitif = sağa)"
 
@@ -34332,11 +34350,11 @@ msgctxt "Undo"
 msgid "Set mesh type"
 msgstr "Ağ türü ayarlandı"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:152
+#: ../src/ui/toolbar/page-toolbar.cpp:153
 msgid "ex.: 100x100cm"
 msgstr "Örnek: 100x100cm"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:153
+#: ../src/ui/toolbar/page-toolbar.cpp:154
 msgid ""
 "Type in width & height of a page. (ex.: 15x10cm, 10in x 100mm)\n"
 "or choose preset from dropdown."
@@ -34345,46 +34363,46 @@ msgstr ""
 "100mm)\n"
 "ya da açılır menüden bir hazır ayar seçin."
 
-#: ../src/ui/toolbar/page-toolbar.cpp:160
-#: ../src/ui/toolbar/page-toolbar.cpp:319
+#: ../src/ui/toolbar/page-toolbar.cpp:161
+#: ../src/ui/toolbar/page-toolbar.cpp:320
 msgctxt "Undo"
 msgid "Resize Page"
 msgstr "Sayfa yeniden boyutlandırıldı"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:163
+#: ../src/ui/toolbar/page-toolbar.cpp:164
 msgid "Change page orientation"
 msgstr "Sayfa doğrultusunu değiştir"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:249
+#: ../src/ui/toolbar/page-toolbar.cpp:250
 msgctxt "Undo"
 msgid "Relabel Page"
 msgstr "Sayfa yeniden etiketlendi"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:263
+#: ../src/ui/toolbar/page-toolbar.cpp:264
 msgctxt "Undo"
 msgid "Edit page bleed"
 msgstr "Sayfa taşması ayarlandı"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:278
-#: ../src/ui/toolbar/page-toolbar.cpp:296
+#: ../src/ui/toolbar/page-toolbar.cpp:279
+#: ../src/ui/toolbar/page-toolbar.cpp:297
 msgctxt "Undo"
 msgid "Edit page margin"
 msgstr "Sayfa kenar boşlukları düzenlendi"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:460
+#: ../src/ui/toolbar/page-toolbar.cpp:461
 msgid "Page label"
 msgstr "Sayfa etiketi"
 
 #. TRANSLATORS: "%1" is replaced with the page we are on, and "%2" is the total number of pages.
-#: ../src/ui/toolbar/page-toolbar.cpp:468
+#: ../src/ui/toolbar/page-toolbar.cpp:469
 msgid "%1/%2"
 msgstr "%1/%2"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:482
+#: ../src/ui/toolbar/page-toolbar.cpp:483
 msgid "Single Page Document"
 msgstr "Tek sayfa belge"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:483 ../share/ui/toolbar-page.ui:131
+#: ../src/ui/toolbar/page-toolbar.cpp:484 ../share/ui/toolbar-page.ui:143
 msgid "1/-"
 msgstr "1/-"
 
@@ -34755,7 +34773,6 @@ msgid "Font Style"
 msgstr "Yazı tipi biçimi"
 
 #: ../src/ui/toolbar/text-toolbar.cpp:243
-#: ../share/ui/object-attributes.glade:814
 msgid "Font style"
 msgstr "Yazı tipi biçimi"
 
@@ -34763,7 +34780,6 @@ msgstr "Yazı tipi biçimi"
 #: ../src/ui/toolbar/text-toolbar.cpp:1517
 #: ../src/ui/widget/font-selector.cpp:38 ../src/ui/widget/font-selector.cpp:223
 #: ../share/ui/font-list.glade:419 ../share/ui/font-list.glade:602
-#: ../share/ui/object-attributes.glade:804
 msgid "Font size"
 msgstr "Yazı tipi boyutu"
 
@@ -35203,24 +35219,24 @@ msgstr ""
 "Dolguya eklenecek alanları <b> çizin </b>, dokunma dolgusu için <b>Alt/⌥</b> "
 "tuşuna basılı tutun"
 
-#: ../src/ui/tools/freehand-base.cpp:652 ../src/ui/tools/freehand-base.cpp:710
+#: ../src/ui/tools/freehand-base.cpp:659 ../src/ui/tools/freehand-base.cpp:717
 msgid "Path is closed."
 msgstr "Yol kapatılmış."
 
-#: ../src/ui/tools/freehand-base.cpp:665
+#: ../src/ui/tools/freehand-base.cpp:672
 msgid "Closing path."
 msgstr "Kapanış yolu."
 
-#: ../src/ui/tools/freehand-base.cpp:797
+#: ../src/ui/tools/freehand-base.cpp:804
 msgctxt "Undo"
 msgid "Draw path"
 msgstr "Yol çizildi"
 
-#: ../src/ui/tools/freehand-base.cpp:929
+#: ../src/ui/tools/freehand-base.cpp:936
 msgid "Creating single dot"
 msgstr "Tek nokta oluşturma"
 
-#: ../src/ui/tools/freehand-base.cpp:930
+#: ../src/ui/tools/freehand-base.cpp:937
 msgctxt "Undo"
 msgid "Create single dot"
 msgstr "Tek nokta oluşturuldu"
@@ -38045,14 +38061,31 @@ msgstr "Günlük toplama başlatıldı."
 msgid "Log capture stopped."
 msgstr "Günlük toplama durduruldu."
 
-#: ../src/ui/widget/multi-marker-color-plate.cpp:68
-#: ../src/ui/widget/multi-marker-color-plate.cpp:78
-msgid "change saturation for all if hue lock is on"
+#: ../src/ui/widget/multi-marker-color-plate.cpp:67
+#: ../src/ui/widget/multi-marker-color-plate.cpp:77
+#, fuzzy
+#| msgid "change saturation for all if hue lock is on"
+msgid "Change saturation for all if hue lock is on"
 msgstr "renk tonunun kilidi açık ise doygunluğu değiştir"
 
-#: ../src/ui/widget/multi-marker-color-plate.cpp:101
-msgid "lock hue angles for colors set"
+#: ../src/ui/widget/multi-marker-color-plate.cpp:100
+#, fuzzy
+#| msgid "lock hue angles for colors set"
+msgid "Lock hue angles for colors set"
 msgstr "ayarlanmış renkler için renk tonu açılarını kilitle"
+
+#: ../src/ui/widget/multi-marker-color-plate.cpp:111
+#, fuzzy
+#| msgid "No preview"
+msgid "Color preview"
+msgstr "Ön izleme yok"
+
+#: ../src/ui/widget/multi-marker-color-plate.cpp:125
+#: ../share/ui/widget-recolor.ui:40
+#, fuzzy
+#| msgid "Deleting original: clones"
+msgid "Reset to original colors"
+msgstr "Aslı silme: Klonlar"
 
 #. TRANSLATORS: "US" is an abbreviation for United States.
 #: ../src/ui/widget/page-properties.cpp:55
@@ -38358,7 +38391,7 @@ msgstr "Renk haritası"
 msgid "Show color map"
 msgstr "Renk haritasını göster"
 
-#: ../src/ui/widget/paint-switch.cpp:366 ../share/ui/widget-recolor.ui:139
+#: ../src/ui/widget/paint-switch.cpp:366 ../share/ui/widget-recolor.ui:140
 msgid "Color Wheel"
 msgstr "Renk tekerleği"
 
@@ -39969,7 +40002,6 @@ msgid "Overview"
 msgstr "Özet"
 
 #: ../share/ui/dialog-document-resources.glade:79
-#: ../share/ui/object-attributes.glade:839
 #: ../share/extensions/interp_att_g.inx:51
 #: ../share/extensions/markers_strokepaint.inx:33
 #: ../share/extensions/merge_styles.inx:13
@@ -40054,7 +40086,6 @@ msgid "Top"
 msgstr "Üst"
 
 #: ../share/ui/dialog-export.glade:333 ../share/ui/dialog-export.glade:346
-#: ../share/ui/object-attributes.glade:805
 msgid " px"
 msgstr " px"
 
@@ -41359,8 +41390,7 @@ msgid "Fixed angle"
 msgstr "Sabit açı"
 
 #: ../share/ui/marker-popup.glade:301 ../share/ui/object-attributes.glade:153
-#: ../share/ui/object-attributes.glade:166
-#: ../share/ui/object-attributes.glade:1015 ../share/ui/pattern-edit.glade:424
+#: ../share/ui/object-attributes.glade:166 ../share/ui/pattern-edit.glade:424
 #: ../share/ui/statusbar.ui:166
 msgid "°"
 msgstr "°"
@@ -41561,80 +41591,7 @@ msgstr "Rastgeleleştirme yok"
 msgid "Press Shift+Enter to commit editing changes"
 msgstr "Düzenleme değişikliklerini onaylamak için Shift+Enter tuşlarına basın"
 
-#: ../share/ui/object-attributes.glade:698 ../share/ui/units.xml:157
-msgid "Font height"
-msgstr "Yazı tipi yüksekliği"
-
-#: ../share/ui/object-attributes.glade:731 ../share/ui/toolbar-text.ui:171
-msgid "Align left"
-msgstr "Sola hizala"
-
-#: ../share/ui/object-attributes.glade:742 ../share/ui/toolbar-text.ui:181
-msgid "Align center"
-msgstr "Ortaya hizala"
-
-#: ../share/ui/object-attributes.glade:754 ../share/ui/toolbar-text.ui:192
-msgid "Align right"
-msgstr "Sağa hizala"
-
-#: ../share/ui/object-attributes.glade:766 ../share/ui/toolbar-text.ui:203
-msgid "Justify (only flowed text)"
-msgstr "İki yana hizala (yalnızca akan yazı)"
-
-#: ../share/ui/object-attributes.glade:784
-msgid "Line height"
-msgstr "Satır yüksekliği"
-
-#: ../share/ui/object-attributes.glade:848
-msgid "Decoration"
-msgstr "Süsleme"
-
-#: ../share/ui/object-attributes.glade:857 ../share/ui/toolbar-connector.ui:85
-msgid "Spacing"
-msgstr "Aralık"
-
-#: ../share/ui/object-attributes.glade:866
-msgid "Kerning"
-msgstr "Karakter aralığı"
-
-#: ../share/ui/object-attributes.glade:884 ../share/ui/pattern-edit.glade:414
-#: ../share/ui/toolbar-spray.ui:176
-msgid "Rotation"
-msgstr "Döndürme"
-
-#: ../share/ui/object-attributes.glade:966
-msgid "Letter spacing"
-msgstr "Harf boşluğu"
-
-#: ../share/ui/object-attributes.glade:978
-msgid "Word spacing"
-msgstr "Sözcük boşluğu"
-
-#: ../share/ui/object-attributes.glade:991
-msgid "Horizontal kerning"
-msgstr "Yatay karakter aralığı"
-
-#: ../share/ui/object-attributes.glade:1003
-msgid "Vertical kerning"
-msgstr "Dikey karakter aralığı"
-
-#: ../share/ui/object-attributes.glade:1018
-msgid "Character rotation"
-msgstr "Karakter döndürme"
-
-#: ../share/ui/object-attributes.glade:1027
-msgid "Vertical text"
-msgstr "Dikey yazı"
-
-#: ../share/ui/object-attributes.glade:1122
-msgid "Superscript"
-msgstr "Üst simge"
-
-#: ../share/ui/object-attributes.glade:1130
-msgid "Subscript"
-msgstr "Alt simge"
-
-#: ../share/ui/object-attributes.glade:1143
+#: ../share/ui/object-attributes.glade:644
 msgid "No selection"
 msgstr "Bir seçim yapılmamış"
 
@@ -41840,6 +41797,10 @@ msgstr "X"
 msgctxt "Scale Y"
 msgid "Y"
 msgstr "Y"
+
+#: ../share/ui/pattern-edit.glade:414 ../share/ui/toolbar-spray.ui:176
+msgid "Rotation"
+msgstr "Döndürme"
 
 #. A gap between pattern tiles
 #: ../share/ui/pattern-edit.glade:474
@@ -43325,6 +43286,10 @@ msgstr ""
 "Kendiliğinden yönlendirilen bağlayıcılar ile nesnelerin etrafında kalacak "
 "boşluk miktarı"
 
+#: ../share/ui/toolbar-connector.ui:85
+msgid "Spacing"
+msgstr "Aralık"
+
 #: ../share/ui/toolbar-connector.ui:114
 msgid "Ideal length for connectors when layout is applied"
 msgstr "Yerleşim uygulandığında bağlayıcılar için ideal uzunluk"
@@ -43723,47 +43688,54 @@ msgstr "Tuval üzerinden nesne seç"
 msgid "New page"
 msgstr "Yeni sayfa"
 
-#: ../share/ui/toolbar-page.ui:98
+#: ../share/ui/toolbar-page.ui:80
+#, fuzzy
+#| msgctxt "Undo"
+#| msgid "Duplicate layer"
+msgid "Duplicate page"
+msgstr "Katman çoğaltıldı"
+
+#: ../share/ui/toolbar-page.ui:110
 msgid ""
 "Type in the size or sizes of a page's margins or press the button on the left"
 msgstr ""
 "Bir sayfanın kenar boşluklarının boyutunu veya boyutlarını yazın ya da "
 "soldaki düğmeye basın"
 
-#: ../share/ui/toolbar-page.ui:101 ../share/ui/toolbar-page.ui:215
+#: ../share/ui/toolbar-page.ui:113 ../share/ui/toolbar-page.ui:227
 #: ../share/extensions/guides_creator.inx:23
 msgid "Margins"
 msgstr "Kenar boşlukları"
 
-#: ../share/ui/toolbar-page.ui:120
+#: ../share/ui/toolbar-page.ui:132
 msgid "Reorder backwards"
 msgstr "Geridekileri yeniden sırala"
 
-#: ../share/ui/toolbar-page.ui:132
+#: ../share/ui/toolbar-page.ui:144
 msgid "Order of selected page"
 msgstr "Seçilmiş sayfanın sırası"
 
-#: ../share/ui/toolbar-page.ui:144
+#: ../share/ui/toolbar-page.ui:156
 msgid "Reorder forwards"
 msgstr "İlerdekileri yeniden sırala"
 
-#: ../share/ui/toolbar-page.ui:156
+#: ../share/ui/toolbar-page.ui:168
 msgid "Page Label"
 msgstr "Sayfa etiketi"
 
-#: ../share/ui/toolbar-page.ui:168
+#: ../share/ui/toolbar-page.ui:180
 msgid "Delete page"
 msgstr "Sayfayı sil"
 
-#: ../share/ui/toolbar-page.ui:190
+#: ../share/ui/toolbar-page.ui:202
 msgid "Objects stick to pages"
 msgstr "Nesneler sayfaya yapışsın"
 
-#: ../share/ui/toolbar-page.ui:293
+#: ../share/ui/toolbar-page.ui:305
 msgid "e.g. 1.2mm 2mm"
 msgstr "Örnek: 1,2mm 2mm"
 
-#: ../share/ui/toolbar-page.ui:298
+#: ../share/ui/toolbar-page.ui:310
 msgid "Page Bleed"
 msgstr "Sayfa taşması"
 
@@ -44224,6 +44196,22 @@ msgstr ""
 msgid "Spacing between baselines"
 msgstr "Taban çizgileri arasındaki aralık"
 
+#: ../share/ui/toolbar-text.ui:171
+msgid "Align left"
+msgstr "Sola hizala"
+
+#: ../share/ui/toolbar-text.ui:181
+msgid "Align center"
+msgstr "Ortaya hizala"
+
+#: ../share/ui/toolbar-text.ui:192
+msgid "Align right"
+msgstr "Sağa hizala"
+
+#: ../share/ui/toolbar-text.ui:203
+msgid "Justify (only flowed text)"
+msgstr "İki yana hizala (yalnızca akan yazı)"
+
 #: ../share/ui/toolbar-text.ui:224
 msgid "Toggle superscript"
 msgstr "Üst simgeyi değiştir"
@@ -44460,11 +44448,11 @@ msgstr "1-2 yakınlaştır"
 msgid "Zoom 2-1"
 msgstr "2-1 yakınlaştır"
 
-#: ../share/ui/widget-recolor.ui:108
+#: ../share/ui/widget-recolor.ui:109
 msgid "Color List"
 msgstr "Renk listesi"
 
-#: ../share/ui/widget-recolor.ui:159
+#: ../share/ui/widget-recolor.ui:160
 msgid "Live Preview"
 msgstr "Canlı ön izleme"
 
@@ -48843,6 +48831,15 @@ msgstr ""
 #: ../share/extensions/layers2svgfont.inx:3
 msgid "3 - Convert Glyph Layers to SVG Font"
 msgstr "3 - Glif katmanlarını SVG yazı tipine dönüştür"
+
+#: ../share/extensions/layers2svgfont.inx:8
+#: ../share/extensions/new_glyph_layer.inx:9
+#: ../share/extensions/next_glyph_layer.inx:8
+#: ../share/extensions/previous_glyph_layer.inx:8
+#: ../share/extensions/setup_typography_canvas.inx:13
+#: ../share/extensions/svgfont2layers.inx:9
+msgid "Typography"
+msgstr "Yazı görünümü"
 
 #: ../share/extensions/layout_nup.inx:3
 msgid "N-up layout"
@@ -54482,6 +54479,10 @@ msgstr "yazı tipi yüksekliği"
 msgid "font-heights"
 msgstr "yazı tipi yüksekliği"
 
+#: ../share/ui/units.xml:157
+msgid "Font height"
+msgstr "Yazı tipi yüksekliği"
+
 #: ../share/ui/units.xml:163
 msgid "x-heights"
 msgstr "x yükseklikleri"
@@ -54509,6 +54510,39 @@ msgstr "Yazı yüksekliğinin yarısı"
 #: ../share/ui/units.xml:184
 msgid "Percentage"
 msgstr "Yüzde"
+
+#~ msgid "Line height"
+#~ msgstr "Satır yüksekliği"
+
+#~ msgid "Decoration"
+#~ msgstr "Süsleme"
+
+#~ msgid "Kerning"
+#~ msgstr "Karakter aralığı"
+
+#~ msgid "Letter spacing"
+#~ msgstr "Harf boşluğu"
+
+#~ msgid "Word spacing"
+#~ msgstr "Sözcük boşluğu"
+
+#~ msgid "Horizontal kerning"
+#~ msgstr "Yatay karakter aralığı"
+
+#~ msgid "Vertical kerning"
+#~ msgstr "Dikey karakter aralığı"
+
+#~ msgid "Character rotation"
+#~ msgstr "Karakter döndürme"
+
+#~ msgid "Vertical text"
+#~ msgstr "Dikey yazı"
+
+#~ msgid "Superscript"
+#~ msgstr "Üst simge"
+
+#~ msgid "Subscript"
+#~ msgstr "Alt simge"
 
 #~ msgid "Use default base color for icons"
 #~ msgstr "Simgeler için öntanımlı taban rengi kullan"

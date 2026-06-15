@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-06-08 01:31+0000\n"
+"POT-Creation-Date: 2026-06-15 01:26+0000\n"
 "PO-Revision-Date: 2025-12-02 03:10+0000\n"
 "Last-Translator: Aleksandar Urošević <urke.kg@gmail.com>\n"
 "Language-Team: Serbian <https://translate.inkscape.org/projects/inkscape/"
@@ -1231,7 +1231,7 @@ msgstr "Црно светло"
 #: ../src/extension/internal/filter/shadows.h:82
 #: ../src/extension/internal/filter/transparency.h:363
 #: ../src/ui/dialog/clonetiler.cpp:815 ../src/ui/dialog/clonetiler.cpp:956
-#: ../src/ui/dialog/document-properties.cpp:194
+#: ../src/ui/dialog/document-properties.cpp:195
 #: ../share/extensions/color_blackandwhite.inx:9
 #: ../share/extensions/color_brighter.inx:8
 #: ../share/extensions/color_custom.inx:30
@@ -7610,7 +7610,7 @@ msgid "Lock All Guides"
 msgstr "Закључај све вођице"
 
 #: ../src/actions/actions-edit-document.cpp:93
-#: ../src/ui/dialog/document-properties.cpp:173
+#: ../src/ui/dialog/document-properties.cpp:174
 #: ../src/ui/widget/canvas-grid.cpp:102
 msgid "Toggle lock of all guides in the document"
 msgstr "Наизменично закључава и откључава све вођице у документу"
@@ -8126,9 +8126,9 @@ msgid "Window-File"
 msgstr "Прозор-датотека"
 
 #: ../src/actions/actions-file-window.cpp:146
-#: ../src/ui/dialog/document-properties.cpp:897
+#: ../src/ui/dialog/document-properties.cpp:898
 #: ../src/ui/dialog/inkscape-preferences.cpp:3192
-#: ../share/ui/toolbar-commands.ui:14 ../share/ui/widget-recolor.ui:50
+#: ../share/ui/toolbar-commands.ui:14 ../share/ui/widget-recolor.ui:51
 msgid "New"
 msgstr "Ново"
 
@@ -8540,7 +8540,7 @@ msgctxt "Undo"
 msgid "Show all layers"
 msgstr "Прикажи све слојеве"
 
-#: ../src/actions/actions-layer.cpp:184 ../src/ui/dialog/objects.cpp:1287
+#: ../src/actions/actions-layer.cpp:184 ../src/ui/dialog/objects.cpp:1286
 #, fuzzy
 #| msgid "Hide other layers"
 msgctxt "Undo"
@@ -8561,7 +8561,7 @@ msgctxt "Undo"
 msgid "Unlock all layers"
 msgstr "Откључај све слојеве"
 
-#: ../src/actions/actions-layer.cpp:227 ../src/ui/dialog/objects.cpp:1381
+#: ../src/actions/actions-layer.cpp:227 ../src/ui/dialog/objects.cpp:1380
 #, fuzzy
 #| msgid "Lock other layers"
 msgctxt "Undo"
@@ -8822,17 +8822,17 @@ msgstr "Слој из групе"
 msgid "Convert the group to a layer"
 msgstr "Претвара групу у слој"
 
-#: ../src/actions/actions-layer.cpp:505 ../src/ui/contextmenu.cpp:327
+#: ../src/actions/actions-layer.cpp:505 ../src/ui/contextmenu.cpp:328
 msgid "Enter Group"
 msgstr "Уђи у групу"
 
 #: ../src/actions/actions-layer.cpp:505
-#: ../src/ui/dialog/object-attributes.cpp:2037
-#: ../src/ui/dialog/object-attributes.cpp:2055
+#: ../src/ui/dialog/object-attributes.cpp:1942
+#: ../src/ui/dialog/object-attributes.cpp:1960
 msgid "Enter group"
 msgstr "Улазак у групу"
 
-#: ../src/actions/actions-layer.cpp:506 ../src/ui/contextmenu.cpp:293
+#: ../src/actions/actions-layer.cpp:506 ../src/ui/contextmenu.cpp:294
 msgid "Exit Group"
 msgstr "Изађи из групе"
 
@@ -9841,7 +9841,7 @@ msgid "Enter integer number 2 or 3 for PS Level"
 msgstr ""
 
 #: ../src/actions/actions-output.cpp:318
-msgid "Enter string for PDF Version, e.g. 1.4 or 1.5"
+msgid "Enter string for PDF Version, e.g. 2.0"
 msgstr ""
 
 #: ../src/actions/actions-output.cpp:319
@@ -9892,84 +9892,109 @@ msgctxt "Undo"
 msgid "New Automatic Page"
 msgstr "Аутоматски"
 
-#: ../src/actions/actions-pages.cpp:47 ../src/ui/tools/pages-tool.cpp:433
+#: ../src/actions/actions-pages.cpp:36
+#, fuzzy
+#| msgid "Duplicate layer"
+msgctxt "Undo"
+msgid "Duplicate Page"
+msgstr "Дуплирај слој"
+
+#: ../src/actions/actions-pages.cpp:63 ../src/ui/tools/pages-tool.cpp:433
 #, fuzzy
 #| msgid "Delete Page"
 msgctxt "Undo"
 msgid "Delete Page"
 msgstr "Избриши страну"
 
-#: ../src/actions/actions-pages.cpp:65
+#: ../src/actions/actions-pages.cpp:81
 #, fuzzy
 #| msgid "Move Page _Backward"
 msgctxt "Undo"
 msgid "Shift Page Backwards"
 msgstr "Помери страницу уна_зад"
 
-#: ../src/actions/actions-pages.cpp:75
+#: ../src/actions/actions-pages.cpp:91
 #, fuzzy
 #| msgid "Move Page _Forward"
 msgctxt "Undo"
 msgid "Shift Page Forwards"
 msgstr "Помери страницу уна_пред"
 
-#: ../src/actions/actions-pages.cpp:95
+#: ../src/actions/actions-pages.cpp:111
 #: ../src/actions/actions-selection-object.cpp:145
 msgctxt "Action Section"
 msgid "Page"
 msgstr "Страна"
 
-#: ../src/actions/actions-pages.cpp:100 ../src/actions/actions-pages.cpp:131
+#: ../src/actions/actions-pages.cpp:115 ../src/actions/actions-pages.cpp:147
 msgid "New Page"
 msgstr "Нова страница"
 
-#: ../src/actions/actions-pages.cpp:100
+#: ../src/actions/actions-pages.cpp:115
 msgid "Create a new page"
 msgstr "Направи нову страницу"
 
-#: ../src/actions/actions-pages.cpp:101 ../src/actions/actions-pages.cpp:132
+#: ../src/actions/actions-pages.cpp:116 ../src/actions/actions-pages.cpp:148
+#: ../src/ui/contextmenu.cpp:185
+#, fuzzy
+#| msgid "Duplicate layer"
+msgid "Duplicate Page"
+msgstr "Дуплирај слој"
+
+#: ../src/actions/actions-pages.cpp:116
+#, fuzzy
+#| msgid "Delete the selected page"
+msgid "Duplicate the selected page"
+msgstr "Избриши изабрану страницу"
+
+#: ../src/actions/actions-pages.cpp:117 ../src/actions/actions-pages.cpp:149
 msgid "Delete Page"
 msgstr "Избриши страну"
 
-#: ../src/actions/actions-pages.cpp:101
+#: ../src/actions/actions-pages.cpp:117
 msgid "Delete the selected page"
 msgstr "Избриши изабрану страницу"
 
-#: ../src/actions/actions-pages.cpp:102
+#: ../src/actions/actions-pages.cpp:118
 #, fuzzy
 msgid "Move Objects with Page"
 msgstr "Објекат у _шару"
 
-#: ../src/actions/actions-pages.cpp:102
+#: ../src/actions/actions-pages.cpp:118
 #, fuzzy
 msgid "Move overlapping objects as the page is moved"
 msgstr "Молим изаберите објекат"
 
-#: ../src/actions/actions-pages.cpp:103
+#: ../src/actions/actions-pages.cpp:119
 #, fuzzy
 msgid "Move Before Previous"
 msgstr "Изабери претходно"
 
-#: ../src/actions/actions-pages.cpp:103
+#: ../src/actions/actions-pages.cpp:119
 msgid "Move page backwards in the page order"
 msgstr ""
 
-#: ../src/actions/actions-pages.cpp:104
+#: ../src/actions/actions-pages.cpp:120
 #, fuzzy
 msgid "Move After Next"
 msgstr "Режим померања пулса"
 
-#: ../src/actions/actions-pages.cpp:104
+#: ../src/actions/actions-pages.cpp:120
 #, fuzzy
 msgid "Move page forwards in the page order"
 msgstr "Прави четири водеће линије по ивицама стране"
 
-#: ../src/actions/actions-pages.cpp:131
+#: ../src/actions/actions-pages.cpp:147
 #, fuzzy
 msgid "Create a new page and center view on it"
 msgstr "Нови нови чвор елемента"
 
-#: ../src/actions/actions-pages.cpp:132
+#: ../src/actions/actions-pages.cpp:148
+#, fuzzy
+msgid "Duplicate the selected page and center view on the duplicate"
+msgstr "Нови нови чвор елемента"
+
+#: ../src/actions/actions-pages.cpp:149
 msgid "Delete the selected page and center view on next page"
 msgstr ""
 
@@ -10223,7 +10248,7 @@ msgid "Anchor"
 msgstr "Сидро"
 
 #: ../src/actions/actions-selection-object.cpp:141
-#: ../src/ui/dialog/document-properties.cpp:565
+#: ../src/ui/dialog/document-properties.cpp:566
 #, fuzzy
 #| msgid "Resize page to fit"
 msgctxt "Undo"
@@ -11831,7 +11856,7 @@ msgid "Move guide"
 msgstr "Помери вођицу"
 
 #: ../src/desktop-events.cpp:253 ../src/desktop-events.cpp:310
-#: ../src/ui/dialog/guides.cpp:147
+#: ../src/ui/dialog/guides.cpp:149
 #, fuzzy
 #| msgid "Delete guide"
 msgctxt "Undo"
@@ -12811,7 +12836,7 @@ msgstr "Непровидност"
 
 #: ../src/extension/internal/bitmap/opacity.cpp:42
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3194
-#: ../src/ui/dialog/objects.cpp:831
+#: ../src/ui/dialog/objects.cpp:833
 msgid "Opacity:"
 msgstr "Непровидност:"
 
@@ -14201,7 +14226,7 @@ msgstr "Једноставно замућење"
 #: ../src/extension/internal/filter/color.h:1586
 #: ../src/extension/internal/filter/paint.h:595
 #: ../src/extension/internal/filter/paint.h:854
-#: ../src/ui/dialog/objects.cpp:832
+#: ../src/ui/dialog/objects.cpp:834
 msgid "Blend mode:"
 msgstr "Режим мешања:"
 
@@ -15011,7 +15036,7 @@ msgstr "Спољашње"
 #: ../src/ui/widget/dash-selector.cpp:313
 #: ../src/ui/widget/page-properties.cpp:106
 #: ../src/ui/widget/page-properties.cpp:354 ../share/ui/dialog-export.glade:90
-#: ../share/ui/toolbar-page.ui:82 ../share/extensions/color_custom.inx:3
+#: ../share/ui/toolbar-page.ui:94 ../share/extensions/color_custom.inx:3
 #: ../share/extensions/markers_strokepaint.inx:15
 #: ../share/extensions/restack.inx:19
 msgid "Custom"
@@ -15288,7 +15313,7 @@ msgid "Render"
 msgstr "Рендеровање"
 
 #: ../src/extension/internal/grid.cpp:205
-#: ../src/ui/dialog/document-properties.cpp:193
+#: ../src/ui/dialog/document-properties.cpp:194
 #: ../src/ui/dialog/inkscape-preferences.cpp:2299
 #: ../share/extensions/grid_cartesian.inx:66
 #: ../share/extensions/grid_isometric.inx:18
@@ -15331,7 +15356,7 @@ msgstr "Датотека OpenDocument цртежа"
 #: ../src/extension/internal/pdfinput/pdf-input.cpp:167
 #: ../src/extension/internal/rvng-import-dialog.cpp:68
 #: ../src/extension/prefdialog/prefdialog.cpp:66
-#: ../src/ui/dialog/guides.cpp:297
+#: ../src/ui/dialog/guides.cpp:299
 msgid "_OK"
 msgstr "_У реду"
 
@@ -15344,7 +15369,7 @@ msgstr "Поставке PDF увоза"
 #: ../src/extension/prefdialog/prefdialog.cpp:65
 #: ../src/ui/desktop/document-check.cpp:49
 #: ../src/ui/dialog/calligraphic-profile-rename.cpp:51
-#: ../src/ui/dialog/guides.cpp:300 ../src/ui/dialog/layer-properties.cpp:37
+#: ../src/ui/dialog/guides.cpp:302 ../src/ui/dialog/layer-properties.cpp:37
 #: ../src/ui/dialog/lpe-fillet-chamfer-properties.cpp:16
 #: ../src/ui/dialog/lpe-powerstroke-properties.cpp:25
 #: ../src/ui/interface.cpp:82
@@ -15758,7 +15783,7 @@ msgid "Custom"
 msgstr "Прилагођено"
 
 #: ../src/extension/internal/template-from-file.cpp:119
-#: ../src/ui/dialog/document-properties.cpp:889
+#: ../src/ui/dialog/document-properties.cpp:890
 #: ../share/ui/dialog-export.glade:519 ../share/ui/dialog-export.glade:821
 msgid "Filename"
 msgstr "Назив датотеке"
@@ -16434,7 +16459,7 @@ msgid "_Close"
 msgstr "_Затвори"
 
 #: ../src/extension/prefdialog/prefdialog.cpp:66
-#: ../src/ui/dialog/transformation.cpp:77
+#: ../src/ui/dialog/transformation.cpp:79
 msgid "_Apply"
 msgstr "_Примени"
 
@@ -19038,8 +19063,7 @@ msgid "Enable the top and bottom deformation paths"
 msgstr "Омогућава горњу и доњу путању за деформисање"
 
 #: ../src/live_effects/lpe-extrude.cpp:26
-#: ../src/live_effects/lpe-roughen.cpp:58
-#: ../share/ui/object-attributes.glade:875 ../share/extensions/restack.inx:10
+#: ../src/live_effects/lpe-roughen.cpp:58 ../share/extensions/restack.inx:10
 msgid "Direction"
 msgstr "Смер"
 
@@ -19829,7 +19853,6 @@ msgstr "Јединица која ће бити коришћена прилик�
 
 #: ../src/live_effects/lpe-measure-segments.cpp:76
 #: ../src/ui/dialog/document-resources.cpp:925
-#: ../share/ui/object-attributes.glade:646
 msgid "Font"
 msgstr "Фонт"
 
@@ -21447,7 +21470,7 @@ msgid "Simplify just coalesce"
 msgstr "Упрости"
 
 #: ../src/live_effects/lpe-sketch.cpp:34
-#: ../src/ui/dialog/object-attributes.cpp:2276
+#: ../src/ui/dialog/object-attributes.cpp:2181
 msgid "Strokes"
 msgstr "Потези"
 
@@ -22827,9 +22850,9 @@ msgstr "Аутоматски умотан текст"
 msgid "Text in-a-shape"
 msgstr "Текст у облику"
 
-#: ../src/object/sp-text.cpp:342 ../src/ui/dialog/object-attributes.cpp:1662
-#: ../share/extensions/hershey.inx:124 ../share/extensions/lorem_ipsum.inx:19
-#: ../share/extensions/mojibake.inx:23 ../share/extensions/pdflatex.inx:27
+#: ../src/object/sp-text.cpp:342 ../share/extensions/hershey.inx:124
+#: ../share/extensions/lorem_ipsum.inx:19 ../share/extensions/mojibake.inx:23
+#: ../share/extensions/pdflatex.inx:27
 #: ../share/extensions/render_alphabetsoup.inx:12
 #: ../share/extensions/replace_font.inx:29
 #: ../share/extensions/text_braille.inx:8
@@ -22879,7 +22902,7 @@ msgid "Symbol"
 msgstr "Симбол"
 
 #: ../src/object/sp-use.cpp:259 ../src/ui/dialog/livepatheffect-editor.cpp:558
-#: ../src/ui/dialog/object-attributes.cpp:2107
+#: ../src/ui/dialog/object-attributes.cpp:2012
 msgid "Clone"
 msgstr "Клон"
 
@@ -23650,7 +23673,7 @@ msgid "Move horizontally"
 msgstr "Хоризонтално померање"
 
 #: ../src/selection-chemistry.cpp:2231 ../src/selection-chemistry.cpp:2276
-#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:617
+#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:619
 #, fuzzy
 #| msgid "Move"
 msgctxt "Undo"
@@ -24023,21 +24046,21 @@ msgstr[0] "; <i>%d филтриран објекат</i> "
 msgstr[1] "; <i>%d филтрирана објекта</i> "
 msgstr[2] "; <i>%d филтрираних објеката</i> "
 
-#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:632
+#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:634
 #, fuzzy
 #| msgid "Scale"
 msgctxt "Undo"
 msgid "Scale"
 msgstr "Скалирање"
 
-#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:644
+#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:646
 #, fuzzy
 #| msgid "Rotate"
 msgctxt "Undo"
 msgid "Rotate"
 msgstr "Ротација"
 
-#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:669
+#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:671
 #, fuzzy
 #| msgid "Skew"
 msgctxt "Undo"
@@ -24399,12 +24422,12 @@ msgstr "_Стил"
 msgid "Si_ze"
 msgstr "Вели_чина"
 
-#: ../src/ui/contextmenu.cpp:87 ../src/ui/dialog/transformation.cpp:51
+#: ../src/ui/contextmenu.cpp:87 ../src/ui/dialog/transformation.cpp:53
 #: ../share/ui/menus.ui:181
 msgid "_Width"
 msgstr "_Ширина"
 
-#: ../src/ui/contextmenu.cpp:88 ../src/ui/dialog/transformation.cpp:53
+#: ../src/ui/contextmenu.cpp:88 ../src/ui/dialog/transformation.cpp:55
 #: ../share/ui/menus.ui:186
 msgid "_Height"
 msgstr "_Висина"
@@ -24429,234 +24452,234 @@ msgstr "Убаци…"
 msgid "_New Page"
 msgstr "_Нова страница"
 
-#: ../src/ui/contextmenu.cpp:188
+#: ../src/ui/contextmenu.cpp:189
 msgid "_Delete Page"
 msgstr "Из_бриши страницу"
 
-#: ../src/ui/contextmenu.cpp:189
+#: ../src/ui/contextmenu.cpp:190
 msgid "Move Page _Backward"
 msgstr "Помери страницу уна_зад"
 
-#: ../src/ui/contextmenu.cpp:190
+#: ../src/ui/contextmenu.cpp:191
 msgid "Move Page _Forward"
 msgstr "Помери страницу уна_пред"
 
-#: ../src/ui/contextmenu.cpp:211 ../share/ui/toolbar-commands.ui:448
+#: ../src/ui/contextmenu.cpp:212 ../share/ui/toolbar-commands.ui:448
 msgid "Document Properties..."
 msgstr "Поставке документа…"
 
-#: ../src/ui/contextmenu.cpp:218 ../share/ui/menus.ui:219
+#: ../src/ui/contextmenu.cpp:219 ../share/ui/menus.ui:219
 msgid "Duplic_ate"
 msgstr "_Дуплирај"
 
-#: ../src/ui/contextmenu.cpp:219
+#: ../src/ui/contextmenu.cpp:220
 msgid "_Clone"
 msgstr "_Клонирај"
 
-#: ../src/ui/contextmenu.cpp:220
+#: ../src/ui/contextmenu.cpp:221
 #: ../src/ui/dialog/calligraphic-profile-rename.cpp:55
-#: ../src/ui/dialog/guides.cpp:299 ../share/ui/menus.ui:272
+#: ../src/ui/dialog/guides.cpp:301 ../share/ui/menus.ui:272
 msgid "_Delete"
 msgstr "Из_бриши"
 
-#: ../src/ui/contextmenu.cpp:226 ../share/ui/menus.ui:665
+#: ../src/ui/contextmenu.cpp:227 ../share/ui/menus.ui:665
 #: ../share/ui/menus.ui:770
 msgid "Layers and Objects..."
 msgstr "Слојеви и објекти…"
 
 # bug: rect -> rectangle
-#: ../src/ui/contextmenu.cpp:228 ../share/ui/menus.ui:782
+#: ../src/ui/contextmenu.cpp:229 ../share/ui/menus.ui:782
 msgid "_Object Properties..."
 msgstr "_Особине објекта…"
 
-#: ../src/ui/contextmenu.cpp:231 ../share/ui/menus.ui:776
+#: ../src/ui/contextmenu.cpp:232 ../share/ui/menus.ui:776
 msgid "_Fill and Stroke..."
 msgstr "_Испуна и контура…"
 
-#: ../src/ui/contextmenu.cpp:236 ../share/ui/menus.ui:971
+#: ../src/ui/contextmenu.cpp:237 ../share/ui/menus.ui:971
 msgid "_Trace Bitmap..."
 msgstr "_Векторизација…"
 
-#: ../src/ui/contextmenu.cpp:239
+#: ../src/ui/contextmenu.cpp:240
 msgid "Crop Image to Clip"
 msgstr ""
 
-#: ../src/ui/contextmenu.cpp:243
+#: ../src/ui/contextmenu.cpp:244
 msgid "Extract Image..."
 msgstr "Извуци слику..."
 
-#: ../src/ui/contextmenu.cpp:246
+#: ../src/ui/contextmenu.cpp:247
 msgid "Embed Image"
 msgstr "Извлачење слике"
 
-#: ../src/ui/contextmenu.cpp:247 ../src/ui/contextmenu.cpp:253
+#: ../src/ui/contextmenu.cpp:248 ../src/ui/contextmenu.cpp:254
 msgid "Edit Externally..."
 msgstr "Уреди споља…"
 
-#: ../src/ui/contextmenu.cpp:258 ../share/ui/menus.ui:1112
+#: ../src/ui/contextmenu.cpp:259 ../share/ui/menus.ui:1112
 msgid "_Text and Font..."
 msgstr "_Текст и фонт…"
 
-#: ../src/ui/contextmenu.cpp:259 ../share/ui/menus.ui:1171
+#: ../src/ui/contextmenu.cpp:260 ../share/ui/menus.ui:1171
 msgid "Check Spellin_g..."
 msgstr "Провера _правописа…"
 
-#: ../src/ui/contextmenu.cpp:269 ../share/ui/menus.ui:292
+#: ../src/ui/contextmenu.cpp:270 ../share/ui/menus.ui:292
 msgid "Fill _and Stroke"
 msgstr "Попуном _и контуром"
 
-#: ../src/ui/contextmenu.cpp:270 ../share/ui/menus.ui:297
+#: ../src/ui/contextmenu.cpp:271 ../share/ui/menus.ui:297
 msgid "_Fill Color"
 msgstr "Бојом _испуне"
 
-#: ../src/ui/contextmenu.cpp:271 ../share/ui/menus.ui:302
+#: ../src/ui/contextmenu.cpp:272 ../share/ui/menus.ui:302
 msgid "_Stroke Color"
 msgstr "Бојом _контуре"
 
-#: ../src/ui/contextmenu.cpp:272 ../share/ui/menus.ui:307
+#: ../src/ui/contextmenu.cpp:273 ../share/ui/menus.ui:307
 msgid "Stroke St_yle"
 msgstr "С_тилом контуре"
 
-#: ../src/ui/contextmenu.cpp:273 ../share/ui/menus.ui:312
+#: ../src/ui/contextmenu.cpp:274 ../share/ui/menus.ui:312
 msgid "_Object Type"
 msgstr "_Врстом објекта"
 
-#: ../src/ui/contextmenu.cpp:274 ../share/ui/menus.ui:289
+#: ../src/ui/contextmenu.cpp:275 ../share/ui/menus.ui:289
 msgid "Select Sa_me"
 msgstr "Изабери _објекте са истом"
 
-#: ../src/ui/contextmenu.cpp:279
+#: ../src/ui/contextmenu.cpp:280
 msgid "_Move to Layer..."
 msgstr "_Премести на слој…"
 
-#: ../src/ui/contextmenu.cpp:280
+#: ../src/ui/contextmenu.cpp:281
 msgid "Create Anchor (Hyperlink)"
 msgstr "Направи сидро (хиперлинк)"
 
-#: ../src/ui/contextmenu.cpp:281 ../share/ui/menus.ui:802
+#: ../src/ui/contextmenu.cpp:282 ../share/ui/menus.ui:802
 msgid "_Group"
 msgstr "_Групиши"
 
-#: ../src/ui/contextmenu.cpp:283 ../share/ui/menus.ui:807
+#: ../src/ui/contextmenu.cpp:284 ../share/ui/menus.ui:807
 msgid "_Ungroup"
 msgstr "_Разгрупиши"
 
-#: ../src/ui/contextmenu.cpp:284
+#: ../src/ui/contextmenu.cpp:285
 msgid "Enter Group %1"
 msgstr "Уђи у групу %1"
 
-#: ../src/ui/contextmenu.cpp:288
+#: ../src/ui/contextmenu.cpp:289
 msgid "Group to Layer"
 msgstr "Група у слој"
 
-#: ../src/ui/contextmenu.cpp:294
+#: ../src/ui/contextmenu.cpp:295
 msgid "_Pop Selection out of Group"
 msgstr "_Избаци избор ван групе"
 
-#: ../src/ui/contextmenu.cpp:301
+#: ../src/ui/contextmenu.cpp:302
 msgid "Set Cl_ip"
 msgstr "Постави _исечак"
 
-#: ../src/ui/contextmenu.cpp:304
+#: ../src/ui/contextmenu.cpp:305
 msgid "Release C_lip"
 msgstr "Ук_лони исечак"
 
-#: ../src/ui/contextmenu.cpp:306 ../share/ui/menus.ui:834
+#: ../src/ui/contextmenu.cpp:307 ../share/ui/menus.ui:834
 msgid "Set Clip G_roup"
 msgstr "Постави исечак г_рупе"
 
-#: ../src/ui/contextmenu.cpp:309
+#: ../src/ui/contextmenu.cpp:310
 msgid "Set Mask"
 msgstr "Постави маску"
 
-#: ../src/ui/contextmenu.cpp:312
+#: ../src/ui/contextmenu.cpp:313
 msgid "Release Mask"
 msgstr "Уклони маску"
 
-#: ../src/ui/contextmenu.cpp:318
+#: ../src/ui/contextmenu.cpp:319
 msgid "Hide Selected Objects"
 msgstr "Сакриј изабране објекте"
 
-#: ../src/ui/contextmenu.cpp:319
+#: ../src/ui/contextmenu.cpp:320
 msgid "Lock Selected Objects"
 msgstr "Закључај изабране објекте"
 
-#: ../src/ui/contextmenu.cpp:325
+#: ../src/ui/contextmenu.cpp:326
 msgid "_Open Link in Browser"
 msgstr "_Отвори везу у претраживачу"
 
-#: ../src/ui/contextmenu.cpp:326
+#: ../src/ui/contextmenu.cpp:327
 msgid "_Remove Link"
 msgstr "_Уклони везу"
 
-#: ../src/ui/contextmenu.cpp:335
+#: ../src/ui/contextmenu.cpp:336
 msgid "Unhide Objects Below Cursor"
 msgstr "Откриј објекте испод курсора"
 
-#: ../src/ui/contextmenu.cpp:338
+#: ../src/ui/contextmenu.cpp:339
 msgid "Unlock Objects Below Cursor"
 msgstr "Откључај објекте испод курсора"
 
-#: ../src/ui/contextmenu.cpp:345 ../share/ui/menus.ui:673
+#: ../src/ui/contextmenu.cpp:346 ../share/ui/menus.ui:673
 msgid "_Add Layer..."
 msgstr "_Нови слој…"
 
-#: ../src/ui/contextmenu.cpp:346
+#: ../src/ui/contextmenu.cpp:347
 msgid "D_uplicate Layer"
 msgstr "_Умножи слој"
 
-#: ../src/ui/contextmenu.cpp:347
+#: ../src/ui/contextmenu.cpp:348
 msgid "_Delete Layer"
 msgstr "Из_бриши слој"
 
-#: ../src/ui/contextmenu.cpp:348 ../share/ui/menus.ui:678
+#: ../src/ui/contextmenu.cpp:349 ../share/ui/menus.ui:678
 msgid "Re_name Layer..."
 msgstr "_Преименуј слој…"
 
-#: ../src/ui/contextmenu.cpp:349
+#: ../src/ui/contextmenu.cpp:350
 msgid "Layer to _Group"
 msgstr "Слој у _групу"
 
-#: ../src/ui/contextmenu.cpp:353 ../share/ui/menus.ui:735
+#: ../src/ui/contextmenu.cpp:354 ../share/ui/menus.ui:735
 msgid "_Raise Layer"
 msgstr "_Издигни слој"
 
-#: ../src/ui/contextmenu.cpp:354 ../share/ui/menus.ui:741
+#: ../src/ui/contextmenu.cpp:355 ../share/ui/menus.ui:741
 msgid "_Lower Layer"
 msgstr "_Спусти слој"
 
-#: ../src/ui/contextmenu.cpp:358
+#: ../src/ui/contextmenu.cpp:359
 msgid "_Hide/Show Other Layers"
 msgstr "Сакриј/_прикажи друге слојеве"
 
-#: ../src/ui/contextmenu.cpp:359
+#: ../src/ui/contextmenu.cpp:360
 msgid "_Hide All Layers"
 msgstr "_Сакриј све слојеве"
 
-#: ../src/ui/contextmenu.cpp:360
+#: ../src/ui/contextmenu.cpp:361
 msgid "_Show All Layers"
 msgstr "_Прикажи све слојеве"
 
-#: ../src/ui/contextmenu.cpp:364
+#: ../src/ui/contextmenu.cpp:365
 msgid "_Lock/Unlock Other Layers"
 msgstr "Закључај/откључај _друге слојеве"
 
-#: ../src/ui/contextmenu.cpp:365
+#: ../src/ui/contextmenu.cpp:366
 msgid "_Lock All Layers"
 msgstr "_Закључај све слојеве"
 
-#: ../src/ui/contextmenu.cpp:366
+#: ../src/ui/contextmenu.cpp:367
 msgid "_Unlock All Layers"
 msgstr "_Откључај све слојеве"
 
-#: ../src/ui/contextmenu.cpp:414
+#: ../src/ui/contextmenu.cpp:415
 #, fuzzy
 #| msgid "Unhid objects"
 msgctxt "Undo"
 msgid "Unhid objects"
 msgstr "Откриј објекте"
 
-#: ../src/ui/contextmenu.cpp:414
+#: ../src/ui/contextmenu.cpp:415
 #, fuzzy
 #| msgid "Unlocked objects"
 msgctxt "Undo"
@@ -25839,367 +25862,367 @@ msgstr "Затвори панел"
 msgid "Dialog Window"
 msgstr "Прозорчић"
 
-#: ../src/ui/dialog/document-properties.cpp:134
+#: ../src/ui/dialog/document-properties.cpp:135
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1451
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1567
 msgid "_Remove"
 msgstr "_Уклони"
 
-#: ../src/ui/dialog/document-properties.cpp:172
+#: ../src/ui/dialog/document-properties.cpp:173
 msgid "Show _guides"
 msgstr "Приказ _вођица"
 
-#: ../src/ui/dialog/document-properties.cpp:172
+#: ../src/ui/dialog/document-properties.cpp:173
 msgid "Show or hide guides"
 msgstr "Ако је омогућено, вођице су видљиве"
 
-#: ../src/ui/dialog/document-properties.cpp:173
+#: ../src/ui/dialog/document-properties.cpp:174
 msgid "Lock all guides"
 msgstr "Закључај све вођице"
 
-#: ../src/ui/dialog/document-properties.cpp:174
+#: ../src/ui/dialog/document-properties.cpp:175
 msgid "Guide co_lor:"
 msgstr "_Боја вођице:"
 
-#: ../src/ui/dialog/document-properties.cpp:174
+#: ../src/ui/dialog/document-properties.cpp:175
 msgid "Guideline color"
 msgstr "Боја водеће линије"
 
-#: ../src/ui/dialog/document-properties.cpp:174
+#: ../src/ui/dialog/document-properties.cpp:175
 msgid "Color of guidelines"
 msgstr "Боја водећих линија"
 
-#: ../src/ui/dialog/document-properties.cpp:175
+#: ../src/ui/dialog/document-properties.cpp:176
 msgid "_Highlight color:"
 msgstr "Боја за _истицање:"
 
-#: ../src/ui/dialog/document-properties.cpp:175
+#: ../src/ui/dialog/document-properties.cpp:176
 msgid "Highlighted guideline color"
 msgstr "Боја истакнуте водеће линије"
 
-#: ../src/ui/dialog/document-properties.cpp:176
+#: ../src/ui/dialog/document-properties.cpp:177
 msgid "Color of a guideline when it is under mouse"
 msgstr "Боја водеће линије када је испод курсора"
 
-#: ../src/ui/dialog/document-properties.cpp:177
+#: ../src/ui/dialog/document-properties.cpp:178
 msgid "Create guides around the current page"
 msgstr "Направи вођице око тренутне странице"
 
-#: ../src/ui/dialog/document-properties.cpp:178
+#: ../src/ui/dialog/document-properties.cpp:179
 msgid "Delete all guides"
 msgstr "Избриши све вођице"
 
-#: ../src/ui/dialog/document-properties.cpp:191
+#: ../src/ui/dialog/document-properties.cpp:192
 #: ../share/ui/page-properties.glade:684
 msgid "Display"
 msgstr "Приказ"
 
-#: ../src/ui/dialog/document-properties.cpp:192 ../share/ui/toolbar-snap.ui:781
+#: ../src/ui/dialog/document-properties.cpp:193 ../share/ui/toolbar-snap.ui:781
 msgid "Guides"
 msgstr "Вођице"
 
-#: ../src/ui/dialog/document-properties.cpp:195
+#: ../src/ui/dialog/document-properties.cpp:196
 msgid "Scripting"
 msgstr "Скрипте"
 
-#: ../src/ui/dialog/document-properties.cpp:196
+#: ../src/ui/dialog/document-properties.cpp:197
 #: ../src/ui/dialog/document-resources.cpp:942
 #: ../share/ui/dialog-document-resources.glade:67
 msgid "Metadata"
 msgstr "Допунске информације"
 
-#: ../src/ui/dialog/document-properties.cpp:197
+#: ../src/ui/dialog/document-properties.cpp:198
 #: ../src/ui/dialog/document-resources.cpp:941
 #: ../share/ui/inkscape-about.glade:189
 msgid "License"
 msgstr "Лиценца"
 
-#: ../src/ui/dialog/document-properties.cpp:311
-#: ../src/ui/toolbar/page-toolbar.cpp:389
+#: ../src/ui/dialog/document-properties.cpp:312
+#: ../src/ui/toolbar/page-toolbar.cpp:390
 #, fuzzy
 #| msgid "Set page size"
 msgctxt "Undo"
 msgid "Set page size"
 msgstr "Подеси величину странице"
 
-#: ../src/ui/dialog/document-properties.cpp:322
+#: ../src/ui/dialog/document-properties.cpp:323
 #, fuzzy
 #| msgid "Set viewbox position"
 msgctxt "Undo"
 msgid "Set viewbox position"
 msgstr "Подеси позицију оквира за преглед"
 
-#: ../src/ui/dialog/document-properties.cpp:334
+#: ../src/ui/dialog/document-properties.cpp:335
 #, fuzzy
 #| msgid "Set viewbox size"
 msgctxt "Undo"
 msgid "Set viewbox size"
 msgstr "Подеси величину оквира за преглед"
 
-#: ../src/ui/dialog/document-properties.cpp:386
+#: ../src/ui/dialog/document-properties.cpp:387
 #, fuzzy
 #| msgid "Set page scale"
 msgctxt "Undo"
 msgid "Set page scale"
 msgstr "Подеси величину стране"
 
-#: ../src/ui/dialog/document-properties.cpp:466
+#: ../src/ui/dialog/document-properties.cpp:467
 #, fuzzy
 #| msgid "Desk color"
 msgctxt "Undo"
 msgid "Desk color"
 msgstr "Боја радне површи"
 
-#: ../src/ui/dialog/document-properties.cpp:469
+#: ../src/ui/dialog/document-properties.cpp:470
 #, fuzzy
 #| msgid "Background color"
 msgctxt "Undo"
 msgid "Background color"
 msgstr "Боја позадине"
 
-#: ../src/ui/dialog/document-properties.cpp:472
+#: ../src/ui/dialog/document-properties.cpp:473
 #, fuzzy
 #| msgid "Border color"
 msgctxt "Undo"
 msgid "Border color"
 msgstr "Боја оквира"
 
-#: ../src/ui/dialog/document-properties.cpp:515
+#: ../src/ui/dialog/document-properties.cpp:516
 #, fuzzy
 msgctxt "Undo"
 msgid "Toggle checkerboard"
 msgstr "Шаховска табла"
 
-#: ../src/ui/dialog/document-properties.cpp:518
+#: ../src/ui/dialog/document-properties.cpp:519
 #, fuzzy
 #| msgid "Toggle page border"
 msgctxt "Undo"
 msgid "Toggle page border"
 msgstr "Промени видљивост оквира странице"
 
-#: ../src/ui/dialog/document-properties.cpp:521
+#: ../src/ui/dialog/document-properties.cpp:522
 #, fuzzy
 msgctxt "Undo"
 msgid "Toggle border on top"
 msgstr "Боја оквира стране"
 
-#: ../src/ui/dialog/document-properties.cpp:524
+#: ../src/ui/dialog/document-properties.cpp:525
 #, fuzzy
 msgctxt "Undo"
 msgid "Toggle page shadow"
 msgstr "Промена видљивости тренутног слоја"
 
-#: ../src/ui/dialog/document-properties.cpp:527
+#: ../src/ui/dialog/document-properties.cpp:528
 #, fuzzy
 msgctxt "Undo"
 msgid "Toggle anti-aliasing"
 msgstr "Користи умекшавање ивица"
 
-#: ../src/ui/dialog/document-properties.cpp:530
+#: ../src/ui/dialog/document-properties.cpp:531
 #, fuzzy
 #| msgid "Toggle snapping to page border"
 msgctxt "Undo"
 msgid "Toggle clip to page mode"
 msgstr "Укључује/искључује приањање уз оквир странице"
 
-#: ../src/ui/dialog/document-properties.cpp:533
+#: ../src/ui/dialog/document-properties.cpp:534
 #, fuzzy
 msgctxt "Undo"
 msgid "Toggle page label style"
 msgstr "Промена видљивости тренутног слоја"
 
-#: ../src/ui/dialog/document-properties.cpp:536
+#: ../src/ui/dialog/document-properties.cpp:537
 msgctxt "Undo"
 msgid "Toggle system coordinate Y axis orientation"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:539
+#: ../src/ui/dialog/document-properties.cpp:540
 msgctxt "Undo"
 msgid "Toggle system coordinate origin correction"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:574
+#: ../src/ui/dialog/document-properties.cpp:575
 msgid "<b>Guides</b>"
 msgstr "<b>Вођице</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:687
+#: ../src/ui/dialog/document-properties.cpp:688
 #, fuzzy
 #| msgid "Link Color Profile"
 msgctxt "Undo"
 msgid "Link Color Profile"
 msgstr "Повежи профил боја"
 
-#: ../src/ui/dialog/document-properties.cpp:737
+#: ../src/ui/dialog/document-properties.cpp:738
 #, fuzzy
 #| msgid "Remove linked color profile"
 msgctxt "Undo"
 msgid "Remove linked color profile"
 msgstr "Уклони повезани профил боја"
 
-#: ../src/ui/dialog/document-properties.cpp:755
+#: ../src/ui/dialog/document-properties.cpp:756
 msgid "<b>Linked Color Profiles:</b>"
 msgstr "<b>Повезани профили боја:</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:757
+#: ../src/ui/dialog/document-properties.cpp:758
 msgid "<b>Available Color Profiles:</b>"
 msgstr "<b>Доступни профили боја:</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:759
+#: ../src/ui/dialog/document-properties.cpp:760
 msgid "Unlink Profile"
 msgstr "Развежи профил"
 
-#: ../src/ui/dialog/document-properties.cpp:811
+#: ../src/ui/dialog/document-properties.cpp:812
 msgid "Profile Name"
 msgstr "Назив профила"
 
-#: ../src/ui/dialog/document-properties.cpp:834
+#: ../src/ui/dialog/document-properties.cpp:835
 msgid "External scripts"
 msgstr "Спољашње скрипте"
 
-#: ../src/ui/dialog/document-properties.cpp:835
+#: ../src/ui/dialog/document-properties.cpp:836
 msgid "Embedded scripts"
 msgstr "Уграђене скрипте"
 
-#: ../src/ui/dialog/document-properties.cpp:839
+#: ../src/ui/dialog/document-properties.cpp:840
 msgid "<b>External script files:</b>"
 msgstr "<b>Спољне датотеке скрипти:</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:841
+#: ../src/ui/dialog/document-properties.cpp:842
 msgid "Add the current file name or browse for a file"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:844
-#: ../src/ui/dialog/document-properties.cpp:900
+#: ../src/ui/dialog/document-properties.cpp:845
+#: ../src/ui/dialog/document-properties.cpp:901
 msgid "Remove"
 msgstr "Уклони"
 
-#: ../src/ui/dialog/document-properties.cpp:895
+#: ../src/ui/dialog/document-properties.cpp:896
 msgid "<b>Embedded script files:</b>"
 msgstr "<b>Уграђене датотеке скрипти:</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:939
+#: ../src/ui/dialog/document-properties.cpp:940
 #, fuzzy
 msgid "Script ID"
 msgstr "Скрипт"
 
-#: ../src/ui/dialog/document-properties.cpp:945
+#: ../src/ui/dialog/document-properties.cpp:946
 msgid "<b>Content:</b>"
 msgstr "<b>Садржај:</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:1009
+#: ../src/ui/dialog/document-properties.cpp:1010
 msgid "<b>Dublin Core Entities</b>"
 msgstr "<b>Ентитети Даблинске основе</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:1037
+#: ../src/ui/dialog/document-properties.cpp:1038
 msgid "_Save as default"
 msgstr "_Постави као подразумевано"
 
-#: ../src/ui/dialog/document-properties.cpp:1038
+#: ../src/ui/dialog/document-properties.cpp:1039
 msgid "Save this metadata as the default metadata"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1039
+#: ../src/ui/dialog/document-properties.cpp:1040
 msgid "Use _default"
 msgstr "Користи _подразумевано"
 
-#: ../src/ui/dialog/document-properties.cpp:1040
+#: ../src/ui/dialog/document-properties.cpp:1041
 msgid "Use the previously saved default metadata here"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1054
+#: ../src/ui/dialog/document-properties.cpp:1055
 msgid "<b>License</b>"
 msgstr "<b>Лиценца</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:1089
+#: ../src/ui/dialog/document-properties.cpp:1090
 #, fuzzy
 #| msgid "Add external script..."
 msgctxt "Undo"
 msgid "Add external script..."
 msgstr "Додај спољашни скрипт…"
 
-#: ../src/ui/dialog/document-properties.cpp:1103
+#: ../src/ui/dialog/document-properties.cpp:1104
 msgid "JavaScript Files"
 msgstr "JavaScript датотеке"
 
-#: ../src/ui/dialog/document-properties.cpp:1107
+#: ../src/ui/dialog/document-properties.cpp:1108
 msgid "Select a script to load"
 msgstr "Изаберите скрипту за учитавање"
 
-#: ../src/ui/dialog/document-properties.cpp:1130
+#: ../src/ui/dialog/document-properties.cpp:1131
 #, fuzzy
 #| msgid "Add embedded script..."
 msgctxt "Undo"
 msgid "Add embedded script..."
 msgstr "Додај уграђени скрипт…"
 
-#: ../src/ui/dialog/document-properties.cpp:1162
+#: ../src/ui/dialog/document-properties.cpp:1163
 #, fuzzy
 #| msgid "Remove external script"
 msgctxt "Undo"
 msgid "Remove external script"
 msgstr "Уклони спољашњи скрипт"
 
-#: ../src/ui/dialog/document-properties.cpp:1190
+#: ../src/ui/dialog/document-properties.cpp:1191
 #, fuzzy
 #| msgid "Remove embedded script"
 msgctxt "Undo"
 msgid "Remove embedded script"
 msgstr "Уклони уграђени скрипт"
 
-#: ../src/ui/dialog/document-properties.cpp:1287
+#: ../src/ui/dialog/document-properties.cpp:1288
 #, fuzzy
 #| msgid "Edit embedded script"
 msgctxt "Undo"
 msgid "Edit embedded script"
 msgstr "Уреди уграђени скрипт"
 
-#: ../src/ui/dialog/document-properties.cpp:1399
+#: ../src/ui/dialog/document-properties.cpp:1400
 msgid "New Grid"
 msgstr "Нова мрежа"
 
-#: ../src/ui/dialog/document-properties.cpp:1410
+#: ../src/ui/dialog/document-properties.cpp:1411
 msgid "There are no grids defined."
 msgstr "Не постоје дефинисане мреже."
 
-#: ../src/ui/dialog/document-properties.cpp:1624
+#: ../src/ui/dialog/document-properties.cpp:1625
 #, fuzzy
 #| msgid "Create new grid"
 msgctxt "Undo"
 msgid "Create new grid"
 msgstr "Направи нову мрежу"
 
-#: ../src/ui/dialog/document-properties.cpp:1659
+#: ../src/ui/dialog/document-properties.cpp:1660
 msgctxt "Grid"
 msgid "Rectangular"
 msgstr "Правоугаона"
 
-#: ../src/ui/dialog/document-properties.cpp:1660
+#: ../src/ui/dialog/document-properties.cpp:1661
 msgctxt "Grid"
 msgid "Axonometric"
 msgstr "Аксонометриска"
 
-#: ../src/ui/dialog/document-properties.cpp:1661
+#: ../src/ui/dialog/document-properties.cpp:1662
 msgctxt "Grid"
 msgid "Modular"
 msgstr "Модуларна"
 
 #
 # File: ../src/display/canvas-grid.cpp, line: 306
-#: ../src/ui/dialog/document-properties.cpp:1686
+#: ../src/ui/dialog/document-properties.cpp:1687
 msgid "Makes the grid available for working with on the canvas."
 msgstr "Прави мрежу доступну за коришћење на платну."
 
-#: ../src/ui/dialog/document-properties.cpp:1690
+#: ../src/ui/dialog/document-properties.cpp:1691
 msgid "Snap to visible _grid lines only"
 msgstr "Приањање само уз видљиве линије _мреже"
 
-#: ../src/ui/dialog/document-properties.cpp:1691
+#: ../src/ui/dialog/document-properties.cpp:1692
 msgid ""
 "When zoomed out, not all grid lines will be displayed. Only the visible ones "
 "will be snapped to"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1695
+#: ../src/ui/dialog/document-properties.cpp:1696
 msgid ""
 "Determines whether the grid is displayed or not. Objects are still snapped "
 "to invisible grids."
@@ -26207,25 +26230,25 @@ msgstr ""
 "Одређује да ли је мрежа видљива или не. Објекти и даље приањању на невидљиву "
 "мрежу."
 
-#: ../src/ui/dialog/document-properties.cpp:1711
+#: ../src/ui/dialog/document-properties.cpp:1712
 msgid "_Show dots instead of lines"
 msgstr "Прикажи _тачке уместо линија"
 
-#: ../src/ui/dialog/document-properties.cpp:1711
+#: ../src/ui/dialog/document-properties.cpp:1712
 msgid "If set, displays dots at gridpoints instead of gridlines"
 msgstr ""
 "Ако је омогућено, уместо пуне линије у мрежи приказује се тачкаста линија"
 
-#: ../src/ui/dialog/document-properties.cpp:1715
+#: ../src/ui/dialog/document-properties.cpp:1716
 msgid "Align to page:"
 msgstr "Поравнај са страницом:"
 
-#: ../src/ui/dialog/document-properties.cpp:1726
+#: ../src/ui/dialog/document-properties.cpp:1727
 #, fuzzy
 msgid "Set angle from aspect ratio:"
 msgstr "Неисправан радни директоријум: %s"
 
-#: ../src/ui/dialog/document-properties.cpp:1736
+#: ../src/ui/dialog/document-properties.cpp:1737
 #: ../share/ui/object-properties.ui:94
 msgid "Set"
 msgstr "Подеси"
@@ -26233,232 +26256,232 @@ msgstr "Подеси"
 #. TRANSLATORS: Axonometric grid looks like a pattern of parallelograms. Their width to height proportions
 #. can be manipulated by changing angles in the axonometric grid. This DX/DY ratio does just that.
 #. Pressing "Set" button will calculate grid angles to produce parallelograms with requested widh to height ratio.
-#: ../src/ui/dialog/document-properties.cpp:1743
+#: ../src/ui/dialog/document-properties.cpp:1744
 msgid ""
 "Automatically calculate angles from width to height ratio\n"
 "of a single grid parallelogram"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1778
+#: ../src/ui/dialog/document-properties.cpp:1779
 msgid "Grid _units:"
 msgstr "Јединица _мере мреже:"
 
-#: ../src/ui/dialog/document-properties.cpp:1780
+#: ../src/ui/dialog/document-properties.cpp:1781
 msgid "_Origin X:"
 msgstr "_Почетак X:"
 
-#: ../src/ui/dialog/document-properties.cpp:1780
+#: ../src/ui/dialog/document-properties.cpp:1781
 #: ../src/ui/dialog/inkscape-preferences.cpp:2219
 #: ../src/ui/dialog/inkscape-preferences.cpp:2234
 #: ../src/ui/dialog/inkscape-preferences.cpp:2266
 msgid "X coordinate of grid origin"
 msgstr "Хоризонтална координата почетка мреже"
 
-#: ../src/ui/dialog/document-properties.cpp:1783
+#: ../src/ui/dialog/document-properties.cpp:1784
 msgid "O_rigin Y:"
 msgstr "По_четак Y:"
 
-#: ../src/ui/dialog/document-properties.cpp:1783
+#: ../src/ui/dialog/document-properties.cpp:1784
 #: ../src/ui/dialog/inkscape-preferences.cpp:2220
 #: ../src/ui/dialog/inkscape-preferences.cpp:2235
 #: ../src/ui/dialog/inkscape-preferences.cpp:2267
 msgid "Y coordinate of grid origin"
 msgstr "Вертикална координата почетка мреже"
 
-#: ../src/ui/dialog/document-properties.cpp:1786
-#: ../src/ui/dialog/document-properties.cpp:2046
+#: ../src/ui/dialog/document-properties.cpp:1787
+#: ../src/ui/dialog/document-properties.cpp:2058
 #: ../src/ui/dialog/inkscape-preferences.cpp:2221
 msgid "Distance between vertical grid lines"
 msgstr "Размак између вертикалних линија мреже"
 
-#: ../src/ui/dialog/document-properties.cpp:1789
-#: ../src/ui/dialog/document-properties.cpp:2048
+#: ../src/ui/dialog/document-properties.cpp:1790
+#: ../src/ui/dialog/document-properties.cpp:2060
 #: ../src/ui/dialog/inkscape-preferences.cpp:2222
 msgid "Distance between horizontal grid lines"
 msgstr "Размак између хоризонталних линија мреже"
 
-#: ../src/ui/dialog/document-properties.cpp:1793
+#: ../src/ui/dialog/document-properties.cpp:1794
 msgid "Gap _X:"
 msgstr "Међупростор _X:"
 
-#: ../src/ui/dialog/document-properties.cpp:1793
+#: ../src/ui/dialog/document-properties.cpp:1794
 #: ../src/ui/dialog/inkscape-preferences.cpp:2270
 msgid "Horizontal distance between blocks"
 msgstr "Хоризонтални размак између блокова"
 
-#: ../src/ui/dialog/document-properties.cpp:1796
+#: ../src/ui/dialog/document-properties.cpp:1797
 msgid "Gap _Y:"
 msgstr "Међупростор _Y:"
 
-#: ../src/ui/dialog/document-properties.cpp:1796
+#: ../src/ui/dialog/document-properties.cpp:1797
 #: ../src/ui/dialog/inkscape-preferences.cpp:2271
 msgid "Vertical distance between blocks"
 msgstr "Вертикални размак између блокова"
 
-#: ../src/ui/dialog/document-properties.cpp:1799
+#: ../src/ui/dialog/document-properties.cpp:1800
 msgid "_Margin X:"
 msgstr "_Маргина X:"
 
-#: ../src/ui/dialog/document-properties.cpp:1799
+#: ../src/ui/dialog/document-properties.cpp:1800
 #: ../src/ui/dialog/inkscape-preferences.cpp:2272
 msgid "Right and left margins"
 msgstr "Десна и лева маргина"
 
-#: ../src/ui/dialog/document-properties.cpp:1802
+#: ../src/ui/dialog/document-properties.cpp:1803
 msgid "M_argin Y:"
 msgstr "М_аргина Y:"
 
-#: ../src/ui/dialog/document-properties.cpp:1802
+#: ../src/ui/dialog/document-properties.cpp:1803
 #: ../src/ui/dialog/inkscape-preferences.cpp:2273
 msgid "Top and bottom margins"
 msgstr "Горња и доња маргина"
 
-#: ../src/ui/dialog/document-properties.cpp:1806
+#: ../src/ui/dialog/document-properties.cpp:1807
 #, fuzzy
 #| msgid "An_gle X:"
 msgid "An_gle of X:"
 msgstr "У_гао X:"
 
-#: ../src/ui/dialog/document-properties.cpp:1806
+#: ../src/ui/dialog/document-properties.cpp:1807
 #: ../src/ui/dialog/inkscape-preferences.cpp:2242
 #, fuzzy
 #| msgid "Angle of PLs in X direction"
 msgid "Angle of x-axis relative to horizontal direction"
 msgstr "Угао линија перспективе у X правцу"
 
-#: ../src/ui/dialog/document-properties.cpp:1808
+#: ../src/ui/dialog/document-properties.cpp:1809
 #, fuzzy
 #| msgid "Ang_le Z:"
 msgid "Ang_le of Z:"
 msgstr "Уга_о Z:"
 
-#: ../src/ui/dialog/document-properties.cpp:1808
+#: ../src/ui/dialog/document-properties.cpp:1809
 #: ../src/ui/dialog/inkscape-preferences.cpp:2244
 #, fuzzy
 #| msgid "Angle of PLs in X direction"
 msgid "Angle of z-axis relative to horizontal direction"
 msgstr "Угао линија перспективе у X правцу"
 
-#: ../src/ui/dialog/document-properties.cpp:1810
+#: ../src/ui/dialog/document-properties.cpp:1811
 #: ../src/ui/dialog/inkscape-preferences.cpp:2246
 msgid ""
 "If set, y-axis will be vertical. Otherwise, it will be calculated from x and "
 "z angles."
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1813
+#: ../src/ui/dialog/document-properties.cpp:1814
 msgid "Grid color"
 msgstr "Боја мреже"
 
-#: ../src/ui/dialog/document-properties.cpp:1814
+#: ../src/ui/dialog/document-properties.cpp:1815
 msgid "Color of the grid lines"
 msgstr "Боја линија мреже"
 
-#: ../src/ui/dialog/document-properties.cpp:1828
+#: ../src/ui/dialog/document-properties.cpp:1829
 msgid "Major grid line e_very:"
 msgstr "Главне линије мреже на _сваких:"
 
-#: ../src/ui/dialog/document-properties.cpp:1828
+#: ../src/ui/dialog/document-properties.cpp:1829
 msgid "Number of lines"
 msgstr "Број линија"
 
-#: ../src/ui/dialog/document-properties.cpp:1832
+#: ../src/ui/dialog/document-properties.cpp:1833
 #, fuzzy
 #| msgid "Change grid units"
 msgctxt "Undo"
 msgid "Change grid units"
 msgstr "Промењена јединицу мере мреже"
 
-#: ../src/ui/dialog/document-properties.cpp:1833
 #: ../src/ui/dialog/document-properties.cpp:1834
 #: ../src/ui/dialog/document-properties.cpp:1835
-#: ../src/ui/dialog/document-properties.cpp:1839
+#: ../src/ui/dialog/document-properties.cpp:1836
+#: ../src/ui/dialog/document-properties.cpp:1840
 #, fuzzy
 #| msgid "Change grid dimensions"
 msgctxt "Undo"
 msgid "Change grid dimensions"
 msgstr "Промени димензије мреже"
 
-#: ../src/ui/dialog/document-properties.cpp:1836
+#: ../src/ui/dialog/document-properties.cpp:1837
 #, fuzzy
 #| msgid "Change grid color"
 msgctxt "Undo"
 msgid "Change grid color"
 msgstr "Промени боју мреже"
 
-#: ../src/ui/dialog/document-properties.cpp:1837
+#: ../src/ui/dialog/document-properties.cpp:1838
 #, fuzzy
 #| msgid "Change grid number of lines"
 msgctxt "Undo"
 msgid "Change grid number of lines"
 msgstr "Промени број линија у мрежи"
 
-#: ../src/ui/dialog/document-properties.cpp:1855
+#: ../src/ui/dialog/document-properties.cpp:1856
 msgid "Swap axes"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1856
+#: ../src/ui/dialog/document-properties.cpp:1857
 #, fuzzy
 #| msgid "Axonometric Grid"
 msgid "Swap axonometric grid axes"
 msgstr "Аксонометриска мрежа"
 
-#: ../src/ui/dialog/document-properties.cpp:1889
+#: ../src/ui/dialog/document-properties.cpp:1890
 msgid "Delete this grid"
 msgstr "Избриши ову мрежу"
 
-#: ../src/ui/dialog/document-properties.cpp:1893
+#: ../src/ui/dialog/document-properties.cpp:1894
 #, fuzzy
 #| msgid "Remove grid"
 msgctxt "Undo"
 msgid "Remove grid"
 msgstr "Уклони мрежу"
 
-#: ../src/ui/dialog/document-properties.cpp:1909
+#: ../src/ui/dialog/document-properties.cpp:1910
 msgctxt "popup-align-grid-origin"
 msgid "Align"
 msgstr "Поравнавање"
 
-#: ../src/ui/dialog/document-properties.cpp:1910
+#: ../src/ui/dialog/document-properties.cpp:1911
 msgid "Align grid origin relative to active page."
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1942
+#: ../src/ui/dialog/document-properties.cpp:1943
 msgid "Change to a different grid type."
 msgstr "Промени тип мреже."
 
-#: ../src/ui/dialog/document-properties.cpp:2045
+#: ../src/ui/dialog/document-properties.cpp:2057
 msgid "Block _width:"
 msgstr "_Ширина блока:"
 
-#: ../src/ui/dialog/document-properties.cpp:2045
+#: ../src/ui/dialog/document-properties.cpp:2057
 msgid "Spacing _X:"
 msgstr "_Размак X:"
 
-#: ../src/ui/dialog/document-properties.cpp:2046
+#: ../src/ui/dialog/document-properties.cpp:2058
 #: ../src/ui/dialog/inkscape-preferences.cpp:2268
 #, fuzzy
 msgid "Width of grid modules"
 msgstr "Прелазак на следећи слој"
 
-#: ../src/ui/dialog/document-properties.cpp:2047
+#: ../src/ui/dialog/document-properties.cpp:2059
 msgid "Spacing _Y:"
 msgstr "Ра_змак Y:"
 
-#: ../src/ui/dialog/document-properties.cpp:2051
+#: ../src/ui/dialog/document-properties.cpp:2063
 msgid "_Height:"
 msgstr "Виси_на:"
 
-#: ../src/ui/dialog/document-properties.cpp:2052
+#: ../src/ui/dialog/document-properties.cpp:2064
 #: ../src/ui/dialog/inkscape-preferences.cpp:2237
 msgid "Height of grid cell, vertical distance between grid intersections"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:2055
+#: ../src/ui/dialog/document-properties.cpp:2067
 msgid "Block _height:"
 msgstr "_Висина блока:"
 
-#: ../src/ui/dialog/document-properties.cpp:2056
+#: ../src/ui/dialog/document-properties.cpp:2068
 #: ../src/ui/dialog/inkscape-preferences.cpp:2269
 #, fuzzy
 #| msgid "Height of rectangle"
@@ -27146,7 +27169,7 @@ msgstr "Нови извор светла"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1447
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1566
-#: ../src/ui/dialog/guides.cpp:298 ../src/ui/dialog/transformation.cpp:78
+#: ../src/ui/dialog/guides.cpp:300 ../src/ui/dialog/transformation.cpp:80
 msgid "_Duplicate"
 msgstr "_Умножи"
 
@@ -28210,68 +28233,68 @@ msgstr "Прилагоди величини _избора"
 msgid "_Set spacing:"
 msgstr "Постави _размак:"
 
-#: ../src/ui/dialog/guides.cpp:39
+#: ../src/ui/dialog/guides.cpp:41
 msgid "Lo_cked"
 msgstr "_Закључано"
 
-#: ../src/ui/dialog/guides.cpp:40
+#: ../src/ui/dialog/guides.cpp:42
 msgid "Rela_tive change"
 msgstr "Рела_тивна измена"
 
-#: ../src/ui/dialog/guides.cpp:41
+#: ../src/ui/dialog/guides.cpp:43
 msgctxt "Guides"
 msgid "_X:"
 msgstr "_X:"
 
-#: ../src/ui/dialog/guides.cpp:42
+#: ../src/ui/dialog/guides.cpp:44
 msgctxt "Guides"
 msgid "_Y:"
 msgstr "_Y:"
 
-#: ../src/ui/dialog/guides.cpp:43
+#: ../src/ui/dialog/guides.cpp:45
 msgid "_Label:"
 msgstr "_Ознака:"
 
-#: ../src/ui/dialog/guides.cpp:43
+#: ../src/ui/dialog/guides.cpp:45
 msgid "Optionally give this guideline a name"
 msgstr "Опционо даје назив овој водећој линији"
 
-#: ../src/ui/dialog/guides.cpp:44
+#: ../src/ui/dialog/guides.cpp:46
 msgid "_Angle:"
 msgstr "_Угао:"
 
-#: ../src/ui/dialog/guides.cpp:48
+#: ../src/ui/dialog/guides.cpp:50
 msgid "Lock the movement of guides"
 msgstr "Закључај померање вођица"
 
-#: ../src/ui/dialog/guides.cpp:50
+#: ../src/ui/dialog/guides.cpp:52
 msgid "Move and/or rotate the guide relative to current settings"
 msgstr "Помера и ротира вођицу у односу на тренутна подешавања"
 
-#: ../src/ui/dialog/guides.cpp:96
+#: ../src/ui/dialog/guides.cpp:98
 #, fuzzy
 #| msgid "Set guide properties"
 msgctxt "Undo"
 msgid "Set guide properties"
 msgstr "Постави особине вођица"
 
-#: ../src/ui/dialog/guides.cpp:154
+#: ../src/ui/dialog/guides.cpp:156
 #, fuzzy
 #| msgid "Duplicate guide"
 msgctxt "Undo"
 msgid "Duplicate guide"
 msgstr "Удвостручи вођицу"
 
-#: ../src/ui/dialog/guides.cpp:159
+#: ../src/ui/dialog/guides.cpp:161
 msgid "Guideline"
 msgstr "Вођица"
 
-#: ../src/ui/dialog/guides.cpp:313
+#: ../src/ui/dialog/guides.cpp:315
 #, c-format
 msgid "Guideline ID: %s"
 msgstr "Идентификатор вођице: %s"
 
-#: ../src/ui/dialog/guides.cpp:319
+#: ../src/ui/dialog/guides.cpp:321
 #, c-format
 msgid "Current: %s"
 msgstr "Тренутно: %s"
@@ -30252,7 +30275,7 @@ msgstr ""
 "Број размака за увлачење угнеждених елемената; вредност 0 = без увлачења"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2405
-#: ../src/ui/dialog/object-attributes.cpp:1945
+#: ../src/ui/dialog/object-attributes.cpp:1850
 msgid "Path data"
 msgstr "Подаци о линији"
 
@@ -32506,7 +32529,7 @@ msgstr "X позиција светла"
 #: ../src/ui/dialog/knot-properties.cpp:97
 #: ../src/ui/dialog/layer-properties.cpp:213
 #: ../src/ui/dialog/lpe-powerstroke-properties.cpp:93
-#: ../src/ui/dialog/transformation.cpp:104
+#: ../src/ui/dialog/transformation.cpp:106
 msgid "_Move"
 msgstr "_Помери"
 
@@ -32928,158 +32951,148 @@ msgctxt "Undo"
 msgid "Change arc type"
 msgstr "Промени тип лука"
 
-#: ../src/ui/dialog/object-attributes.cpp:1664
-#: ../share/extensions/layers2svgfont.inx:8
-#: ../share/extensions/new_glyph_layer.inx:9
-#: ../share/extensions/next_glyph_layer.inx:8
-#: ../share/extensions/previous_glyph_layer.inx:8
-#: ../share/extensions/setup_typography_canvas.inx:13
-#: ../share/extensions/svgfont2layers.inx:9
-msgid "Typography"
-msgstr "Типографија"
-
-#: ../src/ui/dialog/object-attributes.cpp:1699
+#: ../src/ui/dialog/object-attributes.cpp:1671
 msgctxt "<text> on path"
 msgid "on path"
 msgstr "на путањи"
 
-#: ../src/ui/dialog/object-attributes.cpp:1908
+#: ../src/ui/dialog/object-attributes.cpp:1813
 msgctxt "Number of path nodes follows"
 msgid "Nodes: "
 msgstr "Чворова: "
 
-#: ../src/ui/dialog/object-attributes.cpp:1968
+#: ../src/ui/dialog/object-attributes.cpp:1873
 #, fuzzy
 #| msgid "Change path"
 msgctxt "Undo"
 msgid "Change path"
 msgstr "Промени криву"
 
-#: ../src/ui/dialog/object-attributes.cpp:1977
+#: ../src/ui/dialog/object-attributes.cpp:1882
 #, fuzzy
 #| msgid "line midpoint"
 msgid "Polyline points"
 msgstr "средине линије"
 
-#: ../src/ui/dialog/object-attributes.cpp:1992
-#: ../src/ui/dialog/object-attributes.cpp:2015
+#: ../src/ui/dialog/object-attributes.cpp:1897
+#: ../src/ui/dialog/object-attributes.cpp:1920
 #, fuzzy
 msgctxt "Undo"
 msgid "Change polyline"
 msgstr "Промењена дефиниција боје"
 
-#: ../src/ui/dialog/object-attributes.cpp:2000
+#: ../src/ui/dialog/object-attributes.cpp:1905
 #, fuzzy
 #| msgid "Polygons"
 msgid "Polygon points"
 msgstr "Полигони"
 
-#: ../src/ui/dialog/object-attributes.cpp:2036
+#: ../src/ui/dialog/object-attributes.cpp:1941
 msgid "Group"
 msgstr "Групиши"
 
-#: ../src/ui/dialog/object-attributes.cpp:2039
-#: ../src/ui/dialog/object-attributes.cpp:2056
+#: ../src/ui/dialog/object-attributes.cpp:1944
+#: ../src/ui/dialog/object-attributes.cpp:1961
 msgid "Enter into this group to select objects"
 msgstr "Уђите у ову групу да бисте изабрали објекте"
 
-#: ../src/ui/dialog/object-attributes.cpp:2043
-#: ../src/ui/dialog/object-attributes.cpp:2060
+#: ../src/ui/dialog/object-attributes.cpp:1948
+#: ../src/ui/dialog/object-attributes.cpp:1965
 msgid "Elements"
 msgstr "Елементи"
 
-#: ../src/ui/dialog/object-attributes.cpp:2047
+#: ../src/ui/dialog/object-attributes.cpp:1952
 msgid "Remove style"
 msgstr "Уклони стил"
 
-#: ../src/ui/dialog/object-attributes.cpp:2048
+#: ../src/ui/dialog/object-attributes.cpp:1953
 msgid ""
 "Remove style from group elements\n"
 "to override it with group style"
 msgstr ""
 
-#: ../src/ui/dialog/object-attributes.cpp:2077
+#: ../src/ui/dialog/object-attributes.cpp:1982
 #, fuzzy
 #| msgid "Removed style"
 msgctxt "Undo"
 msgid "Removed style"
 msgstr "Стил је уклоњен"
 
-#: ../src/ui/dialog/object-attributes.cpp:2108
-#: ../src/ui/dialog/object-attributes.cpp:2136
+#: ../src/ui/dialog/object-attributes.cpp:2013
+#: ../src/ui/dialog/object-attributes.cpp:2041
 msgid "Go to"
 msgstr ""
 
-#: ../src/ui/dialog/object-attributes.cpp:2110
-#: ../src/ui/dialog/object-attributes.cpp:2137
+#: ../src/ui/dialog/object-attributes.cpp:2015
+#: ../src/ui/dialog/object-attributes.cpp:2042
 #, fuzzy
 msgid "Select original object"
 msgstr "Изабери _оригинал"
 
-#: ../src/ui/dialog/object-attributes.cpp:2118
-#: ../src/ui/dialog/object-attributes.cpp:2128
-#: ../src/ui/dialog/object-attributes.cpp:2147 ../share/ui/widget-recolor.ui:28
+#: ../src/ui/dialog/object-attributes.cpp:2023
+#: ../src/ui/dialog/object-attributes.cpp:2033
+#: ../src/ui/dialog/object-attributes.cpp:2052 ../share/ui/widget-recolor.ui:28
 msgid "Original"
 msgstr "Оригинал"
 
-#: ../src/ui/dialog/object-attributes.cpp:2121
+#: ../src/ui/dialog/object-attributes.cpp:2026
 #, fuzzy
 #| msgid "Search style"
 msgid "Steal style"
 msgstr "Претражује стилове"
 
-#: ../src/ui/dialog/object-attributes.cpp:2122
+#: ../src/ui/dialog/object-attributes.cpp:2027
 msgid ""
 "Remove style from the original element\n"
 "and place it on this clone"
 msgstr ""
 
-#: ../src/ui/dialog/object-attributes.cpp:2129
+#: ../src/ui/dialog/object-attributes.cpp:2034
 msgid "Link this clone to original element"
 msgstr ""
 
-#: ../src/ui/dialog/object-attributes.cpp:2148
+#: ../src/ui/dialog/object-attributes.cpp:2053
 msgid "Link to"
 msgstr "Веза до"
 
-#: ../src/ui/dialog/object-attributes.cpp:2183
+#: ../src/ui/dialog/object-attributes.cpp:2088
 #, fuzzy
 #| msgid "Transferred style"
 msgctxt "Undo"
 msgid "Transferred style"
 msgstr "Пренесени стил"
 
-#: ../src/ui/dialog/object-attributes.cpp:2268
+#: ../src/ui/dialog/object-attributes.cpp:2173
 msgid "Types"
 msgstr "Врсте"
 
-#: ../src/ui/dialog/object-attributes.cpp:2272
+#: ../src/ui/dialog/object-attributes.cpp:2177
 msgid "Fills"
 msgstr "Испуне"
 
-#: ../src/ui/dialog/object-attributes.cpp:2280
+#: ../src/ui/dialog/object-attributes.cpp:2185
 msgid "Stroke widths"
 msgstr "Дебљине контуре"
 
-#: ../src/ui/dialog/object-attributes.cpp:2304
+#: ../src/ui/dialog/object-attributes.cpp:2209
 #, fuzzy
 #| msgid "Stroke width"
 msgctxt "Undo"
 msgid "stroke width"
 msgstr "Дебљина контуре"
 
-#: ../src/ui/dialog/object-attributes.cpp:2315
+#: ../src/ui/dialog/object-attributes.cpp:2220
 msgid "%1 Object"
 msgid_plural "%1 Objects"
 msgstr[0] "%1 објекат"
 msgstr[1] "%1 објекта"
 msgstr[2] "%1 објеката"
 
-#: ../src/ui/dialog/object-attributes.cpp:2453
+#: ../src/ui/dialog/object-attributes.cpp:2358
 msgid "Defaults"
 msgstr "Подразумевано"
 
-#: ../src/ui/dialog/objects.cpp:864 ../src/ui/widget/selected-style.cpp:571
+#: ../src/ui/dialog/objects.cpp:869 ../src/ui/widget/selected-style.cpp:571
 #: ../src/ui/widget/selected-style.cpp:978
 #, fuzzy
 #| msgid "Change opacity"
@@ -33087,52 +33100,52 @@ msgctxt "Undo"
 msgid "Change opacity"
 msgstr "Промена непрозирности"
 
-#: ../src/ui/dialog/objects.cpp:901
+#: ../src/ui/dialog/objects.cpp:906
 #, fuzzy
 #| msgid "Change blend mode"
 msgctxt "Undo"
 msgid "Change blend mode"
 msgstr "Промените режим мешања"
 
-#: ../src/ui/dialog/objects.cpp:1302 ../src/ui/dialog/objects.cpp:1679
+#: ../src/ui/dialog/objects.cpp:1301 ../src/ui/dialog/objects.cpp:1678
 #, fuzzy
 #| msgid "Toggle item visibility"
 msgctxt "Undo"
 msgid "Toggle item visibility"
 msgstr "Промени видљивост ставке"
 
-#: ../src/ui/dialog/objects.cpp:1351
+#: ../src/ui/dialog/objects.cpp:1350
 msgid "Highlight Color"
 msgstr "Боја за истицање"
 
-#: ../src/ui/dialog/objects.cpp:1357
+#: ../src/ui/dialog/objects.cpp:1356
 #, fuzzy
 #| msgid "Set item highlight color"
 msgctxt "Undo"
 msgid "Set item highlight color"
 msgstr "Подеси боју наглашавања ставке"
 
-#: ../src/ui/dialog/objects.cpp:1396 ../src/ui/dialog/objects.cpp:1683
+#: ../src/ui/dialog/objects.cpp:1395 ../src/ui/dialog/objects.cpp:1682
 #, fuzzy
 #| msgid "Toggle item locking"
 msgctxt "Undo"
 msgid "Toggle item locking"
 msgstr "Промени закључавање ставке"
 
-#: ../src/ui/dialog/objects.cpp:1608
+#: ../src/ui/dialog/objects.cpp:1607
 msgid ""
 "<b>Hold ALT</b> while hovering over item to highlight, <b>hold SHIFT</b> and "
 "click to hide/lock all."
 msgstr ""
 
-#: ../src/ui/dialog/objects.cpp:1891
+#: ../src/ui/dialog/objects.cpp:1890
 #, fuzzy
 #| msgid "Rename object"
 msgctxt "Undo"
 msgid "Rename object"
 msgstr "Преименуј објекат"
 
-#: ../src/ui/dialog/objects.cpp:2065
+#: ../src/ui/dialog/objects.cpp:2064
 #, fuzzy
 #| msgid "Move items"
 msgctxt "Undo"
@@ -33848,49 +33861,49 @@ msgstr "_Поређај"
 msgid "Arrange selected objects"
 msgstr "Ређање изабраних објеката"
 
-#: ../src/ui/dialog/transformation.cpp:47
-#: ../src/ui/dialog/transformation.cpp:57
+#: ../src/ui/dialog/transformation.cpp:49
+#: ../src/ui/dialog/transformation.cpp:59
 #, fuzzy
 #| msgid "_Horizontal:"
 msgid "_Horizontal"
 msgstr "_Хоризонтално:"
 
-#: ../src/ui/dialog/transformation.cpp:47
+#: ../src/ui/dialog/transformation.cpp:49
 msgid "Horizontal displacement (relative) or position (absolute)"
 msgstr "Хоризонтално померање (релативно) или позиција (апсолутно)"
 
-#: ../src/ui/dialog/transformation.cpp:49
-#: ../src/ui/dialog/transformation.cpp:59
+#: ../src/ui/dialog/transformation.cpp:51
+#: ../src/ui/dialog/transformation.cpp:61
 #, fuzzy
 #| msgid "_Vertical:"
 msgid "_Vertical"
 msgstr "_Вертикално:"
 
-#: ../src/ui/dialog/transformation.cpp:49
+#: ../src/ui/dialog/transformation.cpp:51
 msgid "Vertical displacement (relative) or position (absolute)"
 msgstr "Вертикално померање (релативно) или позиција (апсолутно)"
 
-#: ../src/ui/dialog/transformation.cpp:51
+#: ../src/ui/dialog/transformation.cpp:53
 msgid "Horizontal size (absolute or percentage of current)"
 msgstr ""
 "Хоризонтална величина (апсолутно или процентуално у односу на тренутно)"
 
-#: ../src/ui/dialog/transformation.cpp:53
+#: ../src/ui/dialog/transformation.cpp:55
 msgid "Vertical size (absolute or percentage of current)"
 msgstr "Вертикална величина (апсолутно или процентуално у односу на тренутно)"
 
-#: ../src/ui/dialog/transformation.cpp:55
+#: ../src/ui/dialog/transformation.cpp:57
 #, fuzzy
 #| msgid "A_ngle:"
 msgid "A_ngle"
 msgstr "У_гао:"
 
-#: ../src/ui/dialog/transformation.cpp:55
-#: ../src/ui/dialog/transformation.cpp:758
+#: ../src/ui/dialog/transformation.cpp:57
+#: ../src/ui/dialog/transformation.cpp:760
 msgid "Rotation angle (positive = counterclockwise)"
 msgstr "Угао ротације (позитиван = у смеру казаљке на сату)"
 
-#: ../src/ui/dialog/transformation.cpp:57
+#: ../src/ui/dialog/transformation.cpp:59
 msgid ""
 "Horizontal skew angle (positive = counterclockwise), or absolute "
 "displacement, or percentage displacement"
@@ -33898,7 +33911,7 @@ msgstr ""
 "Угао хоризонталног искошавања (позитиван = у обрнутом смеру од казаљке на "
 "сату), или апсолутно померање, или процентуално померање"
 
-#: ../src/ui/dialog/transformation.cpp:59
+#: ../src/ui/dialog/transformation.cpp:61
 msgid ""
 "Vertical skew angle (positive = clockwise), or absolute displacement, or "
 "percentage displacement"
@@ -33906,47 +33919,47 @@ msgstr ""
 "Угао вертикалног искошавања (позитиван = у смеру казаљке на сату), или "
 "апсолутно померање, или процентуално померање"
 
-#: ../src/ui/dialog/transformation.cpp:62
+#: ../src/ui/dialog/transformation.cpp:64
 msgid "Transformation matrix element A"
 msgstr "Елемент „A” трансформационе матрице"
 
-#: ../src/ui/dialog/transformation.cpp:63
+#: ../src/ui/dialog/transformation.cpp:65
 msgid "Transformation matrix element B"
 msgstr "Елемент „B” трансформационе матрице"
 
-#: ../src/ui/dialog/transformation.cpp:64
+#: ../src/ui/dialog/transformation.cpp:66
 msgid "Transformation matrix element C"
 msgstr "Елемент „C” трансформационе матрице"
 
-#: ../src/ui/dialog/transformation.cpp:65
+#: ../src/ui/dialog/transformation.cpp:67
 msgid "Transformation matrix element D"
 msgstr "Елемент „D” трансформационе матрице"
 
-#: ../src/ui/dialog/transformation.cpp:66
+#: ../src/ui/dialog/transformation.cpp:68
 msgid "Transformation matrix element E"
 msgstr "Елемент „E” трансформационе матрице"
 
-#: ../src/ui/dialog/transformation.cpp:68
+#: ../src/ui/dialog/transformation.cpp:70
 msgid "Transformation matrix element F"
 msgstr "Елемент „F” трансформационе матрице"
 
-#: ../src/ui/dialog/transformation.cpp:71
+#: ../src/ui/dialog/transformation.cpp:73
 msgid "Rela_tive move"
 msgstr "Рела_тивно померање"
 
-#: ../src/ui/dialog/transformation.cpp:72
+#: ../src/ui/dialog/transformation.cpp:74
 msgid "_Scale proportionally"
 msgstr "Пропорционално _скалирање"
 
-#: ../src/ui/dialog/transformation.cpp:73
+#: ../src/ui/dialog/transformation.cpp:75
 msgid "Apply to each _object separately"
 msgstr "Примени за сваки _објекат посебно"
 
-#: ../src/ui/dialog/transformation.cpp:74
+#: ../src/ui/dialog/transformation.cpp:76
 msgid "Edit c_urrent matrix"
 msgstr "Уређивање трен_утне матрице"
 
-#: ../src/ui/dialog/transformation.cpp:89
+#: ../src/ui/dialog/transformation.cpp:91
 msgid ""
 "Add the specified relative displacement to the current position; otherwise, "
 "edit the current absolute position directly"
@@ -33954,11 +33967,11 @@ msgstr ""
 "Додавање одређеног релативног померања на тренутну позицију; у супротном, "
 "непосредно одредите апсолутну тренутну позицију"
 
-#: ../src/ui/dialog/transformation.cpp:92
+#: ../src/ui/dialog/transformation.cpp:94
 msgid "Preserve the width/height ratio of the scaled objects"
 msgstr "Задржавање односа ширине и висине скалираних објеката"
 
-#: ../src/ui/dialog/transformation.cpp:95
+#: ../src/ui/dialog/transformation.cpp:97
 msgid ""
 "Apply the scale/rotate/skew to each selected object separately; otherwise, "
 "transform the selection as a whole"
@@ -33966,7 +33979,7 @@ msgstr ""
 "Примена скалирања/ротације/искошавања за сваки изабрани објекат посебно; у "
 "супротном, трансформација избора као целине"
 
-#: ../src/ui/dialog/transformation.cpp:98
+#: ../src/ui/dialog/transformation.cpp:100
 msgid ""
 "Edit the current transform= matrix; otherwise, post-multiply transform= by "
 "this matrix"
@@ -33974,49 +33987,49 @@ msgstr ""
 "Уређивање тренутне transform= матрице; у супротном, накнадно уређивање "
 "transform= овом матрицом"
 
-#: ../src/ui/dialog/transformation.cpp:108
+#: ../src/ui/dialog/transformation.cpp:110
 msgid "_Scale"
 msgstr "_Скалирање"
 
-#: ../src/ui/dialog/transformation.cpp:112
+#: ../src/ui/dialog/transformation.cpp:114
 msgid "_Rotate"
 msgstr "_Ротација"
 
-#: ../src/ui/dialog/transformation.cpp:116
+#: ../src/ui/dialog/transformation.cpp:118
 msgid "Ske_w"
 msgstr "_Искошавање"
 
-#: ../src/ui/dialog/transformation.cpp:120
+#: ../src/ui/dialog/transformation.cpp:122
 msgid "Matri_x"
 msgstr "Матри_ца"
 
-#: ../src/ui/dialog/transformation.cpp:150
+#: ../src/ui/dialog/transformation.cpp:152
 msgid "Reset the values on the current tab to defaults"
 msgstr "Ресетовање вредности на активној картици на подразумеване вредности"
 
-#: ../src/ui/dialog/transformation.cpp:156
+#: ../src/ui/dialog/transformation.cpp:158
 #, fuzzy
 #| msgid "Duplicate selected objects and reapply last transformation"
 msgid "Duplicate selection and apply transformation to the copy"
 msgstr "Дуплира изабране објекте и поново примењује последњу трансформацију"
 
-#: ../src/ui/dialog/transformation.cpp:162
+#: ../src/ui/dialog/transformation.cpp:164
 msgid "Apply transformation to selection"
 msgstr "Примени трансформацију на избор"
 
-#: ../src/ui/dialog/transformation.cpp:307
+#: ../src/ui/dialog/transformation.cpp:309
 msgid "Rotate in a counterclockwise direction"
 msgstr "Ротира улево"
 
-#: ../src/ui/dialog/transformation.cpp:311
+#: ../src/ui/dialog/transformation.cpp:313
 msgid "Rotate in a clockwise direction"
 msgstr "Ротира удесно"
 
-#: ../src/ui/dialog/transformation.cpp:358
+#: ../src/ui/dialog/transformation.cpp:360
 msgid "E and F units"
 msgstr "E и F јединице"
 
-#: ../src/ui/dialog/transformation.cpp:409
+#: ../src/ui/dialog/transformation.cpp:411
 msgid ""
 "<small><a href=\"https://www.w3.org/TR/SVG11/"
 "coords.html#TransformMatrixDefined\">2D transformation matrix</a> that "
@@ -34024,21 +34037,21 @@ msgid ""
 "</small>"
 msgstr ""
 
-#: ../src/ui/dialog/transformation.cpp:676
+#: ../src/ui/dialog/transformation.cpp:678
 #: ../src/util/transform-objects.cpp:174 ../src/util/transform-objects.cpp:195
 #: ../src/util/transform-objects.cpp:222 ../src/util/transform-objects.cpp:234
 #: ../src/util/transform-objects.cpp:250
 msgid "Transform matrix is singular, <b>not used</b>."
 msgstr ""
 
-#: ../src/ui/dialog/transformation.cpp:687
+#: ../src/ui/dialog/transformation.cpp:689
 #, fuzzy
 #| msgid "Edit transformation matrix"
 msgctxt "Undo"
 msgid "Edit transformation matrix"
 msgstr "Измењена трансформациона матрица"
 
-#: ../src/ui/dialog/transformation.cpp:765
+#: ../src/ui/dialog/transformation.cpp:767
 msgid "Rotation angle (positive = clockwise)"
 msgstr "Угао ротације (позитиван = у смеру казаљке на сату)"
 
@@ -35614,62 +35627,62 @@ msgctxt "Undo"
 msgid "Set mesh type"
 msgstr "Подеси тип мрежице"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:152
+#: ../src/ui/toolbar/page-toolbar.cpp:153
 msgid "ex.: 100x100cm"
 msgstr "нпр.: 100×100cm"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:153
+#: ../src/ui/toolbar/page-toolbar.cpp:154
 msgid ""
 "Type in width & height of a page. (ex.: 15x10cm, 10in x 100mm)\n"
 "or choose preset from dropdown."
 msgstr ""
 
-#: ../src/ui/toolbar/page-toolbar.cpp:160
-#: ../src/ui/toolbar/page-toolbar.cpp:319
+#: ../src/ui/toolbar/page-toolbar.cpp:161
+#: ../src/ui/toolbar/page-toolbar.cpp:320
 #, fuzzy
 #| msgid "Resize Page"
 msgctxt "Undo"
 msgid "Resize Page"
 msgstr "Промени величину странице"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:163
+#: ../src/ui/toolbar/page-toolbar.cpp:164
 msgid "Change page orientation"
 msgstr "Мења оријентацију странице"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:249
+#: ../src/ui/toolbar/page-toolbar.cpp:250
 #, fuzzy
 msgctxt "Undo"
 msgid "Relabel Page"
 msgstr "Рела_тивна измена"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:263
+#: ../src/ui/toolbar/page-toolbar.cpp:264
 #, fuzzy
 msgctxt "Undo"
 msgid "Edit page bleed"
 msgstr "Постави величину стране"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:278
-#: ../src/ui/toolbar/page-toolbar.cpp:296
+#: ../src/ui/toolbar/page-toolbar.cpp:279
+#: ../src/ui/toolbar/page-toolbar.cpp:297
 #, fuzzy
 #| msgid "Edit page margin"
 msgctxt "Undo"
 msgid "Edit page margin"
 msgstr "Уреди маргину странице"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:460
+#: ../src/ui/toolbar/page-toolbar.cpp:461
 msgid "Page label"
 msgstr "Ознака странице"
 
 #. TRANSLATORS: "%1" is replaced with the page we are on, and "%2" is the total number of pages.
-#: ../src/ui/toolbar/page-toolbar.cpp:468
+#: ../src/ui/toolbar/page-toolbar.cpp:469
 msgid "%1/%2"
 msgstr "%1/%2"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:482
+#: ../src/ui/toolbar/page-toolbar.cpp:483
 msgid "Single Page Document"
 msgstr "Документ са једном страницом"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:483 ../share/ui/toolbar-page.ui:131
+#: ../src/ui/toolbar/page-toolbar.cpp:484 ../share/ui/toolbar-page.ui:143
 msgid "1/-"
 msgstr "1/-"
 
@@ -36068,7 +36081,6 @@ msgid "Font Style"
 msgstr "Стил фонта"
 
 #: ../src/ui/toolbar/text-toolbar.cpp:243
-#: ../share/ui/object-attributes.glade:814
 msgid "Font style"
 msgstr "Стил фонта"
 
@@ -36076,7 +36088,6 @@ msgstr "Стил фонта"
 #: ../src/ui/toolbar/text-toolbar.cpp:1517
 #: ../src/ui/widget/font-selector.cpp:38 ../src/ui/widget/font-selector.cpp:223
 #: ../share/ui/font-list.glade:419 ../share/ui/font-list.glade:602
-#: ../share/ui/object-attributes.glade:804
 msgid "Font size"
 msgstr "Величина фонта"
 
@@ -36559,26 +36570,26 @@ msgstr ""
 "<b>Цртајте преко</b> површине за додавање у боју, притисните <b>Alt</b> за "
 "узимање боје"
 
-#: ../src/ui/tools/freehand-base.cpp:652 ../src/ui/tools/freehand-base.cpp:710
+#: ../src/ui/tools/freehand-base.cpp:659 ../src/ui/tools/freehand-base.cpp:717
 msgid "Path is closed."
 msgstr "Крива је затворена."
 
-#: ../src/ui/tools/freehand-base.cpp:665
+#: ../src/ui/tools/freehand-base.cpp:672
 msgid "Closing path."
 msgstr "Затварање криве."
 
-#: ../src/ui/tools/freehand-base.cpp:797
+#: ../src/ui/tools/freehand-base.cpp:804
 #, fuzzy
 #| msgid "Draw path"
 msgctxt "Undo"
 msgid "Draw path"
 msgstr "Цртање криве"
 
-#: ../src/ui/tools/freehand-base.cpp:929
+#: ../src/ui/tools/freehand-base.cpp:936
 msgid "Creating single dot"
 msgstr "Прављење једне тачке"
 
-#: ../src/ui/tools/freehand-base.cpp:930
+#: ../src/ui/tools/freehand-base.cpp:937
 #, fuzzy
 #| msgid "Create single dot"
 msgctxt "Undo"
@@ -39650,16 +39661,28 @@ msgstr ""
 msgid "Log capture stopped."
 msgstr ""
 
-#: ../src/ui/widget/multi-marker-color-plate.cpp:68
-#: ../src/ui/widget/multi-marker-color-plate.cpp:78
+#: ../src/ui/widget/multi-marker-color-plate.cpp:67
+#: ../src/ui/widget/multi-marker-color-plate.cpp:77
 #, fuzzy
 #| msgid "Pick the saturation of the color"
-msgid "change saturation for all if hue lock is on"
+msgid "Change saturation for all if hue lock is on"
 msgstr "Узима засићеност боје"
 
-#: ../src/ui/widget/multi-marker-color-plate.cpp:101
-msgid "lock hue angles for colors set"
+#: ../src/ui/widget/multi-marker-color-plate.cpp:100
+msgid "Lock hue angles for colors set"
 msgstr ""
+
+#: ../src/ui/widget/multi-marker-color-plate.cpp:111
+#, fuzzy
+#| msgid "No preview"
+msgid "Color preview"
+msgstr "Нема приказа"
+
+#: ../src/ui/widget/multi-marker-color-plate.cpp:125
+#: ../share/ui/widget-recolor.ui:40
+#, fuzzy
+msgid "Reset to original colors"
+msgstr "Када се заједно дуплирају оригинал и клонови:"
 
 #. TRANSLATORS: "US" is an abbreviation for United States.
 #: ../src/ui/widget/page-properties.cpp:55
@@ -40003,7 +40026,7 @@ msgstr "Матрица боја"
 msgid "Show color map"
 msgstr "Боја месеца"
 
-#: ../src/ui/widget/paint-switch.cpp:366 ../share/ui/widget-recolor.ui:139
+#: ../src/ui/widget/paint-switch.cpp:366 ../share/ui/widget-recolor.ui:140
 #, fuzzy
 msgid "Color Wheel"
 msgstr "Боје:"
@@ -41777,7 +41800,6 @@ msgid "Overview"
 msgstr "Приказ уживо"
 
 #: ../share/ui/dialog-document-resources.glade:79
-#: ../share/ui/object-attributes.glade:839
 #: ../share/extensions/interp_att_g.inx:51
 #: ../share/extensions/markers_strokepaint.inx:33
 #: ../share/extensions/merge_styles.inx:13
@@ -41862,7 +41884,6 @@ msgid "Top"
 msgstr "Врх"
 
 #: ../share/ui/dialog-export.glade:333 ../share/ui/dialog-export.glade:346
-#: ../share/ui/object-attributes.glade:805
 msgid " px"
 msgstr " px"
 
@@ -43208,8 +43229,7 @@ msgid "Fixed angle"
 msgstr "Угао оловке"
 
 #: ../share/ui/marker-popup.glade:301 ../share/ui/object-attributes.glade:153
-#: ../share/ui/object-attributes.glade:166
-#: ../share/ui/object-attributes.glade:1015 ../share/ui/pattern-edit.glade:424
+#: ../share/ui/object-attributes.glade:166 ../share/ui/pattern-edit.glade:424
 #: ../share/ui/statusbar.ui:166
 msgid "°"
 msgstr "°"
@@ -43408,88 +43428,7 @@ msgstr "Није насумично"
 msgid "Press Shift+Enter to commit editing changes"
 msgstr ""
 
-#: ../share/ui/object-attributes.glade:698 ../share/ui/units.xml:157
-msgid "Font height"
-msgstr "Висина фонта"
-
-#: ../share/ui/object-attributes.glade:731 ../share/ui/toolbar-text.ui:171
-msgid "Align left"
-msgstr "Поравнај лево"
-
-#: ../share/ui/object-attributes.glade:742 ../share/ui/toolbar-text.ui:181
-msgid "Align center"
-msgstr "Поравнај по центру"
-
-#: ../share/ui/object-attributes.glade:754 ../share/ui/toolbar-text.ui:192
-msgid "Align right"
-msgstr "Поравнај десно"
-
-#: ../share/ui/object-attributes.glade:766 ../share/ui/toolbar-text.ui:203
-msgid "Justify (only flowed text)"
-msgstr "Поравнај на оба краја (само за текући текст)"
-
-#: ../share/ui/object-attributes.glade:784
-msgid "Line height"
-msgstr "Висина линије"
-
-#: ../share/ui/object-attributes.glade:848
-#, fuzzy
-#| msgid "Description"
-msgid "Decoration"
-msgstr "Опис"
-
-#: ../share/ui/object-attributes.glade:857 ../share/ui/toolbar-connector.ui:85
-msgid "Spacing"
-msgstr "Размак"
-
-#: ../share/ui/object-attributes.glade:866
-#, fuzzy
-msgid "Kerning"
-msgstr "_Размак"
-
-#: ../share/ui/object-attributes.glade:884 ../share/ui/pattern-edit.glade:414
-#: ../share/ui/toolbar-spray.ui:176
-msgid "Rotation"
-msgstr "Ротација"
-
-#: ../share/ui/object-attributes.glade:966
-#, fuzzy
-msgid "Letter spacing"
-msgstr "Постави растојање:"
-
-#: ../share/ui/object-attributes.glade:978
-#, fuzzy
-msgid "Word spacing"
-msgstr "Постави растојање:"
-
-#: ../share/ui/object-attributes.glade:991
-#, fuzzy
-msgid "Horizontal kerning"
-msgstr "Хоризонтални текст"
-
-#: ../share/ui/object-attributes.glade:1003
-#, fuzzy
-msgid "Vertical kerning"
-msgstr "Хоризонтални текст"
-
-#: ../share/ui/object-attributes.glade:1018
-#, fuzzy
-msgid "Character rotation"
-msgstr "Ротација / Угао"
-
-#: ../share/ui/object-attributes.glade:1027
-msgid "Vertical text"
-msgstr "Вертикални текст"
-
-#: ../share/ui/object-attributes.glade:1122
-msgid "Superscript"
-msgstr "Експонент"
-
-#: ../share/ui/object-attributes.glade:1130
-msgid "Subscript"
-msgstr "Индекс"
-
-#: ../share/ui/object-attributes.glade:1143
+#: ../share/ui/object-attributes.glade:644
 msgid "No selection"
 msgstr "Нема избора"
 
@@ -43695,6 +43634,10 @@ msgstr "X"
 msgctxt "Scale Y"
 msgid "Y"
 msgstr "Y"
+
+#: ../share/ui/pattern-edit.glade:414 ../share/ui/toolbar-spray.ui:176
+msgid "Rotation"
+msgstr "Ротација"
 
 #. A gap between pattern tiles
 #: ../share/ui/pattern-edit.glade:474
@@ -45246,6 +45189,10 @@ msgstr ""
 "Величина простора око објеката која ће остати слободна при аутоматском "
 "усмеравању повезница"
 
+#: ../share/ui/toolbar-connector.ui:85
+msgid "Spacing"
+msgstr "Размак"
+
 #: ../share/ui/toolbar-connector.ui:114
 msgid "Ideal length for connectors when layout is applied"
 msgstr "Идеална дужина повезница када је примењен облик"
@@ -45681,47 +45628,53 @@ msgstr "Изаберите објекат на платну"
 msgid "New page"
 msgstr "Нова страница"
 
-#: ../share/ui/toolbar-page.ui:98
+#: ../share/ui/toolbar-page.ui:80
+#, fuzzy
+#| msgid "Duplicate layer"
+msgid "Duplicate page"
+msgstr "Дуплирај слој"
+
+#: ../share/ui/toolbar-page.ui:110
 msgid ""
 "Type in the size or sizes of a page's margins or press the button on the left"
 msgstr ""
 
-#: ../share/ui/toolbar-page.ui:101 ../share/ui/toolbar-page.ui:215
+#: ../share/ui/toolbar-page.ui:113 ../share/ui/toolbar-page.ui:227
 #: ../share/extensions/guides_creator.inx:23
 msgid "Margins"
 msgstr "Маргине"
 
-#: ../share/ui/toolbar-page.ui:120
+#: ../share/ui/toolbar-page.ui:132
 msgid "Reorder backwards"
 msgstr "Промени редослед уназад"
 
-#: ../share/ui/toolbar-page.ui:132
+#: ../share/ui/toolbar-page.ui:144
 msgid "Order of selected page"
 msgstr "Редослед изабране странице"
 
-#: ../share/ui/toolbar-page.ui:144
+#: ../share/ui/toolbar-page.ui:156
 msgid "Reorder forwards"
 msgstr "Промени редослед напред"
 
-#: ../share/ui/toolbar-page.ui:156
+#: ../share/ui/toolbar-page.ui:168
 msgid "Page Label"
 msgstr "Ознака странице"
 
-#: ../share/ui/toolbar-page.ui:168
+#: ../share/ui/toolbar-page.ui:180
 msgid "Delete page"
 msgstr "Избриши страницу"
 
-#: ../share/ui/toolbar-page.ui:190
+#: ../share/ui/toolbar-page.ui:202
 #, fuzzy
 #| msgid "Objects to guides"
 msgid "Objects stick to pages"
 msgstr "Објекти у вођице"
 
-#: ../share/ui/toolbar-page.ui:293
+#: ../share/ui/toolbar-page.ui:305
 msgid "e.g. 1.2mm 2mm"
 msgstr "нпр. 1.2mm 2mm"
 
-#: ../share/ui/toolbar-page.ui:298
+#: ../share/ui/toolbar-page.ui:310
 #, fuzzy
 msgid "Page Bleed"
 msgstr "Стапање боје"
@@ -46201,6 +46154,22 @@ msgstr ""
 msgid "Spacing between baselines"
 msgstr "Размак између копија:"
 
+#: ../share/ui/toolbar-text.ui:171
+msgid "Align left"
+msgstr "Поравнај лево"
+
+#: ../share/ui/toolbar-text.ui:181
+msgid "Align center"
+msgstr "Поравнај по центру"
+
+#: ../share/ui/toolbar-text.ui:192
+msgid "Align right"
+msgstr "Поравнај десно"
+
+#: ../share/ui/toolbar-text.ui:203
+msgid "Justify (only flowed text)"
+msgstr "Поравнај на оба краја (само за текући текст)"
+
 #: ../share/ui/toolbar-text.ui:224
 msgid "Toggle superscript"
 msgstr "Укључи/искључи експонент"
@@ -46435,12 +46404,12 @@ msgstr "Увећање 1-2"
 msgid "Zoom 2-1"
 msgstr "Увећање 2-1"
 
-#: ../share/ui/widget-recolor.ui:108
+#: ../share/ui/widget-recolor.ui:109
 #, fuzzy
 msgid "Color List"
 msgstr "Обојено сенчење"
 
-#: ../share/ui/widget-recolor.ui:159
+#: ../share/ui/widget-recolor.ui:160
 msgid "Live Preview"
 msgstr "Приказ уживо"
 
@@ -50773,6 +50742,15 @@ msgstr ""
 #: ../share/extensions/layers2svgfont.inx:3
 msgid "3 - Convert Glyph Layers to SVG Font"
 msgstr ""
+
+#: ../share/extensions/layers2svgfont.inx:8
+#: ../share/extensions/new_glyph_layer.inx:9
+#: ../share/extensions/next_glyph_layer.inx:8
+#: ../share/extensions/previous_glyph_layer.inx:8
+#: ../share/extensions/setup_typography_canvas.inx:13
+#: ../share/extensions/svgfont2layers.inx:9
+msgid "Typography"
+msgstr "Типографија"
 
 #: ../share/extensions/layout_nup.inx:3
 msgid "N-up layout"
@@ -56532,6 +56510,10 @@ msgstr "Извор светла"
 msgid "font-heights"
 msgstr "Извор светла"
 
+#: ../share/ui/units.xml:157
+msgid "Font height"
+msgstr "Висина фонта"
+
 #: ../share/ui/units.xml:163
 #, fuzzy
 msgid "x-heights"
@@ -56563,6 +56545,47 @@ msgstr ""
 #: ../share/ui/units.xml:184
 msgid "Percentage"
 msgstr "Проценат"
+
+#~ msgid "Line height"
+#~ msgstr "Висина линије"
+
+#, fuzzy
+#~| msgid "Description"
+#~ msgid "Decoration"
+#~ msgstr "Опис"
+
+#, fuzzy
+#~ msgid "Kerning"
+#~ msgstr "_Размак"
+
+#, fuzzy
+#~ msgid "Letter spacing"
+#~ msgstr "Постави растојање:"
+
+#, fuzzy
+#~ msgid "Word spacing"
+#~ msgstr "Постави растојање:"
+
+#, fuzzy
+#~ msgid "Horizontal kerning"
+#~ msgstr "Хоризонтални текст"
+
+#, fuzzy
+#~ msgid "Vertical kerning"
+#~ msgstr "Хоризонтални текст"
+
+#, fuzzy
+#~ msgid "Character rotation"
+#~ msgstr "Ротација / Угао"
+
+#~ msgid "Vertical text"
+#~ msgstr "Вертикални текст"
+
+#~ msgid "Superscript"
+#~ msgstr "Експонент"
+
+#~ msgid "Subscript"
+#~ msgstr "Индекс"
 
 #, fuzzy
 #~ msgid "Use default base color for icons"

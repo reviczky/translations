@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-06-08 01:31+0000\n"
+"POT-Creation-Date: 2026-06-15 01:26+0000\n"
 "PO-Revision-Date: 2013-09-26 07:10+0530\n"
 "Last-Translator: \n"
 "Language-Team: Konkani\n"
@@ -1241,7 +1241,7 @@ msgstr "kallo prokas"
 #: ../src/extension/internal/filter/shadows.h:82
 #: ../src/extension/internal/filter/transparency.h:363
 #: ../src/ui/dialog/clonetiler.cpp:815 ../src/ui/dialog/clonetiler.cpp:956
-#: ../src/ui/dialog/document-properties.cpp:194
+#: ../src/ui/dialog/document-properties.cpp:195
 #: ../share/extensions/color_blackandwhite.inx:9
 #: ../share/extensions/color_brighter.inx:8
 #: ../share/extensions/color_custom.inx:30
@@ -7955,7 +7955,7 @@ msgid "Lock All Guides"
 msgstr "sorv fichar kadd"
 
 #: ../src/actions/actions-edit-document.cpp:93
-#: ../src/ui/dialog/document-properties.cpp:173
+#: ../src/ui/dialog/document-properties.cpp:174
 #: ../src/ui/widget/canvas-grid.cpp:102
 #, fuzzy
 msgid "Toggle lock of all guides in the document"
@@ -8518,9 +8518,9 @@ msgid "Window-File"
 msgstr "zonel"
 
 #: ../src/actions/actions-file-window.cpp:146
-#: ../src/ui/dialog/document-properties.cpp:897
+#: ../src/ui/dialog/document-properties.cpp:898
 #: ../src/ui/dialog/inkscape-preferences.cpp:3192
-#: ../share/ui/toolbar-commands.ui:14 ../share/ui/widget-recolor.ui:50
+#: ../share/ui/toolbar-commands.ui:14 ../share/ui/widget-recolor.ui:51
 msgid "New"
 msgstr "novem"
 
@@ -8959,7 +8959,7 @@ msgctxt "Undo"
 msgid "Show all layers"
 msgstr "sorv hont vinch"
 
-#: ../src/actions/actions-layer.cpp:184 ../src/ui/dialog/objects.cpp:1287
+#: ../src/actions/actions-layer.cpp:184 ../src/ui/dialog/objects.cpp:1286
 #, fuzzy
 msgctxt "Undo"
 msgid "Hide other layers"
@@ -8977,7 +8977,7 @@ msgctxt "Undo"
 msgid "Unlock all layers"
 msgstr "hont ofichar"
 
-#: ../src/actions/actions-layer.cpp:227 ../src/ui/dialog/objects.cpp:1381
+#: ../src/actions/actions-layer.cpp:227 ../src/ui/dialog/objects.cpp:1380
 #, fuzzy
 msgctxt "Undo"
 msgid "Lock other layers"
@@ -9266,19 +9266,19 @@ msgstr "honta thavn voir"
 msgid "Convert the group to a layer"
 msgstr "dhoko vattek rupantor kor"
 
-#: ../src/actions/actions-layer.cpp:505 ../src/ui/contextmenu.cpp:327
+#: ../src/actions/actions-layer.cpp:505 ../src/ui/contextmenu.cpp:328
 #, fuzzy
 msgid "Enter Group"
 msgstr "pongodd bhor #%s"
 
 #: ../src/actions/actions-layer.cpp:505
-#: ../src/ui/dialog/object-attributes.cpp:2037
-#: ../src/ui/dialog/object-attributes.cpp:2055
+#: ../src/ui/dialog/object-attributes.cpp:1942
+#: ../src/ui/dialog/object-attributes.cpp:1960
 #, fuzzy
 msgid "Enter group"
 msgstr "pongodd bhor #%s"
 
-#: ../src/actions/actions-layer.cpp:506 ../src/ui/contextmenu.cpp:293
+#: ../src/actions/actions-layer.cpp:506 ../src/ui/contextmenu.cpp:294
 #, fuzzy
 msgid "Exit Group"
 msgstr "pongodd"
@@ -10381,7 +10381,7 @@ msgid "Enter integer number 2 or 3 for PS Level"
 msgstr ""
 
 #: ../src/actions/actions-output.cpp:318
-msgid "Enter string for PDF Version, e.g. 1.4 or 1.5"
+msgid "Enter string for PDF Version, e.g. 2.0"
 msgstr ""
 
 #: ../src/actions/actions-output.cpp:319
@@ -10433,25 +10433,32 @@ msgctxt "Undo"
 msgid "New Automatic Page"
 msgstr "svozogoi sopurnn"
 
-#: ../src/actions/actions-pages.cpp:47 ../src/ui/tools/pages-tool.cpp:433
+#: ../src/actions/actions-pages.cpp:36
+#, fuzzy
+#| msgid "Duplicate layer"
+msgctxt "Undo"
+msgid "Duplicate Page"
+msgstr "doddo hont"
+
+#: ../src/actions/actions-pages.cpp:63 ../src/ui/tools/pages-tool.cpp:433
 #, fuzzy
 msgctxt "Undo"
 msgid "Delete Page"
 msgstr "margodorxok kadd"
 
-#: ../src/actions/actions-pages.cpp:65
+#: ../src/actions/actions-pages.cpp:81
 msgctxt "Undo"
 msgid "Shift Page Backwards"
 msgstr ""
 
-#: ../src/actions/actions-pages.cpp:75
+#: ../src/actions/actions-pages.cpp:91
 #, fuzzy
 #| msgid "Shift nodes"
 msgctxt "Undo"
 msgid "Shift Page Forwards"
 msgstr "Shift gantti"
 
-#: ../src/actions/actions-pages.cpp:95
+#: ../src/actions/actions-pages.cpp:111
 #: ../src/actions/actions-selection-object.cpp:145
 #, fuzzy
 #| msgid "Page"
@@ -10459,61 +10466,78 @@ msgctxt "Action Section"
 msgid "Page"
 msgstr "pan"
 
-#: ../src/actions/actions-pages.cpp:100 ../src/actions/actions-pages.cpp:131
+#: ../src/actions/actions-pages.cpp:115 ../src/actions/actions-pages.cpp:147
 #, fuzzy
 msgid "New Page"
 msgstr "pan"
 
-#: ../src/actions/actions-pages.cpp:100
+#: ../src/actions/actions-pages.cpp:115
 #, fuzzy
 msgid "Create a new page"
 msgstr "novo hont roch"
 
-#: ../src/actions/actions-pages.cpp:101 ../src/actions/actions-pages.cpp:132
+#: ../src/actions/actions-pages.cpp:116 ../src/actions/actions-pages.cpp:148
+#: ../src/ui/contextmenu.cpp:185
+#, fuzzy
+#| msgid "Duplicate layer"
+msgid "Duplicate Page"
+msgstr "doddo hont"
+
+#: ../src/actions/actions-pages.cpp:116
+#, fuzzy
+msgid "Duplicate the selected page"
+msgstr "vinchnnar gantti noxtt kor"
+
+#: ../src/actions/actions-pages.cpp:117 ../src/actions/actions-pages.cpp:149
 #, fuzzy
 msgid "Delete Page"
 msgstr "margodorxok kadd"
 
-#: ../src/actions/actions-pages.cpp:101
+#: ../src/actions/actions-pages.cpp:117
 #, fuzzy
 msgid "Delete the selected page"
 msgstr "vinchnnar gantti noxtt kor"
 
-#: ../src/actions/actions-pages.cpp:102
+#: ../src/actions/actions-pages.cpp:118
 #, fuzzy
 msgid "Move Objects with Page"
 msgstr "nomu_nea khatir vostu"
 
-#: ../src/actions/actions-pages.cpp:102
+#: ../src/actions/actions-pages.cpp:118
 #, fuzzy
 msgid "Move overlapping objects as the page is moved"
 msgstr "vinchnnar vostu nokol kor"
 
-#: ../src/actions/actions-pages.cpp:103
+#: ../src/actions/actions-pages.cpp:119
 #, fuzzy
 msgid "Move Before Previous"
 msgstr "pattlem vinch"
 
-#: ../src/actions/actions-pages.cpp:103
+#: ../src/actions/actions-pages.cpp:119
 msgid "Move page backwards in the page order"
 msgstr ""
 
-#: ../src/actions/actions-pages.cpp:104
+#: ../src/actions/actions-pages.cpp:120
 #, fuzzy
 msgid "Move After Next"
 msgstr "jitter madorek choloy"
 
-#: ../src/actions/actions-pages.cpp:104
+#: ../src/actions/actions-pages.cpp:120
 #, fuzzy
 msgid "Move page forwards in the page order"
 msgstr "pana degemni salint gal'lio char margdorxika roch"
 
-#: ../src/actions/actions-pages.cpp:131
+#: ../src/actions/actions-pages.cpp:147
 #, fuzzy
 msgid "Create a new page and center view on it"
 msgstr "novem ghottok gantt roch"
 
-#: ../src/actions/actions-pages.cpp:132
+#: ../src/actions/actions-pages.cpp:148
+#, fuzzy
+msgid "Duplicate the selected page and center view on the duplicate"
+msgstr "novem ghottok gantt roch"
+
+#: ../src/actions/actions-pages.cpp:149
 msgid "Delete the selected page and center view on next page"
 msgstr ""
 
@@ -10776,7 +10800,7 @@ msgid "Anchor"
 msgstr ""
 
 #: ../src/actions/actions-selection-object.cpp:141
-#: ../src/ui/dialog/document-properties.cpp:565
+#: ../src/ui/dialog/document-properties.cpp:566
 #, fuzzy
 msgctxt "Undo"
 msgid "Resize page to fit"
@@ -12563,7 +12587,7 @@ msgid "Move guide"
 msgstr "margodorxok choloi"
 
 #: ../src/desktop-events.cpp:253 ../src/desktop-events.cpp:310
-#: ../src/ui/dialog/guides.cpp:147
+#: ../src/ui/dialog/guides.cpp:149
 #, fuzzy
 #| msgid "Delete guide"
 msgctxt "Undo"
@@ -13595,7 +13619,7 @@ msgstr "oparodorxokata"
 
 #: ../src/extension/internal/bitmap/opacity.cpp:42
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3194
-#: ../src/ui/dialog/objects.cpp:831
+#: ../src/ui/dialog/objects.cpp:833
 msgid "Opacity:"
 msgstr "Oparodorxita:"
 
@@ -15074,7 +15098,7 @@ msgstr "sadhem ospoxtt"
 #: ../src/extension/internal/filter/color.h:1586
 #: ../src/extension/internal/filter/paint.h:595
 #: ../src/extension/internal/filter/paint.h:854
-#: ../src/ui/dialog/objects.cpp:832
+#: ../src/ui/dialog/objects.cpp:834
 #, fuzzy
 msgid "Blend mode:"
 msgstr "_sommixronn madori"
@@ -15934,7 +15958,7 @@ msgstr "bahy sompadon..."
 #: ../src/ui/widget/dash-selector.cpp:313
 #: ../src/ui/widget/page-properties.cpp:106
 #: ../src/ui/widget/page-properties.cpp:354 ../share/ui/dialog-export.glade:90
-#: ../share/ui/toolbar-page.ui:82 ../share/extensions/color_custom.inx:3
+#: ../share/ui/toolbar-page.ui:94 ../share/extensions/color_custom.inx:3
 #: ../share/extensions/markers_strokepaint.inx:15
 #: ../share/extensions/restack.inx:19
 msgid "Custom"
@@ -16238,7 +16262,7 @@ msgid "Render"
 msgstr "prostut kor"
 
 #: ../src/extension/internal/grid.cpp:205
-#: ../src/ui/dialog/document-properties.cpp:193
+#: ../src/ui/dialog/document-properties.cpp:194
 #: ../src/ui/dialog/inkscape-preferences.cpp:2299
 #: ../share/extensions/grid_cartesian.inx:66
 #: ../share/extensions/grid_isometric.inx:18
@@ -16281,7 +16305,7 @@ msgstr "Dostovez ugodd rekhachitrit koddtor"
 #: ../src/extension/internal/pdfinput/pdf-input.cpp:167
 #: ../src/extension/internal/rvng-import-dialog.cpp:68
 #: ../src/extension/prefdialog/prefdialog.cpp:66
-#: ../src/ui/dialog/guides.cpp:297
+#: ../src/ui/dialog/guides.cpp:299
 #, fuzzy
 msgid "_OK"
 msgstr "_K"
@@ -16295,7 +16319,7 @@ msgstr "PDF ayot sthapitam"
 #: ../src/extension/prefdialog/prefdialog.cpp:65
 #: ../src/ui/desktop/document-check.cpp:49
 #: ../src/ui/dialog/calligraphic-profile-rename.cpp:51
-#: ../src/ui/dialog/guides.cpp:300 ../src/ui/dialog/layer-properties.cpp:37
+#: ../src/ui/dialog/guides.cpp:302 ../src/ui/dialog/layer-properties.cpp:37
 #: ../src/ui/dialog/lpe-fillet-chamfer-properties.cpp:16
 #: ../src/ui/dialog/lpe-powerstroke-properties.cpp:25
 #: ../src/ui/interface.cpp:82
@@ -16755,7 +16779,7 @@ msgid "Custom"
 msgstr "Ruparit"
 
 #: ../src/extension/internal/template-from-file.cpp:119
-#: ../src/ui/dialog/document-properties.cpp:889
+#: ../src/ui/dialog/document-properties.cpp:890
 #: ../share/ui/dialog-export.glade:519 ../share/ui/dialog-export.glade:821
 msgid "Filename"
 msgstr "koddtora nanv"
@@ -17498,7 +17522,7 @@ msgid "_Close"
 msgstr "_bond kor"
 
 #: ../src/extension/prefdialog/prefdialog.cpp:66
-#: ../src/ui/dialog/transformation.cpp:77
+#: ../src/ui/dialog/transformation.cpp:79
 #, fuzzy
 msgid "_Apply"
 msgstr "gallnni lagu kor"
@@ -20158,8 +20182,7 @@ msgid "Enable the top and bottom deformation paths"
 msgstr "voilio ani sokoilio viruo vatto Karyxil kor"
 
 #: ../src/live_effects/lpe-extrude.cpp:26
-#: ../src/live_effects/lpe-roughen.cpp:58
-#: ../share/ui/object-attributes.glade:875 ../share/extensions/restack.inx:10
+#: ../src/live_effects/lpe-roughen.cpp:58 ../share/extensions/restack.inx:10
 msgid "Direction"
 msgstr "dixa"
 
@@ -20934,7 +20957,6 @@ msgstr "bhitor rongayil'li poddoi savlli zoddta"
 
 #: ../src/live_effects/lpe-measure-segments.cpp:76
 #: ../src/ui/dialog/document-resources.cpp:925
-#: ../share/ui/object-attributes.glade:646
 #, fuzzy
 msgid "Font"
 msgstr "_ okxorsonch"
@@ -22593,7 +22615,7 @@ msgid "Simplify just coalesce"
 msgstr "rong sorollikrot kor"
 
 #: ../src/live_effects/lpe-sketch.cpp:34
-#: ../src/ui/dialog/object-attributes.cpp:2276
+#: ../src/ui/dialog/object-attributes.cpp:2181
 #, fuzzy
 msgid "Strokes"
 msgstr "dhoko"
@@ -24000,9 +24022,9 @@ msgstr "Lekh Zodd"
 msgid "Text in-a-shape"
 msgstr "lekh akrutint vhalloy"
 
-#: ../src/object/sp-text.cpp:342 ../src/ui/dialog/object-attributes.cpp:1662
-#: ../share/extensions/hershey.inx:124 ../share/extensions/lorem_ipsum.inx:19
-#: ../share/extensions/mojibake.inx:23 ../share/extensions/pdflatex.inx:27
+#: ../src/object/sp-text.cpp:342 ../share/extensions/hershey.inx:124
+#: ../share/extensions/lorem_ipsum.inx:19 ../share/extensions/mojibake.inx:23
+#: ../share/extensions/pdflatex.inx:27
 #: ../share/extensions/render_alphabetsoup.inx:12
 #: ../share/extensions/replace_font.inx:29
 #: ../share/extensions/text_braille.inx:8
@@ -24053,7 +24075,7 @@ msgid "Symbol"
 msgstr "Khmer Sonkhet "
 
 #: ../src/object/sp-use.cpp:259 ../src/ui/dialog/livepatheffect-editor.cpp:558
-#: ../src/ui/dialog/object-attributes.cpp:2107
+#: ../src/ui/dialog/object-attributes.cpp:2012
 #, fuzzy
 msgid "Clone"
 msgstr "svorup"
@@ -24841,7 +24863,7 @@ msgid "Move horizontally"
 msgstr "addvem choloy"
 
 #: ../src/selection-chemistry.cpp:2231 ../src/selection-chemistry.cpp:2276
-#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:617
+#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:619
 #, fuzzy
 #| msgid "Move"
 msgctxt "Undo"
@@ -25195,21 +25217,21 @@ msgid_plural "; <i>%d filtered objects</i> "
 msgstr[0] "%s; <i>gallul'lo</i>"
 msgstr[1] "%s; <i>gallul'lo</i>"
 
-#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:632
+#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:634
 #, fuzzy
 #| msgid "Scale"
 msgctxt "Undo"
 msgid "Scale"
 msgstr "mapon"
 
-#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:644
+#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:646
 #, fuzzy
 #| msgid "Rotate"
 msgctxt "Undo"
 msgid "Rotate"
 msgstr "gunvddai"
 
-#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:669
+#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:671
 #, fuzzy
 #| msgid "Skew"
 msgctxt "Undo"
@@ -25569,12 +25591,12 @@ msgstr "xeili"
 msgid "Si_ze"
 msgstr "Chittkai Aa_kar"
 
-#: ../src/ui/contextmenu.cpp:87 ../src/ui/dialog/transformation.cpp:51
+#: ../src/ui/contextmenu.cpp:87 ../src/ui/dialog/transformation.cpp:53
 #: ../share/ui/menus.ui:181
 msgid "_Width"
 msgstr "_gatr"
 
-#: ../src/ui/contextmenu.cpp:88 ../src/ui/dialog/transformation.cpp:53
+#: ../src/ui/contextmenu.cpp:88 ../src/ui/dialog/transformation.cpp:55
 #: ../share/ui/menus.ui:186
 msgid "_Height"
 msgstr "_Unchai"
@@ -25604,264 +25626,264 @@ msgstr "chittkai"
 msgid "_New Page"
 msgstr "_Pan"
 
-#: ../src/ui/contextmenu.cpp:188
+#: ../src/ui/contextmenu.cpp:189
 #, fuzzy
 msgid "_Delete Page"
 msgstr "margodorxok kadd"
 
-#: ../src/ui/contextmenu.cpp:189
+#: ../src/ui/contextmenu.cpp:190
 msgid "Move Page _Backward"
 msgstr ""
 
-#: ../src/ui/contextmenu.cpp:190
+#: ../src/ui/contextmenu.cpp:191
 msgid "Move Page _Forward"
 msgstr ""
 
-#: ../src/ui/contextmenu.cpp:211 ../share/ui/toolbar-commands.ui:448
+#: ../src/ui/contextmenu.cpp:212 ../share/ui/toolbar-commands.ui:448
 #, fuzzy
 msgid "Document Properties..."
 msgstr "_Dostavez gunndhorm"
 
-#: ../src/ui/contextmenu.cpp:218 ../share/ui/menus.ui:219
+#: ../src/ui/contextmenu.cpp:219 ../share/ui/menus.ui:219
 msgid "Duplic_ate"
 msgstr "nokol _kor"
 
-#: ../src/ui/contextmenu.cpp:219
+#: ../src/ui/contextmenu.cpp:220
 #, fuzzy
 msgid "_Clone"
 msgstr "svorup"
 
-#: ../src/ui/contextmenu.cpp:220
+#: ../src/ui/contextmenu.cpp:221
 #: ../src/ui/dialog/calligraphic-profile-rename.cpp:55
-#: ../src/ui/dialog/guides.cpp:299 ../share/ui/menus.ui:272
+#: ../src/ui/dialog/guides.cpp:301 ../share/ui/menus.ui:272
 msgid "_Delete"
 msgstr "_noxtt kor"
 
-#: ../src/ui/contextmenu.cpp:226 ../share/ui/menus.ui:665
+#: ../src/ui/contextmenu.cpp:227 ../share/ui/menus.ui:665
 #: ../share/ui/menus.ui:770
 #, fuzzy
 msgid "Layers and Objects..."
 msgstr "vostu"
 
-#: ../src/ui/contextmenu.cpp:228 ../share/ui/menus.ui:782
+#: ../src/ui/contextmenu.cpp:229 ../share/ui/menus.ui:782
 msgid "_Object Properties..."
 msgstr "_vostu gunndhorm..."
 
-#: ../src/ui/contextmenu.cpp:231 ../share/ui/menus.ui:776
+#: ../src/ui/contextmenu.cpp:232 ../share/ui/menus.ui:776
 msgid "_Fill and Stroke..."
 msgstr "_bhor ani dhoko di..."
 
-#: ../src/ui/contextmenu.cpp:236 ../share/ui/menus.ui:971
+#: ../src/ui/contextmenu.cpp:237 ../share/ui/menus.ui:971
 msgid "_Trace Bitmap..."
 msgstr "bitmap _trace kor...."
 
-#: ../src/ui/contextmenu.cpp:239
+#: ../src/ui/contextmenu.cpp:240
 msgid "Crop Image to Clip"
 msgstr ""
 
-#: ../src/ui/contextmenu.cpp:243
+#: ../src/ui/contextmenu.cpp:244
 #, fuzzy
 msgid "Extract Image..."
 msgstr "rupnni suttoy"
 
-#: ../src/ui/contextmenu.cpp:246
+#: ../src/ui/contextmenu.cpp:247
 #, fuzzy
 msgid "Embed Image"
 msgstr "rupnni embed kor"
 
-#: ../src/ui/contextmenu.cpp:247 ../src/ui/contextmenu.cpp:253
+#: ../src/ui/contextmenu.cpp:248 ../src/ui/contextmenu.cpp:254
 msgid "Edit Externally..."
 msgstr "bahy sompadon..."
 
-#: ../src/ui/contextmenu.cpp:258 ../share/ui/menus.ui:1112
+#: ../src/ui/contextmenu.cpp:259 ../share/ui/menus.ui:1112
 msgid "_Text and Font..."
 msgstr "_lekh ani okxorsonch..."
 
-#: ../src/ui/contextmenu.cpp:259 ../share/ui/menus.ui:1171
+#: ../src/ui/contextmenu.cpp:260 ../share/ui/menus.ui:1171
 msgid "Check Spellin_g..."
 msgstr "spellin_g topas..."
 
-#: ../src/ui/contextmenu.cpp:269 ../share/ui/menus.ui:292
+#: ../src/ui/contextmenu.cpp:270 ../share/ui/menus.ui:292
 #, fuzzy
 msgid "Fill _and Stroke"
 msgstr "_bhor ani dhoko di"
 
-#: ../src/ui/contextmenu.cpp:270 ../share/ui/menus.ui:297
+#: ../src/ui/contextmenu.cpp:271 ../share/ui/menus.ui:297
 #, fuzzy
 msgid "_Fill Color"
 msgstr "avra rong:"
 
-#: ../src/ui/contextmenu.cpp:271 ../share/ui/menus.ui:302
+#: ../src/ui/contextmenu.cpp:272 ../share/ui/menus.ui:302
 #, fuzzy
 msgid "_Stroke Color"
 msgstr "rong ravoi"
 
-#: ../src/ui/contextmenu.cpp:272 ../share/ui/menus.ui:307
+#: ../src/ui/contextmenu.cpp:273 ../share/ui/menus.ui:307
 #, fuzzy
 msgid "Stroke St_yle"
 msgstr "dhoko Xei_li"
 
-#: ../src/ui/contextmenu.cpp:273 ../share/ui/menus.ui:312
+#: ../src/ui/contextmenu.cpp:274 ../share/ui/menus.ui:312
 #, fuzzy
 msgid "_Object Type"
 msgstr "Vostu rit"
 
-#: ../src/ui/contextmenu.cpp:274 ../share/ui/menus.ui:289
+#: ../src/ui/contextmenu.cpp:275 ../share/ui/menus.ui:289
 #, fuzzy
 msgid "Select Sa_me"
 msgstr "pan vinch:"
 
-#: ../src/ui/contextmenu.cpp:279
+#: ../src/ui/contextmenu.cpp:280
 msgid "_Move to Layer..."
 msgstr ""
 
-#: ../src/ui/contextmenu.cpp:280
+#: ../src/ui/contextmenu.cpp:281
 #, fuzzy
 msgid "Create Anchor (Hyperlink)"
 msgstr "ganch roch"
 
-#: ../src/ui/contextmenu.cpp:281 ../share/ui/menus.ui:802
+#: ../src/ui/contextmenu.cpp:282 ../share/ui/menus.ui:802
 msgid "_Group"
 msgstr "_pongodd"
 
-#: ../src/ui/contextmenu.cpp:283 ../share/ui/menus.ui:807
+#: ../src/ui/contextmenu.cpp:284 ../share/ui/menus.ui:807
 msgid "_Ungroup"
 msgstr "_opongodd"
 
-#: ../src/ui/contextmenu.cpp:284
+#: ../src/ui/contextmenu.cpp:285
 #, fuzzy
 msgid "Enter Group %1"
 msgstr "pongodd bhor #%s"
 
-#: ../src/ui/contextmenu.cpp:288
+#: ../src/ui/contextmenu.cpp:289
 #, fuzzy
 msgid "Group to Layer"
 msgstr "doddo hont"
 
-#: ../src/ui/contextmenu.cpp:294
+#: ../src/ui/contextmenu.cpp:295
 #, fuzzy
 msgid "_Pop Selection out of Group"
 msgstr "vinchovnnek pongodda bhaxen chikitsa di"
 
-#: ../src/ui/contextmenu.cpp:301
+#: ../src/ui/contextmenu.cpp:302
 #, fuzzy
 msgid "Set Cl_ip"
 msgstr "Clip thoray"
 
-#: ../src/ui/contextmenu.cpp:304
+#: ../src/ui/contextmenu.cpp:305
 #, fuzzy
 msgid "Release C_lip"
 msgstr "Clip  soddoy"
 
-#: ../src/ui/contextmenu.cpp:306 ../share/ui/menus.ui:834
+#: ../src/ui/contextmenu.cpp:307 ../share/ui/menus.ui:834
 #, fuzzy
 msgid "Set Clip G_roup"
 msgstr "svo_rup roch"
 
-#: ../src/ui/contextmenu.cpp:309
+#: ../src/ui/contextmenu.cpp:310
 msgid "Set Mask"
 msgstr "Mask thoray"
 
-#: ../src/ui/contextmenu.cpp:312
+#: ../src/ui/contextmenu.cpp:313
 msgid "Release Mask"
 msgstr "Masck soddoy"
 
-#: ../src/ui/contextmenu.cpp:318
+#: ../src/ui/contextmenu.cpp:319
 #, fuzzy
 msgid "Hide Selected Objects"
 msgstr "vinchnnar vostu nokol kor"
 
-#: ../src/ui/contextmenu.cpp:319
+#: ../src/ui/contextmenu.cpp:320
 #, fuzzy
 msgid "Lock Selected Objects"
 msgstr "pongodd vinchul'lio vostu"
 
-#: ../src/ui/contextmenu.cpp:325
+#: ../src/ui/contextmenu.cpp:326
 msgid "_Open Link in Browser"
 msgstr ""
 
-#: ../src/ui/contextmenu.cpp:326
+#: ../src/ui/contextmenu.cpp:327
 msgid "_Remove Link"
 msgstr "ganch _kadd"
 
-#: ../src/ui/contextmenu.cpp:335
+#: ../src/ui/contextmenu.cpp:336
 #, fuzzy
 msgid "Unhide Objects Below Cursor"
 msgstr "vost olipoi"
 
-#: ../src/ui/contextmenu.cpp:338
+#: ../src/ui/contextmenu.cpp:339
 #, fuzzy
 msgid "Unlock Objects Below Cursor"
 msgstr "vost ofichar kor"
 
-#: ../src/ui/contextmenu.cpp:345 ../share/ui/menus.ui:673
+#: ../src/ui/contextmenu.cpp:346 ../share/ui/menus.ui:673
 msgid "_Add Layer..."
 msgstr "hont _zodd..."
 
-#: ../src/ui/contextmenu.cpp:346
+#: ../src/ui/contextmenu.cpp:347
 #, fuzzy
 msgid "D_uplicate Layer"
 msgstr "doddo hont"
 
-#: ../src/ui/contextmenu.cpp:347
+#: ../src/ui/contextmenu.cpp:348
 #, fuzzy
 msgid "_Delete Layer"
 msgstr "hont noxtt kor"
 
-#: ../src/ui/contextmenu.cpp:348 ../share/ui/menus.ui:678
+#: ../src/ui/contextmenu.cpp:349 ../share/ui/menus.ui:678
 msgid "Re_name Layer..."
 msgstr "hont _novem nanv di..."
 
-#: ../src/ui/contextmenu.cpp:349
+#: ../src/ui/contextmenu.cpp:350
 #, fuzzy
 msgid "Layer to _Group"
 msgstr "honta thavn voir"
 
-#: ../src/ui/contextmenu.cpp:353 ../share/ui/menus.ui:735
+#: ../src/ui/contextmenu.cpp:354 ../share/ui/menus.ui:735
 msgid "_Raise Layer"
 msgstr "hont _ubar"
 
-#: ../src/ui/contextmenu.cpp:354 ../share/ui/menus.ui:741
+#: ../src/ui/contextmenu.cpp:355 ../share/ui/menus.ui:741
 msgid "_Lower Layer"
 msgstr "hont _sokoil"
 
-#: ../src/ui/contextmenu.cpp:358
+#: ../src/ui/contextmenu.cpp:359
 #, fuzzy
 msgid "_Hide/Show Other Layers"
 msgstr "_dakoi/lipoi her hont"
 
-#: ../src/ui/contextmenu.cpp:359
+#: ../src/ui/contextmenu.cpp:360
 #, fuzzy
 msgid "_Hide All Layers"
 msgstr "hont lipoi"
 
-#: ../src/ui/contextmenu.cpp:360
+#: ../src/ui/contextmenu.cpp:361
 #, fuzzy
 msgid "_Show All Layers"
 msgstr "sorv hont vinch"
 
-#: ../src/ui/contextmenu.cpp:364
+#: ../src/ui/contextmenu.cpp:365
 #, fuzzy
 msgid "_Lock/Unlock Other Layers"
 msgstr "hont ofichar"
 
-#: ../src/ui/contextmenu.cpp:365
+#: ../src/ui/contextmenu.cpp:366
 #, fuzzy
 msgid "_Lock All Layers"
 msgstr "hont fichar"
 
-#: ../src/ui/contextmenu.cpp:366
+#: ../src/ui/contextmenu.cpp:367
 #, fuzzy
 msgid "_Unlock All Layers"
 msgstr "hont ofichar"
 
-#: ../src/ui/contextmenu.cpp:414
+#: ../src/ui/contextmenu.cpp:415
 #, fuzzy
 msgctxt "Undo"
 msgid "Unhid objects"
 msgstr "vost olipoi"
 
-#: ../src/ui/contextmenu.cpp:414
+#: ../src/ui/contextmenu.cpp:415
 #, fuzzy
 msgctxt "Undo"
 msgid "Unlocked objects"
@@ -27102,402 +27124,402 @@ msgstr "vatt bond kor."
 msgid "Dialog Window"
 msgstr "no_kli zonel"
 
-#: ../src/ui/dialog/document-properties.cpp:134
+#: ../src/ui/dialog/document-properties.cpp:135
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1451
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1567
 #, fuzzy
 msgid "_Remove"
 msgstr "_kadd"
 
-#: ../src/ui/dialog/document-properties.cpp:172
+#: ../src/ui/dialog/document-properties.cpp:173
 msgid "Show _guides"
 msgstr "_margodorxika dakoi"
 
-#: ../src/ui/dialog/document-properties.cpp:172
+#: ../src/ui/dialog/document-properties.cpp:173
 msgid "Show or hide guides"
 msgstr "margodorxika dakoi vo lipoi"
 
-#: ../src/ui/dialog/document-properties.cpp:173
+#: ../src/ui/dialog/document-properties.cpp:174
 #, fuzzy
 msgid "Lock all guides"
 msgstr "hont fichar"
 
-#: ../src/ui/dialog/document-properties.cpp:174
+#: ../src/ui/dialog/document-properties.cpp:175
 msgid "Guide co_lor:"
 msgstr "margodorxika ro_ng:"
 
-#: ../src/ui/dialog/document-properties.cpp:174
+#: ../src/ui/dialog/document-properties.cpp:175
 msgid "Guideline color"
 msgstr "margodorxika rong"
 
-#: ../src/ui/dialog/document-properties.cpp:174
+#: ../src/ui/dialog/document-properties.cpp:175
 msgid "Color of guidelines"
 msgstr "margodorxikancho rong"
 
-#: ../src/ui/dialog/document-properties.cpp:175
+#: ../src/ui/dialog/document-properties.cpp:176
 msgid "_Highlight color:"
 msgstr "_rong Ttollay:"
 
-#: ../src/ui/dialog/document-properties.cpp:175
+#: ../src/ui/dialog/document-properties.cpp:176
 msgid "Highlighted guideline color"
 msgstr "Ttollok kel'lo margodorxika rong"
 
-#: ../src/ui/dialog/document-properties.cpp:176
+#: ../src/ui/dialog/document-properties.cpp:177
 msgid "Color of a guideline when it is under mouse"
 msgstr "mouse hachea ponda astana margodorxikacho rong"
 
-#: ../src/ui/dialog/document-properties.cpp:177
+#: ../src/ui/dialog/document-properties.cpp:178
 #, fuzzy
 msgid "Create guides around the current page"
 msgstr "pana bhovarim margdorxok"
 
-#: ../src/ui/dialog/document-properties.cpp:178
+#: ../src/ui/dialog/document-properties.cpp:179
 #, fuzzy
 msgid "Delete all guides"
 msgstr "margodorxok kadd"
 
-#: ../src/ui/dialog/document-properties.cpp:191
+#: ../src/ui/dialog/document-properties.cpp:192
 #: ../share/ui/page-properties.glade:684
 #, fuzzy
 msgid "Display"
 msgstr "_Prodorxon madori"
 
-#: ../src/ui/dialog/document-properties.cpp:192 ../share/ui/toolbar-snap.ui:781
+#: ../src/ui/dialog/document-properties.cpp:193 ../share/ui/toolbar-snap.ui:781
 msgid "Guides"
 msgstr "margodorxika"
 
-#: ../src/ui/dialog/document-properties.cpp:195
+#: ../src/ui/dialog/document-properties.cpp:196
 msgid "Scripting"
 msgstr "lipiyanvchem"
 
-#: ../src/ui/dialog/document-properties.cpp:196
+#: ../src/ui/dialog/document-properties.cpp:197
 #: ../src/ui/dialog/document-resources.cpp:942
 #: ../share/ui/dialog-document-resources.glade:67
 msgid "Metadata"
 msgstr "Metadata"
 
-#: ../src/ui/dialog/document-properties.cpp:197
+#: ../src/ui/dialog/document-properties.cpp:198
 #: ../src/ui/dialog/document-resources.cpp:941
 #: ../share/ui/inkscape-about.glade:189
 msgid "License"
 msgstr "License"
 
-#: ../src/ui/dialog/document-properties.cpp:311
-#: ../src/ui/toolbar/page-toolbar.cpp:389
+#: ../src/ui/dialog/document-properties.cpp:312
+#: ../src/ui/toolbar/page-toolbar.cpp:390
 #, fuzzy
 #| msgid "Set page size"
 msgctxt "Undo"
 msgid "Set page size"
 msgstr "pana gatr thorai"
 
-#: ../src/ui/dialog/document-properties.cpp:322
+#: ../src/ui/dialog/document-properties.cpp:323
 #, fuzzy
 msgctxt "Undo"
 msgid "Set viewbox position"
 msgstr "upolobd vinyas: "
 
-#: ../src/ui/dialog/document-properties.cpp:334
+#: ../src/ui/dialog/document-properties.cpp:335
 #, fuzzy
 msgctxt "Undo"
 msgid "Set viewbox size"
 msgstr "pana gatr thorai"
 
-#: ../src/ui/dialog/document-properties.cpp:386
+#: ../src/ui/dialog/document-properties.cpp:387
 #, fuzzy
 msgctxt "Undo"
 msgid "Set page scale"
 msgstr "pana gatr thorai"
 
-#: ../src/ui/dialog/document-properties.cpp:466
+#: ../src/ui/dialog/document-properties.cpp:467
 #, fuzzy
 msgctxt "Undo"
 msgid "Desk color"
 msgstr "Voros rong"
 
-#: ../src/ui/dialog/document-properties.cpp:469
+#: ../src/ui/dialog/document-properties.cpp:470
 #, fuzzy
 #| msgid "Background color"
 msgctxt "Undo"
 msgid "Background color"
 msgstr "pattbhuim rong"
 
-#: ../src/ui/dialog/document-properties.cpp:472
+#: ../src/ui/dialog/document-properties.cpp:473
 #, fuzzy
 msgctxt "Undo"
 msgid "Border color"
 msgstr "goddi _rong:"
 
-#: ../src/ui/dialog/document-properties.cpp:515
+#: ../src/ui/dialog/document-properties.cpp:516
 #, fuzzy
 msgctxt "Undo"
 msgid "Toggle checkerboard"
 msgstr "Checkerboard"
 
-#: ../src/ui/dialog/document-properties.cpp:518
+#: ../src/ui/dialog/document-properties.cpp:519
 #, fuzzy
 msgctxt "Undo"
 msgid "Toggle page border"
 msgstr "pana godd"
 
-#: ../src/ui/dialog/document-properties.cpp:521
+#: ../src/ui/dialog/document-properties.cpp:522
 #, fuzzy
 msgctxt "Undo"
 msgid "Toggle border on top"
 msgstr "pana goddi rong"
 
-#: ../src/ui/dialog/document-properties.cpp:524
+#: ../src/ui/dialog/document-properties.cpp:525
 #, fuzzy
 msgctxt "Undo"
 msgid "Toggle page shadow"
 msgstr "hont eksuro odol-bodol kor"
 
-#: ../src/ui/dialog/document-properties.cpp:527
+#: ../src/ui/dialog/document-properties.cpp:528
 #, fuzzy
 msgctxt "Undo"
 msgid "Toggle anti-aliasing"
 msgstr "Antialias "
 
-#: ../src/ui/dialog/document-properties.cpp:530
+#: ../src/ui/dialog/document-properties.cpp:531
 #, fuzzy
 msgctxt "Undo"
 msgid "Toggle clip to page mode"
 msgstr "thapcheam pettoi/palvoi odol-bodlol kor"
 
-#: ../src/ui/dialog/document-properties.cpp:533
+#: ../src/ui/dialog/document-properties.cpp:534
 #, fuzzy
 msgctxt "Undo"
 msgid "Toggle page label style"
 msgstr "italic/oblique Xeili odol bodol"
 
-#: ../src/ui/dialog/document-properties.cpp:536
+#: ../src/ui/dialog/document-properties.cpp:537
 msgctxt "Undo"
 msgid "Toggle system coordinate Y axis orientation"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:539
+#: ../src/ui/dialog/document-properties.cpp:540
 msgctxt "Undo"
 msgid "Toggle system coordinate origin correction"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:574
+#: ../src/ui/dialog/document-properties.cpp:575
 msgid "<b>Guides</b>"
 msgstr "<b>margodorxika</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:687
+#: ../src/ui/dialog/document-properties.cpp:688
 #, fuzzy
 #| msgid "Link Color Profile"
 msgctxt "Undo"
 msgid "Link Color Profile"
 msgstr "ronga prorupak ganch di"
 
-#: ../src/ui/dialog/document-properties.cpp:737
+#: ../src/ui/dialog/document-properties.cpp:738
 #, fuzzy
 #| msgid "Remove linked color profile"
 msgctxt "Undo"
 msgid "Remove linked color profile"
 msgstr "ronga prorupa ganch kadd"
 
-#: ../src/ui/dialog/document-properties.cpp:755
+#: ../src/ui/dialog/document-properties.cpp:756
 msgid "<b>Linked Color Profiles:</b>"
 msgstr "<b>ganch dil'le ronga prorupam:</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:757
+#: ../src/ui/dialog/document-properties.cpp:758
 msgid "<b>Available Color Profiles:</b>"
 msgstr "<b>upolobd ronga prorupam:</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:759
+#: ../src/ui/dialog/document-properties.cpp:760
 #, fuzzy
 msgid "Unlink Profile"
 msgstr "prorupak ganch di"
 
-#: ../src/ui/dialog/document-properties.cpp:811
+#: ../src/ui/dialog/document-properties.cpp:812
 msgid "Profile Name"
 msgstr "prorupa nanv"
 
-#: ../src/ui/dialog/document-properties.cpp:834
+#: ../src/ui/dialog/document-properties.cpp:835
 #, fuzzy
 msgid "External scripts"
 msgstr "bahy lipi zodd..."
 
-#: ../src/ui/dialog/document-properties.cpp:835
+#: ../src/ui/dialog/document-properties.cpp:836
 #, fuzzy
 msgid "Embedded scripts"
 msgstr "script kadd"
 
-#: ../src/ui/dialog/document-properties.cpp:839
+#: ../src/ui/dialog/document-properties.cpp:840
 msgid "<b>External script files:</b>"
 msgstr "<b>bahy lipi koddtoram:</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:841
+#: ../src/ui/dialog/document-properties.cpp:842
 msgid "Add the current file name or browse for a file"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:844
-#: ../src/ui/dialog/document-properties.cpp:900
+#: ../src/ui/dialog/document-properties.cpp:845
+#: ../src/ui/dialog/document-properties.cpp:901
 msgid "Remove"
 msgstr "kadd"
 
-#: ../src/ui/dialog/document-properties.cpp:895
+#: ../src/ui/dialog/document-properties.cpp:896
 #, fuzzy
 msgid "<b>Embedded script files:</b>"
 msgstr "<b>bahy lipi koddtoram:</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:939
+#: ../src/ui/dialog/document-properties.cpp:940
 #, fuzzy
 msgid "Script ID"
 msgstr "Lipi: "
 
-#: ../src/ui/dialog/document-properties.cpp:945
+#: ../src/ui/dialog/document-properties.cpp:946
 #, fuzzy
 msgid "<b>Content:</b>"
 msgstr "<b>Exponent:</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:1009
+#: ../src/ui/dialog/document-properties.cpp:1010
 msgid "<b>Dublin Core Entities</b>"
 msgstr "<b>Dublin mull ghottok</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:1037
+#: ../src/ui/dialog/document-properties.cpp:1038
 #, fuzzy
 msgid "_Save as default"
 msgstr "mull thorai"
 
-#: ../src/ui/dialog/document-properties.cpp:1038
+#: ../src/ui/dialog/document-properties.cpp:1039
 msgid "Save this metadata as the default metadata"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1039
+#: ../src/ui/dialog/document-properties.cpp:1040
 #, fuzzy
 msgid "Use _default"
 msgstr "vevosta mull"
 
-#: ../src/ui/dialog/document-properties.cpp:1040
+#: ../src/ui/dialog/document-properties.cpp:1041
 msgid "Use the previously saved default metadata here"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1054
+#: ../src/ui/dialog/document-properties.cpp:1055
 msgid "<b>License</b>"
 msgstr "<b>License</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:1089
+#: ../src/ui/dialog/document-properties.cpp:1090
 #, fuzzy
 #| msgid "Add external script..."
 msgctxt "Undo"
 msgid "Add external script..."
 msgstr "bahy lipi zodd..."
 
-#: ../src/ui/dialog/document-properties.cpp:1103
+#: ../src/ui/dialog/document-properties.cpp:1104
 #, fuzzy
 msgid "JavaScript Files"
 msgstr "Lipi: "
 
-#: ../src/ui/dialog/document-properties.cpp:1107
+#: ../src/ui/dialog/document-properties.cpp:1108
 #, fuzzy
 msgid "Select a script to load"
 msgstr "sogllio vostu vo sogllio gantti vinch"
 
-#: ../src/ui/dialog/document-properties.cpp:1130
+#: ../src/ui/dialog/document-properties.cpp:1131
 #, fuzzy
 msgctxt "Undo"
 msgid "Add embedded script..."
 msgstr "bahy lipi zodd..."
 
-#: ../src/ui/dialog/document-properties.cpp:1162
+#: ../src/ui/dialog/document-properties.cpp:1163
 #, fuzzy
 #| msgid "Remove external script"
 msgctxt "Undo"
 msgid "Remove external script"
 msgstr "bahy lipi kadd"
 
-#: ../src/ui/dialog/document-properties.cpp:1190
+#: ../src/ui/dialog/document-properties.cpp:1191
 #, fuzzy
 msgctxt "Undo"
 msgid "Remove embedded script"
 msgstr "script kadd"
 
-#: ../src/ui/dialog/document-properties.cpp:1287
+#: ../src/ui/dialog/document-properties.cpp:1288
 #, fuzzy
 msgctxt "Undo"
 msgid "Edit embedded script"
 msgstr "script kadd"
 
-#: ../src/ui/dialog/document-properties.cpp:1399
+#: ../src/ui/dialog/document-properties.cpp:1400
 #, fuzzy
 msgid "New Grid"
 msgstr "zalli zogoi:"
 
-#: ../src/ui/dialog/document-properties.cpp:1410
+#: ../src/ui/dialog/document-properties.cpp:1411
 #, fuzzy
 #| msgid "there was no name defined for it."
 msgid "There are no grids defined."
 msgstr "thoimsor taka nanv vyakhyan korunk na."
 
-#: ../src/ui/dialog/document-properties.cpp:1624
+#: ../src/ui/dialog/document-properties.cpp:1625
 #, fuzzy
 #| msgid "Create new grid"
 msgctxt "Undo"
 msgid "Create new grid"
 msgstr "novi zalli roch"
 
-#: ../src/ui/dialog/document-properties.cpp:1659
+#: ../src/ui/dialog/document-properties.cpp:1660
 #, fuzzy
 msgctxt "Grid"
 msgid "Rectangular"
 msgstr "oyotakor zalli"
 
-#: ../src/ui/dialog/document-properties.cpp:1660
+#: ../src/ui/dialog/document-properties.cpp:1661
 #, fuzzy
 msgctxt "Grid"
 msgid "Axonometric"
 msgstr "Axonometric zalli"
 
-#: ../src/ui/dialog/document-properties.cpp:1661
+#: ../src/ui/dialog/document-properties.cpp:1662
 msgctxt "Grid"
 msgid "Modular"
 msgstr ""
 
 #
 # File: ../src/display/canvas-grid.cpp, line: 306
-#: ../src/ui/dialog/document-properties.cpp:1686
+#: ../src/ui/dialog/document-properties.cpp:1687
 msgid "Makes the grid available for working with on the canvas."
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1690
+#: ../src/ui/dialog/document-properties.cpp:1691
 msgid "Snap to visible _grid lines only"
 msgstr "droxy _zalli vollink matr thap"
 
-#: ../src/ui/dialog/document-properties.cpp:1691
+#: ../src/ui/dialog/document-properties.cpp:1692
 msgid ""
 "When zoomed out, not all grid lines will be displayed. Only the visible ones "
 "will be snapped to"
 msgstr ""
 "zoom bair zatana sorv volli disanant. Fokot droxy asul'le haka thaptele"
 
-#: ../src/ui/dialog/document-properties.cpp:1695
+#: ../src/ui/dialog/document-properties.cpp:1696
 msgid ""
 "Determines whether the grid is displayed or not. Objects are still snapped "
 "to invisible grids."
 msgstr ""
 "zalli dista vo na tem nirdharit korta. Vostu azun odroxy zallik taptelio"
 
-#: ../src/ui/dialog/document-properties.cpp:1711
+#: ../src/ui/dialog/document-properties.cpp:1712
 msgid "_Show dots instead of lines"
 msgstr "Volli bodlak bindu _Dakoi"
 
-#: ../src/ui/dialog/document-properties.cpp:1711
+#: ../src/ui/dialog/document-properties.cpp:1712
 msgid "If set, displays dots at gridpoints instead of gridlines"
 msgstr "thorailam zalear, zalli volli bodlak zalli pontak bindo dakoita"
 
-#: ../src/ui/dialog/document-properties.cpp:1715
+#: ../src/ui/dialog/document-properties.cpp:1716
 #, fuzzy
 msgid "Align to page:"
 msgstr "voilio dego salint ghal"
 
-#: ../src/ui/dialog/document-properties.cpp:1726
+#: ../src/ui/dialog/document-properties.cpp:1727
 #, fuzzy
 msgid "Set angle from aspect ratio:"
 msgstr "rupnne %s cher suttoilem"
 
-#: ../src/ui/dialog/document-properties.cpp:1736
+#: ../src/ui/dialog/document-properties.cpp:1737
 #: ../share/ui/object-properties.ui:94
 msgid "Set"
 msgstr "Thorai"
@@ -27505,254 +27527,254 @@ msgstr "Thorai"
 #. TRANSLATORS: Axonometric grid looks like a pattern of parallelograms. Their width to height proportions
 #. can be manipulated by changing angles in the axonometric grid. This DX/DY ratio does just that.
 #. Pressing "Set" button will calculate grid angles to produce parallelograms with requested widh to height ratio.
-#: ../src/ui/dialog/document-properties.cpp:1743
+#: ../src/ui/dialog/document-properties.cpp:1744
 msgid ""
 "Automatically calculate angles from width to height ratio\n"
 "of a single grid parallelogram"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1778
+#: ../src/ui/dialog/document-properties.cpp:1779
 msgid "Grid _units:"
 msgstr "zalli ghottok:"
 
-#: ../src/ui/dialog/document-properties.cpp:1780
+#: ../src/ui/dialog/document-properties.cpp:1781
 msgid "_Origin X:"
 msgstr "_Mull X:"
 
-#: ../src/ui/dialog/document-properties.cpp:1780
+#: ../src/ui/dialog/document-properties.cpp:1781
 #: ../src/ui/dialog/inkscape-preferences.cpp:2219
 #: ../src/ui/dialog/inkscape-preferences.cpp:2234
 #: ../src/ui/dialog/inkscape-preferences.cpp:2266
 msgid "X coordinate of grid origin"
 msgstr "zalli mullacho X nirdexonk"
 
-#: ../src/ui/dialog/document-properties.cpp:1783
+#: ../src/ui/dialog/document-properties.cpp:1784
 msgid "O_rigin Y:"
 msgstr "mu_ll Y:"
 
-#: ../src/ui/dialog/document-properties.cpp:1783
+#: ../src/ui/dialog/document-properties.cpp:1784
 #: ../src/ui/dialog/inkscape-preferences.cpp:2220
 #: ../src/ui/dialog/inkscape-preferences.cpp:2235
 #: ../src/ui/dialog/inkscape-preferences.cpp:2267
 msgid "Y coordinate of grid origin"
 msgstr "zalli mullacho Y nirdexonk"
 
-#: ../src/ui/dialog/document-properties.cpp:1786
-#: ../src/ui/dialog/document-properties.cpp:2046
+#: ../src/ui/dialog/document-properties.cpp:1787
+#: ../src/ui/dialog/document-properties.cpp:2058
 #: ../src/ui/dialog/inkscape-preferences.cpp:2221
 msgid "Distance between vertical grid lines"
 msgstr "ubea zalli volli modlo ontor"
 
-#: ../src/ui/dialog/document-properties.cpp:1789
-#: ../src/ui/dialog/document-properties.cpp:2048
+#: ../src/ui/dialog/document-properties.cpp:1790
+#: ../src/ui/dialog/document-properties.cpp:2060
 #: ../src/ui/dialog/inkscape-preferences.cpp:2222
 msgid "Distance between horizontal grid lines"
 msgstr "addvea zalli volli modlo ontor"
 
-#: ../src/ui/dialog/document-properties.cpp:1793
+#: ../src/ui/dialog/document-properties.cpp:1794
 msgid "Gap _X:"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1793
+#: ../src/ui/dialog/document-properties.cpp:1794
 #: ../src/ui/dialog/inkscape-preferences.cpp:2270
 #, fuzzy
 msgid "Horizontal distance between blocks"
 msgstr "khambiyamni addvio suvati (px ekankamni)"
 
-#: ../src/ui/dialog/document-properties.cpp:1796
+#: ../src/ui/dialog/document-properties.cpp:1797
 msgid "Gap _Y:"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1796
+#: ../src/ui/dialog/document-properties.cpp:1797
 #: ../src/ui/dialog/inkscape-preferences.cpp:2271
 #, fuzzy
 msgid "Vertical distance between blocks"
 msgstr "pongti modhem ubio suvati (px ekankamni)"
 
-#: ../src/ui/dialog/document-properties.cpp:1799
+#: ../src/ui/dialog/document-properties.cpp:1800
 #, fuzzy
 #| msgid "_Origin X:"
 msgid "_Margin X:"
 msgstr "_Mull X:"
 
-#: ../src/ui/dialog/document-properties.cpp:1799
+#: ../src/ui/dialog/document-properties.cpp:1800
 #: ../src/ui/dialog/inkscape-preferences.cpp:2272
 #, fuzzy
 #| msgid "Right margin"
 msgid "Right and left margins"
 msgstr "ujvo somas"
 
-#: ../src/ui/dialog/document-properties.cpp:1802
+#: ../src/ui/dialog/document-properties.cpp:1803
 #, fuzzy
 #| msgid "O_rigin Y:"
 msgid "M_argin Y:"
 msgstr "mu_ll Y:"
 
-#: ../src/ui/dialog/document-properties.cpp:1802
+#: ../src/ui/dialog/document-properties.cpp:1803
 #: ../src/ui/dialog/inkscape-preferences.cpp:2273
 #, fuzzy
 #| msgid "Bottom margin"
 msgid "Top and bottom margins"
 msgstr "pondlo somas"
 
-#: ../src/ui/dialog/document-properties.cpp:1806
+#: ../src/ui/dialog/document-properties.cpp:1807
 #, fuzzy
 #| msgid "Angle X:"
 msgid "An_gle of X:"
 msgstr "konn X:"
 
-#: ../src/ui/dialog/document-properties.cpp:1806
+#: ../src/ui/dialog/document-properties.cpp:1807
 #: ../src/ui/dialog/inkscape-preferences.cpp:2242
 #, fuzzy
 #| msgid "Angle of PLs in X direction"
 msgid "Angle of x-axis relative to horizontal direction"
 msgstr "PL chem kon X dixen"
 
-#: ../src/ui/dialog/document-properties.cpp:1808
+#: ../src/ui/dialog/document-properties.cpp:1809
 #, fuzzy
 #| msgid "Angle Z:"
 msgid "Ang_le of Z:"
 msgstr "kon Z:"
 
-#: ../src/ui/dialog/document-properties.cpp:1808
+#: ../src/ui/dialog/document-properties.cpp:1809
 #: ../src/ui/dialog/inkscape-preferences.cpp:2244
 #, fuzzy
 #| msgid "Angle of PLs in X direction"
 msgid "Angle of z-axis relative to horizontal direction"
 msgstr "PL chem kon X dixen"
 
-#: ../src/ui/dialog/document-properties.cpp:1810
+#: ../src/ui/dialog/document-properties.cpp:1811
 #: ../src/ui/dialog/inkscape-preferences.cpp:2246
 msgid ""
 "If set, y-axis will be vertical. Otherwise, it will be calculated from x and "
 "z angles."
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1813
+#: ../src/ui/dialog/document-properties.cpp:1814
 #, fuzzy
 #| msgid "Grid line color:"
 msgid "Grid color"
 msgstr "zalli volli rong:"
 
-#: ../src/ui/dialog/document-properties.cpp:1814
+#: ../src/ui/dialog/document-properties.cpp:1815
 #, fuzzy
 msgid "Color of the grid lines"
 msgstr "zalli vollincho rong"
 
-#: ../src/ui/dialog/document-properties.cpp:1828
+#: ../src/ui/dialog/document-properties.cpp:1829
 #, fuzzy
 #| msgid "Major grid line every:"
 msgid "Major grid line e_very:"
 msgstr "hor promukh zalli volli:"
 
-#: ../src/ui/dialog/document-properties.cpp:1828
+#: ../src/ui/dialog/document-properties.cpp:1829
 #, fuzzy
 #| msgid "Number of slides"
 msgid "Number of lines"
 msgstr "slidanche sonkhe"
 
-#: ../src/ui/dialog/document-properties.cpp:1832
+#: ../src/ui/dialog/document-properties.cpp:1833
 #, fuzzy
 msgctxt "Undo"
 msgid "Change grid units"
 msgstr "offset ravonk vikxepok bodol"
 
-#: ../src/ui/dialog/document-properties.cpp:1833
 #: ../src/ui/dialog/document-properties.cpp:1834
 #: ../src/ui/dialog/document-properties.cpp:1835
-#: ../src/ui/dialog/document-properties.cpp:1839
+#: ../src/ui/dialog/document-properties.cpp:1836
+#: ../src/ui/dialog/document-properties.cpp:1840
 #, fuzzy
 msgctxt "Undo"
 msgid "Change grid dimensions"
 msgstr "ayom"
 
-#: ../src/ui/dialog/document-properties.cpp:1836
+#: ../src/ui/dialog/document-properties.cpp:1837
 #, fuzzy
 #| msgid "Change gradient stop color"
 msgctxt "Undo"
 msgid "Change grid color"
 msgstr "vikxepok ravnne rong bodol"
 
-#: ../src/ui/dialog/document-properties.cpp:1837
+#: ../src/ui/dialog/document-properties.cpp:1838
 #, fuzzy
 msgctxt "Undo"
 msgid "Change grid number of lines"
 msgstr "tar: konxeanche onke bodol"
 
-#: ../src/ui/dialog/document-properties.cpp:1855
+#: ../src/ui/dialog/document-properties.cpp:1856
 msgid "Swap axes"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1856
+#: ../src/ui/dialog/document-properties.cpp:1857
 #, fuzzy
 msgid "Swap axonometric grid axes"
 msgstr "Axonometric zalli"
 
-#: ../src/ui/dialog/document-properties.cpp:1889
+#: ../src/ui/dialog/document-properties.cpp:1890
 #, fuzzy
 #| msgid "Delete guide"
 msgid "Delete this grid"
 msgstr "margodorxok kadd"
 
-#: ../src/ui/dialog/document-properties.cpp:1893
+#: ../src/ui/dialog/document-properties.cpp:1894
 #, fuzzy
 #| msgid "Remove grid"
 msgctxt "Undo"
 msgid "Remove grid"
 msgstr "galli kadd"
 
-#: ../src/ui/dialog/document-properties.cpp:1909
+#: ../src/ui/dialog/document-properties.cpp:1910
 #, fuzzy
 #| msgid "Align"
 msgctxt "popup-align-grid-origin"
 msgid "Align"
 msgstr "saling ghal"
 
-#: ../src/ui/dialog/document-properties.cpp:1910
+#: ../src/ui/dialog/document-properties.cpp:1911
 msgid "Align grid origin relative to active page."
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1942
+#: ../src/ui/dialog/document-properties.cpp:1943
 #, fuzzy
 #| msgid "Change node type"
 msgid "Change to a different grid type."
 msgstr "gantti riti bodol"
 
-#: ../src/ui/dialog/document-properties.cpp:2045
+#: ../src/ui/dialog/document-properties.cpp:2057
 #, fuzzy
 msgid "Block _width:"
 msgstr "ospoxtt runday"
 
-#: ../src/ui/dialog/document-properties.cpp:2045
+#: ../src/ui/dialog/document-properties.cpp:2057
 msgid "Spacing _X:"
 msgstr "Suvati_ X:"
 
-#: ../src/ui/dialog/document-properties.cpp:2046
+#: ../src/ui/dialog/document-properties.cpp:2058
 #: ../src/ui/dialog/inkscape-preferences.cpp:2268
 #, fuzzy
 #| msgid "Switch to index mode:"
 msgid "Width of grid modules"
 msgstr "index madorek bodol:"
 
-#: ../src/ui/dialog/document-properties.cpp:2047
+#: ../src/ui/dialog/document-properties.cpp:2059
 msgid "Spacing _Y:"
 msgstr "suvat_Y:"
 
-#: ../src/ui/dialog/document-properties.cpp:2051
+#: ../src/ui/dialog/document-properties.cpp:2063
 msgid "_Height:"
 msgstr "_Unchai"
 
-#: ../src/ui/dialog/document-properties.cpp:2052
+#: ../src/ui/dialog/document-properties.cpp:2064
 #: ../src/ui/dialog/inkscape-preferences.cpp:2237
 msgid "Height of grid cell, vertical distance between grid intersections"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:2055
+#: ../src/ui/dialog/document-properties.cpp:2067
 #, fuzzy
 msgid "Block _height:"
 msgstr "ospoxtt unchay"
 
-#: ../src/ui/dialog/document-properties.cpp:2056
+#: ../src/ui/dialog/document-properties.cpp:2068
 #: ../src/ui/dialog/inkscape-preferences.cpp:2269
 #, fuzzy
 #| msgid "Height of rectangle"
@@ -28468,7 +28490,7 @@ msgstr "novi uzvadd zor"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1447
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1566
-#: ../src/ui/dialog/guides.cpp:298 ../src/ui/dialog/transformation.cpp:78
+#: ../src/ui/dialog/guides.cpp:300 ../src/ui/dialog/transformation.cpp:80
 msgid "_Duplicate"
 msgstr "_nokol"
 
@@ -29604,72 +29626,72 @@ msgstr "vinchovnne pettent bhor"
 msgid "_Set spacing:"
 msgstr "suvat thorai"
 
-#: ../src/ui/dialog/guides.cpp:39
+#: ../src/ui/dialog/guides.cpp:41
 #, fuzzy
 msgid "Lo_cked"
 msgstr "fichar"
 
-#: ../src/ui/dialog/guides.cpp:40
+#: ../src/ui/dialog/guides.cpp:42
 msgid "Rela_tive change"
 msgstr "Sombo_ndit Bodlavonn"
 
-#: ../src/ui/dialog/guides.cpp:41
+#: ../src/ui/dialog/guides.cpp:43
 #, fuzzy
 msgctxt "Guides"
 msgid "_X:"
 msgstr "X:"
 
-#: ../src/ui/dialog/guides.cpp:42
+#: ../src/ui/dialog/guides.cpp:44
 #, fuzzy
 msgctxt "Guides"
 msgid "_Y:"
 msgstr "Y:"
 
-#: ../src/ui/dialog/guides.cpp:43
+#: ../src/ui/dialog/guides.cpp:45
 #, fuzzy
 msgid "_Label:"
 msgstr "_patto "
 
-#: ../src/ui/dialog/guides.cpp:43
+#: ../src/ui/dialog/guides.cpp:45
 msgid "Optionally give this guideline a name"
 msgstr ""
 
-#: ../src/ui/dialog/guides.cpp:44
+#: ../src/ui/dialog/guides.cpp:46
 #, fuzzy
 msgid "_Angle:"
 msgstr "kon:"
 
-#: ../src/ui/dialog/guides.cpp:48
+#: ../src/ui/dialog/guides.cpp:50
 msgid "Lock the movement of guides"
 msgstr ""
 
-#: ../src/ui/dialog/guides.cpp:50
+#: ../src/ui/dialog/guides.cpp:52
 msgid "Move and/or rotate the guide relative to current settings"
 msgstr "Prostut Sthapitank sombodit zavn MargDorxika choloy vo/ani gunvddai"
 
-#: ../src/ui/dialog/guides.cpp:96
+#: ../src/ui/dialog/guides.cpp:98
 #, fuzzy
 #| msgid "Set guide properties"
 msgctxt "Undo"
 msgid "Set guide properties"
 msgstr "MargDorxika GunnDorma thoray"
 
-#: ../src/ui/dialog/guides.cpp:154
+#: ../src/ui/dialog/guides.cpp:156
 #, fuzzy
 msgctxt "Undo"
 msgid "Duplicate guide"
 msgstr "nokli gantt"
 
-#: ../src/ui/dialog/guides.cpp:159
+#: ../src/ui/dialog/guides.cpp:161
 msgid "Guideline"
 msgstr "MargDorxika"
 
-#: ../src/ui/dialog/guides.cpp:313
+#: ../src/ui/dialog/guides.cpp:315
 #, c-format
 msgid "Guideline ID: %s"
 msgstr "MargDorxika ID: %s "
 
-#: ../src/ui/dialog/guides.cpp:319
+#: ../src/ui/dialog/guides.cpp:321
 #, c-format
 msgid "Current: %s"
 msgstr "Prostut: %s "
@@ -31758,7 +31780,7 @@ msgstr ""
 "indent na zanvcheak 0 tharai"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2405
-#: ../src/ui/dialog/object-attributes.cpp:1945
+#: ../src/ui/dialog/object-attributes.cpp:1850
 msgid "Path data"
 msgstr "vatte mahet"
 
@@ -34074,7 +34096,7 @@ msgstr ""
 #: ../src/ui/dialog/knot-properties.cpp:97
 #: ../src/ui/dialog/layer-properties.cpp:213
 #: ../src/ui/dialog/lpe-powerstroke-properties.cpp:93
-#: ../src/ui/dialog/transformation.cpp:104
+#: ../src/ui/dialog/transformation.cpp:106
 msgid "_Move"
 msgstr "_choloy"
 
@@ -34502,162 +34524,151 @@ msgctxt "Undo"
 msgid "Change arc type"
 msgstr "Arc: suru/oker kournk bodol"
 
-#: ../src/ui/dialog/object-attributes.cpp:1664
-#: ../share/extensions/layers2svgfont.inx:8
-#: ../share/extensions/new_glyph_layer.inx:9
-#: ../share/extensions/next_glyph_layer.inx:8
-#: ../share/extensions/previous_glyph_layer.inx:8
-#: ../share/extensions/setup_typography_canvas.inx:13
-#: ../share/extensions/svgfont2layers.inx:9
-#, fuzzy
-msgid "Typography"
-msgstr "Spirograph "
-
-#: ../src/ui/dialog/object-attributes.cpp:1699
+#: ../src/ui/dialog/object-attributes.cpp:1671
 #, fuzzy
 msgctxt "<text> on path"
 msgid "on path"
 msgstr "vatt baggoi"
 
-#: ../src/ui/dialog/object-attributes.cpp:1908
+#: ../src/ui/dialog/object-attributes.cpp:1813
 #, fuzzy
 #| msgid "Nodes"
 msgctxt "Number of path nodes follows"
 msgid "Nodes: "
 msgstr "gantti"
 
-#: ../src/ui/dialog/object-attributes.cpp:1968
+#: ../src/ui/dialog/object-attributes.cpp:1873
 #, fuzzy
 #| msgid "Change opacity"
 msgctxt "Undo"
 msgid "Change path"
 msgstr "oparodorxita bodol"
 
-#: ../src/ui/dialog/object-attributes.cpp:1977
+#: ../src/ui/dialog/object-attributes.cpp:1882
 #, fuzzy
 #| msgid "line midpoint"
 msgid "Polyline points"
 msgstr "volli modybindu"
 
-#: ../src/ui/dialog/object-attributes.cpp:1992
-#: ../src/ui/dialog/object-attributes.cpp:2015
+#: ../src/ui/dialog/object-attributes.cpp:1897
+#: ../src/ui/dialog/object-attributes.cpp:1920
 #, fuzzy
 msgctxt "Undo"
 msgid "Change polyline"
 msgstr "ronga vyakhyan bodol"
 
-#: ../src/ui/dialog/object-attributes.cpp:2000
+#: ../src/ui/dialog/object-attributes.cpp:1905
 #, fuzzy
 #| msgid "Polygons"
 msgid "Polygon points"
 msgstr "bahubhuj"
 
-#: ../src/ui/dialog/object-attributes.cpp:2036
+#: ../src/ui/dialog/object-attributes.cpp:1941
 #, fuzzy
 msgid "Group"
 msgstr "pongodd"
 
-#: ../src/ui/dialog/object-attributes.cpp:2039
-#: ../src/ui/dialog/object-attributes.cpp:2056
+#: ../src/ui/dialog/object-attributes.cpp:1944
+#: ../src/ui/dialog/object-attributes.cpp:1961
 #, fuzzy
 msgid "Enter into this group to select objects"
 msgstr "pongodd vinchul'lio vostu"
 
-#: ../src/ui/dialog/object-attributes.cpp:2043
-#: ../src/ui/dialog/object-attributes.cpp:2060
+#: ../src/ui/dialog/object-attributes.cpp:1948
+#: ../src/ui/dialog/object-attributes.cpp:1965
 #, fuzzy
 msgid "Elements"
 msgstr "hont"
 
-#: ../src/ui/dialog/object-attributes.cpp:2047
+#: ../src/ui/dialog/object-attributes.cpp:1952
 #, fuzzy
 #| msgid "Remove stroke"
 msgid "Remove style"
 msgstr "doko kadd"
 
-#: ../src/ui/dialog/object-attributes.cpp:2048
+#: ../src/ui/dialog/object-attributes.cpp:1953
 msgid ""
 "Remove style from group elements\n"
 "to override it with group style"
 msgstr ""
 
-#: ../src/ui/dialog/object-attributes.cpp:2077
+#: ../src/ui/dialog/object-attributes.cpp:1982
 #, fuzzy
 #| msgid "Remove stroke"
 msgctxt "Undo"
 msgid "Removed style"
 msgstr "doko kadd"
 
-#: ../src/ui/dialog/object-attributes.cpp:2108
-#: ../src/ui/dialog/object-attributes.cpp:2136
+#: ../src/ui/dialog/object-attributes.cpp:2013
+#: ../src/ui/dialog/object-attributes.cpp:2041
 msgid "Go to"
 msgstr ""
 
-#: ../src/ui/dialog/object-attributes.cpp:2110
-#: ../src/ui/dialog/object-attributes.cpp:2137
+#: ../src/ui/dialog/object-attributes.cpp:2015
+#: ../src/ui/dialog/object-attributes.cpp:2042
 #, fuzzy
 msgid "Select original object"
 msgstr "_mull vinch"
 
-#: ../src/ui/dialog/object-attributes.cpp:2118
-#: ../src/ui/dialog/object-attributes.cpp:2128
-#: ../src/ui/dialog/object-attributes.cpp:2147 ../share/ui/widget-recolor.ui:28
+#: ../src/ui/dialog/object-attributes.cpp:2023
+#: ../src/ui/dialog/object-attributes.cpp:2033
+#: ../src/ui/dialog/object-attributes.cpp:2052 ../share/ui/widget-recolor.ui:28
 #, fuzzy
 msgid "Original"
 msgstr "Mull X: "
 
-#: ../src/ui/dialog/object-attributes.cpp:2121
+#: ../src/ui/dialog/object-attributes.cpp:2026
 #, fuzzy
 msgid "Steal style"
 msgstr "svorup sodh"
 
-#: ../src/ui/dialog/object-attributes.cpp:2122
+#: ../src/ui/dialog/object-attributes.cpp:2027
 msgid ""
 "Remove style from the original element\n"
 "and place it on this clone"
 msgstr ""
 
-#: ../src/ui/dialog/object-attributes.cpp:2129
+#: ../src/ui/dialog/object-attributes.cpp:2034
 msgid "Link this clone to original element"
 msgstr ""
 
-#: ../src/ui/dialog/object-attributes.cpp:2148
+#: ../src/ui/dialog/object-attributes.cpp:2053
 #, fuzzy
 msgid "Link to"
 msgstr "vattek ganch di"
 
-#: ../src/ui/dialog/object-attributes.cpp:2183
+#: ../src/ui/dialog/object-attributes.cpp:2088
 #, fuzzy
 msgctxt "Undo"
 msgid "Transferred style"
 msgstr "nomune rupantor kor"
 
-#: ../src/ui/dialog/object-attributes.cpp:2268
+#: ../src/ui/dialog/object-attributes.cpp:2173
 #, fuzzy
 #| msgid "Type"
 msgid "Types"
 msgstr "Prokar"
 
-#: ../src/ui/dialog/object-attributes.cpp:2272
+#: ../src/ui/dialog/object-attributes.cpp:2177
 #, fuzzy
 #| msgid "Fill"
 msgid "Fills"
 msgstr "bhor"
 
-#: ../src/ui/dialog/object-attributes.cpp:2280
+#: ../src/ui/dialog/object-attributes.cpp:2185
 #, fuzzy
 #| msgid "Stroke width"
 msgid "Stroke widths"
 msgstr "dokhea rundai"
 
-#: ../src/ui/dialog/object-attributes.cpp:2304
+#: ../src/ui/dialog/object-attributes.cpp:2209
 #, fuzzy
 #| msgid "Stroke width"
 msgctxt "Undo"
 msgid "stroke width"
 msgstr "dokhea rundai"
 
-#: ../src/ui/dialog/object-attributes.cpp:2315
+#: ../src/ui/dialog/object-attributes.cpp:2220
 #, fuzzy
 #| msgid "Object"
 msgid "%1 Object"
@@ -34665,11 +34676,11 @@ msgid_plural "%1 Objects"
 msgstr[0] "vost"
 msgstr[1] "vost"
 
-#: ../src/ui/dialog/object-attributes.cpp:2453
+#: ../src/ui/dialog/object-attributes.cpp:2358
 msgid "Defaults"
 msgstr "mull"
 
-#: ../src/ui/dialog/objects.cpp:864 ../src/ui/widget/selected-style.cpp:571
+#: ../src/ui/dialog/objects.cpp:869 ../src/ui/widget/selected-style.cpp:571
 #: ../src/ui/widget/selected-style.cpp:978
 #, fuzzy
 #| msgid "Change opacity"
@@ -34677,48 +34688,48 @@ msgctxt "Undo"
 msgid "Change opacity"
 msgstr "oparodorxita bodol"
 
-#: ../src/ui/dialog/objects.cpp:901
+#: ../src/ui/dialog/objects.cpp:906
 #, fuzzy
 msgctxt "Undo"
 msgid "Change blend mode"
 msgstr "ospoxtt bodol"
 
-#: ../src/ui/dialog/objects.cpp:1302 ../src/ui/dialog/objects.cpp:1679
+#: ../src/ui/dialog/objects.cpp:1301 ../src/ui/dialog/objects.cpp:1678
 #, fuzzy
 msgctxt "Undo"
 msgid "Toggle item visibility"
 msgstr "dische bhaxen prostut hont odol-bodol kor"
 
-#: ../src/ui/dialog/objects.cpp:1351
+#: ../src/ui/dialog/objects.cpp:1350
 #, fuzzy
 msgid "Highlight Color"
 msgstr "_rong Ttollay:"
 
-#: ../src/ui/dialog/objects.cpp:1357
+#: ../src/ui/dialog/objects.cpp:1356
 #, fuzzy
 msgctxt "Undo"
 msgid "Set item highlight color"
 msgstr "Vost mhatallem thorai"
 
-#: ../src/ui/dialog/objects.cpp:1396 ../src/ui/dialog/objects.cpp:1683
+#: ../src/ui/dialog/objects.cpp:1395 ../src/ui/dialog/objects.cpp:1682
 #, fuzzy
 msgctxt "Undo"
 msgid "Toggle item locking"
 msgstr "hont eksuro odol-bodol kor"
 
-#: ../src/ui/dialog/objects.cpp:1608
+#: ../src/ui/dialog/objects.cpp:1607
 msgid ""
 "<b>Hold ALT</b> while hovering over item to highlight, <b>hold SHIFT</b> and "
 "click to hide/lock all."
 msgstr ""
 
-#: ../src/ui/dialog/objects.cpp:1891
+#: ../src/ui/dialog/objects.cpp:1890
 #, fuzzy
 msgctxt "Undo"
 msgid "Rename object"
 msgstr "vost olipoi"
 
-#: ../src/ui/dialog/objects.cpp:2065
+#: ../src/ui/dialog/objects.cpp:2064
 #, fuzzy
 msgctxt "Undo"
 msgid "Move items"
@@ -35485,45 +35496,45 @@ msgstr "manddavoll kor"
 msgid "Arrange selected objects"
 msgstr "vinchnnar vostu mandd"
 
-#: ../src/ui/dialog/transformation.cpp:47
-#: ../src/ui/dialog/transformation.cpp:57
+#: ../src/ui/dialog/transformation.cpp:49
+#: ../src/ui/dialog/transformation.cpp:59
 #, fuzzy
 msgid "_Horizontal"
 msgstr "_addvem:"
 
-#: ../src/ui/dialog/transformation.cpp:47
+#: ../src/ui/dialog/transformation.cpp:49
 msgid "Horizontal displacement (relative) or position (absolute)"
 msgstr "addvem sthollantorikoronn (sombondit) vo sthan (poropurnn)"
 
-#: ../src/ui/dialog/transformation.cpp:49
-#: ../src/ui/dialog/transformation.cpp:59
+#: ../src/ui/dialog/transformation.cpp:51
+#: ../src/ui/dialog/transformation.cpp:61
 #, fuzzy
 msgid "_Vertical"
 msgstr "_ubhem"
 
-#: ../src/ui/dialog/transformation.cpp:49
+#: ../src/ui/dialog/transformation.cpp:51
 msgid "Vertical displacement (relative) or position (absolute)"
 msgstr "ubem sthollantorikoronn (sombondit) vo sthan (poropurnn)"
 
-#: ../src/ui/dialog/transformation.cpp:51
+#: ../src/ui/dialog/transformation.cpp:53
 msgid "Horizontal size (absolute or percentage of current)"
 msgstr "addvem gatr (poripurnn vo prostut xotamx)"
 
-#: ../src/ui/dialog/transformation.cpp:53
+#: ../src/ui/dialog/transformation.cpp:55
 msgid "Vertical size (absolute or percentage of current)"
 msgstr "ubhem gatr (poripurnn vo prostut xotamx)"
 
-#: ../src/ui/dialog/transformation.cpp:55
+#: ../src/ui/dialog/transformation.cpp:57
 #, fuzzy
 msgid "A_ngle"
 msgstr "ko_nn:"
 
-#: ../src/ui/dialog/transformation.cpp:55
-#: ../src/ui/dialog/transformation.cpp:758
+#: ../src/ui/dialog/transformation.cpp:57
+#: ../src/ui/dialog/transformation.cpp:760
 msgid "Rotation angle (positive = counterclockwise)"
 msgstr "gunvddanvcho konn (dhonatmok = goddialla virudh)"
 
-#: ../src/ui/dialog/transformation.cpp:57
+#: ../src/ui/dialog/transformation.cpp:59
 msgid ""
 "Horizontal skew angle (positive = counterclockwise), or absolute "
 "displacement, or percentage displacement"
@@ -35531,7 +35542,7 @@ msgstr ""
 "addve vokr konn (dhonatmok=goddialla virudh), vo poripurnn "
 "sthollantorikoronn, vo xotamx sthollantorikoronn"
 
-#: ../src/ui/dialog/transformation.cpp:59
+#: ../src/ui/dialog/transformation.cpp:61
 #, fuzzy
 msgid ""
 "Vertical skew angle (positive = clockwise), or absolute displacement, or "
@@ -35540,48 +35551,48 @@ msgstr ""
 "ubem vokr konn (dhonatmok=goddialla virudh), vo poripurnn "
 "sthollantorikoronn, vo xotamx sthollantorikoronn"
 
-#: ../src/ui/dialog/transformation.cpp:62
+#: ../src/ui/dialog/transformation.cpp:64
 msgid "Transformation matrix element A"
 msgstr "Rupantoronn matrix ghottok A "
 
-#: ../src/ui/dialog/transformation.cpp:63
+#: ../src/ui/dialog/transformation.cpp:65
 msgid "Transformation matrix element B"
 msgstr "Rupantoronn matrix ghottok B "
 
-#: ../src/ui/dialog/transformation.cpp:64
+#: ../src/ui/dialog/transformation.cpp:66
 msgid "Transformation matrix element C"
 msgstr "Rupantoronn matrix ghottok C "
 
-#: ../src/ui/dialog/transformation.cpp:65
+#: ../src/ui/dialog/transformation.cpp:67
 msgid "Transformation matrix element D"
 msgstr "Rupantoronn matrix ghottok D "
 
-#: ../src/ui/dialog/transformation.cpp:66
+#: ../src/ui/dialog/transformation.cpp:68
 msgid "Transformation matrix element E"
 msgstr "Rupantoronn matrix ghottok E "
 
-#: ../src/ui/dialog/transformation.cpp:68
+#: ../src/ui/dialog/transformation.cpp:70
 msgid "Transformation matrix element F"
 msgstr "Rupantoronn matrix ghottok F "
 
-#: ../src/ui/dialog/transformation.cpp:71
+#: ../src/ui/dialog/transformation.cpp:73
 msgid "Rela_tive move"
 msgstr "somb_ondit cholovnni"
 
-#: ../src/ui/dialog/transformation.cpp:72
+#: ../src/ui/dialog/transformation.cpp:74
 #, fuzzy
 msgid "_Scale proportionally"
 msgstr "onupatik ritin mapon kor"
 
-#: ../src/ui/dialog/transformation.cpp:73
+#: ../src/ui/dialog/transformation.cpp:75
 msgid "Apply to each _object separately"
 msgstr "hor _vostuk vivingodd ritin lagu kor"
 
-#: ../src/ui/dialog/transformation.cpp:74
+#: ../src/ui/dialog/transformation.cpp:76
 msgid "Edit c_urrent matrix"
 msgstr "pro_stut matrix sompadon kor"
 
-#: ../src/ui/dialog/transformation.cpp:89
+#: ../src/ui/dialog/transformation.cpp:91
 msgid ""
 "Add the specified relative displacement to the current position; otherwise, "
 "edit the current absolute position directly"
@@ -35589,11 +35600,11 @@ msgstr ""
 "prostut sthanak suchit sombondit sthollantorikoronn zodd; na tor, prostut "
 "poropurnn sthan xida sompadon kor"
 
-#: ../src/ui/dialog/transformation.cpp:92
+#: ../src/ui/dialog/transformation.cpp:94
 msgid "Preserve the width/height ratio of the scaled objects"
 msgstr "mapon kel'lia vostuchem runday/ubarai onupat zogoi"
 
-#: ../src/ui/dialog/transformation.cpp:95
+#: ../src/ui/dialog/transformation.cpp:97
 msgid ""
 "Apply the scale/rotate/skew to each selected object separately; otherwise, "
 "transform the selection as a whole"
@@ -35601,7 +35612,7 @@ msgstr ""
 "hor vinchnnar vostuk vivingodd ritin mapon/gunvddai/vokr lagu kor; na or "
 "vinchovnn sogllem zavn rupantor kor"
 
-#: ../src/ui/dialog/transformation.cpp:98
+#: ../src/ui/dialog/transformation.cpp:100
 msgid ""
 "Edit the current transform= matrix; otherwise, post-multiply transform= by "
 "this matrix"
@@ -35609,51 +35620,51 @@ msgstr ""
 "prostut rupantoronn sompadon kor = matrix: na tor, hea matrix than = "
 "rupantoronn uprant-gunnakor"
 
-#: ../src/ui/dialog/transformation.cpp:108
+#: ../src/ui/dialog/transformation.cpp:110
 msgid "_Scale"
 msgstr "_mapon"
 
-#: ../src/ui/dialog/transformation.cpp:112
+#: ../src/ui/dialog/transformation.cpp:114
 msgid "_Rotate"
 msgstr "_gunvddai"
 
-#: ../src/ui/dialog/transformation.cpp:116
+#: ../src/ui/dialog/transformation.cpp:118
 msgid "Ske_w"
 msgstr "_tirkem"
 
-#: ../src/ui/dialog/transformation.cpp:120
+#: ../src/ui/dialog/transformation.cpp:122
 msgid "Matri_x"
 msgstr "Matri_x"
 
-#: ../src/ui/dialog/transformation.cpp:150
+#: ../src/ui/dialog/transformation.cpp:152
 msgid "Reset the values on the current tab to defaults"
 msgstr "prostut tab cher mullak molam porot tharai"
 
-#: ../src/ui/dialog/transformation.cpp:156
+#: ../src/ui/dialog/transformation.cpp:158
 #, fuzzy
 msgid "Duplicate selection and apply transformation to the copy"
 msgstr "toktteantlio vinchnnar vostu manddavollint ghal"
 
-#: ../src/ui/dialog/transformation.cpp:162
+#: ../src/ui/dialog/transformation.cpp:164
 msgid "Apply transformation to selection"
 msgstr "vinchovnnek rupantoronn lagu kor"
 
-#: ../src/ui/dialog/transformation.cpp:307
+#: ../src/ui/dialog/transformation.cpp:309
 #, fuzzy
 msgid "Rotate in a counterclockwise direction"
 msgstr "goddealla virudh runvdday"
 
-#: ../src/ui/dialog/transformation.cpp:311
+#: ../src/ui/dialog/transformation.cpp:313
 #, fuzzy
 msgid "Rotate in a clockwise direction"
 msgstr "ghoddealla kuxin ghunvddi"
 
-#: ../src/ui/dialog/transformation.cpp:358
+#: ../src/ui/dialog/transformation.cpp:360
 #, fuzzy
 msgid "E and F units"
 msgstr "bhitor ani bhair"
 
-#: ../src/ui/dialog/transformation.cpp:409
+#: ../src/ui/dialog/transformation.cpp:411
 msgid ""
 "<small><a href=\"https://www.w3.org/TR/SVG11/"
 "coords.html#TransformMatrixDefined\">2D transformation matrix</a> that "
@@ -35661,21 +35672,21 @@ msgid ""
 "</small>"
 msgstr ""
 
-#: ../src/ui/dialog/transformation.cpp:676
+#: ../src/ui/dialog/transformation.cpp:678
 #: ../src/util/transform-objects.cpp:174 ../src/util/transform-objects.cpp:195
 #: ../src/util/transform-objects.cpp:222 ../src/util/transform-objects.cpp:234
 #: ../src/util/transform-objects.cpp:250
 msgid "Transform matrix is singular, <b>not used</b>."
 msgstr ""
 
-#: ../src/ui/dialog/transformation.cpp:687
+#: ../src/ui/dialog/transformation.cpp:689
 #, fuzzy
 #| msgid "Edit transformation matrix"
 msgctxt "Undo"
 msgid "Edit transformation matrix"
 msgstr "matrix rupantoronn sompadon kor"
 
-#: ../src/ui/dialog/transformation.cpp:765
+#: ../src/ui/dialog/transformation.cpp:767
 #, fuzzy
 msgid "Rotation angle (positive = clockwise)"
 msgstr "gunvddanvcho konn (dhonatmok = goddialla virudh)"
@@ -37303,64 +37314,64 @@ msgctxt "Undo"
 msgid "Set mesh type"
 msgstr "xeili thorai"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:152
+#: ../src/ui/toolbar/page-toolbar.cpp:153
 msgid "ex.: 100x100cm"
 msgstr ""
 
-#: ../src/ui/toolbar/page-toolbar.cpp:153
+#: ../src/ui/toolbar/page-toolbar.cpp:154
 msgid ""
 "Type in width & height of a page. (ex.: 15x10cm, 10in x 100mm)\n"
 "or choose preset from dropdown."
 msgstr ""
 
-#: ../src/ui/toolbar/page-toolbar.cpp:160
-#: ../src/ui/toolbar/page-toolbar.cpp:319
+#: ../src/ui/toolbar/page-toolbar.cpp:161
+#: ../src/ui/toolbar/page-toolbar.cpp:320
 #, fuzzy
 msgctxt "Undo"
 msgid "Resize Page"
 msgstr "lhan-vhodd koryet zal'lem"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:163
+#: ../src/ui/toolbar/page-toolbar.cpp:164
 #, fuzzy
 #| msgid "Text: Change orientation"
 msgid "Change page orientation"
 msgstr "Lekh: Survatedixa bodol"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:249
+#: ../src/ui/toolbar/page-toolbar.cpp:250
 #, fuzzy
 msgctxt "Undo"
 msgid "Relabel Page"
 msgstr "Sombo_ndit Bodlavonn"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:263
+#: ../src/ui/toolbar/page-toolbar.cpp:264
 #, fuzzy
 msgctxt "Undo"
 msgid "Edit page bleed"
 msgstr "pana gatr thorai"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:278
-#: ../src/ui/toolbar/page-toolbar.cpp:296
+#: ../src/ui/toolbar/page-toolbar.cpp:279
+#: ../src/ui/toolbar/page-toolbar.cpp:297
 #, fuzzy
 msgctxt "Undo"
 msgid "Edit page margin"
 msgstr "davo somas"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:460
+#: ../src/ui/toolbar/page-toolbar.cpp:461
 #, fuzzy
 msgid "Page label"
 msgstr "lekh patto"
 
 #. TRANSLATORS: "%1" is replaced with the page we are on, and "%2" is the total number of pages.
-#: ../src/ui/toolbar/page-toolbar.cpp:468
+#: ../src/ui/toolbar/page-toolbar.cpp:469
 msgid "%1/%2"
 msgstr ""
 
-#: ../src/ui/toolbar/page-toolbar.cpp:482
+#: ../src/ui/toolbar/page-toolbar.cpp:483
 #, fuzzy
 msgid "Single Page Document"
 msgstr "dostavez zogoi"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:483 ../share/ui/toolbar-page.ui:131
+#: ../src/ui/toolbar/page-toolbar.cpp:484 ../share/ui/toolbar-page.ui:143
 #, fuzzy
 msgid "1/-"
 msgstr "1/2"
@@ -37758,7 +37769,6 @@ msgid "Font Style"
 msgstr "Okxorsonch gatr"
 
 #: ../src/ui/toolbar/text-toolbar.cpp:243
-#: ../share/ui/object-attributes.glade:814
 #, fuzzy
 msgid "Font style"
 msgstr "Okxorsonch akar"
@@ -37767,7 +37777,6 @@ msgstr "Okxorsonch akar"
 #: ../src/ui/toolbar/text-toolbar.cpp:1517
 #: ../src/ui/widget/font-selector.cpp:38 ../src/ui/widget/font-selector.cpp:223
 #: ../share/ui/font-list.glade:419 ../share/ui/font-list.glade:602
-#: ../share/ui/object-attributes.glade:804
 msgid "Font size"
 msgstr "Okxorsonch akar"
 
@@ -38242,26 +38251,26 @@ msgid "<b>Draw over</b> areas to add to fill, hold <b>%s</b> for touch fill"
 msgstr ""
 "sproxy bhornnek<b>Alt</b>, bhorchem zoddunk suvate <b>bhovarim soddoi</b>"
 
-#: ../src/ui/tools/freehand-base.cpp:652 ../src/ui/tools/freehand-base.cpp:710
+#: ../src/ui/tools/freehand-base.cpp:659 ../src/ui/tools/freehand-base.cpp:717
 msgid "Path is closed."
 msgstr "vatt bond."
 
-#: ../src/ui/tools/freehand-base.cpp:665
+#: ../src/ui/tools/freehand-base.cpp:672
 msgid "Closing path."
 msgstr "vatt bond kor."
 
-#: ../src/ui/tools/freehand-base.cpp:797
+#: ../src/ui/tools/freehand-base.cpp:804
 #, fuzzy
 #| msgid "Draw path"
 msgctxt "Undo"
 msgid "Draw path"
 msgstr "vatt soddoi"
 
-#: ../src/ui/tools/freehand-base.cpp:929
+#: ../src/ui/tools/freehand-base.cpp:936
 msgid "Creating single dot"
 msgstr "ek bindu roch'chem"
 
-#: ../src/ui/tools/freehand-base.cpp:930
+#: ../src/ui/tools/freehand-base.cpp:937
 #, fuzzy
 #| msgid "Create single dot"
 msgctxt "Undo"
@@ -41389,16 +41398,28 @@ msgstr ""
 msgid "Log capture stopped."
 msgstr ""
 
-#: ../src/ui/widget/multi-marker-color-plate.cpp:68
-#: ../src/ui/widget/multi-marker-color-plate.cpp:78
+#: ../src/ui/widget/multi-marker-color-plate.cpp:67
+#: ../src/ui/widget/multi-marker-color-plate.cpp:77
 #, fuzzy
 #| msgid "Pick the saturation of the color"
-msgid "change saturation for all if hue lock is on"
+msgid "Change saturation for all if hue lock is on"
 msgstr "rongachi xell vinch"
 
-#: ../src/ui/widget/multi-marker-color-plate.cpp:101
-msgid "lock hue angles for colors set"
+#: ../src/ui/widget/multi-marker-color-plate.cpp:100
+msgid "Lock hue angles for colors set"
 msgstr ""
+
+#: ../src/ui/widget/multi-marker-color-plate.cpp:111
+#, fuzzy
+#| msgid "No preview"
+msgid "Color preview"
+msgstr "purv dekhnni na"
+
+#: ../src/ui/widget/multi-marker-color-plate.cpp:125
+#: ../share/ui/widget-recolor.ui:40
+#, fuzzy
+msgid "Reset to original colors"
+msgstr "nokol kortana mull+svorup:"
 
 #. TRANSLATORS: "US" is an abbreviation for United States.
 #: ../src/ui/widget/page-properties.cpp:55
@@ -41773,7 +41794,7 @@ msgstr "rongall matrix"
 msgid "Show color map"
 msgstr "mov rong"
 
-#: ../src/ui/widget/paint-switch.cpp:366 ../share/ui/widget-recolor.ui:139
+#: ../src/ui/widget/paint-switch.cpp:366 ../share/ui/widget-recolor.ui:140
 #, fuzzy
 msgid "Color Wheel"
 msgstr "rong:"
@@ -43574,7 +43595,6 @@ msgid "Overview"
 msgstr "jivi purvdekhnni"
 
 #: ../share/ui/dialog-document-resources.glade:79
-#: ../share/ui/object-attributes.glade:839
 #: ../share/extensions/interp_att_g.inx:51
 #: ../share/extensions/markers_strokepaint.inx:33
 #: ../share/extensions/merge_styles.inx:13
@@ -43668,7 +43688,6 @@ msgid "Top"
 msgstr "Voir"
 
 #: ../share/ui/dialog-export.glade:333 ../share/ui/dialog-export.glade:346
-#: ../share/ui/object-attributes.glade:805
 #, fuzzy
 #| msgid "px"
 msgid " px"
@@ -45112,8 +45131,7 @@ msgid "Fixed angle"
 msgstr "tinter kon"
 
 #: ../share/ui/marker-popup.glade:301 ../share/ui/object-attributes.glade:153
-#: ../share/ui/object-attributes.glade:166
-#: ../share/ui/object-attributes.glade:1015 ../share/ui/pattern-edit.glade:424
+#: ../share/ui/object-attributes.glade:166 ../share/ui/pattern-edit.glade:424
 #: ../share/ui/statusbar.ui:166
 msgid "°"
 msgstr ""
@@ -45329,94 +45347,7 @@ msgstr "vott'ttare"
 msgid "Press Shift+Enter to commit editing changes"
 msgstr ""
 
-#: ../share/ui/object-attributes.glade:698 ../share/ui/units.xml:157
-#, fuzzy
-msgid "Font height"
-msgstr "uzvadda pont"
-
-#: ../share/ui/object-attributes.glade:731 ../share/ui/toolbar-text.ui:171
-msgid "Align left"
-msgstr "davean salint ghal"
-
-#: ../share/ui/object-attributes.glade:742 ../share/ui/toolbar-text.ui:181
-msgid "Align center"
-msgstr "kendrak salint ghal"
-
-#: ../share/ui/object-attributes.glade:754 ../share/ui/toolbar-text.ui:192
-msgid "Align right"
-msgstr "ujveak salint ghal"
-
-#: ../share/ui/object-attributes.glade:766 ../share/ui/toolbar-text.ui:203
-msgid "Justify (only flowed text)"
-msgstr "ek soma kor (fokot vhallcho lekh)"
-
-#: ../share/ui/object-attributes.glade:784
-#, fuzzy
-#| msgid "Line Height"
-msgid "Line height"
-msgstr "volli ubarai"
-
-#: ../share/ui/object-attributes.glade:848
-#, fuzzy
-#| msgid "Description"
-msgid "Decoration"
-msgstr "vivoronn"
-
-#: ../share/ui/object-attributes.glade:857 ../share/ui/toolbar-connector.ui:85
-msgid "Spacing"
-msgstr "suvatanvchem"
-
-#: ../share/ui/object-attributes.glade:866
-msgid "Kerning"
-msgstr "Kerning "
-
-#: ../share/ui/object-attributes.glade:884 ../share/ui/pattern-edit.glade:414
-#: ../share/ui/toolbar-spray.ui:176
-#, fuzzy
-#| msgid "_Rotation"
-msgid "Rotation"
-msgstr "_Gunvddi "
-
-#: ../share/ui/object-attributes.glade:966
-msgid "Letter spacing"
-msgstr "okxor suvat"
-
-#: ../share/ui/object-attributes.glade:978
-msgid "Word spacing"
-msgstr "sobd suvat"
-
-#: ../share/ui/object-attributes.glade:991
-#, fuzzy
-#| msgid "Horizontal kerning (px)"
-msgid "Horizontal kerning"
-msgstr "addvem Kerning (px)"
-
-#: ../share/ui/object-attributes.glade:1003
-#, fuzzy
-msgid "Vertical kerning"
-msgstr "addvem Kerning (px)"
-
-#: ../share/ui/object-attributes.glade:1018
-#, fuzzy
-#| msgid "Character rotation (degrees)"
-msgid "Character rotation"
-msgstr "okxro gunvddavnni (degree)"
-
-#: ../share/ui/object-attributes.glade:1027
-msgid "Vertical text"
-msgstr "ubo lekh"
-
-#: ../share/ui/object-attributes.glade:1122
-#, fuzzy
-msgid "Superscript"
-msgstr "Superscript odol bodol"
-
-#: ../share/ui/object-attributes.glade:1130
-#, fuzzy
-msgid "Subscript"
-msgstr "Script"
-
-#: ../share/ui/object-attributes.glade:1143
+#: ../share/ui/object-attributes.glade:644
 #, fuzzy
 msgid "No selection"
 msgstr "vinchovnne thavn..."
@@ -45644,6 +45575,12 @@ msgstr "X"
 msgctxt "Scale Y"
 msgid "Y"
 msgstr "Y:"
+
+#: ../share/ui/pattern-edit.glade:414 ../share/ui/toolbar-spray.ui:176
+#, fuzzy
+#| msgid "_Rotation"
+msgid "Rotation"
+msgstr "_Gunvddi "
 
 #. A gap between pattern tiles
 #: ../share/ui/pattern-edit.glade:474
@@ -47317,6 +47254,10 @@ msgstr "vokrota:"
 msgid "The amount of space left around objects by auto-routing connectors"
 msgstr "svo-routing zoddne dvarim vostu bhonvari urul'li suvat"
 
+#: ../share/ui/toolbar-connector.ui:85
+msgid "Spacing"
+msgstr "suvatanvchem"
+
 #: ../share/ui/toolbar-connector.ui:114
 msgid "Ideal length for connectors when layout is applied"
 msgstr "Yevzonn lagu kel'le vellim zoddnek adorx lambai"
@@ -47768,53 +47709,59 @@ msgstr "vinchnnar vostu addvem zavn ullttem kor"
 msgid "New page"
 msgstr "pan"
 
-#: ../share/ui/toolbar-page.ui:98
+#: ../share/ui/toolbar-page.ui:80
+#, fuzzy
+#| msgid "Duplicate layer"
+msgid "Duplicate page"
+msgstr "doddo hont"
+
+#: ../share/ui/toolbar-page.ui:110
 msgid ""
 "Type in the size or sizes of a page's margins or press the button on the left"
 msgstr ""
 
-#: ../share/ui/toolbar-page.ui:101 ../share/ui/toolbar-page.ui:215
+#: ../share/ui/toolbar-page.ui:113 ../share/ui/toolbar-page.ui:227
 #: ../share/extensions/guides_creator.inx:23
 #, fuzzy
 msgid "Margins"
 msgstr "Rogta somas"
 
-#: ../share/ui/toolbar-page.ui:120
+#: ../share/ui/toolbar-page.ui:132
 #, fuzzy
 msgid "Reorder backwards"
 msgstr "pattbuim kadd"
 
-#: ../share/ui/toolbar-page.ui:132
+#: ../share/ui/toolbar-page.ui:144
 #, fuzzy
 msgid "Order of selected page"
 msgstr "vinchnnar vatto bhayr thoray"
 
-#: ../share/ui/toolbar-page.ui:144
+#: ../share/ui/toolbar-page.ui:156
 #, fuzzy
 msgid "Reorder forwards"
 msgstr "goddi nixamni"
 
-#: ../share/ui/toolbar-page.ui:156
+#: ../share/ui/toolbar-page.ui:168
 #, fuzzy
 msgid "Page Label"
 msgstr "_patto "
 
-#: ../share/ui/toolbar-page.ui:168
+#: ../share/ui/toolbar-page.ui:180
 #, fuzzy
 msgid "Delete page"
 msgstr "margodorxok kadd"
 
-#: ../share/ui/toolbar-page.ui:190
+#: ../share/ui/toolbar-page.ui:202
 #, fuzzy
 #| msgid "Objects to guides"
 msgid "Objects stick to pages"
 msgstr "vostuk margadorxak"
 
-#: ../share/ui/toolbar-page.ui:293
+#: ../share/ui/toolbar-page.ui:305
 msgid "e.g. 1.2mm 2mm"
 msgstr ""
 
-#: ../share/ui/toolbar-page.ui:298
+#: ../share/ui/toolbar-page.ui:310
 #, fuzzy
 msgid "Page Bleed"
 msgstr "Ink bleed"
@@ -48341,6 +48288,22 @@ msgstr ""
 msgid "Spacing between baselines"
 msgstr "volli modem suvat (Okxorsonch gatra pavttim("
 
+#: ../share/ui/toolbar-text.ui:171
+msgid "Align left"
+msgstr "davean salint ghal"
+
+#: ../share/ui/toolbar-text.ui:181
+msgid "Align center"
+msgstr "kendrak salint ghal"
+
+#: ../share/ui/toolbar-text.ui:192
+msgid "Align right"
+msgstr "ujveak salint ghal"
+
+#: ../share/ui/toolbar-text.ui:203
+msgid "Justify (only flowed text)"
+msgstr "ek soma kor (fokot vhallcho lekh)"
+
 #: ../share/ui/toolbar-text.ui:224
 msgid "Toggle superscript"
 msgstr "superscript odol bodol"
@@ -48587,12 +48550,12 @@ msgstr "Zoom 1:_2 "
 msgid "Zoom 2-1"
 msgstr "_Zoom 2:1 "
 
-#: ../share/ui/widget-recolor.ui:108
+#: ../share/ui/widget-recolor.ui:109
 #, fuzzy
 msgid "Color List"
 msgstr "rongall savlliyanvchem"
 
-#: ../share/ui/widget-recolor.ui:159
+#: ../share/ui/widget-recolor.ui:160
 #, fuzzy
 msgid "Live Preview"
 msgstr "jivi purvdekhnni"
@@ -52991,6 +52954,16 @@ msgstr ""
 #: ../share/extensions/layers2svgfont.inx:3
 msgid "3 - Convert Glyph Layers to SVG Font"
 msgstr ""
+
+#: ../share/extensions/layers2svgfont.inx:8
+#: ../share/extensions/new_glyph_layer.inx:9
+#: ../share/extensions/next_glyph_layer.inx:8
+#: ../share/extensions/previous_glyph_layer.inx:8
+#: ../share/extensions/setup_typography_canvas.inx:13
+#: ../share/extensions/svgfont2layers.inx:9
+#, fuzzy
+msgid "Typography"
+msgstr "Spirograph "
 
 #: ../share/extensions/layout_nup.inx:3
 msgid "N-up layout"
@@ -58963,6 +58936,11 @@ msgstr "uzvadda pont"
 msgid "font-heights"
 msgstr "uzvadda pont"
 
+#: ../share/ui/units.xml:157
+#, fuzzy
+msgid "Font height"
+msgstr "uzvadda pont"
+
 #: ../share/ui/units.xml:163
 #, fuzzy
 msgid "x-heights"
@@ -58995,6 +58973,50 @@ msgstr ""
 #, fuzzy
 msgid "Percentage"
 msgstr "protixot"
+
+#, fuzzy
+#~| msgid "Line Height"
+#~ msgid "Line height"
+#~ msgstr "volli ubarai"
+
+#, fuzzy
+#~| msgid "Description"
+#~ msgid "Decoration"
+#~ msgstr "vivoronn"
+
+#~ msgid "Kerning"
+#~ msgstr "Kerning "
+
+#~ msgid "Letter spacing"
+#~ msgstr "okxor suvat"
+
+#~ msgid "Word spacing"
+#~ msgstr "sobd suvat"
+
+#, fuzzy
+#~| msgid "Horizontal kerning (px)"
+#~ msgid "Horizontal kerning"
+#~ msgstr "addvem Kerning (px)"
+
+#, fuzzy
+#~ msgid "Vertical kerning"
+#~ msgstr "addvem Kerning (px)"
+
+#, fuzzy
+#~| msgid "Character rotation (degrees)"
+#~ msgid "Character rotation"
+#~ msgstr "okxro gunvddavnni (degree)"
+
+#~ msgid "Vertical text"
+#~ msgstr "ubo lekh"
+
+#, fuzzy
+#~ msgid "Superscript"
+#~ msgstr "Superscript odol bodol"
+
+#, fuzzy
+#~ msgid "Subscript"
+#~ msgstr "Script"
 
 #, fuzzy
 #~ msgid "Use default base color for icons"

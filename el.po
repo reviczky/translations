@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: greek translation of inkscape-master\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-06-08 01:31+0000\n"
+"POT-Creation-Date: 2026-06-15 01:26+0000\n"
 "PO-Revision-Date: 2025-12-09 03:58+0000\n"
 "Last-Translator: Dimitris Spingos <dmtrs34@gmail.com>\n"
 "Language-Team: Greek <https://translate.inkscape.org/projects/inkscape/"
@@ -1204,7 +1204,7 @@ msgstr "Μαύρο φως"
 #: ../src/extension/internal/filter/shadows.h:82
 #: ../src/extension/internal/filter/transparency.h:363
 #: ../src/ui/dialog/clonetiler.cpp:815 ../src/ui/dialog/clonetiler.cpp:956
-#: ../src/ui/dialog/document-properties.cpp:194
+#: ../src/ui/dialog/document-properties.cpp:195
 #: ../share/extensions/color_blackandwhite.inx:9
 #: ../share/extensions/color_brighter.inx:8
 #: ../share/extensions/color_custom.inx:30
@@ -7725,7 +7725,7 @@ msgid "Lock All Guides"
 msgstr "Κλείδωμα όλων των οδηγών"
 
 #: ../src/actions/actions-edit-document.cpp:93
-#: ../src/ui/dialog/document-properties.cpp:173
+#: ../src/ui/dialog/document-properties.cpp:174
 #: ../src/ui/widget/canvas-grid.cpp:102
 msgid "Toggle lock of all guides in the document"
 msgstr "Εναλλαγή κλειδώματος όλων των οδηγών στο έγγραφο"
@@ -8402,9 +8402,9 @@ msgstr "Αρχείο παραθύρου"
 # #-#-#-#-#  anjuta-extras.master.el.po (anjuta.HEAD)  #-#-#-#-#
 #
 #: ../src/actions/actions-file-window.cpp:146
-#: ../src/ui/dialog/document-properties.cpp:897
+#: ../src/ui/dialog/document-properties.cpp:898
 #: ../src/ui/dialog/inkscape-preferences.cpp:3192
-#: ../share/ui/toolbar-commands.ui:14 ../share/ui/widget-recolor.ui:50
+#: ../share/ui/toolbar-commands.ui:14 ../share/ui/widget-recolor.ui:51
 msgid "New"
 msgstr "Νέο"
 
@@ -9077,7 +9077,7 @@ msgctxt "Undo"
 msgid "Show all layers"
 msgstr "Εμφάνιση όλων των στρώσεων"
 
-#: ../src/actions/actions-layer.cpp:184 ../src/ui/dialog/objects.cpp:1287
+#: ../src/actions/actions-layer.cpp:184 ../src/ui/dialog/objects.cpp:1286
 #, fuzzy
 #| msgid "Hide other layers"
 msgctxt "Undo"
@@ -9098,7 +9098,7 @@ msgctxt "Undo"
 msgid "Unlock all layers"
 msgstr "Ξεκλείδωμα όλων των στρώσεων"
 
-#: ../src/actions/actions-layer.cpp:227 ../src/ui/dialog/objects.cpp:1381
+#: ../src/actions/actions-layer.cpp:227 ../src/ui/dialog/objects.cpp:1380
 #, fuzzy
 #| msgid "Lock other layers"
 msgctxt "Undo"
@@ -9393,17 +9393,17 @@ msgstr "Στρώση από ομάδα"
 msgid "Convert the group to a layer"
 msgstr "Μετατροπή ομάδας σε στρώση"
 
-#: ../src/actions/actions-layer.cpp:505 ../src/ui/contextmenu.cpp:327
+#: ../src/actions/actions-layer.cpp:505 ../src/ui/contextmenu.cpp:328
 msgid "Enter Group"
 msgstr "Εισαγωγή ομάδας"
 
 #: ../src/actions/actions-layer.cpp:505
-#: ../src/ui/dialog/object-attributes.cpp:2037
-#: ../src/ui/dialog/object-attributes.cpp:2055
+#: ../src/ui/dialog/object-attributes.cpp:1942
+#: ../src/ui/dialog/object-attributes.cpp:1960
 msgid "Enter group"
 msgstr "Είσοδος ομάδας"
 
-#: ../src/actions/actions-layer.cpp:506 ../src/ui/contextmenu.cpp:293
+#: ../src/actions/actions-layer.cpp:506 ../src/ui/contextmenu.cpp:294
 msgid "Exit Group"
 msgstr "Έξοδος από την ομάδα"
 
@@ -10485,7 +10485,9 @@ msgstr "Εισαγάγετε ακέραιο αριθμό 2 ή 3 για επίπ�
 #
 # File: ../src/inkscape-application.cpp, line: 570
 #: ../src/actions/actions-output.cpp:318
-msgid "Enter string for PDF Version, e.g. 1.4 or 1.5"
+#, fuzzy
+#| msgid "Enter string for PDF Version, e.g. 1.4 or 1.5"
+msgid "Enter string for PDF Version, e.g. 2.0"
 msgstr "Εισαγάγετε συμβολοσειρά για την έκδοση PDF, π.χ. 1.4 ή 1.5"
 
 #
@@ -10552,79 +10554,106 @@ msgctxt "Undo"
 msgid "New Automatic Page"
 msgstr "Αυτόματα"
 
-#: ../src/actions/actions-pages.cpp:47 ../src/ui/tools/pages-tool.cpp:433
+#: ../src/actions/actions-pages.cpp:36
+#, fuzzy
+#| msgid "Duplicate layer"
+msgctxt "Undo"
+msgid "Duplicate Page"
+msgstr "Διπλασιασμός στρώσης"
+
+#: ../src/actions/actions-pages.cpp:63 ../src/ui/tools/pages-tool.cpp:433
 #, fuzzy
 #| msgid "Delete Page"
 msgctxt "Undo"
 msgid "Delete Page"
 msgstr "Διαγραφή σελίδας"
 
-#: ../src/actions/actions-pages.cpp:65
+#: ../src/actions/actions-pages.cpp:81
 #, fuzzy
 #| msgid "Move Page _Backward"
 msgctxt "Undo"
 msgid "Shift Page Backwards"
 msgstr "Μετακίνηση σελίδας _πίσω"
 
-#: ../src/actions/actions-pages.cpp:75
+#: ../src/actions/actions-pages.cpp:91
 #, fuzzy
 #| msgid "Move Page _Forward"
 msgctxt "Undo"
 msgid "Shift Page Forwards"
 msgstr "Μετακίνηση σελίδας _εμπρός"
 
-#: ../src/actions/actions-pages.cpp:95
+#: ../src/actions/actions-pages.cpp:111
 #: ../src/actions/actions-selection-object.cpp:145
 msgctxt "Action Section"
 msgid "Page"
 msgstr "Σελίδα"
 
-#: ../src/actions/actions-pages.cpp:100 ../src/actions/actions-pages.cpp:131
+#: ../src/actions/actions-pages.cpp:115 ../src/actions/actions-pages.cpp:147
 msgid "New Page"
 msgstr "Νέα σελίδα"
 
-#: ../src/actions/actions-pages.cpp:100
+#: ../src/actions/actions-pages.cpp:115
 msgid "Create a new page"
 msgstr "Δημιουργία νέας σελίδας"
 
-#: ../src/actions/actions-pages.cpp:101 ../src/actions/actions-pages.cpp:132
+#: ../src/actions/actions-pages.cpp:116 ../src/actions/actions-pages.cpp:148
+#: ../src/ui/contextmenu.cpp:185
+#, fuzzy
+#| msgid "Duplicate layer"
+msgid "Duplicate Page"
+msgstr "Διπλασιασμός στρώσης"
+
+#: ../src/actions/actions-pages.cpp:116
+#, fuzzy
+#| msgid "Delete the selected page"
+msgid "Duplicate the selected page"
+msgstr "Διαγραφή της επιλεγμένης σελίδας"
+
+#: ../src/actions/actions-pages.cpp:117 ../src/actions/actions-pages.cpp:149
 msgid "Delete Page"
 msgstr "Διαγραφή σελίδας"
 
-#: ../src/actions/actions-pages.cpp:101
+#: ../src/actions/actions-pages.cpp:117
 msgid "Delete the selected page"
 msgstr "Διαγραφή της επιλεγμένης σελίδας"
 
-#: ../src/actions/actions-pages.cpp:102
+#: ../src/actions/actions-pages.cpp:118
 msgid "Move Objects with Page"
 msgstr "Μετακίνηση αντικειμένων με τη σελίδα"
 
-#: ../src/actions/actions-pages.cpp:102
+#: ../src/actions/actions-pages.cpp:118
 msgid "Move overlapping objects as the page is moved"
 msgstr ""
 "Μετακίνηση των επικαλυπτόμενων αντικειμένων καθώς μετακινείται η σελίδα"
 
-#: ../src/actions/actions-pages.cpp:103
+#: ../src/actions/actions-pages.cpp:119
 msgid "Move Before Previous"
 msgstr "Μετακίνηση πριν την προηγούμενη"
 
-#: ../src/actions/actions-pages.cpp:103
+#: ../src/actions/actions-pages.cpp:119
 msgid "Move page backwards in the page order"
 msgstr "Μετακινήστε τη σελίδα προς τα πίσω με τη σειρά των σελίδων"
 
-#: ../src/actions/actions-pages.cpp:104
+#: ../src/actions/actions-pages.cpp:120
 msgid "Move After Next"
 msgstr "Μετακίνηση μετά την επόμενη"
 
-#: ../src/actions/actions-pages.cpp:104
+#: ../src/actions/actions-pages.cpp:120
 msgid "Move page forwards in the page order"
 msgstr "Μετακίνηση της σελίδας προς τα εμπρός στη σειρά των σελίδων"
 
-#: ../src/actions/actions-pages.cpp:131
+#: ../src/actions/actions-pages.cpp:147
 msgid "Create a new page and center view on it"
 msgstr "Δημιουργία νέας σελίδας και προβολή στο κέντρο σε αυτήν"
 
-#: ../src/actions/actions-pages.cpp:132
+#: ../src/actions/actions-pages.cpp:148
+#, fuzzy
+#| msgid "Delete the selected page and center view on next page"
+msgid "Duplicate the selected page and center view on the duplicate"
+msgstr ""
+"Διαγραφή της επιλεγμένης σελίδας και προβολή στο κέντρο στην επόμενη σελίδα"
+
+#: ../src/actions/actions-pages.cpp:149
 msgid "Delete the selected page and center view on next page"
 msgstr ""
 "Διαγραφή της επιλεγμένης σελίδας και προβολή στο κέντρο στην επόμενη σελίδα"
@@ -10908,7 +10937,7 @@ msgid "Anchor"
 msgstr "Άγκυρα"
 
 #: ../src/actions/actions-selection-object.cpp:141
-#: ../src/ui/dialog/document-properties.cpp:565
+#: ../src/ui/dialog/document-properties.cpp:566
 #, fuzzy
 #| msgid "Resize page to fit"
 msgctxt "Undo"
@@ -12912,7 +12941,7 @@ msgid "Move guide"
 msgstr "Μετακίνηση οδηγού"
 
 #: ../src/desktop-events.cpp:253 ../src/desktop-events.cpp:310
-#: ../src/ui/dialog/guides.cpp:147
+#: ../src/ui/dialog/guides.cpp:149
 #, fuzzy
 #| msgid "Delete guide"
 msgctxt "Undo"
@@ -13959,7 +13988,7 @@ msgstr "Αδιαφάνεια"
 
 #: ../src/extension/internal/bitmap/opacity.cpp:42
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3194
-#: ../src/ui/dialog/objects.cpp:831
+#: ../src/ui/dialog/objects.cpp:833
 msgid "Opacity:"
 msgstr "Αδιαφάνεια:"
 
@@ -15431,7 +15460,7 @@ msgstr "Απλή ανάμειξη"
 #: ../src/extension/internal/filter/color.h:1586
 #: ../src/extension/internal/filter/paint.h:595
 #: ../src/extension/internal/filter/paint.h:854
-#: ../src/ui/dialog/objects.cpp:832
+#: ../src/ui/dialog/objects.cpp:834
 msgid "Blend mode:"
 msgstr "Κατάσταση ανάμειξης:"
 
@@ -16244,7 +16273,7 @@ msgstr "Εξωτερικό"
 #: ../src/ui/widget/dash-selector.cpp:313
 #: ../src/ui/widget/page-properties.cpp:106
 #: ../src/ui/widget/page-properties.cpp:354 ../share/ui/dialog-export.glade:90
-#: ../share/ui/toolbar-page.ui:82 ../share/extensions/color_custom.inx:3
+#: ../share/ui/toolbar-page.ui:94 ../share/extensions/color_custom.inx:3
 #: ../share/extensions/markers_strokepaint.inx:15
 #: ../share/extensions/restack.inx:19
 msgid "Custom"
@@ -16579,7 +16608,7 @@ msgid "Render"
 msgstr "Απόδοση"
 
 #: ../src/extension/internal/grid.cpp:205
-#: ../src/ui/dialog/document-properties.cpp:193
+#: ../src/ui/dialog/document-properties.cpp:194
 #: ../src/ui/dialog/inkscape-preferences.cpp:2299
 #: ../share/extensions/grid_cartesian.inx:66
 #: ../share/extensions/grid_isometric.inx:18
@@ -16622,7 +16651,7 @@ msgstr "Αρχείο σχεδίασης OpenDocument"
 #: ../src/extension/internal/pdfinput/pdf-input.cpp:167
 #: ../src/extension/internal/rvng-import-dialog.cpp:68
 #: ../src/extension/prefdialog/prefdialog.cpp:66
-#: ../src/ui/dialog/guides.cpp:297
+#: ../src/ui/dialog/guides.cpp:299
 msgid "_OK"
 msgstr "Ε_ντάξει"
 
@@ -16637,7 +16666,7 @@ msgstr "Ρυθμίσεις εισαγωγής PDF"
 #: ../src/extension/prefdialog/prefdialog.cpp:65
 #: ../src/ui/desktop/document-check.cpp:49
 #: ../src/ui/dialog/calligraphic-profile-rename.cpp:51
-#: ../src/ui/dialog/guides.cpp:300 ../src/ui/dialog/layer-properties.cpp:37
+#: ../src/ui/dialog/guides.cpp:302 ../src/ui/dialog/layer-properties.cpp:37
 #: ../src/ui/dialog/lpe-fillet-chamfer-properties.cpp:16
 #: ../src/ui/dialog/lpe-powerstroke-properties.cpp:25
 #: ../src/ui/interface.cpp:82
@@ -17104,7 +17133,7 @@ msgstr "Προσαρμοσμένο"
 # #-#-#-#-#  anjuta-extras.master.el.po (anjuta.HEAD)  #-#-#-#-#
 #
 #: ../src/extension/internal/template-from-file.cpp:119
-#: ../src/ui/dialog/document-properties.cpp:889
+#: ../src/ui/dialog/document-properties.cpp:890
 #: ../share/ui/dialog-export.glade:519 ../share/ui/dialog-export.glade:821
 msgid "Filename"
 msgstr "Όνομα αρχείου"
@@ -17833,7 +17862,7 @@ msgid "_Close"
 msgstr "_Κλείσιμο"
 
 #: ../src/extension/prefdialog/prefdialog.cpp:66
-#: ../src/ui/dialog/transformation.cpp:77
+#: ../src/ui/dialog/transformation.cpp:79
 msgid "_Apply"
 msgstr "Ε_φαρμογή"
 
@@ -20532,8 +20561,7 @@ msgid "Enable the top and bottom deformation paths"
 msgstr "Ενεργοποίηση του ανώτερου και κατώτερου μονοπατιού παραμόρφωσης"
 
 #: ../src/live_effects/lpe-extrude.cpp:26
-#: ../src/live_effects/lpe-roughen.cpp:58
-#: ../share/ui/object-attributes.glade:875 ../share/extensions/restack.inx:10
+#: ../src/live_effects/lpe-roughen.cpp:58 ../share/extensions/restack.inx:10
 msgid "Direction"
 msgstr "Κατεύθυνση"
 
@@ -21322,7 +21350,6 @@ msgstr "Ορισμός χρώματος και αδιαφάνειας των δ�
 
 #: ../src/live_effects/lpe-measure-segments.cpp:76
 #: ../src/ui/dialog/document-resources.cpp:925
-#: ../share/ui/object-attributes.glade:646
 msgid "Font"
 msgstr "Γραμματοσειρά"
 
@@ -22996,7 +23023,7 @@ msgid "Simplify just coalesce"
 msgstr "Απλοποίηση της μόνο ένωσης"
 
 #: ../src/live_effects/lpe-sketch.cpp:34
-#: ../src/ui/dialog/object-attributes.cpp:2276
+#: ../src/ui/dialog/object-attributes.cpp:2181
 msgid "Strokes"
 msgstr "Πινελιές"
 
@@ -24658,9 +24685,9 @@ msgstr "Κείμενο σε σχήμα"
 #
 # #-#-#-#-#  anjuta-extras.master.el.po (anjuta.HEAD)  #-#-#-#-#
 #
-#: ../src/object/sp-text.cpp:342 ../src/ui/dialog/object-attributes.cpp:1662
-#: ../share/extensions/hershey.inx:124 ../share/extensions/lorem_ipsum.inx:19
-#: ../share/extensions/mojibake.inx:23 ../share/extensions/pdflatex.inx:27
+#: ../src/object/sp-text.cpp:342 ../share/extensions/hershey.inx:124
+#: ../share/extensions/lorem_ipsum.inx:19 ../share/extensions/mojibake.inx:23
+#: ../share/extensions/pdflatex.inx:27
 #: ../share/extensions/render_alphabetsoup.inx:12
 #: ../share/extensions/replace_font.inx:29
 #: ../share/extensions/text_braille.inx:8
@@ -24710,7 +24737,7 @@ msgid "Symbol"
 msgstr "Σύμβολο"
 
 #: ../src/object/sp-use.cpp:259 ../src/ui/dialog/livepatheffect-editor.cpp:558
-#: ../src/ui/dialog/object-attributes.cpp:2107
+#: ../src/ui/dialog/object-attributes.cpp:2012
 msgid "Clone"
 msgstr "Κλωνοποίηση"
 
@@ -25541,7 +25568,7 @@ msgid "Move horizontally"
 msgstr "Οριζόντια μετακίνηση"
 
 #: ../src/selection-chemistry.cpp:2231 ../src/selection-chemistry.cpp:2276
-#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:617
+#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:619
 #, fuzzy
 #| msgid "Move"
 msgctxt "Undo"
@@ -25931,21 +25958,21 @@ msgstr[1] "; <i>%d φιλτραρισμένα αντικείμενα</i> "
 
 # #-#-#-#-#  anjuta.master.el.po (anjuta.HEAD)  #-#-#-#-#
 #
-#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:632
+#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:634
 #, fuzzy
 #| msgid "Scale"
 msgctxt "Undo"
 msgid "Scale"
 msgstr "Κλίμακα"
 
-#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:644
+#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:646
 #, fuzzy
 #| msgid "Rotate"
 msgctxt "Undo"
 msgid "Rotate"
 msgstr "Περιστροφή"
 
-#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:669
+#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:671
 #, fuzzy
 #| msgid "Skew"
 msgctxt "Undo"
@@ -26363,12 +26390,12 @@ msgstr "_Τεχνοτροπία"
 msgid "Si_ze"
 msgstr "_Μέγεθος"
 
-#: ../src/ui/contextmenu.cpp:87 ../src/ui/dialog/transformation.cpp:51
+#: ../src/ui/contextmenu.cpp:87 ../src/ui/dialog/transformation.cpp:53
 #: ../share/ui/menus.ui:181
 msgid "_Width"
 msgstr "_Πλάτος"
 
-#: ../src/ui/contextmenu.cpp:88 ../src/ui/dialog/transformation.cpp:53
+#: ../src/ui/contextmenu.cpp:88 ../src/ui/dialog/transformation.cpp:55
 #: ../share/ui/menus.ui:186
 msgid "_Height"
 msgstr "Ύ_ψος"
@@ -26416,29 +26443,29 @@ msgstr "Επικόλληση..."
 msgid "_New Page"
 msgstr "_Νέα σελίδα"
 
-#: ../src/ui/contextmenu.cpp:188
+#: ../src/ui/contextmenu.cpp:189
 msgid "_Delete Page"
 msgstr "_Διαγραφή σελίδας"
 
-#: ../src/ui/contextmenu.cpp:189
+#: ../src/ui/contextmenu.cpp:190
 msgid "Move Page _Backward"
 msgstr "Μετακίνηση σελίδας _πίσω"
 
-#: ../src/ui/contextmenu.cpp:190
+#: ../src/ui/contextmenu.cpp:191
 msgid "Move Page _Forward"
 msgstr "Μετακίνηση σελίδας _εμπρός"
 
 # #-#-#-#-#  pan2.master.el.po (el)  #-#-#-#-#
 #
-#: ../src/ui/contextmenu.cpp:211 ../share/ui/toolbar-commands.ui:448
+#: ../src/ui/contextmenu.cpp:212 ../share/ui/toolbar-commands.ui:448
 msgid "Document Properties..."
 msgstr "Ιδιότητες εγγράφου..."
 
-#: ../src/ui/contextmenu.cpp:218 ../share/ui/menus.ui:219
+#: ../src/ui/contextmenu.cpp:219 ../share/ui/menus.ui:219
 msgid "Duplic_ate"
 msgstr "Διπλ_ασιασμός"
 
-#: ../src/ui/contextmenu.cpp:219
+#: ../src/ui/contextmenu.cpp:220
 msgid "_Clone"
 msgstr "_Κλωνοποίηση"
 
@@ -26450,209 +26477,209 @@ msgstr "_Κλωνοποίηση"
 #
 # #-#-#-#-#  nautilus.master.el.po (el)  #-#-#-#-#
 #
-#: ../src/ui/contextmenu.cpp:220
+#: ../src/ui/contextmenu.cpp:221
 #: ../src/ui/dialog/calligraphic-profile-rename.cpp:55
-#: ../src/ui/dialog/guides.cpp:299 ../share/ui/menus.ui:272
+#: ../src/ui/dialog/guides.cpp:301 ../share/ui/menus.ui:272
 msgid "_Delete"
 msgstr "_Διαγραφή"
 
-#: ../src/ui/contextmenu.cpp:226 ../share/ui/menus.ui:665
+#: ../src/ui/contextmenu.cpp:227 ../share/ui/menus.ui:665
 #: ../share/ui/menus.ui:770
 msgid "Layers and Objects..."
 msgstr "Στρώσεις και αντικείμενα..."
 
-#: ../src/ui/contextmenu.cpp:228 ../share/ui/menus.ui:782
+#: ../src/ui/contextmenu.cpp:229 ../share/ui/menus.ui:782
 msgid "_Object Properties..."
 msgstr "Ι_διότητες αντικειμένου..."
 
-#: ../src/ui/contextmenu.cpp:231 ../share/ui/menus.ui:776
+#: ../src/ui/contextmenu.cpp:232 ../share/ui/menus.ui:776
 msgid "_Fill and Stroke..."
 msgstr "_Γέμισμα και πινελιά..."
 
-#: ../src/ui/contextmenu.cpp:236 ../share/ui/menus.ui:971
+#: ../src/ui/contextmenu.cpp:237 ../share/ui/menus.ui:971
 msgid "_Trace Bitmap..."
 msgstr "Ανί_χνευση ψηφιογραφίας..."
 
-#: ../src/ui/contextmenu.cpp:239
+#: ../src/ui/contextmenu.cpp:240
 msgid "Crop Image to Clip"
 msgstr "Περικοπή εικόνας σε απόσπασμα"
 
-#: ../src/ui/contextmenu.cpp:243
+#: ../src/ui/contextmenu.cpp:244
 msgid "Extract Image..."
 msgstr "Εξαγωγή εικόνας..."
 
-#: ../src/ui/contextmenu.cpp:246
+#: ../src/ui/contextmenu.cpp:247
 msgid "Embed Image"
 msgstr "Ενσωμάτωση εικόνας"
 
-#: ../src/ui/contextmenu.cpp:247 ../src/ui/contextmenu.cpp:253
+#: ../src/ui/contextmenu.cpp:248 ../src/ui/contextmenu.cpp:254
 msgid "Edit Externally..."
 msgstr "Εξωτερική επεξεργασία..."
 
-#: ../src/ui/contextmenu.cpp:258 ../share/ui/menus.ui:1112
+#: ../src/ui/contextmenu.cpp:259 ../share/ui/menus.ui:1112
 msgid "_Text and Font..."
 msgstr "_Κείμενο και γραμματοσειρά..."
 
-#: ../src/ui/contextmenu.cpp:259 ../share/ui/menus.ui:1171
+#: ../src/ui/contextmenu.cpp:260 ../share/ui/menus.ui:1171
 msgid "Check Spellin_g..."
 msgstr "Ορθογραφικός έλε_γχος..."
 
-#: ../src/ui/contextmenu.cpp:269 ../share/ui/menus.ui:292
+#: ../src/ui/contextmenu.cpp:270 ../share/ui/menus.ui:292
 msgid "Fill _and Stroke"
 msgstr "Γέμισμα _και πινελιά"
 
-#: ../src/ui/contextmenu.cpp:270 ../share/ui/menus.ui:297
+#: ../src/ui/contextmenu.cpp:271 ../share/ui/menus.ui:297
 msgid "_Fill Color"
 msgstr "Χρώμα _γεμίσματος"
 
-#: ../src/ui/contextmenu.cpp:271 ../share/ui/menus.ui:302
+#: ../src/ui/contextmenu.cpp:272 ../share/ui/menus.ui:302
 msgid "_Stroke Color"
 msgstr "Χρώμα _πινελιάς"
 
-#: ../src/ui/contextmenu.cpp:272 ../share/ui/menus.ui:307
+#: ../src/ui/contextmenu.cpp:273 ../share/ui/menus.ui:307
 msgid "Stroke St_yle"
 msgstr "_Τεχνοτροπία πινελιάς"
 
-#: ../src/ui/contextmenu.cpp:273 ../share/ui/menus.ui:312
+#: ../src/ui/contextmenu.cpp:274 ../share/ui/menus.ui:312
 msgid "_Object Type"
 msgstr "Τύπος _αντικειμένου"
 
-#: ../src/ui/contextmenu.cpp:274 ../share/ui/menus.ui:289
+#: ../src/ui/contextmenu.cpp:275 ../share/ui/menus.ui:289
 msgid "Select Sa_me"
 msgstr "Επιλογή ί_διου"
 
-#: ../src/ui/contextmenu.cpp:279
+#: ../src/ui/contextmenu.cpp:280
 msgid "_Move to Layer..."
 msgstr "_Μετακίνηση στη στρώση ..."
 
-#: ../src/ui/contextmenu.cpp:280
+#: ../src/ui/contextmenu.cpp:281
 msgid "Create Anchor (Hyperlink)"
 msgstr "Δημιουργία άγκυρας (υπερσύνδεσμος)"
 
-#: ../src/ui/contextmenu.cpp:281 ../share/ui/menus.ui:802
+#: ../src/ui/contextmenu.cpp:282 ../share/ui/menus.ui:802
 msgid "_Group"
 msgstr "_Ομαδοποίηση"
 
-#: ../src/ui/contextmenu.cpp:283 ../share/ui/menus.ui:807
+#: ../src/ui/contextmenu.cpp:284 ../share/ui/menus.ui:807
 msgid "_Ungroup"
 msgstr "_Απομαδοποίηση"
 
-#: ../src/ui/contextmenu.cpp:284
+#: ../src/ui/contextmenu.cpp:285
 msgid "Enter Group %1"
 msgstr "Είσοδος στην ομάδα %1"
 
-#: ../src/ui/contextmenu.cpp:288
+#: ../src/ui/contextmenu.cpp:289
 msgid "Group to Layer"
 msgstr "Ομάδα σε στρώση"
 
-#: ../src/ui/contextmenu.cpp:294
+#: ../src/ui/contextmenu.cpp:295
 msgid "_Pop Selection out of Group"
 msgstr "Ε_ξαγωγή επιλογής από την ομάδα"
 
-#: ../src/ui/contextmenu.cpp:301
+#: ../src/ui/contextmenu.cpp:302
 msgid "Set Cl_ip"
 msgstr "Ορισμός περι_κοπής"
 
-#: ../src/ui/contextmenu.cpp:304
+#: ../src/ui/contextmenu.cpp:305
 msgid "Release C_lip"
 msgstr "Απε_λευθέρωση περικοπής"
 
-#: ../src/ui/contextmenu.cpp:306 ../share/ui/menus.ui:834
+#: ../src/ui/contextmenu.cpp:307 ../share/ui/menus.ui:834
 msgid "Set Clip G_roup"
 msgstr "Ορισμός ο_μάδας αποκομμάτων"
 
-#: ../src/ui/contextmenu.cpp:309
+#: ../src/ui/contextmenu.cpp:310
 msgid "Set Mask"
 msgstr "Ορισμός μάσκας"
 
-#: ../src/ui/contextmenu.cpp:312
+#: ../src/ui/contextmenu.cpp:313
 msgid "Release Mask"
 msgstr "Απελευθέρωση μάσκας"
 
-#: ../src/ui/contextmenu.cpp:318
+#: ../src/ui/contextmenu.cpp:319
 msgid "Hide Selected Objects"
 msgstr "Απόκρυψη επιλεγμένων αντικειμένων"
 
-#: ../src/ui/contextmenu.cpp:319
+#: ../src/ui/contextmenu.cpp:320
 msgid "Lock Selected Objects"
 msgstr "Κλείδωμα επιλεγμένων αντικειμένων"
 
-#: ../src/ui/contextmenu.cpp:325
+#: ../src/ui/contextmenu.cpp:326
 msgid "_Open Link in Browser"
 msgstr "Ά_νοιγμα συνδέσμου στον περιηγητή"
 
-#: ../src/ui/contextmenu.cpp:326
+#: ../src/ui/contextmenu.cpp:327
 msgid "_Remove Link"
 msgstr "Διαγ_ραφή συνδέσμου"
 
-#: ../src/ui/contextmenu.cpp:335
+#: ../src/ui/contextmenu.cpp:336
 msgid "Unhide Objects Below Cursor"
 msgstr "Επανεμφάνιση αντικειμένων κάτω από το δρομέα"
 
-#: ../src/ui/contextmenu.cpp:338
+#: ../src/ui/contextmenu.cpp:339
 msgid "Unlock Objects Below Cursor"
 msgstr "Ξεκλείδωμα των αντικειμένων κάτω από το δρομέα"
 
-#: ../src/ui/contextmenu.cpp:345 ../share/ui/menus.ui:673
+#: ../src/ui/contextmenu.cpp:346 ../share/ui/menus.ui:673
 msgid "_Add Layer..."
 msgstr "_Προσθήκη στρώσης..."
 
-#: ../src/ui/contextmenu.cpp:346
+#: ../src/ui/contextmenu.cpp:347
 msgid "D_uplicate Layer"
 msgstr "_Διπλασιασμός στρώσης"
 
-#: ../src/ui/contextmenu.cpp:347
+#: ../src/ui/contextmenu.cpp:348
 msgid "_Delete Layer"
 msgstr "_Διαγραφή στρώσης"
 
-#: ../src/ui/contextmenu.cpp:348 ../share/ui/menus.ui:678
+#: ../src/ui/contextmenu.cpp:349 ../share/ui/menus.ui:678
 msgid "Re_name Layer..."
 msgstr "Μετο_νομασία στρώσης..."
 
-#: ../src/ui/contextmenu.cpp:349
+#: ../src/ui/contextmenu.cpp:350
 msgid "Layer to _Group"
 msgstr "Στρώση σε _ομάδα"
 
-#: ../src/ui/contextmenu.cpp:353 ../share/ui/menus.ui:735
+#: ../src/ui/contextmenu.cpp:354 ../share/ui/menus.ui:735
 msgid "_Raise Layer"
 msgstr "_Ανύψωση στρώσης"
 
-#: ../src/ui/contextmenu.cpp:354 ../share/ui/menus.ui:741
+#: ../src/ui/contextmenu.cpp:355 ../share/ui/menus.ui:741
 msgid "_Lower Layer"
 msgstr "_Βύθιση στρώσης"
 
-#: ../src/ui/contextmenu.cpp:358
+#: ../src/ui/contextmenu.cpp:359
 msgid "_Hide/Show Other Layers"
 msgstr "Α_πόκρυψη/Εμφάνιση άλλων στρώσεων"
 
-#: ../src/ui/contextmenu.cpp:359
+#: ../src/ui/contextmenu.cpp:360
 msgid "_Hide All Layers"
 msgstr "Απόκρυ_ψη όλων των στρώσεων"
 
-#: ../src/ui/contextmenu.cpp:360
+#: ../src/ui/contextmenu.cpp:361
 msgid "_Show All Layers"
 msgstr "Ε_μφάνιση όλων των στρώσεων"
 
-#: ../src/ui/contextmenu.cpp:364
+#: ../src/ui/contextmenu.cpp:365
 msgid "_Lock/Unlock Other Layers"
 msgstr "_Κλείδωμα/ξεκλείδωμα των άλλων στρώσεων"
 
-#: ../src/ui/contextmenu.cpp:365
+#: ../src/ui/contextmenu.cpp:366
 msgid "_Lock All Layers"
 msgstr "_Κλείδωμα όλων των στρώσεων"
 
-#: ../src/ui/contextmenu.cpp:366
+#: ../src/ui/contextmenu.cpp:367
 msgid "_Unlock All Layers"
 msgstr "_Ξεκλείδωμα όλων των στρώσεων"
 
-#: ../src/ui/contextmenu.cpp:414
+#: ../src/ui/contextmenu.cpp:415
 #, fuzzy
 #| msgid "Unhid objects"
 msgctxt "Undo"
 msgid "Unhid objects"
 msgstr "Επανεμφάνιση αντικειμένων"
 
-#: ../src/ui/contextmenu.cpp:414
+#: ../src/ui/contextmenu.cpp:415
 #, fuzzy
 #| msgid "Unlocked objects"
 msgctxt "Undo"
@@ -27951,240 +27978,240 @@ msgstr "Παράθυρο διαλόγου"
 #
 # #-#-#-#-#  anjuta-extras.master.el.po (anjuta.HEAD)  #-#-#-#-#
 #
-#: ../src/ui/dialog/document-properties.cpp:134
+#: ../src/ui/dialog/document-properties.cpp:135
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1451
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1567
 msgid "_Remove"
 msgstr "Α_φαίρεση"
 
-#: ../src/ui/dialog/document-properties.cpp:172
+#: ../src/ui/dialog/document-properties.cpp:173
 msgid "Show _guides"
 msgstr "Εμφάνιση οδη_γών"
 
-#: ../src/ui/dialog/document-properties.cpp:172
+#: ../src/ui/dialog/document-properties.cpp:173
 msgid "Show or hide guides"
 msgstr "Εμφάνιση ή απόκρυψη των οδηγών"
 
-#: ../src/ui/dialog/document-properties.cpp:173
+#: ../src/ui/dialog/document-properties.cpp:174
 msgid "Lock all guides"
 msgstr "Κλείδωμα όλων των οδηγών"
 
-#: ../src/ui/dialog/document-properties.cpp:174
+#: ../src/ui/dialog/document-properties.cpp:175
 msgid "Guide co_lor:"
 msgstr "Χ_ρώμα οδηγού:"
 
-#: ../src/ui/dialog/document-properties.cpp:174
+#: ../src/ui/dialog/document-properties.cpp:175
 msgid "Guideline color"
 msgstr "Χρώμα γραμμής οδηγού"
 
-#: ../src/ui/dialog/document-properties.cpp:174
+#: ../src/ui/dialog/document-properties.cpp:175
 msgid "Color of guidelines"
 msgstr "Χρώμα γραμμών οδηγού"
 
-#: ../src/ui/dialog/document-properties.cpp:175
+#: ../src/ui/dialog/document-properties.cpp:176
 msgid "_Highlight color:"
 msgstr "Χρώμα επισήμανσ_ης:"
 
-#: ../src/ui/dialog/document-properties.cpp:175
+#: ../src/ui/dialog/document-properties.cpp:176
 msgid "Highlighted guideline color"
 msgstr "Χρώμα τονισμένης γραμμής οδηγού"
 
-#: ../src/ui/dialog/document-properties.cpp:176
+#: ../src/ui/dialog/document-properties.cpp:177
 msgid "Color of a guideline when it is under mouse"
 msgstr "Χρώμα της γραμμής οδηγού όταν είναι κάτω από το ποντίκι"
 
-#: ../src/ui/dialog/document-properties.cpp:177
+#: ../src/ui/dialog/document-properties.cpp:178
 msgid "Create guides around the current page"
 msgstr "Δημιουργία οδηγών γύρω από την τρέχουσα σελίδα"
 
-#: ../src/ui/dialog/document-properties.cpp:178
+#: ../src/ui/dialog/document-properties.cpp:179
 msgid "Delete all guides"
 msgstr "Διαγραφή όλων των οδηγών"
 
-#: ../src/ui/dialog/document-properties.cpp:191
+#: ../src/ui/dialog/document-properties.cpp:192
 #: ../share/ui/page-properties.glade:684
 msgid "Display"
 msgstr "Απεικόνιση"
 
-#: ../src/ui/dialog/document-properties.cpp:192 ../share/ui/toolbar-snap.ui:781
+#: ../src/ui/dialog/document-properties.cpp:193 ../share/ui/toolbar-snap.ui:781
 msgid "Guides"
 msgstr "Οδηγοί"
 
-#: ../src/ui/dialog/document-properties.cpp:195
+#: ../src/ui/dialog/document-properties.cpp:196
 msgid "Scripting"
 msgstr "Σενάρια"
 
-#: ../src/ui/dialog/document-properties.cpp:196
+#: ../src/ui/dialog/document-properties.cpp:197
 #: ../src/ui/dialog/document-resources.cpp:942
 #: ../share/ui/dialog-document-resources.glade:67
 msgid "Metadata"
 msgstr "Μεταδεδομένα"
 
-#: ../src/ui/dialog/document-properties.cpp:197
+#: ../src/ui/dialog/document-properties.cpp:198
 #: ../src/ui/dialog/document-resources.cpp:941
 #: ../share/ui/inkscape-about.glade:189
 msgid "License"
 msgstr "Άδεια χρήσης"
 
-#: ../src/ui/dialog/document-properties.cpp:311
-#: ../src/ui/toolbar/page-toolbar.cpp:389
+#: ../src/ui/dialog/document-properties.cpp:312
+#: ../src/ui/toolbar/page-toolbar.cpp:390
 #, fuzzy
 #| msgid "Set page size"
 msgctxt "Undo"
 msgid "Set page size"
 msgstr "Ορισμός μεγέθους σελίδας"
 
-#: ../src/ui/dialog/document-properties.cpp:322
+#: ../src/ui/dialog/document-properties.cpp:323
 #, fuzzy
 #| msgid "Set viewbox position"
 msgctxt "Undo"
 msgid "Set viewbox position"
 msgstr "Ορισμός θέσης πλαισίου προβολής"
 
-#: ../src/ui/dialog/document-properties.cpp:334
+#: ../src/ui/dialog/document-properties.cpp:335
 #, fuzzy
 #| msgid "Set viewbox size"
 msgctxt "Undo"
 msgid "Set viewbox size"
 msgstr "Ορισμός μεγέθους πλαισίου προβολής"
 
-#: ../src/ui/dialog/document-properties.cpp:386
+#: ../src/ui/dialog/document-properties.cpp:387
 #, fuzzy
 #| msgid "Set page scale"
 msgctxt "Undo"
 msgid "Set page scale"
 msgstr "Ορισμός κλίμακας σελίδας"
 
-#: ../src/ui/dialog/document-properties.cpp:466
+#: ../src/ui/dialog/document-properties.cpp:467
 #, fuzzy
 #| msgid "Desk color"
 msgctxt "Undo"
 msgid "Desk color"
 msgstr "Χρώμα επιφάνειας"
 
-#: ../src/ui/dialog/document-properties.cpp:469
+#: ../src/ui/dialog/document-properties.cpp:470
 #, fuzzy
 #| msgid "Background color"
 msgctxt "Undo"
 msgid "Background color"
 msgstr "Χρώμα υπόβαθρου"
 
-#: ../src/ui/dialog/document-properties.cpp:472
+#: ../src/ui/dialog/document-properties.cpp:473
 #, fuzzy
 #| msgid "Border color"
 msgctxt "Undo"
 msgid "Border color"
 msgstr "Χρώμα περιγράμματος"
 
-#: ../src/ui/dialog/document-properties.cpp:515
+#: ../src/ui/dialog/document-properties.cpp:516
 #, fuzzy
 #| msgid "Toggle checkerboard"
 msgctxt "Undo"
 msgid "Toggle checkerboard"
 msgstr "Εναλλαγή σκακιέρας"
 
-#: ../src/ui/dialog/document-properties.cpp:518
+#: ../src/ui/dialog/document-properties.cpp:519
 #, fuzzy
 #| msgid "Toggle page border"
 msgctxt "Undo"
 msgid "Toggle page border"
 msgstr "Εναλλαγή περιγράμματος σελίδας"
 
-#: ../src/ui/dialog/document-properties.cpp:521
+#: ../src/ui/dialog/document-properties.cpp:522
 #, fuzzy
 #| msgid "Toggle border on top"
 msgctxt "Undo"
 msgid "Toggle border on top"
 msgstr "Εναλλαγή περιγράμματος στην κορυφή"
 
-#: ../src/ui/dialog/document-properties.cpp:524
+#: ../src/ui/dialog/document-properties.cpp:525
 #, fuzzy
 #| msgid "Toggle page shadow"
 msgctxt "Undo"
 msgid "Toggle page shadow"
 msgstr "Εναλλαγή σκιάς σελίδας"
 
-#: ../src/ui/dialog/document-properties.cpp:527
+#: ../src/ui/dialog/document-properties.cpp:528
 #, fuzzy
 #| msgid "Toggle anti-aliasing"
 msgctxt "Undo"
 msgid "Toggle anti-aliasing"
 msgstr "Εναλλαγή εξομάλυνσης"
 
-#: ../src/ui/dialog/document-properties.cpp:530
+#: ../src/ui/dialog/document-properties.cpp:531
 #, fuzzy
 #| msgid "Toggle clip to page mode"
 msgctxt "Undo"
 msgid "Toggle clip to page mode"
 msgstr "Εναλλαγή αποκόμματος σε λειτουργία σελίδας"
 
-#: ../src/ui/dialog/document-properties.cpp:533
+#: ../src/ui/dialog/document-properties.cpp:534
 #, fuzzy
 #| msgid "Toggle page label style"
 msgctxt "Undo"
 msgid "Toggle page label style"
 msgstr "Εναλλαγή τεχνοτροπίας ετικέτας σελίδας"
 
-#: ../src/ui/dialog/document-properties.cpp:536
+#: ../src/ui/dialog/document-properties.cpp:537
 msgctxt "Undo"
 msgid "Toggle system coordinate Y axis orientation"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:539
+#: ../src/ui/dialog/document-properties.cpp:540
 msgctxt "Undo"
 msgid "Toggle system coordinate origin correction"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:574
+#: ../src/ui/dialog/document-properties.cpp:575
 msgid "<b>Guides</b>"
 msgstr "<b>Οδηγοί</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:687
+#: ../src/ui/dialog/document-properties.cpp:688
 #, fuzzy
 #| msgid "Link Color Profile"
 msgctxt "Undo"
 msgid "Link Color Profile"
 msgstr "Σύνδεση χρωματικών κατατομών"
 
-#: ../src/ui/dialog/document-properties.cpp:737
+#: ../src/ui/dialog/document-properties.cpp:738
 #, fuzzy
 #| msgid "Remove linked color profile"
 msgctxt "Undo"
 msgid "Remove linked color profile"
 msgstr "Αφαίρεση συνδεμένης χρωματικής κατατομής"
 
-#: ../src/ui/dialog/document-properties.cpp:755
+#: ../src/ui/dialog/document-properties.cpp:756
 msgid "<b>Linked Color Profiles:</b>"
 msgstr "<b>Συνδεμένες χρωματικές κατατομές</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:757
+#: ../src/ui/dialog/document-properties.cpp:758
 msgid "<b>Available Color Profiles:</b>"
 msgstr "<b>Διαθέσιμες χρωματικές κατατομές:</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:759
+#: ../src/ui/dialog/document-properties.cpp:760
 msgid "Unlink Profile"
 msgstr "Αποσύνδεση κατατομής"
 
-#: ../src/ui/dialog/document-properties.cpp:811
+#: ../src/ui/dialog/document-properties.cpp:812
 msgid "Profile Name"
 msgstr "Όνομα κατατομής"
 
 #
-#: ../src/ui/dialog/document-properties.cpp:834
+#: ../src/ui/dialog/document-properties.cpp:835
 msgid "External scripts"
 msgstr "Εξωτερικά σενάρια"
 
-#: ../src/ui/dialog/document-properties.cpp:835
+#: ../src/ui/dialog/document-properties.cpp:836
 msgid "Embedded scripts"
 msgstr "Ενσωματωμένα σενάρια"
 
 # #-#-#-#-#  pitivi.master.el.po (el)  #-#-#-#-#
 # #-#-#-#-#  bug-buddy.gnome-2-14.el.po (el)  #-#-#-#-#
-#: ../src/ui/dialog/document-properties.cpp:839
+#: ../src/ui/dialog/document-properties.cpp:840
 msgid "<b>External script files:</b>"
 msgstr "<b>Εξωτερικά αρχεία σεναρίων:</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:841
+#: ../src/ui/dialog/document-properties.cpp:842
 msgid "Add the current file name or browse for a file"
 msgstr "Προσθέστε το τρέχον όνομα αρχείου ή περιηγητή για ένα αρχείο"
 
@@ -28196,140 +28223,140 @@ msgstr "Προσθέστε το τρέχον όνομα αρχείου ή περ
 #
 # #-#-#-#-#  anjuta-extras.master.el.po (anjuta.HEAD)  #-#-#-#-#
 #
-#: ../src/ui/dialog/document-properties.cpp:844
-#: ../src/ui/dialog/document-properties.cpp:900
+#: ../src/ui/dialog/document-properties.cpp:845
+#: ../src/ui/dialog/document-properties.cpp:901
 msgid "Remove"
 msgstr "Αφαίρεση"
 
 # #-#-#-#-#  pitivi.master.el.po (el)  #-#-#-#-#
 # #-#-#-#-#  bug-buddy.gnome-2-14.el.po (el)  #-#-#-#-#
-#: ../src/ui/dialog/document-properties.cpp:895
+#: ../src/ui/dialog/document-properties.cpp:896
 msgid "<b>Embedded script files:</b>"
 msgstr "<b>Ενσωματωμένα αρχεία σεναρίων:</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:939
+#: ../src/ui/dialog/document-properties.cpp:940
 msgid "Script ID"
 msgstr "Αναγνωριστικό σεναρίου"
 
 #
-#: ../src/ui/dialog/document-properties.cpp:945
+#: ../src/ui/dialog/document-properties.cpp:946
 msgid "<b>Content:</b>"
 msgstr "<b>Περιεχόμενο:</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:1009
+#: ../src/ui/dialog/document-properties.cpp:1010
 msgid "<b>Dublin Core Entities</b>"
 msgstr "<b>Dublin Core Entities</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:1037
+#: ../src/ui/dialog/document-properties.cpp:1038
 msgid "_Save as default"
 msgstr "_Αποθήκευση ως προεπιλογή"
 
-#: ../src/ui/dialog/document-properties.cpp:1038
+#: ../src/ui/dialog/document-properties.cpp:1039
 msgid "Save this metadata as the default metadata"
 msgstr "Αποθήκευση αυτών των μεταδεδομένων ως τα προεπιλεγμένα μεταδεδομένα"
 
-#: ../src/ui/dialog/document-properties.cpp:1039
+#: ../src/ui/dialog/document-properties.cpp:1040
 msgid "Use _default"
 msgstr "Χρήση _προεπιλογής"
 
-#: ../src/ui/dialog/document-properties.cpp:1040
+#: ../src/ui/dialog/document-properties.cpp:1041
 msgid "Use the previously saved default metadata here"
 msgstr "Χρήση της προηγούμενης αποθηκευμένης προεπιλογής μεταδεδομένων εδώ"
 
-#: ../src/ui/dialog/document-properties.cpp:1054
+#: ../src/ui/dialog/document-properties.cpp:1055
 msgid "<b>License</b>"
 msgstr "<b>Άδεια Χρήσης</b>"
 
 #
-#: ../src/ui/dialog/document-properties.cpp:1089
+#: ../src/ui/dialog/document-properties.cpp:1090
 #, fuzzy
 #| msgid "Add external script..."
 msgctxt "Undo"
 msgid "Add external script..."
 msgstr "Προσθήκη εξωτερικού σεναρίου..."
 
-#: ../src/ui/dialog/document-properties.cpp:1103
+#: ../src/ui/dialog/document-properties.cpp:1104
 msgid "JavaScript Files"
 msgstr "Αρχεία JavaScript"
 
-#: ../src/ui/dialog/document-properties.cpp:1107
+#: ../src/ui/dialog/document-properties.cpp:1108
 msgid "Select a script to load"
 msgstr "Επιλογή ενός σεναρίου για φόρτωση"
 
 #
-#: ../src/ui/dialog/document-properties.cpp:1130
+#: ../src/ui/dialog/document-properties.cpp:1131
 #, fuzzy
 #| msgid "Add embedded script..."
 msgctxt "Undo"
 msgid "Add embedded script..."
 msgstr "Προσθήκη ενσωματωμένου σεναρίου..."
 
-#: ../src/ui/dialog/document-properties.cpp:1162
+#: ../src/ui/dialog/document-properties.cpp:1163
 #, fuzzy
 #| msgid "Remove external script"
 msgctxt "Undo"
 msgid "Remove external script"
 msgstr "Αφαίρεση εξωτερικού σεναρίου"
 
-#: ../src/ui/dialog/document-properties.cpp:1190
+#: ../src/ui/dialog/document-properties.cpp:1191
 #, fuzzy
 #| msgid "Remove embedded script"
 msgctxt "Undo"
 msgid "Remove embedded script"
 msgstr "Αφαίρεση ενσωματωμένου σεναρίου"
 
-#: ../src/ui/dialog/document-properties.cpp:1287
+#: ../src/ui/dialog/document-properties.cpp:1288
 #, fuzzy
 #| msgid "Edit embedded script"
 msgctxt "Undo"
 msgid "Edit embedded script"
 msgstr "Επεξεργασία ενσωματωμένου σεναρίου"
 
-#: ../src/ui/dialog/document-properties.cpp:1399
+#: ../src/ui/dialog/document-properties.cpp:1400
 #, fuzzy
 #| msgid "Save Grid"
 msgid "New Grid"
 msgstr "Αποθήκευση Πλέγματος"
 
-#: ../src/ui/dialog/document-properties.cpp:1410
+#: ../src/ui/dialog/document-properties.cpp:1411
 #, fuzzy
 #| msgid "there was no name defined for it."
 msgid "There are no grids defined."
 msgstr "Χωρίς όνομα που ορίστηκε για αυτό."
 
-#: ../src/ui/dialog/document-properties.cpp:1624
+#: ../src/ui/dialog/document-properties.cpp:1625
 #, fuzzy
 #| msgid "Create new grid"
 msgctxt "Undo"
 msgid "Create new grid"
 msgstr "Δημιουργία νέου πλέγματος"
 
-#: ../src/ui/dialog/document-properties.cpp:1659
+#: ../src/ui/dialog/document-properties.cpp:1660
 msgctxt "Grid"
 msgid "Rectangular"
 msgstr "Ορθογώνιο"
 
-#: ../src/ui/dialog/document-properties.cpp:1660
+#: ../src/ui/dialog/document-properties.cpp:1661
 msgctxt "Grid"
 msgid "Axonometric"
 msgstr "Αξονομετρικό"
 
-#: ../src/ui/dialog/document-properties.cpp:1661
+#: ../src/ui/dialog/document-properties.cpp:1662
 msgctxt "Grid"
 msgid "Modular"
 msgstr "Αρθρωτός"
 
 #
 # File: ../src/display/canvas-grid.cpp, line: 306
-#: ../src/ui/dialog/document-properties.cpp:1686
+#: ../src/ui/dialog/document-properties.cpp:1687
 msgid "Makes the grid available for working with on the canvas."
 msgstr "Καθιστά το πλέγμα διαθέσιμο για εργασία στον καμβά."
 
-#: ../src/ui/dialog/document-properties.cpp:1690
+#: ../src/ui/dialog/document-properties.cpp:1691
 msgid "Snap to visible _grid lines only"
 msgstr "Προσκόλληση μόνο σε γραμμές ορατού πλέ_γματος"
 
-#: ../src/ui/dialog/document-properties.cpp:1691
+#: ../src/ui/dialog/document-properties.cpp:1692
 msgid ""
 "When zoomed out, not all grid lines will be displayed. Only the visible ones "
 "will be snapped to"
@@ -28337,7 +28364,7 @@ msgstr ""
 "Όταν αποεστιάζεται, δεν εμφανίζονται όλες οι γραμμές πλέγματος. Μόνο οι "
 "ορατές γραμμές προσκολλώνται σε"
 
-#: ../src/ui/dialog/document-properties.cpp:1695
+#: ../src/ui/dialog/document-properties.cpp:1696
 msgid ""
 "Determines whether the grid is displayed or not. Objects are still snapped "
 "to invisible grids."
@@ -28345,25 +28372,25 @@ msgstr ""
 "Προσδιορίζει εάν το πλέγμα εμφανίζεται ή όχι. Τα αντικείμενα είναι ακόμα "
 "προσκολλημένα σε αόρατα πλέγματα."
 
-#: ../src/ui/dialog/document-properties.cpp:1711
+#: ../src/ui/dialog/document-properties.cpp:1712
 msgid "_Show dots instead of lines"
 msgstr "_Προβολή κουκκίδων αντί για γραμμές"
 
-#: ../src/ui/dialog/document-properties.cpp:1711
+#: ../src/ui/dialog/document-properties.cpp:1712
 msgid "If set, displays dots at gridpoints instead of gridlines"
 msgstr ""
 "Εάν οριστεί, εμφανίζει κουκκίδες στα σημεία του πλέγματος αντί για γραμμές "
 "πλέγματος"
 
-#: ../src/ui/dialog/document-properties.cpp:1715
+#: ../src/ui/dialog/document-properties.cpp:1716
 msgid "Align to page:"
 msgstr "Στοίχιση στη σελίδα:"
 
-#: ../src/ui/dialog/document-properties.cpp:1726
+#: ../src/ui/dialog/document-properties.cpp:1727
 msgid "Set angle from aspect ratio:"
 msgstr "Ορισμός γωνίας από την αναλογία διαστάσεων:"
 
-#: ../src/ui/dialog/document-properties.cpp:1736
+#: ../src/ui/dialog/document-properties.cpp:1737
 #: ../share/ui/object-properties.ui:94
 msgid "Set"
 msgstr "Ορισμός"
@@ -28371,7 +28398,7 @@ msgstr "Ορισμός"
 #. TRANSLATORS: Axonometric grid looks like a pattern of parallelograms. Their width to height proportions
 #. can be manipulated by changing angles in the axonometric grid. This DX/DY ratio does just that.
 #. Pressing "Set" button will calculate grid angles to produce parallelograms with requested widh to height ratio.
-#: ../src/ui/dialog/document-properties.cpp:1743
+#: ../src/ui/dialog/document-properties.cpp:1744
 msgid ""
 "Automatically calculate angles from width to height ratio\n"
 "of a single grid parallelogram"
@@ -28379,220 +28406,220 @@ msgstr ""
 "Αυτόματος υπολογισμός γωνιών από το λόγο πλάτος προς ύψος\n"
 "ενός μεμονωμένου παραλληλογράμμου πλέγματος"
 
-#: ../src/ui/dialog/document-properties.cpp:1778
+#: ../src/ui/dialog/document-properties.cpp:1779
 msgid "Grid _units:"
 msgstr "Μονά_δες πλέγματος:"
 
-#: ../src/ui/dialog/document-properties.cpp:1780
+#: ../src/ui/dialog/document-properties.cpp:1781
 msgid "_Origin X:"
 msgstr "Αρ_χικό Χ:"
 
-#: ../src/ui/dialog/document-properties.cpp:1780
+#: ../src/ui/dialog/document-properties.cpp:1781
 #: ../src/ui/dialog/inkscape-preferences.cpp:2219
 #: ../src/ui/dialog/inkscape-preferences.cpp:2234
 #: ../src/ui/dialog/inkscape-preferences.cpp:2266
 msgid "X coordinate of grid origin"
 msgstr "Συντεταγμένη X αρχικού πλέγματος"
 
-#: ../src/ui/dialog/document-properties.cpp:1783
+#: ../src/ui/dialog/document-properties.cpp:1784
 msgid "O_rigin Y:"
 msgstr "Α_ρχικό Υ:"
 
-#: ../src/ui/dialog/document-properties.cpp:1783
+#: ../src/ui/dialog/document-properties.cpp:1784
 #: ../src/ui/dialog/inkscape-preferences.cpp:2220
 #: ../src/ui/dialog/inkscape-preferences.cpp:2235
 #: ../src/ui/dialog/inkscape-preferences.cpp:2267
 msgid "Y coordinate of grid origin"
 msgstr "Συντεταγμένη Y του αρχικού πλέγματος"
 
-#: ../src/ui/dialog/document-properties.cpp:1786
-#: ../src/ui/dialog/document-properties.cpp:2046
+#: ../src/ui/dialog/document-properties.cpp:1787
+#: ../src/ui/dialog/document-properties.cpp:2058
 #: ../src/ui/dialog/inkscape-preferences.cpp:2221
 msgid "Distance between vertical grid lines"
 msgstr "Απόσταση μεταξύ γραμμών κάθετου πλέγματος"
 
-#: ../src/ui/dialog/document-properties.cpp:1789
-#: ../src/ui/dialog/document-properties.cpp:2048
+#: ../src/ui/dialog/document-properties.cpp:1790
+#: ../src/ui/dialog/document-properties.cpp:2060
 #: ../src/ui/dialog/inkscape-preferences.cpp:2222
 msgid "Distance between horizontal grid lines"
 msgstr "Απόσταση μεταξύ γραμμών οριζόντιου πλέγματος"
 
-#: ../src/ui/dialog/document-properties.cpp:1793
+#: ../src/ui/dialog/document-properties.cpp:1794
 msgid "Gap _X:"
 msgstr "Κενό _Χ:"
 
-#: ../src/ui/dialog/document-properties.cpp:1793
+#: ../src/ui/dialog/document-properties.cpp:1794
 #: ../src/ui/dialog/inkscape-preferences.cpp:2270
 msgid "Horizontal distance between blocks"
 msgstr "Οριζόντια απόσταση μεταξύ μπλοκ"
 
-#: ../src/ui/dialog/document-properties.cpp:1796
+#: ../src/ui/dialog/document-properties.cpp:1797
 msgid "Gap _Y:"
 msgstr "Κενό _Υ:"
 
-#: ../src/ui/dialog/document-properties.cpp:1796
+#: ../src/ui/dialog/document-properties.cpp:1797
 #: ../src/ui/dialog/inkscape-preferences.cpp:2271
 msgid "Vertical distance between blocks"
 msgstr "Κάθετη απόσταση μεταξύ μπλοκ"
 
-#: ../src/ui/dialog/document-properties.cpp:1799
+#: ../src/ui/dialog/document-properties.cpp:1800
 msgid "_Margin X:"
 msgstr "_Περιθώριο X:"
 
-#: ../src/ui/dialog/document-properties.cpp:1799
+#: ../src/ui/dialog/document-properties.cpp:1800
 #: ../src/ui/dialog/inkscape-preferences.cpp:2272
 msgid "Right and left margins"
 msgstr "Δεξιά και αριστερά περιθώρια"
 
-#: ../src/ui/dialog/document-properties.cpp:1802
+#: ../src/ui/dialog/document-properties.cpp:1803
 msgid "M_argin Y:"
 msgstr "Περι_θώριο Y:"
 
-#: ../src/ui/dialog/document-properties.cpp:1802
+#: ../src/ui/dialog/document-properties.cpp:1803
 #: ../src/ui/dialog/inkscape-preferences.cpp:2273
 msgid "Top and bottom margins"
 msgstr "Άνω και κάτω περιθώρια"
 
-#: ../src/ui/dialog/document-properties.cpp:1806
+#: ../src/ui/dialog/document-properties.cpp:1807
 #, fuzzy
 #| msgid "An_gle X:"
 msgid "An_gle of X:"
 msgstr "Γ_ωνία X:"
 
 #
-#: ../src/ui/dialog/document-properties.cpp:1806
+#: ../src/ui/dialog/document-properties.cpp:1807
 #: ../src/ui/dialog/inkscape-preferences.cpp:2242
 #, fuzzy
 #| msgid "Angle of perspective lines in x-direction"
 msgid "Angle of x-axis relative to horizontal direction"
 msgstr "Γωνία προοπτικών γραμμών στην κατεύθυνση x"
 
-#: ../src/ui/dialog/document-properties.cpp:1808
+#: ../src/ui/dialog/document-properties.cpp:1809
 #, fuzzy
 #| msgid "Ang_le Z:"
 msgid "Ang_le of Z:"
 msgstr "Γω_νία Z:"
 
 #
-#: ../src/ui/dialog/document-properties.cpp:1808
+#: ../src/ui/dialog/document-properties.cpp:1809
 #: ../src/ui/dialog/inkscape-preferences.cpp:2244
 #, fuzzy
 #| msgid "Angle of perspective lines in x-direction"
 msgid "Angle of z-axis relative to horizontal direction"
 msgstr "Γωνία προοπτικών γραμμών στην κατεύθυνση x"
 
-#: ../src/ui/dialog/document-properties.cpp:1810
+#: ../src/ui/dialog/document-properties.cpp:1811
 #: ../src/ui/dialog/inkscape-preferences.cpp:2246
 msgid ""
 "If set, y-axis will be vertical. Otherwise, it will be calculated from x and "
 "z angles."
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1813
+#: ../src/ui/dialog/document-properties.cpp:1814
 #, fuzzy
 #| msgid "Grid line color"
 msgid "Grid color"
 msgstr "Χρώμα γραμμής πλέγματος"
 
-#: ../src/ui/dialog/document-properties.cpp:1814
+#: ../src/ui/dialog/document-properties.cpp:1815
 #, fuzzy
 #| msgid "Color of the minor grid lines"
 msgid "Color of the grid lines"
 msgstr "Χρώμα των δευτερευουσών γραμμών του πλέγματος"
 
-#: ../src/ui/dialog/document-properties.cpp:1828
+#: ../src/ui/dialog/document-properties.cpp:1829
 msgid "Major grid line e_very:"
 msgstr "Κύρια γραμμή πλέγματος _κάθε:"
 
-#: ../src/ui/dialog/document-properties.cpp:1828
+#: ../src/ui/dialog/document-properties.cpp:1829
 msgid "Number of lines"
 msgstr "Αριθμός γραμμών"
 
-#: ../src/ui/dialog/document-properties.cpp:1832
+#: ../src/ui/dialog/document-properties.cpp:1833
 #, fuzzy
 #| msgid "Change grid units"
 msgctxt "Undo"
 msgid "Change grid units"
 msgstr "Αλλαγή μονάδων πλέγματος"
 
-#: ../src/ui/dialog/document-properties.cpp:1833
 #: ../src/ui/dialog/document-properties.cpp:1834
 #: ../src/ui/dialog/document-properties.cpp:1835
-#: ../src/ui/dialog/document-properties.cpp:1839
+#: ../src/ui/dialog/document-properties.cpp:1836
+#: ../src/ui/dialog/document-properties.cpp:1840
 #, fuzzy
 #| msgid "Change grid dimensions"
 msgctxt "Undo"
 msgid "Change grid dimensions"
 msgstr "Αλλαγή διαστάσεων πλέγματος"
 
-#: ../src/ui/dialog/document-properties.cpp:1836
+#: ../src/ui/dialog/document-properties.cpp:1837
 #, fuzzy
 #| msgid "Change grid color"
 msgctxt "Undo"
 msgid "Change grid color"
 msgstr "Αλλαγή χρώματος πλέγματος"
 
-#: ../src/ui/dialog/document-properties.cpp:1837
+#: ../src/ui/dialog/document-properties.cpp:1838
 #, fuzzy
 #| msgid "Change grid number of lines"
 msgctxt "Undo"
 msgid "Change grid number of lines"
 msgstr "Αλλαγή αριθμού γραμμών πλέγματος"
 
-#: ../src/ui/dialog/document-properties.cpp:1855
+#: ../src/ui/dialog/document-properties.cpp:1856
 #, fuzzy
 #| msgid "Swap operands"
 msgid "Swap axes"
 msgstr "Εναλλαγή τελεστέων"
 
-#: ../src/ui/dialog/document-properties.cpp:1856
+#: ../src/ui/dialog/document-properties.cpp:1857
 #, fuzzy
 #| msgid "Axonometric Grid"
 msgid "Swap axonometric grid axes"
 msgstr "Αξονομετρικό πλέγμα"
 
-#: ../src/ui/dialog/document-properties.cpp:1889
+#: ../src/ui/dialog/document-properties.cpp:1890
 #, fuzzy
 #| msgid "Delete guide"
 msgid "Delete this grid"
 msgstr "Διαγραφή οδηγού"
 
-#: ../src/ui/dialog/document-properties.cpp:1893
+#: ../src/ui/dialog/document-properties.cpp:1894
 #, fuzzy
 #| msgid "Remove grid"
 msgctxt "Undo"
 msgid "Remove grid"
 msgstr "Αφαίρεση πλέγματος"
 
-#: ../src/ui/dialog/document-properties.cpp:1909
+#: ../src/ui/dialog/document-properties.cpp:1910
 #, fuzzy
 #| msgid "Align"
 msgctxt "popup-align-grid-origin"
 msgid "Align"
 msgstr "Ευθυγράμμιση"
 
-#: ../src/ui/dialog/document-properties.cpp:1910
+#: ../src/ui/dialog/document-properties.cpp:1911
 msgid "Align grid origin relative to active page."
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1942
+#: ../src/ui/dialog/document-properties.cpp:1943
 #, fuzzy
 #| msgid "Change node type"
 msgid "Change to a different grid type."
 msgstr "Αλλαγή τύπου κόμβου"
 
-#: ../src/ui/dialog/document-properties.cpp:2045
+#: ../src/ui/dialog/document-properties.cpp:2057
 msgid "Block _width:"
 msgstr "Πλάτος _μπλοκ:"
 
 # #-#-#-#-#  gtkhtml.master.el.po (gtkhtml.HEAD)  #-#-#-#-#
 #
 # # NOTE: (see previous note)
-#: ../src/ui/dialog/document-properties.cpp:2045
+#: ../src/ui/dialog/document-properties.cpp:2057
 msgid "Spacing _X:"
 msgstr "Διάκενο _Χ:"
 
-#: ../src/ui/dialog/document-properties.cpp:2046
+#: ../src/ui/dialog/document-properties.cpp:2058
 #: ../src/ui/dialog/inkscape-preferences.cpp:2268
 msgid "Width of grid modules"
 msgstr "Πλάτος των ενοτήτων πλέγματος"
@@ -28600,24 +28627,24 @@ msgstr "Πλάτος των ενοτήτων πλέγματος"
 # #-#-#-#-#  gtkhtml.master.el.po (gtkhtml.HEAD)  #-#-#-#-#
 #
 # # NOTE: (see previous note)
-#: ../src/ui/dialog/document-properties.cpp:2047
+#: ../src/ui/dialog/document-properties.cpp:2059
 msgid "Spacing _Y:"
 msgstr "Διάκενο_Υ:"
 
-#: ../src/ui/dialog/document-properties.cpp:2051
+#: ../src/ui/dialog/document-properties.cpp:2063
 msgid "_Height:"
 msgstr "Ύ_ψος:"
 
-#: ../src/ui/dialog/document-properties.cpp:2052
+#: ../src/ui/dialog/document-properties.cpp:2064
 #: ../src/ui/dialog/inkscape-preferences.cpp:2237
 msgid "Height of grid cell, vertical distance between grid intersections"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:2055
+#: ../src/ui/dialog/document-properties.cpp:2067
 msgid "Block _height:"
 msgstr "Ύ_ψος μπλοκ:"
 
-#: ../src/ui/dialog/document-properties.cpp:2056
+#: ../src/ui/dialog/document-properties.cpp:2068
 #: ../src/ui/dialog/inkscape-preferences.cpp:2269
 msgid "Height of grid modules"
 msgstr "Ύψος των αρθρωμάτων πλέγματος"
@@ -29393,7 +29420,7 @@ msgstr "Πηγή νέου φωτός"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1447
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1566
-#: ../src/ui/dialog/guides.cpp:298 ../src/ui/dialog/transformation.cpp:78
+#: ../src/ui/dialog/guides.cpp:300 ../src/ui/dialog/transformation.cpp:80
 msgid "_Duplicate"
 msgstr "Διπλ_ασιασμός"
 
@@ -30526,70 +30553,70 @@ msgstr "Πρ_οσαρμογή στο πλαίσιο επιλογής"
 msgid "_Set spacing:"
 msgstr "_Ορισμός διάκενου:"
 
-#: ../src/ui/dialog/guides.cpp:39
+#: ../src/ui/dialog/guides.cpp:41
 msgid "Lo_cked"
 msgstr "Κ_λειδωμένο"
 
-#: ../src/ui/dialog/guides.cpp:40
+#: ../src/ui/dialog/guides.cpp:42
 msgid "Rela_tive change"
 msgstr "Σχε_τική μεταβολή"
 
-#: ../src/ui/dialog/guides.cpp:41
+#: ../src/ui/dialog/guides.cpp:43
 msgctxt "Guides"
 msgid "_X:"
 msgstr "_Χ:"
 
-#: ../src/ui/dialog/guides.cpp:42
+#: ../src/ui/dialog/guides.cpp:44
 msgctxt "Guides"
 msgid "_Y:"
 msgstr "_Υ:"
 
-#: ../src/ui/dialog/guides.cpp:43
+#: ../src/ui/dialog/guides.cpp:45
 msgid "_Label:"
 msgstr "_Ετικέτα:"
 
-#: ../src/ui/dialog/guides.cpp:43
+#: ../src/ui/dialog/guides.cpp:45
 msgid "Optionally give this guideline a name"
 msgstr "Προαιρετική ονομασία μιας γραμμής οδηγού"
 
-#: ../src/ui/dialog/guides.cpp:44
+#: ../src/ui/dialog/guides.cpp:46
 msgid "_Angle:"
 msgstr "Γωνί_α:"
 
-#: ../src/ui/dialog/guides.cpp:48
+#: ../src/ui/dialog/guides.cpp:50
 msgid "Lock the movement of guides"
 msgstr "Κλείδωμα της κίνησης των οδηγών"
 
-#: ../src/ui/dialog/guides.cpp:50
+#: ../src/ui/dialog/guides.cpp:52
 msgid "Move and/or rotate the guide relative to current settings"
 msgstr ""
 "Μετακίνηση και/ή περιστροφή του οδηγού σχετικά με τις τρέχουσες ρυθμίσεις"
 
 #
-#: ../src/ui/dialog/guides.cpp:96
+#: ../src/ui/dialog/guides.cpp:98
 #, fuzzy
 #| msgid "Set guide properties"
 msgctxt "Undo"
 msgid "Set guide properties"
 msgstr "Ορισμός ιδιοτήτων οδηγού"
 
-#: ../src/ui/dialog/guides.cpp:154
+#: ../src/ui/dialog/guides.cpp:156
 #, fuzzy
 #| msgid "Duplicate guide"
 msgctxt "Undo"
 msgid "Duplicate guide"
 msgstr "Οδηγός διπλασιασμού"
 
-#: ../src/ui/dialog/guides.cpp:159
+#: ../src/ui/dialog/guides.cpp:161
 msgid "Guideline"
 msgstr "Γραμμή οδηγού"
 
-#: ../src/ui/dialog/guides.cpp:313
+#: ../src/ui/dialog/guides.cpp:315
 #, c-format
 msgid "Guideline ID: %s"
 msgstr "Ταυτότητα γραμμής οδηγού ID: %s"
 
-#: ../src/ui/dialog/guides.cpp:319
+#: ../src/ui/dialog/guides.cpp:321
 #, c-format
 msgid "Current: %s"
 msgstr "Τρέχον: %s"
@@ -32724,7 +32751,7 @@ msgstr ""
 "για χωρίς εσοχή"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2405
-#: ../src/ui/dialog/object-attributes.cpp:1945
+#: ../src/ui/dialog/object-attributes.cpp:1850
 msgid "Path data"
 msgstr "Δεδομένα μονοπατιού"
 
@@ -35178,7 +35205,7 @@ msgstr "Τροποποίηση θέσης κόμπου"
 #: ../src/ui/dialog/knot-properties.cpp:97
 #: ../src/ui/dialog/layer-properties.cpp:213
 #: ../src/ui/dialog/lpe-powerstroke-properties.cpp:93
-#: ../src/ui/dialog/transformation.cpp:104
+#: ../src/ui/dialog/transformation.cpp:106
 msgid "_Move"
 msgstr "_Μετακίνηση"
 
@@ -35612,24 +35639,14 @@ msgctxt "Undo"
 msgid "Change arc type"
 msgstr "Αλλαγή τύπου τόξου"
 
-#: ../src/ui/dialog/object-attributes.cpp:1664
-#: ../share/extensions/layers2svgfont.inx:8
-#: ../share/extensions/new_glyph_layer.inx:9
-#: ../share/extensions/next_glyph_layer.inx:8
-#: ../share/extensions/previous_glyph_layer.inx:8
-#: ../share/extensions/setup_typography_canvas.inx:13
-#: ../share/extensions/svgfont2layers.inx:9
-msgid "Typography"
-msgstr "Τυπογραφία"
-
-#: ../src/ui/dialog/object-attributes.cpp:1699
+#: ../src/ui/dialog/object-attributes.cpp:1671
 #, fuzzy
 #| msgid "End path:"
 msgctxt "<text> on path"
 msgid "on path"
 msgstr "Τέλος μονοπατιού:"
 
-#: ../src/ui/dialog/object-attributes.cpp:1908
+#: ../src/ui/dialog/object-attributes.cpp:1813
 #, fuzzy
 #| msgid "Nodes"
 msgctxt "Number of path nodes follows"
@@ -35637,116 +35654,116 @@ msgid "Nodes: "
 msgstr "Κόμβοι"
 
 # sysdeps/names/procuid.c:51
-#: ../src/ui/dialog/object-attributes.cpp:1968
+#: ../src/ui/dialog/object-attributes.cpp:1873
 #, fuzzy
 #| msgid "Change path"
 msgctxt "Undo"
 msgid "Change path"
 msgstr "Αλλαγή μονοπατιού"
 
-#: ../src/ui/dialog/object-attributes.cpp:1977
+#: ../src/ui/dialog/object-attributes.cpp:1882
 #, fuzzy
 #| msgid "line midpoint"
 msgid "Polyline points"
 msgstr "μεσαίο σημείο γραμμής"
 
-#: ../src/ui/dialog/object-attributes.cpp:1992
-#: ../src/ui/dialog/object-attributes.cpp:2015
+#: ../src/ui/dialog/object-attributes.cpp:1897
+#: ../src/ui/dialog/object-attributes.cpp:1920
 #, fuzzy
 #| msgid "Change isolation"
 msgctxt "Undo"
 msgid "Change polyline"
 msgstr "Αλλαγή μόνωσης"
 
-#: ../src/ui/dialog/object-attributes.cpp:2000
+#: ../src/ui/dialog/object-attributes.cpp:1905
 #, fuzzy
 #| msgid "Polygons"
 msgid "Polygon points"
 msgstr "Πολύγωνα"
 
-#: ../src/ui/dialog/object-attributes.cpp:2036
+#: ../src/ui/dialog/object-attributes.cpp:1941
 #, fuzzy
 #| msgctxt "Verb"
 #| msgid "Group"
 msgid "Group"
 msgstr "Ομαδοποίηση"
 
-#: ../src/ui/dialog/object-attributes.cpp:2039
-#: ../src/ui/dialog/object-attributes.cpp:2056
+#: ../src/ui/dialog/object-attributes.cpp:1944
+#: ../src/ui/dialog/object-attributes.cpp:1961
 #, fuzzy
 #| msgid "Ungroup selected objects"
 msgid "Enter into this group to select objects"
 msgstr "Απομαδοποίηση επιλεγμένων αντικειμένων"
 
-#: ../src/ui/dialog/object-attributes.cpp:2043
-#: ../src/ui/dialog/object-attributes.cpp:2060
+#: ../src/ui/dialog/object-attributes.cpp:1948
+#: ../src/ui/dialog/object-attributes.cpp:1965
 #, fuzzy
 #| msgid "Level shape"
 msgid "Elements"
 msgstr "Σχήμα στάθμης"
 
-#: ../src/ui/dialog/object-attributes.cpp:2047
+#: ../src/ui/dialog/object-attributes.cpp:1952
 #, fuzzy
 #| msgid "Remove stroke"
 msgid "Remove style"
 msgstr "Αφαίρεση πινελιάς"
 
-#: ../src/ui/dialog/object-attributes.cpp:2048
+#: ../src/ui/dialog/object-attributes.cpp:1953
 msgid ""
 "Remove style from group elements\n"
 "to override it with group style"
 msgstr ""
 
-#: ../src/ui/dialog/object-attributes.cpp:2077
+#: ../src/ui/dialog/object-attributes.cpp:1982
 #, fuzzy
 #| msgid "Remove stroke"
 msgctxt "Undo"
 msgid "Removed style"
 msgstr "Αφαίρεση πινελιάς"
 
-#: ../src/ui/dialog/object-attributes.cpp:2108
-#: ../src/ui/dialog/object-attributes.cpp:2136
+#: ../src/ui/dialog/object-attributes.cpp:2013
+#: ../src/ui/dialog/object-attributes.cpp:2041
 msgid "Go to"
 msgstr ""
 
-#: ../src/ui/dialog/object-attributes.cpp:2110
-#: ../src/ui/dialog/object-attributes.cpp:2137
+#: ../src/ui/dialog/object-attributes.cpp:2015
+#: ../src/ui/dialog/object-attributes.cpp:2042
 #, fuzzy
 #| msgid "Select original"
 msgid "Select original object"
 msgstr "Επιλογή αρχικού"
 
-#: ../src/ui/dialog/object-attributes.cpp:2118
-#: ../src/ui/dialog/object-attributes.cpp:2128
-#: ../src/ui/dialog/object-attributes.cpp:2147 ../share/ui/widget-recolor.ui:28
+#: ../src/ui/dialog/object-attributes.cpp:2023
+#: ../src/ui/dialog/object-attributes.cpp:2033
+#: ../src/ui/dialog/object-attributes.cpp:2052 ../share/ui/widget-recolor.ui:28
 #, fuzzy
 #| msgid "Origin"
 msgid "Original"
 msgstr "Αρχικό"
 
-#: ../src/ui/dialog/object-attributes.cpp:2121
+#: ../src/ui/dialog/object-attributes.cpp:2026
 #, fuzzy
 #| msgid "Search style"
 msgid "Steal style"
 msgstr "Αναζήτηση τεχνοτροπίας"
 
-#: ../src/ui/dialog/object-attributes.cpp:2122
+#: ../src/ui/dialog/object-attributes.cpp:2027
 msgid ""
 "Remove style from the original element\n"
 "and place it on this clone"
 msgstr ""
 
-#: ../src/ui/dialog/object-attributes.cpp:2129
+#: ../src/ui/dialog/object-attributes.cpp:2034
 msgid "Link this clone to original element"
 msgstr ""
 
-#: ../src/ui/dialog/object-attributes.cpp:2148
+#: ../src/ui/dialog/object-attributes.cpp:2053
 #, fuzzy
 #| msgid "Link to item"
 msgid "Link to"
 msgstr "Σύνδεση στο στοιχείο"
 
-#: ../src/ui/dialog/object-attributes.cpp:2183
+#: ../src/ui/dialog/object-attributes.cpp:2088
 #, fuzzy
 #| msgid "Transfer type:"
 msgctxt "Undo"
@@ -35757,32 +35774,32 @@ msgstr "Τύπος μεταφοράς:"
 #
 # #-#-#-#-#  nautilus.master.el.po (el)  #-#-#-#-#
 #
-#: ../src/ui/dialog/object-attributes.cpp:2268
+#: ../src/ui/dialog/object-attributes.cpp:2173
 #, fuzzy
 #| msgid "Type"
 msgid "Types"
 msgstr "Τύπος"
 
-#: ../src/ui/dialog/object-attributes.cpp:2272
+#: ../src/ui/dialog/object-attributes.cpp:2177
 #, fuzzy
 #| msgid "Fill"
 msgid "Fills"
 msgstr "Γέμισμα"
 
-#: ../src/ui/dialog/object-attributes.cpp:2280
+#: ../src/ui/dialog/object-attributes.cpp:2185
 #, fuzzy
 #| msgid "Stroke width"
 msgid "Stroke widths"
 msgstr "Πάχος πινελιάς"
 
-#: ../src/ui/dialog/object-attributes.cpp:2304
+#: ../src/ui/dialog/object-attributes.cpp:2209
 #, fuzzy
 #| msgid "Stroke width"
 msgctxt "Undo"
 msgid "stroke width"
 msgstr "Πάχος πινελιάς"
 
-#: ../src/ui/dialog/object-attributes.cpp:2315
+#: ../src/ui/dialog/object-attributes.cpp:2220
 #, fuzzy
 #| msgid "Object"
 msgid "%1 Object"
@@ -35790,12 +35807,12 @@ msgid_plural "%1 Objects"
 msgstr[0] "Αντικείμενο"
 msgstr[1] "Αντικείμενο"
 
-#: ../src/ui/dialog/object-attributes.cpp:2453
+#: ../src/ui/dialog/object-attributes.cpp:2358
 msgid "Defaults"
 msgstr "Προεπιλογές"
 
 # sysdeps/names/procuid.c:51
-#: ../src/ui/dialog/objects.cpp:864 ../src/ui/widget/selected-style.cpp:571
+#: ../src/ui/dialog/objects.cpp:869 ../src/ui/widget/selected-style.cpp:571
 #: ../src/ui/widget/selected-style.cpp:978
 #, fuzzy
 #| msgid "Change opacity"
@@ -35803,39 +35820,39 @@ msgctxt "Undo"
 msgid "Change opacity"
 msgstr "Αλλαγή αδιαφάνειας"
 
-#: ../src/ui/dialog/objects.cpp:901
+#: ../src/ui/dialog/objects.cpp:906
 #, fuzzy
 #| msgid "Change blend mode"
 msgctxt "Undo"
 msgid "Change blend mode"
 msgstr "Αλλαγή λειτουργίας ανάμειξης"
 
-#: ../src/ui/dialog/objects.cpp:1302 ../src/ui/dialog/objects.cpp:1679
+#: ../src/ui/dialog/objects.cpp:1301 ../src/ui/dialog/objects.cpp:1678
 #, fuzzy
 #| msgid "Toggle item visibility"
 msgctxt "Undo"
 msgid "Toggle item visibility"
 msgstr "Εναλλαγή ορατότητας στοιχείου"
 
-#: ../src/ui/dialog/objects.cpp:1351
+#: ../src/ui/dialog/objects.cpp:1350
 msgid "Highlight Color"
 msgstr "Χρώμα επισήμανσης"
 
-#: ../src/ui/dialog/objects.cpp:1357
+#: ../src/ui/dialog/objects.cpp:1356
 #, fuzzy
 #| msgid "Set item highlight color"
 msgctxt "Undo"
 msgid "Set item highlight color"
 msgstr "Ορισμός χρώματος επισήμανσης στοιχείου"
 
-#: ../src/ui/dialog/objects.cpp:1396 ../src/ui/dialog/objects.cpp:1683
+#: ../src/ui/dialog/objects.cpp:1395 ../src/ui/dialog/objects.cpp:1682
 #, fuzzy
 #| msgid "Toggle item locking"
 msgctxt "Undo"
 msgid "Toggle item locking"
 msgstr "Εναλλαγή κλειδώματος στοιχείου"
 
-#: ../src/ui/dialog/objects.cpp:1608
+#: ../src/ui/dialog/objects.cpp:1607
 msgid ""
 "<b>Hold ALT</b> while hovering over item to highlight, <b>hold SHIFT</b> and "
 "click to hide/lock all."
@@ -35844,14 +35861,14 @@ msgstr ""
 "στοιχείο για να το επισημάνετε, <b>κρατήστε πατημένο το πλήκτρο SHIFT</b> "
 "και πατήστε για απόκρυψη/κλείδωμα όλων."
 
-#: ../src/ui/dialog/objects.cpp:1891
+#: ../src/ui/dialog/objects.cpp:1890
 #, fuzzy
 #| msgid "Rename object"
 msgctxt "Undo"
 msgid "Rename object"
 msgstr "Μετονομασία αντικειμένου"
 
-#: ../src/ui/dialog/objects.cpp:2065
+#: ../src/ui/dialog/objects.cpp:2064
 #, fuzzy
 #| msgid "Move items"
 msgctxt "Undo"
@@ -36661,48 +36678,48 @@ msgstr "Τα_ξινόμηση"
 msgid "Arrange selected objects"
 msgstr "Τακτοποίηση επιλεγμένων αντικειμένων"
 
-#: ../src/ui/dialog/transformation.cpp:47
-#: ../src/ui/dialog/transformation.cpp:57
+#: ../src/ui/dialog/transformation.cpp:49
+#: ../src/ui/dialog/transformation.cpp:59
 #, fuzzy
 #| msgid "_Horizontal:"
 msgid "_Horizontal"
 msgstr "_Οριζόντια:"
 
-#: ../src/ui/dialog/transformation.cpp:47
+#: ../src/ui/dialog/transformation.cpp:49
 msgid "Horizontal displacement (relative) or position (absolute)"
 msgstr "Οριζόντια (σχετική) μετατόπιση ή (απόλυτη) θέση"
 
-#: ../src/ui/dialog/transformation.cpp:49
-#: ../src/ui/dialog/transformation.cpp:59
+#: ../src/ui/dialog/transformation.cpp:51
+#: ../src/ui/dialog/transformation.cpp:61
 #, fuzzy
 #| msgid "_Vertical:"
 msgid "_Vertical"
 msgstr "_Κατακόρυφη:"
 
-#: ../src/ui/dialog/transformation.cpp:49
+#: ../src/ui/dialog/transformation.cpp:51
 msgid "Vertical displacement (relative) or position (absolute)"
 msgstr "Κατακόρυφη (σχετική) μετατόπιση ή (απόλυτη) θέση"
 
-#: ../src/ui/dialog/transformation.cpp:51
+#: ../src/ui/dialog/transformation.cpp:53
 msgid "Horizontal size (absolute or percentage of current)"
 msgstr "Οριζόντιο μέγεθος (απόλυτο ή ως ποσοστό του τρέχοντος)"
 
-#: ../src/ui/dialog/transformation.cpp:53
+#: ../src/ui/dialog/transformation.cpp:55
 msgid "Vertical size (absolute or percentage of current)"
 msgstr "Κατακόρυφο μέγεθος (απόλυτο ή ως ποσοστό του τρέχοντος)"
 
-#: ../src/ui/dialog/transformation.cpp:55
+#: ../src/ui/dialog/transformation.cpp:57
 #, fuzzy
 #| msgid "A_ngle:"
 msgid "A_ngle"
 msgstr "Γω_νία:"
 
-#: ../src/ui/dialog/transformation.cpp:55
-#: ../src/ui/dialog/transformation.cpp:758
+#: ../src/ui/dialog/transformation.cpp:57
+#: ../src/ui/dialog/transformation.cpp:760
 msgid "Rotation angle (positive = counterclockwise)"
 msgstr "Γωνία περιστροφής (θετική = αριστερόστροφη)"
 
-#: ../src/ui/dialog/transformation.cpp:57
+#: ../src/ui/dialog/transformation.cpp:59
 msgid ""
 "Horizontal skew angle (positive = counterclockwise), or absolute "
 "displacement, or percentage displacement"
@@ -36710,7 +36727,7 @@ msgstr ""
 "Οριζόντια στρέβλωση κατά γωνία (θετική = αριστερόστροφη), ή απόλυτη "
 "μετατόπιση ή ποσοστό μετατόπισης"
 
-#: ../src/ui/dialog/transformation.cpp:59
+#: ../src/ui/dialog/transformation.cpp:61
 msgid ""
 "Vertical skew angle (positive = clockwise), or absolute displacement, or "
 "percentage displacement"
@@ -36718,48 +36735,48 @@ msgstr ""
 "Κατακόρυφη γωνία στρέβλωσης (θετική = δεξιόστροφη), ή απόλυτη μετατόπιση ή "
 "ποσοστό μετατόπισης"
 
-#: ../src/ui/dialog/transformation.cpp:62
+#: ../src/ui/dialog/transformation.cpp:64
 msgid "Transformation matrix element A"
 msgstr "Στοιχείο Α πίνακα μετασχηματισμού"
 
-#: ../src/ui/dialog/transformation.cpp:63
+#: ../src/ui/dialog/transformation.cpp:65
 msgid "Transformation matrix element B"
 msgstr "Στοιχείο B πίνακα μετασχηματισμού"
 
-#: ../src/ui/dialog/transformation.cpp:64
+#: ../src/ui/dialog/transformation.cpp:66
 msgid "Transformation matrix element C"
 msgstr "Στοιχείο C πίνακα μετασχηματισμού"
 
-#: ../src/ui/dialog/transformation.cpp:65
+#: ../src/ui/dialog/transformation.cpp:67
 msgid "Transformation matrix element D"
 msgstr "Στοιχείο D πίνακα μετασχηματισμού"
 
-#: ../src/ui/dialog/transformation.cpp:66
+#: ../src/ui/dialog/transformation.cpp:68
 msgid "Transformation matrix element E"
 msgstr "Στοιχείο E πίνακα μετασχηματισμού"
 
-#: ../src/ui/dialog/transformation.cpp:68
+#: ../src/ui/dialog/transformation.cpp:70
 msgid "Transformation matrix element F"
 msgstr "Στοιχείο F πίνακα μετασχηματισμού"
 
-#: ../src/ui/dialog/transformation.cpp:71
+#: ../src/ui/dialog/transformation.cpp:73
 msgid "Rela_tive move"
 msgstr "Σχε_τική κίνηση"
 
-#: ../src/ui/dialog/transformation.cpp:72
+#: ../src/ui/dialog/transformation.cpp:74
 msgid "_Scale proportionally"
 msgstr "Αναλογική κλιμάκω_ση"
 
-#: ../src/ui/dialog/transformation.cpp:73
+#: ../src/ui/dialog/transformation.cpp:75
 msgid "Apply to each _object separately"
 msgstr "Εφαρμογή σε κάθε αντικείμεν_ο ξεχωριστά"
 
 #
-#: ../src/ui/dialog/transformation.cpp:74
+#: ../src/ui/dialog/transformation.cpp:76
 msgid "Edit c_urrent matrix"
 msgstr "Επεξεργασία τρέ_χοντος πίνακα"
 
-#: ../src/ui/dialog/transformation.cpp:89
+#: ../src/ui/dialog/transformation.cpp:91
 msgid ""
 "Add the specified relative displacement to the current position; otherwise, "
 "edit the current absolute position directly"
@@ -36767,11 +36784,11 @@ msgstr ""
 "Πρόσθεση της καθορισμένης σχετικής μετατόπισης στην τρέχουσα θέση, αλλιώς "
 "άμεση μεταβολή της τρέχουσας απόλυτης θέσης"
 
-#: ../src/ui/dialog/transformation.cpp:92
+#: ../src/ui/dialog/transformation.cpp:94
 msgid "Preserve the width/height ratio of the scaled objects"
 msgstr "Διατήρηση της αναλογίας πλάτους/ύψους των κλιμακούμενων αντικειμένων"
 
-#: ../src/ui/dialog/transformation.cpp:95
+#: ../src/ui/dialog/transformation.cpp:97
 msgid ""
 "Apply the scale/rotate/skew to each selected object separately; otherwise, "
 "transform the selection as a whole"
@@ -36779,7 +36796,7 @@ msgstr ""
 "Κλιμάκωση/περιστροφή/στρέβλωση κάθε επιλεγμένου αντικειμένου ξεχωριστά, "
 "αλλιώς μετασχηματισμός της επιλογής συνολικά"
 
-#: ../src/ui/dialog/transformation.cpp:98
+#: ../src/ui/dialog/transformation.cpp:100
 msgid ""
 "Edit the current transform= matrix; otherwise, post-multiply transform= by "
 "this matrix"
@@ -36787,27 +36804,27 @@ msgstr ""
 "Επεξεργασία του τρέχοντος μετασχηματισμού = πίνακας, αλλιώς μετασχηματισμός "
 "= εκ των υστέρων πολλαπλασιασμός με αυτόν τον πίνακα"
 
-#: ../src/ui/dialog/transformation.cpp:108
+#: ../src/ui/dialog/transformation.cpp:110
 msgid "_Scale"
 msgstr "Κλιμάκω_ση"
 
-#: ../src/ui/dialog/transformation.cpp:112
+#: ../src/ui/dialog/transformation.cpp:114
 msgid "_Rotate"
 msgstr "Πε_ριστροφή"
 
-#: ../src/ui/dialog/transformation.cpp:116
+#: ../src/ui/dialog/transformation.cpp:118
 msgid "Ske_w"
 msgstr "Στρέβλ_ωση"
 
-#: ../src/ui/dialog/transformation.cpp:120
+#: ../src/ui/dialog/transformation.cpp:122
 msgid "Matri_x"
 msgstr "Πί_νακας"
 
-#: ../src/ui/dialog/transformation.cpp:150
+#: ../src/ui/dialog/transformation.cpp:152
 msgid "Reset the values on the current tab to defaults"
 msgstr "Επαναφορά των τιμών της τρέχουσας καρτέλας στις προεπιλεγμένες"
 
-#: ../src/ui/dialog/transformation.cpp:156
+#: ../src/ui/dialog/transformation.cpp:158
 #, fuzzy
 #| msgid "Duplicate selected objects and reapply last transformation"
 msgid "Duplicate selection and apply transformation to the copy"
@@ -36815,23 +36832,23 @@ msgstr ""
 "Διπλασιασμός των επιλεγμένων αντικειμένων και εφαρμογή ξανά του τελευταίου "
 "μετασχηματισμού"
 
-#: ../src/ui/dialog/transformation.cpp:162
+#: ../src/ui/dialog/transformation.cpp:164
 msgid "Apply transformation to selection"
 msgstr "Εφαρμογή μετασχηματισμού στην επιλογή"
 
-#: ../src/ui/dialog/transformation.cpp:307
+#: ../src/ui/dialog/transformation.cpp:309
 msgid "Rotate in a counterclockwise direction"
 msgstr "Περιστροφή με αριστερόστροφη κατεύθυνση"
 
-#: ../src/ui/dialog/transformation.cpp:311
+#: ../src/ui/dialog/transformation.cpp:313
 msgid "Rotate in a clockwise direction"
 msgstr "Περιστροφή με δεξιόστροφη κατεύθυνση"
 
-#: ../src/ui/dialog/transformation.cpp:358
+#: ../src/ui/dialog/transformation.cpp:360
 msgid "E and F units"
 msgstr "Μονάδες E και F"
 
-#: ../src/ui/dialog/transformation.cpp:409
+#: ../src/ui/dialog/transformation.cpp:411
 msgid ""
 "<small><a href=\"https://www.w3.org/TR/SVG11/"
 "coords.html#TransformMatrixDefined\">2D transformation matrix</a> that "
@@ -36843,7 +36860,7 @@ msgstr ""
 "συνδυάζει μετατόπιση (E,F), κλιμάκωση (A,D), περιστροφή (A-D) και διάτμηση "
 "(B,C).</small>"
 
-#: ../src/ui/dialog/transformation.cpp:676
+#: ../src/ui/dialog/transformation.cpp:678
 #: ../src/util/transform-objects.cpp:174 ../src/util/transform-objects.cpp:195
 #: ../src/util/transform-objects.cpp:222 ../src/util/transform-objects.cpp:234
 #: ../src/util/transform-objects.cpp:250
@@ -36851,14 +36868,14 @@ msgid "Transform matrix is singular, <b>not used</b>."
 msgstr "Ο πίνακας μετασχηματισμού είναι μοναδικός, <b>δεν χρησιμοποιείται</b>."
 
 #
-#: ../src/ui/dialog/transformation.cpp:687
+#: ../src/ui/dialog/transformation.cpp:689
 #, fuzzy
 #| msgid "Edit transformation matrix"
 msgctxt "Undo"
 msgid "Edit transformation matrix"
 msgstr "Επεξεργασία του πίνακα μετασχηματισμού"
 
-#: ../src/ui/dialog/transformation.cpp:765
+#: ../src/ui/dialog/transformation.cpp:767
 msgid "Rotation angle (positive = clockwise)"
 msgstr "Γωνία περιστροφής (θετική = δεξιόστροφη)"
 
@@ -38491,11 +38508,11 @@ msgctxt "Undo"
 msgid "Set mesh type"
 msgstr "Ορισμός τύπου διχτυού"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:152
+#: ../src/ui/toolbar/page-toolbar.cpp:153
 msgid "ex.: 100x100cm"
 msgstr "π.χ.: 100x100cm"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:153
+#: ../src/ui/toolbar/page-toolbar.cpp:154
 msgid ""
 "Type in width & height of a page. (ex.: 15x10cm, 10in x 100mm)\n"
 "or choose preset from dropdown."
@@ -38504,56 +38521,56 @@ msgstr ""
 "100mm)\n"
 "ή επιλέξτε την προεπιλογή από το αναπτυσσόμενο μενού."
 
-#: ../src/ui/toolbar/page-toolbar.cpp:160
-#: ../src/ui/toolbar/page-toolbar.cpp:319
+#: ../src/ui/toolbar/page-toolbar.cpp:161
+#: ../src/ui/toolbar/page-toolbar.cpp:320
 #, fuzzy
 #| msgid "Resize Page"
 msgctxt "Undo"
 msgid "Resize Page"
 msgstr "Αυξομείωση σελίδας"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:163
+#: ../src/ui/toolbar/page-toolbar.cpp:164
 #, fuzzy
 #| msgid "Text: Change orientation"
 msgid "Change page orientation"
 msgstr "Κείμενο: Αλλαγή προσανατολισμού"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:249
+#: ../src/ui/toolbar/page-toolbar.cpp:250
 #, fuzzy
 #| msgid "Relabel Page"
 msgctxt "Undo"
 msgid "Relabel Page"
 msgstr "Νέα ετικέτα στη σελίδα"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:263
+#: ../src/ui/toolbar/page-toolbar.cpp:264
 #, fuzzy
 #| msgid "Edit page bleed"
 msgctxt "Undo"
 msgid "Edit page bleed"
 msgstr "Επεξεργασία διαρροής σελίδας"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:278
-#: ../src/ui/toolbar/page-toolbar.cpp:296
+#: ../src/ui/toolbar/page-toolbar.cpp:279
+#: ../src/ui/toolbar/page-toolbar.cpp:297
 #, fuzzy
 #| msgid "Edit page margin"
 msgctxt "Undo"
 msgid "Edit page margin"
 msgstr "Επεξεργασία περιθωρίου σελίδας"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:460
+#: ../src/ui/toolbar/page-toolbar.cpp:461
 msgid "Page label"
 msgstr "Ετικέτα σελίδας"
 
 #. TRANSLATORS: "%1" is replaced with the page we are on, and "%2" is the total number of pages.
-#: ../src/ui/toolbar/page-toolbar.cpp:468
+#: ../src/ui/toolbar/page-toolbar.cpp:469
 msgid "%1/%2"
 msgstr "Γίνεται εξαγωγή %1 (%2 x %3)"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:482
+#: ../src/ui/toolbar/page-toolbar.cpp:483
 msgid "Single Page Document"
 msgstr "Έγγραφο μιας σελίδας"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:483 ../share/ui/toolbar-page.ui:131
+#: ../src/ui/toolbar/page-toolbar.cpp:484 ../share/ui/toolbar-page.ui:143
 msgid "1/-"
 msgstr "1/-"
 
@@ -38966,7 +38983,6 @@ msgid "Font Style"
 msgstr "Τεχνοτροπία γραμματοσειράς"
 
 #: ../src/ui/toolbar/text-toolbar.cpp:243
-#: ../share/ui/object-attributes.glade:814
 msgid "Font style"
 msgstr "Τεχνοτροπία γραμματοσειράς"
 
@@ -38974,7 +38990,6 @@ msgstr "Τεχνοτροπία γραμματοσειράς"
 #: ../src/ui/toolbar/text-toolbar.cpp:1517
 #: ../src/ui/widget/font-selector.cpp:38 ../src/ui/widget/font-selector.cpp:223
 #: ../share/ui/font-list.glade:419 ../share/ui/font-list.glade:602
-#: ../share/ui/object-attributes.glade:804
 msgid "Font size"
 msgstr "Μέγεθος γραμματοσειράς"
 
@@ -39495,26 +39510,26 @@ msgstr ""
 "<b>Σχεδίαση πάνω από</b> περιοχές για προσθήκη στο γέμισμα, πατήστε <b>Alt</"
 "b> για γέμισμα επαφής"
 
-#: ../src/ui/tools/freehand-base.cpp:652 ../src/ui/tools/freehand-base.cpp:710
+#: ../src/ui/tools/freehand-base.cpp:659 ../src/ui/tools/freehand-base.cpp:717
 msgid "Path is closed."
 msgstr "Το μονοπάτι είναι κλειστό."
 
-#: ../src/ui/tools/freehand-base.cpp:665
+#: ../src/ui/tools/freehand-base.cpp:672
 msgid "Closing path."
 msgstr "Κλείσιμο μονοπατιού."
 
-#: ../src/ui/tools/freehand-base.cpp:797
+#: ../src/ui/tools/freehand-base.cpp:804
 #, fuzzy
 #| msgid "Draw path"
 msgctxt "Undo"
 msgid "Draw path"
 msgstr "Σχεδίαση μονοπατιού"
 
-#: ../src/ui/tools/freehand-base.cpp:929
+#: ../src/ui/tools/freehand-base.cpp:936
 msgid "Creating single dot"
 msgstr "Δημιουργία μονής κουκκίδας"
 
-#: ../src/ui/tools/freehand-base.cpp:930
+#: ../src/ui/tools/freehand-base.cpp:937
 #, fuzzy
 #| msgid "Create single dot"
 msgctxt "Undo"
@@ -42714,16 +42729,29 @@ msgstr "Η λήψη καταγραφής άρχισε."
 msgid "Log capture stopped."
 msgstr "Η λήψη καταγραφής σταμάτησε."
 
-#: ../src/ui/widget/multi-marker-color-plate.cpp:68
-#: ../src/ui/widget/multi-marker-color-plate.cpp:78
+#: ../src/ui/widget/multi-marker-color-plate.cpp:67
+#: ../src/ui/widget/multi-marker-color-plate.cpp:77
 #, fuzzy
 #| msgid "Pick the saturation of the color"
-msgid "change saturation for all if hue lock is on"
+msgid "Change saturation for all if hue lock is on"
 msgstr "Επιλογή του κορεσμού του χρώματος"
 
-#: ../src/ui/widget/multi-marker-color-plate.cpp:101
-msgid "lock hue angles for colors set"
+#: ../src/ui/widget/multi-marker-color-plate.cpp:100
+msgid "Lock hue angles for colors set"
 msgstr ""
+
+#: ../src/ui/widget/multi-marker-color-plate.cpp:111
+#, fuzzy
+#| msgid "No preview"
+msgid "Color preview"
+msgstr "Χωρίς προεπισκόπηση"
+
+#: ../src/ui/widget/multi-marker-color-plate.cpp:125
+#: ../share/ui/widget-recolor.ui:40
+#, fuzzy
+#| msgid "Deleting original: clones"
+msgid "Reset to original colors"
+msgstr "Διαγραφή αρχικού: κλώνοι"
 
 #. TRANSLATORS: "US" is an abbreviation for United States.
 #: ../src/ui/widget/page-properties.cpp:55
@@ -43123,7 +43151,7 @@ msgstr "Πίνακας χρωμάτων"
 msgid "Show color map"
 msgstr "Εμφάνιση ετικετών χρώματος"
 
-#: ../src/ui/widget/paint-switch.cpp:366 ../share/ui/widget-recolor.ui:139
+#: ../src/ui/widget/paint-switch.cpp:366 ../share/ui/widget-recolor.ui:140
 #, fuzzy
 #| msgid "Color Wheel"
 msgid "Color Wheel"
@@ -44922,7 +44950,6 @@ msgid "Overview"
 msgstr "Επισκόπηση"
 
 #: ../share/ui/dialog-document-resources.glade:79
-#: ../share/ui/object-attributes.glade:839
 #: ../share/extensions/interp_att_g.inx:51
 #: ../share/extensions/markers_strokepaint.inx:33
 #: ../share/extensions/merge_styles.inx:13
@@ -45013,7 +45040,6 @@ msgid "Top"
 msgstr "Κορυφή"
 
 #: ../share/ui/dialog-export.glade:333 ../share/ui/dialog-export.glade:346
-#: ../share/ui/object-attributes.glade:805
 #, fuzzy
 #| msgid "px"
 msgid " px"
@@ -46483,8 +46509,7 @@ msgid "Fixed angle"
 msgstr "Σταθερή γωνία:"
 
 #: ../share/ui/marker-popup.glade:301 ../share/ui/object-attributes.glade:153
-#: ../share/ui/object-attributes.glade:166
-#: ../share/ui/object-attributes.glade:1015 ../share/ui/pattern-edit.glade:424
+#: ../share/ui/object-attributes.glade:166 ../share/ui/pattern-edit.glade:424
 #: ../share/ui/statusbar.ui:166
 msgid "°"
 msgstr ""
@@ -46727,116 +46752,7 @@ msgstr "Τυχαιοποίηση σπόρου"
 msgid "Press Shift+Enter to commit editing changes"
 msgstr "Πατήστε Shift+Enter για να επιβεβαιώσετε τις αλλαγές επεξεργασίας"
 
-#: ../share/ui/object-attributes.glade:698 ../share/ui/units.xml:157
-msgid "Font height"
-msgstr "Ύψος γραμματοσειράς"
-
-#: ../share/ui/object-attributes.glade:731 ../share/ui/toolbar-text.ui:171
-msgid "Align left"
-msgstr "Στοίχιση αριστερά"
-
-#: ../share/ui/object-attributes.glade:742 ../share/ui/toolbar-text.ui:181
-msgid "Align center"
-msgstr "Κεντρική στοίχιση"
-
-#: ../share/ui/object-attributes.glade:754 ../share/ui/toolbar-text.ui:192
-msgid "Align right"
-msgstr "Στοίχιση δεξιά"
-
-#: ../share/ui/object-attributes.glade:766 ../share/ui/toolbar-text.ui:203
-msgid "Justify (only flowed text)"
-msgstr "Πλήρης στοίχιση (μόνο ρέον κείμενο)"
-
-#: ../share/ui/object-attributes.glade:784
-#, fuzzy
-#| msgid "Line Height"
-msgid "Line height"
-msgstr "Ύψος Γραμμής"
-
-# #-#-#-#-#  anjuta.master.el.po (anjuta.HEAD)  #-#-#-#-#
-#
-# #-#-#-#-#  pan2.master.el.po (el)  #-#-#-#-#
-#
-# #-#-#-#-#  pitivi.master.el.po (el)  #-#-#-#-#
-# #-#-#-#-#  bug-buddy.gnome-2-14.el.po (el)  #-#-#-#-#
-#
-# #-#-#-#-#  anjuta-extras.master.el.po (anjuta.HEAD)  #-#-#-#-#
-#
-#: ../share/ui/object-attributes.glade:848
-#, fuzzy
-#| msgid "Description"
-msgid "Decoration"
-msgstr "Περιγραφή"
-
-# #-#-#-#-#  gtkhtml.master.el.po (gtkhtml.HEAD)  #-#-#-#-#
-#
-# # NOTE: (see previous note)
-#: ../share/ui/object-attributes.glade:857 ../share/ui/toolbar-connector.ui:85
-msgid "Spacing"
-msgstr "Απόσταση"
-
-# #-#-#-#-#  libgnomeui.master.el.po (el)  #-#-#-#-#
-# #-#-#-#-#  memory.el.po (abiword 1.0)  #-#-#-#-#
-# #-#-#-#-#  gnome-libs-el.po (gnome-libs 1.2.12)  #-#-#-#-#
-#
-# #-#-#-#-#  toutdoux-el.po (toutdoux 1.0)  #-#-#-#-#
-#
-#: ../share/ui/object-attributes.glade:866
-msgid "Kerning"
-msgstr "Διαγραμμάτωση"
-
-#: ../share/ui/object-attributes.glade:884 ../share/ui/pattern-edit.glade:414
-#: ../share/ui/toolbar-spray.ui:176
-#, fuzzy
-#| msgid "_Rotation"
-msgid "Rotation"
-msgstr "Περιστ_ροφή"
-
-#: ../share/ui/object-attributes.glade:966
-msgid "Letter spacing"
-msgstr "Διάκενο γραμμάτων"
-
-#: ../share/ui/object-attributes.glade:978
-msgid "Word spacing"
-msgstr "Διάκενο λέξης"
-
-#: ../share/ui/object-attributes.glade:991
-#, fuzzy
-#| msgid "Horizontal kerning (px)"
-msgid "Horizontal kerning"
-msgstr "Οριζόντια πύκνωση (px)"
-
-#: ../share/ui/object-attributes.glade:1003
-#, fuzzy
-#| msgid "Vertical kerning (px)"
-msgid "Vertical kerning"
-msgstr "Οριζόντια πύκνωση (px)"
-
-#: ../share/ui/object-attributes.glade:1018
-#, fuzzy
-#| msgid "Character rotation (degrees)"
-msgid "Character rotation"
-msgstr "Περιστροφή χαρακτήρων (μοίρες)"
-
-#: ../share/ui/object-attributes.glade:1027
-msgid "Vertical text"
-msgstr "Κατακόρυφο κείμενο"
-
-#: ../share/ui/object-attributes.glade:1122
-#, fuzzy
-#| msgctxt "Font feature"
-#| msgid "Superscript"
-msgid "Superscript"
-msgstr "Εκθέτης"
-
-#: ../share/ui/object-attributes.glade:1130
-#, fuzzy
-#| msgctxt "Font feature"
-#| msgid "Subscript"
-msgid "Subscript"
-msgstr "Δείκτης"
-
-#: ../share/ui/object-attributes.glade:1143
+#: ../share/ui/object-attributes.glade:644
 msgid "No selection"
 msgstr "Χωρίς επιλογή"
 
@@ -47105,6 +47021,12 @@ msgstr "X"
 msgctxt "Scale Y"
 msgid "Y"
 msgstr "Y"
+
+#: ../share/ui/pattern-edit.glade:414 ../share/ui/toolbar-spray.ui:176
+#, fuzzy
+#| msgid "_Rotation"
+msgid "Rotation"
+msgstr "Περιστ_ροφή"
 
 #. A gap between pattern tiles
 #: ../share/ui/pattern-edit.glade:474
@@ -49202,6 +49124,13 @@ msgstr ""
 "Το μέγεθος του διαστήματος που απομένει γύρω από αντικείμενα με συνδέσμους "
 "αυτόματης δρομολόγησης"
 
+# #-#-#-#-#  gtkhtml.master.el.po (gtkhtml.HEAD)  #-#-#-#-#
+#
+# # NOTE: (see previous note)
+#: ../share/ui/toolbar-connector.ui:85
+msgid "Spacing"
+msgstr "Απόσταση"
+
 #: ../share/ui/toolbar-connector.ui:114
 msgid "Ideal length for connectors when layout is applied"
 msgstr "Ιδανικό μήκος για συνδέσμους όταν εφαρμόζεται διάταξη"
@@ -49635,55 +49564,61 @@ msgstr "Επιλογή αντικειμένου σε καμβά"
 msgid "New page"
 msgstr "Νέα σελίδα"
 
-#: ../share/ui/toolbar-page.ui:98
+#: ../share/ui/toolbar-page.ui:80
+#, fuzzy
+#| msgid "Duplicate layer"
+msgid "Duplicate page"
+msgstr "Διπλασιασμός στρώσης"
+
+#: ../share/ui/toolbar-page.ui:110
 msgid ""
 "Type in the size or sizes of a page's margins or press the button on the left"
 msgstr ""
 
-#: ../share/ui/toolbar-page.ui:101 ../share/ui/toolbar-page.ui:215
+#: ../share/ui/toolbar-page.ui:113 ../share/ui/toolbar-page.ui:227
 #: ../share/extensions/guides_creator.inx:23
 msgid "Margins"
 msgstr "Περιθώρια"
 
-#: ../share/ui/toolbar-page.ui:120
+#: ../share/ui/toolbar-page.ui:132
 #, fuzzy
 #| msgid "Remove background"
 msgid "Reorder backwards"
 msgstr "Αφαίρεση παρασκηνίου"
 
-#: ../share/ui/toolbar-page.ui:132
+#: ../share/ui/toolbar-page.ui:144
 #, fuzzy
 #| msgid "Offset of selected stop"
 msgid "Order of selected page"
 msgstr "Αντιστάθμιση επιλεγμένης στάσης"
 
-#: ../share/ui/toolbar-page.ui:144
+#: ../share/ui/toolbar-page.ui:156
 #, fuzzy
 #| msgid "Border marks:"
 msgid "Reorder forwards"
 msgstr "Σημάδια περιγράμματος:"
 
-#: ../share/ui/toolbar-page.ui:156
+#: ../share/ui/toolbar-page.ui:168
 msgid "Page Label"
 msgstr "Ετικέτα σελίδας"
 
-#: ../share/ui/toolbar-page.ui:168
+#: ../share/ui/toolbar-page.ui:180
 #, fuzzy
 #| msgid "Delete Page"
 msgid "Delete page"
 msgstr "Διαγραφή σελίδας"
 
-#: ../share/ui/toolbar-page.ui:190
+#: ../share/ui/toolbar-page.ui:202
 #, fuzzy
 #| msgid "Objects to guides"
 msgid "Objects stick to pages"
 msgstr "Αντικείμενα σε οδηγούς"
 
-#: ../share/ui/toolbar-page.ui:293
+#: ../share/ui/toolbar-page.ui:305
 msgid "e.g. 1.2mm 2mm"
 msgstr "π.χ. 1,2mm 2mm"
 
-#: ../share/ui/toolbar-page.ui:298
+#: ../share/ui/toolbar-page.ui:310
 msgid "Page Bleed"
 msgstr "Ξάκρισμα σελίδας"
 
@@ -50189,6 +50124,22 @@ msgstr ""
 msgid "Spacing between baselines"
 msgstr "Διάκενο μεταξύ γραμμών βάσης"
 
+#: ../share/ui/toolbar-text.ui:171
+msgid "Align left"
+msgstr "Στοίχιση αριστερά"
+
+#: ../share/ui/toolbar-text.ui:181
+msgid "Align center"
+msgstr "Κεντρική στοίχιση"
+
+#: ../share/ui/toolbar-text.ui:192
+msgid "Align right"
+msgstr "Στοίχιση δεξιά"
+
+#: ../share/ui/toolbar-text.ui:203
+msgid "Justify (only flowed text)"
+msgstr "Πλήρης στοίχιση (μόνο ρέον κείμενο)"
+
 #: ../share/ui/toolbar-text.ui:224
 msgid "Toggle superscript"
 msgstr "Εναλλαγή εκθέτη"
@@ -50430,13 +50381,13 @@ msgstr "Εστίαση 1-2"
 msgid "Zoom 2-1"
 msgstr "Εστίαση 2-1"
 
-#: ../share/ui/widget-recolor.ui:108
+#: ../share/ui/widget-recolor.ui:109
 #, fuzzy
 #| msgid "Color Shift"
 msgid "Color List"
 msgstr "Μετατόπιση χρώματος"
 
-#: ../share/ui/widget-recolor.ui:159
+#: ../share/ui/widget-recolor.ui:160
 msgid "Live Preview"
 msgstr "Ζωντανή προεπισκόπηση"
 
@@ -55053,6 +55004,15 @@ msgstr ""
 #: ../share/extensions/layers2svgfont.inx:3
 msgid "3 - Convert Glyph Layers to SVG Font"
 msgstr "3 - Μετατροπή στρώσεων γλυφής σε γραμματοσειρά SVG"
+
+#: ../share/extensions/layers2svgfont.inx:8
+#: ../share/extensions/new_glyph_layer.inx:9
+#: ../share/extensions/next_glyph_layer.inx:8
+#: ../share/extensions/previous_glyph_layer.inx:8
+#: ../share/extensions/setup_typography_canvas.inx:13
+#: ../share/extensions/svgfont2layers.inx:9
+msgid "Typography"
+msgstr "Τυπογραφία"
 
 #: ../share/extensions/layout_nup.inx:3
 msgid "N-up layout"
@@ -61024,6 +60984,10 @@ msgstr "ύψος γραμματοσειράς"
 msgid "font-heights"
 msgstr "ύψη γραμματοσειράς"
 
+#: ../share/ui/units.xml:157
+msgid "Font height"
+msgstr "Ύψος γραμματοσειράς"
+
 #: ../share/ui/units.xml:163
 msgid "x-heights"
 msgstr "ύψη x"
@@ -61053,6 +61017,70 @@ msgstr "Μισό ύψος γραμματοσειράς"
 #: ../share/ui/units.xml:184
 msgid "Percentage"
 msgstr "Ποσοστό"
+
+#, fuzzy
+#~| msgid "Line Height"
+#~ msgid "Line height"
+#~ msgstr "Ύψος Γραμμής"
+
+# #-#-#-#-#  anjuta.master.el.po (anjuta.HEAD)  #-#-#-#-#
+#
+# #-#-#-#-#  pan2.master.el.po (el)  #-#-#-#-#
+#
+# #-#-#-#-#  pitivi.master.el.po (el)  #-#-#-#-#
+# #-#-#-#-#  bug-buddy.gnome-2-14.el.po (el)  #-#-#-#-#
+#
+# #-#-#-#-#  anjuta-extras.master.el.po (anjuta.HEAD)  #-#-#-#-#
+#
+#, fuzzy
+#~| msgid "Description"
+#~ msgid "Decoration"
+#~ msgstr "Περιγραφή"
+
+# #-#-#-#-#  libgnomeui.master.el.po (el)  #-#-#-#-#
+# #-#-#-#-#  memory.el.po (abiword 1.0)  #-#-#-#-#
+# #-#-#-#-#  gnome-libs-el.po (gnome-libs 1.2.12)  #-#-#-#-#
+#
+# #-#-#-#-#  toutdoux-el.po (toutdoux 1.0)  #-#-#-#-#
+#
+#~ msgid "Kerning"
+#~ msgstr "Διαγραμμάτωση"
+
+#~ msgid "Letter spacing"
+#~ msgstr "Διάκενο γραμμάτων"
+
+#~ msgid "Word spacing"
+#~ msgstr "Διάκενο λέξης"
+
+#, fuzzy
+#~| msgid "Horizontal kerning (px)"
+#~ msgid "Horizontal kerning"
+#~ msgstr "Οριζόντια πύκνωση (px)"
+
+#, fuzzy
+#~| msgid "Vertical kerning (px)"
+#~ msgid "Vertical kerning"
+#~ msgstr "Οριζόντια πύκνωση (px)"
+
+#, fuzzy
+#~| msgid "Character rotation (degrees)"
+#~ msgid "Character rotation"
+#~ msgstr "Περιστροφή χαρακτήρων (μοίρες)"
+
+#~ msgid "Vertical text"
+#~ msgstr "Κατακόρυφο κείμενο"
+
+#, fuzzy
+#~| msgctxt "Font feature"
+#~| msgid "Superscript"
+#~ msgid "Superscript"
+#~ msgstr "Εκθέτης"
+
+#, fuzzy
+#~| msgctxt "Font feature"
+#~| msgid "Subscript"
+#~ msgid "Subscript"
+#~ msgstr "Δείκτης"
 
 #~ msgid "Use default base color for icons"
 #~ msgstr "Χρήση του προεπιλεγμένου βασικού χρώματος για τα εικονίδια"

@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Inkscape 1.4\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-06-08 01:31+0000\n"
+"POT-Creation-Date: 2026-06-15 01:26+0000\n"
 "PO-Revision-Date: 2026-05-09 14:30+0000\n"
 "Last-Translator: - - <vlad@roundabout-host.com>\n"
 "Language-Team: Romanian <https://translate.inkscape.org/projects/inkscape/"
@@ -1192,7 +1192,7 @@ msgstr "Lumină neagră"
 #: ../src/extension/internal/filter/shadows.h:82
 #: ../src/extension/internal/filter/transparency.h:363
 #: ../src/ui/dialog/clonetiler.cpp:815 ../src/ui/dialog/clonetiler.cpp:956
-#: ../src/ui/dialog/document-properties.cpp:194
+#: ../src/ui/dialog/document-properties.cpp:195
 #: ../share/extensions/color_blackandwhite.inx:9
 #: ../share/extensions/color_brighter.inx:8
 #: ../share/extensions/color_custom.inx:30
@@ -7475,7 +7475,7 @@ msgid "Lock All Guides"
 msgstr "Blochează toate ghidajele"
 
 #: ../src/actions/actions-edit-document.cpp:93
-#: ../src/ui/dialog/document-properties.cpp:173
+#: ../src/ui/dialog/document-properties.cpp:174
 #: ../src/ui/widget/canvas-grid.cpp:102
 msgid "Toggle lock of all guides in the document"
 msgstr "Comută blocarea tuturor ghidajelor din document"
@@ -8027,9 +8027,9 @@ msgid "Window-File"
 msgstr "Fereastră"
 
 #: ../src/actions/actions-file-window.cpp:146
-#: ../src/ui/dialog/document-properties.cpp:897
+#: ../src/ui/dialog/document-properties.cpp:898
 #: ../src/ui/dialog/inkscape-preferences.cpp:3192
-#: ../share/ui/toolbar-commands.ui:14 ../share/ui/widget-recolor.ui:50
+#: ../share/ui/toolbar-commands.ui:14 ../share/ui/widget-recolor.ui:51
 msgid "New"
 msgstr "Nou"
 
@@ -8448,7 +8448,7 @@ msgctxt "Undo"
 msgid "Show all layers"
 msgstr "Arată toate straturile"
 
-#: ../src/actions/actions-layer.cpp:184 ../src/ui/dialog/objects.cpp:1287
+#: ../src/actions/actions-layer.cpp:184 ../src/ui/dialog/objects.cpp:1286
 #, fuzzy
 #| msgid "Hide other layers"
 msgctxt "Undo"
@@ -8469,7 +8469,7 @@ msgctxt "Undo"
 msgid "Unlock all layers"
 msgstr "Deblochează toate straturile"
 
-#: ../src/actions/actions-layer.cpp:227 ../src/ui/dialog/objects.cpp:1381
+#: ../src/actions/actions-layer.cpp:227 ../src/ui/dialog/objects.cpp:1380
 #, fuzzy
 #| msgid "Lock other layers"
 msgctxt "Undo"
@@ -8741,17 +8741,17 @@ msgstr "Creează un strat dintr-un grup"
 msgid "Convert the group to a layer"
 msgstr "Transformă grupul într-un strat"
 
-#: ../src/actions/actions-layer.cpp:505 ../src/ui/contextmenu.cpp:327
+#: ../src/actions/actions-layer.cpp:505 ../src/ui/contextmenu.cpp:328
 msgid "Enter Group"
 msgstr "Intră în grup"
 
 #: ../src/actions/actions-layer.cpp:505
-#: ../src/ui/dialog/object-attributes.cpp:2037
-#: ../src/ui/dialog/object-attributes.cpp:2055
+#: ../src/ui/dialog/object-attributes.cpp:1942
+#: ../src/ui/dialog/object-attributes.cpp:1960
 msgid "Enter group"
 msgstr "Intră în grup"
 
-#: ../src/actions/actions-layer.cpp:506 ../src/ui/contextmenu.cpp:293
+#: ../src/actions/actions-layer.cpp:506 ../src/ui/contextmenu.cpp:294
 msgid "Exit Group"
 msgstr "Ieși din grup"
 
@@ -9809,7 +9809,9 @@ msgid "Enter integer number 2 or 3 for PS Level"
 msgstr "Introdu 2 sau 3 pentru nivelul PS"
 
 #: ../src/actions/actions-output.cpp:318
-msgid "Enter string for PDF Version, e.g. 1.4 or 1.5"
+#, fuzzy
+#| msgid "Enter string for PDF Version, e.g. 1.4 or 1.5"
+msgid "Enter string for PDF Version, e.g. 2.0"
 msgstr ""
 "Introdu un șir de caractere pentru versiunea PDF, de exemplu: 1.4 sau 1.5"
 
@@ -9871,28 +9873,35 @@ msgctxt "Undo"
 msgid "New Automatic Page"
 msgstr "Automat"
 
-#: ../src/actions/actions-pages.cpp:47 ../src/ui/tools/pages-tool.cpp:433
+#: ../src/actions/actions-pages.cpp:36
+#, fuzzy
+#| msgid "Duplicate layer"
+msgctxt "Undo"
+msgid "Duplicate Page"
+msgstr "Duplică stratul"
+
+#: ../src/actions/actions-pages.cpp:63 ../src/ui/tools/pages-tool.cpp:433
 #, fuzzy
 #| msgid "Delete Page"
 msgctxt "Undo"
 msgid "Delete Page"
 msgstr "Șterge pagina"
 
-#: ../src/actions/actions-pages.cpp:65
+#: ../src/actions/actions-pages.cpp:81
 #, fuzzy
 #| msgid "Move Page _Backward"
 msgctxt "Undo"
 msgid "Shift Page Backwards"
 msgstr "Mută pagina înap_oi"
 
-#: ../src/actions/actions-pages.cpp:75
+#: ../src/actions/actions-pages.cpp:91
 #, fuzzy
 #| msgid "Move Page _Forward"
 msgctxt "Undo"
 msgid "Shift Page Forwards"
 msgstr "Mută pagina îna_inte"
 
-#: ../src/actions/actions-pages.cpp:95
+#: ../src/actions/actions-pages.cpp:111
 #: ../src/actions/actions-selection-object.cpp:145
 #, fuzzy
 #| msgid "Page"
@@ -9900,51 +9909,70 @@ msgctxt "Action Section"
 msgid "Page"
 msgstr "Pagină"
 
-#: ../src/actions/actions-pages.cpp:100 ../src/actions/actions-pages.cpp:131
+#: ../src/actions/actions-pages.cpp:115 ../src/actions/actions-pages.cpp:147
 msgid "New Page"
 msgstr "Pagină nouă"
 
-#: ../src/actions/actions-pages.cpp:100
+#: ../src/actions/actions-pages.cpp:115
 msgid "Create a new page"
 msgstr "Creează o pagină nouă"
 
-#: ../src/actions/actions-pages.cpp:101 ../src/actions/actions-pages.cpp:132
+#: ../src/actions/actions-pages.cpp:116 ../src/actions/actions-pages.cpp:148
+#: ../src/ui/contextmenu.cpp:185
+#, fuzzy
+#| msgid "Duplicate layer"
+msgid "Duplicate Page"
+msgstr "Duplică stratul"
+
+#: ../src/actions/actions-pages.cpp:116
+#, fuzzy
+#| msgid "Delete the selected page"
+msgid "Duplicate the selected page"
+msgstr "Șterge pagina selectată"
+
+#: ../src/actions/actions-pages.cpp:117 ../src/actions/actions-pages.cpp:149
 msgid "Delete Page"
 msgstr "Șterge pagina"
 
-#: ../src/actions/actions-pages.cpp:101
+#: ../src/actions/actions-pages.cpp:117
 msgid "Delete the selected page"
 msgstr "Șterge pagina selectată"
 
-#: ../src/actions/actions-pages.cpp:102
+#: ../src/actions/actions-pages.cpp:118
 msgid "Move Objects with Page"
 msgstr "Mută obiectele împreună cu pagină"
 
-#: ../src/actions/actions-pages.cpp:102
+#: ../src/actions/actions-pages.cpp:118
 msgid "Move overlapping objects as the page is moved"
 msgstr "Mută obiectele ce se suprapun pe masură ce pagina este mutată"
 
-#: ../src/actions/actions-pages.cpp:103
+#: ../src/actions/actions-pages.cpp:119
 msgid "Move Before Previous"
 msgstr "Mută înainte de anterior"
 
-#: ../src/actions/actions-pages.cpp:103
+#: ../src/actions/actions-pages.cpp:119
 msgid "Move page backwards in the page order"
 msgstr "Mută pagina înapoi conform poziției ei"
 
-#: ../src/actions/actions-pages.cpp:104
+#: ../src/actions/actions-pages.cpp:120
 msgid "Move After Next"
 msgstr "Mută după următorul"
 
-#: ../src/actions/actions-pages.cpp:104
+#: ../src/actions/actions-pages.cpp:120
 msgid "Move page forwards in the page order"
 msgstr "Mută pagina înainte conform ordinii paginilor"
 
-#: ../src/actions/actions-pages.cpp:131
+#: ../src/actions/actions-pages.cpp:147
 msgid "Create a new page and center view on it"
 msgstr "Creează o nouă pagină și centrează-o pe ecran"
 
-#: ../src/actions/actions-pages.cpp:132
+#: ../src/actions/actions-pages.cpp:148
+#, fuzzy
+#| msgid "Delete the selected page and center view on next page"
+msgid "Duplicate the selected page and center view on the duplicate"
+msgstr "Șterge pagină selectată și centrează următoarea pagină pe ecran"
+
+#: ../src/actions/actions-pages.cpp:149
 msgid "Delete the selected page and center view on next page"
 msgstr "Șterge pagină selectată și centrează următoarea pagină pe ecran"
 
@@ -10205,7 +10233,7 @@ msgid "Anchor"
 msgstr "Nod"
 
 #: ../src/actions/actions-selection-object.cpp:141
-#: ../src/ui/dialog/document-properties.cpp:565
+#: ../src/ui/dialog/document-properties.cpp:566
 #, fuzzy
 #| msgid "Resize page to fit"
 msgctxt "Undo"
@@ -11955,7 +11983,7 @@ msgid "Move guide"
 msgstr "Mută ghidajul"
 
 #: ../src/desktop-events.cpp:253 ../src/desktop-events.cpp:310
-#: ../src/ui/dialog/guides.cpp:147
+#: ../src/ui/dialog/guides.cpp:149
 #, fuzzy
 #| msgid "Delete guide"
 msgctxt "Undo"
@@ -12972,7 +13000,7 @@ msgstr "Opacitate"
 
 #: ../src/extension/internal/bitmap/opacity.cpp:42
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3194
-#: ../src/ui/dialog/objects.cpp:831
+#: ../src/ui/dialog/objects.cpp:833
 msgid "Opacity:"
 msgstr "Opacitate:"
 
@@ -14326,7 +14354,7 @@ msgstr "Amestec simplu"
 #: ../src/extension/internal/filter/color.h:1586
 #: ../src/extension/internal/filter/paint.h:595
 #: ../src/extension/internal/filter/paint.h:854
-#: ../src/ui/dialog/objects.cpp:832
+#: ../src/ui/dialog/objects.cpp:834
 msgid "Blend mode:"
 msgstr "Mod de amestec:"
 
@@ -15093,7 +15121,7 @@ msgstr "Extern"
 #: ../src/ui/widget/dash-selector.cpp:313
 #: ../src/ui/widget/page-properties.cpp:106
 #: ../src/ui/widget/page-properties.cpp:354 ../share/ui/dialog-export.glade:90
-#: ../share/ui/toolbar-page.ui:82 ../share/extensions/color_custom.inx:3
+#: ../share/ui/toolbar-page.ui:94 ../share/extensions/color_custom.inx:3
 #: ../share/extensions/markers_strokepaint.inx:15
 #: ../share/extensions/restack.inx:19
 msgid "Custom"
@@ -15388,7 +15416,7 @@ msgstr "Render"
 
 # a fost: caroiaj
 #: ../src/extension/internal/grid.cpp:205
-#: ../src/ui/dialog/document-properties.cpp:193
+#: ../src/ui/dialog/document-properties.cpp:194
 #: ../src/ui/dialog/inkscape-preferences.cpp:2299
 #: ../share/extensions/grid_cartesian.inx:66
 #: ../share/extensions/grid_isometric.inx:18
@@ -15431,7 +15459,7 @@ msgstr "Fișier desen OpenDocument"
 #: ../src/extension/internal/pdfinput/pdf-input.cpp:167
 #: ../src/extension/internal/rvng-import-dialog.cpp:68
 #: ../src/extension/prefdialog/prefdialog.cpp:66
-#: ../src/ui/dialog/guides.cpp:297
+#: ../src/ui/dialog/guides.cpp:299
 msgid "_OK"
 msgstr "_OK"
 
@@ -15445,7 +15473,7 @@ msgstr "Setări de import PDF"
 #: ../src/extension/prefdialog/prefdialog.cpp:65
 #: ../src/ui/desktop/document-check.cpp:49
 #: ../src/ui/dialog/calligraphic-profile-rename.cpp:51
-#: ../src/ui/dialog/guides.cpp:300 ../src/ui/dialog/layer-properties.cpp:37
+#: ../src/ui/dialog/guides.cpp:302 ../src/ui/dialog/layer-properties.cpp:37
 #: ../src/ui/dialog/lpe-fillet-chamfer-properties.cpp:16
 #: ../src/ui/dialog/lpe-powerstroke-properties.cpp:25
 #: ../src/ui/interface.cpp:82
@@ -15871,7 +15899,7 @@ msgid "Custom"
 msgstr "Personalizat"
 
 #: ../src/extension/internal/template-from-file.cpp:119
-#: ../src/ui/dialog/document-properties.cpp:889
+#: ../src/ui/dialog/document-properties.cpp:890
 #: ../share/ui/dialog-export.glade:519 ../share/ui/dialog-export.glade:821
 msgid "Filename"
 msgstr "Nume de fișier"
@@ -16540,7 +16568,7 @@ msgid "_Close"
 msgstr "În_chide"
 
 #: ../src/extension/prefdialog/prefdialog.cpp:66
-#: ../src/ui/dialog/transformation.cpp:77
+#: ../src/ui/dialog/transformation.cpp:79
 msgid "_Apply"
 msgstr "_Aplică"
 
@@ -19075,8 +19103,7 @@ msgid "Enable the top and bottom deformation paths"
 msgstr "Activează traseele de deformare de la top și fund"
 
 #: ../src/live_effects/lpe-extrude.cpp:26
-#: ../src/live_effects/lpe-roughen.cpp:58
-#: ../share/ui/object-attributes.glade:875 ../share/extensions/restack.inx:10
+#: ../src/live_effects/lpe-roughen.cpp:58 ../share/extensions/restack.inx:10
 msgid "Direction"
 msgstr "Direcție"
 
@@ -19847,7 +19874,6 @@ msgstr "Stabilește culoarea și opacitatea dimensiunilor"
 
 #: ../src/live_effects/lpe-measure-segments.cpp:76
 #: ../src/ui/dialog/document-resources.cpp:925
-#: ../share/ui/object-attributes.glade:646
 msgid "Font"
 msgstr "Font"
 
@@ -21385,7 +21411,7 @@ msgid "Simplify just coalesce"
 msgstr "Simplifică doar unește"
 
 #: ../src/live_effects/lpe-sketch.cpp:34
-#: ../src/ui/dialog/object-attributes.cpp:2276
+#: ../src/ui/dialog/object-attributes.cpp:2181
 msgid "Strokes"
 msgstr "Contururi"
 
@@ -22727,9 +22753,9 @@ msgstr "Text încadrat automat"
 msgid "Text in-a-shape"
 msgstr "Text într-o-formă"
 
-#: ../src/object/sp-text.cpp:342 ../src/ui/dialog/object-attributes.cpp:1662
-#: ../share/extensions/hershey.inx:124 ../share/extensions/lorem_ipsum.inx:19
-#: ../share/extensions/mojibake.inx:23 ../share/extensions/pdflatex.inx:27
+#: ../src/object/sp-text.cpp:342 ../share/extensions/hershey.inx:124
+#: ../share/extensions/lorem_ipsum.inx:19 ../share/extensions/mojibake.inx:23
+#: ../share/extensions/pdflatex.inx:27
 #: ../share/extensions/render_alphabetsoup.inx:12
 #: ../share/extensions/replace_font.inx:29
 #: ../share/extensions/text_braille.inx:8
@@ -22779,7 +22805,7 @@ msgstr "Simbol"
 
 # hm ? stare sau acțiune ?
 #: ../src/object/sp-use.cpp:259 ../src/ui/dialog/livepatheffect-editor.cpp:558
-#: ../src/ui/dialog/object-attributes.cpp:2107
+#: ../src/ui/dialog/object-attributes.cpp:2012
 msgid "Clone"
 msgstr "Clonare"
 
@@ -23555,7 +23581,7 @@ msgid "Move horizontally"
 msgstr "Mută orizontal"
 
 #: ../src/selection-chemistry.cpp:2231 ../src/selection-chemistry.cpp:2276
-#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:617
+#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:619
 #, fuzzy
 #| msgid "Move"
 msgctxt "Undo"
@@ -23938,21 +23964,21 @@ msgstr[1] "; <i>%d obiecte filtrate</i> "
 msgstr[2] "; <i>%d de obiecte filtrate</i> "
 
 # hm ? corect așa la page properties, dar nu știu dacă în alte meniuri este tot corect sau trebui la imperativ
-#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:632
+#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:634
 #, fuzzy
 #| msgid "Scale"
 msgctxt "Undo"
 msgid "Scale"
 msgstr "Dimensionează"
 
-#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:644
+#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:646
 #, fuzzy
 #| msgid "Rotate"
 msgctxt "Undo"
 msgid "Rotate"
 msgstr "Rotește"
 
-#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:669
+#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:671
 #, fuzzy
 #| msgid "Skew"
 msgctxt "Undo"
@@ -24314,12 +24340,12 @@ msgstr "_Stiluri"
 msgid "Si_ze"
 msgstr "_Dimensiune"
 
-#: ../src/ui/contextmenu.cpp:87 ../src/ui/dialog/transformation.cpp:51
+#: ../src/ui/contextmenu.cpp:87 ../src/ui/dialog/transformation.cpp:53
 #: ../share/ui/menus.ui:181
 msgid "_Width"
 msgstr "_Lățime"
 
-#: ../src/ui/contextmenu.cpp:88 ../src/ui/dialog/transformation.cpp:53
+#: ../src/ui/contextmenu.cpp:88 ../src/ui/dialog/transformation.cpp:55
 #: ../share/ui/menus.ui:186
 msgid "_Height"
 msgstr "Î_nălțime"
@@ -24344,253 +24370,253 @@ msgstr "Lipește..."
 msgid "_New Page"
 msgstr "Pagină _nouă"
 
-#: ../src/ui/contextmenu.cpp:188
+#: ../src/ui/contextmenu.cpp:189
 msgid "_Delete Page"
 msgstr "Ș_terge pagina"
 
-#: ../src/ui/contextmenu.cpp:189
+#: ../src/ui/contextmenu.cpp:190
 msgid "Move Page _Backward"
 msgstr "Mută pagina înap_oi"
 
-#: ../src/ui/contextmenu.cpp:190
+#: ../src/ui/contextmenu.cpp:191
 msgid "Move Page _Forward"
 msgstr "Mută pagina îna_inte"
 
-#: ../src/ui/contextmenu.cpp:211 ../share/ui/toolbar-commands.ui:448
+#: ../src/ui/contextmenu.cpp:212 ../share/ui/toolbar-commands.ui:448
 msgid "Document Properties..."
 msgstr "Proprietățile documentului..."
 
-#: ../src/ui/contextmenu.cpp:218 ../share/ui/menus.ui:219
+#: ../src/ui/contextmenu.cpp:219 ../share/ui/menus.ui:219
 msgid "Duplic_ate"
 msgstr "_Duplică"
 
-#: ../src/ui/contextmenu.cpp:219
+#: ../src/ui/contextmenu.cpp:220
 msgid "_Clone"
 msgstr "_Clonează"
 
-#: ../src/ui/contextmenu.cpp:220
+#: ../src/ui/contextmenu.cpp:221
 #: ../src/ui/dialog/calligraphic-profile-rename.cpp:55
-#: ../src/ui/dialog/guides.cpp:299 ../share/ui/menus.ui:272
+#: ../src/ui/dialog/guides.cpp:301 ../share/ui/menus.ui:272
 msgid "_Delete"
 msgstr "Ș_terge"
 
-#: ../src/ui/contextmenu.cpp:226 ../share/ui/menus.ui:665
+#: ../src/ui/contextmenu.cpp:227 ../share/ui/menus.ui:665
 #: ../share/ui/menus.ui:770
 msgid "Layers and Objects..."
 msgstr "Straturi și obiecte..."
 
-#: ../src/ui/contextmenu.cpp:228 ../share/ui/menus.ui:782
+#: ../src/ui/contextmenu.cpp:229 ../share/ui/menus.ui:782
 msgid "_Object Properties..."
 msgstr "Proprietățile _obiectului..."
 
-#: ../src/ui/contextmenu.cpp:231 ../share/ui/menus.ui:776
+#: ../src/ui/contextmenu.cpp:232 ../share/ui/menus.ui:776
 msgid "_Fill and Stroke..."
 msgstr "_Umplere și contur..."
 
-#: ../src/ui/contextmenu.cpp:236 ../share/ui/menus.ui:971
+#: ../src/ui/contextmenu.cpp:237 ../share/ui/menus.ui:971
 msgid "_Trace Bitmap..."
 msgstr "Vectorizare bitma_p..."
 
-#: ../src/ui/contextmenu.cpp:239
+#: ../src/ui/contextmenu.cpp:240
 msgid "Crop Image to Clip"
 msgstr "Taie imaginea la decupaj"
 
-#: ../src/ui/contextmenu.cpp:243
+#: ../src/ui/contextmenu.cpp:244
 msgid "Extract Image..."
 msgstr "Extrage imaginea..."
 
-#: ../src/ui/contextmenu.cpp:246
+#: ../src/ui/contextmenu.cpp:247
 msgid "Embed Image"
 msgstr "Încorporează imaginea"
 
-#: ../src/ui/contextmenu.cpp:247 ../src/ui/contextmenu.cpp:253
+#: ../src/ui/contextmenu.cpp:248 ../src/ui/contextmenu.cpp:254
 msgid "Edit Externally..."
 msgstr "Editare externă..."
 
-#: ../src/ui/contextmenu.cpp:258 ../share/ui/menus.ui:1112
+#: ../src/ui/contextmenu.cpp:259 ../share/ui/menus.ui:1112
 msgid "_Text and Font..."
 msgstr "_Text și font..."
 
-#: ../src/ui/contextmenu.cpp:259 ../share/ui/menus.ui:1171
+#: ../src/ui/contextmenu.cpp:260 ../share/ui/menus.ui:1171
 msgid "Check Spellin_g..."
 msgstr "Verificare orto_grafică..."
 
-#: ../src/ui/contextmenu.cpp:269 ../share/ui/menus.ui:292
+#: ../src/ui/contextmenu.cpp:270 ../share/ui/menus.ui:292
 msgid "Fill _and Stroke"
 msgstr "Umplere și con_tur"
 
-#: ../src/ui/contextmenu.cpp:270 ../share/ui/menus.ui:297
+#: ../src/ui/contextmenu.cpp:271 ../share/ui/menus.ui:297
 msgid "_Fill Color"
 msgstr "Culoare de umple_re"
 
-#: ../src/ui/contextmenu.cpp:271 ../share/ui/menus.ui:302
+#: ../src/ui/contextmenu.cpp:272 ../share/ui/menus.ui:302
 msgid "_Stroke Color"
 msgstr "Culoare de cont_ur"
 
-#: ../src/ui/contextmenu.cpp:272 ../share/ui/menus.ui:307
+#: ../src/ui/contextmenu.cpp:273 ../share/ui/menus.ui:307
 msgid "Stroke St_yle"
 msgstr "St_il de contur"
 
-#: ../src/ui/contextmenu.cpp:273 ../share/ui/menus.ui:312
+#: ../src/ui/contextmenu.cpp:274 ../share/ui/menus.ui:312
 msgid "_Object Type"
 msgstr "Tip de _obiect"
 
-#: ../src/ui/contextmenu.cpp:274 ../share/ui/menus.ui:289
+#: ../src/ui/contextmenu.cpp:275 ../share/ui/menus.ui:289
 msgid "Select Sa_me"
 msgstr "Selectează ac_elași lucru"
 
-#: ../src/ui/contextmenu.cpp:279
+#: ../src/ui/contextmenu.cpp:280
 msgid "_Move to Layer..."
 msgstr "_Mută pe stratul..."
 
-#: ../src/ui/contextmenu.cpp:280
+#: ../src/ui/contextmenu.cpp:281
 #, fuzzy
 #| msgid "Create anchor (hyperlink)"
 msgid "Create Anchor (Hyperlink)"
 msgstr "Creează o ancoră (hiperlink)"
 
-#: ../src/ui/contextmenu.cpp:281 ../share/ui/menus.ui:802
+#: ../src/ui/contextmenu.cpp:282 ../share/ui/menus.ui:802
 msgid "_Group"
 msgstr "_Grupează"
 
-#: ../src/ui/contextmenu.cpp:283 ../share/ui/menus.ui:807
+#: ../src/ui/contextmenu.cpp:284 ../share/ui/menus.ui:807
 msgid "_Ungroup"
 msgstr "Degr_upează"
 
-#: ../src/ui/contextmenu.cpp:284
+#: ../src/ui/contextmenu.cpp:285
 #, fuzzy
 #| msgid "Enter group %1"
 msgid "Enter Group %1"
 msgstr "Intră în grupul %1"
 
-#: ../src/ui/contextmenu.cpp:288
+#: ../src/ui/contextmenu.cpp:289
 msgid "Group to Layer"
 msgstr "Grup la strat"
 
-#: ../src/ui/contextmenu.cpp:294
+#: ../src/ui/contextmenu.cpp:295
 #, fuzzy
 #| msgid "_Pop selection out of group"
 msgid "_Pop Selection out of Group"
 msgstr "Scoate selecția în afara gru_pului"
 
-#: ../src/ui/contextmenu.cpp:301
+#: ../src/ui/contextmenu.cpp:302
 msgid "Set Cl_ip"
 msgstr "Stab_ilește tăierea"
 
-#: ../src/ui/contextmenu.cpp:304
+#: ../src/ui/contextmenu.cpp:305
 msgid "Release C_lip"
 msgstr "E_liberează tăierea"
 
-#: ../src/ui/contextmenu.cpp:306 ../share/ui/menus.ui:834
+#: ../src/ui/contextmenu.cpp:307 ../share/ui/menus.ui:834
 msgid "Set Clip G_roup"
 msgstr "Creează g_rupul de tăiere"
 
-#: ../src/ui/contextmenu.cpp:309
+#: ../src/ui/contextmenu.cpp:310
 msgid "Set Mask"
 msgstr "Aplică mascarea"
 
-#: ../src/ui/contextmenu.cpp:312
+#: ../src/ui/contextmenu.cpp:313
 msgid "Release Mask"
 msgstr "Eliberează mascarea"
 
-#: ../src/ui/contextmenu.cpp:318
+#: ../src/ui/contextmenu.cpp:319
 msgid "Hide Selected Objects"
 msgstr "Ascunde obiectele selectate"
 
-#: ../src/ui/contextmenu.cpp:319
+#: ../src/ui/contextmenu.cpp:320
 msgid "Lock Selected Objects"
 msgstr "Blochează obiectele selectate"
 
-#: ../src/ui/contextmenu.cpp:325
+#: ../src/ui/contextmenu.cpp:326
 #, fuzzy
 #| msgid "_Open link in browser"
 msgid "_Open Link in Browser"
 msgstr "Deschide linkul în br_owser"
 
-#: ../src/ui/contextmenu.cpp:326
+#: ../src/ui/contextmenu.cpp:327
 msgid "_Remove Link"
 msgstr "_Elimină linkul"
 
-#: ../src/ui/contextmenu.cpp:335
+#: ../src/ui/contextmenu.cpp:336
 msgid "Unhide Objects Below Cursor"
 msgstr "Dezvăluie obiectele de sub cursor"
 
-#: ../src/ui/contextmenu.cpp:338
+#: ../src/ui/contextmenu.cpp:339
 msgid "Unlock Objects Below Cursor"
 msgstr "Deblochează obiectele de sub cursor"
 
-#: ../src/ui/contextmenu.cpp:345 ../share/ui/menus.ui:673
+#: ../src/ui/contextmenu.cpp:346 ../share/ui/menus.ui:673
 msgid "_Add Layer..."
 msgstr "_Adaugă un strat..."
 
-#: ../src/ui/contextmenu.cpp:346
+#: ../src/ui/contextmenu.cpp:347
 msgid "D_uplicate Layer"
 msgstr "D_uplică stratul"
 
-#: ../src/ui/contextmenu.cpp:347
+#: ../src/ui/contextmenu.cpp:348
 msgid "_Delete Layer"
 msgstr "Ș_terge stratul"
 
-#: ../src/ui/contextmenu.cpp:348 ../share/ui/menus.ui:678
+#: ../src/ui/contextmenu.cpp:349 ../share/ui/menus.ui:678
 msgid "Re_name Layer..."
 msgstr "Rede_numește stratul..."
 
-#: ../src/ui/contextmenu.cpp:349
+#: ../src/ui/contextmenu.cpp:350
 msgid "Layer to _Group"
 msgstr "Strat la _grup"
 
-#: ../src/ui/contextmenu.cpp:353 ../share/ui/menus.ui:735
+#: ../src/ui/contextmenu.cpp:354 ../share/ui/menus.ui:735
 msgid "_Raise Layer"
 msgstr "_Ridică stratul"
 
-#: ../src/ui/contextmenu.cpp:354 ../share/ui/menus.ui:741
+#: ../src/ui/contextmenu.cpp:355 ../share/ui/menus.ui:741
 msgid "_Lower Layer"
 msgstr "Coboară stratu_l"
 
-#: ../src/ui/contextmenu.cpp:358
+#: ../src/ui/contextmenu.cpp:359
 #, fuzzy
 #| msgid "_Hide/show other layers"
 msgid "_Hide/Show Other Layers"
 msgstr "_Ascunde/arată alte straturi"
 
-#: ../src/ui/contextmenu.cpp:359
+#: ../src/ui/contextmenu.cpp:360
 #, fuzzy
 #| msgid "_Hide all layers"
 msgid "_Hide All Layers"
 msgstr "Ascunde toate s_traturile"
 
-#: ../src/ui/contextmenu.cpp:360
+#: ../src/ui/contextmenu.cpp:361
 #, fuzzy
 #| msgid "_Show all layers"
 msgid "_Show All Layers"
 msgstr "Arată toate _straturile"
 
-#: ../src/ui/contextmenu.cpp:364
+#: ../src/ui/contextmenu.cpp:365
 #, fuzzy
 #| msgid "_Lock/unlock other layers"
 msgid "_Lock/Unlock Other Layers"
 msgstr "B_lochează sau deblochează alte straturi"
 
-#: ../src/ui/contextmenu.cpp:365
+#: ../src/ui/contextmenu.cpp:366
 #, fuzzy
 #| msgid "_Lock all layers"
 msgid "_Lock All Layers"
 msgstr "B_lochează toate straturile"
 
-#: ../src/ui/contextmenu.cpp:366
+#: ../src/ui/contextmenu.cpp:367
 #, fuzzy
 #| msgid "_Unlock all layers"
 msgid "_Unlock All Layers"
 msgstr "Deblochează toate strat_urile"
 
-#: ../src/ui/contextmenu.cpp:414
+#: ../src/ui/contextmenu.cpp:415
 #, fuzzy
 #| msgid "Unhid objects"
 msgctxt "Undo"
 msgid "Unhid objects"
 msgstr "Obiecte dezvăluite"
 
-#: ../src/ui/contextmenu.cpp:414
+#: ../src/ui/contextmenu.cpp:415
 #, fuzzy
 #| msgid "Unlocked objects"
 msgctxt "Undo"
@@ -25813,368 +25839,368 @@ msgstr "Închide panoul"
 msgid "Dialog Window"
 msgstr "Fereastră de dialog"
 
-#: ../src/ui/dialog/document-properties.cpp:134
+#: ../src/ui/dialog/document-properties.cpp:135
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1451
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1567
 msgid "_Remove"
 msgstr "_Elimină"
 
-#: ../src/ui/dialog/document-properties.cpp:172
+#: ../src/ui/dialog/document-properties.cpp:173
 msgid "Show _guides"
 msgstr "Arată _ghidajele"
 
-#: ../src/ui/dialog/document-properties.cpp:172
+#: ../src/ui/dialog/document-properties.cpp:173
 msgid "Show or hide guides"
 msgstr "Arată sau ascunde ghidajele"
 
-#: ../src/ui/dialog/document-properties.cpp:173
+#: ../src/ui/dialog/document-properties.cpp:174
 msgid "Lock all guides"
 msgstr "Blochează toate ghidajele"
 
-#: ../src/ui/dialog/document-properties.cpp:174
+#: ../src/ui/dialog/document-properties.cpp:175
 msgid "Guide co_lor:"
 msgstr "Cu_loare linie de ghidaj:"
 
-#: ../src/ui/dialog/document-properties.cpp:174
+#: ../src/ui/dialog/document-properties.cpp:175
 msgid "Guideline color"
 msgstr "Culoarea liniilor de ghidaj"
 
-#: ../src/ui/dialog/document-properties.cpp:174
+#: ../src/ui/dialog/document-properties.cpp:175
 msgid "Color of guidelines"
 msgstr "Culoarea liniilor de ghidaj"
 
-#: ../src/ui/dialog/document-properties.cpp:175
+#: ../src/ui/dialog/document-properties.cpp:176
 msgid "_Highlight color:"
 msgstr "_Culoare de evidențiere:"
 
-#: ../src/ui/dialog/document-properties.cpp:175
+#: ../src/ui/dialog/document-properties.cpp:176
 msgid "Highlighted guideline color"
 msgstr "Culoarea liniilor de ghidaj evidențiate"
 
-#: ../src/ui/dialog/document-properties.cpp:176
+#: ../src/ui/dialog/document-properties.cpp:177
 msgid "Color of a guideline when it is under mouse"
 msgstr "Culoarea unei linii de ghidaj când se află sub cursor"
 
-#: ../src/ui/dialog/document-properties.cpp:177
+#: ../src/ui/dialog/document-properties.cpp:178
 msgid "Create guides around the current page"
 msgstr "Creează ghidaje în jurul paginii curente"
 
-#: ../src/ui/dialog/document-properties.cpp:178
+#: ../src/ui/dialog/document-properties.cpp:179
 msgid "Delete all guides"
 msgstr "Șterge toate ghidajele"
 
 # apare în document properties cu sens de „cum să arate”
-#: ../src/ui/dialog/document-properties.cpp:191
+#: ../src/ui/dialog/document-properties.cpp:192
 #: ../share/ui/page-properties.glade:684
 msgid "Display"
 msgstr "Afișare"
 
-#: ../src/ui/dialog/document-properties.cpp:192 ../share/ui/toolbar-snap.ui:781
+#: ../src/ui/dialog/document-properties.cpp:193 ../share/ui/toolbar-snap.ui:781
 msgid "Guides"
 msgstr "Ghidaje"
 
-#: ../src/ui/dialog/document-properties.cpp:195
+#: ../src/ui/dialog/document-properties.cpp:196
 msgid "Scripting"
 msgstr "Scripting"
 
-#: ../src/ui/dialog/document-properties.cpp:196
+#: ../src/ui/dialog/document-properties.cpp:197
 #: ../src/ui/dialog/document-resources.cpp:942
 #: ../share/ui/dialog-document-resources.glade:67
 msgid "Metadata"
 msgstr "Metadate"
 
-#: ../src/ui/dialog/document-properties.cpp:197
+#: ../src/ui/dialog/document-properties.cpp:198
 #: ../src/ui/dialog/document-resources.cpp:941
 #: ../share/ui/inkscape-about.glade:189
 msgid "License"
 msgstr "Licență"
 
-#: ../src/ui/dialog/document-properties.cpp:311
-#: ../src/ui/toolbar/page-toolbar.cpp:389
+#: ../src/ui/dialog/document-properties.cpp:312
+#: ../src/ui/toolbar/page-toolbar.cpp:390
 #, fuzzy
 #| msgid "Set page size"
 msgctxt "Undo"
 msgid "Set page size"
 msgstr "Stabilește dimensiunea paginii"
 
-#: ../src/ui/dialog/document-properties.cpp:322
+#: ../src/ui/dialog/document-properties.cpp:323
 #, fuzzy
 #| msgid "Set viewbox position"
 msgctxt "Undo"
 msgid "Set viewbox position"
 msgstr "Stabilește poziția casetei de vizualizare"
 
-#: ../src/ui/dialog/document-properties.cpp:334
+#: ../src/ui/dialog/document-properties.cpp:335
 #, fuzzy
 #| msgid "Set viewbox size"
 msgctxt "Undo"
 msgid "Set viewbox size"
 msgstr "Stabilește dimensiunea casetei de vizualizare"
 
-#: ../src/ui/dialog/document-properties.cpp:386
+#: ../src/ui/dialog/document-properties.cpp:387
 #, fuzzy
 #| msgid "Set page scale"
 msgctxt "Undo"
 msgid "Set page scale"
 msgstr "Stabilește scara paginii"
 
-#: ../src/ui/dialog/document-properties.cpp:466
+#: ../src/ui/dialog/document-properties.cpp:467
 #, fuzzy
 #| msgid "Desk color"
 msgctxt "Undo"
 msgid "Desk color"
 msgstr "Culoarea biroului"
 
-#: ../src/ui/dialog/document-properties.cpp:469
+#: ../src/ui/dialog/document-properties.cpp:470
 #, fuzzy
 #| msgid "Background color"
 msgctxt "Undo"
 msgid "Background color"
 msgstr "Culoare de fundal"
 
-#: ../src/ui/dialog/document-properties.cpp:472
+#: ../src/ui/dialog/document-properties.cpp:473
 #, fuzzy
 #| msgid "Border color"
 msgctxt "Undo"
 msgid "Border color"
 msgstr "Culoarea chenarului"
 
-#: ../src/ui/dialog/document-properties.cpp:515
+#: ../src/ui/dialog/document-properties.cpp:516
 #, fuzzy
 #| msgid "Toggle checkerboard"
 msgctxt "Undo"
 msgid "Toggle checkerboard"
 msgstr "Comută tabla de șah"
 
-#: ../src/ui/dialog/document-properties.cpp:518
+#: ../src/ui/dialog/document-properties.cpp:519
 #, fuzzy
 #| msgid "Toggle page border"
 msgctxt "Undo"
 msgid "Toggle page border"
 msgstr "Comută chenarul paginii"
 
-#: ../src/ui/dialog/document-properties.cpp:521
+#: ../src/ui/dialog/document-properties.cpp:522
 #, fuzzy
 #| msgid "Toggle border on top"
 msgctxt "Undo"
 msgid "Toggle border on top"
 msgstr "Comută chenarul sus de tot"
 
-#: ../src/ui/dialog/document-properties.cpp:524
+#: ../src/ui/dialog/document-properties.cpp:525
 #, fuzzy
 #| msgid "Toggle page shadow"
 msgctxt "Undo"
 msgid "Toggle page shadow"
 msgstr "Comută umbra paginii"
 
-#: ../src/ui/dialog/document-properties.cpp:527
+#: ../src/ui/dialog/document-properties.cpp:528
 #, fuzzy
 #| msgid "Toggle anti-aliasing"
 msgctxt "Undo"
 msgid "Toggle anti-aliasing"
 msgstr "Comută antialisul"
 
-#: ../src/ui/dialog/document-properties.cpp:530
+#: ../src/ui/dialog/document-properties.cpp:531
 #, fuzzy
 #| msgid "Toggle clip to page mode"
 msgctxt "Undo"
 msgid "Toggle clip to page mode"
 msgstr "Comută decuparea la mod pagină"
 
-#: ../src/ui/dialog/document-properties.cpp:533
+#: ../src/ui/dialog/document-properties.cpp:534
 #, fuzzy
 #| msgid "Toggle page label style"
 msgctxt "Undo"
 msgid "Toggle page label style"
 msgstr "Comută stilul de etichetare al paginii"
 
-#: ../src/ui/dialog/document-properties.cpp:536
+#: ../src/ui/dialog/document-properties.cpp:537
 msgctxt "Undo"
 msgid "Toggle system coordinate Y axis orientation"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:539
+#: ../src/ui/dialog/document-properties.cpp:540
 msgctxt "Undo"
 msgid "Toggle system coordinate origin correction"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:574
+#: ../src/ui/dialog/document-properties.cpp:575
 msgid "<b>Guides</b>"
 msgstr "<b>Ghidaje</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:687
+#: ../src/ui/dialog/document-properties.cpp:688
 #, fuzzy
 #| msgid "Link Color Profile"
 msgctxt "Undo"
 msgid "Link Color Profile"
 msgstr "Leagă profilul de culoare"
 
-#: ../src/ui/dialog/document-properties.cpp:737
+#: ../src/ui/dialog/document-properties.cpp:738
 #, fuzzy
 #| msgid "Remove linked color profile"
 msgctxt "Undo"
 msgid "Remove linked color profile"
 msgstr "Elimină profilul de culori legate"
 
-#: ../src/ui/dialog/document-properties.cpp:755
+#: ../src/ui/dialog/document-properties.cpp:756
 msgid "<b>Linked Color Profiles:</b>"
 msgstr "<b>Profiluri de culori legate:</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:757
+#: ../src/ui/dialog/document-properties.cpp:758
 msgid "<b>Available Color Profiles:</b>"
 msgstr "<b>Profiluri de culori disponibile:</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:759
+#: ../src/ui/dialog/document-properties.cpp:760
 msgid "Unlink Profile"
 msgstr "Dezleagă profilul"
 
-#: ../src/ui/dialog/document-properties.cpp:811
+#: ../src/ui/dialog/document-properties.cpp:812
 msgid "Profile Name"
 msgstr "Nume de profil"
 
-#: ../src/ui/dialog/document-properties.cpp:834
+#: ../src/ui/dialog/document-properties.cpp:835
 msgid "External scripts"
 msgstr "Scripturi externe"
 
-#: ../src/ui/dialog/document-properties.cpp:835
+#: ../src/ui/dialog/document-properties.cpp:836
 msgid "Embedded scripts"
 msgstr "Scripturi încorporate"
 
-#: ../src/ui/dialog/document-properties.cpp:839
+#: ../src/ui/dialog/document-properties.cpp:840
 msgid "<b>External script files:</b>"
 msgstr "<b>Fișiere script externe:</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:841
+#: ../src/ui/dialog/document-properties.cpp:842
 msgid "Add the current file name or browse for a file"
 msgstr "Adaugă numele de fișier curent sau răsfoiește după un fișier"
 
-#: ../src/ui/dialog/document-properties.cpp:844
-#: ../src/ui/dialog/document-properties.cpp:900
+#: ../src/ui/dialog/document-properties.cpp:845
+#: ../src/ui/dialog/document-properties.cpp:901
 msgid "Remove"
 msgstr "Elimină"
 
-#: ../src/ui/dialog/document-properties.cpp:895
+#: ../src/ui/dialog/document-properties.cpp:896
 msgid "<b>Embedded script files:</b>"
 msgstr "<b>Fișiere script încorporate:</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:939
+#: ../src/ui/dialog/document-properties.cpp:940
 msgid "Script ID"
 msgstr "ID-ul scriptului"
 
-#: ../src/ui/dialog/document-properties.cpp:945
+#: ../src/ui/dialog/document-properties.cpp:946
 msgid "<b>Content:</b>"
 msgstr "<b>Conținut:</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:1009
+#: ../src/ui/dialog/document-properties.cpp:1010
 msgid "<b>Dublin Core Entities</b>"
 msgstr "Entități Dublin Core"
 
-#: ../src/ui/dialog/document-properties.cpp:1037
+#: ../src/ui/dialog/document-properties.cpp:1038
 msgid "_Save as default"
 msgstr "_Salvează ca implicite"
 
-#: ../src/ui/dialog/document-properties.cpp:1038
+#: ../src/ui/dialog/document-properties.cpp:1039
 msgid "Save this metadata as the default metadata"
 msgstr "Salvează aceste metadate ca metadate implicite"
 
-#: ../src/ui/dialog/document-properties.cpp:1039
+#: ../src/ui/dialog/document-properties.cpp:1040
 msgid "Use _default"
 msgstr "_Folosește cele implicite"
 
-#: ../src/ui/dialog/document-properties.cpp:1040
+#: ../src/ui/dialog/document-properties.cpp:1041
 msgid "Use the previously saved default metadata here"
 msgstr "Folosește metadatele implicite salvate aici în prealabil"
 
-#: ../src/ui/dialog/document-properties.cpp:1054
+#: ../src/ui/dialog/document-properties.cpp:1055
 msgid "<b>License</b>"
 msgstr "<b>Licență</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:1089
+#: ../src/ui/dialog/document-properties.cpp:1090
 #, fuzzy
 #| msgid "Add external script..."
 msgctxt "Undo"
 msgid "Add external script..."
 msgstr "Adaugă un script extern..."
 
-#: ../src/ui/dialog/document-properties.cpp:1103
+#: ../src/ui/dialog/document-properties.cpp:1104
 #, fuzzy
 #| msgid "JavaScript"
 msgid "JavaScript Files"
 msgstr "JavaScript"
 
-#: ../src/ui/dialog/document-properties.cpp:1107
+#: ../src/ui/dialog/document-properties.cpp:1108
 msgid "Select a script to load"
 msgstr "Selectați un script de încărcat"
 
-#: ../src/ui/dialog/document-properties.cpp:1130
+#: ../src/ui/dialog/document-properties.cpp:1131
 #, fuzzy
 #| msgid "Add embedded script..."
 msgctxt "Undo"
 msgid "Add embedded script..."
 msgstr "Adaugă un script încorporat..."
 
-#: ../src/ui/dialog/document-properties.cpp:1162
+#: ../src/ui/dialog/document-properties.cpp:1163
 #, fuzzy
 #| msgid "Remove external script"
 msgctxt "Undo"
 msgid "Remove external script"
 msgstr "Elimină scriptul extern"
 
-#: ../src/ui/dialog/document-properties.cpp:1190
+#: ../src/ui/dialog/document-properties.cpp:1191
 #, fuzzy
 #| msgid "Remove embedded script"
 msgctxt "Undo"
 msgid "Remove embedded script"
 msgstr "Elimină scriptul încorporat"
 
-#: ../src/ui/dialog/document-properties.cpp:1287
+#: ../src/ui/dialog/document-properties.cpp:1288
 #, fuzzy
 #| msgid "Edit embedded script"
 msgctxt "Undo"
 msgid "Edit embedded script"
 msgstr "Editează scriptul încorporat"
 
-#: ../src/ui/dialog/document-properties.cpp:1399
+#: ../src/ui/dialog/document-properties.cpp:1400
 #, fuzzy
 #| msgid "Save Grid"
 msgid "New Grid"
 msgstr "Salvează grila"
 
-#: ../src/ui/dialog/document-properties.cpp:1410
+#: ../src/ui/dialog/document-properties.cpp:1411
 msgid "There are no grids defined."
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1624
+#: ../src/ui/dialog/document-properties.cpp:1625
 #, fuzzy
 #| msgid "Create new grid"
 msgctxt "Undo"
 msgid "Create new grid"
 msgstr "Creează o grilă nouă"
 
-#: ../src/ui/dialog/document-properties.cpp:1659
+#: ../src/ui/dialog/document-properties.cpp:1660
 msgctxt "Grid"
 msgid "Rectangular"
 msgstr "Dreptunghiulară"
 
-#: ../src/ui/dialog/document-properties.cpp:1660
+#: ../src/ui/dialog/document-properties.cpp:1661
 msgctxt "Grid"
 msgid "Axonometric"
 msgstr "Axonometrică"
 
-#: ../src/ui/dialog/document-properties.cpp:1661
+#: ../src/ui/dialog/document-properties.cpp:1662
 msgctxt "Grid"
 msgid "Modular"
 msgstr "Modulară"
 
-#: ../src/ui/dialog/document-properties.cpp:1686
+#: ../src/ui/dialog/document-properties.cpp:1687
 msgid "Makes the grid available for working with on the canvas."
 msgstr "Face grila disponibilă pentru lucrul cu ea pe canava."
 
-#: ../src/ui/dialog/document-properties.cpp:1690
+#: ../src/ui/dialog/document-properties.cpp:1691
 msgid "Snap to visible _grid lines only"
 msgstr "Acroșează numai la liniile vizibile ale _grilei"
 
-#: ../src/ui/dialog/document-properties.cpp:1691
+#: ../src/ui/dialog/document-properties.cpp:1692
 msgid ""
 "When zoomed out, not all grid lines will be displayed. Only the visible ones "
 "will be snapped to"
@@ -26182,7 +26208,7 @@ msgstr ""
 "Când nivelul de zoom se micșorează, nu vor fi afișate toate liniile grilei. "
 "Acroșarea va avea efect doar la cele vizibile."
 
-#: ../src/ui/dialog/document-properties.cpp:1695
+#: ../src/ui/dialog/document-properties.cpp:1696
 msgid ""
 "Determines whether the grid is displayed or not. Objects are still snapped "
 "to invisible grids."
@@ -26190,25 +26216,25 @@ msgstr ""
 "Determină daca grila este afișată sau nu. Elementele sunt încă înfășurate în "
 "grilele invizibile"
 
-#: ../src/ui/dialog/document-properties.cpp:1711
+#: ../src/ui/dialog/document-properties.cpp:1712
 msgid "_Show dots instead of lines"
 msgstr "Arată _puncte în loc de linii"
 
-#: ../src/ui/dialog/document-properties.cpp:1711
+#: ../src/ui/dialog/document-properties.cpp:1712
 msgid "If set, displays dots at gridpoints instead of gridlines"
 msgstr ""
 "Dacă opțiunea este activată, afișează puncte la punctele de grilă în loc de "
 "linii de grilă"
 
-#: ../src/ui/dialog/document-properties.cpp:1715
+#: ../src/ui/dialog/document-properties.cpp:1716
 msgid "Align to page:"
 msgstr "Aliniază la pagină:"
 
-#: ../src/ui/dialog/document-properties.cpp:1726
+#: ../src/ui/dialog/document-properties.cpp:1727
 msgid "Set angle from aspect ratio:"
 msgstr "Stabilește unghiul pe baza raportului de aspect:"
 
-#: ../src/ui/dialog/document-properties.cpp:1736
+#: ../src/ui/dialog/document-properties.cpp:1737
 #: ../share/ui/object-properties.ui:94
 msgid "Set"
 msgstr "Aplică"
@@ -26216,7 +26242,7 @@ msgstr "Aplică"
 #. TRANSLATORS: Axonometric grid looks like a pattern of parallelograms. Their width to height proportions
 #. can be manipulated by changing angles in the axonometric grid. This DX/DY ratio does just that.
 #. Pressing "Set" button will calculate grid angles to produce parallelograms with requested widh to height ratio.
-#: ../src/ui/dialog/document-properties.cpp:1743
+#: ../src/ui/dialog/document-properties.cpp:1744
 msgid ""
 "Automatically calculate angles from width to height ratio\n"
 "of a single grid parallelogram"
@@ -26224,198 +26250,198 @@ msgstr ""
 "Calculează automat unghiurile din raportul lățime-înălțime\n"
 "al unui paralelogram cu o singură grilă"
 
-#: ../src/ui/dialog/document-properties.cpp:1778
+#: ../src/ui/dialog/document-properties.cpp:1779
 msgid "Grid _units:"
 msgstr "_Unități pentru grilă:"
 
-#: ../src/ui/dialog/document-properties.cpp:1780
+#: ../src/ui/dialog/document-properties.cpp:1781
 msgid "_Origin X:"
 msgstr "_Origine X:"
 
-#: ../src/ui/dialog/document-properties.cpp:1780
+#: ../src/ui/dialog/document-properties.cpp:1781
 #: ../src/ui/dialog/inkscape-preferences.cpp:2219
 #: ../src/ui/dialog/inkscape-preferences.cpp:2234
 #: ../src/ui/dialog/inkscape-preferences.cpp:2266
 msgid "X coordinate of grid origin"
 msgstr "Coordonata X a originii grilei"
 
-#: ../src/ui/dialog/document-properties.cpp:1783
+#: ../src/ui/dialog/document-properties.cpp:1784
 msgid "O_rigin Y:"
 msgstr "O_rigine Y:"
 
-#: ../src/ui/dialog/document-properties.cpp:1783
+#: ../src/ui/dialog/document-properties.cpp:1784
 #: ../src/ui/dialog/inkscape-preferences.cpp:2220
 #: ../src/ui/dialog/inkscape-preferences.cpp:2235
 #: ../src/ui/dialog/inkscape-preferences.cpp:2267
 msgid "Y coordinate of grid origin"
 msgstr "Coordonata Y a originii grilei"
 
-#: ../src/ui/dialog/document-properties.cpp:1786
-#: ../src/ui/dialog/document-properties.cpp:2046
+#: ../src/ui/dialog/document-properties.cpp:1787
+#: ../src/ui/dialog/document-properties.cpp:2058
 #: ../src/ui/dialog/inkscape-preferences.cpp:2221
 msgid "Distance between vertical grid lines"
 msgstr "Distanța dintre liniile de grilă verticale"
 
-#: ../src/ui/dialog/document-properties.cpp:1789
-#: ../src/ui/dialog/document-properties.cpp:2048
+#: ../src/ui/dialog/document-properties.cpp:1790
+#: ../src/ui/dialog/document-properties.cpp:2060
 #: ../src/ui/dialog/inkscape-preferences.cpp:2222
 msgid "Distance between horizontal grid lines"
 msgstr "Distanța dintre liniile de grilă orizontale"
 
-#: ../src/ui/dialog/document-properties.cpp:1793
+#: ../src/ui/dialog/document-properties.cpp:1794
 msgid "Gap _X:"
 msgstr "Golul _X:"
 
-#: ../src/ui/dialog/document-properties.cpp:1793
+#: ../src/ui/dialog/document-properties.cpp:1794
 #: ../src/ui/dialog/inkscape-preferences.cpp:2270
 #, fuzzy
 #| msgid "Horizontal spacing between columns."
 msgid "Horizontal distance between blocks"
 msgstr "Spațiere orizontală între coloane."
 
-#: ../src/ui/dialog/document-properties.cpp:1796
+#: ../src/ui/dialog/document-properties.cpp:1797
 msgid "Gap _Y:"
 msgstr "Golul _Y:"
 
-#: ../src/ui/dialog/document-properties.cpp:1796
+#: ../src/ui/dialog/document-properties.cpp:1797
 #: ../src/ui/dialog/inkscape-preferences.cpp:2271
 #, fuzzy
 #| msgid "Vertical spacing between rows."
 msgid "Vertical distance between blocks"
 msgstr "Spațiere verticală între coloane."
 
-#: ../src/ui/dialog/document-properties.cpp:1799
+#: ../src/ui/dialog/document-properties.cpp:1800
 #, fuzzy
 #| msgid "_Origin X:"
 msgid "_Margin X:"
 msgstr "_Origine X:"
 
-#: ../src/ui/dialog/document-properties.cpp:1799
+#: ../src/ui/dialog/document-properties.cpp:1800
 #: ../src/ui/dialog/inkscape-preferences.cpp:2272
 msgid "Right and left margins"
 msgstr "Marginile din dreapta și stânga"
 
-#: ../src/ui/dialog/document-properties.cpp:1802
+#: ../src/ui/dialog/document-properties.cpp:1803
 #, fuzzy
 #| msgid "O_rigin Y:"
 msgid "M_argin Y:"
 msgstr "O_rigine Y:"
 
-#: ../src/ui/dialog/document-properties.cpp:1802
+#: ../src/ui/dialog/document-properties.cpp:1803
 #: ../src/ui/dialog/inkscape-preferences.cpp:2273
 #, fuzzy
 #| msgid "Top to bottom"
 msgid "Top and bottom margins"
 msgstr "De sus în jos"
 
-#: ../src/ui/dialog/document-properties.cpp:1806
+#: ../src/ui/dialog/document-properties.cpp:1807
 #, fuzzy
 #| msgid "Angle X:"
 msgid "An_gle of X:"
 msgstr "Unghiul X:"
 
-#: ../src/ui/dialog/document-properties.cpp:1806
+#: ../src/ui/dialog/document-properties.cpp:1807
 #: ../src/ui/dialog/inkscape-preferences.cpp:2242
 #, fuzzy
 #| msgid "Angle of PLs in X direction"
 msgid "Angle of x-axis relative to horizontal direction"
 msgstr "Unghiul liniei de perspectivă pe direcția X"
 
-#: ../src/ui/dialog/document-properties.cpp:1808
+#: ../src/ui/dialog/document-properties.cpp:1809
 #, fuzzy
 #| msgid "Angle Z:"
 msgid "Ang_le of Z:"
 msgstr "Unghiul Z:"
 
-#: ../src/ui/dialog/document-properties.cpp:1808
+#: ../src/ui/dialog/document-properties.cpp:1809
 #: ../src/ui/dialog/inkscape-preferences.cpp:2244
 #, fuzzy
 #| msgid "Angle of PLs in X direction"
 msgid "Angle of z-axis relative to horizontal direction"
 msgstr "Unghiul liniei de perspectivă pe direcția X"
 
-#: ../src/ui/dialog/document-properties.cpp:1810
+#: ../src/ui/dialog/document-properties.cpp:1811
 #: ../src/ui/dialog/inkscape-preferences.cpp:2246
 msgid ""
 "If set, y-axis will be vertical. Otherwise, it will be calculated from x and "
 "z angles."
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1813
+#: ../src/ui/dialog/document-properties.cpp:1814
 #, fuzzy
 #| msgid "Border color"
 msgid "Grid color"
 msgstr "Culoarea chenarului"
 
-#: ../src/ui/dialog/document-properties.cpp:1814
+#: ../src/ui/dialog/document-properties.cpp:1815
 #, fuzzy
 #| msgid "Color of the minor grid lines"
 msgid "Color of the grid lines"
 msgstr "Culoarea liniilor minore de grilă"
 
-#: ../src/ui/dialog/document-properties.cpp:1828
+#: ../src/ui/dialog/document-properties.cpp:1829
 #, fuzzy
 #| msgid "Major grid line every:"
 msgid "Major grid line e_very:"
 msgstr "Câte o linie principală de grilă la fiecare:"
 
-#: ../src/ui/dialog/document-properties.cpp:1828
+#: ../src/ui/dialog/document-properties.cpp:1829
 #, fuzzy
 #| msgid "Number of slides"
 msgid "Number of lines"
 msgstr "Numărul de diapozitive"
 
 # hm ? un lucru nu poate avea mai multe unități de măsură în același timp
-#: ../src/ui/dialog/document-properties.cpp:1832
+#: ../src/ui/dialog/document-properties.cpp:1833
 #, fuzzy
 #| msgid "Change grid units"
 msgctxt "Undo"
 msgid "Change grid units"
 msgstr "Schimbă unitățile grilei"
 
-#: ../src/ui/dialog/document-properties.cpp:1833
 #: ../src/ui/dialog/document-properties.cpp:1834
 #: ../src/ui/dialog/document-properties.cpp:1835
-#: ../src/ui/dialog/document-properties.cpp:1839
+#: ../src/ui/dialog/document-properties.cpp:1836
+#: ../src/ui/dialog/document-properties.cpp:1840
 #, fuzzy
 #| msgid "Page dimensions"
 msgctxt "Undo"
 msgid "Change grid dimensions"
 msgstr "Dimensiuni de pagină"
 
-#: ../src/ui/dialog/document-properties.cpp:1836
+#: ../src/ui/dialog/document-properties.cpp:1837
 #, fuzzy
 #| msgid "Change gradient stop color"
 msgctxt "Undo"
 msgid "Change grid color"
 msgstr "Schimbă culoarea de terminație a degradeului"
 
-#: ../src/ui/dialog/document-properties.cpp:1837
+#: ../src/ui/dialog/document-properties.cpp:1838
 #, fuzzy
 #| msgid "Change grid number of lines"
 msgctxt "Undo"
 msgid "Change grid number of lines"
 msgstr "Schimbă numărul de linii al grilei"
 
-#: ../src/ui/dialog/document-properties.cpp:1855
+#: ../src/ui/dialog/document-properties.cpp:1856
 #, fuzzy
 #| msgid "Swap operands"
 msgid "Swap axes"
 msgstr "Operanzi de schimb"
 
-#: ../src/ui/dialog/document-properties.cpp:1856
+#: ../src/ui/dialog/document-properties.cpp:1857
 #, fuzzy
 #| msgid "Axonometric Grid"
 msgid "Swap axonometric grid axes"
 msgstr "Grilă axonometrică"
 
-#: ../src/ui/dialog/document-properties.cpp:1889
+#: ../src/ui/dialog/document-properties.cpp:1890
 #, fuzzy
 #| msgid "Delete guide"
 msgid "Delete this grid"
 msgstr "Șterge ghidajul"
 
-#: ../src/ui/dialog/document-properties.cpp:1893
+#: ../src/ui/dialog/document-properties.cpp:1894
 #, fuzzy
 #| msgid "Remove grid"
 msgctxt "Undo"
@@ -26423,60 +26449,60 @@ msgid "Remove grid"
 msgstr "Elimină grila"
 
 # titlu pe chenar
-#: ../src/ui/dialog/document-properties.cpp:1909
+#: ../src/ui/dialog/document-properties.cpp:1910
 #, fuzzy
 #| msgid "Align"
 msgctxt "popup-align-grid-origin"
 msgid "Align"
 msgstr "Aliniere"
 
-#: ../src/ui/dialog/document-properties.cpp:1910
+#: ../src/ui/dialog/document-properties.cpp:1911
 msgid "Align grid origin relative to active page."
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1942
+#: ../src/ui/dialog/document-properties.cpp:1943
 #, fuzzy
 #| msgid "Change node type"
 msgid "Change to a different grid type."
 msgstr "Schimbă tipul nodului"
 
-#: ../src/ui/dialog/document-properties.cpp:2045
+#: ../src/ui/dialog/document-properties.cpp:2057
 #, fuzzy
 #| msgid "Blur width:"
 msgid "Block _width:"
 msgstr "Lățime de neclaritate:"
 
-#: ../src/ui/dialog/document-properties.cpp:2045
+#: ../src/ui/dialog/document-properties.cpp:2057
 msgid "Spacing _X:"
 msgstr "Spațiere _X:"
 
-#: ../src/ui/dialog/document-properties.cpp:2046
+#: ../src/ui/dialog/document-properties.cpp:2058
 #: ../src/ui/dialog/inkscape-preferences.cpp:2268
 #, fuzzy
 #| msgid "Width of rectangle"
 msgid "Width of grid modules"
 msgstr "Lățimea dreptunghiului"
 
-#: ../src/ui/dialog/document-properties.cpp:2047
+#: ../src/ui/dialog/document-properties.cpp:2059
 msgid "Spacing _Y:"
 msgstr "Spațiere _Y:"
 
-#: ../src/ui/dialog/document-properties.cpp:2051
+#: ../src/ui/dialog/document-properties.cpp:2063
 msgid "_Height:"
 msgstr "Î_nălțime:"
 
-#: ../src/ui/dialog/document-properties.cpp:2052
+#: ../src/ui/dialog/document-properties.cpp:2064
 #: ../src/ui/dialog/inkscape-preferences.cpp:2237
 msgid "Height of grid cell, vertical distance between grid intersections"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:2055
+#: ../src/ui/dialog/document-properties.cpp:2067
 #, fuzzy
 #| msgid "Blur height:"
 msgid "Block _height:"
 msgstr "Înălțime de neclaritate:"
 
-#: ../src/ui/dialog/document-properties.cpp:2056
+#: ../src/ui/dialog/document-properties.cpp:2068
 #: ../src/ui/dialog/inkscape-preferences.cpp:2269
 #, fuzzy
 #| msgid "Height of rectangle"
@@ -27185,7 +27211,7 @@ msgstr "Sursă nouă de lumină"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1447
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1566
-#: ../src/ui/dialog/guides.cpp:298 ../src/ui/dialog/transformation.cpp:78
+#: ../src/ui/dialog/guides.cpp:300 ../src/ui/dialog/transformation.cpp:80
 msgid "_Duplicate"
 msgstr "_Duplică"
 
@@ -28288,68 +28314,68 @@ msgstr "_Potrivește în chenarul de selecție"
 msgid "_Set spacing:"
 msgstr "_Specifică spațierea:"
 
-#: ../src/ui/dialog/guides.cpp:39
+#: ../src/ui/dialog/guides.cpp:41
 msgid "Lo_cked"
 msgstr "Blo_cat"
 
-#: ../src/ui/dialog/guides.cpp:40
+#: ../src/ui/dialog/guides.cpp:42
 msgid "Rela_tive change"
 msgstr "Modificare rela_tivă"
 
-#: ../src/ui/dialog/guides.cpp:41
+#: ../src/ui/dialog/guides.cpp:43
 msgctxt "Guides"
 msgid "_X:"
 msgstr "_X:"
 
-#: ../src/ui/dialog/guides.cpp:42
+#: ../src/ui/dialog/guides.cpp:44
 msgctxt "Guides"
 msgid "_Y:"
 msgstr "_Y:"
 
-#: ../src/ui/dialog/guides.cpp:43
+#: ../src/ui/dialog/guides.cpp:45
 msgid "_Label:"
 msgstr "E_tichetă:"
 
-#: ../src/ui/dialog/guides.cpp:43
+#: ../src/ui/dialog/guides.cpp:45
 msgid "Optionally give this guideline a name"
 msgstr "Opțional, dați un nume acestui ghid"
 
-#: ../src/ui/dialog/guides.cpp:44
+#: ../src/ui/dialog/guides.cpp:46
 msgid "_Angle:"
 msgstr "Ung_hi:"
 
-#: ../src/ui/dialog/guides.cpp:48
+#: ../src/ui/dialog/guides.cpp:50
 msgid "Lock the movement of guides"
 msgstr "Încuie mișcarea ghidajelor"
 
-#: ../src/ui/dialog/guides.cpp:50
+#: ../src/ui/dialog/guides.cpp:52
 msgid "Move and/or rotate the guide relative to current settings"
 msgstr "Mută și/sau rotește ghidajele relativ cu setările curente"
 
-#: ../src/ui/dialog/guides.cpp:96
+#: ../src/ui/dialog/guides.cpp:98
 #, fuzzy
 #| msgid "Set guide properties"
 msgctxt "Undo"
 msgid "Set guide properties"
 msgstr "Setează proprietășile ghidajelor"
 
-#: ../src/ui/dialog/guides.cpp:154
+#: ../src/ui/dialog/guides.cpp:156
 #, fuzzy
 #| msgid "Duplicate guide"
 msgctxt "Undo"
 msgid "Duplicate guide"
 msgstr "Duplică ghidajul"
 
-#: ../src/ui/dialog/guides.cpp:159
+#: ../src/ui/dialog/guides.cpp:161
 msgid "Guideline"
 msgstr "Linie de ghidare"
 
-#: ../src/ui/dialog/guides.cpp:313
+#: ../src/ui/dialog/guides.cpp:315
 #, c-format
 msgid "Guideline ID: %s"
 msgstr "ID linie de ghidare: %s"
 
-#: ../src/ui/dialog/guides.cpp:319
+#: ../src/ui/dialog/guides.cpp:321
 #, c-format
 msgid "Current: %s"
 msgstr "Curent: %s"
@@ -30436,7 +30462,7 @@ msgstr ""
 "setează la 0 pentru nicio indentație"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2405
-#: ../src/ui/dialog/object-attributes.cpp:1945
+#: ../src/ui/dialog/object-attributes.cpp:1850
 msgid "Path data"
 msgstr "Datele traseului"
 
@@ -32759,7 +32785,7 @@ msgstr "Modifică poziția nodului"
 #: ../src/ui/dialog/knot-properties.cpp:97
 #: ../src/ui/dialog/layer-properties.cpp:213
 #: ../src/ui/dialog/lpe-powerstroke-properties.cpp:93
-#: ../src/ui/dialog/transformation.cpp:104
+#: ../src/ui/dialog/transformation.cpp:106
 msgid "_Move"
 msgstr "_Mutare"
 
@@ -33190,176 +33216,166 @@ msgctxt "Undo"
 msgid "Change arc type"
 msgstr "Schimbă tipul de arc"
 
-#: ../src/ui/dialog/object-attributes.cpp:1664
-#: ../share/extensions/layers2svgfont.inx:8
-#: ../share/extensions/new_glyph_layer.inx:9
-#: ../share/extensions/next_glyph_layer.inx:8
-#: ../share/extensions/previous_glyph_layer.inx:8
-#: ../share/extensions/setup_typography_canvas.inx:13
-#: ../share/extensions/svgfont2layers.inx:9
-msgid "Typography"
-msgstr "Tipografie"
-
-#: ../src/ui/dialog/object-attributes.cpp:1699
+#: ../src/ui/dialog/object-attributes.cpp:1671
 #, fuzzy
 #| msgid "End path:"
 msgctxt "<text> on path"
 msgid "on path"
 msgstr "Traseul de sfârșit"
 
-#: ../src/ui/dialog/object-attributes.cpp:1908
+#: ../src/ui/dialog/object-attributes.cpp:1813
 #, fuzzy
 #| msgid "Nodes"
 msgctxt "Number of path nodes follows"
 msgid "Nodes: "
 msgstr "Noduri"
 
-#: ../src/ui/dialog/object-attributes.cpp:1968
+#: ../src/ui/dialog/object-attributes.cpp:1873
 #, fuzzy
 #| msgid "Change opacity"
 msgctxt "Undo"
 msgid "Change path"
 msgstr "Schimbă opacitatea"
 
-#: ../src/ui/dialog/object-attributes.cpp:1977
+#: ../src/ui/dialog/object-attributes.cpp:1882
 #, fuzzy
 #| msgid "line midpoint"
 msgid "Polyline points"
 msgstr "punctul median al liniei"
 
-#: ../src/ui/dialog/object-attributes.cpp:1992
-#: ../src/ui/dialog/object-attributes.cpp:2015
+#: ../src/ui/dialog/object-attributes.cpp:1897
+#: ../src/ui/dialog/object-attributes.cpp:1920
 #, fuzzy
 #| msgid "Change isolation"
 msgctxt "Undo"
 msgid "Change polyline"
 msgstr "Schimbă izolarea"
 
-#: ../src/ui/dialog/object-attributes.cpp:2000
+#: ../src/ui/dialog/object-attributes.cpp:1905
 #, fuzzy
 #| msgid "Polygons"
 msgid "Polygon points"
 msgstr "Poligoane"
 
 # hm ? apare (și) la „x obiecte de tip a, b, c, etc.”
-#: ../src/ui/dialog/object-attributes.cpp:2036
+#: ../src/ui/dialog/object-attributes.cpp:1941
 #, fuzzy
 #| msgctxt "Verb"
 #| msgid "Group"
 msgid "Group"
 msgstr "Grupează"
 
-#: ../src/ui/dialog/object-attributes.cpp:2039
-#: ../src/ui/dialog/object-attributes.cpp:2056
+#: ../src/ui/dialog/object-attributes.cpp:1944
+#: ../src/ui/dialog/object-attributes.cpp:1961
 #, fuzzy
 #| msgid "Ungroup selected objects"
 msgid "Enter into this group to select objects"
 msgstr "Degrupează obiectele selectate"
 
-#: ../src/ui/dialog/object-attributes.cpp:2043
-#: ../src/ui/dialog/object-attributes.cpp:2060
+#: ../src/ui/dialog/object-attributes.cpp:1948
+#: ../src/ui/dialog/object-attributes.cpp:1965
 #, fuzzy
 #| msgid "Segment size"
 msgid "Elements"
 msgstr "Dimensiunea segmentului"
 
-#: ../src/ui/dialog/object-attributes.cpp:2047
+#: ../src/ui/dialog/object-attributes.cpp:1952
 #, fuzzy
 #| msgid "Remove stroke"
 msgid "Remove style"
 msgstr "Elimină conturul"
 
-#: ../src/ui/dialog/object-attributes.cpp:2048
+#: ../src/ui/dialog/object-attributes.cpp:1953
 msgid ""
 "Remove style from group elements\n"
 "to override it with group style"
 msgstr ""
 
-#: ../src/ui/dialog/object-attributes.cpp:2077
+#: ../src/ui/dialog/object-attributes.cpp:1982
 #, fuzzy
 #| msgid "Remove stroke"
 msgctxt "Undo"
 msgid "Removed style"
 msgstr "Elimină conturul"
 
-#: ../src/ui/dialog/object-attributes.cpp:2108
-#: ../src/ui/dialog/object-attributes.cpp:2136
+#: ../src/ui/dialog/object-attributes.cpp:2013
+#: ../src/ui/dialog/object-attributes.cpp:2041
 msgid "Go to"
 msgstr ""
 
-#: ../src/ui/dialog/object-attributes.cpp:2110
-#: ../src/ui/dialog/object-attributes.cpp:2137
+#: ../src/ui/dialog/object-attributes.cpp:2015
+#: ../src/ui/dialog/object-attributes.cpp:2042
 #, fuzzy
 #| msgid "Select original"
 msgid "Select original object"
 msgstr "Selectează traseul original"
 
-#: ../src/ui/dialog/object-attributes.cpp:2118
-#: ../src/ui/dialog/object-attributes.cpp:2128
-#: ../src/ui/dialog/object-attributes.cpp:2147 ../share/ui/widget-recolor.ui:28
+#: ../src/ui/dialog/object-attributes.cpp:2023
+#: ../src/ui/dialog/object-attributes.cpp:2033
+#: ../src/ui/dialog/object-attributes.cpp:2052 ../share/ui/widget-recolor.ui:28
 #, fuzzy
 #| msgid "Origin"
 msgid "Original"
 msgstr "Origine"
 
-#: ../src/ui/dialog/object-attributes.cpp:2121
+#: ../src/ui/dialog/object-attributes.cpp:2026
 #, fuzzy
 #| msgid "Search style"
 msgid "Steal style"
 msgstr "Caută stiluri"
 
-#: ../src/ui/dialog/object-attributes.cpp:2122
+#: ../src/ui/dialog/object-attributes.cpp:2027
 msgid ""
 "Remove style from the original element\n"
 "and place it on this clone"
 msgstr ""
 
-#: ../src/ui/dialog/object-attributes.cpp:2129
+#: ../src/ui/dialog/object-attributes.cpp:2034
 msgid "Link this clone to original element"
 msgstr ""
 
-#: ../src/ui/dialog/object-attributes.cpp:2148
+#: ../src/ui/dialog/object-attributes.cpp:2053
 #, fuzzy
 #| msgid "Link to item"
 msgid "Link to"
 msgstr "Conectează la element"
 
-#: ../src/ui/dialog/object-attributes.cpp:2183
+#: ../src/ui/dialog/object-attributes.cpp:2088
 #, fuzzy
 #| msgid "Transfer type:"
 msgctxt "Undo"
 msgid "Transferred style"
 msgstr "Tip de transfer:"
 
-#: ../src/ui/dialog/object-attributes.cpp:2268
+#: ../src/ui/dialog/object-attributes.cpp:2173
 #, fuzzy
 #| msgid "Type"
 msgid "Types"
 msgstr "Tip"
 
 # titlu de tab la umplere și contur
-#: ../src/ui/dialog/object-attributes.cpp:2272
+#: ../src/ui/dialog/object-attributes.cpp:2177
 #, fuzzy
 #| msgid "Fill"
 msgid "Fills"
 msgstr "Umplere"
 
 # tooltip
-#: ../src/ui/dialog/object-attributes.cpp:2280
+#: ../src/ui/dialog/object-attributes.cpp:2185
 #, fuzzy
 #| msgid "Stroke width"
 msgid "Stroke widths"
 msgstr "Lățimea conturului"
 
 # tooltip
-#: ../src/ui/dialog/object-attributes.cpp:2304
+#: ../src/ui/dialog/object-attributes.cpp:2209
 #, fuzzy
 #| msgid "Stroke width"
 msgctxt "Undo"
 msgid "stroke width"
 msgstr "Lățimea conturului"
 
-#: ../src/ui/dialog/object-attributes.cpp:2315
+#: ../src/ui/dialog/object-attributes.cpp:2220
 #, fuzzy
 #| msgid "Object"
 msgid "%1 Object"
@@ -33368,11 +33384,11 @@ msgstr[0] "Obiect"
 msgstr[1] "Obiect"
 msgstr[2] "Obiect"
 
-#: ../src/ui/dialog/object-attributes.cpp:2453
+#: ../src/ui/dialog/object-attributes.cpp:2358
 msgid "Defaults"
 msgstr "Valori implicite"
 
-#: ../src/ui/dialog/objects.cpp:864 ../src/ui/widget/selected-style.cpp:571
+#: ../src/ui/dialog/objects.cpp:869 ../src/ui/widget/selected-style.cpp:571
 #: ../src/ui/widget/selected-style.cpp:978
 #, fuzzy
 #| msgid "Change opacity"
@@ -33380,39 +33396,39 @@ msgctxt "Undo"
 msgid "Change opacity"
 msgstr "Schimbă opacitatea"
 
-#: ../src/ui/dialog/objects.cpp:901
+#: ../src/ui/dialog/objects.cpp:906
 #, fuzzy
 #| msgid "Change blend mode"
 msgctxt "Undo"
 msgid "Change blend mode"
 msgstr "Schimbă modul de mixare"
 
-#: ../src/ui/dialog/objects.cpp:1302 ../src/ui/dialog/objects.cpp:1679
+#: ../src/ui/dialog/objects.cpp:1301 ../src/ui/dialog/objects.cpp:1678
 #, fuzzy
 #| msgid "Toggle item visibility"
 msgctxt "Undo"
 msgid "Toggle item visibility"
 msgstr "Comută vizibilitatea elementului"
 
-#: ../src/ui/dialog/objects.cpp:1351
+#: ../src/ui/dialog/objects.cpp:1350
 msgid "Highlight Color"
 msgstr "Culoare de evidențiere"
 
-#: ../src/ui/dialog/objects.cpp:1357
+#: ../src/ui/dialog/objects.cpp:1356
 #, fuzzy
 #| msgid "Set item highlight color"
 msgctxt "Undo"
 msgid "Set item highlight color"
 msgstr "Stabilește culoarea de evidențiere a obiectului"
 
-#: ../src/ui/dialog/objects.cpp:1396 ../src/ui/dialog/objects.cpp:1683
+#: ../src/ui/dialog/objects.cpp:1395 ../src/ui/dialog/objects.cpp:1682
 #, fuzzy
 #| msgid "Toggle item locking"
 msgctxt "Undo"
 msgid "Toggle item locking"
 msgstr "Comută blocarea elementului"
 
-#: ../src/ui/dialog/objects.cpp:1608
+#: ../src/ui/dialog/objects.cpp:1607
 msgid ""
 "<b>Hold ALT</b> while hovering over item to highlight, <b>hold SHIFT</b> and "
 "click to hide/lock all."
@@ -33420,14 +33436,14 @@ msgstr ""
 "<b>Țineți apăsat ALT</b> în timp ce survolați elementul de evidențiat, "
 "<b>țineți apăsat SHIFT</b> și clic pentru a ascunde/bloca toate."
 
-#: ../src/ui/dialog/objects.cpp:1891
+#: ../src/ui/dialog/objects.cpp:1890
 #, fuzzy
 #| msgid "Rename object"
 msgctxt "Undo"
 msgid "Rename object"
 msgstr "Redenumește obiectul"
 
-#: ../src/ui/dialog/objects.cpp:2065
+#: ../src/ui/dialog/objects.cpp:2064
 #, fuzzy
 #| msgid "Move items"
 msgctxt "Undo"
@@ -34164,48 +34180,48 @@ msgstr "_Aranjează"
 msgid "Arrange selected objects"
 msgstr "Aranjează obiectele selectate"
 
-#: ../src/ui/dialog/transformation.cpp:47
-#: ../src/ui/dialog/transformation.cpp:57
+#: ../src/ui/dialog/transformation.cpp:49
+#: ../src/ui/dialog/transformation.cpp:59
 #, fuzzy
 #| msgid "_Horizontal:"
 msgid "_Horizontal"
 msgstr "_Orizontal:"
 
-#: ../src/ui/dialog/transformation.cpp:47
+#: ../src/ui/dialog/transformation.cpp:49
 msgid "Horizontal displacement (relative) or position (absolute)"
 msgstr "Deplasament orizontal (relativ), sau poziție (absolută)"
 
-#: ../src/ui/dialog/transformation.cpp:49
-#: ../src/ui/dialog/transformation.cpp:59
+#: ../src/ui/dialog/transformation.cpp:51
+#: ../src/ui/dialog/transformation.cpp:61
 #, fuzzy
 #| msgid "_Vertical:"
 msgid "_Vertical"
 msgstr "_Vertical:"
 
-#: ../src/ui/dialog/transformation.cpp:49
+#: ../src/ui/dialog/transformation.cpp:51
 msgid "Vertical displacement (relative) or position (absolute)"
 msgstr "Deplasament vertical (relativ), sau poziție (absolută)"
 
-#: ../src/ui/dialog/transformation.cpp:51
+#: ../src/ui/dialog/transformation.cpp:53
 msgid "Horizontal size (absolute or percentage of current)"
 msgstr "Dimensiune orizontală (absolută, sau procent din cea curentă)"
 
-#: ../src/ui/dialog/transformation.cpp:53
+#: ../src/ui/dialog/transformation.cpp:55
 msgid "Vertical size (absolute or percentage of current)"
 msgstr "Dimensiune verticală (absolută, sau procent din cea curentă)"
 
-#: ../src/ui/dialog/transformation.cpp:55
+#: ../src/ui/dialog/transformation.cpp:57
 #, fuzzy
 #| msgid "A_ngle:"
 msgid "A_ngle"
 msgstr "U_nghi:"
 
-#: ../src/ui/dialog/transformation.cpp:55
-#: ../src/ui/dialog/transformation.cpp:758
+#: ../src/ui/dialog/transformation.cpp:57
+#: ../src/ui/dialog/transformation.cpp:760
 msgid "Rotation angle (positive = counterclockwise)"
 msgstr "Unghi de rotație (pozitiv = sens antiorar)"
 
-#: ../src/ui/dialog/transformation.cpp:57
+#: ../src/ui/dialog/transformation.cpp:59
 msgid ""
 "Horizontal skew angle (positive = counterclockwise), or absolute "
 "displacement, or percentage displacement"
@@ -34213,7 +34229,7 @@ msgstr ""
 "Unghiul de înclinare pe orizontală (pozitiv = sens antiorar), sau "
 "deplasament absolut, sau deplasament în procente"
 
-#: ../src/ui/dialog/transformation.cpp:59
+#: ../src/ui/dialog/transformation.cpp:61
 msgid ""
 "Vertical skew angle (positive = clockwise), or absolute displacement, or "
 "percentage displacement"
@@ -34221,47 +34237,47 @@ msgstr ""
 "Unghiul de înclinare pe verticală (pozitiv = sens orar), sau deplasament "
 "absolut, sau deplasament în procente"
 
-#: ../src/ui/dialog/transformation.cpp:62
+#: ../src/ui/dialog/transformation.cpp:64
 msgid "Transformation matrix element A"
 msgstr "Elementul A al matricei de transformare"
 
-#: ../src/ui/dialog/transformation.cpp:63
+#: ../src/ui/dialog/transformation.cpp:65
 msgid "Transformation matrix element B"
 msgstr "Elementul B al matricei de transformare"
 
-#: ../src/ui/dialog/transformation.cpp:64
+#: ../src/ui/dialog/transformation.cpp:66
 msgid "Transformation matrix element C"
 msgstr "Elementul C al matricei de transformare"
 
-#: ../src/ui/dialog/transformation.cpp:65
+#: ../src/ui/dialog/transformation.cpp:67
 msgid "Transformation matrix element D"
 msgstr "Elementul D al matricei de transformare"
 
-#: ../src/ui/dialog/transformation.cpp:66
+#: ../src/ui/dialog/transformation.cpp:68
 msgid "Transformation matrix element E"
 msgstr "Elementul E al matricei de transformare"
 
-#: ../src/ui/dialog/transformation.cpp:68
+#: ../src/ui/dialog/transformation.cpp:70
 msgid "Transformation matrix element F"
 msgstr "Elementul F al matricei de transformare"
 
-#: ../src/ui/dialog/transformation.cpp:71
+#: ../src/ui/dialog/transformation.cpp:73
 msgid "Rela_tive move"
 msgstr "Mu_tă relativ"
 
-#: ../src/ui/dialog/transformation.cpp:72
+#: ../src/ui/dialog/transformation.cpp:74
 msgid "_Scale proportionally"
 msgstr "_Scalează proporțional"
 
-#: ../src/ui/dialog/transformation.cpp:73
+#: ../src/ui/dialog/transformation.cpp:75
 msgid "Apply to each _object separately"
 msgstr "Aplică separat pentru fiecare _obiect"
 
-#: ../src/ui/dialog/transformation.cpp:74
+#: ../src/ui/dialog/transformation.cpp:76
 msgid "Edit c_urrent matrix"
 msgstr "Editează matricea _curentă"
 
-#: ../src/ui/dialog/transformation.cpp:89
+#: ../src/ui/dialog/transformation.cpp:91
 msgid ""
 "Add the specified relative displacement to the current position; otherwise, "
 "edit the current absolute position directly"
@@ -34269,11 +34285,11 @@ msgstr ""
 "Adaugă deplasamentul relativ specificat la poziția curentă; dacă nu, "
 "editează direct poziția absolută curentă"
 
-#: ../src/ui/dialog/transformation.cpp:92
+#: ../src/ui/dialog/transformation.cpp:94
 msgid "Preserve the width/height ratio of the scaled objects"
 msgstr "Păstrează raportul de lățime/înălțime al obiectelor scalate"
 
-#: ../src/ui/dialog/transformation.cpp:95
+#: ../src/ui/dialog/transformation.cpp:97
 msgid ""
 "Apply the scale/rotate/skew to each selected object separately; otherwise, "
 "transform the selection as a whole"
@@ -34281,7 +34297,7 @@ msgstr ""
 "Aplică dimensionarea/rotația/înclinarea fiecărui obiect slectat, în parte; "
 "altfel transformă selecția cu totul"
 
-#: ../src/ui/dialog/transformation.cpp:98
+#: ../src/ui/dialog/transformation.cpp:100
 msgid ""
 "Edit the current transform= matrix; otherwise, post-multiply transform= by "
 "this matrix"
@@ -34290,52 +34306,52 @@ msgstr ""
 "transformare= cu această matrice"
 
 # apare ca titlu pe un tab
-#: ../src/ui/dialog/transformation.cpp:108
+#: ../src/ui/dialog/transformation.cpp:110
 msgid "_Scale"
 msgstr "_Scalare"
 
 # apare ca titlu pe un tab
-#: ../src/ui/dialog/transformation.cpp:112
+#: ../src/ui/dialog/transformation.cpp:114
 msgid "_Rotate"
 msgstr "_Rotire"
 
 # apare ca titlu pe un tab
-#: ../src/ui/dialog/transformation.cpp:116
+#: ../src/ui/dialog/transformation.cpp:118
 msgid "Ske_w"
 msgstr "În_clinare"
 
 # apare ca titlu pe un tab
-#: ../src/ui/dialog/transformation.cpp:120
+#: ../src/ui/dialog/transformation.cpp:122
 msgid "Matri_x"
 msgstr "Matri_ce"
 
-#: ../src/ui/dialog/transformation.cpp:150
+#: ../src/ui/dialog/transformation.cpp:152
 msgid "Reset the values on the current tab to defaults"
 msgstr "Restabilește la implicit valorile tabului curent"
 
-#: ../src/ui/dialog/transformation.cpp:156
+#: ../src/ui/dialog/transformation.cpp:158
 #, fuzzy
 #| msgid "Duplicate selected objects and reapply last transformation"
 msgid "Duplicate selection and apply transformation to the copy"
 msgstr "Duplică selecția și reaplică-i ultima transformare"
 
-#: ../src/ui/dialog/transformation.cpp:162
+#: ../src/ui/dialog/transformation.cpp:164
 msgid "Apply transformation to selection"
 msgstr "Aplică transformarea la selecție"
 
-#: ../src/ui/dialog/transformation.cpp:307
+#: ../src/ui/dialog/transformation.cpp:309
 msgid "Rotate in a counterclockwise direction"
 msgstr "Rotește în sens antiorar"
 
-#: ../src/ui/dialog/transformation.cpp:311
+#: ../src/ui/dialog/transformation.cpp:313
 msgid "Rotate in a clockwise direction"
 msgstr "Rotește în sens orar"
 
-#: ../src/ui/dialog/transformation.cpp:358
+#: ../src/ui/dialog/transformation.cpp:360
 msgid "E and F units"
 msgstr "Unitățile E și F"
 
-#: ../src/ui/dialog/transformation.cpp:409
+#: ../src/ui/dialog/transformation.cpp:411
 msgid ""
 "<small><a href=\"https://www.w3.org/TR/SVG11/"
 "coords.html#TransformMatrixDefined\">2D transformation matrix</a> that "
@@ -34347,21 +34363,21 @@ msgstr ""
 "combină translația (E,F), dimensionarea (A,D), rotația (A-D) and forfecarea "
 "(B,C).</small>"
 
-#: ../src/ui/dialog/transformation.cpp:676
+#: ../src/ui/dialog/transformation.cpp:678
 #: ../src/util/transform-objects.cpp:174 ../src/util/transform-objects.cpp:195
 #: ../src/util/transform-objects.cpp:222 ../src/util/transform-objects.cpp:234
 #: ../src/util/transform-objects.cpp:250
 msgid "Transform matrix is singular, <b>not used</b>."
 msgstr "Matricea de transformare este singulară, <b>nefolosită</b>."
 
-#: ../src/ui/dialog/transformation.cpp:687
+#: ../src/ui/dialog/transformation.cpp:689
 #, fuzzy
 #| msgid "Edit transformation matrix"
 msgctxt "Undo"
 msgid "Edit transformation matrix"
 msgstr "Editează matricea de transformare"
 
-#: ../src/ui/dialog/transformation.cpp:765
+#: ../src/ui/dialog/transformation.cpp:767
 msgid "Rotation angle (positive = clockwise)"
 msgstr "Unghi de rotație (pozitiv = sens orar)"
 
@@ -35942,66 +35958,66 @@ msgctxt "Undo"
 msgid "Set mesh type"
 msgstr "Stabilește stilul plasei"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:152
+#: ../src/ui/toolbar/page-toolbar.cpp:153
 msgid "ex.: 100x100cm"
 msgstr ""
 
-#: ../src/ui/toolbar/page-toolbar.cpp:153
+#: ../src/ui/toolbar/page-toolbar.cpp:154
 msgid ""
 "Type in width & height of a page. (ex.: 15x10cm, 10in x 100mm)\n"
 "or choose preset from dropdown."
 msgstr ""
 
-#: ../src/ui/toolbar/page-toolbar.cpp:160
-#: ../src/ui/toolbar/page-toolbar.cpp:319
+#: ../src/ui/toolbar/page-toolbar.cpp:161
+#: ../src/ui/toolbar/page-toolbar.cpp:320
 #, fuzzy
 #| msgid "Resize page to fit"
 msgctxt "Undo"
 msgid "Resize Page"
 msgstr "Redimensionează pagina pentru a încape"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:163
+#: ../src/ui/toolbar/page-toolbar.cpp:164
 #, fuzzy
 #| msgid "Text: Change orientation"
 msgid "Change page orientation"
 msgstr "Text: schimbă orientarea"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:249
+#: ../src/ui/toolbar/page-toolbar.cpp:250
 #, fuzzy
 #| msgid "Delete Page"
 msgctxt "Undo"
 msgid "Relabel Page"
 msgstr "Șterge pagina"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:263
+#: ../src/ui/toolbar/page-toolbar.cpp:264
 #, fuzzy
 #| msgid "Edit label"
 msgctxt "Undo"
 msgid "Edit page bleed"
 msgstr "Editare etichetă"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:278
-#: ../src/ui/toolbar/page-toolbar.cpp:296
+#: ../src/ui/toolbar/page-toolbar.cpp:279
+#: ../src/ui/toolbar/page-toolbar.cpp:297
 #, fuzzy
 #| msgid "Fit Page to Drawing"
 msgctxt "Undo"
 msgid "Edit page margin"
 msgstr "Potrivește pagina la desen"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:460
+#: ../src/ui/toolbar/page-toolbar.cpp:461
 msgid "Page label"
 msgstr ""
 
 #. TRANSLATORS: "%1" is replaced with the page we are on, and "%2" is the total number of pages.
-#: ../src/ui/toolbar/page-toolbar.cpp:468
+#: ../src/ui/toolbar/page-toolbar.cpp:469
 msgid "%1/%2"
 msgstr ""
 
-#: ../src/ui/toolbar/page-toolbar.cpp:482
+#: ../src/ui/toolbar/page-toolbar.cpp:483
 msgid "Single Page Document"
 msgstr ""
 
-#: ../src/ui/toolbar/page-toolbar.cpp:483 ../share/ui/toolbar-page.ui:131
+#: ../src/ui/toolbar/page-toolbar.cpp:484 ../share/ui/toolbar-page.ui:143
 msgid "1/-"
 msgstr ""
 
@@ -36387,7 +36403,6 @@ msgid "Font Style"
 msgstr "Stilul fontului"
 
 #: ../src/ui/toolbar/text-toolbar.cpp:243
-#: ../share/ui/object-attributes.glade:814
 msgid "Font style"
 msgstr "Stilul fontului"
 
@@ -36395,7 +36410,6 @@ msgstr "Stilul fontului"
 #: ../src/ui/toolbar/text-toolbar.cpp:1517
 #: ../src/ui/widget/font-selector.cpp:38 ../src/ui/widget/font-selector.cpp:223
 #: ../share/ui/font-list.glade:419 ../share/ui/font-list.glade:602
-#: ../share/ui/object-attributes.glade:804
 msgid "Font size"
 msgstr "Dimensiunea fontului"
 
@@ -36881,26 +36895,26 @@ msgstr "Stilul obiectelor noi"
 msgid "<b>Draw over</b> areas to add to fill, hold <b>%s</b> for touch fill"
 msgstr ""
 
-#: ../src/ui/tools/freehand-base.cpp:652 ../src/ui/tools/freehand-base.cpp:710
+#: ../src/ui/tools/freehand-base.cpp:659 ../src/ui/tools/freehand-base.cpp:717
 msgid "Path is closed."
 msgstr "Traseul este închis."
 
-#: ../src/ui/tools/freehand-base.cpp:665
+#: ../src/ui/tools/freehand-base.cpp:672
 msgid "Closing path."
 msgstr "Închidere traseu."
 
-#: ../src/ui/tools/freehand-base.cpp:797
+#: ../src/ui/tools/freehand-base.cpp:804
 #, fuzzy
 #| msgid "Draw path"
 msgctxt "Undo"
 msgid "Draw path"
 msgstr "Desenează traseu"
 
-#: ../src/ui/tools/freehand-base.cpp:929
+#: ../src/ui/tools/freehand-base.cpp:936
 msgid "Creating single dot"
 msgstr ""
 
-#: ../src/ui/tools/freehand-base.cpp:930
+#: ../src/ui/tools/freehand-base.cpp:937
 #, fuzzy
 #| msgid "Create linked offset"
 msgctxt "Undo"
@@ -40040,16 +40054,29 @@ msgstr "A început capturarea jurnalului."
 msgid "Log capture stopped."
 msgstr "Capturarea jurnalului a fost oprită."
 
-#: ../src/ui/widget/multi-marker-color-plate.cpp:68
-#: ../src/ui/widget/multi-marker-color-plate.cpp:78
+#: ../src/ui/widget/multi-marker-color-plate.cpp:67
+#: ../src/ui/widget/multi-marker-color-plate.cpp:77
 #, fuzzy
 #| msgid "Pick the saturation of the color"
-msgid "change saturation for all if hue lock is on"
+msgid "Change saturation for all if hue lock is on"
 msgstr "Alegeți saturația culorii"
 
-#: ../src/ui/widget/multi-marker-color-plate.cpp:101
-msgid "lock hue angles for colors set"
+#: ../src/ui/widget/multi-marker-color-plate.cpp:100
+msgid "Lock hue angles for colors set"
 msgstr ""
+
+#: ../src/ui/widget/multi-marker-color-plate.cpp:111
+#, fuzzy
+#| msgid "No preview"
+msgid "Color preview"
+msgstr "Fără previzualizare"
+
+#: ../src/ui/widget/multi-marker-color-plate.cpp:125
+#: ../share/ui/widget-recolor.ui:40
+#, fuzzy
+#| msgid "Deleting original: clones"
+msgid "Reset to original colors"
+msgstr "Șterge originalul: clone"
 
 #. TRANSLATORS: "US" is an abbreviation for United States.
 #: ../src/ui/widget/page-properties.cpp:55
@@ -40439,7 +40466,7 @@ msgstr "Matrice de culori"
 msgid "Show color map"
 msgstr "Arată etichetele culorilor"
 
-#: ../src/ui/widget/paint-switch.cpp:366 ../share/ui/widget-recolor.ui:139
+#: ../src/ui/widget/paint-switch.cpp:366 ../share/ui/widget-recolor.ui:140
 #, fuzzy
 #| msgid "Color Wheel"
 msgid "Color Wheel"
@@ -42255,7 +42282,6 @@ msgid "Overview"
 msgstr "Prezentare generală"
 
 #: ../share/ui/dialog-document-resources.glade:79
-#: ../share/ui/object-attributes.glade:839
 #: ../share/extensions/interp_att_g.inx:51
 #: ../share/extensions/markers_strokepaint.inx:33
 #: ../share/extensions/merge_styles.inx:13
@@ -42342,7 +42368,6 @@ msgid "Top"
 msgstr "Sus de tot"
 
 #: ../share/ui/dialog-export.glade:333 ../share/ui/dialog-export.glade:346
-#: ../share/ui/object-attributes.glade:805
 #, fuzzy
 #| msgid "px"
 msgid " px"
@@ -43756,8 +43781,7 @@ msgid "Fixed angle"
 msgstr "Unghi fix:"
 
 #: ../share/ui/marker-popup.glade:301 ../share/ui/object-attributes.glade:153
-#: ../share/ui/object-attributes.glade:166
-#: ../share/ui/object-attributes.glade:1015 ../share/ui/pattern-edit.glade:424
+#: ../share/ui/object-attributes.glade:166 ../share/ui/pattern-edit.glade:424
 #: ../share/ui/statusbar.ui:166
 msgid "°"
 msgstr ""
@@ -43977,106 +44001,7 @@ msgstr "Originea de aleatorizare"
 msgid "Press Shift+Enter to commit editing changes"
 msgstr ""
 
-#: ../share/ui/object-attributes.glade:698 ../share/ui/units.xml:157
-msgid "Font height"
-msgstr "Înălțime de font"
-
-#: ../share/ui/object-attributes.glade:731 ../share/ui/toolbar-text.ui:171
-msgid "Align left"
-msgstr "Aliniază la stânga"
-
-#: ../share/ui/object-attributes.glade:742 ../share/ui/toolbar-text.ui:181
-msgid "Align center"
-msgstr "Centrează"
-
-#: ../share/ui/object-attributes.glade:754 ../share/ui/toolbar-text.ui:192
-msgid "Align right"
-msgstr "Aliniază la dreapta"
-
-#: ../share/ui/object-attributes.glade:766 ../share/ui/toolbar-text.ui:203
-msgid "Justify (only flowed text)"
-msgstr "Aliniază la ambele margini (numai textul fluid)"
-
-#: ../share/ui/object-attributes.glade:784
-#, fuzzy
-#| msgid "Blur height:"
-msgid "Line height"
-msgstr "Înălțime de neclaritate:"
-
-#: ../share/ui/object-attributes.glade:848
-#, fuzzy
-#| msgid "Description"
-msgid "Decoration"
-msgstr "Descriere"
-
-#: ../share/ui/object-attributes.glade:857 ../share/ui/toolbar-connector.ui:85
-msgid "Spacing"
-msgstr "Spațiere"
-
-#: ../share/ui/object-attributes.glade:866
-#, fuzzy
-#| msgid "_Kerning"
-msgid "Kerning"
-msgstr "_Kerning"
-
-#: ../share/ui/object-attributes.glade:884 ../share/ui/pattern-edit.glade:414
-#: ../share/ui/toolbar-spray.ui:176
-#, fuzzy
-#| msgid "_Rotation"
-msgid "Rotation"
-msgstr "_Rotație"
-
-#: ../share/ui/object-attributes.glade:966
-#, fuzzy
-#| msgid "Larger spacing"
-msgid "Letter spacing"
-msgstr "Spațiere mai mare"
-
-#: ../share/ui/object-attributes.glade:978
-#, fuzzy
-#| msgid "Larger spacing"
-msgid "Word spacing"
-msgstr "Spațiere mai mare"
-
-#: ../share/ui/object-attributes.glade:991
-#, fuzzy
-#| msgid "Horizontal kerning (px)"
-msgid "Horizontal kerning"
-msgstr "Kerning orizontal (px)"
-
-#: ../share/ui/object-attributes.glade:1003
-#, fuzzy
-#| msgid "Vertical kerning (px)"
-msgid "Vertical kerning"
-msgstr "Kerning vertical (px)"
-
-#: ../share/ui/object-attributes.glade:1018
-#, fuzzy
-#| msgid "Character rotation (degrees)"
-msgid "Character rotation"
-msgstr "Rotire caracter (grade)"
-
-#: ../share/ui/object-attributes.glade:1027
-#, fuzzy
-#| msgid "Vertical center"
-msgid "Vertical text"
-msgstr "Centru vertical"
-
-#: ../share/ui/object-attributes.glade:1122
-#, fuzzy
-#| msgctxt "Font feature"
-#| msgid "Superscript"
-msgid "Superscript"
-msgstr "Superscript"
-
-#: ../share/ui/object-attributes.glade:1130
-#, fuzzy
-#| msgctxt "Font feature"
-#| msgid "Subscript"
-msgid "Subscript"
-msgstr "Subscript"
-
-#: ../share/ui/object-attributes.glade:1143
+#: ../share/ui/object-attributes.glade:644
 #, fuzzy
 #| msgid "Lock selection"
 msgid "No selection"
@@ -44299,6 +44224,12 @@ msgstr "X"
 msgctxt "Scale Y"
 msgid "Y"
 msgstr "Y"
+
+#: ../share/ui/pattern-edit.glade:414 ../share/ui/toolbar-spray.ui:176
+#, fuzzy
+#| msgid "_Rotation"
+msgid "Rotation"
+msgstr "_Rotație"
 
 #. A gap between pattern tiles
 #: ../share/ui/pattern-edit.glade:474
@@ -45982,6 +45913,10 @@ msgstr ""
 "Mărimea spațiului rămas în jurul obiectelor la rutarea automată a "
 "conectorilor"
 
+#: ../share/ui/toolbar-connector.ui:85
+msgid "Spacing"
+msgstr "Spațiere"
+
 #: ../share/ui/toolbar-connector.ui:114
 msgid "Ideal length for connectors when layout is applied"
 msgstr "Lungime ideală pentru conectori atunci când se aplică aranjamentul"
@@ -46429,56 +46364,62 @@ msgstr "Numai obiectele selectate"
 msgid "New page"
 msgstr "Pagină nouă"
 
-#: ../share/ui/toolbar-page.ui:98
+#: ../share/ui/toolbar-page.ui:80
+#, fuzzy
+#| msgid "Duplicate layer"
+msgid "Duplicate page"
+msgstr "Duplică stratul"
+
+#: ../share/ui/toolbar-page.ui:110
 msgid ""
 "Type in the size or sizes of a page's margins or press the button on the left"
 msgstr ""
 
-#: ../share/ui/toolbar-page.ui:101 ../share/ui/toolbar-page.ui:215
+#: ../share/ui/toolbar-page.ui:113 ../share/ui/toolbar-page.ui:227
 #: ../share/extensions/guides_creator.inx:23
 msgid "Margins"
 msgstr "Margini"
 
-#: ../share/ui/toolbar-page.ui:120
+#: ../share/ui/toolbar-page.ui:132
 #, fuzzy
 #| msgid "Remove background"
 msgid "Reorder backwards"
 msgstr "Elimină fundalul"
 
 # tooltip
-#: ../share/ui/toolbar-page.ui:132
+#: ../share/ui/toolbar-page.ui:144
 #, fuzzy
 #| msgid "Offset of selected stop"
 msgid "Order of selected page"
 msgstr "Decalajul opririi selectate"
 
-#: ../share/ui/toolbar-page.ui:144
+#: ../share/ui/toolbar-page.ui:156
 #, fuzzy
 #| msgid "Border marks:"
 msgid "Reorder forwards"
 msgstr "Marcaje de chenar:"
 
-#: ../share/ui/toolbar-page.ui:156
+#: ../share/ui/toolbar-page.ui:168
 msgid "Page Label"
 msgstr "Eticheta paginii"
 
-#: ../share/ui/toolbar-page.ui:168
+#: ../share/ui/toolbar-page.ui:180
 #, fuzzy
 #| msgid "Delete Page"
 msgid "Delete page"
 msgstr "Șterge pagina"
 
-#: ../share/ui/toolbar-page.ui:190
+#: ../share/ui/toolbar-page.ui:202
 #, fuzzy
 #| msgid "Objects to guides"
 msgid "Objects stick to pages"
 msgstr "Obiectele la ghidaje"
 
-#: ../share/ui/toolbar-page.ui:293
+#: ../share/ui/toolbar-page.ui:305
 msgid "e.g. 1.2mm 2mm"
 msgstr ""
 
-#: ../share/ui/toolbar-page.ui:298
+#: ../share/ui/toolbar-page.ui:310
 msgid "Page Bleed"
 msgstr ""
 
@@ -46985,6 +46926,22 @@ msgstr "Perturbă culorile obiectelor selectate"
 msgid "Spacing between baselines"
 msgstr "Spațierea între liniile de bază"
 
+#: ../share/ui/toolbar-text.ui:171
+msgid "Align left"
+msgstr "Aliniază la stânga"
+
+#: ../share/ui/toolbar-text.ui:181
+msgid "Align center"
+msgstr "Centrează"
+
+#: ../share/ui/toolbar-text.ui:192
+msgid "Align right"
+msgstr "Aliniază la dreapta"
+
+#: ../share/ui/toolbar-text.ui:203
+msgid "Justify (only flowed text)"
+msgstr "Aliniază la ambele margini (numai textul fluid)"
+
 # hm ?
 #: ../share/ui/toolbar-text.ui:224
 msgid "Toggle superscript"
@@ -47230,13 +47187,13 @@ msgstr "Zoom 1:2"
 msgid "Zoom 2-1"
 msgstr "Zoom 2-1"
 
-#: ../share/ui/widget-recolor.ui:108
+#: ../share/ui/widget-recolor.ui:109
 #, fuzzy
 #| msgid "Color Shift"
 msgid "Color List"
 msgstr "Decalare de culoare"
 
-#: ../share/ui/widget-recolor.ui:159
+#: ../share/ui/widget-recolor.ui:160
 #, fuzzy
 #| msgid "Live preview"
 msgid "Live Preview"
@@ -51228,6 +51185,15 @@ msgstr ""
 #: ../share/extensions/layers2svgfont.inx:3
 msgid "3 - Convert Glyph Layers to SVG Font"
 msgstr "3- Convertește straturile de glife în font SVG"
+
+#: ../share/extensions/layers2svgfont.inx:8
+#: ../share/extensions/new_glyph_layer.inx:9
+#: ../share/extensions/next_glyph_layer.inx:8
+#: ../share/extensions/previous_glyph_layer.inx:8
+#: ../share/extensions/setup_typography_canvas.inx:13
+#: ../share/extensions/svgfont2layers.inx:9
+msgid "Typography"
+msgstr "Tipografie"
 
 #: ../share/extensions/layout_nup.inx:3
 msgid "N-up layout"
@@ -56492,6 +56458,10 @@ msgstr "înălțime de font"
 msgid "font-heights"
 msgstr "înălțimi de font"
 
+#: ../share/ui/units.xml:157
+msgid "Font height"
+msgstr "Înălțime de font"
+
 #: ../share/ui/units.xml:163
 msgid "x-heights"
 msgstr "înălțimi x"
@@ -56515,6 +56485,63 @@ msgstr "Jumătate din înălțimea fontului"
 #: ../share/ui/units.xml:184
 msgid "Percentage"
 msgstr "Procent"
+
+#, fuzzy
+#~| msgid "Blur height:"
+#~ msgid "Line height"
+#~ msgstr "Înălțime de neclaritate:"
+
+#, fuzzy
+#~| msgid "Description"
+#~ msgid "Decoration"
+#~ msgstr "Descriere"
+
+#, fuzzy
+#~| msgid "_Kerning"
+#~ msgid "Kerning"
+#~ msgstr "_Kerning"
+
+#, fuzzy
+#~| msgid "Larger spacing"
+#~ msgid "Letter spacing"
+#~ msgstr "Spațiere mai mare"
+
+#, fuzzy
+#~| msgid "Larger spacing"
+#~ msgid "Word spacing"
+#~ msgstr "Spațiere mai mare"
+
+#, fuzzy
+#~| msgid "Horizontal kerning (px)"
+#~ msgid "Horizontal kerning"
+#~ msgstr "Kerning orizontal (px)"
+
+#, fuzzy
+#~| msgid "Vertical kerning (px)"
+#~ msgid "Vertical kerning"
+#~ msgstr "Kerning vertical (px)"
+
+#, fuzzy
+#~| msgid "Character rotation (degrees)"
+#~ msgid "Character rotation"
+#~ msgstr "Rotire caracter (grade)"
+
+#, fuzzy
+#~| msgid "Vertical center"
+#~ msgid "Vertical text"
+#~ msgstr "Centru vertical"
+
+#, fuzzy
+#~| msgctxt "Font feature"
+#~| msgid "Superscript"
+#~ msgid "Superscript"
+#~ msgstr "Superscript"
+
+#, fuzzy
+#~| msgctxt "Font feature"
+#~| msgid "Subscript"
+#~ msgid "Subscript"
+#~ msgstr "Subscript"
 
 #~ msgid "Use default base color for icons"
 #~ msgstr "Folosește culoarea de bază implicită pentru pictograme"

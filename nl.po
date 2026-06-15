@@ -57,7 +57,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape 1.0\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-06-08 01:31+0000\n"
+"POT-Creation-Date: 2026-06-15 01:26+0000\n"
 "PO-Revision-Date: 2026-05-19 18:12+0000\n"
 "Last-Translator: Stephan Paternotte <stephan@paternottes.net>\n"
 "Language-Team: Dutch <https://translate.inkscape.org/projects/inkscape/"
@@ -1229,7 +1229,7 @@ msgstr "Zwart licht"
 #: ../src/extension/internal/filter/shadows.h:82
 #: ../src/extension/internal/filter/transparency.h:363
 #: ../src/ui/dialog/clonetiler.cpp:815 ../src/ui/dialog/clonetiler.cpp:956
-#: ../src/ui/dialog/document-properties.cpp:194
+#: ../src/ui/dialog/document-properties.cpp:195
 #: ../share/extensions/color_blackandwhite.inx:9
 #: ../share/extensions/color_brighter.inx:8
 #: ../share/extensions/color_custom.inx:30
@@ -7428,7 +7428,7 @@ msgid "Lock All Guides"
 msgstr "Alle hulplijnen vergrendelen"
 
 #: ../src/actions/actions-edit-document.cpp:93
-#: ../src/ui/dialog/document-properties.cpp:173
+#: ../src/ui/dialog/document-properties.cpp:174
 #: ../src/ui/widget/canvas-grid.cpp:102
 msgid "Toggle lock of all guides in the document"
 msgstr "Hulplijnen in het document vergrendelen of ontgrendelen"
@@ -7943,9 +7943,9 @@ msgid "Window-File"
 msgstr "Vensterbestand"
 
 #: ../src/actions/actions-file-window.cpp:146
-#: ../src/ui/dialog/document-properties.cpp:897
+#: ../src/ui/dialog/document-properties.cpp:898
 #: ../src/ui/dialog/inkscape-preferences.cpp:3192
-#: ../share/ui/toolbar-commands.ui:14 ../share/ui/widget-recolor.ui:50
+#: ../share/ui/toolbar-commands.ui:14 ../share/ui/widget-recolor.ui:51
 msgid "New"
 msgstr "Nieuw"
 
@@ -8330,7 +8330,7 @@ msgctxt "Undo"
 msgid "Show all layers"
 msgstr "Alle lagen tonen"
 
-#: ../src/actions/actions-layer.cpp:184 ../src/ui/dialog/objects.cpp:1287
+#: ../src/actions/actions-layer.cpp:184 ../src/ui/dialog/objects.cpp:1286
 msgctxt "Undo"
 msgid "Hide other layers"
 msgstr "Andere lagen verbergen"
@@ -8345,7 +8345,7 @@ msgctxt "Undo"
 msgid "Unlock all layers"
 msgstr "Alle lagen ontgrendelen"
 
-#: ../src/actions/actions-layer.cpp:227 ../src/ui/dialog/objects.cpp:1381
+#: ../src/actions/actions-layer.cpp:227 ../src/ui/dialog/objects.cpp:1380
 msgctxt "Undo"
 msgid "Lock other layers"
 msgstr "Andere lagen vergrendelen"
@@ -8588,17 +8588,17 @@ msgstr "Laag van groep"
 msgid "Convert the group to a layer"
 msgstr "De groep converteren naar een laag"
 
-#: ../src/actions/actions-layer.cpp:505 ../src/ui/contextmenu.cpp:327
+#: ../src/actions/actions-layer.cpp:505 ../src/ui/contextmenu.cpp:328
 msgid "Enter Group"
 msgstr "Groep binnengaan"
 
 #: ../src/actions/actions-layer.cpp:505
-#: ../src/ui/dialog/object-attributes.cpp:2037
-#: ../src/ui/dialog/object-attributes.cpp:2055
+#: ../src/ui/dialog/object-attributes.cpp:1942
+#: ../src/ui/dialog/object-attributes.cpp:1960
 msgid "Enter group"
 msgstr "Groep binnengaan"
 
-#: ../src/actions/actions-layer.cpp:506 ../src/ui/contextmenu.cpp:293
+#: ../src/actions/actions-layer.cpp:506 ../src/ui/contextmenu.cpp:294
 msgid "Exit Group"
 msgstr "Groep verlaten"
 
@@ -9567,7 +9567,9 @@ msgid "Enter integer number 2 or 3 for PS Level"
 msgstr "Voer een geheel getal 2 of 3 in voor PS-niveau"
 
 #: ../src/actions/actions-output.cpp:318
-msgid "Enter string for PDF Version, e.g. 1.4 or 1.5"
+#, fuzzy
+#| msgid "Enter string for PDF Version, e.g. 1.4 or 1.5"
+msgid "Enter string for PDF Version, e.g. 2.0"
 msgstr "Voer een tekenreeks in voor PDF-versie, bv. 1.4 of 1.5"
 
 #: ../src/actions/actions-output.cpp:319
@@ -9622,72 +9624,101 @@ msgctxt "Undo"
 msgid "New Automatic Page"
 msgstr "Nieuwe automatische pagina"
 
-#: ../src/actions/actions-pages.cpp:47 ../src/ui/tools/pages-tool.cpp:433
+#: ../src/actions/actions-pages.cpp:36
+#, fuzzy
+#| msgctxt "Undo"
+#| msgid "Duplicate layer"
+msgctxt "Undo"
+msgid "Duplicate Page"
+msgstr "Laag dupliceren"
+
+#: ../src/actions/actions-pages.cpp:63 ../src/ui/tools/pages-tool.cpp:433
 msgctxt "Undo"
 msgid "Delete Page"
 msgstr "Pagina verwijderen"
 
-#: ../src/actions/actions-pages.cpp:65
+#: ../src/actions/actions-pages.cpp:81
 msgctxt "Undo"
 msgid "Shift Page Backwards"
 msgstr "Pagina naar achteren verschuiven"
 
-#: ../src/actions/actions-pages.cpp:75
+#: ../src/actions/actions-pages.cpp:91
 msgctxt "Undo"
 msgid "Shift Page Forwards"
 msgstr "Pagina naar voren verschuiven"
 
-#: ../src/actions/actions-pages.cpp:95
+#: ../src/actions/actions-pages.cpp:111
 #: ../src/actions/actions-selection-object.cpp:145
 msgctxt "Action Section"
 msgid "Page"
 msgstr "Pagina"
 
-#: ../src/actions/actions-pages.cpp:100 ../src/actions/actions-pages.cpp:131
+#: ../src/actions/actions-pages.cpp:115 ../src/actions/actions-pages.cpp:147
 msgid "New Page"
 msgstr "Nieuwe pagina"
 
-#: ../src/actions/actions-pages.cpp:100
+#: ../src/actions/actions-pages.cpp:115
 msgid "Create a new page"
 msgstr "Nieuwe pagina aanmaken"
 
-#: ../src/actions/actions-pages.cpp:101 ../src/actions/actions-pages.cpp:132
+#: ../src/actions/actions-pages.cpp:116 ../src/actions/actions-pages.cpp:148
+#: ../src/ui/contextmenu.cpp:185
+#, fuzzy
+#| msgctxt "Undo"
+#| msgid "Duplicate layer"
+msgid "Duplicate Page"
+msgstr "Laag dupliceren"
+
+#: ../src/actions/actions-pages.cpp:116
+#, fuzzy
+#| msgid "Delete the selected page"
+msgid "Duplicate the selected page"
+msgstr "Geselecteerde pagina verwijderen"
+
+#: ../src/actions/actions-pages.cpp:117 ../src/actions/actions-pages.cpp:149
 msgid "Delete Page"
 msgstr "Pagina verwijderen"
 
-#: ../src/actions/actions-pages.cpp:101
+#: ../src/actions/actions-pages.cpp:117
 msgid "Delete the selected page"
 msgstr "Geselecteerde pagina verwijderen"
 
-#: ../src/actions/actions-pages.cpp:102
+#: ../src/actions/actions-pages.cpp:118
 msgid "Move Objects with Page"
 msgstr "Objecten met pagina verplaatsen"
 
-#: ../src/actions/actions-pages.cpp:102
+#: ../src/actions/actions-pages.cpp:118
 msgid "Move overlapping objects as the page is moved"
 msgstr "Overlappende objecten verplaatsen terwijl de pagina wordt verplaatst"
 
-#: ../src/actions/actions-pages.cpp:103
+#: ../src/actions/actions-pages.cpp:119
 msgid "Move Before Previous"
 msgstr "Voor vorige verplaatsen"
 
-#: ../src/actions/actions-pages.cpp:103
+#: ../src/actions/actions-pages.cpp:119
 msgid "Move page backwards in the page order"
 msgstr "Pagina achteruit in de paginavolgorde verplaatsen"
 
-#: ../src/actions/actions-pages.cpp:104
+#: ../src/actions/actions-pages.cpp:120
 msgid "Move After Next"
 msgstr "Achter volgende verplaatsen"
 
-#: ../src/actions/actions-pages.cpp:104
+#: ../src/actions/actions-pages.cpp:120
 msgid "Move page forwards in the page order"
 msgstr "Pagina vooruit in de paginavolgorde verplaatsen"
 
-#: ../src/actions/actions-pages.cpp:131
+#: ../src/actions/actions-pages.cpp:147
 msgid "Create a new page and center view on it"
 msgstr "Maak een nieuwe pagina en centreer de weergave erop"
 
-#: ../src/actions/actions-pages.cpp:132
+#: ../src/actions/actions-pages.cpp:148
+#, fuzzy
+#| msgid "Delete the selected page and center view on next page"
+msgid "Duplicate the selected page and center view on the duplicate"
+msgstr ""
+"Verwijder de geselecteerde pagina en toon het midden van de volgende pagina"
+
+#: ../src/actions/actions-pages.cpp:149
 msgid "Delete the selected page and center view on next page"
 msgstr ""
 "Verwijder de geselecteerde pagina en toon het midden van de volgende pagina"
@@ -9929,7 +9960,7 @@ msgid "Anchor"
 msgstr "Ankerpunt"
 
 #: ../src/actions/actions-selection-object.cpp:141
-#: ../src/ui/dialog/document-properties.cpp:565
+#: ../src/ui/dialog/document-properties.cpp:566
 msgctxt "Undo"
 msgid "Resize page to fit"
 msgstr "Pagina schalen naar inhoud"
@@ -11531,7 +11562,7 @@ msgid "Move guide"
 msgstr "Hulplijn verplaatsen"
 
 #: ../src/desktop-events.cpp:253 ../src/desktop-events.cpp:310
-#: ../src/ui/dialog/guides.cpp:147
+#: ../src/ui/dialog/guides.cpp:149
 msgctxt "Undo"
 msgid "Delete guide"
 msgstr "Hulplijn verwijderen"
@@ -12526,7 +12557,7 @@ msgstr "Dekking"
 
 #: ../src/extension/internal/bitmap/opacity.cpp:42
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3194
-#: ../src/ui/dialog/objects.cpp:831
+#: ../src/ui/dialog/objects.cpp:833
 msgid "Opacity:"
 msgstr "Dekking:"
 
@@ -13881,7 +13912,7 @@ msgstr "Eenvoudige menging"
 #: ../src/extension/internal/filter/color.h:1586
 #: ../src/extension/internal/filter/paint.h:595
 #: ../src/extension/internal/filter/paint.h:854
-#: ../src/ui/dialog/objects.cpp:832
+#: ../src/ui/dialog/objects.cpp:834
 msgid "Blend mode:"
 msgstr "Mengmodus:"
 
@@ -14633,7 +14664,7 @@ msgstr "Extern"
 #: ../src/ui/widget/dash-selector.cpp:313
 #: ../src/ui/widget/page-properties.cpp:106
 #: ../src/ui/widget/page-properties.cpp:354 ../share/ui/dialog-export.glade:90
-#: ../share/ui/toolbar-page.ui:82 ../share/extensions/color_custom.inx:3
+#: ../share/ui/toolbar-page.ui:94 ../share/extensions/color_custom.inx:3
 #: ../share/extensions/markers_strokepaint.inx:15
 #: ../share/extensions/restack.inx:19
 msgid "Custom"
@@ -14915,7 +14946,7 @@ msgid "Render"
 msgstr "Weergeven"
 
 #: ../src/extension/internal/grid.cpp:205
-#: ../src/ui/dialog/document-properties.cpp:193
+#: ../src/ui/dialog/document-properties.cpp:194
 #: ../src/ui/dialog/inkscape-preferences.cpp:2299
 #: ../share/extensions/grid_cartesian.inx:66
 #: ../share/extensions/grid_isometric.inx:18
@@ -14958,7 +14989,7 @@ msgstr "OpenDocument-tekeningbestand"
 #: ../src/extension/internal/pdfinput/pdf-input.cpp:167
 #: ../src/extension/internal/rvng-import-dialog.cpp:68
 #: ../src/extension/prefdialog/prefdialog.cpp:66
-#: ../src/ui/dialog/guides.cpp:297
+#: ../src/ui/dialog/guides.cpp:299
 msgid "_OK"
 msgstr "_OK"
 
@@ -14971,7 +15002,7 @@ msgstr "PDF-importinstellingen"
 #: ../src/extension/prefdialog/prefdialog.cpp:65
 #: ../src/ui/desktop/document-check.cpp:49
 #: ../src/ui/dialog/calligraphic-profile-rename.cpp:51
-#: ../src/ui/dialog/guides.cpp:300 ../src/ui/dialog/layer-properties.cpp:37
+#: ../src/ui/dialog/guides.cpp:302 ../src/ui/dialog/layer-properties.cpp:37
 #: ../src/ui/dialog/lpe-fillet-chamfer-properties.cpp:16
 #: ../src/ui/dialog/lpe-powerstroke-properties.cpp:25
 #: ../src/ui/interface.cpp:82
@@ -15379,7 +15410,7 @@ msgid "Custom"
 msgstr "Aangepast"
 
 #: ../src/extension/internal/template-from-file.cpp:119
-#: ../src/ui/dialog/document-properties.cpp:889
+#: ../src/ui/dialog/document-properties.cpp:890
 #: ../share/ui/dialog-export.glade:519 ../share/ui/dialog-export.glade:821
 msgid "Filename"
 msgstr "Bestand"
@@ -16045,7 +16076,7 @@ msgid "_Close"
 msgstr "Sl_uiten"
 
 #: ../src/extension/prefdialog/prefdialog.cpp:66
-#: ../src/ui/dialog/transformation.cpp:77
+#: ../src/ui/dialog/transformation.cpp:79
 msgid "_Apply"
 msgstr "_Toepassen"
 
@@ -18572,8 +18603,7 @@ msgid "Enable the top and bottom deformation paths"
 msgstr "Het vervormingspad aan de boven- en onderzijde inschakelen"
 
 #: ../src/live_effects/lpe-extrude.cpp:26
-#: ../src/live_effects/lpe-roughen.cpp:58
-#: ../share/ui/object-attributes.glade:875 ../share/extensions/restack.inx:10
+#: ../src/live_effects/lpe-roughen.cpp:58 ../share/extensions/restack.inx:10
 msgid "Direction"
 msgstr "Richting"
 
@@ -19337,7 +19367,6 @@ msgstr "Kleur en dekking van de afmetingen instellen"
 
 #: ../src/live_effects/lpe-measure-segments.cpp:76
 #: ../src/ui/dialog/document-resources.cpp:925
-#: ../share/ui/object-attributes.glade:646
 msgid "Font"
 msgstr "Lettertype"
 
@@ -20923,7 +20952,7 @@ msgid "Simplify just coalesce"
 msgstr "Enkel overlap vereenvoudigen"
 
 #: ../src/live_effects/lpe-sketch.cpp:34
-#: ../src/ui/dialog/object-attributes.cpp:2276
+#: ../src/ui/dialog/object-attributes.cpp:2181
 msgid "Strokes"
 msgstr "Streken"
 
@@ -22232,9 +22261,9 @@ msgstr "Auto-omgeven tekst"
 msgid "Text in-a-shape"
 msgstr "Tekst in een vorm"
 
-#: ../src/object/sp-text.cpp:342 ../src/ui/dialog/object-attributes.cpp:1662
-#: ../share/extensions/hershey.inx:124 ../share/extensions/lorem_ipsum.inx:19
-#: ../share/extensions/mojibake.inx:23 ../share/extensions/pdflatex.inx:27
+#: ../src/object/sp-text.cpp:342 ../share/extensions/hershey.inx:124
+#: ../share/extensions/lorem_ipsum.inx:19 ../share/extensions/mojibake.inx:23
+#: ../share/extensions/pdflatex.inx:27
 #: ../share/extensions/render_alphabetsoup.inx:12
 #: ../share/extensions/replace_font.inx:29
 #: ../share/extensions/text_braille.inx:8
@@ -22282,7 +22311,7 @@ msgid "Symbol"
 msgstr "Symbool"
 
 #: ../src/object/sp-use.cpp:259 ../src/ui/dialog/livepatheffect-editor.cpp:558
-#: ../src/ui/dialog/object-attributes.cpp:2107
+#: ../src/ui/dialog/object-attributes.cpp:2012
 msgid "Clone"
 msgstr "Kloon"
 
@@ -22975,7 +23004,7 @@ msgid "Move horizontally"
 msgstr "Horizontaal verplaatsen"
 
 #: ../src/selection-chemistry.cpp:2231 ../src/selection-chemistry.cpp:2276
-#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:617
+#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:619
 msgctxt "Undo"
 msgid "Move"
 msgstr "Verplaatsen"
@@ -23300,17 +23329,17 @@ msgid_plural "; <i>%d filtered objects</i> "
 msgstr[0] "; <i>%d gefilterd object</i> "
 msgstr[1] "; <i>%d gefilterde objecten</i> "
 
-#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:632
+#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:634
 msgctxt "Undo"
 msgid "Scale"
 msgstr "Schalen"
 
-#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:644
+#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:646
 msgctxt "Undo"
 msgid "Rotate"
 msgstr "Roteren"
 
-#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:669
+#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:671
 msgctxt "Undo"
 msgid "Skew"
 msgstr "Scheeftrekken"
@@ -23652,12 +23681,12 @@ msgstr "_Stijl"
 msgid "Si_ze"
 msgstr "_Grootte"
 
-#: ../src/ui/contextmenu.cpp:87 ../src/ui/dialog/transformation.cpp:51
+#: ../src/ui/contextmenu.cpp:87 ../src/ui/dialog/transformation.cpp:53
 #: ../share/ui/menus.ui:181
 msgid "_Width"
 msgstr "B_reedte"
 
-#: ../src/ui/contextmenu.cpp:88 ../src/ui/dialog/transformation.cpp:53
+#: ../src/ui/contextmenu.cpp:88 ../src/ui/dialog/transformation.cpp:55
 #: ../share/ui/menus.ui:186
 msgid "_Height"
 msgstr "_Hoogte"
@@ -23682,231 +23711,231 @@ msgstr "Plakken…"
 msgid "_New Page"
 msgstr "_Nieuwe pagina"
 
-#: ../src/ui/contextmenu.cpp:188
+#: ../src/ui/contextmenu.cpp:189
 msgid "_Delete Page"
 msgstr "Pagina _verwijderen"
 
-#: ../src/ui/contextmenu.cpp:189
+#: ../src/ui/contextmenu.cpp:190
 msgid "Move Page _Backward"
 msgstr "Pagina naar achteren verplaatsen"
 
-#: ../src/ui/contextmenu.cpp:190
+#: ../src/ui/contextmenu.cpp:191
 msgid "Move Page _Forward"
 msgstr "Pagina naar voren verplaatsen"
 
-#: ../src/ui/contextmenu.cpp:211 ../share/ui/toolbar-commands.ui:448
+#: ../src/ui/contextmenu.cpp:212 ../share/ui/toolbar-commands.ui:448
 msgid "Document Properties..."
 msgstr "Documenteigenschappen…"
 
-#: ../src/ui/contextmenu.cpp:218 ../share/ui/menus.ui:219
+#: ../src/ui/contextmenu.cpp:219 ../share/ui/menus.ui:219
 msgid "Duplic_ate"
 msgstr "_Dupliceren"
 
-#: ../src/ui/contextmenu.cpp:219
+#: ../src/ui/contextmenu.cpp:220
 msgid "_Clone"
 msgstr "_Klonen"
 
-#: ../src/ui/contextmenu.cpp:220
+#: ../src/ui/contextmenu.cpp:221
 #: ../src/ui/dialog/calligraphic-profile-rename.cpp:55
-#: ../src/ui/dialog/guides.cpp:299 ../share/ui/menus.ui:272
+#: ../src/ui/dialog/guides.cpp:301 ../share/ui/menus.ui:272
 msgid "_Delete"
 msgstr "_Verwijderen"
 
-#: ../src/ui/contextmenu.cpp:226 ../share/ui/menus.ui:665
+#: ../src/ui/contextmenu.cpp:227 ../share/ui/menus.ui:665
 #: ../share/ui/menus.ui:770
 msgid "Layers and Objects..."
 msgstr "Lagen en Objecten…"
 
-#: ../src/ui/contextmenu.cpp:228 ../share/ui/menus.ui:782
+#: ../src/ui/contextmenu.cpp:229 ../share/ui/menus.ui:782
 msgid "_Object Properties..."
 msgstr "_Objecteigenschappen…"
 
-#: ../src/ui/contextmenu.cpp:231 ../share/ui/menus.ui:776
+#: ../src/ui/contextmenu.cpp:232 ../share/ui/menus.ui:776
 msgid "_Fill and Stroke..."
 msgstr "V_ulling en Streek…"
 
-#: ../src/ui/contextmenu.cpp:236 ../share/ui/menus.ui:971
+#: ../src/ui/contextmenu.cpp:237 ../share/ui/menus.ui:971
 msgid "_Trace Bitmap..."
 msgstr "_Bitmap traceren…"
 
-#: ../src/ui/contextmenu.cpp:239
+#: ../src/ui/contextmenu.cpp:240
 msgid "Crop Image to Clip"
 msgstr "Afbeelding bijsnijden tot knipgebied"
 
-#: ../src/ui/contextmenu.cpp:243
+#: ../src/ui/contextmenu.cpp:244
 msgid "Extract Image..."
 msgstr "Afbeelding extraheren…"
 
-#: ../src/ui/contextmenu.cpp:246
+#: ../src/ui/contextmenu.cpp:247
 msgid "Embed Image"
 msgstr "Afbeelding invoegen"
 
-#: ../src/ui/contextmenu.cpp:247 ../src/ui/contextmenu.cpp:253
+#: ../src/ui/contextmenu.cpp:248 ../src/ui/contextmenu.cpp:254
 msgid "Edit Externally..."
 msgstr "Extern bewerken…"
 
-#: ../src/ui/contextmenu.cpp:258 ../share/ui/menus.ui:1112
+#: ../src/ui/contextmenu.cpp:259 ../share/ui/menus.ui:1112
 msgid "_Text and Font..."
 msgstr "_Tekst en lettertype…"
 
-#: ../src/ui/contextmenu.cpp:259 ../share/ui/menus.ui:1171
+#: ../src/ui/contextmenu.cpp:260 ../share/ui/menus.ui:1171
 msgid "Check Spellin_g..."
 msgstr "Spellin_g controleren…"
 
-#: ../src/ui/contextmenu.cpp:269 ../share/ui/menus.ui:292
+#: ../src/ui/contextmenu.cpp:270 ../share/ui/menus.ui:292
 msgid "Fill _and Stroke"
 msgstr "_Vulling en streek"
 
-#: ../src/ui/contextmenu.cpp:270 ../share/ui/menus.ui:297
+#: ../src/ui/contextmenu.cpp:271 ../share/ui/menus.ui:297
 msgid "_Fill Color"
 msgstr "V_ulkleur"
 
-#: ../src/ui/contextmenu.cpp:271 ../share/ui/menus.ui:302
+#: ../src/ui/contextmenu.cpp:272 ../share/ui/menus.ui:302
 msgid "_Stroke Color"
 msgstr "Streek_kleur"
 
-#: ../src/ui/contextmenu.cpp:272 ../share/ui/menus.ui:307
+#: ../src/ui/contextmenu.cpp:273 ../share/ui/menus.ui:307
 msgid "Stroke St_yle"
 msgstr "Streek_stijl"
 
-#: ../src/ui/contextmenu.cpp:273 ../share/ui/menus.ui:312
+#: ../src/ui/contextmenu.cpp:274 ../share/ui/menus.ui:312
 msgid "_Object Type"
 msgstr "_Objecttype"
 
-#: ../src/ui/contextmenu.cpp:274 ../share/ui/menus.ui:289
+#: ../src/ui/contextmenu.cpp:275 ../share/ui/menus.ui:289
 msgid "Select Sa_me"
 msgstr "Geli_jkaardig selecteren"
 
-#: ../src/ui/contextmenu.cpp:279
+#: ../src/ui/contextmenu.cpp:280
 msgid "_Move to Layer..."
 msgstr "N_aar laag verplaatsen…"
 
-#: ../src/ui/contextmenu.cpp:280
+#: ../src/ui/contextmenu.cpp:281
 msgid "Create Anchor (Hyperlink)"
 msgstr "Anker aanmaken (Hyperlink)"
 
-#: ../src/ui/contextmenu.cpp:281 ../share/ui/menus.ui:802
+#: ../src/ui/contextmenu.cpp:282 ../share/ui/menus.ui:802
 msgid "_Group"
 msgstr "_Groeperen"
 
-#: ../src/ui/contextmenu.cpp:283 ../share/ui/menus.ui:807
+#: ../src/ui/contextmenu.cpp:284 ../share/ui/menus.ui:807
 msgid "_Ungroup"
 msgstr "Groepering op_heffen"
 
-#: ../src/ui/contextmenu.cpp:284
+#: ../src/ui/contextmenu.cpp:285
 msgid "Enter Group %1"
 msgstr "Groep %1 binnengaan"
 
-#: ../src/ui/contextmenu.cpp:288
+#: ../src/ui/contextmenu.cpp:289
 msgid "Group to Layer"
 msgstr "Groep naar laag"
 
-#: ../src/ui/contextmenu.cpp:294
+#: ../src/ui/contextmenu.cpp:295
 msgid "_Pop Selection out of Group"
 msgstr "_Selectie uit groep halen"
 
-#: ../src/ui/contextmenu.cpp:301
+#: ../src/ui/contextmenu.cpp:302
 msgid "Set Cl_ip"
 msgstr "_Knipgebied instellen"
 
-#: ../src/ui/contextmenu.cpp:304
+#: ../src/ui/contextmenu.cpp:305
 msgid "Release C_lip"
 msgstr "Knipgebied opheffen"
 
-#: ../src/ui/contextmenu.cpp:306 ../share/ui/menus.ui:834
+#: ../src/ui/contextmenu.cpp:307 ../share/ui/menus.ui:834
 msgid "Set Clip G_roup"
 msgstr "Knipgroep instellen"
 
-#: ../src/ui/contextmenu.cpp:309
+#: ../src/ui/contextmenu.cpp:310
 msgid "Set Mask"
 msgstr "Masker inschakelen"
 
-#: ../src/ui/contextmenu.cpp:312
+#: ../src/ui/contextmenu.cpp:313
 msgid "Release Mask"
 msgstr "Masker vrijgeven"
 
-#: ../src/ui/contextmenu.cpp:318
+#: ../src/ui/contextmenu.cpp:319
 msgid "Hide Selected Objects"
 msgstr "Geselecteerde objecten verbergen"
 
-#: ../src/ui/contextmenu.cpp:319
+#: ../src/ui/contextmenu.cpp:320
 msgid "Lock Selected Objects"
 msgstr "Geselecteerde objecten vergrendelen"
 
-#: ../src/ui/contextmenu.cpp:325
+#: ../src/ui/contextmenu.cpp:326
 msgid "_Open Link in Browser"
 msgstr "Koppeling _openen met browser"
 
-#: ../src/ui/contextmenu.cpp:326
+#: ../src/ui/contextmenu.cpp:327
 msgid "_Remove Link"
 msgstr "Koppeling ve_rwijderen"
 
-#: ../src/ui/contextmenu.cpp:335
+#: ../src/ui/contextmenu.cpp:336
 msgid "Unhide Objects Below Cursor"
 msgstr "Onderliggende objecten zichtbaar maken"
 
-#: ../src/ui/contextmenu.cpp:338
+#: ../src/ui/contextmenu.cpp:339
 msgid "Unlock Objects Below Cursor"
 msgstr "Onderliggende objecten ontgrendelen"
 
-#: ../src/ui/contextmenu.cpp:345 ../share/ui/menus.ui:673
+#: ../src/ui/contextmenu.cpp:346 ../share/ui/menus.ui:673
 msgid "_Add Layer..."
 msgstr "_Nieuwe laag…"
 
-#: ../src/ui/contextmenu.cpp:346
+#: ../src/ui/contextmenu.cpp:347
 msgid "D_uplicate Layer"
 msgstr "Laag d_upliceren"
 
-#: ../src/ui/contextmenu.cpp:347
+#: ../src/ui/contextmenu.cpp:348
 msgid "_Delete Layer"
 msgstr "Laag verwij_deren"
 
-#: ../src/ui/contextmenu.cpp:348 ../share/ui/menus.ui:678
+#: ../src/ui/contextmenu.cpp:349 ../share/ui/menus.ui:678
 msgid "Re_name Layer..."
 msgstr "Laag hernoe_men…"
 
-#: ../src/ui/contextmenu.cpp:349
+#: ../src/ui/contextmenu.cpp:350
 msgid "Layer to _Group"
 msgstr "Laag naar _groep"
 
-#: ../src/ui/contextmenu.cpp:353 ../share/ui/menus.ui:735
+#: ../src/ui/contextmenu.cpp:354 ../share/ui/menus.ui:735
 msgid "_Raise Layer"
 msgstr "Laag om_hoog"
 
-#: ../src/ui/contextmenu.cpp:354 ../share/ui/menus.ui:741
+#: ../src/ui/contextmenu.cpp:355 ../share/ui/menus.ui:741
 msgid "_Lower Layer"
 msgstr "Laag om_laag"
 
-#: ../src/ui/contextmenu.cpp:358
+#: ../src/ui/contextmenu.cpp:359
 msgid "_Hide/Show Other Layers"
 msgstr "Andere lagen _tonen/verbergen"
 
-#: ../src/ui/contextmenu.cpp:359
+#: ../src/ui/contextmenu.cpp:360
 msgid "_Hide All Layers"
 msgstr "Alle lagen ver_bergen"
 
-#: ../src/ui/contextmenu.cpp:360
+#: ../src/ui/contextmenu.cpp:361
 msgid "_Show All Layers"
 msgstr "Alle lagen t_onen"
 
-#: ../src/ui/contextmenu.cpp:364
+#: ../src/ui/contextmenu.cpp:365
 msgid "_Lock/Unlock Other Layers"
 msgstr "_Andere lagen vergrendelen/ontgrendelen"
 
-#: ../src/ui/contextmenu.cpp:365
+#: ../src/ui/contextmenu.cpp:366
 msgid "_Lock All Layers"
 msgstr "Alle lagen ver_grendelen"
 
-#: ../src/ui/contextmenu.cpp:366
+#: ../src/ui/contextmenu.cpp:367
 msgid "_Unlock All Layers"
 msgstr "Alle lagen _ontgrendelen"
 
-#: ../src/ui/contextmenu.cpp:414
+#: ../src/ui/contextmenu.cpp:415
 msgctxt "Undo"
 msgid "Unhid objects"
 msgstr "Objecten zichtbaar gemaakt"
 
-#: ../src/ui/contextmenu.cpp:414
+#: ../src/ui/contextmenu.cpp:415
 msgctxt "Undo"
 msgid "Unlocked objects"
 msgstr "Objecten ontgrendeld"
@@ -25062,324 +25091,324 @@ msgstr "Paneel sluiten"
 msgid "Dialog Window"
 msgstr "Dialoogvenster"
 
-#: ../src/ui/dialog/document-properties.cpp:134
+#: ../src/ui/dialog/document-properties.cpp:135
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1451
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1567
 msgid "_Remove"
 msgstr "Ve_rwijderen"
 
-#: ../src/ui/dialog/document-properties.cpp:172
+#: ../src/ui/dialog/document-properties.cpp:173
 msgid "Show _guides"
 msgstr "_Hulplijnen weergeven"
 
-#: ../src/ui/dialog/document-properties.cpp:172
+#: ../src/ui/dialog/document-properties.cpp:173
 msgid "Show or hide guides"
 msgstr "Hulplijnen weergeven of verbergen"
 
-#: ../src/ui/dialog/document-properties.cpp:173
+#: ../src/ui/dialog/document-properties.cpp:174
 msgid "Lock all guides"
 msgstr "Alle hulplijnen vergrendelen"
 
-#: ../src/ui/dialog/document-properties.cpp:174
+#: ../src/ui/dialog/document-properties.cpp:175
 msgid "Guide co_lor:"
 msgstr "K_leur hulplijn:"
 
-#: ../src/ui/dialog/document-properties.cpp:174
+#: ../src/ui/dialog/document-properties.cpp:175
 msgid "Guideline color"
 msgstr "Kleur hulplijn"
 
-#: ../src/ui/dialog/document-properties.cpp:174
+#: ../src/ui/dialog/document-properties.cpp:175
 msgid "Color of guidelines"
 msgstr "Kleur van de hulplijnen"
 
-#: ../src/ui/dialog/document-properties.cpp:175
+#: ../src/ui/dialog/document-properties.cpp:176
 msgid "_Highlight color:"
 msgstr "_Oplichtende kleur:"
 
-#: ../src/ui/dialog/document-properties.cpp:175
+#: ../src/ui/dialog/document-properties.cpp:176
 msgid "Highlighted guideline color"
 msgstr "Kleur van oplichtende hulplijn"
 
-#: ../src/ui/dialog/document-properties.cpp:176
+#: ../src/ui/dialog/document-properties.cpp:177
 msgid "Color of a guideline when it is under mouse"
 msgstr "Kleur van een hulplijn als de muis ernaar wijst"
 
-#: ../src/ui/dialog/document-properties.cpp:177
+#: ../src/ui/dialog/document-properties.cpp:178
 msgid "Create guides around the current page"
 msgstr "Hulplijnen rond de huidige pagina aanmaken"
 
-#: ../src/ui/dialog/document-properties.cpp:178
+#: ../src/ui/dialog/document-properties.cpp:179
 msgid "Delete all guides"
 msgstr "Alle hulplijnen verwijderen"
 
-#: ../src/ui/dialog/document-properties.cpp:191
+#: ../src/ui/dialog/document-properties.cpp:192
 #: ../share/ui/page-properties.glade:684
 msgid "Display"
 msgstr "Weergave"
 
-#: ../src/ui/dialog/document-properties.cpp:192 ../share/ui/toolbar-snap.ui:781
+#: ../src/ui/dialog/document-properties.cpp:193 ../share/ui/toolbar-snap.ui:781
 msgid "Guides"
 msgstr "Hulplijnen"
 
-#: ../src/ui/dialog/document-properties.cpp:195
+#: ../src/ui/dialog/document-properties.cpp:196
 msgid "Scripting"
 msgstr "Scripting"
 
-#: ../src/ui/dialog/document-properties.cpp:196
+#: ../src/ui/dialog/document-properties.cpp:197
 #: ../src/ui/dialog/document-resources.cpp:942
 #: ../share/ui/dialog-document-resources.glade:67
 msgid "Metadata"
 msgstr "Metadata"
 
-#: ../src/ui/dialog/document-properties.cpp:197
+#: ../src/ui/dialog/document-properties.cpp:198
 #: ../src/ui/dialog/document-resources.cpp:941
 #: ../share/ui/inkscape-about.glade:189
 msgid "License"
 msgstr "Licentie"
 
-#: ../src/ui/dialog/document-properties.cpp:311
-#: ../src/ui/toolbar/page-toolbar.cpp:389
+#: ../src/ui/dialog/document-properties.cpp:312
+#: ../src/ui/toolbar/page-toolbar.cpp:390
 msgctxt "Undo"
 msgid "Set page size"
 msgstr "Paginagrootte instellen"
 
-#: ../src/ui/dialog/document-properties.cpp:322
+#: ../src/ui/dialog/document-properties.cpp:323
 msgctxt "Undo"
 msgid "Set viewbox position"
 msgstr "Zichtkader-positie instellen"
 
-#: ../src/ui/dialog/document-properties.cpp:334
+#: ../src/ui/dialog/document-properties.cpp:335
 msgctxt "Undo"
 msgid "Set viewbox size"
 msgstr "Zichtkader-afmetingen instellen"
 
 # XXX Waar wordt dit gebruikt?
-#: ../src/ui/dialog/document-properties.cpp:386
+#: ../src/ui/dialog/document-properties.cpp:387
 msgctxt "Undo"
 msgid "Set page scale"
 msgstr "Paginaschaal instellen"
 
-#: ../src/ui/dialog/document-properties.cpp:466
+#: ../src/ui/dialog/document-properties.cpp:467
 msgctxt "Undo"
 msgid "Desk color"
 msgstr "Bureaukleur"
 
-#: ../src/ui/dialog/document-properties.cpp:469
+#: ../src/ui/dialog/document-properties.cpp:470
 msgctxt "Undo"
 msgid "Background color"
 msgstr "Achtergrondkleur"
 
-#: ../src/ui/dialog/document-properties.cpp:472
+#: ../src/ui/dialog/document-properties.cpp:473
 msgctxt "Undo"
 msgid "Border color"
 msgstr "Randkleur"
 
-#: ../src/ui/dialog/document-properties.cpp:515
+#: ../src/ui/dialog/document-properties.cpp:516
 msgctxt "Undo"
 msgid "Toggle checkerboard"
 msgstr "Dambord aan/uit"
 
-#: ../src/ui/dialog/document-properties.cpp:518
+#: ../src/ui/dialog/document-properties.cpp:519
 msgctxt "Undo"
 msgid "Toggle page border"
 msgstr "Paginarand aan/uit"
 
-#: ../src/ui/dialog/document-properties.cpp:521
+#: ../src/ui/dialog/document-properties.cpp:522
 msgctxt "Undo"
 msgid "Toggle border on top"
 msgstr "Bovenrand aan/uit"
 
-#: ../src/ui/dialog/document-properties.cpp:524
+#: ../src/ui/dialog/document-properties.cpp:525
 msgctxt "Undo"
 msgid "Toggle page shadow"
 msgstr "Schaduw aan/uit"
 
-#: ../src/ui/dialog/document-properties.cpp:527
+#: ../src/ui/dialog/document-properties.cpp:528
 msgctxt "Undo"
 msgid "Toggle anti-aliasing"
 msgstr "Anti-aliasing aan/uit"
 
-#: ../src/ui/dialog/document-properties.cpp:530
+#: ../src/ui/dialog/document-properties.cpp:531
 msgctxt "Undo"
 msgid "Toggle clip to page mode"
 msgstr "Knippen naar pagina aan/uit"
 
-#: ../src/ui/dialog/document-properties.cpp:533
+#: ../src/ui/dialog/document-properties.cpp:534
 msgctxt "Undo"
 msgid "Toggle page label style"
 msgstr "Paginalabelstijl aan/uit"
 
-#: ../src/ui/dialog/document-properties.cpp:536
+#: ../src/ui/dialog/document-properties.cpp:537
 msgctxt "Undo"
 msgid "Toggle system coordinate Y axis orientation"
 msgstr "Systeemcoördinaat Y-as oriëntatie wisselen"
 
-#: ../src/ui/dialog/document-properties.cpp:539
+#: ../src/ui/dialog/document-properties.cpp:540
 msgctxt "Undo"
 msgid "Toggle system coordinate origin correction"
 msgstr "Oorsprongscorrectie van systeemcoördinaten aan/uit"
 
-#: ../src/ui/dialog/document-properties.cpp:574
+#: ../src/ui/dialog/document-properties.cpp:575
 msgid "<b>Guides</b>"
 msgstr "<b>Hulplijnen</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:687
+#: ../src/ui/dialog/document-properties.cpp:688
 msgctxt "Undo"
 msgid "Link Color Profile"
 msgstr "Kleurprofiel koppelen"
 
-#: ../src/ui/dialog/document-properties.cpp:737
+#: ../src/ui/dialog/document-properties.cpp:738
 msgctxt "Undo"
 msgid "Remove linked color profile"
 msgstr "Gelinkt kleurprofiel verwijderen"
 
-#: ../src/ui/dialog/document-properties.cpp:755
+#: ../src/ui/dialog/document-properties.cpp:756
 msgid "<b>Linked Color Profiles:</b>"
 msgstr "<b>Gelinkte kleurprofielen:</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:757
+#: ../src/ui/dialog/document-properties.cpp:758
 msgid "<b>Available Color Profiles:</b>"
 msgstr "<b>Beschikbare kleurprofielen:</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:759
+#: ../src/ui/dialog/document-properties.cpp:760
 msgid "Unlink Profile"
 msgstr "Kleurprofiel ontkoppelen"
 
-#: ../src/ui/dialog/document-properties.cpp:811
+#: ../src/ui/dialog/document-properties.cpp:812
 msgid "Profile Name"
 msgstr "Naam profiel"
 
-#: ../src/ui/dialog/document-properties.cpp:834
+#: ../src/ui/dialog/document-properties.cpp:835
 msgid "External scripts"
 msgstr "Externe scripts"
 
-#: ../src/ui/dialog/document-properties.cpp:835
+#: ../src/ui/dialog/document-properties.cpp:836
 msgid "Embedded scripts"
 msgstr "Ingevoegde scripts"
 
 # zijn dit de uitbreidingen (Engels: external modules)?
-#: ../src/ui/dialog/document-properties.cpp:839
+#: ../src/ui/dialog/document-properties.cpp:840
 msgid "<b>External script files:</b>"
 msgstr "<b>Externe scriptbestanden:</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:841
+#: ../src/ui/dialog/document-properties.cpp:842
 msgid "Add the current file name or browse for a file"
 msgstr "Deze bestandsnaam toevoegen of naar bestand browsen"
 
-#: ../src/ui/dialog/document-properties.cpp:844
-#: ../src/ui/dialog/document-properties.cpp:900
+#: ../src/ui/dialog/document-properties.cpp:845
+#: ../src/ui/dialog/document-properties.cpp:901
 msgid "Remove"
 msgstr "Verwijderen"
 
 # zijn dit de uitbreidingen (Engels: external modules)?
-#: ../src/ui/dialog/document-properties.cpp:895
+#: ../src/ui/dialog/document-properties.cpp:896
 msgid "<b>Embedded script files:</b>"
 msgstr "<b>Ingevoegde scriptbestanden:</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:939
+#: ../src/ui/dialog/document-properties.cpp:940
 msgid "Script ID"
 msgstr "Script ID"
 
-#: ../src/ui/dialog/document-properties.cpp:945
+#: ../src/ui/dialog/document-properties.cpp:946
 msgid "<b>Content:</b>"
 msgstr "<b>Inhoud:</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:1009
+#: ../src/ui/dialog/document-properties.cpp:1010
 msgid "<b>Dublin Core Entities</b>"
 msgstr "<b>Dublin Core-elementen</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:1037
+#: ../src/ui/dialog/document-properties.cpp:1038
 msgid "_Save as default"
 msgstr "_Instellen als standaard"
 
-#: ../src/ui/dialog/document-properties.cpp:1038
+#: ../src/ui/dialog/document-properties.cpp:1039
 msgid "Save this metadata as the default metadata"
 msgstr "Deze metadata als standaardwaarde bewaren"
 
-#: ../src/ui/dialog/document-properties.cpp:1039
+#: ../src/ui/dialog/document-properties.cpp:1040
 msgid "Use _default"
 msgstr "_Standaard gebruiken"
 
-#: ../src/ui/dialog/document-properties.cpp:1040
+#: ../src/ui/dialog/document-properties.cpp:1041
 msgid "Use the previously saved default metadata here"
 msgstr "_Bewaarde standaardmetadata gebruiken"
 
-#: ../src/ui/dialog/document-properties.cpp:1054
+#: ../src/ui/dialog/document-properties.cpp:1055
 msgid "<b>License</b>"
 msgstr "<b>Licentie</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:1089
+#: ../src/ui/dialog/document-properties.cpp:1090
 msgctxt "Undo"
 msgid "Add external script..."
 msgstr "Extern script toevoegen…"
 
-#: ../src/ui/dialog/document-properties.cpp:1103
+#: ../src/ui/dialog/document-properties.cpp:1104
 msgid "JavaScript Files"
 msgstr "JavaScript-bestanden"
 
-#: ../src/ui/dialog/document-properties.cpp:1107
+#: ../src/ui/dialog/document-properties.cpp:1108
 msgid "Select a script to load"
 msgstr "Selecteer een script om te laden"
 
-#: ../src/ui/dialog/document-properties.cpp:1130
+#: ../src/ui/dialog/document-properties.cpp:1131
 msgctxt "Undo"
 msgid "Add embedded script..."
 msgstr "Ingevoegd script toevoegen…"
 
-#: ../src/ui/dialog/document-properties.cpp:1162
+#: ../src/ui/dialog/document-properties.cpp:1163
 msgctxt "Undo"
 msgid "Remove external script"
 msgstr "Extern script verwijderen"
 
-#: ../src/ui/dialog/document-properties.cpp:1190
+#: ../src/ui/dialog/document-properties.cpp:1191
 msgctxt "Undo"
 msgid "Remove embedded script"
 msgstr "Ingevoegd script verwijderen"
 
-#: ../src/ui/dialog/document-properties.cpp:1287
+#: ../src/ui/dialog/document-properties.cpp:1288
 msgctxt "Undo"
 msgid "Edit embedded script"
 msgstr "Ingevoegd script bewerken"
 
-#: ../src/ui/dialog/document-properties.cpp:1399
+#: ../src/ui/dialog/document-properties.cpp:1400
 msgid "New Grid"
 msgstr "Nieuw raster"
 
-#: ../src/ui/dialog/document-properties.cpp:1410
+#: ../src/ui/dialog/document-properties.cpp:1411
 msgid "There are no grids defined."
 msgstr "Er is geen raster gedefinieerd."
 
-#: ../src/ui/dialog/document-properties.cpp:1624
+#: ../src/ui/dialog/document-properties.cpp:1625
 msgctxt "Undo"
 msgid "Create new grid"
 msgstr "Nieuw raster maken"
 
-#: ../src/ui/dialog/document-properties.cpp:1659
+#: ../src/ui/dialog/document-properties.cpp:1660
 msgctxt "Grid"
 msgid "Rectangular"
 msgstr "Rechthoekig"
 
-#: ../src/ui/dialog/document-properties.cpp:1660
+#: ../src/ui/dialog/document-properties.cpp:1661
 msgctxt "Grid"
 msgid "Axonometric"
 msgstr "Axonometrisch"
 
-#: ../src/ui/dialog/document-properties.cpp:1661
+#: ../src/ui/dialog/document-properties.cpp:1662
 msgctxt "Grid"
 msgid "Modular"
 msgstr "Modulair"
 
 #
 # File: ../src/display/canvas-grid.cpp, line: 306
-#: ../src/ui/dialog/document-properties.cpp:1686
+#: ../src/ui/dialog/document-properties.cpp:1687
 msgid "Makes the grid available for working with on the canvas."
 msgstr "Maakt het raster beschikbaar om mee te werken op het doek."
 
-#: ../src/ui/dialog/document-properties.cpp:1690
+#: ../src/ui/dialog/document-properties.cpp:1691
 msgid "Snap to visible _grid lines only"
 msgstr "Alleen aan zichtbare _rasterlijnen kleven"
 
-#: ../src/ui/dialog/document-properties.cpp:1691
+#: ../src/ui/dialog/document-properties.cpp:1692
 msgid ""
 "When zoomed out, not all grid lines will be displayed. Only the visible ones "
 "will be snapped to"
@@ -25387,7 +25416,7 @@ msgstr ""
 "Bij uitzoomen worden niet alle rasterlijnen getoond. Er wordt alleen "
 "gekleefd aan de zichtbare rasterlijnen"
 
-#: ../src/ui/dialog/document-properties.cpp:1695
+#: ../src/ui/dialog/document-properties.cpp:1696
 msgid ""
 "Determines whether the grid is displayed or not. Objects are still snapped "
 "to invisible grids."
@@ -25395,25 +25424,25 @@ msgstr ""
 "Bepaalt of het raster weergegven moet worden of niet. Objecten worden ook "
 "aan onzichtbare rasters gekleefd."
 
-#: ../src/ui/dialog/document-properties.cpp:1711
+#: ../src/ui/dialog/document-properties.cpp:1712
 msgid "_Show dots instead of lines"
 msgstr "_Punten weergeven in plaats van lijnen"
 
-#: ../src/ui/dialog/document-properties.cpp:1711
+#: ../src/ui/dialog/document-properties.cpp:1712
 msgid "If set, displays dots at gridpoints instead of gridlines"
 msgstr ""
 "Indien aangevinkt, worden punten op de rasterkruispunten weergegeven in "
 "plaats van rasterlijnen"
 
-#: ../src/ui/dialog/document-properties.cpp:1715
+#: ../src/ui/dialog/document-properties.cpp:1716
 msgid "Align to page:"
 msgstr "Op pagina uitlijnen:"
 
-#: ../src/ui/dialog/document-properties.cpp:1726
+#: ../src/ui/dialog/document-properties.cpp:1727
 msgid "Set angle from aspect ratio:"
 msgstr "Hoek instellen vanuit beeldverhouding:"
 
-#: ../src/ui/dialog/document-properties.cpp:1736
+#: ../src/ui/dialog/document-properties.cpp:1737
 #: ../share/ui/object-properties.ui:94
 msgid "Set"
 msgstr "Instellen"
@@ -25421,7 +25450,7 @@ msgstr "Instellen"
 #. TRANSLATORS: Axonometric grid looks like a pattern of parallelograms. Their width to height proportions
 #. can be manipulated by changing angles in the axonometric grid. This DX/DY ratio does just that.
 #. Pressing "Set" button will calculate grid angles to produce parallelograms with requested widh to height ratio.
-#: ../src/ui/dialog/document-properties.cpp:1743
+#: ../src/ui/dialog/document-properties.cpp:1744
 msgid ""
 "Automatically calculate angles from width to height ratio\n"
 "of a single grid parallelogram"
@@ -25429,99 +25458,99 @@ msgstr ""
 "Bereken automatisch hoeken van de breedte-hoogteverhouding\n"
 "van een enkel rasterparallellogram"
 
-#: ../src/ui/dialog/document-properties.cpp:1778
+#: ../src/ui/dialog/document-properties.cpp:1779
 msgid "Grid _units:"
 msgstr "Raster_eenheid:"
 
-#: ../src/ui/dialog/document-properties.cpp:1780
+#: ../src/ui/dialog/document-properties.cpp:1781
 msgid "_Origin X:"
 msgstr "X-_oorsprong:"
 
-#: ../src/ui/dialog/document-properties.cpp:1780
+#: ../src/ui/dialog/document-properties.cpp:1781
 #: ../src/ui/dialog/inkscape-preferences.cpp:2219
 #: ../src/ui/dialog/inkscape-preferences.cpp:2234
 #: ../src/ui/dialog/inkscape-preferences.cpp:2266
 msgid "X coordinate of grid origin"
 msgstr "X-coördinaat vanaf de rasteroorsprong"
 
-#: ../src/ui/dialog/document-properties.cpp:1783
+#: ../src/ui/dialog/document-properties.cpp:1784
 msgid "O_rigin Y:"
 msgstr "Y-oo_rsprong:"
 
-#: ../src/ui/dialog/document-properties.cpp:1783
+#: ../src/ui/dialog/document-properties.cpp:1784
 #: ../src/ui/dialog/inkscape-preferences.cpp:2220
 #: ../src/ui/dialog/inkscape-preferences.cpp:2235
 #: ../src/ui/dialog/inkscape-preferences.cpp:2267
 msgid "Y coordinate of grid origin"
 msgstr "Y-coördinaat vanaf de rasteroorsprong"
 
-#: ../src/ui/dialog/document-properties.cpp:1786
-#: ../src/ui/dialog/document-properties.cpp:2046
+#: ../src/ui/dialog/document-properties.cpp:1787
+#: ../src/ui/dialog/document-properties.cpp:2058
 #: ../src/ui/dialog/inkscape-preferences.cpp:2221
 msgid "Distance between vertical grid lines"
 msgstr "Afstand tussen verticale rasterlijnen"
 
-#: ../src/ui/dialog/document-properties.cpp:1789
-#: ../src/ui/dialog/document-properties.cpp:2048
+#: ../src/ui/dialog/document-properties.cpp:1790
+#: ../src/ui/dialog/document-properties.cpp:2060
 #: ../src/ui/dialog/inkscape-preferences.cpp:2222
 msgid "Distance between horizontal grid lines"
 msgstr "Afstand tussen horizontale rasterlijnen"
 
-#: ../src/ui/dialog/document-properties.cpp:1793
+#: ../src/ui/dialog/document-properties.cpp:1794
 msgid "Gap _X:"
 msgstr "Ruimte _X:"
 
-#: ../src/ui/dialog/document-properties.cpp:1793
+#: ../src/ui/dialog/document-properties.cpp:1794
 #: ../src/ui/dialog/inkscape-preferences.cpp:2270
 msgid "Horizontal distance between blocks"
 msgstr "Horizontale ruimte tussen blokken"
 
-#: ../src/ui/dialog/document-properties.cpp:1796
+#: ../src/ui/dialog/document-properties.cpp:1797
 msgid "Gap _Y:"
 msgstr "Ruimte _Y:"
 
-#: ../src/ui/dialog/document-properties.cpp:1796
+#: ../src/ui/dialog/document-properties.cpp:1797
 #: ../src/ui/dialog/inkscape-preferences.cpp:2271
 msgid "Vertical distance between blocks"
 msgstr "Verticale ruimte tussen blokken"
 
-#: ../src/ui/dialog/document-properties.cpp:1799
+#: ../src/ui/dialog/document-properties.cpp:1800
 msgid "_Margin X:"
 msgstr "X-_marge:"
 
-#: ../src/ui/dialog/document-properties.cpp:1799
+#: ../src/ui/dialog/document-properties.cpp:1800
 #: ../src/ui/dialog/inkscape-preferences.cpp:2272
 msgid "Right and left margins"
 msgstr "Rechter- en linkermarge"
 
-#: ../src/ui/dialog/document-properties.cpp:1802
+#: ../src/ui/dialog/document-properties.cpp:1803
 msgid "M_argin Y:"
 msgstr "Y-m_arge:"
 
-#: ../src/ui/dialog/document-properties.cpp:1802
+#: ../src/ui/dialog/document-properties.cpp:1803
 #: ../src/ui/dialog/inkscape-preferences.cpp:2273
 msgid "Top and bottom margins"
 msgstr "Marges boven en onder"
 
-#: ../src/ui/dialog/document-properties.cpp:1806
+#: ../src/ui/dialog/document-properties.cpp:1807
 msgid "An_gle of X:"
 msgstr "X-hoek:"
 
-#: ../src/ui/dialog/document-properties.cpp:1806
+#: ../src/ui/dialog/document-properties.cpp:1807
 #: ../src/ui/dialog/inkscape-preferences.cpp:2242
 msgid "Angle of x-axis relative to horizontal direction"
 msgstr "Hoek van x-as ten opzichte van horizontale richting"
 
-#: ../src/ui/dialog/document-properties.cpp:1808
+#: ../src/ui/dialog/document-properties.cpp:1809
 msgid "Ang_le of Z:"
 msgstr "Z-hoek:"
 
-#: ../src/ui/dialog/document-properties.cpp:1808
+#: ../src/ui/dialog/document-properties.cpp:1809
 #: ../src/ui/dialog/inkscape-preferences.cpp:2244
 msgid "Angle of z-axis relative to horizontal direction"
 msgstr "Hoek van z-as ten opzichte van horizontale richting"
 
-#: ../src/ui/dialog/document-properties.cpp:1810
+#: ../src/ui/dialog/document-properties.cpp:1811
 #: ../src/ui/dialog/inkscape-preferences.cpp:2246
 msgid ""
 "If set, y-axis will be vertical. Otherwise, it will be calculated from x and "
@@ -25530,106 +25559,106 @@ msgstr ""
 "Indien ingesteld, zal de y-as verticaal zijn. Anders wordt het berekend op "
 "basis van x- en z-hoeken."
 
-#: ../src/ui/dialog/document-properties.cpp:1813
+#: ../src/ui/dialog/document-properties.cpp:1814
 msgid "Grid color"
 msgstr "Rasterkleur"
 
-#: ../src/ui/dialog/document-properties.cpp:1814
+#: ../src/ui/dialog/document-properties.cpp:1815
 msgid "Color of the grid lines"
 msgstr "Kleur van de rasterlijnen"
 
-#: ../src/ui/dialog/document-properties.cpp:1828
+#: ../src/ui/dialog/document-properties.cpp:1829
 msgid "Major grid line e_very:"
 msgstr "Hoofdrasterlijn elke:"
 
-#: ../src/ui/dialog/document-properties.cpp:1828
+#: ../src/ui/dialog/document-properties.cpp:1829
 msgid "Number of lines"
 msgstr "Aantal lijnen"
 
-#: ../src/ui/dialog/document-properties.cpp:1832
+#: ../src/ui/dialog/document-properties.cpp:1833
 msgctxt "Undo"
 msgid "Change grid units"
 msgstr "Rastereenheden aanpassen"
 
-#: ../src/ui/dialog/document-properties.cpp:1833
 #: ../src/ui/dialog/document-properties.cpp:1834
 #: ../src/ui/dialog/document-properties.cpp:1835
-#: ../src/ui/dialog/document-properties.cpp:1839
+#: ../src/ui/dialog/document-properties.cpp:1836
+#: ../src/ui/dialog/document-properties.cpp:1840
 msgctxt "Undo"
 msgid "Change grid dimensions"
 msgstr "Rastermaten aanpassen"
 
-#: ../src/ui/dialog/document-properties.cpp:1836
+#: ../src/ui/dialog/document-properties.cpp:1837
 msgctxt "Undo"
 msgid "Change grid color"
 msgstr "Rasterkleur aanpassen"
 
-#: ../src/ui/dialog/document-properties.cpp:1837
+#: ../src/ui/dialog/document-properties.cpp:1838
 msgctxt "Undo"
 msgid "Change grid number of lines"
 msgstr "Aantal rasterlijnen aanpassen"
 
-#: ../src/ui/dialog/document-properties.cpp:1855
+#: ../src/ui/dialog/document-properties.cpp:1856
 msgid "Swap axes"
 msgstr "Assen verwisselen"
 
-#: ../src/ui/dialog/document-properties.cpp:1856
+#: ../src/ui/dialog/document-properties.cpp:1857
 msgid "Swap axonometric grid axes"
 msgstr "Axonometrische rasterassen verwisselen"
 
-#: ../src/ui/dialog/document-properties.cpp:1889
+#: ../src/ui/dialog/document-properties.cpp:1890
 msgid "Delete this grid"
 msgstr "Dit raster verwijderen"
 
-#: ../src/ui/dialog/document-properties.cpp:1893
+#: ../src/ui/dialog/document-properties.cpp:1894
 msgctxt "Undo"
 msgid "Remove grid"
 msgstr "Raster verwijderen"
 
-#: ../src/ui/dialog/document-properties.cpp:1909
+#: ../src/ui/dialog/document-properties.cpp:1910
 msgctxt "popup-align-grid-origin"
 msgid "Align"
 msgstr "Uitlijnen"
 
-#: ../src/ui/dialog/document-properties.cpp:1910
+#: ../src/ui/dialog/document-properties.cpp:1911
 msgid "Align grid origin relative to active page."
 msgstr "Oorsprong van het raster uitlijnen ten opzichte van de actieve pagina."
 
-#: ../src/ui/dialog/document-properties.cpp:1942
+#: ../src/ui/dialog/document-properties.cpp:1943
 msgid "Change to a different grid type."
 msgstr "Verander naar een ander rastertype."
 
-#: ../src/ui/dialog/document-properties.cpp:2045
+#: ../src/ui/dialog/document-properties.cpp:2057
 msgid "Block _width:"
 msgstr "Blokbreedte:"
 
-#: ../src/ui/dialog/document-properties.cpp:2045
+#: ../src/ui/dialog/document-properties.cpp:2057
 msgid "Spacing _X:"
 msgstr "_X-tussenafstand:"
 
-#: ../src/ui/dialog/document-properties.cpp:2046
+#: ../src/ui/dialog/document-properties.cpp:2058
 #: ../src/ui/dialog/inkscape-preferences.cpp:2268
 msgid "Width of grid modules"
 msgstr "Breedte van de rastermodules"
 
-#: ../src/ui/dialog/document-properties.cpp:2047
+#: ../src/ui/dialog/document-properties.cpp:2059
 msgid "Spacing _Y:"
 msgstr "_Y-tussenafstand:"
 
-#: ../src/ui/dialog/document-properties.cpp:2051
+#: ../src/ui/dialog/document-properties.cpp:2063
 msgid "_Height:"
 msgstr "_Hoogte:"
 
-#: ../src/ui/dialog/document-properties.cpp:2052
+#: ../src/ui/dialog/document-properties.cpp:2064
 #: ../src/ui/dialog/inkscape-preferences.cpp:2237
 msgid "Height of grid cell, vertical distance between grid intersections"
 msgstr "Hoogte van rastercel, verticale afstand tussen rastersnijpunten"
 
-#: ../src/ui/dialog/document-properties.cpp:2055
+#: ../src/ui/dialog/document-properties.cpp:2067
 msgid "Block _height:"
 msgstr "Blokhoogte:"
 
-#: ../src/ui/dialog/document-properties.cpp:2056
+#: ../src/ui/dialog/document-properties.cpp:2068
 #: ../src/ui/dialog/inkscape-preferences.cpp:2269
 msgid "Height of grid modules"
 msgstr "Hoogte van de rastermodules"
@@ -26251,7 +26280,7 @@ msgstr "Nieuwe lichtbron"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1447
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1566
-#: ../src/ui/dialog/guides.cpp:298 ../src/ui/dialog/transformation.cpp:78
+#: ../src/ui/dialog/guides.cpp:300 ../src/ui/dialog/transformation.cpp:80
 msgid "_Duplicate"
 msgstr "_Dupliceren"
 
@@ -27304,65 +27333,65 @@ msgstr "_Aan selectievak aanpassen"
 msgid "_Set spacing:"
 msgstr "_Tussenafstand:"
 
-#: ../src/ui/dialog/guides.cpp:39
+#: ../src/ui/dialog/guides.cpp:41
 msgid "Lo_cked"
 msgstr "Ver_grendeld"
 
-#: ../src/ui/dialog/guides.cpp:40
+#: ../src/ui/dialog/guides.cpp:42
 msgid "Rela_tive change"
 msgstr "Rela_tieve verplaatsing"
 
-#: ../src/ui/dialog/guides.cpp:41
+#: ../src/ui/dialog/guides.cpp:43
 msgctxt "Guides"
 msgid "_X:"
 msgstr "_X:"
 
-#: ../src/ui/dialog/guides.cpp:42
+#: ../src/ui/dialog/guides.cpp:44
 msgctxt "Guides"
 msgid "_Y:"
 msgstr "_Y:"
 
-#: ../src/ui/dialog/guides.cpp:43
+#: ../src/ui/dialog/guides.cpp:45
 msgid "_Label:"
 msgstr "_Label:"
 
-#: ../src/ui/dialog/guides.cpp:43
+#: ../src/ui/dialog/guides.cpp:45
 msgid "Optionally give this guideline a name"
 msgstr "De hulplijn een optionele naam geven"
 
-#: ../src/ui/dialog/guides.cpp:44
+#: ../src/ui/dialog/guides.cpp:46
 msgid "_Angle:"
 msgstr "_Hoek:"
 
-#: ../src/ui/dialog/guides.cpp:48
+#: ../src/ui/dialog/guides.cpp:50
 msgid "Lock the movement of guides"
 msgstr "Beweging hulplijnen vastzetten"
 
-#: ../src/ui/dialog/guides.cpp:50
+#: ../src/ui/dialog/guides.cpp:52
 msgid "Move and/or rotate the guide relative to current settings"
 msgstr ""
 "Hulplijn verplaatsen en/of roteren relatief aan de huidige instellingen"
 
-#: ../src/ui/dialog/guides.cpp:96
+#: ../src/ui/dialog/guides.cpp:98
 msgctxt "Undo"
 msgid "Set guide properties"
 msgstr "Hulplijneigenschappen instellen"
 
-#: ../src/ui/dialog/guides.cpp:154
+#: ../src/ui/dialog/guides.cpp:156
 msgctxt "Undo"
 msgid "Duplicate guide"
 msgstr "Hulplijn dupliceren"
 
-#: ../src/ui/dialog/guides.cpp:159
+#: ../src/ui/dialog/guides.cpp:161
 msgid "Guideline"
 msgstr "Hulplijn"
 
-#: ../src/ui/dialog/guides.cpp:313
+#: ../src/ui/dialog/guides.cpp:315
 #, c-format
 msgid "Guideline ID: %s"
 msgstr "Hulplijn ID: %s"
 
-#: ../src/ui/dialog/guides.cpp:319
+#: ../src/ui/dialog/guides.cpp:321
 #, c-format
 msgid "Current: %s"
 msgstr "Huidig: %s"
@@ -29363,7 +29392,7 @@ msgstr ""
 "elementen; geef 0 op voor geen inspringing"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2405
-#: ../src/ui/dialog/object-attributes.cpp:1945
+#: ../src/ui/dialog/object-attributes.cpp:1850
 msgid "Path data"
 msgstr "Paddata"
 
@@ -31651,7 +31680,7 @@ msgstr "Knooppositie aanpassen"
 #: ../src/ui/dialog/knot-properties.cpp:97
 #: ../src/ui/dialog/layer-properties.cpp:213
 #: ../src/ui/dialog/lpe-powerstroke-properties.cpp:93
-#: ../src/ui/dialog/transformation.cpp:104
+#: ../src/ui/dialog/transformation.cpp:106
 msgid "_Move"
 msgstr "_Verplaatsen"
 
@@ -32017,64 +32046,54 @@ msgctxt "Undo"
 msgid "Change arc type"
 msgstr "Boogtype wijzigen"
 
-#: ../src/ui/dialog/object-attributes.cpp:1664
-#: ../share/extensions/layers2svgfont.inx:8
-#: ../share/extensions/new_glyph_layer.inx:9
-#: ../share/extensions/next_glyph_layer.inx:8
-#: ../share/extensions/previous_glyph_layer.inx:8
-#: ../share/extensions/setup_typography_canvas.inx:13
-#: ../share/extensions/svgfont2layers.inx:9
-msgid "Typography"
-msgstr "Typografie"
-
-#: ../src/ui/dialog/object-attributes.cpp:1699
+#: ../src/ui/dialog/object-attributes.cpp:1671
 msgctxt "<text> on path"
 msgid "on path"
 msgstr "op pad"
 
-#: ../src/ui/dialog/object-attributes.cpp:1908
+#: ../src/ui/dialog/object-attributes.cpp:1813
 msgctxt "Number of path nodes follows"
 msgid "Nodes: "
 msgstr "Knooppunten: "
 
-#: ../src/ui/dialog/object-attributes.cpp:1968
+#: ../src/ui/dialog/object-attributes.cpp:1873
 msgctxt "Undo"
 msgid "Change path"
 msgstr "Pad wijzigen"
 
-#: ../src/ui/dialog/object-attributes.cpp:1977
+#: ../src/ui/dialog/object-attributes.cpp:1882
 msgid "Polyline points"
 msgstr "Veellijn-punten"
 
-#: ../src/ui/dialog/object-attributes.cpp:1992
-#: ../src/ui/dialog/object-attributes.cpp:2015
+#: ../src/ui/dialog/object-attributes.cpp:1897
+#: ../src/ui/dialog/object-attributes.cpp:1920
 msgctxt "Undo"
 msgid "Change polyline"
 msgstr "Veellijn aanpassen"
 
-#: ../src/ui/dialog/object-attributes.cpp:2000
+#: ../src/ui/dialog/object-attributes.cpp:1905
 msgid "Polygon points"
 msgstr "Veelhoek-punten"
 
-#: ../src/ui/dialog/object-attributes.cpp:2036
+#: ../src/ui/dialog/object-attributes.cpp:1941
 msgid "Group"
 msgstr "Groeperen"
 
-#: ../src/ui/dialog/object-attributes.cpp:2039
-#: ../src/ui/dialog/object-attributes.cpp:2056
+#: ../src/ui/dialog/object-attributes.cpp:1944
+#: ../src/ui/dialog/object-attributes.cpp:1961
 msgid "Enter into this group to select objects"
 msgstr "Deze groep binnengaan om objecten te selecteren"
 
-#: ../src/ui/dialog/object-attributes.cpp:2043
-#: ../src/ui/dialog/object-attributes.cpp:2060
+#: ../src/ui/dialog/object-attributes.cpp:1948
+#: ../src/ui/dialog/object-attributes.cpp:1965
 msgid "Elements"
 msgstr "Elementen"
 
-#: ../src/ui/dialog/object-attributes.cpp:2047
+#: ../src/ui/dialog/object-attributes.cpp:1952
 msgid "Remove style"
 msgstr "Stijl verwijderen"
 
-#: ../src/ui/dialog/object-attributes.cpp:2048
+#: ../src/ui/dialog/object-attributes.cpp:1953
 msgid ""
 "Remove style from group elements\n"
 "to override it with group style"
@@ -32082,32 +32101,32 @@ msgstr ""
 "Stijl uit groepselementen verwijderen\n"
 "om het te overschrijven met groepsstijl"
 
-#: ../src/ui/dialog/object-attributes.cpp:2077
+#: ../src/ui/dialog/object-attributes.cpp:1982
 msgctxt "Undo"
 msgid "Removed style"
 msgstr "Verwijderde stijl"
 
-#: ../src/ui/dialog/object-attributes.cpp:2108
-#: ../src/ui/dialog/object-attributes.cpp:2136
+#: ../src/ui/dialog/object-attributes.cpp:2013
+#: ../src/ui/dialog/object-attributes.cpp:2041
 msgid "Go to"
 msgstr "Ga naar"
 
-#: ../src/ui/dialog/object-attributes.cpp:2110
-#: ../src/ui/dialog/object-attributes.cpp:2137
+#: ../src/ui/dialog/object-attributes.cpp:2015
+#: ../src/ui/dialog/object-attributes.cpp:2042
 msgid "Select original object"
 msgstr "Origineel object selecteren"
 
-#: ../src/ui/dialog/object-attributes.cpp:2118
-#: ../src/ui/dialog/object-attributes.cpp:2128
-#: ../src/ui/dialog/object-attributes.cpp:2147 ../share/ui/widget-recolor.ui:28
+#: ../src/ui/dialog/object-attributes.cpp:2023
+#: ../src/ui/dialog/object-attributes.cpp:2033
+#: ../src/ui/dialog/object-attributes.cpp:2052 ../share/ui/widget-recolor.ui:28
 msgid "Original"
 msgstr "Origineel"
 
-#: ../src/ui/dialog/object-attributes.cpp:2121
+#: ../src/ui/dialog/object-attributes.cpp:2026
 msgid "Steal style"
 msgstr "Stijlen stelen"
 
-#: ../src/ui/dialog/object-attributes.cpp:2122
+#: ../src/ui/dialog/object-attributes.cpp:2027
 msgid ""
 "Remove style from the original element\n"
 "and place it on this clone"
@@ -32115,77 +32134,77 @@ msgstr ""
 "Stijl verwijderen uit het originele element\n"
 "en plaatsen op deze kloon"
 
-#: ../src/ui/dialog/object-attributes.cpp:2129
+#: ../src/ui/dialog/object-attributes.cpp:2034
 msgid "Link this clone to original element"
 msgstr "Deze kloon aan origineel element koppelen"
 
-#: ../src/ui/dialog/object-attributes.cpp:2148
+#: ../src/ui/dialog/object-attributes.cpp:2053
 msgid "Link to"
 msgstr "Koppelen aan"
 
-#: ../src/ui/dialog/object-attributes.cpp:2183
+#: ../src/ui/dialog/object-attributes.cpp:2088
 msgctxt "Undo"
 msgid "Transferred style"
 msgstr "Overgedragen stijl"
 
-#: ../src/ui/dialog/object-attributes.cpp:2268
+#: ../src/ui/dialog/object-attributes.cpp:2173
 msgid "Types"
 msgstr "Types"
 
-#: ../src/ui/dialog/object-attributes.cpp:2272
+#: ../src/ui/dialog/object-attributes.cpp:2177
 msgid "Fills"
 msgstr "Vullingen"
 
-#: ../src/ui/dialog/object-attributes.cpp:2280
+#: ../src/ui/dialog/object-attributes.cpp:2185
 msgid "Stroke widths"
 msgstr "Streekdikten"
 
-#: ../src/ui/dialog/object-attributes.cpp:2304
+#: ../src/ui/dialog/object-attributes.cpp:2209
 msgctxt "Undo"
 msgid "stroke width"
 msgstr "streekdikte"
 
-#: ../src/ui/dialog/object-attributes.cpp:2315
+#: ../src/ui/dialog/object-attributes.cpp:2220
 msgid "%1 Object"
 msgid_plural "%1 Objects"
 msgstr[0] "%1 object"
 msgstr[1] "%1 objecten"
 
-#: ../src/ui/dialog/object-attributes.cpp:2453
+#: ../src/ui/dialog/object-attributes.cpp:2358
 msgid "Defaults"
 msgstr "Standaardwaarden"
 
-#: ../src/ui/dialog/objects.cpp:864 ../src/ui/widget/selected-style.cpp:571
+#: ../src/ui/dialog/objects.cpp:869 ../src/ui/widget/selected-style.cpp:571
 #: ../src/ui/widget/selected-style.cpp:978
 msgctxt "Undo"
 msgid "Change opacity"
 msgstr "Dekking wijzigen"
 
-#: ../src/ui/dialog/objects.cpp:901
+#: ../src/ui/dialog/objects.cpp:906
 msgctxt "Undo"
 msgid "Change blend mode"
 msgstr "Mengmodus aanpassen"
 
-#: ../src/ui/dialog/objects.cpp:1302 ../src/ui/dialog/objects.cpp:1679
+#: ../src/ui/dialog/objects.cpp:1301 ../src/ui/dialog/objects.cpp:1678
 msgctxt "Undo"
 msgid "Toggle item visibility"
 msgstr "Zichtbaarheid van item wisselen"
 
-#: ../src/ui/dialog/objects.cpp:1351
+#: ../src/ui/dialog/objects.cpp:1350
 msgid "Highlight Color"
 msgstr "Markeringskleur"
 
-#: ../src/ui/dialog/objects.cpp:1357
+#: ../src/ui/dialog/objects.cpp:1356
 msgctxt "Undo"
 msgid "Set item highlight color"
 msgstr "Markeringskleur voor item instellen"
 
-#: ../src/ui/dialog/objects.cpp:1396 ../src/ui/dialog/objects.cpp:1683
+#: ../src/ui/dialog/objects.cpp:1395 ../src/ui/dialog/objects.cpp:1682
 msgctxt "Undo"
 msgid "Toggle item locking"
 msgstr "Vergrendeling van item wisselen"
 
-#: ../src/ui/dialog/objects.cpp:1608
+#: ../src/ui/dialog/objects.cpp:1607
 msgid ""
 "<b>Hold ALT</b> while hovering over item to highlight, <b>hold SHIFT</b> and "
 "click to hide/lock all."
@@ -32194,12 +32213,12 @@ msgstr ""
 "te markeren, <b>houd SHIFT ingedrukt</b> en klik om alles te verbergen/"
 "vergrendelen."
 
-#: ../src/ui/dialog/objects.cpp:1891
+#: ../src/ui/dialog/objects.cpp:1890
 msgctxt "Undo"
 msgid "Rename object"
 msgstr "Object hernoemen"
 
-#: ../src/ui/dialog/objects.cpp:2065
+#: ../src/ui/dialog/objects.cpp:2064
 msgctxt "Undo"
 msgid "Move items"
 msgstr "Items verplaatsen"
@@ -32850,42 +32869,42 @@ msgstr "_Ordenen"
 msgid "Arrange selected objects"
 msgstr "Geselecteerde objecten ordenen"
 
-#: ../src/ui/dialog/transformation.cpp:47
-#: ../src/ui/dialog/transformation.cpp:57
+#: ../src/ui/dialog/transformation.cpp:49
+#: ../src/ui/dialog/transformation.cpp:59
 msgid "_Horizontal"
 msgstr "_Horizontaal"
 
-#: ../src/ui/dialog/transformation.cpp:47
+#: ../src/ui/dialog/transformation.cpp:49
 msgid "Horizontal displacement (relative) or position (absolute)"
 msgstr "Horizontale verplaatsing (relatief) of positie (absoluut)"
 
-#: ../src/ui/dialog/transformation.cpp:49
-#: ../src/ui/dialog/transformation.cpp:59
+#: ../src/ui/dialog/transformation.cpp:51
+#: ../src/ui/dialog/transformation.cpp:61
 msgid "_Vertical"
 msgstr "_Verticaal"
 
-#: ../src/ui/dialog/transformation.cpp:49
+#: ../src/ui/dialog/transformation.cpp:51
 msgid "Vertical displacement (relative) or position (absolute)"
 msgstr "Verticale verplaatsing (relatief) of positie (absoluut)"
 
-#: ../src/ui/dialog/transformation.cpp:51
+#: ../src/ui/dialog/transformation.cpp:53
 msgid "Horizontal size (absolute or percentage of current)"
 msgstr "Horizontale grootte (absoluut of procentueel van huidige)"
 
-#: ../src/ui/dialog/transformation.cpp:53
+#: ../src/ui/dialog/transformation.cpp:55
 msgid "Vertical size (absolute or percentage of current)"
 msgstr "Verticale grootte (absoluut of procentueel van huidige)"
 
-#: ../src/ui/dialog/transformation.cpp:55
+#: ../src/ui/dialog/transformation.cpp:57
 msgid "A_ngle"
 msgstr "Hoe_k"
 
-#: ../src/ui/dialog/transformation.cpp:55
-#: ../src/ui/dialog/transformation.cpp:758
+#: ../src/ui/dialog/transformation.cpp:57
+#: ../src/ui/dialog/transformation.cpp:760
 msgid "Rotation angle (positive = counterclockwise)"
 msgstr "Rotatiehoek (positief is linksom)"
 
-#: ../src/ui/dialog/transformation.cpp:57
+#: ../src/ui/dialog/transformation.cpp:59
 msgid ""
 "Horizontal skew angle (positive = counterclockwise), or absolute "
 "displacement, or percentage displacement"
@@ -32893,7 +32912,7 @@ msgstr ""
 "Horizontale rotatiehoek (positief is met de klok mee), absolute verplaatsing "
 "of percentage verplaatsing"
 
-#: ../src/ui/dialog/transformation.cpp:59
+#: ../src/ui/dialog/transformation.cpp:61
 msgid ""
 "Vertical skew angle (positive = clockwise), or absolute displacement, or "
 "percentage displacement"
@@ -32901,47 +32920,47 @@ msgstr ""
 "Verticale rotatiehoek (positief is met de klok mee), absolute verplaatsing "
 "of percentage verplaatsing"
 
-#: ../src/ui/dialog/transformation.cpp:62
+#: ../src/ui/dialog/transformation.cpp:64
 msgid "Transformation matrix element A"
 msgstr "Transformatiematrix-element A"
 
-#: ../src/ui/dialog/transformation.cpp:63
+#: ../src/ui/dialog/transformation.cpp:65
 msgid "Transformation matrix element B"
 msgstr "Transformatiematrix-element B"
 
-#: ../src/ui/dialog/transformation.cpp:64
+#: ../src/ui/dialog/transformation.cpp:66
 msgid "Transformation matrix element C"
 msgstr "Transformatiematrix-element C"
 
-#: ../src/ui/dialog/transformation.cpp:65
+#: ../src/ui/dialog/transformation.cpp:67
 msgid "Transformation matrix element D"
 msgstr "Transformatiematrix-element D"
 
-#: ../src/ui/dialog/transformation.cpp:66
+#: ../src/ui/dialog/transformation.cpp:68
 msgid "Transformation matrix element E"
 msgstr "Transformatiematrix-element E"
 
-#: ../src/ui/dialog/transformation.cpp:68
+#: ../src/ui/dialog/transformation.cpp:70
 msgid "Transformation matrix element F"
 msgstr "Transformatiematrix-element F"
 
-#: ../src/ui/dialog/transformation.cpp:71
+#: ../src/ui/dialog/transformation.cpp:73
 msgid "Rela_tive move"
 msgstr "Rela_tieve verplaatsing"
 
-#: ../src/ui/dialog/transformation.cpp:72
+#: ../src/ui/dialog/transformation.cpp:74
 msgid "_Scale proportionally"
 msgstr "Proportioneel s_chalen"
 
-#: ../src/ui/dialog/transformation.cpp:73
+#: ../src/ui/dialog/transformation.cpp:75
 msgid "Apply to each _object separately"
 msgstr "_Op ieder object apart toepassen"
 
-#: ../src/ui/dialog/transformation.cpp:74
+#: ../src/ui/dialog/transformation.cpp:76
 msgid "Edit c_urrent matrix"
 msgstr "_Huidige matrix bewerken"
 
-#: ../src/ui/dialog/transformation.cpp:89
+#: ../src/ui/dialog/transformation.cpp:91
 msgid ""
 "Add the specified relative displacement to the current position; otherwise, "
 "edit the current absolute position directly"
@@ -32949,11 +32968,11 @@ msgstr ""
 "Tel de opgegeven relatieve verplaatsing op bij de huidige positie; anders, "
 "bewerk de huidige absolute positie direct"
 
-#: ../src/ui/dialog/transformation.cpp:92
+#: ../src/ui/dialog/transformation.cpp:94
 msgid "Preserve the width/height ratio of the scaled objects"
 msgstr "De breedte/hoogteverhouding van de geschaalde objecten behouden"
 
-#: ../src/ui/dialog/transformation.cpp:95
+#: ../src/ui/dialog/transformation.cpp:97
 msgid ""
 "Apply the scale/rotate/skew to each selected object separately; otherwise, "
 "transform the selection as a whole"
@@ -32961,7 +32980,7 @@ msgstr ""
 "De acties schalen/roteren/scheeftrekken op ieder geselecteerd object "
 "onafhankelijk toepassen; anders de hele selectie als een geheel transformeren"
 
-#: ../src/ui/dialog/transformation.cpp:98
+#: ../src/ui/dialog/transformation.cpp:100
 msgid ""
 "Edit the current transform= matrix; otherwise, post-multiply transform= by "
 "this matrix"
@@ -32969,47 +32988,47 @@ msgstr ""
 "De huidige transformatiematrix bewerken; zoniet, navermenigvuldigen "
 "transformatiematrix met deze matrix"
 
-#: ../src/ui/dialog/transformation.cpp:108
+#: ../src/ui/dialog/transformation.cpp:110
 msgid "_Scale"
 msgstr "_Schalen"
 
-#: ../src/ui/dialog/transformation.cpp:112
+#: ../src/ui/dialog/transformation.cpp:114
 msgid "_Rotate"
 msgstr "_Roteren"
 
-#: ../src/ui/dialog/transformation.cpp:116
+#: ../src/ui/dialog/transformation.cpp:118
 msgid "Ske_w"
 msgstr "Scheef_trekken"
 
-#: ../src/ui/dialog/transformation.cpp:120
+#: ../src/ui/dialog/transformation.cpp:122
 msgid "Matri_x"
 msgstr "Matri_x"
 
-#: ../src/ui/dialog/transformation.cpp:150
+#: ../src/ui/dialog/transformation.cpp:152
 msgid "Reset the values on the current tab to defaults"
 msgstr "Op het huidige tabblad de standaarwaarden terugzetten"
 
-#: ../src/ui/dialog/transformation.cpp:156
+#: ../src/ui/dialog/transformation.cpp:158
 msgid "Duplicate selection and apply transformation to the copy"
 msgstr "Selectie dupliceren en transformatie toepassen op de kopie"
 
-#: ../src/ui/dialog/transformation.cpp:162
+#: ../src/ui/dialog/transformation.cpp:164
 msgid "Apply transformation to selection"
 msgstr "Transformatie toepassen op selectie"
 
-#: ../src/ui/dialog/transformation.cpp:307
+#: ../src/ui/dialog/transformation.cpp:309
 msgid "Rotate in a counterclockwise direction"
 msgstr "Tegen de klok in roteren"
 
-#: ../src/ui/dialog/transformation.cpp:311
+#: ../src/ui/dialog/transformation.cpp:313
 msgid "Rotate in a clockwise direction"
 msgstr "Met de klok mee roteren"
 
-#: ../src/ui/dialog/transformation.cpp:358
+#: ../src/ui/dialog/transformation.cpp:360
 msgid "E and F units"
 msgstr "Binnen en buiten"
 
-#: ../src/ui/dialog/transformation.cpp:409
+#: ../src/ui/dialog/transformation.cpp:411
 msgid ""
 "<small><a href=\"https://www.w3.org/TR/SVG11/"
 "coords.html#TransformMatrixDefined\">2D transformation matrix</a> that "
@@ -33021,19 +33040,19 @@ msgstr ""
 "translatie (E,F), schaling (A,D), rotatie (A-D) en afschuiving (B,C) "
 "combineert.</small>"
 
-#: ../src/ui/dialog/transformation.cpp:676
+#: ../src/ui/dialog/transformation.cpp:678
 #: ../src/util/transform-objects.cpp:174 ../src/util/transform-objects.cpp:195
 #: ../src/util/transform-objects.cpp:222 ../src/util/transform-objects.cpp:234
 #: ../src/util/transform-objects.cpp:250
 msgid "Transform matrix is singular, <b>not used</b>."
 msgstr "Transformatiematrix is singulair, <b>niet gebruikt</b>."
 
-#: ../src/ui/dialog/transformation.cpp:687
+#: ../src/ui/dialog/transformation.cpp:689
 msgctxt "Undo"
 msgid "Edit transformation matrix"
 msgstr "Transformatiematrix bewerken"
 
-#: ../src/ui/dialog/transformation.cpp:765
+#: ../src/ui/dialog/transformation.cpp:767
 msgid "Rotation angle (positive = clockwise)"
 msgstr "Rotatiehoek (positief is rechtsom)"
 
@@ -34566,11 +34585,11 @@ msgctxt "Undo"
 msgid "Set mesh type"
 msgstr "Type maaswerk instellen"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:152
+#: ../src/ui/toolbar/page-toolbar.cpp:153
 msgid "ex.: 100x100cm"
 msgstr "bv.: 100x100cm"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:153
+#: ../src/ui/toolbar/page-toolbar.cpp:154
 msgid ""
 "Type in width & height of a page. (ex.: 15x10cm, 10in x 100mm)\n"
 "or choose preset from dropdown."
@@ -34578,47 +34597,47 @@ msgstr ""
 "Typ de breedte en hoogte van een pagina in. (bijv.: 15x10cm, 10in x 100mm)\n"
 "Of kies een vooringesteld formaat in de vervolgkeuzelijst."
 
-#: ../src/ui/toolbar/page-toolbar.cpp:160
-#: ../src/ui/toolbar/page-toolbar.cpp:319
+#: ../src/ui/toolbar/page-toolbar.cpp:161
+#: ../src/ui/toolbar/page-toolbar.cpp:320
 msgctxt "Undo"
 msgid "Resize Page"
 msgstr "Pagina schalen"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:163
+#: ../src/ui/toolbar/page-toolbar.cpp:164
 msgid "Change page orientation"
 msgstr "Tekstpad-oriëntatie aanpassen"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:249
+#: ../src/ui/toolbar/page-toolbar.cpp:250
 msgctxt "Undo"
 msgid "Relabel Page"
 msgstr "Pagina opnieuw labelen"
 
 # XXX Waar wordt dit gebruikt?
-#: ../src/ui/toolbar/page-toolbar.cpp:263
+#: ../src/ui/toolbar/page-toolbar.cpp:264
 msgctxt "Undo"
 msgid "Edit page bleed"
 msgstr "Pagina-afloop bewerken"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:278
-#: ../src/ui/toolbar/page-toolbar.cpp:296
+#: ../src/ui/toolbar/page-toolbar.cpp:279
+#: ../src/ui/toolbar/page-toolbar.cpp:297
 msgctxt "Undo"
 msgid "Edit page margin"
 msgstr "Pagina-marge bewerken"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:460
+#: ../src/ui/toolbar/page-toolbar.cpp:461
 msgid "Page label"
 msgstr "Pagina-label"
 
 #. TRANSLATORS: "%1" is replaced with the page we are on, and "%2" is the total number of pages.
-#: ../src/ui/toolbar/page-toolbar.cpp:468
+#: ../src/ui/toolbar/page-toolbar.cpp:469
 msgid "%1/%2"
 msgstr "%1/%2"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:482
+#: ../src/ui/toolbar/page-toolbar.cpp:483
 msgid "Single Page Document"
 msgstr "Document met enkele pagina"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:483 ../share/ui/toolbar-page.ui:131
+#: ../src/ui/toolbar/page-toolbar.cpp:484 ../share/ui/toolbar-page.ui:143
 msgid "1/-"
 msgstr "1/-"
 
@@ -34991,7 +35010,6 @@ msgid "Font Style"
 msgstr "Lettertypestijl"
 
 #: ../src/ui/toolbar/text-toolbar.cpp:243
-#: ../share/ui/object-attributes.glade:814
 msgid "Font style"
 msgstr "Lettertypestijl"
 
@@ -34999,7 +35017,6 @@ msgstr "Lettertypestijl"
 #: ../src/ui/toolbar/text-toolbar.cpp:1517
 #: ../src/ui/widget/font-selector.cpp:38 ../src/ui/widget/font-selector.cpp:223
 #: ../share/ui/font-list.glade:419 ../share/ui/font-list.glade:602
-#: ../share/ui/object-attributes.glade:804
 msgid "Font size"
 msgstr "Lettergrootte"
 
@@ -35435,24 +35452,24 @@ msgstr ""
 "<b>Sleep over</b> gebieden om ze aan vulling toe te voegen; gebruik <b>Alt</"
 "b> voor aanraakvulling"
 
-#: ../src/ui/tools/freehand-base.cpp:652 ../src/ui/tools/freehand-base.cpp:710
+#: ../src/ui/tools/freehand-base.cpp:659 ../src/ui/tools/freehand-base.cpp:717
 msgid "Path is closed."
 msgstr "Het pad is gesloten."
 
-#: ../src/ui/tools/freehand-base.cpp:665
+#: ../src/ui/tools/freehand-base.cpp:672
 msgid "Closing path."
 msgstr "Het pad wordt gesloten."
 
-#: ../src/ui/tools/freehand-base.cpp:797
+#: ../src/ui/tools/freehand-base.cpp:804
 msgctxt "Undo"
 msgid "Draw path"
 msgstr "Pad tekenen"
 
-#: ../src/ui/tools/freehand-base.cpp:929
+#: ../src/ui/tools/freehand-base.cpp:936
 msgid "Creating single dot"
 msgstr "Maken van één stip"
 
-#: ../src/ui/tools/freehand-base.cpp:930
+#: ../src/ui/tools/freehand-base.cpp:937
 msgctxt "Undo"
 msgid "Create single dot"
 msgstr "Enkele stip maken"
@@ -38291,15 +38308,32 @@ msgstr "Loggen begonnen."
 msgid "Log capture stopped."
 msgstr "Log aanleggen gestopt."
 
-#: ../src/ui/widget/multi-marker-color-plate.cpp:68
-#: ../src/ui/widget/multi-marker-color-plate.cpp:78
-msgid "change saturation for all if hue lock is on"
+#: ../src/ui/widget/multi-marker-color-plate.cpp:67
+#: ../src/ui/widget/multi-marker-color-plate.cpp:77
+#, fuzzy
+#| msgid "change saturation for all if hue lock is on"
+msgid "Change saturation for all if hue lock is on"
 msgstr ""
 "Verzadiging voor alles veranderen als de tintvergrendeling is ingeschakeld"
 
-#: ../src/ui/widget/multi-marker-color-plate.cpp:101
-msgid "lock hue angles for colors set"
+#: ../src/ui/widget/multi-marker-color-plate.cpp:100
+#, fuzzy
+#| msgid "lock hue angles for colors set"
+msgid "Lock hue angles for colors set"
 msgstr "kleurtinthoeken vergrendelen voor kleuren instellen"
+
+#: ../src/ui/widget/multi-marker-color-plate.cpp:111
+#, fuzzy
+#| msgid "No preview"
+msgid "Color preview"
+msgstr "Geen voorbeeld"
+
+#: ../src/ui/widget/multi-marker-color-plate.cpp:125
+#: ../share/ui/widget-recolor.ui:40
+#, fuzzy
+#| msgid "Deleting original: clones"
+msgid "Reset to original colors"
+msgstr "Verwijderen origineel: klonen"
 
 #. TRANSLATORS: "US" is an abbreviation for United States.
 #: ../src/ui/widget/page-properties.cpp:55
@@ -38605,7 +38639,7 @@ msgstr "Kleurenkaart"
 msgid "Show color map"
 msgstr "Kleurpalet weergeven"
 
-#: ../src/ui/widget/paint-switch.cpp:366 ../share/ui/widget-recolor.ui:139
+#: ../src/ui/widget/paint-switch.cpp:366 ../share/ui/widget-recolor.ui:140
 msgid "Color Wheel"
 msgstr "Kleurenwiel"
 
@@ -40219,7 +40253,6 @@ msgid "Overview"
 msgstr "Overzicht"
 
 #: ../share/ui/dialog-document-resources.glade:79
-#: ../share/ui/object-attributes.glade:839
 #: ../share/extensions/interp_att_g.inx:51
 #: ../share/extensions/markers_strokepaint.inx:33
 #: ../share/extensions/merge_styles.inx:13
@@ -40304,7 +40337,6 @@ msgid "Top"
 msgstr "Boven"
 
 #: ../share/ui/dialog-export.glade:333 ../share/ui/dialog-export.glade:346
-#: ../share/ui/object-attributes.glade:805
 msgid " px"
 msgstr " px"
 
@@ -41612,8 +41644,7 @@ msgid "Fixed angle"
 msgstr "Vaste hoek"
 
 #: ../share/ui/marker-popup.glade:301 ../share/ui/object-attributes.glade:153
-#: ../share/ui/object-attributes.glade:166
-#: ../share/ui/object-attributes.glade:1015 ../share/ui/pattern-edit.glade:424
+#: ../share/ui/object-attributes.glade:166 ../share/ui/pattern-edit.glade:424
 #: ../share/ui/statusbar.ui:166
 msgid "°"
 msgstr "°"
@@ -41800,80 +41831,7 @@ msgstr "Geen willekeur"
 msgid "Press Shift+Enter to commit editing changes"
 msgstr "Toets Shift+Enter om de wijzigingen door te voeren"
 
-#: ../share/ui/object-attributes.glade:698 ../share/ui/units.xml:157
-msgid "Font height"
-msgstr "Lettertypehoogte"
-
-#: ../share/ui/object-attributes.glade:731 ../share/ui/toolbar-text.ui:171
-msgid "Align left"
-msgstr "Links uitlijnen"
-
-#: ../share/ui/object-attributes.glade:742 ../share/ui/toolbar-text.ui:181
-msgid "Align center"
-msgstr "Centreren"
-
-#: ../share/ui/object-attributes.glade:754 ../share/ui/toolbar-text.ui:192
-msgid "Align right"
-msgstr "Rechts uitlijnen"
-
-#: ../share/ui/object-attributes.glade:766 ../share/ui/toolbar-text.ui:203
-msgid "Justify (only flowed text)"
-msgstr "Uitvullen (enkel ingekaderde tekst)"
-
-#: ../share/ui/object-attributes.glade:784
-msgid "Line height"
-msgstr "Regelhoogte"
-
-#: ../share/ui/object-attributes.glade:848
-msgid "Decoration"
-msgstr "Decoratie"
-
-#: ../share/ui/object-attributes.glade:857 ../share/ui/toolbar-connector.ui:85
-msgid "Spacing"
-msgstr "Afstand"
-
-#: ../share/ui/object-attributes.glade:866
-msgid "Kerning"
-msgstr "Overhang"
-
-#: ../share/ui/object-attributes.glade:884 ../share/ui/pattern-edit.glade:414
-#: ../share/ui/toolbar-spray.ui:176
-msgid "Rotation"
-msgstr "Rotatie"
-
-#: ../share/ui/object-attributes.glade:966
-msgid "Letter spacing"
-msgstr "Letterafstand"
-
-#: ../share/ui/object-attributes.glade:978
-msgid "Word spacing"
-msgstr "Woordafstand"
-
-#: ../share/ui/object-attributes.glade:991
-msgid "Horizontal kerning"
-msgstr "Horizontale overhang"
-
-#: ../share/ui/object-attributes.glade:1003
-msgid "Vertical kerning"
-msgstr "Verticale overhang"
-
-#: ../share/ui/object-attributes.glade:1018
-msgid "Character rotation"
-msgstr "Karakterrotatie"
-
-#: ../share/ui/object-attributes.glade:1027
-msgid "Vertical text"
-msgstr "Verticale tekst"
-
-#: ../share/ui/object-attributes.glade:1122
-msgid "Superscript"
-msgstr "Superscript"
-
-#: ../share/ui/object-attributes.glade:1130
-msgid "Subscript"
-msgstr "Subscript"
-
-#: ../share/ui/object-attributes.glade:1143
+#: ../share/ui/object-attributes.glade:644
 msgid "No selection"
 msgstr "Niets geselecteerd"
 
@@ -42091,6 +42049,10 @@ msgstr "X"
 msgctxt "Scale Y"
 msgid "Y"
 msgstr "Y"
+
+#: ../share/ui/pattern-edit.glade:414 ../share/ui/toolbar-spray.ui:176
+msgid "Rotation"
+msgstr "Rotatie"
 
 #. A gap between pattern tiles
 #: ../share/ui/pattern-edit.glade:474
@@ -43576,6 +43538,10 @@ msgstr ""
 "Vrij te laten ruimte rond objecten bij het automatisch routeren van "
 "verbindingen"
 
+#: ../share/ui/toolbar-connector.ui:85
+msgid "Spacing"
+msgstr "Afstand"
+
 #: ../share/ui/toolbar-connector.ui:114
 msgid "Ideal length for connectors when layout is applied"
 msgstr "Ideale lengte van verbindingen bij herschikken"
@@ -43981,47 +43947,54 @@ msgstr "Selecteer object op doek"
 msgid "New page"
 msgstr "Nieuwe pagina"
 
-#: ../share/ui/toolbar-page.ui:98
+#: ../share/ui/toolbar-page.ui:80
+#, fuzzy
+#| msgctxt "Undo"
+#| msgid "Duplicate layer"
+msgid "Duplicate page"
+msgstr "Laag dupliceren"
+
+#: ../share/ui/toolbar-page.ui:110
 msgid ""
 "Type in the size or sizes of a page's margins or press the button on the left"
 msgstr ""
 "Typ de afmeting(en) van de marge(s) van een pagina of druk op de knop aan de "
 "linkerkant"
 
-#: ../share/ui/toolbar-page.ui:101 ../share/ui/toolbar-page.ui:215
+#: ../share/ui/toolbar-page.ui:113 ../share/ui/toolbar-page.ui:227
 #: ../share/extensions/guides_creator.inx:23
 msgid "Margins"
 msgstr "Marges"
 
-#: ../share/ui/toolbar-page.ui:120
+#: ../share/ui/toolbar-page.ui:132
 msgid "Reorder backwards"
 msgstr "Achterwaarts ordenen"
 
-#: ../share/ui/toolbar-page.ui:132
+#: ../share/ui/toolbar-page.ui:144
 msgid "Order of selected page"
 msgstr "Volgorde van geselecteerde pagina"
 
-#: ../share/ui/toolbar-page.ui:144
+#: ../share/ui/toolbar-page.ui:156
 msgid "Reorder forwards"
 msgstr "Voorwaarts ordenen"
 
-#: ../share/ui/toolbar-page.ui:156
+#: ../share/ui/toolbar-page.ui:168
 msgid "Page Label"
 msgstr "Paginalabel"
 
-#: ../share/ui/toolbar-page.ui:168
+#: ../share/ui/toolbar-page.ui:180
 msgid "Delete page"
 msgstr "Pagina verwijderen"
 
-#: ../share/ui/toolbar-page.ui:190
+#: ../share/ui/toolbar-page.ui:202
 msgid "Objects stick to pages"
 msgstr "Objecten kleven aan pagina's"
 
-#: ../share/ui/toolbar-page.ui:293
+#: ../share/ui/toolbar-page.ui:305
 msgid "e.g. 1.2mm 2mm"
 msgstr "bv. 1.2mm 2mm"
 
-#: ../share/ui/toolbar-page.ui:298
+#: ../share/ui/toolbar-page.ui:310
 msgid "Page Bleed"
 msgstr "Pagina-afloop"
 
@@ -44489,6 +44462,22 @@ msgstr ""
 msgid "Spacing between baselines"
 msgstr "Ruimte tussen basislijnen"
 
+#: ../share/ui/toolbar-text.ui:171
+msgid "Align left"
+msgstr "Links uitlijnen"
+
+#: ../share/ui/toolbar-text.ui:181
+msgid "Align center"
+msgstr "Centreren"
+
+#: ../share/ui/toolbar-text.ui:192
+msgid "Align right"
+msgstr "Rechts uitlijnen"
+
+#: ../share/ui/toolbar-text.ui:203
+msgid "Justify (only flowed text)"
+msgstr "Uitvullen (enkel ingekaderde tekst)"
+
 #: ../share/ui/toolbar-text.ui:224
 msgid "Toggle superscript"
 msgstr "Superscript"
@@ -44721,11 +44710,11 @@ msgstr "Zoom 1-2"
 msgid "Zoom 2-1"
 msgstr "Zoom 2-1"
 
-#: ../share/ui/widget-recolor.ui:108
+#: ../share/ui/widget-recolor.ui:109
 msgid "Color List"
 msgstr "Kleurenlijst"
 
-#: ../share/ui/widget-recolor.ui:159
+#: ../share/ui/widget-recolor.ui:160
 msgid "Live Preview"
 msgstr "Live voorbeeld"
 
@@ -49113,6 +49102,15 @@ msgstr ""
 #: ../share/extensions/layers2svgfont.inx:3
 msgid "3 - Convert Glyph Layers to SVG Font"
 msgstr "3 - Karakterlagen converteren naar SVG-lettertype"
+
+#: ../share/extensions/layers2svgfont.inx:8
+#: ../share/extensions/new_glyph_layer.inx:9
+#: ../share/extensions/next_glyph_layer.inx:8
+#: ../share/extensions/previous_glyph_layer.inx:8
+#: ../share/extensions/setup_typography_canvas.inx:13
+#: ../share/extensions/svgfont2layers.inx:9
+msgid "Typography"
+msgstr "Typografie"
 
 #: ../share/extensions/layout_nup.inx:3
 msgid "N-up layout"
@@ -54773,6 +54771,10 @@ msgstr "lettertype-hoogte"
 msgid "font-heights"
 msgstr "lettertype-hoogtes"
 
+#: ../share/ui/units.xml:157
+msgid "Font height"
+msgstr "Lettertypehoogte"
+
 #: ../share/ui/units.xml:163
 msgid "x-heights"
 msgstr "x-hoogtes"
@@ -54802,6 +54804,39 @@ msgstr "Halve lettertypehoogte"
 #: ../share/ui/units.xml:184
 msgid "Percentage"
 msgstr "Percentage"
+
+#~ msgid "Line height"
+#~ msgstr "Regelhoogte"
+
+#~ msgid "Decoration"
+#~ msgstr "Decoratie"
+
+#~ msgid "Kerning"
+#~ msgstr "Overhang"
+
+#~ msgid "Letter spacing"
+#~ msgstr "Letterafstand"
+
+#~ msgid "Word spacing"
+#~ msgstr "Woordafstand"
+
+#~ msgid "Horizontal kerning"
+#~ msgstr "Horizontale overhang"
+
+#~ msgid "Vertical kerning"
+#~ msgstr "Verticale overhang"
+
+#~ msgid "Character rotation"
+#~ msgstr "Karakterrotatie"
+
+#~ msgid "Vertical text"
+#~ msgstr "Verticale tekst"
+
+#~ msgid "Superscript"
+#~ msgstr "Superscript"
+
+#~ msgid "Subscript"
+#~ msgstr "Subscript"
 
 #~ msgid "Use default base color for icons"
 #~ msgstr "Standaard basiskleur voor pictogrammen gebruiken"

@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-06-08 01:31+0000\n"
+"POT-Creation-Date: 2026-06-15 01:26+0000\n"
 "PO-Revision-Date: 2006-11-05 18:13+0100\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Nynorsk <i18n-nn@lister.ping.uio.no>\n"
@@ -1276,7 +1276,7 @@ msgstr "Svart"
 #: ../src/extension/internal/filter/shadows.h:82
 #: ../src/extension/internal/filter/transparency.h:363
 #: ../src/ui/dialog/clonetiler.cpp:815 ../src/ui/dialog/clonetiler.cpp:956
-#: ../src/ui/dialog/document-properties.cpp:194
+#: ../src/ui/dialog/document-properties.cpp:195
 #: ../share/extensions/color_blackandwhite.inx:9
 #: ../share/extensions/color_brighter.inx:8
 #: ../share/extensions/color_custom.inx:30
@@ -7996,7 +7996,7 @@ msgid "Lock All Guides"
 msgstr "_Senk lag"
 
 #: ../src/actions/actions-edit-document.cpp:93
-#: ../src/ui/dialog/document-properties.cpp:173
+#: ../src/ui/dialog/document-properties.cpp:174
 #: ../src/ui/widget/canvas-grid.cpp:102
 #, fuzzy
 msgid "Toggle lock of all guides in the document"
@@ -8568,9 +8568,9 @@ msgid "Window-File"
 msgstr "Vindauge"
 
 #: ../src/actions/actions-file-window.cpp:146
-#: ../src/ui/dialog/document-properties.cpp:897
+#: ../src/ui/dialog/document-properties.cpp:898
 #: ../src/ui/dialog/inkscape-preferences.cpp:3192
-#: ../share/ui/toolbar-commands.ui:14 ../share/ui/widget-recolor.ui:50
+#: ../share/ui/toolbar-commands.ui:14 ../share/ui/widget-recolor.ui:51
 #, fuzzy
 msgid "New"
 msgstr "_Nytt"
@@ -9016,7 +9016,7 @@ msgctxt "Undo"
 msgid "Show all layers"
 msgstr "Merk alt i alle _lag"
 
-#: ../src/actions/actions-layer.cpp:184 ../src/ui/dialog/objects.cpp:1287
+#: ../src/actions/actions-layer.cpp:184 ../src/ui/dialog/objects.cpp:1286
 #, fuzzy
 msgctxt "Undo"
 msgid "Hide other layers"
@@ -9034,7 +9034,7 @@ msgctxt "Undo"
 msgid "Unlock all layers"
 msgstr "_Senk lag"
 
-#: ../src/actions/actions-layer.cpp:227 ../src/ui/dialog/objects.cpp:1381
+#: ../src/actions/actions-layer.cpp:227 ../src/ui/dialog/objects.cpp:1380
 #, fuzzy
 msgctxt "Undo"
 msgid "Lock other layers"
@@ -9321,19 +9321,19 @@ msgstr "Send lag _fremst"
 msgid "Convert the group to a layer"
 msgstr "Lag tekst om til baner"
 
-#: ../src/actions/actions-layer.cpp:505 ../src/ui/contextmenu.cpp:327
+#: ../src/actions/actions-layer.cpp:505 ../src/ui/contextmenu.cpp:328
 #, fuzzy
 msgid "Enter Group"
 msgstr "Gå inn i gruppe nr. %s"
 
 #: ../src/actions/actions-layer.cpp:505
-#: ../src/ui/dialog/object-attributes.cpp:2037
-#: ../src/ui/dialog/object-attributes.cpp:2055
+#: ../src/ui/dialog/object-attributes.cpp:1942
+#: ../src/ui/dialog/object-attributes.cpp:1960
 #, fuzzy
 msgid "Enter group"
 msgstr "Gå inn i gruppe nr. %s"
 
-#: ../src/actions/actions-layer.cpp:506 ../src/ui/contextmenu.cpp:293
+#: ../src/actions/actions-layer.cpp:506 ../src/ui/contextmenu.cpp:294
 #, fuzzy
 msgid "Exit Group"
 msgstr "Gruppe"
@@ -10411,7 +10411,7 @@ msgid "Enter integer number 2 or 3 for PS Level"
 msgstr ""
 
 #: ../src/actions/actions-output.cpp:318
-msgid "Enter string for PDF Version, e.g. 1.4 or 1.5"
+msgid "Enter string for PDF Version, e.g. 2.0"
 msgstr ""
 
 #: ../src/actions/actions-output.cpp:319
@@ -10463,24 +10463,30 @@ msgctxt "Undo"
 msgid "New Automatic Page"
 msgstr "_Forfattarar"
 
-#: ../src/actions/actions-pages.cpp:47 ../src/ui/tools/pages-tool.cpp:433
+#: ../src/actions/actions-pages.cpp:36
+#, fuzzy
+msgctxt "Undo"
+msgid "Duplicate Page"
+msgstr "Lag kopi av node"
+
+#: ../src/actions/actions-pages.cpp:63 ../src/ui/tools/pages-tool.cpp:433
 #, fuzzy
 msgctxt "Undo"
 msgid "Delete Page"
 msgstr "Slett node"
 
-#: ../src/actions/actions-pages.cpp:65
+#: ../src/actions/actions-pages.cpp:81
 msgctxt "Undo"
 msgid "Shift Page Backwards"
 msgstr ""
 
-#: ../src/actions/actions-pages.cpp:75
+#: ../src/actions/actions-pages.cpp:91
 #, fuzzy
 msgctxt "Undo"
 msgid "Shift Page Forwards"
 msgstr "sluttnode"
 
-#: ../src/actions/actions-pages.cpp:95
+#: ../src/actions/actions-pages.cpp:111
 #: ../src/actions/actions-selection-object.cpp:145
 #, fuzzy
 #| msgid "Page"
@@ -10488,61 +10494,77 @@ msgctxt "Action Section"
 msgid "Page"
 msgstr "Side"
 
-#: ../src/actions/actions-pages.cpp:100 ../src/actions/actions-pages.cpp:131
+#: ../src/actions/actions-pages.cpp:115 ../src/actions/actions-pages.cpp:147
 #, fuzzy
 msgid "New Page"
 msgstr "Side"
 
-#: ../src/actions/actions-pages.cpp:100
+#: ../src/actions/actions-pages.cpp:115
 #, fuzzy
 msgid "Create a new page"
 msgstr "Lag eit nytt lag."
 
-#: ../src/actions/actions-pages.cpp:101 ../src/actions/actions-pages.cpp:132
+#: ../src/actions/actions-pages.cpp:116 ../src/actions/actions-pages.cpp:148
+#: ../src/ui/contextmenu.cpp:185
+#, fuzzy
+msgid "Duplicate Page"
+msgstr "Lag kopi av node"
+
+#: ../src/actions/actions-pages.cpp:116
+#, fuzzy
+msgid "Duplicate the selected page"
+msgstr "Slett merkte nodar."
+
+#: ../src/actions/actions-pages.cpp:117 ../src/actions/actions-pages.cpp:149
 #, fuzzy
 msgid "Delete Page"
 msgstr "Slett node"
 
-#: ../src/actions/actions-pages.cpp:101
+#: ../src/actions/actions-pages.cpp:117
 #, fuzzy
 msgid "Delete the selected page"
 msgstr "Slett merkte nodar."
 
-#: ../src/actions/actions-pages.cpp:102
+#: ../src/actions/actions-pages.cpp:118
 #, fuzzy
 msgid "Move Objects with Page"
 msgstr "Objekt til møns_ter"
 
-#: ../src/actions/actions-pages.cpp:102
+#: ../src/actions/actions-pages.cpp:118
 #, fuzzy
 msgid "Move overlapping objects as the page is moved"
 msgstr "Lag ein kopi av valt(e) objekt."
 
-#: ../src/actions/actions-pages.cpp:103
+#: ../src/actions/actions-pages.cpp:119
 #, fuzzy
 msgid "Move Before Previous"
 msgstr "Utval"
 
-#: ../src/actions/actions-pages.cpp:103
+#: ../src/actions/actions-pages.cpp:119
 msgid "Move page backwards in the page order"
 msgstr ""
 
-#: ../src/actions/actions-pages.cpp:104
+#: ../src/actions/actions-pages.cpp:120
 #, fuzzy
 msgid "Move After Next"
 msgstr "Hev node"
 
-#: ../src/actions/actions-pages.cpp:104
+#: ../src/actions/actions-pages.cpp:120
 #, fuzzy
 msgid "Move page forwards in the page order"
 msgstr "Farge på kantlinje rundt sida"
 
-#: ../src/actions/actions-pages.cpp:131
+#: ../src/actions/actions-pages.cpp:147
 #, fuzzy
 msgid "Create a new page and center view on it"
 msgstr "Ny elementnode"
 
-#: ../src/actions/actions-pages.cpp:132
+#: ../src/actions/actions-pages.cpp:148
+#, fuzzy
+msgid "Duplicate the selected page and center view on the duplicate"
+msgstr "Ny elementnode"
+
+#: ../src/actions/actions-pages.cpp:149
 msgid "Delete the selected page and center view on next page"
 msgstr ""
 
@@ -10822,7 +10844,7 @@ msgid "Anchor"
 msgstr "Lerretretning"
 
 #: ../src/actions/actions-selection-object.cpp:141
-#: ../src/ui/dialog/document-properties.cpp:565
+#: ../src/ui/dialog/document-properties.cpp:566
 #, fuzzy
 msgctxt "Undo"
 msgid "Resize page to fit"
@@ -12596,7 +12618,7 @@ msgid "Move guide"
 msgstr "Senk node"
 
 #: ../src/desktop-events.cpp:253 ../src/desktop-events.cpp:310
-#: ../src/ui/dialog/guides.cpp:147
+#: ../src/ui/dialog/guides.cpp:149
 #, fuzzy
 msgctxt "Undo"
 msgid "Delete guide"
@@ -13670,7 +13692,7 @@ msgstr "Gjennomsikt"
 
 #: ../src/extension/internal/bitmap/opacity.cpp:42
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3194
-#: ../src/ui/dialog/objects.cpp:831
+#: ../src/ui/dialog/objects.cpp:833
 #, fuzzy
 msgid "Opacity:"
 msgstr "Gjennomsikt"
@@ -15163,7 +15185,7 @@ msgstr "Skildring"
 #: ../src/extension/internal/filter/color.h:1586
 #: ../src/extension/internal/filter/paint.h:595
 #: ../src/extension/internal/filter/paint.h:854
-#: ../src/ui/dialog/objects.cpp:832
+#: ../src/ui/dialog/objects.cpp:834
 #, fuzzy
 msgid "Blend mode:"
 msgstr "sluttnode"
@@ -16034,7 +16056,7 @@ msgstr "Rediger ..."
 #: ../src/ui/widget/dash-selector.cpp:313
 #: ../src/ui/widget/page-properties.cpp:106
 #: ../src/ui/widget/page-properties.cpp:354 ../share/ui/dialog-export.glade:90
-#: ../share/ui/toolbar-page.ui:82 ../share/extensions/color_custom.inx:3
+#: ../share/ui/toolbar-page.ui:94 ../share/extensions/color_custom.inx:3
 #: ../share/extensions/markers_strokepaint.inx:15
 #: ../share/extensions/restack.inx:19
 #, fuzzy
@@ -16337,7 +16359,7 @@ msgid "Render"
 msgstr "Teikn"
 
 #: ../src/extension/internal/grid.cpp:205
-#: ../src/ui/dialog/document-properties.cpp:193
+#: ../src/ui/dialog/document-properties.cpp:194
 #: ../src/ui/dialog/inkscape-preferences.cpp:2299
 #: ../share/extensions/grid_cartesian.inx:66
 #: ../share/extensions/grid_isometric.inx:18
@@ -16381,7 +16403,7 @@ msgstr "OpenDocument-tekningfil"
 #: ../src/extension/internal/pdfinput/pdf-input.cpp:167
 #: ../src/extension/internal/rvng-import-dialog.cpp:68
 #: ../src/extension/prefdialog/prefdialog.cpp:66
-#: ../src/ui/dialog/guides.cpp:297
+#: ../src/ui/dialog/guides.cpp:299
 #, fuzzy
 msgid "_OK"
 msgstr "_S"
@@ -16395,7 +16417,7 @@ msgstr ""
 #: ../src/extension/prefdialog/prefdialog.cpp:65
 #: ../src/ui/desktop/document-check.cpp:49
 #: ../src/ui/dialog/calligraphic-profile-rename.cpp:51
-#: ../src/ui/dialog/guides.cpp:300 ../src/ui/dialog/layer-properties.cpp:37
+#: ../src/ui/dialog/guides.cpp:302 ../src/ui/dialog/layer-properties.cpp:37
 #: ../src/ui/dialog/lpe-fillet-chamfer-properties.cpp:16
 #: ../src/ui/dialog/lpe-powerstroke-properties.cpp:25
 #: ../src/ui/interface.cpp:82
@@ -16851,7 +16873,7 @@ msgid "Custom"
 msgstr "_Brukarvalt"
 
 #: ../src/extension/internal/template-from-file.cpp:119
-#: ../src/ui/dialog/document-properties.cpp:889
+#: ../src/ui/dialog/document-properties.cpp:890
 #: ../share/ui/dialog-export.glade:519 ../share/ui/dialog-export.glade:821
 #, fuzzy
 msgid "Filename"
@@ -17593,7 +17615,7 @@ msgid "_Close"
 msgstr "Lu_kk"
 
 #: ../src/extension/prefdialog/prefdialog.cpp:66
-#: ../src/ui/dialog/transformation.cpp:77
+#: ../src/ui/dialog/transformation.cpp:79
 #, fuzzy
 msgid "_Apply"
 msgstr "Legg til lag"
@@ -20253,8 +20275,7 @@ msgid "Enable the top and bottom deformation paths"
 msgstr ""
 
 #: ../src/live_effects/lpe-extrude.cpp:26
-#: ../src/live_effects/lpe-roughen.cpp:58
-#: ../share/ui/object-attributes.glade:875 ../share/extensions/restack.inx:10
+#: ../src/live_effects/lpe-roughen.cpp:58 ../share/extensions/restack.inx:10
 #, fuzzy
 msgid "Direction"
 msgstr "Skildring"
@@ -21073,7 +21094,6 @@ msgstr "Farge for hjelpelinjer."
 
 #: ../src/live_effects/lpe-measure-segments.cpp:76
 #: ../src/ui/dialog/document-resources.cpp:925
-#: ../share/ui/object-attributes.glade:646
 #, fuzzy
 msgid "Font"
 msgstr "Skrift"
@@ -22720,7 +22740,7 @@ msgid "Simplify just coalesce"
 msgstr "_Forenkla"
 
 #: ../src/live_effects/lpe-sketch.cpp:34
-#: ../src/ui/dialog/object-attributes.cpp:2276
+#: ../src/ui/dialog/object-attributes.cpp:2181
 #, fuzzy
 msgid "Strokes"
 msgstr "Strekbreidd"
@@ -24118,9 +24138,9 @@ msgstr "T_ype: "
 msgid "Text in-a-shape"
 msgstr "La tekst flyta i _ramme"
 
-#: ../src/object/sp-text.cpp:342 ../src/ui/dialog/object-attributes.cpp:1662
-#: ../share/extensions/hershey.inx:124 ../share/extensions/lorem_ipsum.inx:19
-#: ../share/extensions/mojibake.inx:23 ../share/extensions/pdflatex.inx:27
+#: ../src/object/sp-text.cpp:342 ../share/extensions/hershey.inx:124
+#: ../share/extensions/lorem_ipsum.inx:19 ../share/extensions/mojibake.inx:23
+#: ../share/extensions/pdflatex.inx:27
 #: ../share/extensions/render_alphabetsoup.inx:12
 #: ../share/extensions/replace_font.inx:29
 #: ../share/extensions/text_braille.inx:8
@@ -24170,7 +24190,7 @@ msgid "Symbol"
 msgstr ""
 
 #: ../src/object/sp-use.cpp:259 ../src/ui/dialog/livepatheffect-editor.cpp:558
-#: ../src/ui/dialog/object-attributes.cpp:2107
+#: ../src/ui/dialog/object-attributes.cpp:2012
 #, fuzzy
 msgid "Clone"
 msgstr "Klonar"
@@ -24958,7 +24978,7 @@ msgid "Move horizontally"
 msgstr "Vassrett tekst"
 
 #: ../src/selection-chemistry.cpp:2231 ../src/selection-chemistry.cpp:2276
-#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:617
+#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:619
 #, fuzzy
 msgctxt "Undo"
 msgid "Move"
@@ -25310,19 +25330,19 @@ msgid_plural "; <i>%d filtered objects</i> "
 msgstr[0] "<i>%s</i>"
 msgstr[1] "<i>%s</i>"
 
-#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:632
+#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:634
 #, fuzzy
 msgctxt "Undo"
 msgid "Scale"
 msgstr "Skaler"
 
-#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:644
+#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:646
 #, fuzzy
 msgctxt "Undo"
 msgid "Rotate"
 msgstr "Roter"
 
-#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:669
+#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:671
 #, fuzzy
 msgctxt "Undo"
 msgid "Skew"
@@ -25681,13 +25701,13 @@ msgstr "_Stil: "
 msgid "Si_ze"
 msgstr "Lim inn sto_rleik"
 
-#: ../src/ui/contextmenu.cpp:87 ../src/ui/dialog/transformation.cpp:51
+#: ../src/ui/contextmenu.cpp:87 ../src/ui/dialog/transformation.cpp:53
 #: ../share/ui/menus.ui:181
 #, fuzzy
 msgid "_Width"
 msgstr "_Breidd:"
 
-#: ../src/ui/contextmenu.cpp:88 ../src/ui/dialog/transformation.cpp:53
+#: ../src/ui/contextmenu.cpp:88 ../src/ui/dialog/transformation.cpp:55
 #: ../share/ui/menus.ui:186
 #, fuzzy
 msgid "_Height"
@@ -25718,269 +25738,269 @@ msgstr "_Lim inn"
 msgid "_New Page"
 msgstr "_Side"
 
-#: ../src/ui/contextmenu.cpp:188
+#: ../src/ui/contextmenu.cpp:189
 #, fuzzy
 msgid "_Delete Page"
 msgstr "Slett node"
 
-#: ../src/ui/contextmenu.cpp:189
+#: ../src/ui/contextmenu.cpp:190
 msgid "Move Page _Backward"
 msgstr ""
 
-#: ../src/ui/contextmenu.cpp:190
+#: ../src/ui/contextmenu.cpp:191
 msgid "Move Page _Forward"
 msgstr ""
 
-#: ../src/ui/contextmenu.cpp:211 ../share/ui/toolbar-commands.ui:448
+#: ../src/ui/contextmenu.cpp:212 ../share/ui/toolbar-commands.ui:448
 #, fuzzy
 msgid "Document Properties..."
 msgstr "_Dokumenteigenskapar …"
 
-#: ../src/ui/contextmenu.cpp:218 ../share/ui/menus.ui:219
+#: ../src/ui/contextmenu.cpp:219 ../share/ui/menus.ui:219
 msgid "Duplic_ate"
 msgstr "Lag ko_pi"
 
-#: ../src/ui/contextmenu.cpp:219
+#: ../src/ui/contextmenu.cpp:220
 #, fuzzy
 msgid "_Clone"
 msgstr "Klonar"
 
-#: ../src/ui/contextmenu.cpp:220
+#: ../src/ui/contextmenu.cpp:221
 #: ../src/ui/dialog/calligraphic-profile-rename.cpp:55
-#: ../src/ui/dialog/guides.cpp:299 ../share/ui/menus.ui:272
+#: ../src/ui/dialog/guides.cpp:301 ../share/ui/menus.ui:272
 msgid "_Delete"
 msgstr "_Slett"
 
-#: ../src/ui/contextmenu.cpp:226 ../share/ui/menus.ui:665
+#: ../src/ui/contextmenu.cpp:227 ../share/ui/menus.ui:665
 #: ../share/ui/menus.ui:770
 #, fuzzy
 msgid "Layers and Objects..."
 msgstr "Objekt"
 
-#: ../src/ui/contextmenu.cpp:228 ../share/ui/menus.ui:782
+#: ../src/ui/contextmenu.cpp:229 ../share/ui/menus.ui:782
 msgid "_Object Properties..."
 msgstr "_Objekteigenskapar ..."
 
-#: ../src/ui/contextmenu.cpp:231 ../share/ui/menus.ui:776
+#: ../src/ui/contextmenu.cpp:232 ../share/ui/menus.ui:776
 msgid "_Fill and Stroke..."
 msgstr "_Fyll og strek ..."
 
-#: ../src/ui/contextmenu.cpp:236 ../share/ui/menus.ui:971
+#: ../src/ui/contextmenu.cpp:237 ../share/ui/menus.ui:971
 #, fuzzy
 msgid "_Trace Bitmap..."
 msgstr "_Teikn av punktbilete"
 
-#: ../src/ui/contextmenu.cpp:239
+#: ../src/ui/contextmenu.cpp:240
 msgid "Crop Image to Clip"
 msgstr ""
 
-#: ../src/ui/contextmenu.cpp:243
+#: ../src/ui/contextmenu.cpp:244
 #, fuzzy
 msgid "Extract Image..."
 msgstr "Gjennomsikt"
 
-#: ../src/ui/contextmenu.cpp:246
+#: ../src/ui/contextmenu.cpp:247
 #, fuzzy
 msgid "Embed Image"
 msgstr "Bilete"
 
-#: ../src/ui/contextmenu.cpp:247 ../src/ui/contextmenu.cpp:253
+#: ../src/ui/contextmenu.cpp:248 ../src/ui/contextmenu.cpp:254
 #, fuzzy
 msgid "Edit Externally..."
 msgstr "Rediger ..."
 
-#: ../src/ui/contextmenu.cpp:258 ../share/ui/menus.ui:1112
+#: ../src/ui/contextmenu.cpp:259 ../share/ui/menus.ui:1112
 msgid "_Text and Font..."
 msgstr "_Tekst og skrift ..."
 
-#: ../src/ui/contextmenu.cpp:259 ../share/ui/menus.ui:1171
+#: ../src/ui/contextmenu.cpp:260 ../share/ui/menus.ui:1171
 msgid "Check Spellin_g..."
 msgstr ""
 
-#: ../src/ui/contextmenu.cpp:269 ../share/ui/menus.ui:292
+#: ../src/ui/contextmenu.cpp:270 ../share/ui/menus.ui:292
 #, fuzzy
 msgid "Fill _and Stroke"
 msgstr "F_yll og strek"
 
-#: ../src/ui/contextmenu.cpp:270 ../share/ui/menus.ui:297
+#: ../src/ui/contextmenu.cpp:271 ../share/ui/menus.ui:297
 #, fuzzy
 msgid "_Fill Color"
 msgstr "Heildekkjande farge"
 
-#: ../src/ui/contextmenu.cpp:271 ../share/ui/menus.ui:302
+#: ../src/ui/contextmenu.cpp:272 ../share/ui/menus.ui:302
 #, fuzzy
 msgid "_Stroke Color"
 msgstr "Sist valte"
 
-#: ../src/ui/contextmenu.cpp:272 ../share/ui/menus.ui:307
+#: ../src/ui/contextmenu.cpp:273 ../share/ui/menus.ui:307
 #, fuzzy
 msgid "Stroke St_yle"
 msgstr "Streks_til"
 
-#: ../src/ui/contextmenu.cpp:273 ../share/ui/menus.ui:312
+#: ../src/ui/contextmenu.cpp:274 ../share/ui/menus.ui:312
 #, fuzzy
 msgid "_Object Type"
 msgstr "Objekt"
 
-#: ../src/ui/contextmenu.cpp:274 ../share/ui/menus.ui:289
+#: ../src/ui/contextmenu.cpp:275 ../share/ui/menus.ui:289
 #, fuzzy
 msgid "Select Sa_me"
 msgstr "Slett node"
 
-#: ../src/ui/contextmenu.cpp:279
+#: ../src/ui/contextmenu.cpp:280
 #, fuzzy
 msgid "_Move to Layer..."
 msgstr "_Senk lag"
 
-#: ../src/ui/contextmenu.cpp:280
+#: ../src/ui/contextmenu.cpp:281
 #, fuzzy
 msgid "Create Anchor (Hyperlink)"
 msgstr "_Lag lenkje"
 
-#: ../src/ui/contextmenu.cpp:281 ../share/ui/menus.ui:802
+#: ../src/ui/contextmenu.cpp:282 ../share/ui/menus.ui:802
 msgid "_Group"
 msgstr "_Grupper"
 
-#: ../src/ui/contextmenu.cpp:283 ../share/ui/menus.ui:807
+#: ../src/ui/contextmenu.cpp:284 ../share/ui/menus.ui:807
 msgid "_Ungroup"
 msgstr "Løys o_pp gruppe"
 
-#: ../src/ui/contextmenu.cpp:284
+#: ../src/ui/contextmenu.cpp:285
 #, fuzzy
 msgid "Enter Group %1"
 msgstr "Gå inn i gruppe nr. %s"
 
-#: ../src/ui/contextmenu.cpp:288
+#: ../src/ui/contextmenu.cpp:289
 #, fuzzy
 msgid "Group to Layer"
 msgstr "_Senk lag"
 
-#: ../src/ui/contextmenu.cpp:294
+#: ../src/ui/contextmenu.cpp:295
 #, fuzzy
 msgid "_Pop Selection out of Group"
 msgstr "Lag ei  dynamisk forskyving."
 
-#: ../src/ui/contextmenu.cpp:301
+#: ../src/ui/contextmenu.cpp:302
 #, fuzzy
 msgid "Set Cl_ip"
 msgstr "Inverter"
 
-#: ../src/ui/contextmenu.cpp:304
+#: ../src/ui/contextmenu.cpp:305
 #, fuzzy
 msgid "Release C_lip"
 msgstr "_Slepp laus"
 
-#: ../src/ui/contextmenu.cpp:306 ../share/ui/menus.ui:834
+#: ../src/ui/contextmenu.cpp:307 ../share/ui/menus.ui:834
 #, fuzzy
 msgid "Set Clip G_roup"
 msgstr "Lag eit nytt dokument."
 
-#: ../src/ui/contextmenu.cpp:309
+#: ../src/ui/contextmenu.cpp:310
 #, fuzzy
 msgid "Set Mask"
 msgstr "Stjerner"
 
-#: ../src/ui/contextmenu.cpp:312
+#: ../src/ui/contextmenu.cpp:313
 #, fuzzy
 msgid "Release Mask"
 msgstr "_Slepp laus"
 
-#: ../src/ui/contextmenu.cpp:318
+#: ../src/ui/contextmenu.cpp:319
 #, fuzzy
 msgid "Hide Selected Objects"
 msgstr "Lag ein kopi av valt(e) objekt."
 
-#: ../src/ui/contextmenu.cpp:319
+#: ../src/ui/contextmenu.cpp:320
 #, fuzzy
 msgid "Lock Selected Objects"
 msgstr "Grupper merkte objekt."
 
-#: ../src/ui/contextmenu.cpp:325
+#: ../src/ui/contextmenu.cpp:326
 msgid "_Open Link in Browser"
 msgstr ""
 
-#: ../src/ui/contextmenu.cpp:326
+#: ../src/ui/contextmenu.cpp:327
 msgid "_Remove Link"
 msgstr "_Fjern lenkje"
 
-#: ../src/ui/contextmenu.cpp:335
+#: ../src/ui/contextmenu.cpp:336
 #, fuzzy
 msgid "Unhide Objects Below Cursor"
 msgstr "Hopp over skjulte objekt"
 
-#: ../src/ui/contextmenu.cpp:338
+#: ../src/ui/contextmenu.cpp:339
 #, fuzzy
 msgid "Unlock Objects Below Cursor"
 msgstr "Hopp over låste objekt"
 
-#: ../src/ui/contextmenu.cpp:345 ../share/ui/menus.ui:673
+#: ../src/ui/contextmenu.cpp:346 ../share/ui/menus.ui:673
 msgid "_Add Layer..."
 msgstr "_Legg til lag ..."
 
-#: ../src/ui/contextmenu.cpp:346
+#: ../src/ui/contextmenu.cpp:347
 #, fuzzy
 msgid "D_uplicate Layer"
 msgstr "Lag kopi av node"
 
-#: ../src/ui/contextmenu.cpp:347
+#: ../src/ui/contextmenu.cpp:348
 #, fuzzy
 msgid "_Delete Layer"
 msgstr "Sletta lag."
 
-#: ../src/ui/contextmenu.cpp:348 ../share/ui/menus.ui:678
+#: ../src/ui/contextmenu.cpp:349 ../share/ui/menus.ui:678
 msgid "Re_name Layer..."
 msgstr "_Endra namn på lag ..."
 
-#: ../src/ui/contextmenu.cpp:349
+#: ../src/ui/contextmenu.cpp:350
 #, fuzzy
 msgid "Layer to _Group"
 msgstr "Send lag _fremst"
 
-#: ../src/ui/contextmenu.cpp:353 ../share/ui/menus.ui:735
+#: ../src/ui/contextmenu.cpp:354 ../share/ui/menus.ui:735
 msgid "_Raise Layer"
 msgstr "_Hev lag"
 
-#: ../src/ui/contextmenu.cpp:354 ../share/ui/menus.ui:741
+#: ../src/ui/contextmenu.cpp:355 ../share/ui/menus.ui:741
 msgid "_Lower Layer"
 msgstr "_Senk lag"
 
-#: ../src/ui/contextmenu.cpp:358
+#: ../src/ui/contextmenu.cpp:359
 #, fuzzy
 msgid "_Hide/Show Other Layers"
 msgstr "Vis eller skjul linjalar."
 
-#: ../src/ui/contextmenu.cpp:359
+#: ../src/ui/contextmenu.cpp:360
 #, fuzzy
 msgid "_Hide All Layers"
 msgstr "_Hev lag"
 
-#: ../src/ui/contextmenu.cpp:360
+#: ../src/ui/contextmenu.cpp:361
 #, fuzzy
 msgid "_Show All Layers"
 msgstr "Merk alt i alle _lag"
 
-#: ../src/ui/contextmenu.cpp:364
+#: ../src/ui/contextmenu.cpp:365
 #, fuzzy
 msgid "_Lock/Unlock Other Layers"
 msgstr "Lås eller lås opp gjeldande lag"
 
-#: ../src/ui/contextmenu.cpp:365
+#: ../src/ui/contextmenu.cpp:366
 #, fuzzy
 msgid "_Lock All Layers"
 msgstr "Merk alt i alle _lag"
 
-#: ../src/ui/contextmenu.cpp:366
+#: ../src/ui/contextmenu.cpp:367
 #, fuzzy
 msgid "_Unlock All Layers"
 msgstr "_Senk lag"
 
-#: ../src/ui/contextmenu.cpp:414
+#: ../src/ui/contextmenu.cpp:415
 #, fuzzy
 msgctxt "Undo"
 msgid "Unhid objects"
 msgstr "Hopp over skjulte objekt"
 
-#: ../src/ui/contextmenu.cpp:414
+#: ../src/ui/contextmenu.cpp:415
 #, fuzzy
 msgctxt "Undo"
 msgid "Unlocked objects"
@@ -27230,406 +27250,406 @@ msgstr "Lukkar bane."
 msgid "Dialog Window"
 msgstr "_Lag kopi av vindauge"
 
-#: ../src/ui/dialog/document-properties.cpp:134
+#: ../src/ui/dialog/document-properties.cpp:135
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1451
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1567
 #, fuzzy
 msgid "_Remove"
 msgstr " _Fjern "
 
-#: ../src/ui/dialog/document-properties.cpp:172
+#: ../src/ui/dialog/document-properties.cpp:173
 #, fuzzy
 msgid "Show _guides"
 msgstr "Vis hjelpelinjer"
 
-#: ../src/ui/dialog/document-properties.cpp:172
+#: ../src/ui/dialog/document-properties.cpp:173
 msgid "Show or hide guides"
 msgstr "Vis eller skjul hjelpelinjer."
 
-#: ../src/ui/dialog/document-properties.cpp:173
+#: ../src/ui/dialog/document-properties.cpp:174
 #, fuzzy
 msgid "Lock all guides"
 msgstr "Merk alt i alle _lag"
 
-#: ../src/ui/dialog/document-properties.cpp:174
+#: ../src/ui/dialog/document-properties.cpp:175
 #, fuzzy
 msgid "Guide co_lor:"
 msgstr "Hjelpelinjefarge:"
 
-#: ../src/ui/dialog/document-properties.cpp:174
+#: ../src/ui/dialog/document-properties.cpp:175
 msgid "Guideline color"
 msgstr "Farge for hjelpelinjer."
 
-#: ../src/ui/dialog/document-properties.cpp:174
+#: ../src/ui/dialog/document-properties.cpp:175
 msgid "Color of guidelines"
 msgstr "Farge for hjelpelinjer."
 
-#: ../src/ui/dialog/document-properties.cpp:175
+#: ../src/ui/dialog/document-properties.cpp:176
 #, fuzzy
 msgid "_Highlight color:"
 msgstr "Framhevingsfarge:"
 
-#: ../src/ui/dialog/document-properties.cpp:175
+#: ../src/ui/dialog/document-properties.cpp:176
 msgid "Highlighted guideline color"
 msgstr "Farge for framheva hjelpelinjer."
 
-#: ../src/ui/dialog/document-properties.cpp:176
+#: ../src/ui/dialog/document-properties.cpp:177
 msgid "Color of a guideline when it is under mouse"
 msgstr "Farge på hjelpelinje under musepeikaren."
 
-#: ../src/ui/dialog/document-properties.cpp:177
+#: ../src/ui/dialog/document-properties.cpp:178
 #, fuzzy
 msgid "Create guides around the current page"
 msgstr "Lag fargeovergang i streken"
 
-#: ../src/ui/dialog/document-properties.cpp:178
+#: ../src/ui/dialog/document-properties.cpp:179
 #, fuzzy
 msgid "Delete all guides"
 msgstr "Slett node"
 
-#: ../src/ui/dialog/document-properties.cpp:191
+#: ../src/ui/dialog/document-properties.cpp:192
 #: ../share/ui/page-properties.glade:684
 #, fuzzy
 msgid "Display"
 msgstr "Vi_singsmodus"
 
-#: ../src/ui/dialog/document-properties.cpp:192 ../share/ui/toolbar-snap.ui:781
+#: ../src/ui/dialog/document-properties.cpp:193 ../share/ui/toolbar-snap.ui:781
 #, fuzzy
 msgid "Guides"
 msgstr "_Hjelpelinjer"
 
-#: ../src/ui/dialog/document-properties.cpp:195
+#: ../src/ui/dialog/document-properties.cpp:196
 #, fuzzy
 msgid "Scripting"
 msgstr "Skri_pt"
 
-#: ../src/ui/dialog/document-properties.cpp:196
+#: ../src/ui/dialog/document-properties.cpp:197
 #: ../src/ui/dialog/document-resources.cpp:942
 #: ../share/ui/dialog-document-resources.glade:67
 msgid "Metadata"
 msgstr "Metadata"
 
-#: ../src/ui/dialog/document-properties.cpp:197
+#: ../src/ui/dialog/document-properties.cpp:198
 #: ../src/ui/dialog/document-resources.cpp:941
 #: ../share/ui/inkscape-about.glade:189
 msgid "License"
 msgstr "Lisensavtale"
 
-#: ../src/ui/dialog/document-properties.cpp:311
-#: ../src/ui/toolbar/page-toolbar.cpp:389
+#: ../src/ui/dialog/document-properties.cpp:312
+#: ../src/ui/toolbar/page-toolbar.cpp:390
 #, fuzzy
 msgctxt "Undo"
 msgid "Set page size"
 msgstr "Lerretstorleik"
 
-#: ../src/ui/dialog/document-properties.cpp:322
+#: ../src/ui/dialog/document-properties.cpp:323
 #, fuzzy
 msgctxt "Undo"
 msgid "Set viewbox position"
 msgstr "Plassering:"
 
-#: ../src/ui/dialog/document-properties.cpp:334
+#: ../src/ui/dialog/document-properties.cpp:335
 #, fuzzy
 msgctxt "Undo"
 msgid "Set viewbox size"
 msgstr "Lerretstorleik"
 
-#: ../src/ui/dialog/document-properties.cpp:386
+#: ../src/ui/dialog/document-properties.cpp:387
 #, fuzzy
 msgctxt "Undo"
 msgid "Set page scale"
 msgstr "Lerretstorleik"
 
-#: ../src/ui/dialog/document-properties.cpp:466
+#: ../src/ui/dialog/document-properties.cpp:467
 #, fuzzy
 msgctxt "Undo"
 msgid "Desk color"
 msgstr "Stoppfarge"
 
-#: ../src/ui/dialog/document-properties.cpp:469
+#: ../src/ui/dialog/document-properties.cpp:470
 #, fuzzy
 #| msgid "Background color"
 msgctxt "Undo"
 msgid "Background color"
 msgstr "Bakgrunnsfarge."
 
-#: ../src/ui/dialog/document-properties.cpp:472
+#: ../src/ui/dialog/document-properties.cpp:473
 #, fuzzy
 msgctxt "Undo"
 msgid "Border color"
 msgstr "Kantlinje_farge:"
 
-#: ../src/ui/dialog/document-properties.cpp:515
+#: ../src/ui/dialog/document-properties.cpp:516
 #, fuzzy
 msgctxt "Undo"
 msgid "Toggle checkerboard"
 msgstr "_Teikneøkt"
 
-#: ../src/ui/dialog/document-properties.cpp:518
+#: ../src/ui/dialog/document-properties.cpp:519
 #, fuzzy
 msgctxt "Undo"
 msgid "Toggle page border"
 msgstr "Sidekantlinjefarge"
 
-#: ../src/ui/dialog/document-properties.cpp:521
+#: ../src/ui/dialog/document-properties.cpp:522
 #, fuzzy
 msgctxt "Undo"
 msgid "Toggle border on top"
 msgstr "Sidekantlinjefarge"
 
-#: ../src/ui/dialog/document-properties.cpp:524
+#: ../src/ui/dialog/document-properties.cpp:525
 #, fuzzy
 msgctxt "Undo"
 msgid "Toggle page shadow"
 msgstr "Vis/skjul gjeldande lag"
 
-#: ../src/ui/dialog/document-properties.cpp:527
+#: ../src/ui/dialog/document-properties.cpp:528
 #, fuzzy
 msgctxt "Undo"
 msgid "Toggle anti-aliasing"
 msgstr "Storleik på punktbilete"
 
-#: ../src/ui/dialog/document-properties.cpp:530
+#: ../src/ui/dialog/document-properties.cpp:531
 #, fuzzy
 msgctxt "Undo"
 msgid "Toggle clip to page mode"
 msgstr "Vis _kantlinje rundt lerretet"
 
-#: ../src/ui/dialog/document-properties.cpp:533
+#: ../src/ui/dialog/document-properties.cpp:534
 #, fuzzy
 msgctxt "Undo"
 msgid "Toggle page label style"
 msgstr "Vis/skjul gjeldande lag"
 
-#: ../src/ui/dialog/document-properties.cpp:536
+#: ../src/ui/dialog/document-properties.cpp:537
 msgctxt "Undo"
 msgid "Toggle system coordinate Y axis orientation"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:539
+#: ../src/ui/dialog/document-properties.cpp:540
 msgctxt "Undo"
 msgid "Toggle system coordinate origin correction"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:574
+#: ../src/ui/dialog/document-properties.cpp:575
 #, fuzzy
 msgid "<b>Guides</b>"
 msgstr "<b>Linje</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:687
+#: ../src/ui/dialog/document-properties.cpp:688
 #, fuzzy
 msgctxt "Undo"
 msgid "Link Color Profile"
 msgstr "Plukk opp snittfargar frå biletet."
 
-#: ../src/ui/dialog/document-properties.cpp:737
+#: ../src/ui/dialog/document-properties.cpp:738
 #, fuzzy
 msgctxt "Undo"
 msgid "Remove linked color profile"
 msgstr " _Fjern "
 
-#: ../src/ui/dialog/document-properties.cpp:755
+#: ../src/ui/dialog/document-properties.cpp:756
 #, fuzzy
 msgid "<b>Linked Color Profiles:</b>"
 msgstr "<b>Generelt</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:757
+#: ../src/ui/dialog/document-properties.cpp:758
 msgid "<b>Available Color Profiles:</b>"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:759
+#: ../src/ui/dialog/document-properties.cpp:760
 #, fuzzy
 msgid "Unlink Profile"
 msgstr "Lenkje_eigenskapar"
 
-#: ../src/ui/dialog/document-properties.cpp:811
+#: ../src/ui/dialog/document-properties.cpp:812
 #, fuzzy
 msgid "Profile Name"
 msgstr "Vel filnamn"
 
-#: ../src/ui/dialog/document-properties.cpp:834
+#: ../src/ui/dialog/document-properties.cpp:835
 #, fuzzy
 msgid "External scripts"
 msgstr "Rediger ..."
 
-#: ../src/ui/dialog/document-properties.cpp:835
+#: ../src/ui/dialog/document-properties.cpp:836
 #, fuzzy
 msgid "Embedded scripts"
 msgstr " _Fjern "
 
-#: ../src/ui/dialog/document-properties.cpp:839
+#: ../src/ui/dialog/document-properties.cpp:840
 #, fuzzy
 msgid "<b>External script files:</b>"
 msgstr "Fest punkt til hjelpelinjer"
 
-#: ../src/ui/dialog/document-properties.cpp:841
+#: ../src/ui/dialog/document-properties.cpp:842
 msgid "Add the current file name or browse for a file"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:844
-#: ../src/ui/dialog/document-properties.cpp:900
+#: ../src/ui/dialog/document-properties.cpp:845
+#: ../src/ui/dialog/document-properties.cpp:901
 #, fuzzy
 msgid "Remove"
 msgstr " _Fjern "
 
-#: ../src/ui/dialog/document-properties.cpp:895
+#: ../src/ui/dialog/document-properties.cpp:896
 #, fuzzy
 msgid "<b>Embedded script files:</b>"
 msgstr "Fest punkt til hjelpelinjer"
 
-#: ../src/ui/dialog/document-properties.cpp:939
+#: ../src/ui/dialog/document-properties.cpp:940
 #, fuzzy
 msgid "Script ID"
 msgstr "Skri_pt"
 
-#: ../src/ui/dialog/document-properties.cpp:945
+#: ../src/ui/dialog/document-properties.cpp:946
 #, fuzzy
 msgid "<b>Content:</b>"
 msgstr "<b>Eksponent:</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:1009
+#: ../src/ui/dialog/document-properties.cpp:1010
 msgid "<b>Dublin Core Entities</b>"
 msgstr "<b>Dublin Core-entitetar</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:1037
+#: ../src/ui/dialog/document-properties.cpp:1038
 #, fuzzy
 msgid "_Save as default"
 msgstr "Set som standard"
 
-#: ../src/ui/dialog/document-properties.cpp:1038
+#: ../src/ui/dialog/document-properties.cpp:1039
 msgid "Save this metadata as the default metadata"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1039
+#: ../src/ui/dialog/document-properties.cpp:1040
 #, fuzzy
 msgid "Use _default"
 msgstr "Set som standard"
 
-#: ../src/ui/dialog/document-properties.cpp:1040
+#: ../src/ui/dialog/document-properties.cpp:1041
 msgid "Use the previously saved default metadata here"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1054
+#: ../src/ui/dialog/document-properties.cpp:1055
 msgid "<b>License</b>"
 msgstr "<b>Lisensvilkår</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:1089
+#: ../src/ui/dialog/document-properties.cpp:1090
 #, fuzzy
 msgctxt "Undo"
 msgid "Add external script..."
 msgstr "Rediger ..."
 
-#: ../src/ui/dialog/document-properties.cpp:1103
+#: ../src/ui/dialog/document-properties.cpp:1104
 #, fuzzy
 msgid "JavaScript Files"
 msgstr "Skri_pt"
 
-#: ../src/ui/dialog/document-properties.cpp:1107
+#: ../src/ui/dialog/document-properties.cpp:1108
 #, fuzzy
 msgid "Select a script to load"
 msgstr "Slett node"
 
-#: ../src/ui/dialog/document-properties.cpp:1130
+#: ../src/ui/dialog/document-properties.cpp:1131
 #, fuzzy
 msgctxt "Undo"
 msgid "Add embedded script..."
 msgstr "Rediger ..."
 
-#: ../src/ui/dialog/document-properties.cpp:1162
+#: ../src/ui/dialog/document-properties.cpp:1163
 #, fuzzy
 msgctxt "Undo"
 msgid "Remove external script"
 msgstr "Fjern teksten frå bana."
 
-#: ../src/ui/dialog/document-properties.cpp:1190
+#: ../src/ui/dialog/document-properties.cpp:1191
 #, fuzzy
 msgctxt "Undo"
 msgid "Remove embedded script"
 msgstr " _Fjern "
 
-#: ../src/ui/dialog/document-properties.cpp:1287
+#: ../src/ui/dialog/document-properties.cpp:1288
 #, fuzzy
 msgctxt "Undo"
 msgid "Edit embedded script"
 msgstr " _Fjern "
 
-#: ../src/ui/dialog/document-properties.cpp:1399
+#: ../src/ui/dialog/document-properties.cpp:1400
 #, fuzzy
 msgid "New Grid"
 msgstr "_Hjelpelinjer"
 
-#: ../src/ui/dialog/document-properties.cpp:1410
+#: ../src/ui/dialog/document-properties.cpp:1411
 #, fuzzy
 #| msgid "there was no name defined for it."
 msgid "There are no grids defined."
 msgstr "inkje namn var definert."
 
-#: ../src/ui/dialog/document-properties.cpp:1624
+#: ../src/ui/dialog/document-properties.cpp:1625
 #, fuzzy
 msgctxt "Undo"
 msgid "Create new grid"
 msgstr "Lag eit nytt dokument."
 
-#: ../src/ui/dialog/document-properties.cpp:1659
+#: ../src/ui/dialog/document-properties.cpp:1660
 #, fuzzy
 msgctxt "Grid"
 msgid "Rectangular"
 msgstr "Rektangel"
 
-#: ../src/ui/dialog/document-properties.cpp:1660
+#: ../src/ui/dialog/document-properties.cpp:1661
 #, fuzzy
 msgctxt "Grid"
 msgid "Axonometric"
 msgstr "rot"
 
-#: ../src/ui/dialog/document-properties.cpp:1661
+#: ../src/ui/dialog/document-properties.cpp:1662
 msgctxt "Grid"
 msgid "Modular"
 msgstr ""
 
 #
 # File: ../src/display/canvas-grid.cpp, line: 306
-#: ../src/ui/dialog/document-properties.cpp:1686
+#: ../src/ui/dialog/document-properties.cpp:1687
 msgid "Makes the grid available for working with on the canvas."
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1690
+#: ../src/ui/dialog/document-properties.cpp:1691
 msgid "Snap to visible _grid lines only"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1691
+#: ../src/ui/dialog/document-properties.cpp:1692
 msgid ""
 "When zoomed out, not all grid lines will be displayed. Only the visible ones "
 "will be snapped to"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1695
+#: ../src/ui/dialog/document-properties.cpp:1696
 msgid ""
 "Determines whether the grid is displayed or not. Objects are still snapped "
 "to invisible grids."
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1711
+#: ../src/ui/dialog/document-properties.cpp:1712
 msgid "_Show dots instead of lines"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1711
+#: ../src/ui/dialog/document-properties.cpp:1712
 msgid "If set, displays dots at gridpoints instead of gridlines"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1715
+#: ../src/ui/dialog/document-properties.cpp:1716
 #, fuzzy
 msgid "Align to page:"
 msgstr "Juster toppar."
 
-#: ../src/ui/dialog/document-properties.cpp:1726
+#: ../src/ui/dialog/document-properties.cpp:1727
 #, fuzzy
 msgid "Set angle from aspect ratio:"
 msgstr ""
 "«%s» er ikkje ei gyldig mappe.\n"
 "%s"
 
-#: ../src/ui/dialog/document-properties.cpp:1736
+#: ../src/ui/dialog/document-properties.cpp:1737
 #: ../share/ui/object-properties.ui:94
 msgid "Set"
 msgstr "Set"
@@ -27637,244 +27657,244 @@ msgstr "Set"
 #. TRANSLATORS: Axonometric grid looks like a pattern of parallelograms. Their width to height proportions
 #. can be manipulated by changing angles in the axonometric grid. This DX/DY ratio does just that.
 #. Pressing "Set" button will calculate grid angles to produce parallelograms with requested widh to height ratio.
-#: ../src/ui/dialog/document-properties.cpp:1743
+#: ../src/ui/dialog/document-properties.cpp:1744
 msgid ""
 "Automatically calculate angles from width to height ratio\n"
 "of a single grid parallelogram"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1778
+#: ../src/ui/dialog/document-properties.cpp:1779
 msgid "Grid _units:"
 msgstr "Eining _for rutenett:"
 
-#: ../src/ui/dialog/document-properties.cpp:1780
+#: ../src/ui/dialog/document-properties.cpp:1781
 msgid "_Origin X:"
 msgstr "_X-origo:"
 
-#: ../src/ui/dialog/document-properties.cpp:1780
+#: ../src/ui/dialog/document-properties.cpp:1781
 #: ../src/ui/dialog/inkscape-preferences.cpp:2219
 #: ../src/ui/dialog/inkscape-preferences.cpp:2234
 #: ../src/ui/dialog/inkscape-preferences.cpp:2266
 msgid "X coordinate of grid origin"
 msgstr "Loddrett koordinat til rutenettet."
 
-#: ../src/ui/dialog/document-properties.cpp:1783
+#: ../src/ui/dialog/document-properties.cpp:1784
 msgid "O_rigin Y:"
 msgstr "_Y-origo:"
 
-#: ../src/ui/dialog/document-properties.cpp:1783
+#: ../src/ui/dialog/document-properties.cpp:1784
 #: ../src/ui/dialog/inkscape-preferences.cpp:2220
 #: ../src/ui/dialog/inkscape-preferences.cpp:2235
 #: ../src/ui/dialog/inkscape-preferences.cpp:2267
 msgid "Y coordinate of grid origin"
 msgstr "Loddrett koordinat til rutenettet."
 
-#: ../src/ui/dialog/document-properties.cpp:1786
-#: ../src/ui/dialog/document-properties.cpp:2046
+#: ../src/ui/dialog/document-properties.cpp:1787
+#: ../src/ui/dialog/document-properties.cpp:2058
 #: ../src/ui/dialog/inkscape-preferences.cpp:2221
 #, fuzzy
 msgid "Distance between vertical grid lines"
 msgstr "loddrett hjelpelinje"
 
-#: ../src/ui/dialog/document-properties.cpp:1789
-#: ../src/ui/dialog/document-properties.cpp:2048
+#: ../src/ui/dialog/document-properties.cpp:1790
+#: ../src/ui/dialog/document-properties.cpp:2060
 #: ../src/ui/dialog/inkscape-preferences.cpp:2222
 #, fuzzy
 msgid "Distance between horizontal grid lines"
 msgstr "vassrett hjelpelinje"
 
-#: ../src/ui/dialog/document-properties.cpp:1793
+#: ../src/ui/dialog/document-properties.cpp:1794
 msgid "Gap _X:"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1793
+#: ../src/ui/dialog/document-properties.cpp:1794
 #: ../src/ui/dialog/inkscape-preferences.cpp:2270
 #, fuzzy
 msgid "Horizontal distance between blocks"
 msgstr "Vassrett avstand mellom kolonnar (pikslar)."
 
-#: ../src/ui/dialog/document-properties.cpp:1796
+#: ../src/ui/dialog/document-properties.cpp:1797
 msgid "Gap _Y:"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1796
+#: ../src/ui/dialog/document-properties.cpp:1797
 #: ../src/ui/dialog/inkscape-preferences.cpp:2271
 #, fuzzy
 msgid "Vertical distance between blocks"
 msgstr "Loddrett avstand mellom rader (pikslar)."
 
-#: ../src/ui/dialog/document-properties.cpp:1799
+#: ../src/ui/dialog/document-properties.cpp:1800
 #, fuzzy
 #| msgid "_Origin X:"
 msgid "_Margin X:"
 msgstr "_X-origo:"
 
-#: ../src/ui/dialog/document-properties.cpp:1799
+#: ../src/ui/dialog/document-properties.cpp:1800
 #: ../src/ui/dialog/inkscape-preferences.cpp:2272
 #, fuzzy
 msgid "Right and left margins"
 msgstr "Rektangel"
 
-#: ../src/ui/dialog/document-properties.cpp:1802
+#: ../src/ui/dialog/document-properties.cpp:1803
 #, fuzzy
 #| msgid "O_rigin Y:"
 msgid "M_argin Y:"
 msgstr "_Y-origo:"
 
-#: ../src/ui/dialog/document-properties.cpp:1802
+#: ../src/ui/dialog/document-properties.cpp:1803
 #: ../src/ui/dialog/inkscape-preferences.cpp:2273
 #, fuzzy
 msgid "Top and bottom margins"
 msgstr "Stoppfarge"
 
-#: ../src/ui/dialog/document-properties.cpp:1806
+#: ../src/ui/dialog/document-properties.cpp:1807
 #, fuzzy
 msgid "An_gle of X:"
 msgstr "Vinkel:"
 
-#: ../src/ui/dialog/document-properties.cpp:1806
+#: ../src/ui/dialog/document-properties.cpp:1807
 #: ../src/ui/dialog/inkscape-preferences.cpp:2242
 #, fuzzy
 msgid "Angle of x-axis relative to horizontal direction"
 msgstr "Inga objektmerke"
 
-#: ../src/ui/dialog/document-properties.cpp:1808
+#: ../src/ui/dialog/document-properties.cpp:1809
 #, fuzzy
 msgid "Ang_le of Z:"
 msgstr "Vinkel:"
 
-#: ../src/ui/dialog/document-properties.cpp:1808
+#: ../src/ui/dialog/document-properties.cpp:1809
 #: ../src/ui/dialog/inkscape-preferences.cpp:2244
 #, fuzzy
 msgid "Angle of z-axis relative to horizontal direction"
 msgstr "Inga objektmerke"
 
-#: ../src/ui/dialog/document-properties.cpp:1810
+#: ../src/ui/dialog/document-properties.cpp:1811
 #: ../src/ui/dialog/inkscape-preferences.cpp:2246
 msgid ""
 "If set, y-axis will be vertical. Otherwise, it will be calculated from x and "
 "z angles."
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1813
+#: ../src/ui/dialog/document-properties.cpp:1814
 #, fuzzy
 #| msgid "Grid line color"
 msgid "Grid color"
 msgstr "Farge for rutenett."
 
-#: ../src/ui/dialog/document-properties.cpp:1814
+#: ../src/ui/dialog/document-properties.cpp:1815
 #, fuzzy
 msgid "Color of the grid lines"
 msgstr "Farge på rutenett."
 
-#: ../src/ui/dialog/document-properties.cpp:1828
+#: ../src/ui/dialog/document-properties.cpp:1829
 #, fuzzy
 msgid "Major grid line e_very:"
 msgstr "Bruk hovudlinjer på kvar"
 
-#: ../src/ui/dialog/document-properties.cpp:1828
+#: ../src/ui/dialog/document-properties.cpp:1829
 #, fuzzy
 msgid "Number of lines"
 msgstr "Talet på steg"
 
-#: ../src/ui/dialog/document-properties.cpp:1832
+#: ../src/ui/dialog/document-properties.cpp:1833
 #, fuzzy
 msgctxt "Undo"
 msgid "Change grid units"
 msgstr "Søk etter rektangel"
 
-#: ../src/ui/dialog/document-properties.cpp:1833
 #: ../src/ui/dialog/document-properties.cpp:1834
 #: ../src/ui/dialog/document-properties.cpp:1835
-#: ../src/ui/dialog/document-properties.cpp:1839
+#: ../src/ui/dialog/document-properties.cpp:1836
+#: ../src/ui/dialog/document-properties.cpp:1840
 #, fuzzy
 msgctxt "Undo"
 msgid "Change grid dimensions"
 msgstr "_Objektoppdeling"
 
-#: ../src/ui/dialog/document-properties.cpp:1836
+#: ../src/ui/dialog/document-properties.cpp:1837
 #, fuzzy
 msgctxt "Undo"
 msgid "Change grid color"
 msgstr "Lineær fargeovergang"
 
-#: ../src/ui/dialog/document-properties.cpp:1837
+#: ../src/ui/dialog/document-properties.cpp:1838
 #, fuzzy
 msgctxt "Undo"
 msgid "Change grid number of lines"
 msgstr "Talet på steg"
 
-#: ../src/ui/dialog/document-properties.cpp:1855
+#: ../src/ui/dialog/document-properties.cpp:1856
 msgid "Swap axes"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1856
+#: ../src/ui/dialog/document-properties.cpp:1857
 #, fuzzy
 msgid "Swap axonometric grid axes"
 msgstr "rot"
 
-#: ../src/ui/dialog/document-properties.cpp:1889
+#: ../src/ui/dialog/document-properties.cpp:1890
 #, fuzzy
 msgid "Delete this grid"
 msgstr "Slett node"
 
-#: ../src/ui/dialog/document-properties.cpp:1893
+#: ../src/ui/dialog/document-properties.cpp:1894
 #, fuzzy
 msgctxt "Undo"
 msgid "Remove grid"
 msgstr " _Fjern "
 
-#: ../src/ui/dialog/document-properties.cpp:1909
+#: ../src/ui/dialog/document-properties.cpp:1910
 #, fuzzy
 #| msgid "Align"
 msgctxt "popup-align-grid-origin"
 msgid "Align"
 msgstr "Juster"
 
-#: ../src/ui/dialog/document-properties.cpp:1910
+#: ../src/ui/dialog/document-properties.cpp:1911
 msgid "Align grid origin relative to active page."
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1942
+#: ../src/ui/dialog/document-properties.cpp:1943
 #, fuzzy
 msgid "Change to a different grid type."
 msgstr "_Differanse"
 
-#: ../src/ui/dialog/document-properties.cpp:2045
+#: ../src/ui/dialog/document-properties.cpp:2057
 #, fuzzy
 msgid "Block _width:"
 msgstr "Lik breidd"
 
-#: ../src/ui/dialog/document-properties.cpp:2045
+#: ../src/ui/dialog/document-properties.cpp:2057
 msgid "Spacing _X:"
 msgstr "X-_mellomrom:"
 
-#: ../src/ui/dialog/document-properties.cpp:2046
+#: ../src/ui/dialog/document-properties.cpp:2058
 #: ../src/ui/dialog/inkscape-preferences.cpp:2268
 #, fuzzy
 msgid "Width of grid modules"
 msgstr "Flytta til neste lag."
 
-#: ../src/ui/dialog/document-properties.cpp:2047
+#: ../src/ui/dialog/document-properties.cpp:2059
 msgid "Spacing _Y:"
 msgstr "Y-m_ellomrom:"
 
-#: ../src/ui/dialog/document-properties.cpp:2051
+#: ../src/ui/dialog/document-properties.cpp:2063
 #, fuzzy
 msgid "_Height:"
 msgstr "Høgd:"
 
-#: ../src/ui/dialog/document-properties.cpp:2052
+#: ../src/ui/dialog/document-properties.cpp:2064
 #: ../src/ui/dialog/inkscape-preferences.cpp:2237
 msgid "Height of grid cell, vertical distance between grid intersections"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:2055
+#: ../src/ui/dialog/document-properties.cpp:2067
 #, fuzzy
 msgid "Block _height:"
 msgstr "Høgd:"
 
-#: ../src/ui/dialog/document-properties.cpp:2056
+#: ../src/ui/dialog/document-properties.cpp:2068
 #: ../src/ui/dialog/inkscape-preferences.cpp:2269
 #, fuzzy
 msgid "Height of grid modules"
@@ -28570,7 +28590,7 @@ msgstr "Kjelde"
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1447
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1566
-#: ../src/ui/dialog/guides.cpp:298 ../src/ui/dialog/transformation.cpp:78
+#: ../src/ui/dialog/guides.cpp:300 ../src/ui/dialog/transformation.cpp:80
 #, fuzzy
 msgid "_Duplicate"
 msgstr "Lag kopi"
@@ -29669,73 +29689,73 @@ msgstr "Tilpass til utvalsboks"
 msgid "_Set spacing:"
 msgstr "Vel mellomrom:"
 
-#: ../src/ui/dialog/guides.cpp:39
+#: ../src/ui/dialog/guides.cpp:41
 #, fuzzy
 msgid "Lo_cked"
 msgstr "_Lås"
 
-#: ../src/ui/dialog/guides.cpp:40
+#: ../src/ui/dialog/guides.cpp:42
 #, fuzzy
 msgid "Rela_tive change"
 msgstr "Relativ flytting"
 
-#: ../src/ui/dialog/guides.cpp:41
+#: ../src/ui/dialog/guides.cpp:43
 #, fuzzy
 msgctxt "Guides"
 msgid "_X:"
 msgstr "X:"
 
-#: ../src/ui/dialog/guides.cpp:42
+#: ../src/ui/dialog/guides.cpp:44
 #, fuzzy
 msgctxt "Guides"
 msgid "_Y:"
 msgstr "Y:"
 
-#: ../src/ui/dialog/guides.cpp:43
+#: ../src/ui/dialog/guides.cpp:45
 #, fuzzy
 msgid "_Label:"
 msgstr "_Merkelapp"
 
-#: ../src/ui/dialog/guides.cpp:43
+#: ../src/ui/dialog/guides.cpp:45
 msgid "Optionally give this guideline a name"
 msgstr ""
 
-#: ../src/ui/dialog/guides.cpp:44
+#: ../src/ui/dialog/guides.cpp:46
 #, fuzzy
 msgid "_Angle:"
 msgstr "Vinkel:"
 
-#: ../src/ui/dialog/guides.cpp:48
+#: ../src/ui/dialog/guides.cpp:50
 msgid "Lock the movement of guides"
 msgstr ""
 
-#: ../src/ui/dialog/guides.cpp:50
+#: ../src/ui/dialog/guides.cpp:52
 msgid "Move and/or rotate the guide relative to current settings"
 msgstr ""
 
-#: ../src/ui/dialog/guides.cpp:96
+#: ../src/ui/dialog/guides.cpp:98
 #, fuzzy
 msgctxt "Undo"
 msgid "Set guide properties"
 msgstr "Utskriftseigenskapar"
 
-#: ../src/ui/dialog/guides.cpp:154
+#: ../src/ui/dialog/guides.cpp:156
 #, fuzzy
 msgctxt "Undo"
 msgid "Duplicate guide"
 msgstr "Lag kopi av node"
 
-#: ../src/ui/dialog/guides.cpp:159
+#: ../src/ui/dialog/guides.cpp:161
 #, fuzzy
 msgid "Guideline"
 msgstr "Farge for hjelpelinjer."
 
-#: ../src/ui/dialog/guides.cpp:313
+#: ../src/ui/dialog/guides.cpp:315
 #, fuzzy, c-format
 msgid "Guideline ID: %s"
 msgstr "Hjelpelinje"
 
-#: ../src/ui/dialog/guides.cpp:319
+#: ../src/ui/dialog/guides.cpp:321
 #, fuzzy, c-format
 msgid "Current: %s"
 msgstr "Lerretretning"
@@ -31775,7 +31795,7 @@ msgid ""
 msgstr ""
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2405
-#: ../src/ui/dialog/object-attributes.cpp:1945
+#: ../src/ui/dialog/object-attributes.cpp:1850
 #, fuzzy
 msgid "Path data"
 msgstr "Side_breidd"
@@ -34085,7 +34105,7 @@ msgstr "Plassering:"
 #: ../src/ui/dialog/knot-properties.cpp:97
 #: ../src/ui/dialog/layer-properties.cpp:213
 #: ../src/ui/dialog/lpe-powerstroke-properties.cpp:93
-#: ../src/ui/dialog/transformation.cpp:104
+#: ../src/ui/dialog/transformation.cpp:106
 #, fuzzy
 msgid "_Move"
 msgstr "Flytt"
@@ -34497,157 +34517,146 @@ msgctxt "Undo"
 msgid "Change arc type"
 msgstr "Hovud_gjennomsikt"
 
-#: ../src/ui/dialog/object-attributes.cpp:1664
-#: ../share/extensions/layers2svgfont.inx:8
-#: ../share/extensions/new_glyph_layer.inx:9
-#: ../share/extensions/next_glyph_layer.inx:8
-#: ../share/extensions/previous_glyph_layer.inx:8
-#: ../share/extensions/setup_typography_canvas.inx:13
-#: ../share/extensions/svgfont2layers.inx:9
-#, fuzzy
-msgid "Typography"
-msgstr "Spiral"
-
-#: ../src/ui/dialog/object-attributes.cpp:1699
+#: ../src/ui/dialog/object-attributes.cpp:1671
 #, fuzzy
 msgctxt "<text> on path"
 msgid "on path"
 msgstr "Br_yt opp"
 
-#: ../src/ui/dialog/object-attributes.cpp:1908
+#: ../src/ui/dialog/object-attributes.cpp:1813
 #, fuzzy
 #| msgid "Nodes"
 msgctxt "Number of path nodes follows"
 msgid "Nodes: "
 msgstr "Nodar"
 
-#: ../src/ui/dialog/object-attributes.cpp:1968
+#: ../src/ui/dialog/object-attributes.cpp:1873
 #, fuzzy
 msgctxt "Undo"
 msgid "Change path"
 msgstr "Hovud_gjennomsikt"
 
-#: ../src/ui/dialog/object-attributes.cpp:1977
+#: ../src/ui/dialog/object-attributes.cpp:1882
 #, fuzzy
 msgid "Polyline points"
 msgstr "Linjebreidd"
 
-#: ../src/ui/dialog/object-attributes.cpp:1992
-#: ../src/ui/dialog/object-attributes.cpp:2015
+#: ../src/ui/dialog/object-attributes.cpp:1897
+#: ../src/ui/dialog/object-attributes.cpp:1920
 #, fuzzy
 msgctxt "Undo"
 msgid "Change polyline"
 msgstr "Lerretretning"
 
-#: ../src/ui/dialog/object-attributes.cpp:2000
+#: ../src/ui/dialog/object-attributes.cpp:1905
 #, fuzzy
 msgid "Polygon points"
 msgstr "Mangekant"
 
-#: ../src/ui/dialog/object-attributes.cpp:2036
+#: ../src/ui/dialog/object-attributes.cpp:1941
 #, fuzzy
 msgid "Group"
 msgstr "Gruppe"
 
-#: ../src/ui/dialog/object-attributes.cpp:2039
-#: ../src/ui/dialog/object-attributes.cpp:2056
+#: ../src/ui/dialog/object-attributes.cpp:1944
+#: ../src/ui/dialog/object-attributes.cpp:1961
 #, fuzzy
 msgid "Enter into this group to select objects"
 msgstr "Grupper merkte objekt."
 
-#: ../src/ui/dialog/object-attributes.cpp:2043
-#: ../src/ui/dialog/object-attributes.cpp:2060
+#: ../src/ui/dialog/object-attributes.cpp:1948
+#: ../src/ui/dialog/object-attributes.cpp:1965
 #, fuzzy
 msgid "Elements"
 msgstr "Hjul"
 
-#: ../src/ui/dialog/object-attributes.cpp:2047
+#: ../src/ui/dialog/object-attributes.cpp:1952
 #, fuzzy
 msgid "Remove style"
 msgstr "_Fjern lenkje"
 
-#: ../src/ui/dialog/object-attributes.cpp:2048
+#: ../src/ui/dialog/object-attributes.cpp:1953
 msgid ""
 "Remove style from group elements\n"
 "to override it with group style"
 msgstr ""
 
-#: ../src/ui/dialog/object-attributes.cpp:2077
+#: ../src/ui/dialog/object-attributes.cpp:1982
 #, fuzzy
 msgctxt "Undo"
 msgid "Removed style"
 msgstr "_Fjern lenkje"
 
-#: ../src/ui/dialog/object-attributes.cpp:2108
-#: ../src/ui/dialog/object-attributes.cpp:2136
+#: ../src/ui/dialog/object-attributes.cpp:2013
+#: ../src/ui/dialog/object-attributes.cpp:2041
 msgid "Go to"
 msgstr ""
 
-#: ../src/ui/dialog/object-attributes.cpp:2110
-#: ../src/ui/dialog/object-attributes.cpp:2137
+#: ../src/ui/dialog/object-attributes.cpp:2015
+#: ../src/ui/dialog/object-attributes.cpp:2042
 #, fuzzy
 msgid "Select original object"
 msgstr "Merk _opphav"
 
-#: ../src/ui/dialog/object-attributes.cpp:2118
-#: ../src/ui/dialog/object-attributes.cpp:2128
-#: ../src/ui/dialog/object-attributes.cpp:2147 ../share/ui/widget-recolor.ui:28
+#: ../src/ui/dialog/object-attributes.cpp:2023
+#: ../src/ui/dialog/object-attributes.cpp:2033
+#: ../src/ui/dialog/object-attributes.cpp:2052 ../share/ui/widget-recolor.ui:28
 #, fuzzy
 msgid "Original"
 msgstr "_X-origo:"
 
-#: ../src/ui/dialog/object-attributes.cpp:2121
+#: ../src/ui/dialog/object-attributes.cpp:2026
 #, fuzzy
 msgid "Steal style"
 msgstr "Søk etter klonar"
 
-#: ../src/ui/dialog/object-attributes.cpp:2122
+#: ../src/ui/dialog/object-attributes.cpp:2027
 msgid ""
 "Remove style from the original element\n"
 "and place it on this clone"
 msgstr ""
 
-#: ../src/ui/dialog/object-attributes.cpp:2129
+#: ../src/ui/dialog/object-attributes.cpp:2034
 msgid "Link this clone to original element"
 msgstr ""
 
-#: ../src/ui/dialog/object-attributes.cpp:2148
+#: ../src/ui/dialog/object-attributes.cpp:2053
 #, fuzzy
 msgid "Link to"
 msgstr "Gjer om punktbilete til baner"
 
-#: ../src/ui/dialog/object-attributes.cpp:2183
+#: ../src/ui/dialog/object-attributes.cpp:2088
 #, fuzzy
 msgctxt "Undo"
 msgid "Transferred style"
 msgstr "Alle typar"
 
-#: ../src/ui/dialog/object-attributes.cpp:2268
+#: ../src/ui/dialog/object-attributes.cpp:2173
 #, fuzzy
 #| msgid "Type"
 msgid "Types"
 msgstr "Type"
 
-#: ../src/ui/dialog/object-attributes.cpp:2272
+#: ../src/ui/dialog/object-attributes.cpp:2177
 #, fuzzy
 #| msgid "Fill"
 msgid "Fills"
 msgstr "Fyll"
 
-#: ../src/ui/dialog/object-attributes.cpp:2280
+#: ../src/ui/dialog/object-attributes.cpp:2185
 #, fuzzy
 #| msgid "Stroke width"
 msgid "Stroke widths"
 msgstr "Strekbreidd"
 
-#: ../src/ui/dialog/object-attributes.cpp:2304
+#: ../src/ui/dialog/object-attributes.cpp:2209
 #, fuzzy
 #| msgid "Stroke width"
 msgctxt "Undo"
 msgid "stroke width"
 msgstr "Strekbreidd"
 
-#: ../src/ui/dialog/object-attributes.cpp:2315
+#: ../src/ui/dialog/object-attributes.cpp:2220
 #, fuzzy
 #| msgid "Object"
 msgid "%1 Object"
@@ -34655,59 +34664,59 @@ msgid_plural "%1 Objects"
 msgstr[0] "Objekt"
 msgstr[1] "Objekt"
 
-#: ../src/ui/dialog/object-attributes.cpp:2453
+#: ../src/ui/dialog/object-attributes.cpp:2358
 msgid "Defaults"
 msgstr "Standard"
 
-#: ../src/ui/dialog/objects.cpp:864 ../src/ui/widget/selected-style.cpp:571
+#: ../src/ui/dialog/objects.cpp:869 ../src/ui/widget/selected-style.cpp:571
 #: ../src/ui/widget/selected-style.cpp:978
 #, fuzzy
 msgctxt "Undo"
 msgid "Change opacity"
 msgstr "Hovud_gjennomsikt"
 
-#: ../src/ui/dialog/objects.cpp:901
+#: ../src/ui/dialog/objects.cpp:906
 #, fuzzy
 msgctxt "Undo"
 msgid "Change blend mode"
 msgstr "Set attributt"
 
-#: ../src/ui/dialog/objects.cpp:1302 ../src/ui/dialog/objects.cpp:1679
+#: ../src/ui/dialog/objects.cpp:1301 ../src/ui/dialog/objects.cpp:1678
 #, fuzzy
 msgctxt "Undo"
 msgid "Toggle item visibility"
 msgstr "Vis/skjul gjeldande lag"
 
-#: ../src/ui/dialog/objects.cpp:1351
+#: ../src/ui/dialog/objects.cpp:1350
 #, fuzzy
 msgid "Highlight Color"
 msgstr "Framhevingsfarge:"
 
-#: ../src/ui/dialog/objects.cpp:1357
+#: ../src/ui/dialog/objects.cpp:1356
 #, fuzzy
 msgctxt "Undo"
 msgid "Set item highlight color"
 msgstr "Streks_til"
 
-#: ../src/ui/dialog/objects.cpp:1396 ../src/ui/dialog/objects.cpp:1683
+#: ../src/ui/dialog/objects.cpp:1395 ../src/ui/dialog/objects.cpp:1682
 #, fuzzy
 msgctxt "Undo"
 msgid "Toggle item locking"
 msgstr "Vis/skjul gjeldande lag"
 
-#: ../src/ui/dialog/objects.cpp:1608
+#: ../src/ui/dialog/objects.cpp:1607
 msgid ""
 "<b>Hold ALT</b> while hovering over item to highlight, <b>hold SHIFT</b> and "
 "click to hide/lock all."
 msgstr ""
 
-#: ../src/ui/dialog/objects.cpp:1891
+#: ../src/ui/dialog/objects.cpp:1890
 #, fuzzy
 msgctxt "Undo"
 msgid "Rename object"
 msgstr "Hev node"
 
-#: ../src/ui/dialog/objects.cpp:2065
+#: ../src/ui/dialog/objects.cpp:2064
 #, fuzzy
 msgctxt "Undo"
 msgid "Move items"
@@ -35459,46 +35468,46 @@ msgstr "Vinkel:"
 msgid "Arrange selected objects"
 msgstr "Ordna merkte objekt."
 
-#: ../src/ui/dialog/transformation.cpp:47
-#: ../src/ui/dialog/transformation.cpp:57
+#: ../src/ui/dialog/transformation.cpp:49
+#: ../src/ui/dialog/transformation.cpp:59
 #, fuzzy
 msgid "_Horizontal"
 msgstr "Vassrett tekst"
 
-#: ../src/ui/dialog/transformation.cpp:47
+#: ../src/ui/dialog/transformation.cpp:49
 msgid "Horizontal displacement (relative) or position (absolute)"
 msgstr ""
 
-#: ../src/ui/dialog/transformation.cpp:49
-#: ../src/ui/dialog/transformation.cpp:59
+#: ../src/ui/dialog/transformation.cpp:51
+#: ../src/ui/dialog/transformation.cpp:61
 #, fuzzy
 msgid "_Vertical"
 msgstr "Loddrett tekst"
 
-#: ../src/ui/dialog/transformation.cpp:49
+#: ../src/ui/dialog/transformation.cpp:51
 msgid "Vertical displacement (relative) or position (absolute)"
 msgstr ""
 
-#: ../src/ui/dialog/transformation.cpp:51
+#: ../src/ui/dialog/transformation.cpp:53
 msgid "Horizontal size (absolute or percentage of current)"
 msgstr ""
 
-#: ../src/ui/dialog/transformation.cpp:53
+#: ../src/ui/dialog/transformation.cpp:55
 msgid "Vertical size (absolute or percentage of current)"
 msgstr ""
 
-#: ../src/ui/dialog/transformation.cpp:55
+#: ../src/ui/dialog/transformation.cpp:57
 #, fuzzy
 msgid "A_ngle"
 msgstr "Vinkel:"
 
-#: ../src/ui/dialog/transformation.cpp:55
-#: ../src/ui/dialog/transformation.cpp:758
+#: ../src/ui/dialog/transformation.cpp:57
+#: ../src/ui/dialog/transformation.cpp:760
 #, fuzzy
 msgid "Rotation angle (positive = counterclockwise)"
 msgstr "Roter utvalet 90° mot klokka."
 
-#: ../src/ui/dialog/transformation.cpp:57
+#: ../src/ui/dialog/transformation.cpp:59
 msgid ""
 "Horizontal skew angle (positive = counterclockwise), or absolute "
 "displacement, or percentage displacement"
@@ -35506,132 +35515,132 @@ msgstr ""
 
 #
 # File: ../src/ui/dialog/transformation.cpp, line: 76
-#: ../src/ui/dialog/transformation.cpp:59
+#: ../src/ui/dialog/transformation.cpp:61
 msgid ""
 "Vertical skew angle (positive = clockwise), or absolute displacement, or "
 "percentage displacement"
 msgstr ""
 
-#: ../src/ui/dialog/transformation.cpp:62
+#: ../src/ui/dialog/transformation.cpp:64
 #, fuzzy
 msgid "Transformation matrix element A"
 msgstr "Omformingssmatrise"
 
-#: ../src/ui/dialog/transformation.cpp:63
+#: ../src/ui/dialog/transformation.cpp:65
 #, fuzzy
 msgid "Transformation matrix element B"
 msgstr "Omformingssmatrise"
 
-#: ../src/ui/dialog/transformation.cpp:64
+#: ../src/ui/dialog/transformation.cpp:66
 #, fuzzy
 msgid "Transformation matrix element C"
 msgstr "Omformingssmatrise"
 
-#: ../src/ui/dialog/transformation.cpp:65
+#: ../src/ui/dialog/transformation.cpp:67
 #, fuzzy
 msgid "Transformation matrix element D"
 msgstr "Omformingssmatrise"
 
-#: ../src/ui/dialog/transformation.cpp:66
+#: ../src/ui/dialog/transformation.cpp:68
 #, fuzzy
 msgid "Transformation matrix element E"
 msgstr "Omformingssmatrise"
 
-#: ../src/ui/dialog/transformation.cpp:68
+#: ../src/ui/dialog/transformation.cpp:70
 #, fuzzy
 msgid "Transformation matrix element F"
 msgstr "Omformingssmatrise"
 
-#: ../src/ui/dialog/transformation.cpp:71
+#: ../src/ui/dialog/transformation.cpp:73
 #, fuzzy
 msgid "Rela_tive move"
 msgstr "Relativ flytting"
 
-#: ../src/ui/dialog/transformation.cpp:72
+#: ../src/ui/dialog/transformation.cpp:74
 #, fuzzy
 msgid "_Scale proportionally"
 msgstr "Juster merkte nodar vassrett"
 
-#: ../src/ui/dialog/transformation.cpp:73
+#: ../src/ui/dialog/transformation.cpp:75
 msgid "Apply to each _object separately"
 msgstr ""
 
-#: ../src/ui/dialog/transformation.cpp:74
+#: ../src/ui/dialog/transformation.cpp:76
 #, fuzzy
 msgid "Edit c_urrent matrix"
 msgstr "Hev dette laget."
 
-#: ../src/ui/dialog/transformation.cpp:89
+#: ../src/ui/dialog/transformation.cpp:91
 msgid ""
 "Add the specified relative displacement to the current position; otherwise, "
 "edit the current absolute position directly"
 msgstr ""
 
-#: ../src/ui/dialog/transformation.cpp:92
+#: ../src/ui/dialog/transformation.cpp:94
 msgid "Preserve the width/height ratio of the scaled objects"
 msgstr ""
 
-#: ../src/ui/dialog/transformation.cpp:95
+#: ../src/ui/dialog/transformation.cpp:97
 msgid ""
 "Apply the scale/rotate/skew to each selected object separately; otherwise, "
 "transform the selection as a whole"
 msgstr ""
 
-#: ../src/ui/dialog/transformation.cpp:98
+#: ../src/ui/dialog/transformation.cpp:100
 msgid ""
 "Edit the current transform= matrix; otherwise, post-multiply transform= by "
 "this matrix"
 msgstr ""
 
-#: ../src/ui/dialog/transformation.cpp:108
+#: ../src/ui/dialog/transformation.cpp:110
 #, fuzzy
 msgid "_Scale"
 msgstr "Skaler"
 
-#: ../src/ui/dialog/transformation.cpp:112
+#: ../src/ui/dialog/transformation.cpp:114
 #, fuzzy
 msgid "_Rotate"
 msgstr "Roter"
 
-#: ../src/ui/dialog/transformation.cpp:116
+#: ../src/ui/dialog/transformation.cpp:118
 #, fuzzy
 msgid "Ske_w"
 msgstr "Vri"
 
-#: ../src/ui/dialog/transformation.cpp:120
+#: ../src/ui/dialog/transformation.cpp:122
 msgid "Matri_x"
 msgstr ""
 
-#: ../src/ui/dialog/transformation.cpp:150
+#: ../src/ui/dialog/transformation.cpp:152
 msgid "Reset the values on the current tab to defaults"
 msgstr ""
 
-#: ../src/ui/dialog/transformation.cpp:156
+#: ../src/ui/dialog/transformation.cpp:158
 #, fuzzy
 msgid "Duplicate selection and apply transformation to the copy"
 msgstr "Ordna utvalet i eit rutemønster."
 
-#: ../src/ui/dialog/transformation.cpp:162
+#: ../src/ui/dialog/transformation.cpp:164
 #, fuzzy
 msgid "Apply transformation to selection"
 msgstr "Form om objekt."
 
-#: ../src/ui/dialog/transformation.cpp:307
+#: ../src/ui/dialog/transformation.cpp:309
 #, fuzzy
 msgid "Rotate in a counterclockwise direction"
 msgstr "Roter utvalet 90° med klokka."
 
-#: ../src/ui/dialog/transformation.cpp:311
+#: ../src/ui/dialog/transformation.cpp:313
 #, fuzzy
 msgid "Rotate in a clockwise direction"
 msgstr "Roter utvalet 90° med klokka."
 
-#: ../src/ui/dialog/transformation.cpp:358
+#: ../src/ui/dialog/transformation.cpp:360
 #, fuzzy
 msgid "E and F units"
 msgstr "Eining _for rutenett:"
 
-#: ../src/ui/dialog/transformation.cpp:409
+#: ../src/ui/dialog/transformation.cpp:411
 msgid ""
 "<small><a href=\"https://www.w3.org/TR/SVG11/"
 "coords.html#TransformMatrixDefined\">2D transformation matrix</a> that "
@@ -35639,20 +35648,20 @@ msgid ""
 "</small>"
 msgstr ""
 
-#: ../src/ui/dialog/transformation.cpp:676
+#: ../src/ui/dialog/transformation.cpp:678
 #: ../src/util/transform-objects.cpp:174 ../src/util/transform-objects.cpp:195
 #: ../src/util/transform-objects.cpp:222 ../src/util/transform-objects.cpp:234
 #: ../src/util/transform-objects.cpp:250
 msgid "Transform matrix is singular, <b>not used</b>."
 msgstr ""
 
-#: ../src/ui/dialog/transformation.cpp:687
+#: ../src/ui/dialog/transformation.cpp:689
 #, fuzzy
 msgctxt "Undo"
 msgid "Edit transformation matrix"
 msgstr "Omformingssmatrise"
 
-#: ../src/ui/dialog/transformation.cpp:765
+#: ../src/ui/dialog/transformation.cpp:767
 #, fuzzy
 msgid "Rotation angle (positive = clockwise)"
 msgstr "Roter utvalet 90° mot klokka."
@@ -37248,63 +37257,63 @@ msgctxt "Undo"
 msgid "Set mesh type"
 msgstr "Streks_til"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:152
+#: ../src/ui/toolbar/page-toolbar.cpp:153
 msgid "ex.: 100x100cm"
 msgstr ""
 
-#: ../src/ui/toolbar/page-toolbar.cpp:153
+#: ../src/ui/toolbar/page-toolbar.cpp:154
 msgid ""
 "Type in width & height of a page. (ex.: 15x10cm, 10in x 100mm)\n"
 "or choose preset from dropdown."
 msgstr ""
 
-#: ../src/ui/toolbar/page-toolbar.cpp:160
-#: ../src/ui/toolbar/page-toolbar.cpp:319
+#: ../src/ui/toolbar/page-toolbar.cpp:161
+#: ../src/ui/toolbar/page-toolbar.cpp:320
 #, fuzzy
 msgctxt "Undo"
 msgid "Resize Page"
 msgstr "Inverter"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:163
+#: ../src/ui/toolbar/page-toolbar.cpp:164
 #, fuzzy
 msgid "Change page orientation"
 msgstr "Lerretretning"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:249
+#: ../src/ui/toolbar/page-toolbar.cpp:250
 #, fuzzy
 msgctxt "Undo"
 msgid "Relabel Page"
 msgstr "Relativ flytting"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:263
+#: ../src/ui/toolbar/page-toolbar.cpp:264
 #, fuzzy
 msgctxt "Undo"
 msgid "Edit page bleed"
 msgstr "Lerretstorleik"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:278
-#: ../src/ui/toolbar/page-toolbar.cpp:296
+#: ../src/ui/toolbar/page-toolbar.cpp:279
+#: ../src/ui/toolbar/page-toolbar.cpp:297
 #, fuzzy
 msgctxt "Undo"
 msgid "Edit page margin"
 msgstr "Rektangel"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:460
+#: ../src/ui/toolbar/page-toolbar.cpp:461
 #, fuzzy
 msgid "Page label"
 msgstr "Streks_til"
 
 #. TRANSLATORS: "%1" is replaced with the page we are on, and "%2" is the total number of pages.
-#: ../src/ui/toolbar/page-toolbar.cpp:468
+#: ../src/ui/toolbar/page-toolbar.cpp:469
 msgid "%1/%2"
 msgstr ""
 
-#: ../src/ui/toolbar/page-toolbar.cpp:482
+#: ../src/ui/toolbar/page-toolbar.cpp:483
 #, fuzzy
 msgid "Single Page Document"
 msgstr "Lagra dokumentet."
 
-#: ../src/ui/toolbar/page-toolbar.cpp:483 ../share/ui/toolbar-page.ui:131
+#: ../src/ui/toolbar/page-toolbar.cpp:484 ../share/ui/toolbar-page.ui:143
 msgid "1/-"
 msgstr ""
 
@@ -37707,7 +37716,6 @@ msgid "Font Style"
 msgstr "Skriftstorleik:"
 
 #: ../src/ui/toolbar/text-toolbar.cpp:243
-#: ../share/ui/object-attributes.glade:814
 #, fuzzy
 msgid "Font style"
 msgstr "Skriftstorleik:"
@@ -37716,7 +37724,6 @@ msgstr "Skriftstorleik:"
 #: ../src/ui/toolbar/text-toolbar.cpp:1517
 #: ../src/ui/widget/font-selector.cpp:38 ../src/ui/widget/font-selector.cpp:223
 #: ../share/ui/font-list.glade:419 ../share/ui/font-list.glade:602
-#: ../share/ui/object-attributes.glade:804
 #, fuzzy
 msgid "Font size"
 msgstr "Skriftstorleik:"
@@ -38157,26 +38164,26 @@ msgstr "Mønster til ob_jekt"
 msgid "<b>Draw over</b> areas to add to fill, hold <b>%s</b> for touch fill"
 msgstr ""
 
-#: ../src/ui/tools/freehand-base.cpp:652 ../src/ui/tools/freehand-base.cpp:710
+#: ../src/ui/tools/freehand-base.cpp:659 ../src/ui/tools/freehand-base.cpp:717
 msgid "Path is closed."
 msgstr "Bana er lukka."
 
-#: ../src/ui/tools/freehand-base.cpp:665
+#: ../src/ui/tools/freehand-base.cpp:672
 msgid "Closing path."
 msgstr "Lukkar bane."
 
-#: ../src/ui/tools/freehand-base.cpp:797
+#: ../src/ui/tools/freehand-base.cpp:804
 #, fuzzy
 msgctxt "Undo"
 msgid "Draw path"
 msgstr "Br_yt opp"
 
-#: ../src/ui/tools/freehand-base.cpp:929
+#: ../src/ui/tools/freehand-base.cpp:936
 #, fuzzy
 msgid "Creating single dot"
 msgstr "Lagar ny bane"
 
-#: ../src/ui/tools/freehand-base.cpp:930
+#: ../src/ui/tools/freehand-base.cpp:937
 #, fuzzy
 msgctxt "Undo"
 msgid "Create single dot"
@@ -41187,16 +41194,27 @@ msgstr ""
 msgid "Log capture stopped."
 msgstr ""
 
-#: ../src/ui/widget/multi-marker-color-plate.cpp:68
-#: ../src/ui/widget/multi-marker-color-plate.cpp:78
+#: ../src/ui/widget/multi-marker-color-plate.cpp:67
+#: ../src/ui/widget/multi-marker-color-plate.cpp:77
 #, fuzzy
 #| msgid "Pick the saturation of the color"
-msgid "change saturation for all if hue lock is on"
+msgid "Change saturation for all if hue lock is on"
 msgstr "Hent mettinga til fargen."
 
-#: ../src/ui/widget/multi-marker-color-plate.cpp:101
-msgid "lock hue angles for colors set"
+#: ../src/ui/widget/multi-marker-color-plate.cpp:100
+msgid "Lock hue angles for colors set"
 msgstr ""
+
+#: ../src/ui/widget/multi-marker-color-plate.cpp:111
+#, fuzzy
+msgid "Color preview"
+msgstr "Førehandsvising"
+
+#: ../src/ui/widget/multi-marker-color-plate.cpp:125
+#: ../share/ui/widget-recolor.ui:40
+#, fuzzy
+msgid "Reset to original colors"
+msgstr "Slett merkte nodar."
 
 #. TRANSLATORS: "US" is an abbreviation for United States.
 #: ../src/ui/widget/page-properties.cpp:55
@@ -41560,7 +41578,7 @@ msgstr "Fargeredusering"
 msgid "Show color map"
 msgstr "Stoppfarge"
 
-#: ../src/ui/widget/paint-switch.cpp:366 ../share/ui/widget-recolor.ui:139
+#: ../src/ui/widget/paint-switch.cpp:366 ../share/ui/widget-recolor.ui:140
 #, fuzzy
 msgid "Color Wheel"
 msgstr "Fargar:"
@@ -43340,7 +43358,6 @@ msgid "Overview"
 msgstr "Førehandsvising"
 
 #: ../share/ui/dialog-document-resources.glade:79
-#: ../share/ui/object-attributes.glade:839
 #: ../share/extensions/interp_att_g.inx:51
 #: ../share/extensions/markers_strokepaint.inx:33
 #: ../share/extensions/merge_styles.inx:13
@@ -43435,7 +43452,6 @@ msgid "Top"
 msgstr ""
 
 #: ../share/ui/dialog-export.glade:333 ../share/ui/dialog-export.glade:346
-#: ../share/ui/object-attributes.glade:805
 #, fuzzy
 #| msgid "px"
 msgid " px"
@@ -44870,8 +44886,7 @@ msgid "Fixed angle"
 msgstr "Vinkel:"
 
 #: ../share/ui/marker-popup.glade:301 ../share/ui/object-attributes.glade:153
-#: ../share/ui/object-attributes.glade:166
-#: ../share/ui/object-attributes.glade:1015 ../share/ui/pattern-edit.glade:424
+#: ../share/ui/object-attributes.glade:166 ../share/ui/pattern-edit.glade:424
 #: ../share/ui/statusbar.ui:166
 msgid "°"
 msgstr ""
@@ -45089,99 +45104,7 @@ msgstr "Lerretretning"
 msgid "Press Shift+Enter to commit editing changes"
 msgstr ""
 
-#: ../share/ui/object-attributes.glade:698 ../share/ui/units.xml:157
-#, fuzzy
-msgid "Font height"
-msgstr "Lik høgd"
-
-#: ../share/ui/object-attributes.glade:731 ../share/ui/toolbar-text.ui:171
-#, fuzzy
-msgid "Align left"
-msgstr "Venstrejuster linjer"
-
-#: ../share/ui/object-attributes.glade:742 ../share/ui/toolbar-text.ui:181
-#, fuzzy
-msgid "Align center"
-msgstr "Venstrejuster linjer"
-
-#: ../share/ui/object-attributes.glade:754 ../share/ui/toolbar-text.ui:192
-#, fuzzy
-msgid "Align right"
-msgstr "Juster høgresider."
-
-#: ../share/ui/object-attributes.glade:766 ../share/ui/toolbar-text.ui:203
-#, fuzzy
-msgid "Justify (only flowed text)"
-msgstr "Flyttekst"
-
-#: ../share/ui/object-attributes.glade:784
-#, fuzzy
-msgid "Line height"
-msgstr "Høgd:"
-
-#: ../share/ui/object-attributes.glade:848
-#, fuzzy
-#| msgid "Description"
-msgid "Decoration"
-msgstr "Skildring"
-
-#: ../share/ui/object-attributes.glade:857 ../share/ui/toolbar-connector.ui:85
-#, fuzzy
-msgid "Spacing"
-msgstr "Y-mellomrom:"
-
-#: ../share/ui/object-attributes.glade:866
-#, fuzzy
-msgid "Kerning"
-msgstr "_Teikning"
-
-#: ../share/ui/object-attributes.glade:884 ../share/ui/pattern-edit.glade:414
-#: ../share/ui/toolbar-spray.ui:176
-#, fuzzy
-#| msgid "_Rotation"
-msgid "Rotation"
-msgstr "_Rotering"
-
-#: ../share/ui/object-attributes.glade:966
-#, fuzzy
-msgid "Letter spacing"
-msgstr "Vel mellomrom:"
-
-#: ../share/ui/object-attributes.glade:978
-#, fuzzy
-msgid "Word spacing"
-msgstr "Vel mellomrom:"
-
-#: ../share/ui/object-attributes.glade:991
-#, fuzzy
-msgid "Horizontal kerning"
-msgstr "Vassrett luft"
-
-#: ../share/ui/object-attributes.glade:1003
-#, fuzzy
-msgid "Vertical kerning"
-msgstr "Loddrett luft"
-
-#: ../share/ui/object-attributes.glade:1018
-#, fuzzy
-msgid "Character rotation"
-msgstr "_Rotering"
-
-#: ../share/ui/object-attributes.glade:1027
-msgid "Vertical text"
-msgstr "Loddrett tekst"
-
-#: ../share/ui/object-attributes.glade:1122
-#, fuzzy
-msgid "Superscript"
-msgstr "Skri_pt"
-
-#: ../share/ui/object-attributes.glade:1130
-#, fuzzy
-msgid "Subscript"
-msgstr "Skri_pt"
-
-#: ../share/ui/object-attributes.glade:1143
+#: ../share/ui/object-attributes.glade:644
 #, fuzzy
 msgid "No selection"
 msgstr "Hent frå utvalet"
@@ -45403,6 +45326,12 @@ msgstr "X:"
 msgctxt "Scale Y"
 msgid "Y"
 msgstr "Y:"
+
+#: ../share/ui/pattern-edit.glade:414 ../share/ui/toolbar-spray.ui:176
+#, fuzzy
+#| msgid "_Rotation"
+msgid "Rotation"
+msgstr "_Rotering"
 
 #. A gap between pattern tiles
 #: ../share/ui/pattern-edit.glade:474
@@ -47079,6 +47008,11 @@ msgstr "Opphavsmann"
 msgid "The amount of space left around objects by auto-routing connectors"
 msgstr ""
 
+#: ../share/ui/toolbar-connector.ui:85
+#, fuzzy
+msgid "Spacing"
+msgstr "Y-mellomrom:"
+
 #: ../share/ui/toolbar-connector.ui:114
 msgid "Ideal length for connectors when layout is applied"
 msgstr ""
@@ -47535,52 +47469,57 @@ msgstr "Juster merkte nodar vassrett"
 msgid "New page"
 msgstr "Side"
 
-#: ../share/ui/toolbar-page.ui:98
+#: ../share/ui/toolbar-page.ui:80
+#, fuzzy
+msgid "Duplicate page"
+msgstr "Lag kopi av node"
+
+#: ../share/ui/toolbar-page.ui:110
 msgid ""
 "Type in the size or sizes of a page's margins or press the button on the left"
 msgstr ""
 
-#: ../share/ui/toolbar-page.ui:101 ../share/ui/toolbar-page.ui:215
+#: ../share/ui/toolbar-page.ui:113 ../share/ui/toolbar-page.ui:227
 #: ../share/extensions/guides_creator.inx:23
 #, fuzzy
 msgid "Margins"
 msgstr "Senk node"
 
-#: ../share/ui/toolbar-page.ui:120
+#: ../share/ui/toolbar-page.ui:132
 #, fuzzy
 msgid "Reorder backwards"
 msgstr "Bak_grunnsfarge:"
 
-#: ../share/ui/toolbar-page.ui:132
+#: ../share/ui/toolbar-page.ui:144
 #, fuzzy
 msgid "Order of selected page"
 msgstr "Skubb ut merkt bane."
 
-#: ../share/ui/toolbar-page.ui:144
+#: ../share/ui/toolbar-page.ui:156
 #, fuzzy
 msgid "Reorder forwards"
 msgstr "Kantlinje_farge:"
 
-#: ../share/ui/toolbar-page.ui:156
+#: ../share/ui/toolbar-page.ui:168
 #, fuzzy
 msgid "Page Label"
 msgstr "_Merkelapp"
 
-#: ../share/ui/toolbar-page.ui:168
+#: ../share/ui/toolbar-page.ui:180
 #, fuzzy
 msgid "Delete page"
 msgstr "Slett node"
 
-#: ../share/ui/toolbar-page.ui:190
+#: ../share/ui/toolbar-page.ui:202
 #, fuzzy
 msgid "Objects stick to pages"
 msgstr "Objekt til møns_ter"
 
-#: ../share/ui/toolbar-page.ui:293
+#: ../share/ui/toolbar-page.ui:305
 msgid "e.g. 1.2mm 2mm"
 msgstr ""
 
-#: ../share/ui/toolbar-page.ui:298
+#: ../share/ui/toolbar-page.ui:310
 #, fuzzy
 msgid "Page Bleed"
 msgstr "Blå"
@@ -48100,6 +48039,26 @@ msgstr ""
 msgid "Spacing between baselines"
 msgstr "Klarte ikkje finna noko bane mllom nodane."
 
+#: ../share/ui/toolbar-text.ui:171
+#, fuzzy
+msgid "Align left"
+msgstr "Venstrejuster linjer"
+
+#: ../share/ui/toolbar-text.ui:181
+#, fuzzy
+msgid "Align center"
+msgstr "Venstrejuster linjer"
+
+#: ../share/ui/toolbar-text.ui:192
+#, fuzzy
+msgid "Align right"
+msgstr "Juster høgresider."
+
+#: ../share/ui/toolbar-text.ui:203
+#, fuzzy
+msgid "Justify (only flowed text)"
+msgstr "Flyttekst"
+
 #: ../share/ui/toolbar-text.ui:224
 msgid "Toggle superscript"
 msgstr ""
@@ -48356,12 +48315,12 @@ msgstr "Forstørr 1:_2"
 msgid "Zoom 2-1"
 msgstr "F_orstørr 2:1"
 
-#: ../share/ui/widget-recolor.ui:108
+#: ../share/ui/widget-recolor.ui:109
 #, fuzzy
 msgid "Color List"
 msgstr "Farge"
 
-#: ../share/ui/widget-recolor.ui:159
+#: ../share/ui/widget-recolor.ui:160
 #, fuzzy
 msgid "Live Preview"
 msgstr "Førehandsvising"
@@ -52837,6 +52796,16 @@ msgstr ""
 #: ../share/extensions/layers2svgfont.inx:3
 msgid "3 - Convert Glyph Layers to SVG Font"
 msgstr ""
+
+#: ../share/extensions/layers2svgfont.inx:8
+#: ../share/extensions/new_glyph_layer.inx:9
+#: ../share/extensions/next_glyph_layer.inx:8
+#: ../share/extensions/previous_glyph_layer.inx:8
+#: ../share/extensions/setup_typography_canvas.inx:13
+#: ../share/extensions/svgfont2layers.inx:9
+#, fuzzy
+msgid "Typography"
+msgstr "Spiral"
 
 #: ../share/extensions/layout_nup.inx:3
 msgid "N-up layout"
@@ -58878,6 +58847,11 @@ msgstr "Lik høgd"
 msgid "font-heights"
 msgstr "Lik høgd"
 
+#: ../share/ui/units.xml:157
+#, fuzzy
+msgid "Font height"
+msgstr "Lik høgd"
+
 #: ../share/ui/units.xml:163
 #, fuzzy
 msgid "x-heights"
@@ -58910,6 +58884,50 @@ msgstr ""
 #, fuzzy
 msgid "Percentage"
 msgstr "Prosent"
+
+#, fuzzy
+#~ msgid "Line height"
+#~ msgstr "Høgd:"
+
+#, fuzzy
+#~| msgid "Description"
+#~ msgid "Decoration"
+#~ msgstr "Skildring"
+
+#, fuzzy
+#~ msgid "Kerning"
+#~ msgstr "_Teikning"
+
+#, fuzzy
+#~ msgid "Letter spacing"
+#~ msgstr "Vel mellomrom:"
+
+#, fuzzy
+#~ msgid "Word spacing"
+#~ msgstr "Vel mellomrom:"
+
+#, fuzzy
+#~ msgid "Horizontal kerning"
+#~ msgstr "Vassrett luft"
+
+#, fuzzy
+#~ msgid "Vertical kerning"
+#~ msgstr "Loddrett luft"
+
+#, fuzzy
+#~ msgid "Character rotation"
+#~ msgstr "_Rotering"
+
+#~ msgid "Vertical text"
+#~ msgstr "Loddrett tekst"
+
+#, fuzzy
+#~ msgid "Superscript"
+#~ msgstr "Skri_pt"
+
+#, fuzzy
+#~ msgid "Subscript"
+#~ msgstr "Skri_pt"
 
 #, fuzzy
 #~ msgid "Use default base color for icons"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-06-08 01:31+0000\n"
+"POT-Creation-Date: 2026-06-15 01:26+0000\n"
 "PO-Revision-Date: 2011-12-09 16:58+0530\n"
 "Last-Translator: \n"
 "Language-Team: Hindi <Indlinux>\n"
@@ -1243,7 +1243,7 @@ msgstr "गोसोम सोरां "
 #: ../src/extension/internal/filter/shadows.h:82
 #: ../src/extension/internal/filter/transparency.h:363
 #: ../src/ui/dialog/clonetiler.cpp:815 ../src/ui/dialog/clonetiler.cpp:956
-#: ../src/ui/dialog/document-properties.cpp:194
+#: ../src/ui/dialog/document-properties.cpp:195
 #: ../share/extensions/color_blackandwhite.inx:9
 #: ../share/extensions/color_brighter.inx:8
 #: ../share/extensions/color_custom.inx:30
@@ -8124,7 +8124,7 @@ msgid "Lock All Guides"
 msgstr "गासैखौबो आनलक खालाम"
 
 #: ../src/actions/actions-edit-document.cpp:93
-#: ../src/ui/dialog/document-properties.cpp:173
+#: ../src/ui/dialog/document-properties.cpp:174
 #: ../src/ui/widget/canvas-grid.cpp:102
 #, fuzzy
 msgid "Toggle lock of all guides in the document"
@@ -8680,9 +8680,9 @@ msgid "Window-File"
 msgstr "उइन्ड' "
 
 #: ../src/actions/actions-file-window.cpp:146
-#: ../src/ui/dialog/document-properties.cpp:897
+#: ../src/ui/dialog/document-properties.cpp:898
 #: ../src/ui/dialog/inkscape-preferences.cpp:3192
-#: ../share/ui/toolbar-commands.ui:14 ../share/ui/widget-recolor.ui:50
+#: ../share/ui/toolbar-commands.ui:14 ../share/ui/widget-recolor.ui:51
 msgid "New"
 msgstr "गोदान "
 
@@ -9121,7 +9121,7 @@ msgctxt "Undo"
 msgid "Show all layers"
 msgstr "गासै थोरफोआव सायख"
 
-#: ../src/actions/actions-layer.cpp:184 ../src/ui/dialog/objects.cpp:1287
+#: ../src/actions/actions-layer.cpp:184 ../src/ui/dialog/objects.cpp:1286
 #, fuzzy
 msgctxt "Undo"
 msgid "Hide other layers"
@@ -9139,7 +9139,7 @@ msgctxt "Undo"
 msgid "Unlock all layers"
 msgstr "थोरफोखौ आनलक खालाम "
 
-#: ../src/actions/actions-layer.cpp:227 ../src/ui/dialog/objects.cpp:1381
+#: ../src/actions/actions-layer.cpp:227 ../src/ui/dialog/objects.cpp:1380
 #, fuzzy
 msgctxt "Undo"
 msgid "Lock other layers"
@@ -9428,19 +9428,19 @@ msgstr "थोरफोआ गोजौयाव"
 msgid "Convert the group to a layer"
 msgstr "स्ट्रकखौ लामाआव सोलाय हो"
 
-#: ../src/actions/actions-layer.cpp:505 ../src/ui/contextmenu.cpp:327
+#: ../src/actions/actions-layer.cpp:505 ../src/ui/contextmenu.cpp:328
 #, fuzzy
 msgid "Enter Group"
 msgstr "#%s हानजा हाबहो "
 
 #: ../src/actions/actions-layer.cpp:505
-#: ../src/ui/dialog/object-attributes.cpp:2037
-#: ../src/ui/dialog/object-attributes.cpp:2055
+#: ../src/ui/dialog/object-attributes.cpp:1942
+#: ../src/ui/dialog/object-attributes.cpp:1960
 #, fuzzy
 msgid "Enter group"
 msgstr "#%s हानजा हाबहो "
 
-#: ../src/actions/actions-layer.cpp:506 ../src/ui/contextmenu.cpp:293
+#: ../src/actions/actions-layer.cpp:506 ../src/ui/contextmenu.cpp:294
 #, fuzzy
 msgid "Exit Group"
 msgstr "हानजा"
@@ -10529,7 +10529,7 @@ msgid "Enter integer number 2 or 3 for PS Level"
 msgstr ""
 
 #: ../src/actions/actions-output.cpp:318
-msgid "Enter string for PDF Version, e.g. 1.4 or 1.5"
+msgid "Enter string for PDF Version, e.g. 2.0"
 msgstr ""
 
 #: ../src/actions/actions-output.cpp:319
@@ -10581,25 +10581,32 @@ msgctxt "Undo"
 msgid "New Automatic Page"
 msgstr "अट'"
 
-#: ../src/actions/actions-pages.cpp:47 ../src/ui/tools/pages-tool.cpp:433
+#: ../src/actions/actions-pages.cpp:36
+#, fuzzy
+#| msgid "Duplicate layer"
+msgctxt "Undo"
+msgid "Duplicate Page"
+msgstr "डुब्लिकेट थोरफो"
+
+#: ../src/actions/actions-pages.cpp:63 ../src/ui/tools/pages-tool.cpp:433
 #, fuzzy
 msgctxt "Undo"
 msgid "Delete Page"
 msgstr "गाइड खोमोर "
 
-#: ../src/actions/actions-pages.cpp:65
+#: ../src/actions/actions-pages.cpp:81
 msgctxt "Undo"
 msgid "Shift Page Backwards"
 msgstr ""
 
-#: ../src/actions/actions-pages.cpp:75
+#: ../src/actions/actions-pages.cpp:91
 #, fuzzy
 #| msgid "Shift nodes"
 msgctxt "Undo"
 msgid "Shift Page Forwards"
 msgstr "न'डफोरखौ सिफ्ट खालाम"
 
-#: ../src/actions/actions-pages.cpp:95
+#: ../src/actions/actions-pages.cpp:111
 #: ../src/actions/actions-selection-object.cpp:145
 #, fuzzy
 #| msgid "Page"
@@ -10607,61 +10614,78 @@ msgctxt "Action Section"
 msgid "Page"
 msgstr "बिलाइ "
 
-#: ../src/actions/actions-pages.cpp:100 ../src/actions/actions-pages.cpp:131
+#: ../src/actions/actions-pages.cpp:115 ../src/actions/actions-pages.cpp:147
 #, fuzzy
 msgid "New Page"
 msgstr "बिलाइ "
 
-#: ../src/actions/actions-pages.cpp:100
+#: ../src/actions/actions-pages.cpp:115
 #, fuzzy
 msgid "Create a new page"
 msgstr "गोदान थोरफो सोरजि"
 
-#: ../src/actions/actions-pages.cpp:101 ../src/actions/actions-pages.cpp:132
+#: ../src/actions/actions-pages.cpp:116 ../src/actions/actions-pages.cpp:148
+#: ../src/ui/contextmenu.cpp:185
+#, fuzzy
+#| msgid "Duplicate layer"
+msgid "Duplicate Page"
+msgstr "डुब्लिकेट थोरफो"
+
+#: ../src/actions/actions-pages.cpp:116
+#, fuzzy
+msgid "Duplicate the selected page"
+msgstr "सायखखानाय न'डफोरखौ खोमोर"
+
+#: ../src/actions/actions-pages.cpp:117 ../src/actions/actions-pages.cpp:149
 #, fuzzy
 msgid "Delete Page"
 msgstr "गाइड खोमोर "
 
-#: ../src/actions/actions-pages.cpp:101
+#: ../src/actions/actions-pages.cpp:117
 #, fuzzy
 msgid "Delete the selected page"
 msgstr "सायखखानाय न'डफोरखौ खोमोर"
 
-#: ../src/actions/actions-pages.cpp:102
+#: ../src/actions/actions-pages.cpp:118
 #, fuzzy
 msgid "Move Objects with Page"
 msgstr "बेसादफोरखौ नमुनाआव"
 
-#: ../src/actions/actions-pages.cpp:102
+#: ../src/actions/actions-pages.cpp:118
 #, fuzzy
 msgid "Move overlapping objects as the page is moved"
 msgstr "अननानै मोनसे बेसाद सायख। "
 
-#: ../src/actions/actions-pages.cpp:103
+#: ../src/actions/actions-pages.cpp:119
 #, fuzzy
 msgid "Move Before Previous"
 msgstr "सिगांनिखौ सायख"
 
-#: ../src/actions/actions-pages.cpp:103
+#: ../src/actions/actions-pages.cpp:119
 msgid "Move page backwards in the page order"
 msgstr ""
 
-#: ../src/actions/actions-pages.cpp:104
+#: ../src/actions/actions-pages.cpp:120
 #, fuzzy
 msgid "Move After Next"
 msgstr "जिटार म'डखौ लोरिहो"
 
-#: ../src/actions/actions-pages.cpp:104
+#: ../src/actions/actions-pages.cpp:120
 #, fuzzy
 msgid "Move page forwards in the page order"
 msgstr "बिलाइनि सिमनाजों सारि खालामनाय मोनब्रै गाइड सोरजि"
 
-#: ../src/actions/actions-pages.cpp:131
+#: ../src/actions/actions-pages.cpp:147
 #, fuzzy
 msgid "Create a new page and center view on it"
 msgstr "गोदान गुदिमुवा न'ड सोरजि "
 
-#: ../src/actions/actions-pages.cpp:132
+#: ../src/actions/actions-pages.cpp:148
+#, fuzzy
+msgid "Duplicate the selected page and center view on the duplicate"
+msgstr "गोदान गुदिमुवा न'ड सोरजि "
+
+#: ../src/actions/actions-pages.cpp:149
 msgid "Delete the selected page and center view on next page"
 msgstr ""
 
@@ -10924,7 +10948,7 @@ msgid "Anchor"
 msgstr ""
 
 #: ../src/actions/actions-selection-object.cpp:141
-#: ../src/ui/dialog/document-properties.cpp:565
+#: ../src/ui/dialog/document-properties.cpp:566
 #, fuzzy
 msgctxt "Undo"
 msgid "Resize page to fit"
@@ -12730,7 +12754,7 @@ msgid "Move guide"
 msgstr "गाइड लोरिहो "
 
 #: ../src/desktop-events.cpp:253 ../src/desktop-events.cpp:310
-#: ../src/ui/dialog/guides.cpp:147
+#: ../src/ui/dialog/guides.cpp:149
 #, fuzzy
 #| msgid "Delete guide"
 msgctxt "Undo"
@@ -13734,7 +13758,7 @@ msgstr "रोखानङै "
 
 #: ../src/extension/internal/bitmap/opacity.cpp:42
 #: ../src/ui/dialog/filter-effects-dialog.cpp:3194
-#: ../src/ui/dialog/objects.cpp:831
+#: ../src/ui/dialog/objects.cpp:833
 msgid "Opacity:"
 msgstr "रोखानङै: "
 
@@ -15184,7 +15208,7 @@ msgstr "गोरलै नुसारै "
 #: ../src/extension/internal/filter/color.h:1586
 #: ../src/extension/internal/filter/paint.h:595
 #: ../src/extension/internal/filter/paint.h:854
-#: ../src/ui/dialog/objects.cpp:832
+#: ../src/ui/dialog/objects.cpp:834
 msgid "Blend mode:"
 msgstr "गलाय-मोन्दोर म'ड: "
 
@@ -16043,7 +16067,7 @@ msgstr "बाइजो महरै सुजु..."
 #: ../src/ui/widget/dash-selector.cpp:313
 #: ../src/ui/widget/page-properties.cpp:106
 #: ../src/ui/widget/page-properties.cpp:354 ../share/ui/dialog-export.glade:90
-#: ../share/ui/toolbar-page.ui:82 ../share/extensions/color_custom.inx:3
+#: ../share/ui/toolbar-page.ui:94 ../share/extensions/color_custom.inx:3
 #: ../share/extensions/markers_strokepaint.inx:15
 #: ../share/extensions/restack.inx:19
 msgid "Custom"
@@ -16339,7 +16363,7 @@ msgid "Render"
 msgstr "होनाय "
 
 #: ../src/extension/internal/grid.cpp:205
-#: ../src/ui/dialog/document-properties.cpp:193
+#: ../src/ui/dialog/document-properties.cpp:194
 #: ../src/ui/dialog/inkscape-preferences.cpp:2299
 #: ../share/extensions/grid_cartesian.inx:66
 #: ../share/extensions/grid_isometric.inx:18
@@ -16382,7 +16406,7 @@ msgstr "अपेनडकुमेन्ट ड्रयिं आउटपु�
 #: ../src/extension/internal/pdfinput/pdf-input.cpp:167
 #: ../src/extension/internal/rvng-import-dialog.cpp:68
 #: ../src/extension/prefdialog/prefdialog.cpp:66
-#: ../src/ui/dialog/guides.cpp:297
+#: ../src/ui/dialog/guides.cpp:299
 #, fuzzy
 msgid "_OK"
 msgstr "_K:"
@@ -16396,7 +16420,7 @@ msgstr "PDF लाबोनाय सेटिंफोर "
 #: ../src/extension/prefdialog/prefdialog.cpp:65
 #: ../src/ui/desktop/document-check.cpp:49
 #: ../src/ui/dialog/calligraphic-profile-rename.cpp:51
-#: ../src/ui/dialog/guides.cpp:300 ../src/ui/dialog/layer-properties.cpp:37
+#: ../src/ui/dialog/guides.cpp:302 ../src/ui/dialog/layer-properties.cpp:37
 #: ../src/ui/dialog/lpe-fillet-chamfer-properties.cpp:16
 #: ../src/ui/dialog/lpe-powerstroke-properties.cpp:25
 #: ../src/ui/interface.cpp:82
@@ -16857,7 +16881,7 @@ msgid "Custom"
 msgstr "कास्टम "
 
 #: ../src/extension/internal/template-from-file.cpp:119
-#: ../src/ui/dialog/document-properties.cpp:889
+#: ../src/ui/dialog/document-properties.cpp:890
 #: ../share/ui/dialog-export.glade:519 ../share/ui/dialog-export.glade:821
 msgid "Filename"
 msgstr "फाइलमुं"
@@ -17605,7 +17629,7 @@ msgid "_Close"
 msgstr "बन्द खालाम "
 
 #: ../src/extension/prefdialog/prefdialog.cpp:66
-#: ../src/ui/dialog/transformation.cpp:77
+#: ../src/ui/dialog/transformation.cpp:79
 #, fuzzy
 msgid "_Apply"
 msgstr "..आव बाहाय:"
@@ -20261,8 +20285,7 @@ msgid "Enable the top and bottom deformation paths"
 msgstr "गोजौ आरो गाहायनि नाइनो गाज्रि लामाफोरखौ हाहोनाय खालाम"
 
 #: ../src/live_effects/lpe-extrude.cpp:26
-#: ../src/live_effects/lpe-roughen.cpp:58
-#: ../share/ui/object-attributes.glade:875 ../share/extensions/restack.inx:10
+#: ../src/live_effects/lpe-roughen.cpp:58 ../share/extensions/restack.inx:10
 msgid "Direction"
 msgstr "दिक"
 
@@ -21035,7 +21058,6 @@ msgstr "सिङाव मोनसे गाब होजाथाव ड्�
 
 #: ../src/live_effects/lpe-measure-segments.cpp:76
 #: ../src/ui/dialog/document-resources.cpp:925
-#: ../share/ui/object-attributes.glade:646
 #, fuzzy
 msgid "Font"
 msgstr "फन्ट"
@@ -22713,7 +22735,7 @@ msgid "Simplify just coalesce"
 msgstr "गाबखौ गोरलै खालाम"
 
 #: ../src/live_effects/lpe-sketch.cpp:34
-#: ../src/ui/dialog/object-attributes.cpp:2276
+#: ../src/ui/dialog/object-attributes.cpp:2181
 #, fuzzy
 msgid "Strokes"
 msgstr "स्ट्रकफोर: "
@@ -24115,9 +24137,9 @@ msgstr "फरा सोफादेर"
 msgid "Text in-a-shape"
 msgstr "फराखौ दाथायसिम बोहै हो"
 
-#: ../src/object/sp-text.cpp:342 ../src/ui/dialog/object-attributes.cpp:1662
-#: ../share/extensions/hershey.inx:124 ../share/extensions/lorem_ipsum.inx:19
-#: ../share/extensions/mojibake.inx:23 ../share/extensions/pdflatex.inx:27
+#: ../src/object/sp-text.cpp:342 ../share/extensions/hershey.inx:124
+#: ../share/extensions/lorem_ipsum.inx:19 ../share/extensions/mojibake.inx:23
+#: ../share/extensions/pdflatex.inx:27
 #: ../share/extensions/render_alphabetsoup.inx:12
 #: ../share/extensions/replace_font.inx:29
 #: ../share/extensions/text_braille.inx:8
@@ -24168,7 +24190,7 @@ msgid "Symbol"
 msgstr "ख्मेर दिन्थिसिनफोर"
 
 #: ../src/object/sp-use.cpp:259 ../src/ui/dialog/livepatheffect-editor.cpp:558
-#: ../src/ui/dialog/object-attributes.cpp:2107
+#: ../src/ui/dialog/object-attributes.cpp:2012
 #, fuzzy
 msgid "Clone"
 msgstr ""
@@ -24946,7 +24968,7 @@ msgid "Move horizontally"
 msgstr "समानथि महरै लोरिहो"
 
 #: ../src/selection-chemistry.cpp:2231 ../src/selection-chemistry.cpp:2276
-#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:617
+#: ../src/seltrans.cpp:486 ../src/ui/dialog/transformation.cpp:619
 #, fuzzy
 #| msgid "Move"
 msgctxt "Undo"
@@ -25303,21 +25325,21 @@ msgid_plural "; <i>%d filtered objects</i> "
 msgstr[0] "%s; <i>फिल्टार खालामबाय</i>"
 msgstr[1] "%s; <i>फिल्टार खालामबाय</i>"
 
-#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:632
+#: ../src/seltrans.cpp:488 ../src/ui/dialog/transformation.cpp:634
 #, fuzzy
 #| msgid "Scale"
 msgctxt "Undo"
 msgid "Scale"
 msgstr "जखा सु"
 
-#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:644
+#: ../src/seltrans.cpp:490 ../src/ui/dialog/transformation.cpp:646
 #, fuzzy
 #| msgid "Rotate"
 msgctxt "Undo"
 msgid "Rotate"
 msgstr "फिदिं"
 
-#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:669
+#: ../src/seltrans.cpp:492 ../src/ui/dialog/transformation.cpp:671
 #, fuzzy
 #| msgid "Skew"
 msgctxt "Undo"
@@ -25677,7 +25699,7 @@ msgstr "_आदब: "
 msgid "Si_ze"
 msgstr "महरखौ फोनांजाब हो"
 
-#: ../src/ui/contextmenu.cpp:87 ../src/ui/dialog/transformation.cpp:51
+#: ../src/ui/contextmenu.cpp:87 ../src/ui/dialog/transformation.cpp:53
 #: ../share/ui/menus.ui:181
 #, fuzzy
 msgid "_Width"
@@ -25687,7 +25709,7 @@ msgstr ""
 "#-#-#-#-#  brx.po (inkscape)  #-#-#-#-#\n"
 "गुवार:"
 
-#: ../src/ui/contextmenu.cpp:88 ../src/ui/dialog/transformation.cpp:53
+#: ../src/ui/contextmenu.cpp:88 ../src/ui/dialog/transformation.cpp:55
 #: ../share/ui/menus.ui:186
 #, fuzzy
 msgid "_Height"
@@ -25718,29 +25740,29 @@ msgstr "फोनांजाब हो"
 msgid "_New Page"
 msgstr "_बिलाइ "
 
-#: ../src/ui/contextmenu.cpp:188
+#: ../src/ui/contextmenu.cpp:189
 #, fuzzy
 msgid "_Delete Page"
 msgstr "गाइड खोमोर "
 
-#: ../src/ui/contextmenu.cpp:189
+#: ../src/ui/contextmenu.cpp:190
 msgid "Move Page _Backward"
 msgstr ""
 
-#: ../src/ui/contextmenu.cpp:190
+#: ../src/ui/contextmenu.cpp:191
 msgid "Move Page _Forward"
 msgstr ""
 
-#: ../src/ui/contextmenu.cpp:211 ../share/ui/toolbar-commands.ui:448
+#: ../src/ui/contextmenu.cpp:212 ../share/ui/toolbar-commands.ui:448
 #, fuzzy
 msgid "Document Properties..."
 msgstr "फोरमान बिलाइनि आखुथाय..."
 
-#: ../src/ui/contextmenu.cpp:218 ../share/ui/menus.ui:219
+#: ../src/ui/contextmenu.cpp:219 ../share/ui/menus.ui:219
 msgid "Duplic_ate"
 msgstr "डुप्लिकेट खालाम"
 
-#: ../src/ui/contextmenu.cpp:219
+#: ../src/ui/contextmenu.cpp:220
 #, fuzzy
 msgid "_Clone"
 msgstr ""
@@ -25749,236 +25771,236 @@ msgstr ""
 "#-#-#-#-#  brx.po (inkscape)  #-#-#-#-#\n"
 "क्लन "
 
-#: ../src/ui/contextmenu.cpp:220
+#: ../src/ui/contextmenu.cpp:221
 #: ../src/ui/dialog/calligraphic-profile-rename.cpp:55
-#: ../src/ui/dialog/guides.cpp:299 ../share/ui/menus.ui:272
+#: ../src/ui/dialog/guides.cpp:301 ../share/ui/menus.ui:272
 msgid "_Delete"
 msgstr "खोमोर"
 
-#: ../src/ui/contextmenu.cpp:226 ../share/ui/menus.ui:665
+#: ../src/ui/contextmenu.cpp:227 ../share/ui/menus.ui:665
 #: ../share/ui/menus.ui:770
 #, fuzzy
 msgid "Layers and Objects..."
 msgstr "बेसादफोर"
 
-#: ../src/ui/contextmenu.cpp:228 ../share/ui/menus.ui:782
+#: ../src/ui/contextmenu.cpp:229 ../share/ui/menus.ui:782
 msgid "_Object Properties..."
 msgstr "बेसादनि आखुथाय..."
 
-#: ../src/ui/contextmenu.cpp:231 ../share/ui/menus.ui:776
+#: ../src/ui/contextmenu.cpp:232 ../share/ui/menus.ui:776
 msgid "_Fill and Stroke..."
 msgstr "फिल आरो स्ट्रक..."
 
-#: ../src/ui/contextmenu.cpp:236 ../share/ui/menus.ui:971
+#: ../src/ui/contextmenu.cpp:237 ../share/ui/menus.ui:971
 msgid "_Trace Bitmap..."
 msgstr "बिटमेप उनसंना दिहुन..."
 
-#: ../src/ui/contextmenu.cpp:239
+#: ../src/ui/contextmenu.cpp:240
 msgid "Crop Image to Clip"
 msgstr ""
 
-#: ../src/ui/contextmenu.cpp:243
+#: ../src/ui/contextmenu.cpp:244
 #, fuzzy
 msgid "Extract Image..."
 msgstr "मुसुखाखौ बोना लाबो"
 
-#: ../src/ui/contextmenu.cpp:246
+#: ../src/ui/contextmenu.cpp:247
 #, fuzzy
 msgid "Embed Image"
 msgstr "मुसुखाफोरखौ अरजाब हो"
 
-#: ../src/ui/contextmenu.cpp:247 ../src/ui/contextmenu.cpp:253
+#: ../src/ui/contextmenu.cpp:248 ../src/ui/contextmenu.cpp:254
 msgid "Edit Externally..."
 msgstr "बाइजो महरै सुजु..."
 
-#: ../src/ui/contextmenu.cpp:258 ../share/ui/menus.ui:1112
+#: ../src/ui/contextmenu.cpp:259 ../share/ui/menus.ui:1112
 msgid "_Text and Font..."
 msgstr "फरा आपो फन्ट"
 
-#: ../src/ui/contextmenu.cpp:259 ../share/ui/menus.ui:1171
+#: ../src/ui/contextmenu.cpp:260 ../share/ui/menus.ui:1171
 msgid "Check Spellin_g..."
 msgstr "बानान आनजाद खालाम"
 
-#: ../src/ui/contextmenu.cpp:269 ../share/ui/menus.ui:292
+#: ../src/ui/contextmenu.cpp:270 ../share/ui/menus.ui:292
 #, fuzzy
 msgid "Fill _and Stroke"
 msgstr "फिल आरो स्ट्रक..."
 
-#: ../src/ui/contextmenu.cpp:270 ../share/ui/menus.ui:297
+#: ../src/ui/contextmenu.cpp:271 ../share/ui/menus.ui:297
 #, fuzzy
 msgid "_Fill Color"
 msgstr "फिल गाब"
 
-#: ../src/ui/contextmenu.cpp:271 ../share/ui/menus.ui:302
+#: ../src/ui/contextmenu.cpp:272 ../share/ui/menus.ui:302
 #, fuzzy
 msgid "_Stroke Color"
 msgstr "स्ट्रक गाब "
 
-#: ../src/ui/contextmenu.cpp:272 ../share/ui/menus.ui:307
+#: ../src/ui/contextmenu.cpp:273 ../share/ui/menus.ui:307
 #, fuzzy
 msgid "Stroke St_yle"
 msgstr "स्ट्रकनि आदब "
 
-#: ../src/ui/contextmenu.cpp:273 ../share/ui/menus.ui:312
+#: ../src/ui/contextmenu.cpp:274 ../share/ui/menus.ui:312
 #, fuzzy
 msgid "_Object Type"
 msgstr "बेसादनि रोखोम:"
 
-#: ../src/ui/contextmenu.cpp:274 ../share/ui/menus.ui:289
+#: ../src/ui/contextmenu.cpp:275 ../share/ui/menus.ui:289
 #, fuzzy
 msgid "Select Sa_me"
 msgstr "बिलाइ सायख: "
 
-#: ../src/ui/contextmenu.cpp:279
+#: ../src/ui/contextmenu.cpp:280
 msgid "_Move to Layer..."
 msgstr ""
 
-#: ../src/ui/contextmenu.cpp:280
+#: ../src/ui/contextmenu.cpp:281
 #, fuzzy
 msgid "Create Anchor (Hyperlink)"
 msgstr "लिंक सोरजि"
 
-#: ../src/ui/contextmenu.cpp:281 ../share/ui/menus.ui:802
+#: ../src/ui/contextmenu.cpp:282 ../share/ui/menus.ui:802
 msgid "_Group"
 msgstr "हानजा "
 
-#: ../src/ui/contextmenu.cpp:283 ../share/ui/menus.ui:807
+#: ../src/ui/contextmenu.cpp:284 ../share/ui/menus.ui:807
 msgid "_Ungroup"
 msgstr "हानजागैयै"
 
-#: ../src/ui/contextmenu.cpp:284
+#: ../src/ui/contextmenu.cpp:285
 #, fuzzy
 msgid "Enter Group %1"
 msgstr "#%s हानजा हाबहो "
 
-#: ../src/ui/contextmenu.cpp:288
+#: ../src/ui/contextmenu.cpp:289
 #, fuzzy
 msgid "Group to Layer"
 msgstr "डुब्लिकेट थोरफो"
 
-#: ../src/ui/contextmenu.cpp:294
+#: ../src/ui/contextmenu.cpp:295
 #, fuzzy
 msgid "_Pop Selection out of Group"
 msgstr "सायखनायखौ हानजा होनना सानना ला:"
 
-#: ../src/ui/contextmenu.cpp:301
+#: ../src/ui/contextmenu.cpp:302
 #, fuzzy
 msgid "Set Cl_ip"
 msgstr "क्लिप फज"
 
-#: ../src/ui/contextmenu.cpp:304
+#: ../src/ui/contextmenu.cpp:305
 msgid "Release C_lip"
 msgstr "क्लिप हगार"
 
-#: ../src/ui/contextmenu.cpp:306 ../share/ui/menus.ui:834
+#: ../src/ui/contextmenu.cpp:307 ../share/ui/menus.ui:834
 #, fuzzy
 msgid "Set Clip G_roup"
 msgstr "क्लनखौ सोरजि"
 
-#: ../src/ui/contextmenu.cpp:309
+#: ../src/ui/contextmenu.cpp:310
 msgid "Set Mask"
 msgstr "मास्क फज"
 
-#: ../src/ui/contextmenu.cpp:312
+#: ../src/ui/contextmenu.cpp:313
 msgid "Release Mask"
 msgstr "मास्क हगार"
 
-#: ../src/ui/contextmenu.cpp:318
+#: ../src/ui/contextmenu.cpp:319
 #, fuzzy
 msgid "Hide Selected Objects"
 msgstr "सायखखानाय बेसादफोरखौ डुप्लिकेट खालाम"
 
-#: ../src/ui/contextmenu.cpp:319
+#: ../src/ui/contextmenu.cpp:320
 #, fuzzy
 msgid "Lock Selected Objects"
 msgstr "सायखखानाय बेसादफोरखौ हानजा खालाम"
 
-#: ../src/ui/contextmenu.cpp:325
+#: ../src/ui/contextmenu.cpp:326
 msgid "_Open Link in Browser"
 msgstr ""
 
-#: ../src/ui/contextmenu.cpp:326
+#: ../src/ui/contextmenu.cpp:327
 msgid "_Remove Link"
 msgstr "लिंकखौ बोखार"
 
-#: ../src/ui/contextmenu.cpp:335
+#: ../src/ui/contextmenu.cpp:336
 #, fuzzy
 msgid "Unhide Objects Below Cursor"
 msgstr "बेसादखौ दिन्थि "
 
-#: ../src/ui/contextmenu.cpp:338
+#: ../src/ui/contextmenu.cpp:339
 #, fuzzy
 msgid "Unlock Objects Below Cursor"
 msgstr "बेसादखौ आनलक खालाम "
 
-#: ../src/ui/contextmenu.cpp:345 ../share/ui/menus.ui:673
+#: ../src/ui/contextmenu.cpp:346 ../share/ui/menus.ui:673
 msgid "_Add Layer..."
 msgstr "थोरफो दाजाबदेर..."
 
-#: ../src/ui/contextmenu.cpp:346
+#: ../src/ui/contextmenu.cpp:347
 #, fuzzy
 msgid "D_uplicate Layer"
 msgstr "डुब्लिकेट थोरफो"
 
-#: ../src/ui/contextmenu.cpp:347
+#: ../src/ui/contextmenu.cpp:348
 #, fuzzy
 msgid "_Delete Layer"
 msgstr "थोरफोखौ खोमोर "
 
-#: ../src/ui/contextmenu.cpp:348 ../share/ui/menus.ui:678
+#: ../src/ui/contextmenu.cpp:349 ../share/ui/menus.ui:678
 msgid "Re_name Layer..."
 msgstr "थोरफोखौ फिन मुं हो..."
 
-#: ../src/ui/contextmenu.cpp:349
+#: ../src/ui/contextmenu.cpp:350
 #, fuzzy
 msgid "Layer to _Group"
 msgstr "थोरफोआ गोजौयाव"
 
-#: ../src/ui/contextmenu.cpp:353 ../share/ui/menus.ui:735
+#: ../src/ui/contextmenu.cpp:354 ../share/ui/menus.ui:735
 msgid "_Raise Layer"
 msgstr "थोरफोखौ बोखां"
 
-#: ../src/ui/contextmenu.cpp:354 ../share/ui/menus.ui:741
+#: ../src/ui/contextmenu.cpp:355 ../share/ui/menus.ui:741
 msgid "_Lower Layer"
 msgstr "थोरफोखौ गाहायाव लाबो"
 
-#: ../src/ui/contextmenu.cpp:358
+#: ../src/ui/contextmenu.cpp:359
 #, fuzzy
 msgid "_Hide/Show Other Layers"
 msgstr "गुबुन थोरफोखौ दिन्थि/दोनखोमा"
 
-#: ../src/ui/contextmenu.cpp:359
+#: ../src/ui/contextmenu.cpp:360
 #, fuzzy
 msgid "_Hide All Layers"
 msgstr "थोरफो दोनखोमा "
 
-#: ../src/ui/contextmenu.cpp:360
+#: ../src/ui/contextmenu.cpp:361
 #, fuzzy
 msgid "_Show All Layers"
 msgstr "गासै थोरफोआव सायख"
 
-#: ../src/ui/contextmenu.cpp:364
+#: ../src/ui/contextmenu.cpp:365
 #, fuzzy
 msgid "_Lock/Unlock Other Layers"
 msgstr "थोरफोखौ आनलक खालाम "
 
-#: ../src/ui/contextmenu.cpp:365
+#: ../src/ui/contextmenu.cpp:366
 #, fuzzy
 msgid "_Lock All Layers"
 msgstr "थोरफोखौ लक खालाम "
 
-#: ../src/ui/contextmenu.cpp:366
+#: ../src/ui/contextmenu.cpp:367
 #, fuzzy
 msgid "_Unlock All Layers"
 msgstr "थोरफोखौ आनलक खालाम "
 
-#: ../src/ui/contextmenu.cpp:414
+#: ../src/ui/contextmenu.cpp:415
 #, fuzzy
 msgctxt "Undo"
 msgid "Unhid objects"
 msgstr "बेसादखौ दिन्थि "
 
-#: ../src/ui/contextmenu.cpp:414
+#: ../src/ui/contextmenu.cpp:415
 #, fuzzy
 msgctxt "Undo"
 msgid "Unlocked objects"
@@ -27225,371 +27247,371 @@ msgstr "लामाखौ बन्द खालाम गासिनो द�
 msgid "Dialog Window"
 msgstr "डुप्लिकेट उइन्ड'"
 
-#: ../src/ui/dialog/document-properties.cpp:134
+#: ../src/ui/dialog/document-properties.cpp:135
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1451
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1567
 #, fuzzy
 msgid "_Remove"
 msgstr "गैया खालाम "
 
-#: ../src/ui/dialog/document-properties.cpp:172
+#: ../src/ui/dialog/document-properties.cpp:173
 msgid "Show _guides"
 msgstr "गाइडफोर _दिन्थि "
 
-#: ../src/ui/dialog/document-properties.cpp:172
+#: ../src/ui/dialog/document-properties.cpp:173
 msgid "Show or hide guides"
 msgstr "गाइडफोर दिन्थि एबा दोनखोमा "
 
-#: ../src/ui/dialog/document-properties.cpp:173
+#: ../src/ui/dialog/document-properties.cpp:174
 #, fuzzy
 msgid "Lock all guides"
 msgstr "थोरफोखौ लक खालाम "
 
-#: ../src/ui/dialog/document-properties.cpp:174
+#: ../src/ui/dialog/document-properties.cpp:175
 msgid "Guide co_lor:"
 msgstr "गाइडनि गाब:"
 
-#: ../src/ui/dialog/document-properties.cpp:174
+#: ../src/ui/dialog/document-properties.cpp:175
 msgid "Guideline color"
 msgstr "गाइडलाइन गाब"
 
-#: ../src/ui/dialog/document-properties.cpp:174
+#: ../src/ui/dialog/document-properties.cpp:175
 msgid "Color of guidelines"
 msgstr "गाइडलाइनफोरनि गाब"
 
-#: ../src/ui/dialog/document-properties.cpp:175
+#: ../src/ui/dialog/document-properties.cpp:176
 msgid "_Highlight color:"
 msgstr "हाइलाइट गाब:"
 
-#: ../src/ui/dialog/document-properties.cpp:175
+#: ../src/ui/dialog/document-properties.cpp:176
 msgid "Highlighted guideline color"
 msgstr "हाइलाइट खालामनाय गाइडलाइननि गाब "
 
-#: ../src/ui/dialog/document-properties.cpp:176
+#: ../src/ui/dialog/document-properties.cpp:177
 msgid "Color of a guideline when it is under mouse"
 msgstr "गाइडलाइननि गाब जेब्ला बेयो माउसनि सिङाव थायो"
 
-#: ../src/ui/dialog/document-properties.cpp:177
+#: ../src/ui/dialog/document-properties.cpp:178
 #, fuzzy
 msgid "Create guides around the current page"
 msgstr "बिलाइनि सोरगिदिं गाइडफोर"
 
-#: ../src/ui/dialog/document-properties.cpp:178
+#: ../src/ui/dialog/document-properties.cpp:179
 #, fuzzy
 msgid "Delete all guides"
 msgstr "गाइड खोमोर "
 
-#: ../src/ui/dialog/document-properties.cpp:191
+#: ../src/ui/dialog/document-properties.cpp:192
 #: ../share/ui/page-properties.glade:684
 #, fuzzy
 msgid "Display"
 msgstr "दिन्थिफुंनाय म'ड"
 
-#: ../src/ui/dialog/document-properties.cpp:192 ../share/ui/toolbar-snap.ui:781
+#: ../src/ui/dialog/document-properties.cpp:193 ../share/ui/toolbar-snap.ui:781
 msgid "Guides"
 msgstr "गाइडफोर "
 
-#: ../src/ui/dialog/document-properties.cpp:195
+#: ../src/ui/dialog/document-properties.cpp:196
 msgid "Scripting"
 msgstr "स्क्रिप्टिं"
 
-#: ../src/ui/dialog/document-properties.cpp:196
+#: ../src/ui/dialog/document-properties.cpp:197
 #: ../src/ui/dialog/document-resources.cpp:942
 #: ../share/ui/dialog-document-resources.glade:67
 msgid "Metadata"
 msgstr "मेटाडाटा"
 
-#: ../src/ui/dialog/document-properties.cpp:197
+#: ../src/ui/dialog/document-properties.cpp:198
 #: ../src/ui/dialog/document-resources.cpp:941
 #: ../share/ui/inkscape-about.glade:189
 msgid "License"
 msgstr "लाइसेन्स"
 
-#: ../src/ui/dialog/document-properties.cpp:311
-#: ../src/ui/toolbar/page-toolbar.cpp:389
+#: ../src/ui/dialog/document-properties.cpp:312
+#: ../src/ui/toolbar/page-toolbar.cpp:390
 #, fuzzy
 #| msgid "Set page size"
 msgctxt "Undo"
 msgid "Set page size"
 msgstr "बिलाइनि महर फज "
 
-#: ../src/ui/dialog/document-properties.cpp:322
+#: ../src/ui/dialog/document-properties.cpp:323
 #, fuzzy
 msgctxt "Undo"
 msgid "Set viewbox position"
 msgstr "लेआउट बेबस्था:"
 
-#: ../src/ui/dialog/document-properties.cpp:334
+#: ../src/ui/dialog/document-properties.cpp:335
 #, fuzzy
 msgctxt "Undo"
 msgid "Set viewbox size"
 msgstr "बिलाइनि महर फज "
 
-#: ../src/ui/dialog/document-properties.cpp:386
+#: ../src/ui/dialog/document-properties.cpp:387
 #, fuzzy
 msgctxt "Undo"
 msgid "Set page scale"
 msgstr "बिलाइनि महर फज "
 
-#: ../src/ui/dialog/document-properties.cpp:466
+#: ../src/ui/dialog/document-properties.cpp:467
 #, fuzzy
 msgctxt "Undo"
 msgid "Desk color"
 msgstr "गोदान गाब"
 
-#: ../src/ui/dialog/document-properties.cpp:469
+#: ../src/ui/dialog/document-properties.cpp:470
 #, fuzzy
 #| msgid "Background color"
 msgctxt "Undo"
 msgid "Background color"
 msgstr "सावगारिनि उनथिं थानाय गाब "
 
-#: ../src/ui/dialog/document-properties.cpp:472
+#: ../src/ui/dialog/document-properties.cpp:473
 #, fuzzy
 msgctxt "Undo"
 msgid "Border color"
 msgstr "सिमनानि गाब: "
 
-#: ../src/ui/dialog/document-properties.cpp:515
+#: ../src/ui/dialog/document-properties.cpp:516
 #, fuzzy
 msgctxt "Undo"
 msgid "Toggle checkerboard"
 msgstr "चेकारबर्ड "
 
-#: ../src/ui/dialog/document-properties.cpp:518
+#: ../src/ui/dialog/document-properties.cpp:519
 #, fuzzy
 msgctxt "Undo"
 msgid "Toggle page border"
 msgstr "बिलाइनि रुगुं "
 
-#: ../src/ui/dialog/document-properties.cpp:521
+#: ../src/ui/dialog/document-properties.cpp:522
 #, fuzzy
 msgctxt "Undo"
 msgid "Toggle border on top"
 msgstr "बिलाइनि रुगुंनि गाब "
 
-#: ../src/ui/dialog/document-properties.cpp:524
+#: ../src/ui/dialog/document-properties.cpp:525
 #, fuzzy
 msgctxt "Undo"
 msgid "Toggle page shadow"
 msgstr "थोरफोखौ मोनसेल' टग्गल खालाम"
 
-#: ../src/ui/dialog/document-properties.cpp:527
+#: ../src/ui/dialog/document-properties.cpp:528
 #, fuzzy
 msgctxt "Undo"
 msgid "Toggle anti-aliasing"
 msgstr "एन्टिएलियासिंखौ नकल खालाम "
 
-#: ../src/ui/dialog/document-properties.cpp:530
+#: ../src/ui/dialog/document-properties.cpp:531
 #, fuzzy
 msgctxt "Undo"
 msgid "Toggle clip to page mode"
 msgstr "बिलाइनि सिमनाआव स्नेप खालाम"
 
-#: ../src/ui/dialog/document-properties.cpp:533
+#: ../src/ui/dialog/document-properties.cpp:534
 #, fuzzy
 msgctxt "Undo"
 msgid "Toggle page label style"
 msgstr "फारसे खेंख्रा हांखो/खेंसालिया आदबखौ टग्गल खालाम"
 
-#: ../src/ui/dialog/document-properties.cpp:536
+#: ../src/ui/dialog/document-properties.cpp:537
 msgctxt "Undo"
 msgid "Toggle system coordinate Y axis orientation"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:539
+#: ../src/ui/dialog/document-properties.cpp:540
 msgctxt "Undo"
 msgid "Toggle system coordinate origin correction"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:574
+#: ../src/ui/dialog/document-properties.cpp:575
 msgid "<b>Guides</b>"
 msgstr "<b>गाइडफोर</b> "
 
-#: ../src/ui/dialog/document-properties.cpp:687
+#: ../src/ui/dialog/document-properties.cpp:688
 #, fuzzy
 #| msgid "Link Color Profile"
 msgctxt "Undo"
 msgid "Link Color Profile"
 msgstr "गाबनि प्रफाइलखौ लिंक खालाम"
 
-#: ../src/ui/dialog/document-properties.cpp:737
+#: ../src/ui/dialog/document-properties.cpp:738
 #, fuzzy
 #| msgid "Remove linked color profile"
 msgctxt "Undo"
 msgid "Remove linked color profile"
 msgstr "लिंकगोनां गाबनि प्रफाइलफोरखौ बोखार"
 
-#: ../src/ui/dialog/document-properties.cpp:755
+#: ../src/ui/dialog/document-properties.cpp:756
 msgid "<b>Linked Color Profiles:</b>"
 msgstr "<b>लिंकगोनां गाबनि प्रफाइलफोर:</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:757
+#: ../src/ui/dialog/document-properties.cpp:758
 msgid "<b>Available Color Profiles:</b>"
 msgstr "<b>थाखानाय गाबनि प्रफाइलफोर:</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:759
+#: ../src/ui/dialog/document-properties.cpp:760
 #, fuzzy
 msgid "Unlink Profile"
 msgstr "लिंक प्रफाइल"
 
-#: ../src/ui/dialog/document-properties.cpp:811
+#: ../src/ui/dialog/document-properties.cpp:812
 msgid "Profile Name"
 msgstr "प्रफाइल मुं"
 
-#: ../src/ui/dialog/document-properties.cpp:834
+#: ../src/ui/dialog/document-properties.cpp:835
 #, fuzzy
 msgid "External scripts"
 msgstr "बाइजोआरि स्क्रिप्ट दाजाबदेर..."
 
-#: ../src/ui/dialog/document-properties.cpp:835
+#: ../src/ui/dialog/document-properties.cpp:836
 #, fuzzy
 msgid "Embedded scripts"
 msgstr "स्क्रिप्टखौ बोखार"
 
-#: ../src/ui/dialog/document-properties.cpp:839
+#: ../src/ui/dialog/document-properties.cpp:840
 msgid "<b>External script files:</b>"
 msgstr "<b>बाइजोआरि स्क्रिप्त फाइलफोर:</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:841
+#: ../src/ui/dialog/document-properties.cpp:842
 msgid "Add the current file name or browse for a file"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:844
-#: ../src/ui/dialog/document-properties.cpp:900
+#: ../src/ui/dialog/document-properties.cpp:845
+#: ../src/ui/dialog/document-properties.cpp:901
 msgid "Remove"
 msgstr "गैया खालाम "
 
-#: ../src/ui/dialog/document-properties.cpp:895
+#: ../src/ui/dialog/document-properties.cpp:896
 #, fuzzy
 msgid "<b>Embedded script files:</b>"
 msgstr "<b>बाइजोआरि स्क्रिप्त फाइलफोर:</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:939
+#: ../src/ui/dialog/document-properties.cpp:940
 #, fuzzy
 msgid "Script ID"
 msgstr "स्क्रिप्त:"
 
-#: ../src/ui/dialog/document-properties.cpp:945
+#: ../src/ui/dialog/document-properties.cpp:946
 #, fuzzy
 msgid "<b>Content:</b>"
 msgstr "<b>दिन्थिना होग्रा:</b> "
 
-#: ../src/ui/dialog/document-properties.cpp:1009
+#: ../src/ui/dialog/document-properties.cpp:1010
 msgid "<b>Dublin Core Entities</b>"
 msgstr "<b>डुब्लिन गाहाय सिनायथिफोर</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:1037
+#: ../src/ui/dialog/document-properties.cpp:1038
 #, fuzzy
 msgid "_Save as default"
 msgstr "डिफल्ट महरै फज "
 
-#: ../src/ui/dialog/document-properties.cpp:1038
+#: ../src/ui/dialog/document-properties.cpp:1039
 msgid "Save this metadata as the default metadata"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1039
+#: ../src/ui/dialog/document-properties.cpp:1040
 #, fuzzy
 msgid "Use _default"
 msgstr "सिस्टेम डिफल्ट"
 
-#: ../src/ui/dialog/document-properties.cpp:1040
+#: ../src/ui/dialog/document-properties.cpp:1041
 msgid "Use the previously saved default metadata here"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1054
+#: ../src/ui/dialog/document-properties.cpp:1055
 msgid "<b>License</b>"
 msgstr "<b>लाइसेन्स</b>"
 
-#: ../src/ui/dialog/document-properties.cpp:1089
+#: ../src/ui/dialog/document-properties.cpp:1090
 #, fuzzy
 #| msgid "Add external script..."
 msgctxt "Undo"
 msgid "Add external script..."
 msgstr "बाइजोआरि स्क्रिप्ट दाजाबदेर..."
 
-#: ../src/ui/dialog/document-properties.cpp:1103
+#: ../src/ui/dialog/document-properties.cpp:1104
 #, fuzzy
 msgid "JavaScript Files"
 msgstr "स्क्रिप्त:"
 
-#: ../src/ui/dialog/document-properties.cpp:1107
+#: ../src/ui/dialog/document-properties.cpp:1108
 #, fuzzy
 msgid "Select a script to load"
 msgstr "गासै बेसाद एबा गासै न'डखौ सायख"
 
-#: ../src/ui/dialog/document-properties.cpp:1130
+#: ../src/ui/dialog/document-properties.cpp:1131
 #, fuzzy
 msgctxt "Undo"
 msgid "Add embedded script..."
 msgstr "बाइजोआरि स्क्रिप्ट दाजाबदेर..."
 
-#: ../src/ui/dialog/document-properties.cpp:1162
+#: ../src/ui/dialog/document-properties.cpp:1163
 #, fuzzy
 #| msgid "Remove external script"
 msgctxt "Undo"
 msgid "Remove external script"
 msgstr "बाइजोआरि स्क्रिप्टखौ बोखार"
 
-#: ../src/ui/dialog/document-properties.cpp:1190
+#: ../src/ui/dialog/document-properties.cpp:1191
 #, fuzzy
 msgctxt "Undo"
 msgid "Remove embedded script"
 msgstr "स्क्रिप्टखौ बोखार"
 
-#: ../src/ui/dialog/document-properties.cpp:1287
+#: ../src/ui/dialog/document-properties.cpp:1288
 #, fuzzy
 msgctxt "Undo"
 msgid "Edit embedded script"
 msgstr "स्क्रिप्टखौ बोखार"
 
-#: ../src/ui/dialog/document-properties.cpp:1399
+#: ../src/ui/dialog/document-properties.cpp:1400
 #, fuzzy
 #| msgid "Save Grid"
 msgid "New Grid"
 msgstr "ग्रिडखौ थिना दोन "
 
-#: ../src/ui/dialog/document-properties.cpp:1410
+#: ../src/ui/dialog/document-properties.cpp:1411
 #, fuzzy
 #| msgid "there was no name defined for it."
 msgid "There are no grids defined."
 msgstr "बेनि थाखाय जेबो मुं थि खालामनाय गैयामोन। "
 
-#: ../src/ui/dialog/document-properties.cpp:1624
+#: ../src/ui/dialog/document-properties.cpp:1625
 #, fuzzy
 #| msgid "Create new grid"
 msgctxt "Undo"
 msgid "Create new grid"
 msgstr "गोदान ग्रिड सोरजि "
 
-#: ../src/ui/dialog/document-properties.cpp:1659
+#: ../src/ui/dialog/document-properties.cpp:1660
 #, fuzzy
 msgctxt "Grid"
 msgid "Rectangular"
 msgstr "आयत दब्लाइआरि ग्रिड "
 
-#: ../src/ui/dialog/document-properties.cpp:1660
+#: ../src/ui/dialog/document-properties.cpp:1661
 #, fuzzy
 msgctxt "Grid"
 msgid "Axonometric"
 msgstr "एक्स'न'मेट्रिक ग्रिड "
 
-#: ../src/ui/dialog/document-properties.cpp:1661
+#: ../src/ui/dialog/document-properties.cpp:1662
 msgctxt "Grid"
 msgid "Modular"
 msgstr ""
 
 #
 # File: ../src/display/canvas-grid.cpp, line: 306
-#: ../src/ui/dialog/document-properties.cpp:1686
+#: ../src/ui/dialog/document-properties.cpp:1687
 msgid "Makes the grid available for working with on the canvas."
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1690
+#: ../src/ui/dialog/document-properties.cpp:1691
 msgid "Snap to visible _grid lines only"
 msgstr "खालि नुथाव ग्रिड सारिखौ स्नेप खालाम "
 
-#: ../src/ui/dialog/document-properties.cpp:1691
+#: ../src/ui/dialog/document-properties.cpp:1692
 msgid ""
 "When zoomed out, not all grid lines will be displayed. Only the visible ones "
 "will be snapped to"
@@ -27597,7 +27619,7 @@ msgstr ""
 "फिसायै जुम खालामनायाव, गासै ग्रिड सारिखौ दिन्थिफुंनाय जानाय नङा। खालि नुथाव ग्रिडखौल' "
 "स्नेप खालामनाय जागोन। "
 
-#: ../src/ui/dialog/document-properties.cpp:1695
+#: ../src/ui/dialog/document-properties.cpp:1696
 msgid ""
 "Determines whether the grid is displayed or not. Objects are still snapped "
 "to invisible grids."
@@ -27605,25 +27627,25 @@ msgstr ""
 "ग्रिडखौ दिन्थिफुंनांगौ ना नाङा थि खालामो। बेसादफोरखौ दासिमबो नुनोहायै ग्रिडफोरखौ स्नेप "
 "खालामनाय जायो। "
 
-#: ../src/ui/dialog/document-properties.cpp:1711
+#: ../src/ui/dialog/document-properties.cpp:1712
 msgid "_Show dots instead of lines"
 msgstr "सारिनि सोलायै डटफोरखौ दिन्थि "
 
-#: ../src/ui/dialog/document-properties.cpp:1711
+#: ../src/ui/dialog/document-properties.cpp:1712
 msgid "If set, displays dots at gridpoints instead of gridlines"
 msgstr "फजनायब्ला, डटफोरखौ ग्रिडसारिनि बादै ग्रिड बिन्दोफोराव दिन्थि "
 
-#: ../src/ui/dialog/document-properties.cpp:1715
+#: ../src/ui/dialog/document-properties.cpp:1716
 #, fuzzy
 msgid "Align to page:"
 msgstr "गोजौ रुगुंखौ सारि खालाम"
 
-#: ../src/ui/dialog/document-properties.cpp:1726
+#: ../src/ui/dialog/document-properties.cpp:1727
 #, fuzzy
 msgid "Set angle from aspect ratio:"
 msgstr "..आव मुसुखाखौ बोबोनाय जाबाय: %s "
 
-#: ../src/ui/dialog/document-properties.cpp:1736
+#: ../src/ui/dialog/document-properties.cpp:1737
 #: ../share/ui/object-properties.ui:94
 msgid "Set"
 msgstr "फज "
@@ -27631,256 +27653,256 @@ msgstr "फज "
 #. TRANSLATORS: Axonometric grid looks like a pattern of parallelograms. Their width to height proportions
 #. can be manipulated by changing angles in the axonometric grid. This DX/DY ratio does just that.
 #. Pressing "Set" button will calculate grid angles to produce parallelograms with requested widh to height ratio.
-#: ../src/ui/dialog/document-properties.cpp:1743
+#: ../src/ui/dialog/document-properties.cpp:1744
 msgid ""
 "Automatically calculate angles from width to height ratio\n"
 "of a single grid parallelogram"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1778
+#: ../src/ui/dialog/document-properties.cpp:1779
 msgid "Grid _units:"
 msgstr "सानगुदिफोरखौ महर सोलाय "
 
-#: ../src/ui/dialog/document-properties.cpp:1780
+#: ../src/ui/dialog/document-properties.cpp:1781
 msgid "_Origin X:"
 msgstr "_गुबै X: "
 
-#: ../src/ui/dialog/document-properties.cpp:1780
+#: ../src/ui/dialog/document-properties.cpp:1781
 #: ../src/ui/dialog/inkscape-preferences.cpp:2219
 #: ../src/ui/dialog/inkscape-preferences.cpp:2234
 #: ../src/ui/dialog/inkscape-preferences.cpp:2266
 msgid "X coordinate of grid origin"
 msgstr "ग्रिड गुबैनि X क'अर्डिनेट "
 
-#: ../src/ui/dialog/document-properties.cpp:1783
+#: ../src/ui/dialog/document-properties.cpp:1784
 msgid "O_rigin Y:"
 msgstr "_गुबै Y: "
 
-#: ../src/ui/dialog/document-properties.cpp:1783
+#: ../src/ui/dialog/document-properties.cpp:1784
 #: ../src/ui/dialog/inkscape-preferences.cpp:2220
 #: ../src/ui/dialog/inkscape-preferences.cpp:2235
 #: ../src/ui/dialog/inkscape-preferences.cpp:2267
 msgid "Y coordinate of grid origin"
 msgstr "ग्रिड गुबैनि Y क'अर्डिनेट "
 
-#: ../src/ui/dialog/document-properties.cpp:1786
-#: ../src/ui/dialog/document-properties.cpp:2046
+#: ../src/ui/dialog/document-properties.cpp:1787
+#: ../src/ui/dialog/document-properties.cpp:2058
 #: ../src/ui/dialog/inkscape-preferences.cpp:2221
 msgid "Distance between vertical grid lines"
 msgstr "थोंगोर ग्रिड सारिफोरनि गेजेराव थानाय गोजान "
 
-#: ../src/ui/dialog/document-properties.cpp:1789
-#: ../src/ui/dialog/document-properties.cpp:2048
+#: ../src/ui/dialog/document-properties.cpp:1790
+#: ../src/ui/dialog/document-properties.cpp:2060
 #: ../src/ui/dialog/inkscape-preferences.cpp:2222
 msgid "Distance between horizontal grid lines"
 msgstr "समानथि ग्रिड सारिफोरनि गेजेराव थानाय गोजान "
 
-#: ../src/ui/dialog/document-properties.cpp:1793
+#: ../src/ui/dialog/document-properties.cpp:1794
 msgid "Gap _X:"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1793
+#: ../src/ui/dialog/document-properties.cpp:1794
 #: ../src/ui/dialog/inkscape-preferences.cpp:2270
 #, fuzzy
 msgid "Horizontal distance between blocks"
 msgstr "खाम्फाफोरनि गेजेराव थानाय समानथि स्पेन होनाय (px सानगुदि)"
 
-#: ../src/ui/dialog/document-properties.cpp:1796
+#: ../src/ui/dialog/document-properties.cpp:1797
 msgid "Gap _Y:"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1796
+#: ../src/ui/dialog/document-properties.cpp:1797
 #: ../src/ui/dialog/inkscape-preferences.cpp:2271
 #, fuzzy
 msgid "Vertical distance between blocks"
 msgstr "सारिफोरनि गेजेराव थानाय थोंगोर स्पेन होनाय (px सानगुदि)"
 
-#: ../src/ui/dialog/document-properties.cpp:1799
+#: ../src/ui/dialog/document-properties.cpp:1800
 #, fuzzy
 #| msgid "_Origin X:"
 msgid "_Margin X:"
 msgstr "_गुबै X: "
 
-#: ../src/ui/dialog/document-properties.cpp:1799
+#: ../src/ui/dialog/document-properties.cpp:1800
 #: ../src/ui/dialog/inkscape-preferences.cpp:2272
 #, fuzzy
 #| msgid "Right margin"
 msgid "Right and left margins"
 msgstr "आगदा रुगुं"
 
-#: ../src/ui/dialog/document-properties.cpp:1802
+#: ../src/ui/dialog/document-properties.cpp:1803
 #, fuzzy
 #| msgid "O_rigin Y:"
 msgid "M_argin Y:"
 msgstr "_गुबै Y: "
 
-#: ../src/ui/dialog/document-properties.cpp:1802
+#: ../src/ui/dialog/document-properties.cpp:1803
 #: ../src/ui/dialog/inkscape-preferences.cpp:2273
 #, fuzzy
 #| msgid "Bottom margin"
 msgid "Top and bottom margins"
 msgstr "गाहायनि रुगुं"
 
-#: ../src/ui/dialog/document-properties.cpp:1806
+#: ../src/ui/dialog/document-properties.cpp:1807
 #, fuzzy
 #| msgid "Angle X:"
 msgid "An_gle of X:"
 msgstr "ख'ना X: "
 
-#: ../src/ui/dialog/document-properties.cpp:1806
+#: ../src/ui/dialog/document-properties.cpp:1807
 #: ../src/ui/dialog/inkscape-preferences.cpp:2242
 #, fuzzy
 #| msgid "Angle of PLs in X direction"
 msgid "Angle of x-axis relative to horizontal direction"
 msgstr "X दिकआव PLफोरनि ख'ना"
 
-#: ../src/ui/dialog/document-properties.cpp:1808
+#: ../src/ui/dialog/document-properties.cpp:1809
 #, fuzzy
 #| msgid "Angle Z:"
 msgid "Ang_le of Z:"
 msgstr "ख'ना Z: "
 
-#: ../src/ui/dialog/document-properties.cpp:1808
+#: ../src/ui/dialog/document-properties.cpp:1809
 #: ../src/ui/dialog/inkscape-preferences.cpp:2244
 #, fuzzy
 #| msgid "Angle of PLs in X direction"
 msgid "Angle of z-axis relative to horizontal direction"
 msgstr "X दिकआव PLफोरनि ख'ना"
 
-#: ../src/ui/dialog/document-properties.cpp:1810
+#: ../src/ui/dialog/document-properties.cpp:1811
 #: ../src/ui/dialog/inkscape-preferences.cpp:2246
 msgid ""
 "If set, y-axis will be vertical. Otherwise, it will be calculated from x and "
 "z angles."
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1813
+#: ../src/ui/dialog/document-properties.cpp:1814
 #, fuzzy
 #| msgid "Grid line color:"
 msgid "Grid color"
 msgstr "ग्रिड लाइन गाब:"
 
-#: ../src/ui/dialog/document-properties.cpp:1814
+#: ../src/ui/dialog/document-properties.cpp:1815
 #, fuzzy
 msgid "Color of the grid lines"
 msgstr "ग्रिड सारिनि गाब "
 
-#: ../src/ui/dialog/document-properties.cpp:1828
+#: ../src/ui/dialog/document-properties.cpp:1829
 #, fuzzy
 #| msgid "Major grid line every:"
 msgid "Major grid line e_very:"
 msgstr "गाहाय ग्रिड लाइन मोनफ्रोम:"
 
-#: ../src/ui/dialog/document-properties.cpp:1828
+#: ../src/ui/dialog/document-properties.cpp:1829
 #, fuzzy
 #| msgid "Number of slides"
 msgid "Number of lines"
 msgstr "स्लाइडफोरनि अनजिमा"
 
-#: ../src/ui/dialog/document-properties.cpp:1832
+#: ../src/ui/dialog/document-properties.cpp:1833
 #, fuzzy
 msgctxt "Undo"
 msgid "Change grid units"
 msgstr "ग्रेडियेन्ट थाथ'नाय अफसेटखौ सोलाय"
 
-#: ../src/ui/dialog/document-properties.cpp:1833
 #: ../src/ui/dialog/document-properties.cpp:1834
 #: ../src/ui/dialog/document-properties.cpp:1835
-#: ../src/ui/dialog/document-properties.cpp:1839
+#: ../src/ui/dialog/document-properties.cpp:1836
+#: ../src/ui/dialog/document-properties.cpp:1840
 #, fuzzy
 msgctxt "Undo"
 msgid "Change grid dimensions"
 msgstr "जखा बिबांफोर"
 
-#: ../src/ui/dialog/document-properties.cpp:1836
+#: ../src/ui/dialog/document-properties.cpp:1837
 #, fuzzy
 #| msgid "Change gradient stop color"
 msgctxt "Undo"
 msgid "Change grid color"
 msgstr "ग्रेडियेन्ट थाथ'नाय गाब सोलाय"
 
-#: ../src/ui/dialog/document-properties.cpp:1837
+#: ../src/ui/dialog/document-properties.cpp:1838
 #, fuzzy
 msgctxt "Undo"
 msgid "Change grid number of lines"
 msgstr "हाथरखि: ख'नानि अनजिमाखौ सोलाय"
 
-#: ../src/ui/dialog/document-properties.cpp:1855
+#: ../src/ui/dialog/document-properties.cpp:1856
 msgid "Swap axes"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1856
+#: ../src/ui/dialog/document-properties.cpp:1857
 #, fuzzy
 msgid "Swap axonometric grid axes"
 msgstr "एक्स'न'मेट्रिक ग्रिड "
 
-#: ../src/ui/dialog/document-properties.cpp:1889
+#: ../src/ui/dialog/document-properties.cpp:1890
 #, fuzzy
 #| msgid "Delete guide"
 msgid "Delete this grid"
 msgstr "गाइड खोमोर "
 
-#: ../src/ui/dialog/document-properties.cpp:1893
+#: ../src/ui/dialog/document-properties.cpp:1894
 #, fuzzy
 #| msgid "Remove grid"
 msgctxt "Undo"
 msgid "Remove grid"
 msgstr "ग्रिडखौ बोखार"
 
-#: ../src/ui/dialog/document-properties.cpp:1909
+#: ../src/ui/dialog/document-properties.cpp:1910
 #, fuzzy
 #| msgid "Align"
 msgctxt "popup-align-grid-origin"
 msgid "Align"
 msgstr "सारि खालाम"
 
-#: ../src/ui/dialog/document-properties.cpp:1910
+#: ../src/ui/dialog/document-properties.cpp:1911
 msgid "Align grid origin relative to active page."
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:1942
+#: ../src/ui/dialog/document-properties.cpp:1943
 #, fuzzy
 #| msgid "Change node type"
 msgid "Change to a different grid type."
 msgstr "न'डनि रोखोमखौ सोलाय"
 
-#: ../src/ui/dialog/document-properties.cpp:2045
+#: ../src/ui/dialog/document-properties.cpp:2057
 #, fuzzy
 #| msgid "Blur width:"
 msgid "Block _width:"
 msgstr "नुसारै गुवार: "
 
-#: ../src/ui/dialog/document-properties.cpp:2045
+#: ../src/ui/dialog/document-properties.cpp:2057
 msgid "Spacing _X:"
 msgstr "स्पेस होनाय _X: "
 
-#: ../src/ui/dialog/document-properties.cpp:2046
+#: ../src/ui/dialog/document-properties.cpp:2058
 #: ../src/ui/dialog/inkscape-preferences.cpp:2268
 #, fuzzy
 #| msgid "Switch to index mode:"
 msgid "Width of grid modules"
 msgstr "नाइखांफारि म'डआव थां:"
 
-#: ../src/ui/dialog/document-properties.cpp:2047
+#: ../src/ui/dialog/document-properties.cpp:2059
 msgid "Spacing _Y:"
 msgstr "स्पेस होनाय _Y: "
 
-#: ../src/ui/dialog/document-properties.cpp:2051
+#: ../src/ui/dialog/document-properties.cpp:2063
 msgid "_Height:"
 msgstr "_गोजौ: "
 
-#: ../src/ui/dialog/document-properties.cpp:2052
+#: ../src/ui/dialog/document-properties.cpp:2064
 #: ../src/ui/dialog/inkscape-preferences.cpp:2237
 msgid "Height of grid cell, vertical distance between grid intersections"
 msgstr ""
 
-#: ../src/ui/dialog/document-properties.cpp:2055
+#: ../src/ui/dialog/document-properties.cpp:2067
 #, fuzzy
 #| msgid "Blur height:"
 msgid "Block _height:"
 msgstr "नुसारै गोजौ: "
 
-#: ../src/ui/dialog/document-properties.cpp:2056
+#: ../src/ui/dialog/document-properties.cpp:2068
 #: ../src/ui/dialog/inkscape-preferences.cpp:2269
 #, fuzzy
 #| msgid "Height of rectangle"
@@ -28599,7 +28621,7 @@ msgstr "गोदान सोरांनि फुंखा "
 
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1447
 #: ../src/ui/dialog/filter-effects-dialog.cpp:1566
-#: ../src/ui/dialog/guides.cpp:298 ../src/ui/dialog/transformation.cpp:78
+#: ../src/ui/dialog/guides.cpp:300 ../src/ui/dialog/transformation.cpp:80
 msgid "_Duplicate"
 msgstr "डुप्लिकेट "
 
@@ -29731,71 +29753,71 @@ msgstr "सायखनाय बाक्सुआव गोरोब हो"
 msgid "_Set spacing:"
 msgstr "_स्पेस होनायखौ फज: "
 
-#: ../src/ui/dialog/guides.cpp:39
+#: ../src/ui/dialog/guides.cpp:41
 #, fuzzy
 msgid "Lo_cked"
 msgstr "लक खालामबाय "
 
-#: ../src/ui/dialog/guides.cpp:40
+#: ../src/ui/dialog/guides.cpp:42
 msgid "Rela_tive change"
 msgstr "सोमोन्दोगोनां सोलायनाय"
 
-#: ../src/ui/dialog/guides.cpp:41
+#: ../src/ui/dialog/guides.cpp:43
 #, fuzzy
 msgctxt "Guides"
 msgid "_X:"
 msgstr "X:"
 
-#: ../src/ui/dialog/guides.cpp:42
+#: ../src/ui/dialog/guides.cpp:44
 #, fuzzy
 msgctxt "Guides"
 msgid "_Y:"
 msgstr "_Y:"
 
-#: ../src/ui/dialog/guides.cpp:43
+#: ../src/ui/dialog/guides.cpp:45
 msgid "_Label:"
 msgstr "_लेबेल: "
 
-#: ../src/ui/dialog/guides.cpp:43
+#: ../src/ui/dialog/guides.cpp:45
 msgid "Optionally give this guideline a name"
 msgstr ""
 
-#: ../src/ui/dialog/guides.cpp:44
+#: ../src/ui/dialog/guides.cpp:46
 #, fuzzy
 msgid "_Angle:"
 msgstr "ख’ना:"
 
-#: ../src/ui/dialog/guides.cpp:48
+#: ../src/ui/dialog/guides.cpp:50
 msgid "Lock the movement of guides"
 msgstr ""
 
-#: ../src/ui/dialog/guides.cpp:50
+#: ../src/ui/dialog/guides.cpp:52
 msgid "Move and/or rotate the guide relative to current settings"
 msgstr "दानि सेटिफोराव गाइड सोमोन्दोगोनांखौ लोरिहो आरो/एबा फिदिं"
 
-#: ../src/ui/dialog/guides.cpp:96
+#: ../src/ui/dialog/guides.cpp:98
 #, fuzzy
 #| msgid "Set guide properties"
 msgctxt "Undo"
 msgid "Set guide properties"
 msgstr "गाइड आखुथायफोर फज"
 
-#: ../src/ui/dialog/guides.cpp:154
+#: ../src/ui/dialog/guides.cpp:156
 #, fuzzy
 msgctxt "Undo"
 msgid "Duplicate guide"
 msgstr "डुब्लिकेट न'ड "
 
-#: ../src/ui/dialog/guides.cpp:159
+#: ../src/ui/dialog/guides.cpp:161
 msgid "Guideline"
 msgstr "गाइडलाइन"
 
-#: ../src/ui/dialog/guides.cpp:313
+#: ../src/ui/dialog/guides.cpp:315
 #, c-format
 msgid "Guideline ID: %s"
 msgstr "गाइडलाइन सिनायथि: %s"
 
-#: ../src/ui/dialog/guides.cpp:319
+#: ../src/ui/dialog/guides.cpp:321
 #, c-format
 msgid "Current: %s"
 msgstr "दानि: %s"
@@ -31887,7 +31909,7 @@ msgstr ""
 "थाखाय 0 फज"
 
 #: ../src/ui/dialog/inkscape-preferences.cpp:2405
-#: ../src/ui/dialog/object-attributes.cpp:1945
+#: ../src/ui/dialog/object-attributes.cpp:1850
 msgid "Path data"
 msgstr "लामा डाटा"
 
@@ -34197,7 +34219,7 @@ msgstr ""
 #: ../src/ui/dialog/knot-properties.cpp:97
 #: ../src/ui/dialog/layer-properties.cpp:213
 #: ../src/ui/dialog/lpe-powerstroke-properties.cpp:93
-#: ../src/ui/dialog/transformation.cpp:104
+#: ../src/ui/dialog/transformation.cpp:106
 msgid "_Move"
 msgstr "लोरिहो"
 
@@ -34627,162 +34649,151 @@ msgctxt "Undo"
 msgid "Change arc type"
 msgstr "बेंखननि बाहागो: जागायनाय/जोबथाखौ सोलाय"
 
-#: ../src/ui/dialog/object-attributes.cpp:1664
-#: ../share/extensions/layers2svgfont.inx:8
-#: ../share/extensions/new_glyph_layer.inx:9
-#: ../share/extensions/next_glyph_layer.inx:8
-#: ../share/extensions/previous_glyph_layer.inx:8
-#: ../share/extensions/setup_typography_canvas.inx:13
-#: ../share/extensions/svgfont2layers.inx:9
-#, fuzzy
-msgid "Typography"
-msgstr "स्पाइर'ग्राफ"
-
-#: ../src/ui/dialog/object-attributes.cpp:1699
+#: ../src/ui/dialog/object-attributes.cpp:1671
 #, fuzzy
 msgctxt "<text> on path"
 msgid "on path"
 msgstr "बेन्ड पाथ:"
 
-#: ../src/ui/dialog/object-attributes.cpp:1908
+#: ../src/ui/dialog/object-attributes.cpp:1813
 #, fuzzy
 #| msgid "Nodes"
 msgctxt "Number of path nodes follows"
 msgid "Nodes: "
 msgstr "न'डफोर"
 
-#: ../src/ui/dialog/object-attributes.cpp:1968
+#: ../src/ui/dialog/object-attributes.cpp:1873
 #, fuzzy
 #| msgid "Change opacity"
 msgctxt "Undo"
 msgid "Change path"
 msgstr "रोखानङैखौ सोलाय"
 
-#: ../src/ui/dialog/object-attributes.cpp:1977
+#: ../src/ui/dialog/object-attributes.cpp:1882
 #, fuzzy
 #| msgid "line midpoint"
 msgid "Polyline points"
 msgstr "सारिनि गेजेर बिन्दो "
 
-#: ../src/ui/dialog/object-attributes.cpp:1992
-#: ../src/ui/dialog/object-attributes.cpp:2015
+#: ../src/ui/dialog/object-attributes.cpp:1897
+#: ../src/ui/dialog/object-attributes.cpp:1920
 #, fuzzy
 msgctxt "Undo"
 msgid "Change polyline"
 msgstr "गाब बुंफुरलुखौ सोलाय"
 
-#: ../src/ui/dialog/object-attributes.cpp:2000
+#: ../src/ui/dialog/object-attributes.cpp:1905
 #, fuzzy
 #| msgid "Polygons"
 msgid "Polygon points"
 msgstr "पलिगनफोर"
 
-#: ../src/ui/dialog/object-attributes.cpp:2036
+#: ../src/ui/dialog/object-attributes.cpp:1941
 #, fuzzy
 msgid "Group"
 msgstr "हानजा"
 
-#: ../src/ui/dialog/object-attributes.cpp:2039
-#: ../src/ui/dialog/object-attributes.cpp:2056
+#: ../src/ui/dialog/object-attributes.cpp:1944
+#: ../src/ui/dialog/object-attributes.cpp:1961
 #, fuzzy
 msgid "Enter into this group to select objects"
 msgstr "सायखखानाय बेसादफोरखौ हानजा खालाम"
 
-#: ../src/ui/dialog/object-attributes.cpp:2043
-#: ../src/ui/dialog/object-attributes.cpp:2060
+#: ../src/ui/dialog/object-attributes.cpp:1948
+#: ../src/ui/dialog/object-attributes.cpp:1965
 #, fuzzy
 msgid "Elements"
 msgstr "लेभेलफोर: "
 
-#: ../src/ui/dialog/object-attributes.cpp:2047
+#: ../src/ui/dialog/object-attributes.cpp:1952
 #, fuzzy
 #| msgid "Remove stroke"
 msgid "Remove style"
 msgstr "स्ट्रकखौ बोखार"
 
-#: ../src/ui/dialog/object-attributes.cpp:2048
+#: ../src/ui/dialog/object-attributes.cpp:1953
 msgid ""
 "Remove style from group elements\n"
 "to override it with group style"
 msgstr ""
 
-#: ../src/ui/dialog/object-attributes.cpp:2077
+#: ../src/ui/dialog/object-attributes.cpp:1982
 #, fuzzy
 #| msgid "Remove stroke"
 msgctxt "Undo"
 msgid "Removed style"
 msgstr "स्ट्रकखौ बोखार"
 
-#: ../src/ui/dialog/object-attributes.cpp:2108
-#: ../src/ui/dialog/object-attributes.cpp:2136
+#: ../src/ui/dialog/object-attributes.cpp:2013
+#: ../src/ui/dialog/object-attributes.cpp:2041
 msgid "Go to"
 msgstr ""
 
-#: ../src/ui/dialog/object-attributes.cpp:2110
-#: ../src/ui/dialog/object-attributes.cpp:2137
+#: ../src/ui/dialog/object-attributes.cpp:2015
+#: ../src/ui/dialog/object-attributes.cpp:2042
 #, fuzzy
 msgid "Select original object"
 msgstr "गुबैखौ सायख"
 
-#: ../src/ui/dialog/object-attributes.cpp:2118
-#: ../src/ui/dialog/object-attributes.cpp:2128
-#: ../src/ui/dialog/object-attributes.cpp:2147 ../share/ui/widget-recolor.ui:28
+#: ../src/ui/dialog/object-attributes.cpp:2023
+#: ../src/ui/dialog/object-attributes.cpp:2033
+#: ../src/ui/dialog/object-attributes.cpp:2052 ../share/ui/widget-recolor.ui:28
 #, fuzzy
 msgid "Original"
 msgstr "गुबै X:"
 
-#: ../src/ui/dialog/object-attributes.cpp:2121
+#: ../src/ui/dialog/object-attributes.cpp:2026
 #, fuzzy
 msgid "Steal style"
 msgstr "क्लनफोर नागिर "
 
-#: ../src/ui/dialog/object-attributes.cpp:2122
+#: ../src/ui/dialog/object-attributes.cpp:2027
 msgid ""
 "Remove style from the original element\n"
 "and place it on this clone"
 msgstr ""
 
-#: ../src/ui/dialog/object-attributes.cpp:2129
+#: ../src/ui/dialog/object-attributes.cpp:2034
 msgid "Link this clone to original element"
 msgstr ""
 
-#: ../src/ui/dialog/object-attributes.cpp:2148
+#: ../src/ui/dialog/object-attributes.cpp:2053
 #, fuzzy
 msgid "Link to"
 msgstr "लामायाव लिंक खालाम"
 
-#: ../src/ui/dialog/object-attributes.cpp:2183
+#: ../src/ui/dialog/object-attributes.cpp:2088
 #, fuzzy
 #| msgid "Transfer type:"
 msgctxt "Undo"
 msgid "Transferred style"
 msgstr "जायगा सोलायहोनाय रोखोम: "
 
-#: ../src/ui/dialog/object-attributes.cpp:2268
+#: ../src/ui/dialog/object-attributes.cpp:2173
 #, fuzzy
 msgid "Types"
 msgstr "रोखोम: "
 
-#: ../src/ui/dialog/object-attributes.cpp:2272
+#: ../src/ui/dialog/object-attributes.cpp:2177
 #, fuzzy
 #| msgid "Fill"
 msgid "Fills"
 msgstr "फिल"
 
-#: ../src/ui/dialog/object-attributes.cpp:2280
+#: ../src/ui/dialog/object-attributes.cpp:2185
 #, fuzzy
 #| msgid "Stroke width"
 msgid "Stroke widths"
 msgstr "स्ट्रक गुवार"
 
-#: ../src/ui/dialog/object-attributes.cpp:2304
+#: ../src/ui/dialog/object-attributes.cpp:2209
 #, fuzzy
 #| msgid "Stroke width"
 msgctxt "Undo"
 msgid "stroke width"
 msgstr "स्ट्रक गुवार"
 
-#: ../src/ui/dialog/object-attributes.cpp:2315
+#: ../src/ui/dialog/object-attributes.cpp:2220
 #, fuzzy
 #| msgid "Object"
 msgid "%1 Object"
@@ -34790,11 +34801,11 @@ msgid_plural "%1 Objects"
 msgstr[0] "बेसाद"
 msgstr[1] "बेसाद"
 
-#: ../src/ui/dialog/object-attributes.cpp:2453
+#: ../src/ui/dialog/object-attributes.cpp:2358
 msgid "Defaults"
 msgstr "डिफल्टफोर"
 
-#: ../src/ui/dialog/objects.cpp:864 ../src/ui/widget/selected-style.cpp:571
+#: ../src/ui/dialog/objects.cpp:869 ../src/ui/widget/selected-style.cpp:571
 #: ../src/ui/widget/selected-style.cpp:978
 #, fuzzy
 #| msgid "Change opacity"
@@ -34802,48 +34813,48 @@ msgctxt "Undo"
 msgid "Change opacity"
 msgstr "रोखानङैखौ सोलाय"
 
-#: ../src/ui/dialog/objects.cpp:901
+#: ../src/ui/dialog/objects.cpp:906
 #, fuzzy
 msgctxt "Undo"
 msgid "Change blend mode"
 msgstr "नुसारैखौ सोलाय "
 
-#: ../src/ui/dialog/objects.cpp:1302 ../src/ui/dialog/objects.cpp:1679
+#: ../src/ui/dialog/objects.cpp:1301 ../src/ui/dialog/objects.cpp:1678
 #, fuzzy
 msgctxt "Undo"
 msgid "Toggle item visibility"
 msgstr "दानि थोरफोनि नुथाइखौ टग्गल खालाम"
 
-#: ../src/ui/dialog/objects.cpp:1351
+#: ../src/ui/dialog/objects.cpp:1350
 #, fuzzy
 msgid "Highlight Color"
 msgstr "हाइलाइट गाब:"
 
-#: ../src/ui/dialog/objects.cpp:1357
+#: ../src/ui/dialog/objects.cpp:1356
 #, fuzzy
 msgctxt "Undo"
 msgid "Set item highlight color"
 msgstr "बेसादनि बिमुं फज "
 
-#: ../src/ui/dialog/objects.cpp:1396 ../src/ui/dialog/objects.cpp:1683
+#: ../src/ui/dialog/objects.cpp:1395 ../src/ui/dialog/objects.cpp:1682
 #, fuzzy
 msgctxt "Undo"
 msgid "Toggle item locking"
 msgstr "थोरफोखौ मोनसेल' टग्गल खालाम"
 
-#: ../src/ui/dialog/objects.cpp:1608
+#: ../src/ui/dialog/objects.cpp:1607
 msgid ""
 "<b>Hold ALT</b> while hovering over item to highlight, <b>hold SHIFT</b> and "
 "click to hide/lock all."
 msgstr ""
 
-#: ../src/ui/dialog/objects.cpp:1891
+#: ../src/ui/dialog/objects.cpp:1890
 #, fuzzy
 msgctxt "Undo"
 msgid "Rename object"
 msgstr "बेसादखौ दिन्थि "
 
-#: ../src/ui/dialog/objects.cpp:2065
+#: ../src/ui/dialog/objects.cpp:2064
 #, fuzzy
 msgctxt "Undo"
 msgid "Move items"
@@ -35615,48 +35626,48 @@ msgstr "साजाय"
 msgid "Arrange selected objects"
 msgstr "सायखखानाय बेसादफोरखौ साजाय"
 
-#: ../src/ui/dialog/transformation.cpp:47
-#: ../src/ui/dialog/transformation.cpp:57
+#: ../src/ui/dialog/transformation.cpp:49
+#: ../src/ui/dialog/transformation.cpp:59
 #, fuzzy
 #| msgid "_Horizontal:"
 msgid "_Horizontal"
 msgstr "समानथि: "
 
-#: ../src/ui/dialog/transformation.cpp:47
+#: ../src/ui/dialog/transformation.cpp:49
 msgid "Horizontal displacement (relative) or position (absolute)"
 msgstr "समानथि बोख्लायनाय (सोमोन्दोगोनां) एबा जायगा (फुरा)"
 
-#: ../src/ui/dialog/transformation.cpp:49
-#: ../src/ui/dialog/transformation.cpp:59
+#: ../src/ui/dialog/transformation.cpp:51
+#: ../src/ui/dialog/transformation.cpp:61
 #, fuzzy
 #| msgid "_Vertical:"
 msgid "_Vertical"
 msgstr "थोंगोर: "
 
-#: ../src/ui/dialog/transformation.cpp:49
+#: ../src/ui/dialog/transformation.cpp:51
 msgid "Vertical displacement (relative) or position (absolute)"
 msgstr "थोंगोर बोख्लायनाय (सोमोन्दोगोनां) एबा जायगा (फुरा)"
 
-#: ../src/ui/dialog/transformation.cpp:51
+#: ../src/ui/dialog/transformation.cpp:53
 msgid "Horizontal size (absolute or percentage of current)"
 msgstr "समानथि महर (फुरा एबा दानि जौखोन्दो)"
 
-#: ../src/ui/dialog/transformation.cpp:53
+#: ../src/ui/dialog/transformation.cpp:55
 msgid "Vertical size (absolute or percentage of current)"
 msgstr "थोंगोर महर (फुरा एबा दानि जौखोन्दो)"
 
-#: ../src/ui/dialog/transformation.cpp:55
+#: ../src/ui/dialog/transformation.cpp:57
 #, fuzzy
 #| msgid "A_ngle:"
 msgid "A_ngle"
 msgstr "ख'ना: "
 
-#: ../src/ui/dialog/transformation.cpp:55
-#: ../src/ui/dialog/transformation.cpp:758
+#: ../src/ui/dialog/transformation.cpp:57
+#: ../src/ui/dialog/transformation.cpp:760
 msgid "Rotation angle (positive = counterclockwise)"
 msgstr "गिदिंनाय ख'ना (पजिटिभ=घरि गिदिंनाय उल्थाथिं)"
 
-#: ../src/ui/dialog/transformation.cpp:57
+#: ../src/ui/dialog/transformation.cpp:59
 msgid ""
 "Horizontal skew angle (positive = counterclockwise), or absolute "
 "displacement, or percentage displacement"
@@ -35664,7 +35675,7 @@ msgstr ""
 "समानथि स्किउ ख'ना (पजिटिभ=घरि गिदिंनाय उल्थाथिं), एबा फुरा बोख्लायनाय, एबा जौखोन्दो "
 "बोख्लायनाय"
 
-#: ../src/ui/dialog/transformation.cpp:59
+#: ../src/ui/dialog/transformation.cpp:61
 #, fuzzy
 msgid ""
 "Vertical skew angle (positive = clockwise), or absolute displacement, or "
@@ -35673,47 +35684,47 @@ msgstr ""
 "थोंगोर स्किउ ख'ना (पजिटिभ=घरि गिदिंनाय उल्थाथिं), एबा फुरा बोख्लायनाय, एबा जौखोन्दो "
 "बोख्लायनाय"
 
-#: ../src/ui/dialog/transformation.cpp:62
+#: ../src/ui/dialog/transformation.cpp:64
 msgid "Transformation matrix element A"
 msgstr "महर सोलायनाय मेट्रिक्स गुदिमुवा A "
 
-#: ../src/ui/dialog/transformation.cpp:63
+#: ../src/ui/dialog/transformation.cpp:65
 msgid "Transformation matrix element B"
 msgstr "महर सोलायनाय मेट्रिक्स गुदिमुवा B "
 
-#: ../src/ui/dialog/transformation.cpp:64
+#: ../src/ui/dialog/transformation.cpp:66
 msgid "Transformation matrix element C"
 msgstr "महर सोलायनाय मेट्रिक्स गुदिमुवा C "
 
-#: ../src/ui/dialog/transformation.cpp:65
+#: ../src/ui/dialog/transformation.cpp:67
 msgid "Transformation matrix element D"
 msgstr "महर सोलायनाय मेट्रिक्स गुदिमुवा D "
 
-#: ../src/ui/dialog/transformation.cpp:66
+#: ../src/ui/dialog/transformation.cpp:68
 msgid "Transformation matrix element E"
 msgstr "महर सोलायनाय मेट्रिक्स गुदिमुवा E "
 
-#: ../src/ui/dialog/transformation.cpp:68
+#: ../src/ui/dialog/transformation.cpp:70
 msgid "Transformation matrix element F"
 msgstr "महर सोलायनाय मेट्रिक्स गुदिमुवा F "
 
-#: ../src/ui/dialog/transformation.cpp:71
+#: ../src/ui/dialog/transformation.cpp:73
 msgid "Rela_tive move"
 msgstr "सोमोन्दोगोनां लोरिनाय"
 
-#: ../src/ui/dialog/transformation.cpp:72
+#: ../src/ui/dialog/transformation.cpp:74
 msgid "_Scale proportionally"
 msgstr "समान रुजुथाइ महरै ज'खा सु"
 
-#: ../src/ui/dialog/transformation.cpp:73
+#: ../src/ui/dialog/transformation.cpp:75
 msgid "Apply to each _object separately"
 msgstr "मोनफ्रोम बेसादआव आलादा आलादायै बाहाय"
 
-#: ../src/ui/dialog/transformation.cpp:74
+#: ../src/ui/dialog/transformation.cpp:76
 msgid "Edit c_urrent matrix"
 msgstr "दानि मेट्रिक्स सुजु"
 
-#: ../src/ui/dialog/transformation.cpp:89
+#: ../src/ui/dialog/transformation.cpp:91
 msgid ""
 "Add the specified relative displacement to the current position; otherwise, "
 "edit the current absolute position directly"
@@ -35721,11 +35732,11 @@ msgstr ""
 "थि सोमोन्दोगोनां बोख्लायनायखौ दानि जायगायाव दाजाबदेर; नङाब्ला थोंजोङै दानि फुरा "
 "जायगाखौ सुजु "
 
-#: ../src/ui/dialog/transformation.cpp:92
+#: ../src/ui/dialog/transformation.cpp:94
 msgid "Preserve the width/height ratio of the scaled objects"
 msgstr "ज'खा सुनाय बेसादफोरनि गुवार/गोजौ रुजुथाइखौ संरैखा खालाम"
 
-#: ../src/ui/dialog/transformation.cpp:95
+#: ../src/ui/dialog/transformation.cpp:97
 msgid ""
 "Apply the scale/rotate/skew to each selected object separately; otherwise, "
 "transform the selection as a whole"
@@ -35733,58 +35744,58 @@ msgstr ""
 "सायखखानाय बेसादफोराव ज'खा सुनाय/गिदिंनाय/स्किउखौ आलादा-आलादायै बाहाय; नङाब्ला "
 "सायखनायखौ फुरायै महर सोलाय"
 
-#: ../src/ui/dialog/transformation.cpp:98
+#: ../src/ui/dialog/transformation.cpp:100
 msgid ""
 "Edit the current transform= matrix; otherwise, post-multiply transform= by "
 "this matrix"
 msgstr ""
 "दानि महर सोलायनाय= मेट्रिक्सखौ सुजु; नङाब्ला, बे मेट्रिक्सजों पस्ट-माल्टिप्लाइ महर सोलायनाय"
 
-#: ../src/ui/dialog/transformation.cpp:108
+#: ../src/ui/dialog/transformation.cpp:110
 msgid "_Scale"
 msgstr "ज'खा सु"
 
-#: ../src/ui/dialog/transformation.cpp:112
+#: ../src/ui/dialog/transformation.cpp:114
 msgid "_Rotate"
 msgstr "फिदिं"
 
-#: ../src/ui/dialog/transformation.cpp:116
+#: ../src/ui/dialog/transformation.cpp:118
 msgid "Ske_w"
 msgstr "स्किउ"
 
-#: ../src/ui/dialog/transformation.cpp:120
+#: ../src/ui/dialog/transformation.cpp:122
 msgid "Matri_x"
 msgstr "मेट्रिक्स"
 
-#: ../src/ui/dialog/transformation.cpp:150
+#: ../src/ui/dialog/transformation.cpp:152
 msgid "Reset the values on the current tab to defaults"
 msgstr "बेसेनफोरखौ दानि टेबआव डिफल्ट महरै फिन फज"
 
-#: ../src/ui/dialog/transformation.cpp:156
+#: ../src/ui/dialog/transformation.cpp:158
 #, fuzzy
 msgid "Duplicate selection and apply transformation to the copy"
 msgstr "सायखखानाय बेसादफोरखौ मोनसे फारिलाइयाव साजाय"
 
-#: ../src/ui/dialog/transformation.cpp:162
+#: ../src/ui/dialog/transformation.cpp:164
 msgid "Apply transformation to selection"
 msgstr "महर सोलायनायखौ सायखनायाव बाहाय "
 
-#: ../src/ui/dialog/transformation.cpp:307
+#: ../src/ui/dialog/transformation.cpp:309
 #, fuzzy
 msgid "Rotate in a counterclockwise direction"
 msgstr "घरि गिदिंनाय उल्थाथिं फिदिं"
 
-#: ../src/ui/dialog/transformation.cpp:311
+#: ../src/ui/dialog/transformation.cpp:313
 #, fuzzy
 msgid "Rotate in a clockwise direction"
 msgstr "गिदिंनाया घरिनि गिदिंनायथिं"
 
-#: ../src/ui/dialog/transformation.cpp:358
+#: ../src/ui/dialog/transformation.cpp:360
 #, fuzzy
 msgid "E and F units"
 msgstr "इसिं आरो बाइजो "
 
-#: ../src/ui/dialog/transformation.cpp:409
+#: ../src/ui/dialog/transformation.cpp:411
 msgid ""
 "<small><a href=\"https://www.w3.org/TR/SVG11/"
 "coords.html#TransformMatrixDefined\">2D transformation matrix</a> that "
@@ -35792,21 +35803,21 @@ msgid ""
 "</small>"
 msgstr ""
 
-#: ../src/ui/dialog/transformation.cpp:676
+#: ../src/ui/dialog/transformation.cpp:678
 #: ../src/util/transform-objects.cpp:174 ../src/util/transform-objects.cpp:195
 #: ../src/util/transform-objects.cpp:222 ../src/util/transform-objects.cpp:234
 #: ../src/util/transform-objects.cpp:250
 msgid "Transform matrix is singular, <b>not used</b>."
 msgstr ""
 
-#: ../src/ui/dialog/transformation.cpp:687
+#: ../src/ui/dialog/transformation.cpp:689
 #, fuzzy
 #| msgid "Edit transformation matrix"
 msgctxt "Undo"
 msgid "Edit transformation matrix"
 msgstr "महर सोलायनाय मेट्रिक्सखौ सुजु "
 
-#: ../src/ui/dialog/transformation.cpp:765
+#: ../src/ui/dialog/transformation.cpp:767
 #, fuzzy
 msgid "Rotation angle (positive = clockwise)"
 msgstr "गिदिंनाय ख'ना (पजिटिभ=घरि गिदिंनाय उल्थाथिं)"
@@ -37446,64 +37457,64 @@ msgctxt "Undo"
 msgid "Set mesh type"
 msgstr "फरा आदब फज "
 
-#: ../src/ui/toolbar/page-toolbar.cpp:152
+#: ../src/ui/toolbar/page-toolbar.cpp:153
 msgid "ex.: 100x100cm"
 msgstr ""
 
-#: ../src/ui/toolbar/page-toolbar.cpp:153
+#: ../src/ui/toolbar/page-toolbar.cpp:154
 msgid ""
 "Type in width & height of a page. (ex.: 15x10cm, 10in x 100mm)\n"
 "or choose preset from dropdown."
 msgstr ""
 
-#: ../src/ui/toolbar/page-toolbar.cpp:160
-#: ../src/ui/toolbar/page-toolbar.cpp:319
+#: ../src/ui/toolbar/page-toolbar.cpp:161
+#: ../src/ui/toolbar/page-toolbar.cpp:320
 #, fuzzy
 msgctxt "Undo"
 msgid "Resize Page"
 msgstr "फिन महर होजाथाव "
 
-#: ../src/ui/toolbar/page-toolbar.cpp:163
+#: ../src/ui/toolbar/page-toolbar.cpp:164
 #, fuzzy
 #| msgid "Text: Change orientation"
 msgid "Change page orientation"
 msgstr "फरा: अरियेन्टेसनखौ सोलाय"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:249
+#: ../src/ui/toolbar/page-toolbar.cpp:250
 #, fuzzy
 msgctxt "Undo"
 msgid "Relabel Page"
 msgstr "सोमोन्दोगोनां सोलायनाय"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:263
+#: ../src/ui/toolbar/page-toolbar.cpp:264
 #, fuzzy
 msgctxt "Undo"
 msgid "Edit page bleed"
 msgstr "बिलाइनि महर फज "
 
-#: ../src/ui/toolbar/page-toolbar.cpp:278
-#: ../src/ui/toolbar/page-toolbar.cpp:296
+#: ../src/ui/toolbar/page-toolbar.cpp:279
+#: ../src/ui/toolbar/page-toolbar.cpp:297
 #, fuzzy
 msgctxt "Undo"
 msgid "Edit page margin"
 msgstr "आगसि रुगुं"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:460
+#: ../src/ui/toolbar/page-toolbar.cpp:461
 #, fuzzy
 msgid "Page label"
 msgstr "फरा लेबेल"
 
 #. TRANSLATORS: "%1" is replaced with the page we are on, and "%2" is the total number of pages.
-#: ../src/ui/toolbar/page-toolbar.cpp:468
+#: ../src/ui/toolbar/page-toolbar.cpp:469
 msgid "%1/%2"
 msgstr ""
 
-#: ../src/ui/toolbar/page-toolbar.cpp:482
+#: ../src/ui/toolbar/page-toolbar.cpp:483
 #, fuzzy
 msgid "Single Page Document"
 msgstr "फोरमान बिलाइखौ थिना दोन"
 
-#: ../src/ui/toolbar/page-toolbar.cpp:483 ../share/ui/toolbar-page.ui:131
+#: ../src/ui/toolbar/page-toolbar.cpp:484 ../share/ui/toolbar-page.ui:143
 #, fuzzy
 msgid "1/-"
 msgstr "1/2"
@@ -37908,7 +37919,6 @@ msgid "Font Style"
 msgstr "फन्ट महर"
 
 #: ../src/ui/toolbar/text-toolbar.cpp:243
-#: ../share/ui/object-attributes.glade:814
 #, fuzzy
 msgid "Font style"
 msgstr "फन्ट महर:"
@@ -37917,7 +37927,6 @@ msgstr "फन्ट महर:"
 #: ../src/ui/toolbar/text-toolbar.cpp:1517
 #: ../src/ui/widget/font-selector.cpp:38 ../src/ui/widget/font-selector.cpp:223
 #: ../share/ui/font-list.glade:419 ../share/ui/font-list.glade:602
-#: ../share/ui/object-attributes.glade:804
 #, fuzzy
 msgid "Font size"
 msgstr "फन्ट महर:"
@@ -38413,26 +38422,26 @@ msgid "<b>Draw over</b> areas to add to fill, hold <b>%s</b> for touch fill"
 msgstr ""
 "<b>आबुंआव</b> दाजाबदेरनो हालामसाखौ आखि, टास फिलनि थाखाय <b>आल्ट</b> खौ हमथा "
 
-#: ../src/ui/tools/freehand-base.cpp:652 ../src/ui/tools/freehand-base.cpp:710
+#: ../src/ui/tools/freehand-base.cpp:659 ../src/ui/tools/freehand-base.cpp:717
 msgid "Path is closed."
 msgstr "लामाया बन्द। "
 
-#: ../src/ui/tools/freehand-base.cpp:665
+#: ../src/ui/tools/freehand-base.cpp:672
 msgid "Closing path."
 msgstr "लामाखौ बन्द खालाम गासिनो दं "
 
-#: ../src/ui/tools/freehand-base.cpp:797
+#: ../src/ui/tools/freehand-base.cpp:804
 #, fuzzy
 #| msgid "Draw path"
 msgctxt "Undo"
 msgid "Draw path"
 msgstr "लामा आखि "
 
-#: ../src/ui/tools/freehand-base.cpp:929
+#: ../src/ui/tools/freehand-base.cpp:936
 msgid "Creating single dot"
 msgstr "मोनसेल' डट सोरजिगासिनो दं "
 
-#: ../src/ui/tools/freehand-base.cpp:930
+#: ../src/ui/tools/freehand-base.cpp:937
 #, fuzzy
 #| msgid "Create single dot"
 msgctxt "Undo"
@@ -41596,16 +41605,28 @@ msgstr ""
 msgid "Log capture stopped."
 msgstr ""
 
-#: ../src/ui/widget/multi-marker-color-plate.cpp:68
-#: ../src/ui/widget/multi-marker-color-plate.cpp:78
+#: ../src/ui/widget/multi-marker-color-plate.cpp:67
+#: ../src/ui/widget/multi-marker-color-plate.cpp:77
 #, fuzzy
 #| msgid "Pick the saturation of the color"
-msgid "change saturation for all if hue lock is on"
+msgid "Change saturation for all if hue lock is on"
 msgstr "बुंफबनाय गाबखौ ला "
 
-#: ../src/ui/widget/multi-marker-color-plate.cpp:101
-msgid "lock hue angles for colors set"
+#: ../src/ui/widget/multi-marker-color-plate.cpp:100
+msgid "Lock hue angles for colors set"
 msgstr ""
+
+#: ../src/ui/widget/multi-marker-color-plate.cpp:111
+#, fuzzy
+#| msgid "No preview"
+msgid "Color preview"
+msgstr "जेबो गिबि नुथाइ गैया"
+
+#: ../src/ui/widget/multi-marker-color-plate.cpp:125
+#: ../share/ui/widget-recolor.ui:40
+#, fuzzy
+msgid "Reset to original colors"
+msgstr "गुबै+क्लनफोरखौ डुप्लिकेट खालामनाय समाव:"
 
 #. TRANSLATORS: "US" is an abbreviation for United States.
 #: ../src/ui/widget/page-properties.cpp:55
@@ -41981,7 +42002,7 @@ msgstr "कालार मेट्रिक्स "
 msgid "Show color map"
 msgstr "गुरै गाब "
 
-#: ../src/ui/widget/paint-switch.cpp:366 ../share/ui/widget-recolor.ui:139
+#: ../src/ui/widget/paint-switch.cpp:366 ../share/ui/widget-recolor.ui:140
 #, fuzzy
 msgid "Color Wheel"
 msgstr "गाब:"
@@ -43782,7 +43803,6 @@ msgid "Overview"
 msgstr "थोंजों गिबि नुथाइ "
 
 #: ../share/ui/dialog-document-resources.glade:79
-#: ../share/ui/object-attributes.glade:839
 #: ../share/extensions/interp_att_g.inx:51
 #: ../share/extensions/markers_strokepaint.inx:33
 #: ../share/extensions/merge_styles.inx:13
@@ -43881,7 +43901,6 @@ msgstr ""
 "गोजौ "
 
 #: ../share/ui/dialog-export.glade:333 ../share/ui/dialog-export.glade:346
-#: ../share/ui/object-attributes.glade:805
 #, fuzzy
 #| msgid "px"
 msgid " px"
@@ -45333,8 +45352,7 @@ msgid "Fixed angle"
 msgstr "रेबगननि ख’ना"
 
 #: ../share/ui/marker-popup.glade:301 ../share/ui/object-attributes.glade:153
-#: ../share/ui/object-attributes.glade:166
-#: ../share/ui/object-attributes.glade:1015 ../share/ui/pattern-edit.glade:424
+#: ../share/ui/object-attributes.glade:166 ../share/ui/pattern-edit.glade:424
 #: ../share/ui/statusbar.ui:166
 msgid "°"
 msgstr ""
@@ -45550,95 +45568,7 @@ msgstr "जानला-मानला खालामबाय"
 msgid "Press Shift+Enter to commit editing changes"
 msgstr ""
 
-#: ../share/ui/object-attributes.glade:698 ../share/ui/units.xml:157
-#, fuzzy
-msgid "Font height"
-msgstr "बिन्दो सोरां "
-
-#: ../share/ui/object-attributes.glade:731 ../share/ui/toolbar-text.ui:171
-msgid "Align left"
-msgstr "आगसिथिं सारि खालाम"
-
-#: ../share/ui/object-attributes.glade:742 ../share/ui/toolbar-text.ui:181
-msgid "Align center"
-msgstr "मिरुआव सारि खालाम"
-
-#: ../share/ui/object-attributes.glade:754 ../share/ui/toolbar-text.ui:192
-msgid "Align right"
-msgstr "आगदाथिं सारि खालाम"
-
-#: ../share/ui/object-attributes.glade:766 ../share/ui/toolbar-text.ui:203
-msgid "Justify (only flowed text)"
-msgstr "थि खालाम (खालि बोहैनाय फरा)"
-
-#: ../share/ui/object-attributes.glade:784
-#, fuzzy
-#| msgid "Line Height"
-msgid "Line height"
-msgstr "सारिनि गोजौ"
-
-#: ../share/ui/object-attributes.glade:848
-#, fuzzy
-#| msgid "Description"
-msgid "Decoration"
-msgstr "बेखेवनाय"
-
-#: ../share/ui/object-attributes.glade:857 ../share/ui/toolbar-connector.ui:85
-#, fuzzy
-msgid "Spacing"
-msgstr "स्पेस होनाय: "
-
-#: ../share/ui/object-attributes.glade:866
-msgid "Kerning"
-msgstr "कार्निं"
-
-#: ../share/ui/object-attributes.glade:884 ../share/ui/pattern-edit.glade:414
-#: ../share/ui/toolbar-spray.ui:176
-#, fuzzy
-#| msgid "_Rotation"
-msgid "Rotation"
-msgstr "_गिदिंनाय "
-
-#: ../share/ui/object-attributes.glade:966
-msgid "Letter spacing"
-msgstr "हांखो स्पेस होनाय"
-
-#: ../share/ui/object-attributes.glade:978
-msgid "Word spacing"
-msgstr "सोदोब स्पेस होनाय"
-
-#: ../share/ui/object-attributes.glade:991
-#, fuzzy
-#| msgid "Horizontal kerning (px)"
-msgid "Horizontal kerning"
-msgstr "समानथि कार्निं (px)"
-
-#: ../share/ui/object-attributes.glade:1003
-#, fuzzy
-msgid "Vertical kerning"
-msgstr "समानथि कार्निं (px)"
-
-#: ../share/ui/object-attributes.glade:1018
-#, fuzzy
-#| msgid "Character rotation (degrees)"
-msgid "Character rotation"
-msgstr "हांखो गिदिंनाय (दिग्रि)"
-
-#: ../share/ui/object-attributes.glade:1027
-msgid "Vertical text"
-msgstr "थोंगोर फरा "
-
-#: ../share/ui/object-attributes.glade:1122
-#, fuzzy
-msgid "Superscript"
-msgstr "सुपारस्क्रिप्टखौ टग्गल खालाम"
-
-#: ../share/ui/object-attributes.glade:1130
-#, fuzzy
-msgid "Subscript"
-msgstr "स्क्रिप्त"
-
-#: ../share/ui/object-attributes.glade:1143
+#: ../share/ui/object-attributes.glade:644
 #, fuzzy
 msgid "No selection"
 msgstr "सायखनाय निफ्राय..."
@@ -45863,6 +45793,12 @@ msgstr "X"
 msgctxt "Scale Y"
 msgid "Y"
 msgstr "Y:"
+
+#: ../share/ui/pattern-edit.glade:414 ../share/ui/toolbar-spray.ui:176
+#, fuzzy
+#| msgid "_Rotation"
+msgid "Rotation"
+msgstr "_गिदिंनाय "
 
 #. A gap between pattern tiles
 #: ../share/ui/pattern-edit.glade:474
@@ -47554,6 +47490,11 @@ msgstr "खेंख्रा:"
 msgid "The amount of space left around objects by auto-routing connectors"
 msgstr "अट'-रुटिं फोनांजाबग्राफोरजों बेसादफोरनि सोरगिदिं नागारनाय स्पेसनि बिबां"
 
+#: ../share/ui/toolbar-connector.ui:85
+#, fuzzy
+msgid "Spacing"
+msgstr "स्पेस होनाय: "
+
 #: ../share/ui/toolbar-connector.ui:114
 msgid "Ideal length for connectors when layout is applied"
 msgstr "लेआउटखौ बाहायनाय समाव फोनांजाबग्राफोरनि थाखाय जाथाव गोलाव "
@@ -48006,54 +47947,60 @@ msgstr "खालि सायखखानाय बेसादफोरल' "
 msgid "New page"
 msgstr "बिलाइ "
 
-#: ../share/ui/toolbar-page.ui:98
+#: ../share/ui/toolbar-page.ui:80
+#, fuzzy
+#| msgid "Duplicate layer"
+msgid "Duplicate page"
+msgstr "डुब्लिकेट थोरफो"
+
+#: ../share/ui/toolbar-page.ui:110
 msgid ""
 "Type in the size or sizes of a page's margins or press the button on the left"
 msgstr ""
 
-#: ../share/ui/toolbar-page.ui:101 ../share/ui/toolbar-page.ui:215
+#: ../share/ui/toolbar-page.ui:113 ../share/ui/toolbar-page.ui:227
 #: ../share/extensions/guides_creator.inx:23
 #, fuzzy
 msgid "Margins"
 msgstr "ब्लिड मार्जिन"
 
-#: ../share/ui/toolbar-page.ui:120
+#: ../share/ui/toolbar-page.ui:132
 #, fuzzy
 msgid "Reorder backwards"
 msgstr "सावगारिनि उनथिं थानायखौ बोखार "
 
-#: ../share/ui/toolbar-page.ui:132
+#: ../share/ui/toolbar-page.ui:144
 #, fuzzy
 msgid "Order of selected page"
 msgstr "सायखखानाय लामाफोरखौ आउटसेट खालाम"
 
-#: ../share/ui/toolbar-page.ui:144
+#: ../share/ui/toolbar-page.ui:156
 #, fuzzy
 #| msgid "Border marks:"
 msgid "Reorder forwards"
 msgstr "सिमनना दागोफोर:"
 
-#: ../share/ui/toolbar-page.ui:156
+#: ../share/ui/toolbar-page.ui:168
 #, fuzzy
 msgid "Page Label"
 msgstr "_लेबेल: "
 
-#: ../share/ui/toolbar-page.ui:168
+#: ../share/ui/toolbar-page.ui:180
 #, fuzzy
 msgid "Delete page"
 msgstr "गाइड खोमोर "
 
-#: ../share/ui/toolbar-page.ui:190
+#: ../share/ui/toolbar-page.ui:202
 #, fuzzy
 #| msgid "Objects to guides"
 msgid "Objects stick to pages"
 msgstr "बेसाद निफ्राय गाइड"
 
-#: ../share/ui/toolbar-page.ui:293
+#: ../share/ui/toolbar-page.ui:305
 msgid "e.g. 1.2mm 2mm"
 msgstr ""
 
-#: ../share/ui/toolbar-page.ui:298
+#: ../share/ui/toolbar-page.ui:310
 #, fuzzy
 msgid "Page Bleed"
 msgstr "इन्क ब्लिड "
@@ -48574,6 +48521,22 @@ msgstr ""
 msgid "Spacing between baselines"
 msgstr "सारिफोरनि गेजेराव स्पेस होनाय (टाइमस फन्ट महर)"
 
+#: ../share/ui/toolbar-text.ui:171
+msgid "Align left"
+msgstr "आगसिथिं सारि खालाम"
+
+#: ../share/ui/toolbar-text.ui:181
+msgid "Align center"
+msgstr "मिरुआव सारि खालाम"
+
+#: ../share/ui/toolbar-text.ui:192
+msgid "Align right"
+msgstr "आगदाथिं सारि खालाम"
+
+#: ../share/ui/toolbar-text.ui:203
+msgid "Justify (only flowed text)"
+msgstr "थि खालाम (खालि बोहैनाय फरा)"
+
 #: ../share/ui/toolbar-text.ui:224
 msgid "Toggle superscript"
 msgstr "सुपारस्क्रिप्टखौ टग्गल खालाम"
@@ -48819,12 +48782,12 @@ msgstr "जुम 1:2"
 msgid "Zoom 2-1"
 msgstr "जुम 2:1"
 
-#: ../share/ui/widget-recolor.ui:108
+#: ../share/ui/widget-recolor.ui:109
 #, fuzzy
 msgid "Color List"
 msgstr "गाबगोनां साइख्लुम होनाय "
 
-#: ../share/ui/widget-recolor.ui:159
+#: ../share/ui/widget-recolor.ui:160
 #, fuzzy
 msgid "Live Preview"
 msgstr "थोंजों गिबि नुथाइ "
@@ -53171,6 +53134,16 @@ msgstr ""
 #: ../share/extensions/layers2svgfont.inx:3
 msgid "3 - Convert Glyph Layers to SVG Font"
 msgstr ""
+
+#: ../share/extensions/layers2svgfont.inx:8
+#: ../share/extensions/new_glyph_layer.inx:9
+#: ../share/extensions/next_glyph_layer.inx:8
+#: ../share/extensions/previous_glyph_layer.inx:8
+#: ../share/extensions/setup_typography_canvas.inx:13
+#: ../share/extensions/svgfont2layers.inx:9
+#, fuzzy
+msgid "Typography"
+msgstr "स्पाइर'ग्राफ"
 
 #: ../share/extensions/layout_nup.inx:3
 msgid "N-up layout"
@@ -58989,6 +58962,11 @@ msgstr "बिन्दो सोरां "
 msgid "font-heights"
 msgstr "बिन्दो सोरां "
 
+#: ../share/ui/units.xml:157
+#, fuzzy
+msgid "Font height"
+msgstr "बिन्दो सोरां "
+
 #: ../share/ui/units.xml:163
 #, fuzzy
 msgid "x-heights"
@@ -59021,6 +58999,50 @@ msgstr ""
 #, fuzzy
 msgid "Percentage"
 msgstr "जौखोन्दो "
+
+#, fuzzy
+#~| msgid "Line Height"
+#~ msgid "Line height"
+#~ msgstr "सारिनि गोजौ"
+
+#, fuzzy
+#~| msgid "Description"
+#~ msgid "Decoration"
+#~ msgstr "बेखेवनाय"
+
+#~ msgid "Kerning"
+#~ msgstr "कार्निं"
+
+#~ msgid "Letter spacing"
+#~ msgstr "हांखो स्पेस होनाय"
+
+#~ msgid "Word spacing"
+#~ msgstr "सोदोब स्पेस होनाय"
+
+#, fuzzy
+#~| msgid "Horizontal kerning (px)"
+#~ msgid "Horizontal kerning"
+#~ msgstr "समानथि कार्निं (px)"
+
+#, fuzzy
+#~ msgid "Vertical kerning"
+#~ msgstr "समानथि कार्निं (px)"
+
+#, fuzzy
+#~| msgid "Character rotation (degrees)"
+#~ msgid "Character rotation"
+#~ msgstr "हांखो गिदिंनाय (दिग्रि)"
+
+#~ msgid "Vertical text"
+#~ msgstr "थोंगोर फरा "
+
+#, fuzzy
+#~ msgid "Superscript"
+#~ msgstr "सुपारस्क्रिप्टखौ टग्गल खालाम"
+
+#, fuzzy
+#~ msgid "Subscript"
+#~ msgstr "स्क्रिप्त"
 
 #, fuzzy
 #~ msgid "Use default base color for icons"
