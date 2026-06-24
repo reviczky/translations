@@ -21,7 +21,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Inkscape 0.92.x\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-06-15 01:26+0000\n"
+"POT-Creation-Date: 2026-06-22 01:27+0000\n"
 "PO-Revision-Date: 2026-05-10 15:00+0000\n"
 "Last-Translator: Victor Liu <sprmero@gmail.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://"
@@ -6941,7 +6941,7 @@ msgstr "逆时针旋转画布"
 msgid "Reset Rotation"
 msgstr "重置旋转"
 
-#: ../src/actions/actions-canvas-transform.cpp:322
+#: ../src/actions/actions-canvas-transform.cpp:322 ../src/ui/modifiers.cpp:126
 msgid "Reset canvas rotation"
 msgstr "重置画布旋转"
 
@@ -9570,7 +9570,7 @@ msgctxt "Undo"
 msgid "Duplicate Page"
 msgstr "为图层创建副本"
 
-#: ../src/actions/actions-pages.cpp:63 ../src/ui/tools/pages-tool.cpp:433
+#: ../src/actions/actions-pages.cpp:63 ../src/ui/tools/pages-tool.cpp:435
 #, fuzzy
 #| msgid "Delete Page"
 msgctxt "Undo"
@@ -10427,7 +10427,7 @@ msgstr "选择工具"
 msgid "Select and transform objects"
 msgstr "选择并变换对象"
 
-#: ../src/actions/actions-tools.cpp:283 ../src/ui/modifiers.cpp:157
+#: ../src/actions/actions-tools.cpp:283 ../src/ui/modifiers.cpp:203
 msgid "Node Tool"
 msgstr "节点工具"
 
@@ -10459,7 +10459,7 @@ msgstr "椭圆/圆弧工具"
 msgid "Create circles, ellipses and arcs"
 msgstr "创建圆、椭圆或圆弧"
 
-#: ../src/actions/actions-tools.cpp:288
+#: ../src/actions/actions-tools.cpp:288 ../src/ui/modifiers.cpp:210
 msgid "Star/Polygon Tool"
 msgstr "星形/多边形工具"
 
@@ -10467,7 +10467,7 @@ msgstr "星形/多边形工具"
 msgid "Create stars and polygons"
 msgstr "创建星形或多边形"
 
-#: ../src/actions/actions-tools.cpp:289 ../src/ui/modifiers.cpp:159
+#: ../src/actions/actions-tools.cpp:289 ../src/ui/modifiers.cpp:205
 msgid "3D Box Tool"
 msgstr "立方体工具"
 
@@ -10475,7 +10475,7 @@ msgstr "立方体工具"
 msgid "Create 3D Boxes"
 msgstr "创建三维立方体"
 
-#: ../src/actions/actions-tools.cpp:290
+#: ../src/actions/actions-tools.cpp:290 ../src/ui/modifiers.cpp:209
 msgid "Spiral Tool"
 msgstr "螺旋工具"
 
@@ -10507,7 +10507,7 @@ msgstr "铅笔工具"
 msgid "Draw freehand lines"
 msgstr "绘制手绘线"
 
-#: ../src/actions/actions-tools.cpp:295 ../src/ui/modifiers.cpp:160
+#: ../src/actions/actions-tools.cpp:295 ../src/ui/modifiers.cpp:206
 msgid "Calligraphy Tool"
 msgstr "书法工具"
 
@@ -10539,7 +10539,7 @@ msgstr "网格渐变工具"
 msgid "Create and edit meshes"
 msgstr "创建并编辑网格渐变"
 
-#: ../src/actions/actions-tools.cpp:300 ../src/ui/modifiers.cpp:161
+#: ../src/actions/actions-tools.cpp:300 ../src/ui/modifiers.cpp:207
 msgid "Dropper Tool"
 msgstr "吸管工具"
 
@@ -10547,7 +10547,7 @@ msgstr "吸管工具"
 msgid "Pick colors from image"
 msgstr "从图像中拾取颜色"
 
-#: ../src/actions/actions-tools.cpp:301 ../src/ui/modifiers.cpp:162
+#: ../src/actions/actions-tools.cpp:301 ../src/ui/modifiers.cpp:208
 msgid "Paint Bucket Tool"
 msgstr "油漆桶工具"
 
@@ -10555,7 +10555,7 @@ msgstr "油漆桶工具"
 msgid "Fill bounded areas"
 msgstr "填充封闭区域"
 
-#: ../src/actions/actions-tools.cpp:303
+#: ../src/actions/actions-tools.cpp:303 ../src/ui/modifiers.cpp:211
 msgid "Tweak Tool"
 msgstr "调整工具"
 
@@ -11594,7 +11594,7 @@ msgstr "边界框中心点"
 msgid "Bounding box side midpoint"
 msgstr "边界框边缘中点"
 
-#: ../src/display/control/snap-indicator.cpp:47 ../src/ui/tool/node.cpp:1710
+#: ../src/display/control/snap-indicator.cpp:47 ../src/ui/tool/node.cpp:1745
 msgid "Smooth node"
 msgstr "平滑节点"
 
@@ -11932,11 +11932,11 @@ msgstr "新建文档 %d"
 msgid "Memory document %d"
 msgstr "记忆文档 %d"
 
-#: ../src/document.cpp:887
+#: ../src/document.cpp:888
 msgid "Memory document %1"
 msgstr "记忆文档 %1"
 
-#: ../src/document.cpp:1230
+#: ../src/document.cpp:1234
 #, c-format
 msgid "Unnamed document %d"
 msgstr "未命名文档 %d"
@@ -16073,7 +16073,7 @@ msgstr ""
 msgid "Saving document..."
 msgstr "正在保存文档…"
 
-#: ../src/file.cpp:657 ../src/inkscape-application.cpp:798
+#: ../src/file.cpp:657 ../src/inkscape-application.cpp:795
 #, c-format
 msgid "Failed to load the requested file %s"
 msgstr "请求的文件 %s 加载失败"
@@ -16409,93 +16409,93 @@ msgstr "无效的链接已变成指向现有文件。"
 
 #
 # File: ../src/inkscape-application.cpp, line: 526
-#: ../src/inkscape-application.cpp:625
+#: ../src/inkscape-application.cpp:622
 msgid "file1 [file2 [fileN]]"
 msgstr "文件1 [文件2 [文件N]]"
 
 #
 # File: ../src/inkscape-application.cpp, line: 527
-#: ../src/inkscape-application.cpp:626
+#: ../src/inkscape-application.cpp:623
 msgid "Process (or open) one or more files."
 msgstr "处理（或打开）一个或多个文件。"
 
-#: ../src/inkscape-application.cpp:627
+#: ../src/inkscape-application.cpp:624
 msgid "Examples:"
 msgstr "示例:"
 
 #
 # File: ../src/inkscape-application.cpp, line: 529
-#: ../src/inkscape-application.cpp:628
+#: ../src/inkscape-application.cpp:625
 msgid "Export input SVG (%1) to PDF (%2) format:"
 msgstr "将输入 SVG（%1）导出为 PDF（%2）格式："
 
 #
 # File: ../src/inkscape-application.cpp, line: 531
-#: ../src/inkscape-application.cpp:630
+#: ../src/inkscape-application.cpp:627
 msgid "Export input files (%1) to PNG format keeping original name (%2):"
 msgstr "将输入文件（%1）导出为 PNG 格式，保留原始名称（%2）："
 
 #
 # File: ../src/inkscape-application.cpp, line: 533
-#: ../src/inkscape-application.cpp:632
+#: ../src/inkscape-application.cpp:629
 msgid "See %1 and %2 for more details."
 msgstr "有关详细信息，请参阅 %1 和 %2。"
 
-#: ../src/inkscape-application.cpp:636
+#: ../src/inkscape-application.cpp:633
 msgid "Print Inkscape version"
 msgstr "显示 Inkscape 版本号"
 
-#: ../src/inkscape-application.cpp:637
+#: ../src/inkscape-application.cpp:634
 msgid "Print debugging information"
 msgstr "显示调试信息"
 
-#: ../src/inkscape-application.cpp:638
+#: ../src/inkscape-application.cpp:635
 msgid "Print system data directory"
 msgstr "显示系统扩展目录"
 
-#: ../src/inkscape-application.cpp:639
+#: ../src/inkscape-application.cpp:636
 msgid "Print user data directory"
 msgstr "显示用户数据目录"
 
-#: ../src/inkscape-application.cpp:640
+#: ../src/inkscape-application.cpp:637
 msgid "List all available input file extensions"
 msgstr "列出全部可用动作"
 
-#: ../src/inkscape-application.cpp:641
+#: ../src/inkscape-application.cpp:638
 msgid ""
 "Create a unique instance of Inkscape with the application ID "
 "'org.inkscape.Inkscape.TAG'"
 msgstr "使用应用程序 ID 'org.inkscape.Inkscape.TAG' 创建 Inkscape 的唯一实例"
 
-#: ../src/inkscape-application.cpp:642
+#: ../src/inkscape-application.cpp:639
 msgid "Don't load any extensions"
 msgstr "不加载任何扩展"
 
-#: ../src/inkscape-application.cpp:645
+#: ../src/inkscape-application.cpp:642
 msgid "File import"
 msgstr "文件导入"
 
 #
 # File: ../src/inkscape-application.cpp, line: 541
-#: ../src/inkscape-application.cpp:646
+#: ../src/inkscape-application.cpp:643
 msgid "Read input file from standard input (stdin)"
 msgstr "从标准输入(stdin)读取输入文件"
 
-#: ../src/inkscape-application.cpp:647
+#: ../src/inkscape-application.cpp:644
 msgid "Page numbers to import from multi-page document, i.e. PDF"
 msgstr "从类似PDF等多页文档导入页码"
 
-#: ../src/inkscape-application.cpp:647
+#: ../src/inkscape-application.cpp:644
 msgid "PAGE[,PAGE]"
 msgstr "PAGE[,PAGE]"
 
 #
 # File: ../src/inkscape-application.cpp, line: 495
-#: ../src/inkscape-application.cpp:648
+#: ../src/inkscape-application.cpp:645
 msgid "Use poppler when importing via commandline"
 msgstr "通过命令行导入时使用 poppler"
 
-#: ../src/inkscape-application.cpp:649
+#: ../src/inkscape-application.cpp:646
 msgid ""
 "How fonts are parsed in the internal PDF importer [draw-missing|draw-all|"
 "delete-missing|delete-all|substitute|keep]"
@@ -16503,42 +16503,42 @@ msgstr ""
 "内部PDF导入器如何解析字体 [draw-missing|draw-all|delete-missing|delete-all|"
 "substitute|keep]"
 
-#: ../src/inkscape-application.cpp:649
+#: ../src/inkscape-application.cpp:646
 msgid "STRATEGY"
 msgstr "STRATEGY"
 
-#: ../src/inkscape-application.cpp:650
+#: ../src/inkscape-application.cpp:647
 msgid "Convert all colors to sRGB on import"
 msgstr "导入时将所有颜色转换为 sRGB"
 
-#: ../src/inkscape-application.cpp:651
+#: ../src/inkscape-application.cpp:648
 msgid "How SVG groups are created from the PDF [xobject|layer]"
 msgstr "从 PDF 创建 SVG 组的方式 [xobject|layer]"
 
 #
 # File: ../src/inkscape-application.cpp, line: 544
-#: ../src/inkscape-application.cpp:652
+#: ../src/inkscape-application.cpp:649
 msgid ""
 "Method used to convert pre-0.92 document dpi, if needed: [none|scale-viewbox|"
 "scale-document]"
 msgstr ""
 "如果需要，用于转换 0.92 以前的文档 dpi 的方法：[无|缩放viewbox|缩放文档]"
 
-#: ../src/inkscape-application.cpp:652
+#: ../src/inkscape-application.cpp:649
 msgid "METHOD"
 msgstr "方法"
 
 #
 # File: ../src/inkscape-application.cpp, line: 545
-#: ../src/inkscape-application.cpp:653
+#: ../src/inkscape-application.cpp:650
 msgid "Do not fix pre-0.92 document's text baseline spacing on opening"
 msgstr "不要在打开时修复 0.92 之前文档的文本基线间距"
 
-#: ../src/inkscape-application.cpp:656
+#: ../src/inkscape-application.cpp:653
 msgid "File export"
 msgstr "文件导出"
 
-#: ../src/inkscape-application.cpp:657
+#: ../src/inkscape-application.cpp:654
 msgid ""
 "Output file name (defaults to input filename; file type is guessed from "
 "extension if present; use '-' to write to stdout)"
@@ -16546,176 +16546,176 @@ msgstr ""
 "输出文件名(默认为输入文件名；如果存在，则通过扩展名猜测文件类型；使用 '-' 写"
 "入到标准输出)"
 
-#: ../src/inkscape-application.cpp:657 ../src/inkscape-application.cpp:715
+#: ../src/inkscape-application.cpp:654 ../src/inkscape-application.cpp:712
 msgid "FILENAME"
 msgstr "文件名"
 
-#: ../src/inkscape-application.cpp:658
+#: ../src/inkscape-application.cpp:655
 msgid ""
 "Overwrite input file (otherwise add '_out' suffix if type doesn't change)"
 msgstr "覆盖输入文件（如果类型没有改变，则添加 “_out” 后缀）"
 
 #
-#: ../src/inkscape-application.cpp:659
+#: ../src/inkscape-application.cpp:656
 msgid "File type(s) to export: [svg,png,ps,eps,pdf,emf,wmf,xaml]"
 msgstr "要导出的文件类型：[svg,png,ps,eps,pdf,emf,wmf,xaml]"
 
-#: ../src/inkscape-application.cpp:659
+#: ../src/inkscape-application.cpp:656
 msgid "TYPE[,TYPE]*"
 msgstr "类型[,类型]*"
 
-#: ../src/inkscape-application.cpp:660
+#: ../src/inkscape-application.cpp:657
 msgid "Extension ID to use for exporting"
 msgstr "用于导出的扩展 ID"
 
-#: ../src/inkscape-application.cpp:660
+#: ../src/inkscape-application.cpp:657
 msgid "EXTENSION-ID"
 msgstr "扩展 ID"
 
-#: ../src/inkscape-application.cpp:663
+#: ../src/inkscape-application.cpp:660
 msgid "Export geometry"
 msgstr "导出几何"
 
-#: ../src/inkscape-application.cpp:664
+#: ../src/inkscape-application.cpp:661
 msgid "Area to export is page"
 msgstr "导出区域是整个页面"
 
-#: ../src/inkscape-application.cpp:665
+#: ../src/inkscape-application.cpp:662
 msgid "Area to export is whole drawing (ignoring page size)"
 msgstr "导出区域是整个绘图(不是页面)"
 
 #
 # File: ../src/inkscape-application.cpp, line: 557
-#: ../src/inkscape-application.cpp:666
+#: ../src/inkscape-application.cpp:663
 msgid "Area to export in SVG user units"
 msgstr "以 SVG 用户单位导出的区域"
 
-#: ../src/inkscape-application.cpp:666
+#: ../src/inkscape-application.cpp:663
 msgid "x0:y0:x1:y1"
 msgstr "x0:y0:x1:y1"
 
-#: ../src/inkscape-application.cpp:667
+#: ../src/inkscape-application.cpp:664
 msgid "Snap the bitmap export area outwards to the nearest integer values"
 msgstr "将位图导出区域向外对齐到最近的整数值"
 
-#: ../src/inkscape-application.cpp:668
+#: ../src/inkscape-application.cpp:665
 msgid "Resolution for bitmaps and rasterized filters; default is 96"
 msgstr "位图和栅格化滤镜的分辨率；默认为 96"
 
-#: ../src/inkscape-application.cpp:668 ../src/ui/widget/export-lists.cpp:170
+#: ../src/inkscape-application.cpp:665 ../src/ui/widget/export-lists.cpp:170
 #: ../src/ui/widget/rendering-options.cpp:32
 #: ../share/ui/dialog-export.glade:356 ../share/extensions/layer2png.inx:12
 msgid "DPI"
 msgstr "DPI"
 
-#: ../src/inkscape-application.cpp:669
+#: ../src/inkscape-application.cpp:666
 msgid "Bitmap width in pixels (overrides --export-dpi)"
 msgstr "位图宽度，以像素为单位（覆盖--输出--DPI）"
 
-#: ../src/inkscape-application.cpp:669
+#: ../src/inkscape-application.cpp:666
 msgid "WIDTH"
 msgstr "宽度"
 
-#: ../src/inkscape-application.cpp:670
+#: ../src/inkscape-application.cpp:667
 msgid "Bitmap height in pixels (overrides --export-dpi)"
 msgstr "位图高度，以像素为单位（覆盖--输出--DPI）"
 
-#: ../src/inkscape-application.cpp:670
+#: ../src/inkscape-application.cpp:667
 msgid "HEIGHT"
 msgstr "高度"
 
-#: ../src/inkscape-application.cpp:671
+#: ../src/inkscape-application.cpp:668
 msgid "Margin around export area: units of page size for SVG, mm for PS/PDF"
 msgstr "导出区域的边距：SVG 以页面大小为单位，PS/PDF 以毫米为单位"
 
-#: ../src/inkscape-application.cpp:671
+#: ../src/inkscape-application.cpp:668
 msgid "MARGIN"
 msgstr "页边距"
 
-#: ../src/inkscape-application.cpp:674
+#: ../src/inkscape-application.cpp:671
 msgid "Export options"
 msgstr "导出选项"
 
-#: ../src/inkscape-application.cpp:675
+#: ../src/inkscape-application.cpp:672
 msgid "Page number to export"
 msgstr "要导出的页码"
 
-#: ../src/inkscape-application.cpp:675
+#: ../src/inkscape-application.cpp:672
 msgid "all|n[,a-b]"
 msgstr "all|n[,a-b]"
 
-#: ../src/inkscape-application.cpp:676
+#: ../src/inkscape-application.cpp:673
 msgid "ID(s) of object(s) to export"
 msgstr "要导出对象的 ID"
 
-#: ../src/inkscape-application.cpp:676
+#: ../src/inkscape-application.cpp:673
 msgid "OBJECT-ID[;OBJECT-ID]*"
 msgstr "对象-ID[;对象-ID]*"
 
-#: ../src/inkscape-application.cpp:677
+#: ../src/inkscape-application.cpp:674
 msgid "Hide all objects except object with ID selected by export-id"
 msgstr "隐藏所有对象，除了由export-id选择的ID的对象"
 
 #
 # File: ../src/inkscape-application.cpp, line: 568
-#: ../src/inkscape-application.cpp:678
+#: ../src/inkscape-application.cpp:675
 msgid "Remove Inkscape-specific SVG attributes/properties"
 msgstr "删除Inkscape特定的SVG属性/属性"
 
 #
 # File: ../src/inkscape-application.cpp, line: 569
-#: ../src/inkscape-application.cpp:679
+#: ../src/inkscape-application.cpp:676
 msgid "Postscript level (2 or 3); default is 3"
 msgstr "PostScript等級（2 或 3）；默认是3"
 
-#: ../src/inkscape-application.cpp:679 ../src/inkscape-application.cpp:691
-#: ../src/inkscape-application.cpp:693
+#: ../src/inkscape-application.cpp:676 ../src/inkscape-application.cpp:688
+#: ../src/inkscape-application.cpp:690
 msgid "LEVEL"
 msgstr "等級"
 
-#: ../src/inkscape-application.cpp:680
+#: ../src/inkscape-application.cpp:677
 msgid "PDF version (1.4 or 1.5); default is 1.5"
 msgstr "PDF 版本（1.4 或 1.5）；默认是 1.5"
 
-#: ../src/inkscape-application.cpp:680
+#: ../src/inkscape-application.cpp:677
 msgid "VERSION"
 msgstr "版本"
 
-#: ../src/inkscape-application.cpp:681
+#: ../src/inkscape-application.cpp:678
 msgid "Convert text to paths (PS/EPS/PDF/SVG)"
 msgstr "将文本转换为路径（PS/EPS/PDF/SVG）"
 
-#: ../src/inkscape-application.cpp:682
+#: ../src/inkscape-application.cpp:679
 msgid "Export text separately to LaTeX file (PS/EPS/PDF)"
 msgstr "将文本单独导出到LaTeX文件 (PS/EPS/PDF)"
 
-#: ../src/inkscape-application.cpp:683
+#: ../src/inkscape-application.cpp:680
 msgid "Render objects without filters instead of rasterizing (PS/EPS/PDF)"
 msgstr "渲染对象不需要滤镜，而是光栅化（PS/EPS/PDF）"
 
-#: ../src/inkscape-application.cpp:684
+#: ../src/inkscape-application.cpp:681
 msgid ""
 "Use stored filename and DPI hints when exporting object selected by --export-"
 "id"
 msgstr "导出由 --export-id 选择的对象时使用存储的文件名和 DPI 提示"
 
-#: ../src/inkscape-application.cpp:685
+#: ../src/inkscape-application.cpp:682
 msgid "Background color for exported bitmaps (any SVG color string)"
 msgstr "导出位图的背景颜色（任何 SVG 颜色字符串）"
 
-#: ../src/inkscape-application.cpp:685
+#: ../src/inkscape-application.cpp:682
 msgid "COLOR"
 msgstr "COLOR"
 
-#: ../src/inkscape-application.cpp:687
+#: ../src/inkscape-application.cpp:684
 msgid "Background opacity for exported bitmaps (0.0 to 1.0, or 1 to 255)"
 msgstr "导出位图的背景不透明度（0.0 到 1.0，或 1 到 255）"
 
-#: ../src/inkscape-application.cpp:687
+#: ../src/inkscape-application.cpp:684
 msgid "VALUE"
 msgstr "数值"
 
-#: ../src/inkscape-application.cpp:688
+#: ../src/inkscape-application.cpp:685
 msgid ""
 "Color mode (bit depth and color type) for exported bitmaps (Gray_1/Gray_2/"
 "Gray_4/Gray_8/Gray_16/RGB_8/RGB_16/GrayAlpha_8/GrayAlpha_16/RGBA_8/RGBA_16)"
@@ -16723,128 +16723,128 @@ msgstr ""
 "导出位图的颜色模式（位深度和颜色类型）(Gray_1/Gray_2/Gray_4/Gray_8/Gray_16/"
 "RGB_8/RGB_16/GrayAlpha_8/GrayAlpha_16/RGBA_8/RGBA_16)"
 
-#: ../src/inkscape-application.cpp:688
+#: ../src/inkscape-application.cpp:685
 msgid "COLOR-MODE"
 msgstr "颜色模式"
 
-#: ../src/inkscape-application.cpp:689
+#: ../src/inkscape-application.cpp:686
 msgid "Force dithering or disables it"
 msgstr "强制抖动或禁用它"
 
 #
 # File: ../src/inkscape-application.cpp, line: 569
-#: ../src/inkscape-application.cpp:691
+#: ../src/inkscape-application.cpp:688
 msgid "Compression level for PNG export (0 to 9); default is 6"
 msgstr "PostScript等級(2或3)；默认是3"
 
 #
 # File: ../src/inkscape-application.cpp, line: 569
-#: ../src/inkscape-application.cpp:693
+#: ../src/inkscape-application.cpp:690
 msgid "Antialias level for PNG export (0 to 3); default is 2"
 msgstr "PostScript等級(2或3)；默认是3"
 
-#: ../src/inkscape-application.cpp:694
+#: ../src/inkscape-application.cpp:691
 msgid "Attempt to make the export directory if it doesn't exist."
 msgstr "如果导出目录不存在，则尝试创建它。"
 
 #
 # File: ../src/inkscape-application.cpp, line: 579
-#: ../src/inkscape-application.cpp:697
+#: ../src/inkscape-application.cpp:694
 msgid "Query object/document geometry"
 msgstr "查询对象/文档几何图形"
 
-#: ../src/inkscape-application.cpp:698
+#: ../src/inkscape-application.cpp:695
 msgid "ID(s) of object(s) to be queried"
 msgstr "要查询的对象的ID"
 
-#: ../src/inkscape-application.cpp:698 ../src/inkscape-application.cpp:709
+#: ../src/inkscape-application.cpp:695 ../src/inkscape-application.cpp:706
 msgid "OBJECT-ID[,OBJECT-ID]*"
 msgstr "对象-ID[,对象-ID]*"
 
-#: ../src/inkscape-application.cpp:699
+#: ../src/inkscape-application.cpp:696
 msgid "Print bounding boxes of all objects"
 msgstr "显示所有对象的边界框"
 
-#: ../src/inkscape-application.cpp:700
+#: ../src/inkscape-application.cpp:697
 msgid "X coordinate of drawing or object (if specified by --query-id)"
 msgstr "图画或对象的X坐标 (如果由--query-id 指定)"
 
-#: ../src/inkscape-application.cpp:701
+#: ../src/inkscape-application.cpp:698
 msgid "Y coordinate of drawing or object (if specified by --query-id)"
 msgstr "图画或对象的Y坐标 (如果由--query-id 指定)"
 
-#: ../src/inkscape-application.cpp:702
+#: ../src/inkscape-application.cpp:699
 msgid "Width of drawing or object (if specified by --query-id)"
 msgstr "图画或对象的宽度 (如果由--query-id 指定)"
 
-#: ../src/inkscape-application.cpp:703
+#: ../src/inkscape-application.cpp:700
 msgid "Height of drawing or object (if specified by --query-id)"
 msgstr "图画或对象的高度 (如果由--query-id 指定)"
 
-#: ../src/inkscape-application.cpp:704
+#: ../src/inkscape-application.cpp:701
 msgid "Number of pages in the opened file."
 msgstr "已打开文件中的页数。"
 
 #
 # File: ../src/inkscape-application.cpp, line: 588
-#: ../src/inkscape-application.cpp:707
+#: ../src/inkscape-application.cpp:704
 msgid "Advanced file processing"
 msgstr "高级文件处理"
 
-#: ../src/inkscape-application.cpp:708
+#: ../src/inkscape-application.cpp:705
 msgid "Remove unused definitions from the <defs> section(s) of document"
 msgstr "从文件的 <defs> 部分删除未使用的定义"
 
 #
 # File: ../src/inkscape-application.cpp, line: 590
-#: ../src/inkscape-application.cpp:709
+#: ../src/inkscape-application.cpp:706
 msgid "Select objects: comma-separated list of IDs"
 msgstr "选择对象：逗号分隔的ID列表"
 
 #
 # File: ../src/inkscape-application.cpp, line: 594
-#: ../src/inkscape-application.cpp:713
+#: ../src/inkscape-application.cpp:710
 msgid "List of actions (with optional arguments) to execute"
 msgstr "要执行的动作列表（带有可选参数）"
 
-#: ../src/inkscape-application.cpp:713
+#: ../src/inkscape-application.cpp:710
 msgid "ACTION(:ARG)[;ACTION(:ARG)]*"
 msgstr "动作(:ARG)[;动作(:ARG)]*"
 
-#: ../src/inkscape-application.cpp:714
+#: ../src/inkscape-application.cpp:711
 msgid "List all available actions"
 msgstr "列出全部可用动作"
 
-#: ../src/inkscape-application.cpp:715
+#: ../src/inkscape-application.cpp:712
 msgid "Use a file to input actions list"
 msgstr "使用文件来输入动作列表"
 
-#: ../src/inkscape-application.cpp:718
+#: ../src/inkscape-application.cpp:715
 #: ../src/ui/dialog/inkscape-preferences.cpp:1576
 msgid "Interface"
 msgstr "界面"
 
-#: ../src/inkscape-application.cpp:719
+#: ../src/inkscape-application.cpp:716
 msgid "With graphical user interface (required by some actions)"
 msgstr "具有图形用户界面（某些操作需要）"
 
-#: ../src/inkscape-application.cpp:720
+#: ../src/inkscape-application.cpp:717
 msgid "Close GUI after executing all actions"
 msgstr "执行所有操作后关闭图形界面"
 
-#: ../src/inkscape-application.cpp:722
+#: ../src/inkscape-application.cpp:719
 msgid "Start Inkscape in interactive shell mode"
 msgstr "以交互式 shell 模式启动 Inkscape"
 
-#: ../src/inkscape-application.cpp:723
+#: ../src/inkscape-application.cpp:720
 msgid "Use active window from commandline"
 msgstr "从命令行使用活动窗口"
 
-#: ../src/inkscape-application.cpp:1957 ../src/inkscape-application.cpp:1962
+#: ../src/inkscape-application.cpp:1954 ../src/inkscape-application.cpp:1959
 msgid "(No preferences)"
 msgstr "(无首选项)"
 
-#: ../src/inkscape-application.cpp:1978
+#: ../src/inkscape-application.cpp:1975
 #, c-format
 msgid "%s..."
 msgstr "%s..."
@@ -16920,17 +16920,17 @@ msgstr "错误"
 msgid "No (valid) files to open."
 msgstr "没有(有效的)文件可打开。"
 
-#: ../src/libnrtype/font-factory.cpp:502
+#: ../src/libnrtype/font-factory.cpp:497
 msgid "Ignoring font without family that will crash Pango"
 msgstr ""
 "忽略没有字族信息会导致 Pango 崩溃\n"
 "的字体"
 
-#: ../src/libnrtype/font-lister.cpp:158
+#: ../src/libnrtype/font-lister.cpp:159
 msgid "All Fonts"
 msgstr "所有字体"
 
-#: ../src/libnrtype/font-lister.cpp:161
+#: ../src/libnrtype/font-lister.cpp:162
 msgid "Fonts "
 msgstr "字体 "
 
@@ -21674,7 +21674,7 @@ msgid "Linked Flowed Text"
 msgstr "链接式流动文本"
 
 #: ../src/object/sp-flowtext.cpp:296 ../src/object/sp-text.cpp:362
-#: ../src/ui/tools/text-tool.cpp:1590
+#: ../src/ui/tools/text-tool.cpp:1592
 msgid " [truncated]"
 msgstr " [已截断]"
 
@@ -22045,95 +22045,95 @@ msgstr "反向路径"
 msgid "<b>No paths</b> to reverse in the selection."
 msgstr "选区里<b>没有路径</b>可以反向。"
 
-#: ../src/path/path-boolop.cpp:48
+#: ../src/path/path-object-set.cpp:40
 #, fuzzy
 #| msgid "Union"
 msgctxt "Undo"
 msgid "Union"
 msgstr "并集"
 
-#: ../src/path/path-boolop.cpp:53
+#: ../src/path/path-object-set.cpp:45
 #, fuzzy
 #| msgid "Intersection"
 msgctxt "Undo"
 msgid "Intersection"
 msgstr "交集"
 
-#: ../src/path/path-boolop.cpp:58
+#: ../src/path/path-object-set.cpp:50
 #, fuzzy
 #| msgid "Difference"
 msgctxt "Undo"
 msgid "Difference"
 msgstr "差集"
 
-#: ../src/path/path-boolop.cpp:63
+#: ../src/path/path-object-set.cpp:55
 #, fuzzy
 #| msgid "Exclusion"
 msgctxt "Undo"
 msgid "Exclusion"
 msgstr "互斥"
 
-#: ../src/path/path-boolop.cpp:68
+#: ../src/path/path-object-set.cpp:60
 #, fuzzy
 #| msgid "Division"
 msgctxt "Undo"
 msgid "Division"
 msgstr "除"
 
-#: ../src/path/path-boolop.cpp:73
+#: ../src/path/path-object-set.cpp:65
 #, fuzzy
 #| msgid "Cut path"
 msgctxt "Undo"
 msgid "Cut path"
 msgstr "剪切路径"
 
-#: ../src/path/path-boolop.cpp:364
+#: ../src/path/path-object-set.cpp:97
 msgid "Select <b>at least 1 path</b> to perform a boolean union."
 msgstr "选择<b>至少一条</b>路径执行布尔操作。"
 
-#: ../src/path/path-boolop.cpp:370
+#: ../src/path/path-object-set.cpp:103
 msgid ""
 "Select <b>at least 2 paths</b> to perform an intersection or symmetric "
 "difference."
 msgstr "选择<b>至少两条路径</b>执行布尔操作。"
 
-#: ../src/path/path-boolop.cpp:377
+#: ../src/path/path-object-set.cpp:110
 msgid ""
 "Select <b>exactly 2 paths</b> to perform difference, division, or path cut."
 msgstr "选择<b>正好两个路径</b>执行差集、分割或者剪切路径。"
 
-#: ../src/path/path-object-set.cpp:34
+#: ../src/path/path-object-set.cpp:569
 msgid "Select <b>stroked path(s)</b> to convert stroke to path."
 msgstr "选择<b>带描边的路径</b>把描边转换到路径。"
 
-#: ../src/path/path-object-set.cpp:65
+#: ../src/path/path-object-set.cpp:600
 msgid "<b>No stroked paths</b> in the selection."
 msgstr "选区中<b>没有带描边的路径</b>。"
 
-#: ../src/path/path-object-set.cpp:69
+#: ../src/path/path-object-set.cpp:604
 #, fuzzy
 #| msgid "Convert stroke to path"
 msgctxt "Undo"
 msgid "Convert stroke to path"
 msgstr "描边转成路径"
 
-#: ../src/path/path-object-set.cpp:81
+#: ../src/path/path-object-set.cpp:616
 msgid "Select <b>path(s)</b> to simplify."
 msgstr "选择要简化的<b>路径</b>。"
 
-#: ../src/path/path-object-set.cpp:129
+#: ../src/path/path-object-set.cpp:664
 #, fuzzy
 #| msgid "Simplify"
 msgctxt "Undo"
 msgid "Simplify"
 msgstr "简化"
 
-#: ../src/path/path-object-set.cpp:135
+#: ../src/path/path-object-set.cpp:670
 #, c-format
 msgid "<b>%d</b> paths simplified."
 msgstr "<b>%d</b> 条路径已简化。"
 
-#: ../src/path/path-object-set.cpp:137
+#: ../src/path/path-object-set.cpp:672
 msgid "<b>No paths</b> to simplify in the selection."
 msgstr "选区内没有<b>路径</b>可以简化。"
 
@@ -22431,7 +22431,7 @@ msgstr "RDF “许可证”部分的 XML 片段"
 msgid "<b>Nothing</b> was deleted."
 msgstr "<b>什么也没有</b>被删除。"
 
-#: ../src/selection-chemistry.cpp:380 ../src/ui/tools/text-tool.cpp:915
+#: ../src/selection-chemistry.cpp:380 ../src/ui/tools/text-tool.cpp:917
 #, fuzzy
 #| msgid "Delete"
 msgctxt "Undo"
@@ -23291,7 +23291,7 @@ msgstr "浮动文本必须是 <b>可见的</b>，才能被转换。"
 msgid "<b>No flowed text(s)</b> to convert in the selection."
 msgstr "选区里<b>没有浮动文本</b>可以转化。"
 
-#: ../src/text-editing.cpp:38
+#: ../src/text-editing.cpp:40
 msgid "You cannot edit <b>cloned character data</b>."
 msgstr "不能够编辑<b>克隆的字符数据</b>。"
 
@@ -23721,7 +23721,7 @@ msgstr ""
 msgid "No items found"
 msgstr "未发现对象"
 
-#: ../src/ui/dialog/attrdialog.cpp:130 ../src/ui/tools/text-tool.cpp:1810
+#: ../src/ui/dialog/attrdialog.cpp:130 ../src/ui/tools/text-tool.cpp:1812
 #, fuzzy
 #| msgid "Type text"
 msgctxt "Undo"
@@ -24581,7 +24581,7 @@ msgstr "拾取颜色"
 msgid "Convert"
 msgstr "转换"
 
-#: ../src/ui/dialog/color-item.cpp:425 ../src/ui/dialog/fill-and-stroke.cpp:224
+#: ../src/ui/dialog/color-item.cpp:425 ../src/ui/dialog/fill-and-stroke.cpp:215
 #: ../src/ui/widget/paint-attribute.cpp:227
 #, fuzzy
 #| msgid "Delete swatch"
@@ -25732,32 +25732,33 @@ msgctxt "take-input"
 msgid "..."
 msgstr "…"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:56
+#: ../src/ui/dialog/fill-and-stroke.cpp:57
 msgid "_Fill"
 msgstr "填充(_F)"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:57
+#: ../src/ui/dialog/fill-and-stroke.cpp:58
 msgid "Stroke _paint"
 msgstr "描边绘制(_P)"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:58
+#: ../src/ui/dialog/fill-and-stroke.cpp:59
 msgid "Stroke st_yle"
 msgstr "描边样式(_Y)"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:94
-#: ../src/ui/widget/paint-selector.cpp:207
+#: ../src/ui/dialog/fill-and-stroke.cpp:60
+#, fuzzy
+#| msgid "Advanced"
+msgid "Ad_vanced"
+msgstr "高级"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:96
+#: ../src/ui/widget/paint-selector.cpp:207 ../share/ui/advanced-tab.ui:79
+#: ../share/ui/advanced-tab.ui:80
 #, fuzzy
 #| msgid "Color Selector"
 msgid "Recolor Selection"
 msgstr "颜色选择"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:98
-#, fuzzy
-#| msgid "Color Selector"
-msgid "Recolor selection"
-msgstr "颜色选择"
-
-#: ../src/ui/dialog/fill-and-stroke.cpp:123
+#: ../src/ui/dialog/fill-and-stroke.cpp:114
 #: ../src/ui/widget/paint-attribute.cpp:393
 #: ../src/ui/widget/paint-attribute.cpp:405
 #, fuzzy
@@ -25766,7 +25767,7 @@ msgctxt "Undo"
 msgid "Set pattern on fill"
 msgstr "设置填充图案"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:123
+#: ../src/ui/dialog/fill-and-stroke.cpp:114
 #: ../src/ui/widget/paint-attribute.cpp:393
 #: ../src/ui/widget/paint-attribute.cpp:405
 #, fuzzy
@@ -25775,21 +25776,21 @@ msgctxt "Undo"
 msgid "Set pattern on stroke"
 msgstr "设置描边图案"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:138
+#: ../src/ui/dialog/fill-and-stroke.cpp:129
 #, fuzzy
 #| msgid "Set swatch on fill"
 msgctxt "Undo"
 msgid "Set hatch on fill"
 msgstr "设置色板到填充"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:138
+#: ../src/ui/dialog/fill-and-stroke.cpp:129
 #, fuzzy
 #| msgid "Set swatch on stroke"
 msgctxt "Undo"
 msgid "Set hatch on stroke"
 msgstr "设置色板到描边"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:154
+#: ../src/ui/dialog/fill-and-stroke.cpp:145
 #: ../src/ui/widget/paint-attribute.cpp:417
 #, fuzzy
 #| msgid "Set gradient on fill"
@@ -25797,7 +25798,7 @@ msgctxt "Undo"
 msgid "Set gradient on fill"
 msgstr "设置填充渐变"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:154
+#: ../src/ui/dialog/fill-and-stroke.cpp:145
 #: ../src/ui/widget/paint-attribute.cpp:417
 #, fuzzy
 #| msgid "Set gradient on stroke"
@@ -25805,7 +25806,7 @@ msgctxt "Undo"
 msgid "Set gradient on stroke"
 msgstr "设置描边渐变"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:171
+#: ../src/ui/dialog/fill-and-stroke.cpp:162
 #: ../src/ui/widget/paint-attribute.cpp:429
 #, fuzzy
 #| msgid "Set mesh on fill"
@@ -25813,7 +25814,7 @@ msgctxt "Undo"
 msgid "Set mesh on fill"
 msgstr "设置填充网格"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:171
+#: ../src/ui/dialog/fill-and-stroke.cpp:162
 #: ../src/ui/widget/paint-attribute.cpp:429
 #, fuzzy
 #| msgid "Set mesh on stroke"
@@ -25821,8 +25822,8 @@ msgctxt "Undo"
 msgid "Set mesh on stroke"
 msgstr "设置描边网格"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:198
-#: ../src/ui/dialog/fill-and-stroke.cpp:211
+#: ../src/ui/dialog/fill-and-stroke.cpp:189
+#: ../src/ui/dialog/fill-and-stroke.cpp:202
 #: ../src/ui/widget/paint-attribute.cpp:208
 #: ../src/ui/widget/paint-attribute.cpp:220
 #, fuzzy
@@ -25831,8 +25832,8 @@ msgctxt "Undo"
 msgid "Set swatch on fill"
 msgstr "设置色板到填充"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:198
-#: ../src/ui/dialog/fill-and-stroke.cpp:211
+#: ../src/ui/dialog/fill-and-stroke.cpp:189
+#: ../src/ui/dialog/fill-and-stroke.cpp:202
 #: ../src/ui/widget/paint-attribute.cpp:208
 #: ../src/ui/widget/paint-attribute.cpp:220
 #, fuzzy
@@ -25841,7 +25842,7 @@ msgctxt "Undo"
 msgid "Set swatch on stroke"
 msgstr "设置色板到描边"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:204
+#: ../src/ui/dialog/fill-and-stroke.cpp:195
 #: ../src/ui/widget/paint-attribute.cpp:213
 #: ../src/ui/widget/swatch-selector.cpp:64
 #, fuzzy
@@ -25850,7 +25851,7 @@ msgctxt "Undo"
 msgid "Change swatch color"
 msgstr "更改色样颜色"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:230
+#: ../src/ui/dialog/fill-and-stroke.cpp:221
 #: ../src/ui/widget/paint-attribute.cpp:231
 #, fuzzy
 #| msgid "Rename swatch"
@@ -25858,7 +25859,7 @@ msgctxt "Undo"
 msgid "Rename swatch"
 msgstr "重命名色板"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:246
+#: ../src/ui/dialog/fill-and-stroke.cpp:237
 #: ../src/ui/widget/paint-attribute.cpp:376
 #, fuzzy
 #| msgid "Set fill color"
@@ -25866,7 +25867,7 @@ msgctxt "Undo"
 msgid "Set fill color"
 msgstr "设置填充颜色"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:246
+#: ../src/ui/dialog/fill-and-stroke.cpp:237
 #: ../src/ui/widget/paint-attribute.cpp:376
 #, fuzzy
 #| msgid "Set stroke color"
@@ -25874,7 +25875,7 @@ msgctxt "Undo"
 msgid "Set stroke color"
 msgstr "设置描边颜色"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:261
+#: ../src/ui/dialog/fill-and-stroke.cpp:252
 #: ../src/ui/widget/paint-attribute.cpp:340
 #, fuzzy
 #| msgid "Change fill rule"
@@ -25882,7 +25883,7 @@ msgctxt "Undo"
 msgid "Change fill rule"
 msgstr "改变填充规则"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:279
+#: ../src/ui/dialog/fill-and-stroke.cpp:270
 #: ../src/ui/widget/paint-attribute.cpp:298
 #: ../src/ui/widget/selected-style.cpp:282
 #, fuzzy
@@ -25891,7 +25892,7 @@ msgctxt "Undo"
 msgid "Remove fill"
 msgstr "移除填充"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:279
+#: ../src/ui/dialog/fill-and-stroke.cpp:270
 #: ../src/ui/widget/paint-attribute.cpp:298
 #: ../src/ui/widget/selected-style.cpp:290
 #, fuzzy
@@ -25900,7 +25901,7 @@ msgctxt "Undo"
 msgid "Remove stroke"
 msgstr "移除描边"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:289
+#: ../src/ui/dialog/fill-and-stroke.cpp:280
 #: ../src/ui/widget/paint-attribute.cpp:490
 #: ../src/ui/widget/selected-style.cpp:298
 #, fuzzy
@@ -25909,7 +25910,7 @@ msgctxt "Undo"
 msgid "Unset fill"
 msgstr "取消填充"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:289
+#: ../src/ui/dialog/fill-and-stroke.cpp:280
 #: ../src/ui/widget/paint-attribute.cpp:490
 #: ../src/ui/widget/selected-style.cpp:314
 #, fuzzy
@@ -25918,14 +25919,14 @@ msgctxt "Undo"
 msgid "Unset stroke"
 msgstr "取消描边"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:312
-#: ../src/ui/dialog/fill-and-stroke.cpp:315
+#: ../src/ui/dialog/fill-and-stroke.cpp:307
+#: ../src/ui/dialog/fill-and-stroke.cpp:310
 #, fuzzy
 #| msgid "No effect selected"
 msgid "No object selected"
 msgstr "没有选择效果"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:343
+#: ../src/ui/dialog/fill-and-stroke.cpp:330
 #, fuzzy
 #| msgid "Multiple stops"
 msgid "Multiple styles"
@@ -31493,7 +31494,7 @@ msgstr "%1:"
 msgid "Modify Node Position"
 msgstr "修改节点位置"
 
-#: ../src/ui/dialog/new-from-template.cpp:24
+#: ../src/ui/dialog/new-from-template.cpp:23
 msgid "New From Template"
 msgstr "从模板新建"
 
@@ -32512,7 +32513,7 @@ msgid "AaBbCcIiPpQq12369$€¢?.;/()"
 msgstr "AaBbCcIiPpQq12369$€¢?.;/() “東国三力今，書鷹酬鬱愛袋;永。”"
 
 #: ../src/ui/dialog/text-edit.cpp:524 ../src/ui/dialog/text-edit.cpp:527
-#: ../src/ui/tools/text-tool.cpp:1434
+#: ../src/ui/tools/text-tool.cpp:1436
 #, fuzzy
 #| msgid "Set text style"
 msgctxt "Undo"
@@ -32809,39 +32810,39 @@ msgctxt "Undo/XML Editor"
 msgid "Unindent node"
 msgstr "撤销缩进节点"
 
-#: ../src/ui/drag-and-drop.cpp:238
+#: ../src/ui/drag-and-drop.cpp:239
 #, fuzzy
 #| msgid "Drop color on gradient"
 msgctxt "Undo"
 msgid "Drop color on gradient"
 msgstr "将颜色放置到渐变上"
 
-#: ../src/ui/drag-and-drop.cpp:278 ../src/ui/widget/selected-style.cpp:182
+#: ../src/ui/drag-and-drop.cpp:279 ../src/ui/widget/selected-style.cpp:182
 #, fuzzy
 #| msgid "Drop color"
 msgctxt "Undo"
 msgid "Drop color"
 msgstr "放置颜色"
 
-#: ../src/ui/drag-and-drop.cpp:288
+#: ../src/ui/drag-and-drop.cpp:289
 msgid "Could not parse SVG data"
 msgstr "不能解析 SVG 数据"
 
-#: ../src/ui/drag-and-drop.cpp:319
+#: ../src/ui/drag-and-drop.cpp:320
 #, fuzzy
 #| msgid "Drop SVG"
 msgctxt "Undo"
 msgid "Drop SVG"
 msgstr "丢弃 SVG"
 
-#: ../src/ui/drag-and-drop.cpp:344
+#: ../src/ui/drag-and-drop.cpp:345
 #, fuzzy
 #| msgid "Drop Symbol"
 msgctxt "Undo"
 msgid "Drop Symbol"
 msgstr "丢弃符号"
 
-#: ../src/ui/drag-and-drop.cpp:361
+#: ../src/ui/drag-and-drop.cpp:362
 #, fuzzy
 #| msgid "Drop bitmap image"
 msgctxt "Undo"
@@ -32950,153 +32951,217 @@ msgstr ""
 msgid "Node or handle drag canceled."
 msgstr "节点或控制柄拖动已取消。"
 
-#: ../src/ui/modifiers.cpp:98
-msgid "Vertical pan"
-msgstr "垂直移动"
+#: ../src/ui/modifiers.cpp:121
+#, fuzzy
+#| msgid "Drag handle"
+msgid "Drag pan"
+msgstr "拖动控制柄"
 
-#: ../src/ui/modifiers.cpp:98
-msgid "Pan/Scroll up and down"
-msgstr "上下移动"
+#: ../src/ui/modifiers.cpp:121
+#, fuzzy
+#| msgid "Pan/Scroll left and right"
+msgid "Pan/Scroll by right click drag"
+msgstr "左右移动"
 
-#: ../src/ui/modifiers.cpp:99
+#: ../src/ui/modifiers.cpp:122
 msgid "Horizontal pan"
 msgstr "水平移动"
 
-#: ../src/ui/modifiers.cpp:99
+#: ../src/ui/modifiers.cpp:122
 msgid "Pan/Scroll left and right"
 msgstr "左右移动"
 
-#: ../src/ui/modifiers.cpp:100
-msgid "Canvas zoom"
-msgstr "画布缩放"
+#: ../src/ui/modifiers.cpp:123
+msgid "Vertical pan"
+msgstr "垂直移动"
 
-#: ../src/ui/modifiers.cpp:100
-msgid "Zoom in and out with scroll wheel"
-msgstr "使用滚轮缩放"
+#: ../src/ui/modifiers.cpp:123
+msgid "Pan/Scroll up and down"
+msgstr "上下移动"
 
-#: ../src/ui/modifiers.cpp:101
+#: ../src/ui/modifiers.cpp:124 ../src/ui/modifiers.cpp:125
 msgid "Canvas rotate"
 msgstr "画布旋转"
 
-#: ../src/ui/modifiers.cpp:101
+#: ../src/ui/modifiers.cpp:124
 msgid "Rotate the canvas with scroll wheel"
 msgstr "鼠标滚轮旋转画布"
 
-#: ../src/ui/modifiers.cpp:104
+#: ../src/ui/modifiers.cpp:125
+#, fuzzy
+#| msgid "Rotate the canvas with scroll wheel"
+msgid "Rotate the canvas with middle click drag"
+msgstr "鼠标滚轮旋转画布"
+
+#: ../src/ui/modifiers.cpp:126
+msgid "Reset the angle while rotating canvas"
+msgstr ""
+
+#: ../src/ui/modifiers.cpp:127
+#, fuzzy
+#| msgid "Canvas rotation"
+msgid "Canvas rotate snapping"
+msgstr "画布旋转"
+
+#: ../src/ui/modifiers.cpp:127
+#, fuzzy
+#| msgid "Snap an item's rotation center"
+msgid "Snap while rotating canvas"
+msgstr "吸附一个项目的旋转中心"
+
+#: ../src/ui/modifiers.cpp:128
+msgid "Canvas zoom"
+msgstr "画布缩放"
+
+#: ../src/ui/modifiers.cpp:128
+msgid "Zoom in and out with scroll wheel"
+msgstr "使用滚轮缩放"
+
+#: ../src/ui/modifiers.cpp:129
+#, fuzzy
+#| msgid "Invert colors"
+msgid "Invert zoom"
+msgstr "反色"
+
+#: ../src/ui/modifiers.cpp:129
+#, fuzzy
+#| msgid "Reverse the direction of the gradient"
+msgid "Reverse direction of middle click zoom"
+msgstr "反转渐变色的方向"
+
+#: ../src/ui/modifiers.cpp:130
+msgid "Rubberband zoom"
+msgstr ""
+
+#: ../src/ui/modifiers.cpp:130
+msgid "Start a rubberband zoom with middle click drag"
+msgstr ""
+
+#: ../src/ui/modifiers.cpp:133
 msgid "Add to selection"
 msgstr "添加到选中范围"
 
-#: ../src/ui/modifiers.cpp:104
+#: ../src/ui/modifiers.cpp:133
 msgid "Add items to existing selection"
 msgstr "把对象添加到现已选中范围"
 
-#: ../src/ui/modifiers.cpp:105
+#: ../src/ui/modifiers.cpp:134
 msgid "Select inside groups"
 msgstr "从组中选择"
 
-#: ../src/ui/modifiers.cpp:105
+#: ../src/ui/modifiers.cpp:134
 msgid "Ignore groups when selecting items"
 msgstr "可以选择属于某个群组的对象"
 
-#: ../src/ui/modifiers.cpp:106
+#: ../src/ui/modifiers.cpp:135
 msgid "Select with touch-path"
 msgstr "范围选择"
 
-#: ../src/ui/modifiers.cpp:106
+#: ../src/ui/modifiers.cpp:135
 msgid "Draw a band around items to select them"
 msgstr "通过鼠标的路径范围来选择对象"
 
-#: ../src/ui/modifiers.cpp:107
+#: ../src/ui/modifiers.cpp:136
 msgid "Select with box"
 msgstr "媒体框"
 
-#: ../src/ui/modifiers.cpp:107
+#: ../src/ui/modifiers.cpp:136
 msgid "Don't drag items, select more with a box"
 msgstr "不拖拽项目，用方框选择更多项目"
 
-#: ../src/ui/modifiers.cpp:108
+#: ../src/ui/modifiers.cpp:137
 msgid "Remove from selection"
 msgstr "从选区中移除"
 
-#: ../src/ui/modifiers.cpp:108
+#: ../src/ui/modifiers.cpp:137
 msgid "Remove items from existing selection"
 msgstr "从现有选择中移除项目"
 
-#: ../src/ui/modifiers.cpp:109
+#: ../src/ui/modifiers.cpp:138
 msgid "Forced Drag"
 msgstr "强制拖拽"
 
-#: ../src/ui/modifiers.cpp:109
+#: ../src/ui/modifiers.cpp:138
 msgid "Drag objects even if the mouse isn't over them"
 msgstr "即使鼠标不在对象上方也拖拽对象"
 
-#: ../src/ui/modifiers.cpp:110
+#: ../src/ui/modifiers.cpp:139
 msgid "Cycle through objects"
 msgstr "对象间循环"
 
-#: ../src/ui/modifiers.cpp:110
+#: ../src/ui/modifiers.cpp:139
 msgid "Scroll through objects under the cursor"
 msgstr "鼠标下方对象循环选择"
 
-#: ../src/ui/modifiers.cpp:111
+#: ../src/ui/modifiers.cpp:140
 #, fuzzy
 #| msgid "Duplicate/delete mode"
 msgid "Duplicate selection on drag"
 msgstr "创建模式副本/删除模式"
 
-#: ../src/ui/modifiers.cpp:112
+#: ../src/ui/modifiers.cpp:140
 #, fuzzy
 #| msgid "Duplicate an existing layer"
 msgid "Duplicate selection when starting a drag"
 msgstr "再制一个已有的层"
 
-#: ../src/ui/modifiers.cpp:115
+#: ../src/ui/modifiers.cpp:141
+#, fuzzy
+#| msgid "Remove stroke"
+msgid "Remove snap target"
+msgstr "移除描边"
+
+#: ../src/ui/modifiers.cpp:141
+msgid "Remove snap target during a drag"
+msgstr ""
+
+#: ../src/ui/modifiers.cpp:144
 msgid "Move one axis only"
 msgstr "单向移动"
 
-#: ../src/ui/modifiers.cpp:115
+#: ../src/ui/modifiers.cpp:144
 msgid "When dragging items, confine to either x or y axis"
 msgstr "移动对象时，仅沿 X 方向或仅沿 Y 方向移动"
 
-#: ../src/ui/modifiers.cpp:116
+#: ../src/ui/modifiers.cpp:145
 msgid "Move in increments"
 msgstr "增量移动"
 
-#: ../src/ui/modifiers.cpp:116
+#: ../src/ui/modifiers.cpp:145
 #, fuzzy
 #| msgid "Move the objects by set increments when dragging"
 msgid "Move the objects by increments of grid pitch when dragging"
 msgstr "按设定的增量移动对象"
 
-#: ../src/ui/modifiers.cpp:117
+#: ../src/ui/modifiers.cpp:146
 msgid "No Move Snapping"
 msgstr "移动时禁用吸附"
 
-#: ../src/ui/modifiers.cpp:117
+#: ../src/ui/modifiers.cpp:146
 msgid "Disable snapping when moving objects"
 msgstr "移动对象时禁用吸附"
 
-#: ../src/ui/modifiers.cpp:118
+#: ../src/ui/modifiers.cpp:147
 msgid "Keep aspect ratio"
 msgstr "保持宽高比"
 
-#: ../src/ui/modifiers.cpp:118
+#: ../src/ui/modifiers.cpp:147
 msgid "When resizing objects, confine the aspect ratio"
 msgstr "调整对象尺寸时，限制宽高比"
 
-#: ../src/ui/modifiers.cpp:119
+#: ../src/ui/modifiers.cpp:148
 msgid "Transform in increments"
 msgstr "增量变换"
 
-#: ../src/ui/modifiers.cpp:119
+#: ../src/ui/modifiers.cpp:148
 msgid "Scale, rotate or skew by set increments"
 msgstr "按设定的增量缩放、旋转或倾斜"
 
-#: ../src/ui/modifiers.cpp:120
+#: ../src/ui/modifiers.cpp:149
 msgid "Transform around center"
 msgstr "中心变换"
 
-#: ../src/ui/modifiers.cpp:120
+#: ../src/ui/modifiers.cpp:149
 msgid ""
 "When scaling, scale selection symmetrically around its rotation center. When "
 "rotating/skewing, transform relative to opposite corner/edge."
@@ -33104,216 +33169,377 @@ msgstr ""
 "缩放时，围绕旋转中心对称缩放选取项。当旋转/倾斜时，相对于相对的顶点/边进行变"
 "换。"
 
-#: ../src/ui/modifiers.cpp:121
+#: ../src/ui/modifiers.cpp:150
 msgid "No Transform Snapping"
 msgstr "变换时禁用吸附"
 
-#: ../src/ui/modifiers.cpp:121
-msgid "Disable snapping when transforming object."
+#: ../src/ui/modifiers.cpp:150
+#, fuzzy
+#| msgid "Disable snapping when transforming object."
+msgid "Disable snapping when transforming object"
 msgstr "变换时禁用吸附。"
 
-#: ../src/ui/modifiers.cpp:125
+#: ../src/ui/modifiers.cpp:154
 msgid "Switch mode"
 msgstr "模式切换"
 
-#: ../src/ui/modifiers.cpp:125
-msgid "Change shape builder mode temporarily by holding a modifier key."
+#: ../src/ui/modifiers.cpp:154
+#, fuzzy
+#| msgid "Change shape builder mode temporarily by holding a modifier key."
+msgid "Change shape builder mode temporarily by holding a modifier key"
 msgstr "按辅助键可临时修改图形生成模式。"
 
-#: ../src/ui/modifiers.cpp:127
+#: ../src/ui/modifiers.cpp:156
 #, fuzzy
 #| msgid "Scale along Z axis:"
 msgid "Extrude along the Z axis"
 msgstr "沿 Z 轴缩放:"
 
-#: ../src/ui/modifiers.cpp:127
-msgid "Extends the 3D box in one dimension only."
+#: ../src/ui/modifiers.cpp:156
+msgid "Extend the 3D box in one dimension only"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:128
+#: ../src/ui/modifiers.cpp:157
 msgid "Extrude along the Y and Z axes"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:128
-msgid "Extends the 3D box in two dimensions."
+#: ../src/ui/modifiers.cpp:157
+msgid "Extend the 3D box in two dimensions"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:130
+#: ../src/ui/modifiers.cpp:159
 #, fuzzy
 #| msgid "Clean up path"
 msgid "Use a guide path"
 msgstr "清理路径"
 
-#: ../src/ui/modifiers.cpp:130
+#: ../src/ui/modifiers.cpp:159
 #, fuzzy
 #| msgid "Inset selected paths"
-msgid "Use a selected path as a guide."
+msgid "Use a selected path as a guide"
 msgstr "向内偏移已选路径"
 
-#: ../src/ui/modifiers.cpp:131
+#: ../src/ui/modifiers.cpp:160
 #, fuzzy
 #| msgid "Set pattern on stroke"
 msgid "Subtract the drawn stroke"
 msgstr "设置描边图案"
 
-#: ../src/ui/modifiers.cpp:131
+#: ../src/ui/modifiers.cpp:160
 #, fuzzy
 #| msgid "Create and tile the clones of the selection"
-msgid "Subtracts the drawn stroke from the selection."
+msgid "Subtract the drawn stroke from the selection"
 msgstr "创建并平铺选择区的克隆"
 
-#: ../src/ui/modifiers.cpp:132
+#: ../src/ui/modifiers.cpp:161
 #, fuzzy
 #| msgid "Add stroke"
 msgid "Add in the drawn stroke"
 msgstr "添加描边"
 
-#: ../src/ui/modifiers.cpp:132
+#: ../src/ui/modifiers.cpp:161
 #, fuzzy
 #| msgid "Reapply the last transformation to the selection"
-msgid "Adds the drawn stroke into the selection."
+msgid "Add the drawn stroke into the selection"
 msgstr "重新应用变换操作到所选对象"
 
-#: ../src/ui/modifiers.cpp:134
+#: ../src/ui/modifiers.cpp:163
 #, fuzzy
 #| msgid "Reverse the direction of the gradient"
 msgid "Reverse direction of drop"
 msgstr "反转渐变色的方向"
 
-#: ../src/ui/modifiers.cpp:134
+#: ../src/ui/modifiers.cpp:163
 msgid ""
 "Drop onto the hovered item from the selected item, instead of the other way "
-"around."
+"around"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:135
+#: ../src/ui/modifiers.cpp:164
 #, fuzzy
 #| msgid "Invert colors"
 msgid "Invert the color"
 msgstr "反色"
 
-#: ../src/ui/modifiers.cpp:135
-msgid "Invert the chosen color when applying it."
+#: ../src/ui/modifiers.cpp:164
+msgid "Invert the chosen color when applying it"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:136
+#: ../src/ui/modifiers.cpp:165
 #, fuzzy
 #| msgid "Apply picked color to stroke"
 msgid "Apply color to stroke"
 msgstr "应用拾取颜色到描边"
 
-#: ../src/ui/modifiers.cpp:136
+#: ../src/ui/modifiers.cpp:165
 #, fuzzy
 #| msgid "Apply last set color to stroke"
-msgid "Apply the chosen color to the stroke, not the fill."
+msgid "Apply the chosen color to the stroke, not the fill"
 msgstr "应用最近设置的颜色到描边"
 
-#: ../src/ui/modifiers.cpp:138
+#: ../src/ui/modifiers.cpp:167
 #, fuzzy
 #| msgid "Apply last set color to stroke"
 msgid "Apply style to item"
 msgstr "应用最近设置的颜色到描边"
 
-#: ../src/ui/modifiers.cpp:138
+#: ../src/ui/modifiers.cpp:167
 #, fuzzy
 #| msgid "Apply the paint to the stroke of objects"
-msgid "Apply the chosen color to the stroke and fill of an item."
+msgid "Apply the chosen color to the stroke and fill of an item"
 msgstr "将绘画应用到对象的描边上"
 
-#: ../src/ui/modifiers.cpp:139
+#: ../src/ui/modifiers.cpp:168
 msgid "Replace only the first color in drag"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:139
-msgid "Replace only the initial color from drag throughout the drag."
+#: ../src/ui/modifiers.cpp:168
+msgid "Replace only the initial color from drag throughout the drag"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:141
+#: ../src/ui/modifiers.cpp:170
+#, fuzzy
+#| msgid "Move handle"
+msgid "Move B-Spline handles"
+msgstr "移动控制柄"
+
+#: ../src/ui/modifiers.cpp:170
+msgid "When dragging a B-Spline segment, create and/or move handles instead"
+msgstr ""
+
+#: ../src/ui/modifiers.cpp:171
+#, fuzzy
+#| msgid "Corner node handle"
+msgid "Confine to handles"
+msgstr "尖角节点控制柄"
+
+#: ../src/ui/modifiers.cpp:171
+#, fuzzy
+#| msgid "When dragging items, confine to either x or y axis"
+msgid "When dragging, confine to the handle lines"
+msgstr "移动对象时，仅沿 X 方向或仅沿 Y 方向移动"
+
+#: ../src/ui/modifiers.cpp:172
+#, fuzzy
+#| msgid "Change node type"
+msgid "Change node type"
+msgstr "改变节点类型"
+
+#: ../src/ui/modifiers.cpp:172
+#, fuzzy
+#| msgid "Cycle through objects"
+msgid "Cycle through node types when clicked"
+msgstr "对象间循环"
+
+#: ../src/ui/modifiers.cpp:173 ../share/ui/dialog-xml.glade:61
+msgid "Delete node"
+msgstr "删除节点"
+
+#: ../src/ui/modifiers.cpp:173
+#, fuzzy
+#| msgid "Delete node"
+msgid "Delete node when clicked"
+msgstr "删除节点"
+
+#: ../src/ui/modifiers.cpp:174
+#, fuzzy
+#| msgid "Delete gradient"
+msgid "Delete segment"
+msgstr "删除渐变"
+
+#: ../src/ui/modifiers.cpp:174
+msgid "Delete segment when double-clicked"
+msgstr ""
+
+#: ../src/ui/modifiers.cpp:175
+#, fuzzy
+#| msgid "Drag handle"
+msgid "Drag handle from node"
+msgstr "拖动控制柄"
+
+#: ../src/ui/modifiers.cpp:175
+#, fuzzy
+#| msgctxt "Undo History / XML Editor"
+#| msgid "Create new element node"
+msgid "Create a new handle from a node"
+msgstr "创建新元素节点"
+
+#: ../src/ui/modifiers.cpp:176
 msgid "Linear node selection"
 msgstr "线性节点选择"
 
-#: ../src/ui/modifiers.cpp:141
+#: ../src/ui/modifiers.cpp:176
 msgid "Select the next nodes with scroll wheel or keyboard"
 msgstr "用鼠标滚轮或键盘选择下一下节点"
 
-#: ../src/ui/modifiers.cpp:142
-msgid "Inverted node selection"
-msgstr "反向节点选择"
-
-#: ../src/ui/modifiers.cpp:142
-msgid "Select nodes outside the selection area"
-msgstr "选择选区外的节点"
-
-#: ../src/ui/modifiers.cpp:143
-msgid "Remove nodes from selection"
-msgstr "从选区中移除节点"
-
-#: ../src/ui/modifiers.cpp:143
-msgid "Remove selected nodes from the selection"
-msgstr "从选区中移除选定的节点"
-
-#: ../src/ui/modifiers.cpp:144
+#: ../src/ui/modifiers.cpp:177
 msgid "Spatial node selection"
 msgstr "空间节点选择"
 
-#: ../src/ui/modifiers.cpp:144
+#: ../src/ui/modifiers.cpp:177
 msgid "Select more nodes with scroll wheel or keyboard"
 msgstr "用鼠标滚轮或键盘选择更多节点"
 
-#: ../src/ui/modifiers.cpp:152
+#: ../src/ui/modifiers.cpp:178
+#, fuzzy
+#| msgid "Insert node"
+msgid "Insert new node"
+msgstr "插入节点"
+
+#: ../src/ui/modifiers.cpp:178
+#, fuzzy
+#| msgid "Add node to Left"
+msgid "Add a new node to a curve"
+msgstr "添加节点至左侧"
+
+#: ../src/ui/modifiers.cpp:179
+msgid "Inverted node selection"
+msgstr "反向节点选择"
+
+#: ../src/ui/modifiers.cpp:179
+msgid "Select nodes outside the selection area"
+msgstr "选择选区外的节点"
+
+#: ../src/ui/modifiers.cpp:180
+#, fuzzy
+#| msgid "Move handle"
+msgid "Move handles together"
+msgstr "移动控制柄"
+
+#: ../src/ui/modifiers.cpp:180
+msgid "Move both node handles together during a drag"
+msgstr ""
+
+#: ../src/ui/modifiers.cpp:181
+#, fuzzy
+#| msgid "Preserve original text"
+msgid "Preserve handle length"
+msgstr "保留源文本"
+
+#: ../src/ui/modifiers.cpp:181
+msgid "Keep the node handle length constant during a drag"
+msgstr ""
+
+#: ../src/ui/modifiers.cpp:182
+msgid "Remove nodes from selection"
+msgstr "从选区中移除节点"
+
+#: ../src/ui/modifiers.cpp:182
+msgid "Remove selected nodes from the selection"
+msgstr "从选区中移除选定的节点"
+
+#: ../src/ui/modifiers.cpp:183
+#, fuzzy
+#| msgid "Retract handle"
+msgid "Retract handle into node"
+msgstr "收回控制柄"
+
+#: ../src/ui/modifiers.cpp:183
+#, fuzzy
+#| msgid "Alignment handles with third click"
+msgid "Remove handle when clicked"
+msgstr "带有第三次单击的对齐控制柄"
+
+#: ../src/ui/modifiers.cpp:184
+#, fuzzy
+#| msgid "Straighten segments"
+msgid "Straighten segment"
+msgstr "拉直线段"
+
+#: ../src/ui/modifiers.cpp:184
+#, fuzzy
+#| msgid "Straighten segments"
+msgid "Straighten segment when double-clicked"
+msgstr "拉直线段"
+
+#: ../src/ui/modifiers.cpp:186
+#, fuzzy
+#| msgid "Cone angle"
+msgid "Snap angle"
+msgstr "圆锥角"
+
+#: ../src/ui/modifiers.cpp:186
+#, fuzzy
+#| msgid "Snap an item's rotation center"
+msgid "Snap while rotating spiral"
+msgstr "吸附一个项目的旋转中心"
+
+#: ../src/ui/modifiers.cpp:188
+#, fuzzy
+#| msgid "<b>Ctrl</b>: snap angle; keep rays radial"
+msgid "Snap angle; keep rays radial"
+msgstr "<b>Ctrl</b>:吸附角度;保持辐向半径"
+
+#: ../src/ui/modifiers.cpp:188
+msgid "Snap while rotating star or polygon"
+msgstr ""
+
+#: ../src/ui/modifiers.cpp:190
+#, fuzzy
+#| msgid "Invert mask"
+msgid "Invert tweak"
+msgstr "反转蒙版"
+
+#: ../src/ui/modifiers.cpp:190
+#, fuzzy
+#| msgid "Reverse the direction of the gradient"
+msgid "Reverse the direction of the tweak"
+msgstr "反转渐变色的方向"
+
+#: ../src/ui/modifiers.cpp:198
 msgid "No Category"
 msgstr "暂无分类"
 
-#: ../src/ui/modifiers.cpp:153 ../share/ui/inkscape-welcome.glade:287
+#: ../src/ui/modifiers.cpp:199 ../share/ui/inkscape-welcome.glade:287
 #: ../share/extensions/printing_marks.inx:17
 msgid "Canvas"
 msgstr "画布"
 
-#: ../src/ui/modifiers.cpp:154 ../share/ui/dialog-export.glade:45
+#: ../src/ui/modifiers.cpp:200 ../share/ui/dialog-export.glade:45
 #: ../share/ui/dialog-export.glade:685 ../share/ui/object-properties.ui:197
 #: ../share/extensions/printing_marks.inx:18
 msgid "Selection"
 msgstr "选择"
 
-#: ../src/ui/modifiers.cpp:155
+#: ../src/ui/modifiers.cpp:201
 msgid "Movement"
 msgstr "移动"
 
-#: ../src/ui/modifiers.cpp:156
+#: ../src/ui/modifiers.cpp:202
 msgid "Transformations"
 msgstr "变换"
 
-#: ../src/ui/modifiers.cpp:158
+#: ../src/ui/modifiers.cpp:204
 msgid "Shape Builder"
 msgstr "图形生成"
 
-#: ../src/ui/modifiers.cpp:270
+#: ../src/ui/modifiers.cpp:319
 msgid "[NEVER]"
 msgstr "[永不]"
 
 #
 # File: ../src/ui/tool/node.cpp, line: 611
-#: ../src/ui/modifiers.cpp:273
+#: ../src/ui/modifiers.cpp:322
 msgid "Ctrl"
 msgstr "Ctrl"
 
-#: ../src/ui/modifiers.cpp:276
+#: ../src/ui/modifiers.cpp:325
 msgid "Shift"
 msgstr "Shift"
 
-#: ../src/ui/modifiers.cpp:280
+#: ../src/ui/modifiers.cpp:329
 msgid "Alt"
 msgstr "Alt"
 
-#: ../src/ui/modifiers.cpp:284
+#: ../src/ui/modifiers.cpp:333
 msgid "Super"
 msgstr "Super"
 
-#: ../src/ui/modifiers.cpp:288
+#: ../src/ui/modifiers.cpp:337
 msgid "Hyper"
 msgstr "Hyper"
 
-#: ../src/ui/modifiers.cpp:292
+#: ../src/ui/modifiers.cpp:341
 msgid "Meta"
 msgstr "Meta"
 
@@ -33432,11 +33658,11 @@ msgstr ""
 msgid "Drag to move the star"
 msgstr "拖拽可移动星形"
 
-#: ../src/ui/shape-editor-knotholders.cpp:2094
+#: ../src/ui/shape-editor-knotholders.cpp:2093
 msgid "Drag to move the spiral"
 msgstr "拖拽可移动螺旋形"
 
-#: ../src/ui/shape-editor-knotholders.cpp:2097
+#: ../src/ui/shape-editor-knotholders.cpp:2096
 msgid ""
 "Roll/unroll the spiral from <b>inside</b>; with <b>Ctrl</b> to snap angle; "
 "with <b>Alt</b> to converge/diverge"
@@ -33444,7 +33670,7 @@ msgstr ""
 "从<b>内部</b>卷起/展开螺旋;按住 <b>Ctrl</b> 吸附角度;按住 <b>Alt</b> 合并/分"
 "解"
 
-#: ../src/ui/shape-editor-knotholders.cpp:2101
+#: ../src/ui/shape-editor-knotholders.cpp:2100
 msgid ""
 "Roll/unroll the spiral from <b>outside</b>; with <b>Ctrl</b> to snap angle; "
 "with <b>Shift</b> to scale/rotate; with <b>Alt</b> to lock radius"
@@ -33452,55 +33678,55 @@ msgstr ""
 "从<b>外部</b>卷起/展开螺旋;按住 <b>Ctrl</b> 吸附角度;按住 <b>Alt</b> 合并/分"
 "解"
 
-#: ../src/ui/shape-editor-knotholders.cpp:2153
+#: ../src/ui/shape-editor-knotholders.cpp:2152
 msgid "Adjust the <b>offset distance</b>"
 msgstr "调节<b>偏移距离</b>"
 
-#: ../src/ui/shape-editor-knotholders.cpp:2440
+#: ../src/ui/shape-editor-knotholders.cpp:2439
 #, fuzzy
 #| msgid "Modify textpath startOffset"
 msgctxt "Undo"
 msgid "Modify textpath startOffset"
 msgstr "修改文本路径起始偏移量"
 
-#: ../src/ui/shape-editor-knotholders.cpp:2461
+#: ../src/ui/shape-editor-knotholders.cpp:2460
 #, fuzzy
 #| msgid "Change textpath side"
 msgctxt "Undo"
 msgid "Change textpath side"
 msgstr "更改文本路径侧边"
 
-#: ../src/ui/shape-editor-knotholders.cpp:2854
+#: ../src/ui/shape-editor-knotholders.cpp:2853
 msgid "Adjust the <b>rectangular</b> region of the text."
 msgstr "调整文本的<b>矩形</b>区域。"
 
-#: ../src/ui/shape-editor-knotholders.cpp:2861
+#: ../src/ui/shape-editor-knotholders.cpp:2860
 msgid "Adjust the text <b>shape padding</b>."
 msgstr "调整文本的<b>形状内距</b>。"
 
-#: ../src/ui/shape-editor-knotholders.cpp:2872
+#: ../src/ui/shape-editor-knotholders.cpp:2871
 msgid "Adjust the shape's <b>text margin</b>."
 msgstr "调整图形的<b>文本边距</b>。"
 
-#: ../src/ui/shape-editor-knotholders.cpp:2885
+#: ../src/ui/shape-editor-knotholders.cpp:2884
 msgid "Adjust the <b>inline size</b> (line length) of the text."
 msgstr "调整文本的<b>内线尺寸</b>（线长）。"
 
-#: ../src/ui/shape-editor-knotholders.cpp:2907
+#: ../src/ui/shape-editor-knotholders.cpp:2906
 msgid ""
 "<b>Drag</b> to adjust the <b>start offset</b>. <b>Click</b> to open on-"
 "canvas textPath controls."
 msgstr ""
 "<b>拖动</b>调整<b>起始偏移量</b>。<b>单击</b>打开画布上的文本路径控件。"
 
-#: ../src/ui/shape-editor-knotholders.cpp:2914
+#: ../src/ui/shape-editor-knotholders.cpp:2913
 msgid ""
 "<b>Drag</b> to adjust the <b>textpath side</b>. <b>Click</b> to open on-"
 "canvas textPath controls."
 msgstr ""
 "<b>拖动</b>调整<b>文本路径侧边</b>。<b>单击</b>打开画布上的文本路径控件。"
 
-#: ../src/ui/shape-editor-knotholders.cpp:2953
+#: ../src/ui/shape-editor-knotholders.cpp:2952
 msgid "Drag to resize the <b>flowed text frame</b>"
 msgstr "拖动或者改变<b>浮动文字框架</b>尺寸"
 
@@ -33516,178 +33742,199 @@ msgstr "选择要导入的文件"
 msgid "Select a filename for export"
 msgstr "选择导出的文件名"
 
-#: ../src/ui/tool/curve-drag-point.cpp:133
+#: ../src/ui/tool/curve-drag-point.cpp:137
 #, fuzzy
 #| msgid "Drag curve"
 msgctxt "Undo"
 msgid "Drag curve"
 msgstr "拖动曲线"
 
-#: ../src/ui/tool/curve-drag-point.cpp:177
+#: ../src/ui/tool/curve-drag-point.cpp:187
 #, fuzzy
 #| msgid "Remove segment"
 msgctxt "Undo"
 msgid "Remove segment"
 msgstr "删除线段"
 
-#: ../src/ui/tool/curve-drag-point.cpp:181
+#: ../src/ui/tool/curve-drag-point.cpp:191
 #, fuzzy
 #| msgid "Straighten segments"
 msgctxt "Undo"
 msgid "Straighten segments"
 msgstr "拉直线段"
 
-#: ../src/ui/tool/curve-drag-point.cpp:206
+#: ../src/ui/tool/curve-drag-point.cpp:221
+#, fuzzy
+#| msgctxt "Path segment tip"
+#| msgid "<b>Shift</b>: drag to open or move BSpline handles"
 msgctxt "Path segment tip"
-msgid "<b>Shift</b>: drag to open or move BSpline handles"
+msgid "<b>%1</b>: drag to open or move BSpline handles"
 msgstr "<b>Shift</b>:拖动继续选择节点"
 
-#: ../src/ui/tool/curve-drag-point.cpp:210
+#: ../src/ui/tool/curve-drag-point.cpp:225
+#, fuzzy
+#| msgctxt "Path segment tip"
+#| msgid "<b>Shift</b>: click to toggle segment selection"
 msgctxt "Path segment tip"
-msgid "<b>Shift</b>: click to toggle segment selection"
+msgid "<b>%1</b>: click to toggle segment selection"
 msgstr "<b>Shift</b>:单击切换线段选择"
 
-#: ../src/ui/tool/curve-drag-point.cpp:214
+#: ../src/ui/tool/curve-drag-point.cpp:229
+#, fuzzy
+#| msgctxt "Path segment tip"
+#| msgid "<b>Ctrl+Alt</b>: click to insert a node"
 msgctxt "Path segment tip"
-msgid "<b>Ctrl+Alt</b>: click to insert a node"
+msgid "<b>%1</b>: click to insert a node"
 msgstr "<b>Ctrl+Alt</b>:单击插入节点"
 
-#: ../src/ui/tool/curve-drag-point.cpp:217
+#: ../src/ui/tool/curve-drag-point.cpp:233
 #, fuzzy
 msgctxt "Path segment tip"
-msgid "<b>Alt</b>: double click to change line type"
+msgid "<b>%1</b>: double click to change line type"
 msgstr "<b>Ctrl</b>: 点击改变线条类型"
 
-#: ../src/ui/tool/curve-drag-point.cpp:220
+#: ../src/ui/tool/curve-drag-point.cpp:247
 #, fuzzy
 msgctxt "Path segment tip"
 msgid ""
 "<b>BSpline segment</b>: drag to shape the segment, doubleclick to insert "
-"node, click to select (more: Alt, Shift, Ctrl+Alt)"
+"node, click to select (more: %1)"
 msgstr ""
 "<b>B 样条线段</b>:拖动以创建图形，双击添加节点，单击选择 (更多:Shift、"
 "Ctrl+Alt)"
 
-#: ../src/ui/tool/curve-drag-point.cpp:224
+#: ../src/ui/tool/curve-drag-point.cpp:251
 #, fuzzy
 msgctxt "Path segment tip"
 msgid ""
 "<b>Linear segment</b>: drag to convert to a Bezier segment, doubleclick to "
-"insert node, click to select (more: Alt, Shift, Ctrl+Alt)"
+"insert node, click to select (more: %1)"
 msgstr ""
 "<b>直线段</b>拖动转为贝塞尔线段，双击添加节点，单击选择 (更多:Shift、"
 "Ctrl+Alt)"
 
-#: ../src/ui/tool/curve-drag-point.cpp:227
+#: ../src/ui/tool/curve-drag-point.cpp:254
 #, fuzzy
 msgctxt "Path segment tip"
 msgid ""
 "<b>Bezier segment</b>: drag to shape the segment, doubleclick to insert "
-"node, click to select (more: Alt, Shift, Ctrl+Alt)"
+"node, click to select (more: %1)"
 msgstr ""
 "<b>贝塞尔线段</b>拖动以创建图形，双击添加节点，单击选择 (更多:Shift、"
 "Ctrl+Alt)"
 
-#: ../src/ui/tool/node.cpp:336
+#: ../src/ui/tool/node.cpp:337
 msgid "Corner node handle"
 msgstr "尖角节点控制柄"
 
-#: ../src/ui/tool/node.cpp:338
+#: ../src/ui/tool/node.cpp:339
 msgid "Smooth node handle"
 msgstr "光滑节点控制柄"
 
-#: ../src/ui/tool/node.cpp:340
+#: ../src/ui/tool/node.cpp:341
 msgid "Symmetric node handle"
 msgstr "对称节点控制柄"
 
-#: ../src/ui/tool/node.cpp:342
+#: ../src/ui/tool/node.cpp:343
 msgid "Auto-smooth node handle"
 msgstr "自动平滑节点控制柄"
 
-#: ../src/ui/tool/node.cpp:374 ../src/ui/tool/node.cpp:397
+#: ../src/ui/tool/node.cpp:375 ../src/ui/tool/node.cpp:398
 #, fuzzy
 #| msgid "Change node type"
 msgctxt "Undo"
 msgid "Change node type"
 msgstr "改变节点类型"
 
-#: ../src/ui/tool/node.cpp:623
+#: ../src/ui/tool/node.cpp:621
 msgctxt "Status line hint"
 msgid "node control handle"
 msgstr "节点控制柄"
 
-#: ../src/ui/tool/node.cpp:628
-#, c-format
+#: ../src/ui/tool/node.cpp:634
+#, fuzzy, c-format
+#| msgctxt "Status line hint"
+#| msgid ""
+#| "<b>Shift+Ctrl+Alt</b>: preserve length and snap rotation angle to %g° "
+#| "increments, and rotate both handles"
 msgctxt "Status line hint"
 msgid ""
-"<b>Shift+Ctrl+Alt</b>: preserve length and snap rotation angle to %g° "
-"increments, and rotate both handles"
+"<b>%s</b>: preserve length and snap rotation angle to %g° increments, and "
+"rotate both handles"
 msgstr ""
 "<b>Shift+Ctrl+Alt</b>: 保留长度并限制旋转角度为 %g° 的整数倍,且同时旋转两个手"
 "柄"
 
-#: ../src/ui/tool/node.cpp:633
-#, c-format
+#: ../src/ui/tool/node.cpp:641
+#, fuzzy, c-format
+#| msgctxt "Status line hint"
+#| msgid ""
+#| "<b>Ctrl+Alt</b>: preserve length and snap rotation angle to %g° increments"
 msgctxt "Status line hint"
-msgid ""
-"<b>Ctrl+Alt</b>: preserve length and snap rotation angle to %g° increments"
+msgid "<b>%s</b>: preserve length and snap rotation angle to %g° increments"
 msgstr "<b>Ctrl+Alt</b>:保留长度并限制旋转角度为 %g° 的整数倍"
 
-#: ../src/ui/tool/node.cpp:639
+#: ../src/ui/tool/node.cpp:649
+#, fuzzy, c-format
+#| msgctxt "Path handle tip"
+#| msgid "<b>Shift+Alt</b>: preserve handle length and rotate both handles"
 msgctxt "Path handle tip"
-msgid "<b>Shift+Alt</b>: preserve handle length and rotate both handles"
+msgid "<b>%s</b>: preserve handle length and rotate both handles"
 msgstr "<b>Shift+Alt</b>:保持控制柄长度并且同时旋转两个控制柄"
 
-#: ../src/ui/tool/node.cpp:641
+#: ../src/ui/tool/node.cpp:652
+#, fuzzy, c-format
+#| msgctxt "Path handle tip"
+#| msgid "<b>Alt</b>: preserve handle length while dragging"
 msgctxt "Path handle tip"
-msgid "<b>Alt</b>: preserve handle length while dragging"
+msgid "<b>%s</b>: preserve handle length while dragging"
 msgstr "<b>Alt</b>:在拖动时保持控制手柄长度不变"
 
-#: ../src/ui/tool/node.cpp:647
-#, c-format
+#: ../src/ui/tool/node.cpp:661
+#, fuzzy, c-format
+#| msgctxt "Path handle tip"
+#| msgid ""
+#| "<b>Shift+Ctrl</b>: snap rotation angle to %g° increments, and rotate both "
+#| "handles"
 msgctxt "Path handle tip"
 msgid ""
-"<b>Shift+Ctrl</b>: snap rotation angle to %g° increments, and rotate both "
-"handles"
+"<b>%s</b>: snap rotation angle to %g° increments, and rotate both handles"
 msgstr "<b>Shift+Ctrl</b>: 限制旋转角度为 %g° 的整数倍,且同时旋转两个控制柄"
 
-#: ../src/ui/tool/node.cpp:651
+#: ../src/ui/tool/node.cpp:666
+#, fuzzy, c-format
+#| msgctxt "Path handle tip"
+#| msgid ""
+#| "<b>Ctrl</b>: Snap handle to steps defined in BSpline Live Path Effect"
 msgctxt "Path handle tip"
-msgid "<b>Ctrl</b>: Snap handle to steps defined in BSpline Live Path Effect"
+msgid "<b>%s</b>: Snap handle to steps defined in BSpline Live Path Effect"
 msgstr "<b>Ctrl</b>: 旋转角度步进限制取决于 B 样条实时路径效果"
 
-#: ../src/ui/tool/node.cpp:654
-#, c-format
+#: ../src/ui/tool/node.cpp:670
+#, fuzzy, c-format
+#| msgctxt "Path handle tip"
+#| msgid "<b>Ctrl</b>: snap rotation angle to %g° increments, click to retract"
 msgctxt "Path handle tip"
-msgid "<b>Ctrl</b>: snap rotation angle to %g° increments, click to retract"
+msgid "<b>%s</b>: snap rotation angle to %g° increments, click to retract"
 msgstr "<b>Ctrl</b>:吸附旋转角度为 %g° 的增量，单击则撤销"
 
-#: ../src/ui/tool/node.cpp:659
+#: ../src/ui/tool/node.cpp:675
+#, fuzzy
+#| msgctxt "Path handle tip"
+#| msgid "<b>Shift</b>: rotate both handles by the same angle"
 msgctxt "Path handle tip"
-msgid "<b>Shift</b>: rotate both handles by the same angle"
+msgid "<b>%1</b>: rotate both handles by the same angle"
 msgstr "<b>Shift</b>: 两个控制柄旋转角度相同"
 
-#: ../src/ui/tool/node.cpp:661
+#: ../src/ui/tool/node.cpp:677
+#, fuzzy
+#| msgctxt "Path handle tip"
+#| msgid "<b>Shift</b>: move handle"
 msgctxt "Path handle tip"
-msgid "<b>Shift</b>: move handle"
+msgid "<b>%1</b>: move handle"
 msgstr "<b>Shift</b>: 移动手柄"
 
-#: ../src/ui/tool/node.cpp:667
-msgctxt "Status line hint"
-msgid "Shift, Ctrl, Alt"
-msgstr "Shift, Ctrl, Alt"
-
-#: ../src/ui/tool/node.cpp:669
-msgctxt "Status line hint"
-msgid "Shift, Ctrl"
-msgstr "Shift, Ctrl"
-
-#: ../src/ui/tool/node.cpp:671
-msgctxt "Status line hint"
-msgid "Ctrl, Alt"
-msgstr "Ctrl, Alt"
-
-#: ../src/ui/tool/node.cpp:675
+#: ../src/ui/tool/node.cpp:696
 #, c-format
 msgctxt "Status line hint"
 msgid ""
@@ -33697,7 +33944,7 @@ msgstr ""
 "<b>B 样条节点控制柄</b> (%.3g 力道): 按Shift+点击+拖拽移动, 双击重置. (更多: "
 "%s)"
 
-#: ../src/ui/tool/node.cpp:681
+#: ../src/ui/tool/node.cpp:702
 #, c-format
 msgctxt "Status line hint"
 msgid ""
@@ -33706,7 +33953,7 @@ msgid ""
 msgstr ""
 "<b>%s</b>: 拖动调整路径, 悬停锁定, Shift+S平滑, Shift+Y对称. (更多: %s)"
 
-#: ../src/ui/tool/node.cpp:693
+#: ../src/ui/tool/node.cpp:714
 #, c-format
 msgctxt "Status line hint"
 msgid ""
@@ -33714,7 +33961,7 @@ msgid ""
 "(more: %s)"
 msgstr "<b>%s</b>: 点击+拖动调整路径, 悬停锁定, Shift+Y对称. (更多: %s)"
 
-#: ../src/ui/tool/node.cpp:703
+#: ../src/ui/tool/node.cpp:724
 #, c-format
 msgctxt "Status line hint"
 msgid ""
@@ -33722,225 +33969,279 @@ msgid ""
 "(more: %s)"
 msgstr "<b>%s</b>: 拖动以使平滑, 悬停以锁定, Shift+Y 对称. (更多: %s)"
 
-#: ../src/ui/tool/node.cpp:712
+#: ../src/ui/tool/node.cpp:733
 #, c-format
 msgctxt "Status line hint"
 msgid "<b>%s</b>: drag to shape the path. (more: %s)"
 msgstr "<b>%s</b>: 点击+拖动调整路径. (更多: %s)"
 
-#: ../src/ui/tool/node.cpp:719
+#: ../src/ui/tool/node.cpp:740
 msgctxt "Status line hint"
 msgid "<b>unknown node handle</b>"
 msgstr "<b>未知的节点控制柄</b>"
 
-#: ../src/ui/tool/node.cpp:741
+#: ../src/ui/tool/node.cpp:762
 #, c-format
 msgctxt "Status line hint"
 msgid "Move handle by %s, %s; angle %.2f°, length %s"
 msgstr "移动控制柄 %s, %s;角度 %.2f°，长度 %s"
 
-#: ../src/ui/tool/node.cpp:1610
+#: ../src/ui/tool/node.cpp:1634
 msgctxt "Path node tip"
 msgid "node handle"
 msgstr "节点控制柄"
 
-#: ../src/ui/tool/node.cpp:1621
+#: ../src/ui/tool/node.cpp:1651
+#, fuzzy
+#| msgctxt "Path node tip"
+#| msgid "<b>Shift</b>: drag out a handle, click to toggle selection"
 msgctxt "Path node tip"
-msgid "<b>Shift</b>: drag out a handle, click to toggle selection"
+msgid "<b>%1</b>: drag out a handle, click to toggle selection"
 msgstr "<b>Shift</b>:拖出一个控制柄，单击切换选择"
 
-#: ../src/ui/tool/node.cpp:1623
+#: ../src/ui/tool/node.cpp:1654
+#, fuzzy
+#| msgctxt "Path node tip"
+#| msgid "<b>Shift</b>: click to toggle selection"
 msgctxt "Path node tip"
-msgid "<b>Shift</b>: click to toggle selection"
+msgid "<b>%1</b>: click to toggle selection"
 msgstr "<b>Shift</b>:单击切换选择"
 
-#: ../src/ui/tool/node.cpp:1629
+#: ../src/ui/tool/node.cpp:1660
+#, fuzzy
+#| msgctxt "Path node tip"
+#| msgid ""
+#| "<b>Ctrl+Alt</b>: move along handle lines or line segment, click to delete "
+#| "node"
 msgctxt "Path node tip"
 msgid ""
-"<b>Ctrl+Alt</b>: move along handle lines or line segment, click to delete "
-"node"
+"<b>%1</b>: move along handle lines or line segment, click to delete node"
 msgstr "<b>Ctrl+Alt</b>: 沿着控制柄线条或线段移动，单击删除节点"
 
-#: ../src/ui/tool/node.cpp:1631
+#: ../src/ui/tool/node.cpp:1665
+#, fuzzy
+#| msgctxt "Path node tip"
+#| msgid "<b>Ctrl</b>: move along axes, click to change node type"
 msgctxt "Path node tip"
-msgid "<b>Ctrl</b>: move along axes, click to change node type"
+msgid "<b>%1</b>: move along axes, click to change node type"
 msgstr "<b>Ctrl</b>:沿着轴移动，单击为更改节点类型"
 
-#: ../src/ui/tool/node.cpp:1636
+#: ../src/ui/tool/node.cpp:1681
+#, fuzzy, c-format
+#| msgctxt "Status line hint"
+#| msgid "<b>%s</b>: drag to shape the path. (more: %s)"
 msgctxt "Path node tip"
-msgid "<b>Alt</b>: sculpt nodes"
-msgstr "<b>Alt</b>:定型节点"
+msgid "<b>%s</b>: drag to shape the path. (more: %s)"
+msgstr "<b>%s</b>: 点击+拖动调整路径. (更多: %s)"
 
-#: ../src/ui/tool/node.cpp:1646
-#, c-format
+#: ../src/ui/tool/node.cpp:1687
+#, fuzzy, c-format
+#| msgctxt "Path node tip"
+#| msgid ""
+#| "<b>BSpline node</b> (%.3g power): drag to shape the path. (more: Shift, "
+#| "Ctrl, Alt)"
 msgctxt "Path node tip"
-msgid "<b>%s</b>: drag to shape the path. (more: Shift, Ctrl, Alt)"
-msgstr "<b>%s</b>: 拖动可修改路径形状. (辅助键: Shift, Ctrl, Alt)"
-
-#: ../src/ui/tool/node.cpp:1652
-#, c-format
-msgctxt "Path node tip"
-msgid ""
-"<b>BSpline node</b> (%.3g power): drag to shape the path. (more: Shift, "
-"Ctrl, Alt)"
+msgid "<b>BSpline node</b> (%.3g power): drag to shape the path. (more: %s)"
 msgstr ""
 "<b>BSpline node</b> (%.3g power): 拖动可修改路径形状. (辅助键: Shift, Ctrl, "
 "Alt)"
 
-#: ../src/ui/tool/node.cpp:1659
-#, c-format
+#: ../src/ui/tool/node.cpp:1694
+#, fuzzy, c-format
+#| msgctxt "Path node tip"
+#| msgid ""
+#| "<b>%s</b>: drag to shape the path, click to toggle scale/rotation "
+#| "handles. (more: Shift, Ctrl, Alt)"
 msgctxt "Path node tip"
 msgid ""
 "<b>%s</b>: drag to shape the path, click to toggle scale/rotation handles. "
-"(more: Shift, Ctrl, Alt)"
+"(more: %s)"
 msgstr ""
 "<b>%s</b>: 单击可切换缩放/旋转控制,拖动可修改路径形状. (辅助键: Shift, Ctrl, "
 "Alt)"
 
-#: ../src/ui/tool/node.cpp:1668
-#, c-format
+#: ../src/ui/tool/node.cpp:1703
+#, fuzzy, c-format
+#| msgctxt "Path node tip"
+#| msgid ""
+#| "<b>%s</b>: drag to shape the path, click to select only this node. (more: "
+#| "Shift, Ctrl, Alt)"
 msgctxt "Path node tip"
 msgid ""
-"<b>%s</b>: drag to shape the path, click to select only this node. (more: "
-"Shift, Ctrl, Alt)"
+"<b>%s</b>: drag to shape the path, click to select only this node. (more: %s)"
 msgstr ""
 "<b>%s</b>: 单击可选择该节点,拖动可修改路径形状. (辅助键: Shift, Ctrl, Alt)"
 
-#: ../src/ui/tool/node.cpp:1676
-#, c-format
+#: ../src/ui/tool/node.cpp:1711
+#, fuzzy, c-format
+#| msgctxt "Path node tip"
+#| msgid ""
+#| "<b>BSpline node</b> (%.3g power): drag to shape the path, click to select "
+#| "only this node. (more: Shift, Ctrl, Alt)"
 msgctxt "Path node tip"
 msgid ""
 "<b>BSpline node</b> (%.3g power): drag to shape the path, click to select "
-"only this node. (more: Shift, Ctrl, Alt)"
+"only this node. (more: %s)"
 msgstr ""
 "<b>B 样条节点</b> (%.3g 力道)：单击可选择该节点，拖动可修改路径形状。 (辅助"
 "键: Shift, Ctrl, Alt)"
 
-#: ../src/ui/tool/node.cpp:1697
+#: ../src/ui/tool/node.cpp:1732
 #, c-format
 msgctxt "Path node tip"
 msgid "Move node by %s, %s"
 msgstr "移动节点 %s, %s"
 
-#: ../src/ui/tool/node.cpp:1708
+#: ../src/ui/tool/node.cpp:1743
 msgid "Corner node"
 msgstr "尖角节点"
 
-#: ../src/ui/tool/node.cpp:1712
+#: ../src/ui/tool/node.cpp:1747
 msgid "Symmetric node"
 msgstr "对称节点"
 
-#: ../src/ui/tool/node.cpp:1714
+#: ../src/ui/tool/node.cpp:1749
 msgid "Auto-smooth node"
 msgstr "自动平滑节点"
 
-#: ../src/ui/tool/transform-handle-set.cpp:188
+#: ../src/ui/tool/transform-handle-set.cpp:194
+#, fuzzy
+#| msgctxt "Transform handle tip"
+#| msgid "<b>Shift+Ctrl</b>: scale uniformly about the rotation center"
 msgctxt "Transform handle tip"
-msgid "<b>Shift+Ctrl</b>: scale uniformly about the rotation center"
+msgid "<b>%1</b>: scale uniformly about the rotation center"
 msgstr "<b>Shift+Ctrl</b>:关于旋转中心均匀缩放"
 
-#: ../src/ui/tool/transform-handle-set.cpp:190
+#: ../src/ui/tool/transform-handle-set.cpp:196
+#, fuzzy
+#| msgctxt "Transform handle tip"
+#| msgid "<b>Ctrl:</b> scale uniformly"
 msgctxt "Transform handle tip"
-msgid "<b>Ctrl:</b> scale uniformly"
+msgid "<b>%1</b>: scale uniformly"
 msgstr "<b>Ctrl</b>:均匀缩放"
 
-#: ../src/ui/tool/transform-handle-set.cpp:195
+#: ../src/ui/tool/transform-handle-set.cpp:204
+#, fuzzy
+#| msgctxt "Transform handle tip"
+#| msgid ""
+#| "<b>Shift+Alt</b>: scale using an integer ratio about the rotation center"
 msgctxt "Transform handle tip"
-msgid ""
-"<b>Shift+Alt</b>: scale using an integer ratio about the rotation center"
+msgid "<b>%1</b>: scale using an integer ratio about the rotation center"
 msgstr "<b>Shift+Alt</b>:关于旋转中心以整数比率缩放"
 
-#: ../src/ui/tool/transform-handle-set.cpp:197
+#: ../src/ui/tool/transform-handle-set.cpp:208
+#, fuzzy
+#| msgctxt "Transform handle tip"
+#| msgid "<b>Shift</b>: scale from the rotation center"
 msgctxt "Transform handle tip"
-msgid "<b>Shift</b>: scale from the rotation center"
+msgid "<b>%1</b>: scale from the rotation center"
 msgstr "<b>Shift</b>:从旋转中心缩放"
 
-#: ../src/ui/tool/transform-handle-set.cpp:200
+#: ../src/ui/tool/transform-handle-set.cpp:212
+#, fuzzy
+#| msgctxt "Transform handle tip"
+#| msgid "<b>Alt</b>: scale using an integer ratio"
 msgctxt "Transform handle tip"
-msgid "<b>Alt</b>: scale using an integer ratio"
+msgid "<b>%1</b>: scale using an integer ratio"
 msgstr "<b>Alt</b>:以整数比率缩放"
 
-#: ../src/ui/tool/transform-handle-set.cpp:202
+#: ../src/ui/tool/transform-handle-set.cpp:214
 msgctxt "Transform handle tip"
 msgid "<b>Scale handle</b>: drag to scale the selection"
 msgstr "<b>缩放控制柄</b>:拖动以缩放选中对象"
 
-#: ../src/ui/tool/transform-handle-set.cpp:208
+#: ../src/ui/tool/transform-handle-set.cpp:220
 #, c-format
 msgctxt "Transform handle tip"
 msgid "Scale by %.2f%% x %.2f%%"
 msgstr "按 %.2f%% × %.2f%% 缩放"
 
-#: ../src/ui/tool/transform-handle-set.cpp:427
-#, c-format
+#: ../src/ui/tool/transform-handle-set.cpp:454
+#, fuzzy
+#| msgctxt "Transform handle tip"
+#| msgid ""
+#| "<b>Shift+Ctrl</b>: rotate around the opposite corner and snap angle to "
+#| "%f° increments"
 msgctxt "Transform handle tip"
 msgid ""
-"<b>Shift+Ctrl</b>: rotate around the opposite corner and snap angle to %f° "
-"increments"
+"<b>%1</b>: rotate around the opposite corner and snap angle to %2° increments"
 msgstr "<b>Shift+Ctrl</b>:绕对角旋转并以增量 %f° 的角度"
 
-#: ../src/ui/tool/transform-handle-set.cpp:430
+#: ../src/ui/tool/transform-handle-set.cpp:458
+#, fuzzy
+#| msgctxt "Transform handle tip"
+#| msgid "<b>Shift</b>: rotate around the opposite corner"
 msgctxt "Transform handle tip"
-msgid "<b>Shift</b>: rotate around the opposite corner"
+msgid "<b>%1</b>: rotate around the opposite corner"
 msgstr "<b>Shift</b>:围绕对角旋转"
 
-#: ../src/ui/tool/transform-handle-set.cpp:434
-#, c-format
+#: ../src/ui/tool/transform-handle-set.cpp:462
+#, fuzzy
+#| msgctxt "Transform handle tip"
+#| msgid "<b>Ctrl</b>: snap angle to %f° increments"
 msgctxt "Transform handle tip"
-msgid "<b>Ctrl</b>: snap angle to %f° increments"
+msgid "<b>%1</b>: snap angle to %2° increments"
 msgstr "<b>Ctrl</b>：吸附角度为 %f° 的增量"
 
-#: ../src/ui/tool/transform-handle-set.cpp:436
+#: ../src/ui/tool/transform-handle-set.cpp:465
 msgctxt "Transform handle tip"
 msgid ""
 "<b>Rotation handle</b>: drag to rotate the selection around the rotation "
 "center"
 msgstr "<b>旋转控制柄</b>:拖动以根据中心旋转选中对象"
 
-#: ../src/ui/tool/transform-handle-set.cpp:442
+#: ../src/ui/tool/transform-handle-set.cpp:471
 #, c-format
 msgctxt "Transform handle tip"
 msgid "Rotate by %.2f°"
 msgstr "旋转 %.2f°"
 
-#: ../src/ui/tool/transform-handle-set.cpp:561
-#, c-format
+#: ../src/ui/tool/transform-handle-set.cpp:598
+#, fuzzy
+#| msgctxt "Transform handle tip"
+#| msgid ""
+#| "<b>Shift+Ctrl</b>: skew about the rotation center with snapping to %f° "
+#| "increments"
 msgctxt "Transform handle tip"
 msgid ""
-"<b>Shift+Ctrl</b>: skew about the rotation center with snapping to %f° "
-"increments"
+"<b>%1</b>: skew about the rotation center with snapping to %2° increments"
 msgstr "<b>Shift+Ctrl</b>:绕旋转中心旋转并吸附增量为 %f° 的角度"
 
-#: ../src/ui/tool/transform-handle-set.cpp:564
+#: ../src/ui/tool/transform-handle-set.cpp:602
+#, fuzzy
+#| msgctxt "Transform handle tip"
+#| msgid "<b>Shift</b>: skew about the rotation center"
 msgctxt "Transform handle tip"
-msgid "<b>Shift</b>: skew about the rotation center"
+msgid "<b>%1</b>: skew about the rotation center"
 msgstr "<b>Shift</b>:根据旋转中心扭曲"
 
-#: ../src/ui/tool/transform-handle-set.cpp:568
-#, c-format
+#: ../src/ui/tool/transform-handle-set.cpp:606
+#, fuzzy
+#| msgctxt "Transform handle tip"
+#| msgid "<b>Ctrl</b>: snap skew angle to %f° increments"
 msgctxt "Transform handle tip"
-msgid "<b>Ctrl</b>: snap skew angle to %f° increments"
+msgid "<b>%1</b>: snap skew angle to %2° increments"
 msgstr "<b>Ctrl</b>：吸附倾斜角度为 %f° 的增量"
 
-#: ../src/ui/tool/transform-handle-set.cpp:571
+#: ../src/ui/tool/transform-handle-set.cpp:610
 msgctxt "Transform handle tip"
 msgid ""
 "<b>Skew handle</b>: drag to skew (shear) selection about the opposite handle"
 msgstr "<b>扭转控制柄</b>:拖动以根据相对控制柄扭曲(切变)选中对象"
 
-#: ../src/ui/tool/transform-handle-set.cpp:578
+#: ../src/ui/tool/transform-handle-set.cpp:617
 #, c-format
 msgctxt "Transform handle tip"
 msgid "Skew horizontally by %.2f°"
 msgstr "水平扭曲 %.2f°"
 
-#: ../src/ui/tool/transform-handle-set.cpp:581
+#: ../src/ui/tool/transform-handle-set.cpp:620
 #, c-format
 msgctxt "Transform handle tip"
 msgid "Skew vertically by %.2f°"
 msgstr "垂直扭曲 %.2f°"
 
-#: ../src/ui/tool/transform-handle-set.cpp:632
+#: ../src/ui/tool/transform-handle-set.cpp:674
 msgctxt "Transform handle tip"
 msgid "<b>Rotation center</b>: drag to change the origin of transforms"
 msgstr "<b>旋转中心</b>:拖动以修改变换的起始点"
@@ -34704,7 +35005,7 @@ msgstr "字体样式"
 
 #: ../src/ui/toolbar/text-toolbar.cpp:261
 #: ../src/ui/toolbar/text-toolbar.cpp:1517
-#: ../src/ui/widget/font-selector.cpp:38 ../src/ui/widget/font-selector.cpp:223
+#: ../src/ui/widget/font-selector.cpp:38 ../src/ui/widget/font-selector.cpp:226
 #: ../share/ui/font-list.glade:419 ../share/ui/font-list.glade:602
 msgid "Font size"
 msgstr "字体大小"
@@ -34855,7 +35156,7 @@ msgstr "<b>Ctrl</b>:制作圆或整数比率的椭圆，吸附弧/线段的角�
 msgid "Snap ellipse to mouse pointer"
 msgstr "<b>Alt</b>:以整数比率缩放"
 
-#: ../src/ui/tools/arc-tool.cpp:203
+#: ../src/ui/tools/arc-tool.cpp:203 ../src/ui/tools/rect-tool.cpp:222
 #, fuzzy
 #| msgid "<b>Shift</b>: draw around the starting point"
 msgid "Draw around the starting point"
@@ -35525,113 +35826,121 @@ msgctxt "Undo"
 msgid "Create mesh"
 msgstr "创建网格"
 
-#: ../src/ui/tools/node-tool.cpp:418
+#: ../src/ui/tools/node-tool.cpp:424
 #, c-format
 msgid ""
 "<b>Draw over</b> lines to select their nodes; release <b>%s</b> to switch to "
 "rubberband selection"
 msgstr "<b>在对象上方拖拽</b>可选取对象；松开 <b>%s</b> 可切换成框选"
 
-#: ../src/ui/tools/node-tool.cpp:421
+#: ../src/ui/tools/node-tool.cpp:427
 #, c-format
 msgid ""
 "<b>Drag around</b> nodes to select them; press <b>%s</b> to switch to box "
 "selection"
 msgstr "<b>在对象周围拖拽</b>来选取对象; 按<b>%s</b> 切换到触碰选取"
 
-#: ../src/ui/tools/node-tool.cpp:633
+#: ../src/ui/tools/node-tool.cpp:639
+#, fuzzy, c-format
+#| msgctxt "Node tool tip"
+#| msgid ""
+#| "<b>Shift</b>: drag to add nodes to the selection, click to toggle object "
+#| "selection"
 msgctxt "Node tool tip"
 msgid ""
-"<b>Shift</b>: drag to add nodes to the selection, click to toggle object "
+"<b>%s</b>: drag to add nodes to the selection, click to toggle object "
 "selection"
 msgstr "<b>Shift</b>:拖动添加节点到选择内容，单击切换对象选择"
 
-#: ../src/ui/tools/node-tool.cpp:637
+#: ../src/ui/tools/node-tool.cpp:643
+#, fuzzy, c-format
+#| msgctxt "Node tool tip"
+#| msgid "<b>Shift</b>: drag to add nodes to the selection"
 msgctxt "Node tool tip"
-msgid "<b>Shift</b>: drag to add nodes to the selection"
+msgid "<b>%s</b>: drag to add nodes to the selection"
 msgstr "<b>Shift</b>:拖动继续选择节点"
 
-#: ../src/ui/tools/node-tool.cpp:655
+#: ../src/ui/tools/node-tool.cpp:662
 msgid "<b>%1 of %2</b> node selected."
 msgid_plural "<b>%1 of %2</b> nodes selected."
 msgstr[0] "<b>%1 of %2</b>节点被选中。"
 
 #. TRANSLATORS: %1 is an angle in degrees, formatted with two decimal places.
-#: ../src/ui/tools/node-tool.cpp:673
+#: ../src/ui/tools/node-tool.cpp:680
 msgid "Angle: %1°."
 msgstr "角度： %1°。"
 
-#: ../src/ui/tools/node-tool.cpp:680
+#: ../src/ui/tools/node-tool.cpp:687
 msgctxt "Node tool tip"
 msgid "%1 Drag to select nodes, click to edit only this object (more: Shift)"
 msgstr "%1拖动选择节点，单击仅编辑此对象(更多: Shift)"
 
-#: ../src/ui/tools/node-tool.cpp:686
+#: ../src/ui/tools/node-tool.cpp:693
 msgctxt "Node tool tip"
 msgid "%1 Drag to select nodes, click to clear the selection"
 msgstr "拖动选择节点，单击清除选择"
 
-#: ../src/ui/tools/node-tool.cpp:693
+#: ../src/ui/tools/node-tool.cpp:700
 msgctxt "Node tool tip"
 msgid "Drag to select nodes, click to edit only this object"
 msgstr "拖动选择节点，单击仅编辑这个对象"
 
-#: ../src/ui/tools/node-tool.cpp:696
+#: ../src/ui/tools/node-tool.cpp:703
 msgctxt "Node tool tip"
 msgid "Drag to select nodes, click to clear the selection"
 msgstr "拖动选择节点，单击清除选择"
 
-#: ../src/ui/tools/node-tool.cpp:701
+#: ../src/ui/tools/node-tool.cpp:708
 msgctxt "Node tool tip"
 msgid "Drag to select objects to edit, click to edit this object (more: Shift)"
 msgstr "拖动选择要编辑的对象，单击以编辑这个对象(更多: Shift)"
 
-#: ../src/ui/tools/node-tool.cpp:704
+#: ../src/ui/tools/node-tool.cpp:711
 msgctxt "Node tool tip"
 msgid "Drag to select objects to edit"
 msgstr "拖动选择对象进行编辑"
 
-#: ../src/ui/tools/pages-tool.cpp:54
+#: ../src/ui/tools/pages-tool.cpp:56
 msgid "Resize page"
 msgstr "调整页面大小"
 
-#: ../src/ui/tools/pages-tool.cpp:62
+#: ../src/ui/tools/pages-tool.cpp:64
 msgid "Set page margin"
 msgstr "设置页边距"
 
-#: ../src/ui/tools/pages-tool.cpp:77
+#: ../src/ui/tools/pages-tool.cpp:79
 msgid "Root Canvas Offset"
 msgstr "根画布偏移量"
 
-#: ../src/ui/tools/pages-tool.cpp:234
+#: ../src/ui/tools/pages-tool.cpp:236
 #, fuzzy
 #| msgid "Move page offset"
 msgctxt "Undo"
 msgid "Move page offset"
 msgstr "移动页面偏移量"
 
-#: ../src/ui/tools/pages-tool.cpp:260
+#: ../src/ui/tools/pages-tool.cpp:262
 #, fuzzy
 #| msgid "Resize page"
 msgctxt "Undo"
 msgid "Resize page"
 msgstr "调整页面大小"
 
-#: ../src/ui/tools/pages-tool.cpp:295
+#: ../src/ui/tools/pages-tool.cpp:297
 #, fuzzy
 #| msgid "Edit page margin"
 msgctxt "Undo"
 msgid "Adjust page margin"
 msgstr "设置页边距"
 
-#: ../src/ui/tools/pages-tool.cpp:412
+#: ../src/ui/tools/pages-tool.cpp:414
 #, fuzzy
 #| msgid "Move page offset"
 msgctxt "Undo"
 msgid "Move page position"
 msgstr "移动页面偏移量"
 
-#: ../src/ui/tools/pages-tool.cpp:416
+#: ../src/ui/tools/pages-tool.cpp:418
 #, fuzzy
 #| msgid "Create a new page"
 msgctxt "Undo"
@@ -35770,85 +36079,101 @@ msgstr ""
 msgid "Finishing freehand sketch"
 msgstr "正完成手绘草图"
 
-#: ../src/ui/tools/rect-tool.cpp:219
-msgid ""
-"<b>Ctrl</b>: make square or integer-ratio rect, lock a rounded corner "
-"circular"
+#: ../src/ui/tools/rect-tool.cpp:220
+#, fuzzy
+#| msgid ""
+#| "<b>Ctrl</b>: make square or integer-ratio rect, lock a rounded corner "
+#| "circular"
+msgid "Make square or integer-ratio rect, lock a rounded corner circular"
 msgstr "<b>Ctrl</b>:制作正方形或者整数比矩形，锁定一个圆角"
 
-#: ../src/ui/tools/rect-tool.cpp:220
-msgid "<b>Shift</b>: draw around the starting point"
-msgstr "<b>Shift</b>:在起始点周围绘制"
-
 #: ../src/ui/tools/rect-tool.cpp:221
-msgid "<b>Alt</b>: use with Ctrl to make square"
+#, fuzzy
+#| msgid "<b>Alt</b>: use with Ctrl to make square"
+msgid "Use with Ctrl to make square"
 msgstr "<b>Alt</b>: 同时按Ctrl创建正方形"
 
-#: ../src/ui/tools/rect-tool.cpp:356
-#, c-format
+#: ../src/ui/tools/rect-tool.cpp:350
+#, fuzzy, c-format
+#| msgid ""
+#| "<b>Rectangle</b>: %s &#215; %s (constrained to ratio %d:%d); with "
+#| "<b>Shift</b> to draw around the starting point"
 msgid ""
-"<b>Rectangle</b>: %s &#215; %s (constrained to ratio %d:%d); with <b>Shift</"
-"b> to draw around the starting point"
+"<b>Rectangle</b>: %s &#215; %s (constrained to ratio %d:%d); with <b>%s</b> "
+"to draw around the starting point"
 msgstr ""
 "<b>矩形</b>:%s &#215; %s(约束到长宽比 %d:%d);按住 <b>Shift</b> 在起点附近绘制"
 
-#: ../src/ui/tools/rect-tool.cpp:361
-#, c-format
+#: ../src/ui/tools/rect-tool.cpp:356
+#, fuzzy, c-format
+#| msgid ""
+#| "<b>Rectangle</b>: %s &#215; %s (constrained to golden ratio 1.618 : 1); "
+#| "with <b>Shift</b> to draw around the starting point"
 msgid ""
 "<b>Rectangle</b>: %s &#215; %s (constrained to golden ratio 1.618 : 1); with "
-"<b>Shift</b> to draw around the starting point"
+"<b>%s</b> to draw around the starting point"
 msgstr ""
 "<b>矩形</b>:%s &#215; %s(约束到黄金分割比 1.618:1);按住 <b>Shift</b> 在起点附"
 "近绘制"
 
-#: ../src/ui/tools/rect-tool.cpp:365
-#, c-format
+#: ../src/ui/tools/rect-tool.cpp:360
+#, fuzzy, c-format
+#| msgid ""
+#| "<b>Rectangle</b>: %s &#215; %s (constrained to golden ratio 1 : 1.618); "
+#| "with <b>Shift</b> to draw around the starting point"
 msgid ""
 "<b>Rectangle</b>: %s &#215; %s (constrained to golden ratio 1 : 1.618); with "
-"<b>Shift</b> to draw around the starting point"
+"<b>%s</b> to draw around the starting point"
 msgstr ""
 "<b>矩形</b>:%s &#215; %s(约束到黄金分割比 1:1.618);按住 <b>Shift</b> 在起点附"
 "近绘制"
 
-#: ../src/ui/tools/rect-tool.cpp:371
-#, c-format
+#: ../src/ui/tools/rect-tool.cpp:366
+#, fuzzy, c-format
+#| msgid ""
+#| "<b>Rectangle</b>: %s &#215; %s; with <b>Ctrl</b> to make square, integer-"
+#| "ratio, or golden-ratio rectangle; with <b>Shift</b> to draw around the "
+#| "starting point"
 msgid ""
-"<b>Rectangle</b>: %s &#215; %s; with <b>Ctrl</b> to make square, integer-"
-"ratio, or golden-ratio rectangle; with <b>Shift</b> to draw around the "
-"starting point"
+"<b>Rectangle</b>: %s &#215; %s; with <b>%s</b> to make square, integer-"
+"ratio, or golden-ratio rectangle; with <b>%s</b> to draw around the starting "
+"point"
 msgstr ""
 "<b>矩形</b>：%s &#215; %s; 按住 <b>Ctrl</b> 可建立正方形，整数比或黄金比例的"
 "矩形； 按住 <b>Shift</b> 可在起点周围绘制"
 
-#: ../src/ui/tools/rect-tool.cpp:391
+#: ../src/ui/tools/rect-tool.cpp:387
 #, fuzzy
 #| msgid "Create rectangle"
 msgctxt "Undo"
 msgid "Create rectangle"
 msgstr "创建矩形"
 
-#: ../src/ui/tools/select-tool.cpp:68
-#, c-format
+#: ../src/ui/tools/select-tool.cpp:73
+#, fuzzy, c-format
+#| msgid ""
+#| "No objects selected. Click, %s+click, %s+scroll mouse on top of objects, "
+#| "or drag around objects to select."
 msgid ""
-"No objects selected. Click, %s+click, %s+scroll mouse on top of objects, or "
+"No objects selected. Click, %s+Click, %s+Scroll mouse on top of objects, or "
 "drag around objects to select."
 msgstr ""
 "未选择任何对象。在对象上方点选，%s+点选、%s+滚动鼠标滚轮，或在对象周围拖拽即"
 "可选择对象。"
 
-#: ../src/ui/tools/select-tool.cpp:74
+#: ../src/ui/tools/select-tool.cpp:79
 msgid "Click selection again to toggle scale/rotation handles"
 msgstr "再次单击选取项，即可切换到缩放/旋转控制柄"
 
-#: ../src/ui/tools/select-tool.cpp:143
+#: ../src/ui/tools/select-tool.cpp:148
 msgid "Move canceled."
 msgstr "移动已取消。"
 
-#: ../src/ui/tools/select-tool.cpp:151
+#: ../src/ui/tools/select-tool.cpp:156
 msgid "Selection canceled."
 msgstr "选择已取消。"
 
-#: ../src/ui/tools/select-tool.cpp:605
+#: ../src/ui/tools/select-tool.cpp:610
 #, c-format
 msgid ""
 "<b>Draw over</b> objects to select them; press <b>%s</b> to deselect them; "
@@ -35857,7 +36182,7 @@ msgstr ""
 "<b>绘制经过</b>对象以选择它们；按下 <b>%s</b> 取消选择；释放 <b>%s</b> 切换至"
 "套索选择"
 
-#: ../src/ui/tools/select-tool.cpp:608
+#: ../src/ui/tools/select-tool.cpp:613
 #, c-format
 msgid ""
 "<b>Drag near</b> objects to select them; press <b>%s</b> to deselect them; "
@@ -35866,7 +36191,7 @@ msgstr ""
 "<b>在附近拖拽</b>对象以选择它们；按下 <b>%s</b> 取消选择；按下 <b>%s</b> 切换"
 "至触摸选择"
 
-#: ../src/ui/tools/select-tool.cpp:611
+#: ../src/ui/tools/select-tool.cpp:616
 #, c-format
 msgid ""
 "<b>Drag around</b> objects to select them; press <b>%s</b> to deselect them; "
@@ -35875,7 +36200,7 @@ msgstr ""
 "<b>拖拽框选</b>对象以选择它们；按下 <b>%s</b> 取消选择；按下 <b>%s</b> 切换至"
 "触摸选择"
 
-#: ../src/ui/tools/select-tool.cpp:978
+#: ../src/ui/tools/select-tool.cpp:983
 msgid "Selected object is not a group. Cannot enter."
 msgstr "所选对象不是组。无法进入。"
 
@@ -35970,34 +36295,28 @@ msgstr "使用线段制作曲线"
 msgid "Convert the pen shape into guides."
 msgstr "转换为参考线."
 
-#: ../src/ui/tools/spiral-tool.cpp:203
-msgid "<b>Ctrl</b>: snap angle"
-msgstr "<b>Ctrl</b>:吸附角度"
-
-#: ../src/ui/tools/spiral-tool.cpp:205
-msgid "<b>Alt</b>: lock spiral radius"
-msgstr "<b>Alt</b>:锁定螺旋半径"
-
-#: ../src/ui/tools/spiral-tool.cpp:319
-#, c-format
+#: ../src/ui/tools/spiral-tool.cpp:306
+#, fuzzy, c-format
+#| msgid ""
+#| "<b>Spiral</b>: radius %s, angle %.2f&#176;; with <b>Ctrl</b> to snap angle"
 msgid ""
-"<b>Spiral</b>: radius %s, angle %.2f&#176;; with <b>Ctrl</b> to snap angle"
+"<b>Spiral</b>: radius %s, angle %.2f&#176;; with <b>%s</b> to snap angle"
 msgstr "<b>螺旋</b>：半径 %s，角度 %.2f&#176;；按住 <b>Ctrl</b> 吸附角度"
 
-#: ../src/ui/tools/spiral-tool.cpp:344
+#: ../src/ui/tools/spiral-tool.cpp:332
 #, fuzzy
 #| msgid "Create spiral"
 msgctxt "Undo"
 msgid "Create spiral"
 msgstr "创建螺旋"
 
-#: ../src/ui/tools/spray-tool.cpp:193 ../src/ui/tools/tweak-tool.cpp:129
+#: ../src/ui/tools/spray-tool.cpp:193 ../src/ui/tools/tweak-tool.cpp:130
 #, c-format
 msgid "<b>%i</b> object selected"
 msgid_plural "<b>%i</b> objects selected"
 msgstr[0] "<b>%i</b> 个对象已选中"
 
-#: ../src/ui/tools/spray-tool.cpp:195 ../src/ui/tools/tweak-tool.cpp:131
+#: ../src/ui/tools/spray-tool.cpp:195 ../src/ui/tools/tweak-tool.cpp:132
 msgid "<b>Nothing</b> selected"
 msgstr "<b>什么也没有</b>选中"
 
@@ -36031,48 +36350,48 @@ msgstr ""
 "%s。拖动、单击或单击并滚动可将图案喷涂到<b>单一路径</b>中。右键单击 + 移动可"
 "更新单击项。"
 
-#: ../src/ui/tools/spray-tool.cpp:1240
+#: ../src/ui/tools/spray-tool.cpp:1238
 msgid "<b>Nothing selected!</b> Select objects to spray."
 msgstr "<b>没有选择对象！</b> 请选择对象然后喷绘。"
 
-#: ../src/ui/tools/spray-tool.cpp:1300
+#: ../src/ui/tools/spray-tool.cpp:1298
 #, fuzzy
 #| msgid "Spray with copies"
 msgctxt "Undo"
 msgid "Spray with copies"
 msgstr "副本喷绘"
 
-#: ../src/ui/tools/spray-tool.cpp:1303
+#: ../src/ui/tools/spray-tool.cpp:1301
 #, fuzzy
 #| msgid "Spray with clones"
 msgctxt "Undo"
 msgid "Spray with clones"
 msgstr "克隆喷绘"
 
-#: ../src/ui/tools/spray-tool.cpp:1306
+#: ../src/ui/tools/spray-tool.cpp:1304
 #, fuzzy
 #| msgid "Spray in single path"
 msgctxt "Undo"
 msgid "Spray in single path"
 msgstr "单一路径喷绘"
 
-#: ../src/ui/tools/star-tool.cpp:210
-msgid "<b>Ctrl</b>: snap angle; keep rays radial"
-msgstr "<b>Ctrl</b>:吸附角度;保持辐向半径"
-
-#: ../src/ui/tools/star-tool.cpp:332
-#, c-format
+#: ../src/ui/tools/star-tool.cpp:318
+#, fuzzy, c-format
+#| msgid ""
+#| "<b>Polygon</b>: radius %s, angle %.2f&#176;; with <b>Ctrl</b> to snap "
+#| "angle"
 msgid ""
-"<b>Polygon</b>: radius %s, angle %.2f&#176;; with <b>Ctrl</b> to snap angle"
+"<b>Polygon</b>: radius %s, angle %.2f&#176;; with <b>%s</b> to snap angle"
 msgstr "<b>多边形</b>：半径 %s，角度 %.2f&#176;；按住 <b>Ctrl</b> 吸附角度"
 
-#: ../src/ui/tools/star-tool.cpp:333
-#, c-format
-msgid ""
-"<b>Star</b>: radius %s, angle %.2f&#176;; with <b>Ctrl</b> to snap angle"
+#: ../src/ui/tools/star-tool.cpp:319
+#, fuzzy, c-format
+#| msgid ""
+#| "<b>Star</b>: radius %s, angle %.2f&#176;; with <b>Ctrl</b> to snap angle"
+msgid "<b>Star</b>: radius %s, angle %.2f&#176;; with <b>%s</b> to snap angle"
 msgstr "<b>星形</b>：半径 %s，角度 %.2f&#176;；按住 <b>Ctrl</b> 吸附角度"
 
-#: ../src/ui/tools/star-tool.cpp:357
+#: ../src/ui/tools/star-tool.cpp:343
 #, fuzzy
 #| msgid "Create star"
 msgctxt "Undo"
@@ -36086,39 +36405,39 @@ msgctxt "Undo"
 msgid "Delete text"
 msgstr "删除文本"
 
-#: ../src/ui/tools/text-tool.cpp:277
+#: ../src/ui/tools/text-tool.cpp:279
 #, fuzzy
 #| msgid "Create text"
 msgctxt "Undo"
 msgid "Create text"
 msgstr "创建文本"
 
-#: ../src/ui/tools/text-tool.cpp:299
+#: ../src/ui/tools/text-tool.cpp:301
 msgid "Non-printable character"
 msgstr "不可打印字符"
 
-#: ../src/ui/tools/text-tool.cpp:317
+#: ../src/ui/tools/text-tool.cpp:319
 #, fuzzy
 #| msgid "Insert Unicode character"
 msgctxt "Undo"
 msgid "Insert Unicode character"
 msgstr "插入 Unicode 字符"
 
-#: ../src/ui/tools/text-tool.cpp:349
+#: ../src/ui/tools/text-tool.cpp:351
 #, c-format
 msgid "Unicode (<b>Enter</b> to finish): %s: %s"
 msgstr "Unicode 字符(<b>回车</b>完成输入):%s:%s"
 
-#: ../src/ui/tools/text-tool.cpp:351 ../src/ui/tools/text-tool.cpp:727
+#: ../src/ui/tools/text-tool.cpp:353 ../src/ui/tools/text-tool.cpp:729
 msgid "Unicode (<b>Enter</b> to finish): "
 msgstr "Unicode 字符(<b>回车</b>完成输入): "
 
-#: ../src/ui/tools/text-tool.cpp:422
+#: ../src/ui/tools/text-tool.cpp:424
 #, c-format
 msgid "<b>Flowed text frame</b>: %s &#215; %s"
 msgstr "<b>浮动文字框架</b>:%s &#215; %s"
 
-#: ../src/ui/tools/text-tool.cpp:495
+#: ../src/ui/tools/text-tool.cpp:497
 #, fuzzy, c-format
 #| msgid ""
 #| "<b>Click</b> to edit the text, <b>drag</b> to select part of the text."
@@ -36126,155 +36445,155 @@ msgid ""
 "<b>Click</b> to edit the %s text, <b>drag</b> to select part of the text."
 msgstr "<b>单击</b>编辑文本，<b>拖动</b>选择部分文本。"
 
-#: ../src/ui/tools/text-tool.cpp:552
+#: ../src/ui/tools/text-tool.cpp:554
 msgid "Type text; <b>Enter</b> to start new line."
 msgstr "输入文字;<b>回车</b>换行。"
 
-#: ../src/ui/tools/text-tool.cpp:570
+#: ../src/ui/tools/text-tool.cpp:572
 msgid "Flowed text is created."
 msgstr "已创建浮动文字。"
 
-#: ../src/ui/tools/text-tool.cpp:571
+#: ../src/ui/tools/text-tool.cpp:573
 #, fuzzy
 #| msgid "Create flowed text"
 msgctxt "Undo"
 msgid "Create flowed text"
 msgstr "创建浮动文字"
 
-#: ../src/ui/tools/text-tool.cpp:574
+#: ../src/ui/tools/text-tool.cpp:576
 msgid ""
 "The frame is <b>too small</b> for the current font size. Flowed text not "
 "created."
 msgstr "框架对于当前字体尺寸<b>太小</b>。未能创建浮动文本。"
 
-#: ../src/ui/tools/text-tool.cpp:583
+#: ../src/ui/tools/text-tool.cpp:585
 msgid "Text spacing modification is not supported in SVG Flowtext"
 msgstr "SVG 浮动文本不支持文本间距调整"
 
-#: ../src/ui/tools/text-tool.cpp:712
+#: ../src/ui/tools/text-tool.cpp:714
 msgid "No-break space"
 msgstr "非间断空格"
 
-#: ../src/ui/tools/text-tool.cpp:713
+#: ../src/ui/tools/text-tool.cpp:715
 #, fuzzy
 #| msgid "Insert no-break space"
 msgctxt "Undo"
 msgid "Insert no-break space"
 msgstr "插入非间断空格"
 
-#: ../src/ui/tools/text-tool.cpp:762
+#: ../src/ui/tools/text-tool.cpp:764
 #, fuzzy
 #| msgid "Make bold"
 msgctxt "Undo"
 msgid "Make bold"
 msgstr "粗体"
 
-#: ../src/ui/tools/text-tool.cpp:792
+#: ../src/ui/tools/text-tool.cpp:794
 #, fuzzy
 #| msgid "Make italic"
 msgctxt "Undo"
 msgid "Make italic"
 msgstr "斜体"
 
-#: ../src/ui/tools/text-tool.cpp:835
+#: ../src/ui/tools/text-tool.cpp:837
 #, fuzzy
 #| msgid "New line"
 msgctxt "Undo"
 msgid "New line"
 msgstr "换行"
 
-#: ../src/ui/tools/text-tool.cpp:877
+#: ../src/ui/tools/text-tool.cpp:879
 #, fuzzy
 #| msgid "Backspace"
 msgctxt "Undo"
 msgid "Backspace"
 msgstr "退格"
 
-#: ../src/ui/tools/text-tool.cpp:930
+#: ../src/ui/tools/text-tool.cpp:932
 #, fuzzy
 #| msgid "Kern to the left"
 msgctxt "Undo"
 msgid "Kern to the left"
 msgstr "向左紧凑"
 
-#: ../src/ui/tools/text-tool.cpp:957
+#: ../src/ui/tools/text-tool.cpp:959
 #, fuzzy
 #| msgid "Kern to the right"
 msgctxt "Undo"
 msgid "Kern to the right"
 msgstr "向右紧凑"
 
-#: ../src/ui/tools/text-tool.cpp:984
+#: ../src/ui/tools/text-tool.cpp:986
 #, fuzzy
 #| msgid "Kern up"
 msgctxt "Undo"
 msgid "Kern up"
 msgstr "向上紧凑"
 
-#: ../src/ui/tools/text-tool.cpp:1011
+#: ../src/ui/tools/text-tool.cpp:1013
 #, fuzzy
 #| msgid "Kern down"
 msgctxt "Undo"
 msgid "Kern down"
 msgstr "向下紧凑"
 
-#: ../src/ui/tools/text-tool.cpp:1095
+#: ../src/ui/tools/text-tool.cpp:1097
 #, fuzzy
 #| msgid "Rotate counterclockwise"
 msgctxt "Undo"
 msgid "Rotate counter-clockwise"
 msgstr "逆时针旋转"
 
-#: ../src/ui/tools/text-tool.cpp:1116
+#: ../src/ui/tools/text-tool.cpp:1118
 #, fuzzy
 #| msgid "Rotate clockwise"
 msgctxt "Undo"
 msgid "Rotate clockwise"
 msgstr "顺时针旋转"
 
-#: ../src/ui/tools/text-tool.cpp:1134
+#: ../src/ui/tools/text-tool.cpp:1136
 #, fuzzy
 #| msgid "Contract line spacing"
 msgctxt "Undo"
 msgid "Contract line spacing"
 msgstr "缩紧行距"
 
-#: ../src/ui/tools/text-tool.cpp:1141
+#: ../src/ui/tools/text-tool.cpp:1143
 #, fuzzy
 #| msgid "Contract letter spacing"
 msgctxt "Undo"
 msgid "Contract letter spacing"
 msgstr "缩紧字距"
 
-#: ../src/ui/tools/text-tool.cpp:1160
+#: ../src/ui/tools/text-tool.cpp:1162
 #, fuzzy
 #| msgid "Expand line spacing"
 msgctxt "Undo"
 msgid "Expand line spacing"
 msgstr "扩展行距"
 
-#: ../src/ui/tools/text-tool.cpp:1167
+#: ../src/ui/tools/text-tool.cpp:1169
 #, fuzzy
 #| msgid "Expand letter spacing"
 msgctxt "Undo"
 msgid "Expand letter spacing"
 msgstr "扩展字距"
 
-#: ../src/ui/tools/text-tool.cpp:1302
+#: ../src/ui/tools/text-tool.cpp:1304
 #, fuzzy
 #| msgid "Paste text"
 msgctxt "Undo"
 msgid "Paste text"
 msgstr "粘贴文本"
 
-#: ../src/ui/tools/text-tool.cpp:1587
+#: ../src/ui/tools/text-tool.cpp:1589
 #, c-format
 msgid "Type or edit text (%d character%s); <b>Enter</b> to start new line."
 msgid_plural ""
 "Type or edit text (%d characters%s); <b>Enter</b> to start new line."
 msgstr[0] "输入或编辑文本(%d 个字符%s);按 <b>Enter</b> 键可换行。"
 
-#: ../src/ui/tools/text-tool.cpp:1588
+#: ../src/ui/tools/text-tool.cpp:1590
 #, c-format
 msgid ""
 "Type or edit flowed text (%d character%s); <b>Enter</b> to start new "
@@ -36284,14 +36603,14 @@ msgid_plural ""
 "paragraph."
 msgstr[0] "输入或编辑流动文本(%d 个字符%s);按 <b>Enter</b> 键可开始新的段落。"
 
-#: ../src/ui/tools/text-tool.cpp:1707 ../src/ui/tools/tool-data.cpp:62
+#: ../src/ui/tools/text-tool.cpp:1709 ../src/ui/tools/tool-data.cpp:62
 msgid ""
 "<b>Click</b> to select or create text, <b>drag</b> to create flowed text; "
 "then type."
 msgstr ""
 "<b>单击</b>以选择或者创建文字，<b>拖动</b>以创建浮动文字;然后输入需要的文字。"
 
-#: ../src/ui/tools/tool-base.cpp:661
+#: ../src/ui/tools/tool-base.cpp:663
 msgid "<b>Space+mouse move</b> to pan canvas"
 msgstr "<b>空格+鼠标移动</b>来平移画布"
 
@@ -36400,12 +36719,16 @@ msgstr ""
 "孔。"
 
 #: ../src/ui/tools/tool-data.cpp:65
+#, fuzzy
+#| msgid ""
+#| "<b>Click</b> or <b>drag around an area</b> to zoom in, <b>Shift+click</b> "
+#| "to zoom out."
 msgid ""
-"<b>Click</b> or <b>drag around an area</b> to zoom in, <b>Shift+click</b> to "
+"<b>Click</b> or <b>drag around an area</b> to zoom in, <b>%1+Click</b> to "
 "zoom out."
 msgstr "<b>单击</b>或<b>在区域附近拖动</b>以放大，<b>Shift+单击</b> 以缩小。"
 
-#: ../src/ui/tools/tool-data.cpp:66
+#: ../src/ui/tools/tool-data.cpp:67
 #, fuzzy
 #| msgid "<b>Drag</b> to measure the dimensions of objects."
 msgid ""
@@ -36413,7 +36736,7 @@ msgid ""
 "copy the length to the clipboard."
 msgstr "<b>拖动</b>以测量对象的尺寸。"
 
-#: ../src/ui/tools/tool-data.cpp:67
+#: ../src/ui/tools/tool-data.cpp:68
 #, fuzzy
 #| msgid ""
 #| "<b>Click</b> to set fill, <b>Shift+click</b> to set stroke; <b>drag</b> "
@@ -36427,21 +36750,21 @@ msgstr ""
 "<b>单击</b>以设置填充，<b>Shift+单击</b>以设置描边;<b>拖动</b>以平均区域里颜"
 "色;按住 <b>Alt</b> 拾取反色;按 <b>Ctrl+C</b> 以复制鼠标下的颜色到剪贴板"
 
-#: ../src/ui/tools/tool-data.cpp:70
+#: ../src/ui/tools/tool-data.cpp:71
 msgid "To tweak a path by pushing, select it and drag over it."
 msgstr "单击，选中并拖动以调整路径。"
 
-#: ../src/ui/tools/tool-data.cpp:71
+#: ../src/ui/tools/tool-data.cpp:72
 msgid ""
 "<b>Drag</b>, <b>click</b> or <b>click and scroll</b> to spray the selected "
 "objects."
 msgstr "<b>拖动</b>、<b>单击</b>或<b>单击并滚动</b>以喷涂选中对象。"
 
-#: ../src/ui/tools/tool-data.cpp:72
+#: ../src/ui/tools/tool-data.cpp:73
 msgid "<b>Click and drag</b> between shapes to create a connector."
 msgstr "在两个图形之间<b>单击并拖动</b>以创建连接器。"
 
-#: ../src/ui/tools/tool-data.cpp:73
+#: ../src/ui/tools/tool-data.cpp:74
 #, fuzzy
 #| msgid ""
 #| "<b>Click</b> to paint a bounded area, <b>Shift+click</b> to union the new "
@@ -36455,179 +36778,191 @@ msgstr ""
 "<b>单击</b>以填充一个被包围的区域，<b>Shift+单击</b>以联合当前选区和新的填充"
 "内容，<b>Ctrl+单击</b>以使用当前设置替换单击对象的填充与描边设置。"
 
-#: ../src/ui/tools/tool-data.cpp:76
+#: ../src/ui/tools/tool-data.cpp:77
 msgid "<b>Drag</b> to erase."
 msgstr "<b>拖动</b>以擦除。"
 
-#: ../src/ui/tools/tool-data.cpp:77
+#: ../src/ui/tools/tool-data.cpp:78
 msgid "Choose a subtool from the toolbar"
 msgstr "从工具栏中选择一个子工具"
 
-#: ../src/ui/tools/tool-data.cpp:78
+#: ../src/ui/tools/tool-data.cpp:79
 msgid "Create and manage pages."
 msgstr "新建和管理页面。"
 
-#: ../src/ui/tools/tool-data.cpp:79
+#: ../src/ui/tools/tool-data.cpp:80
 msgid "Pick objects."
 msgstr "拾取对象。"
 
-#: ../src/ui/tools/tweak-tool.cpp:136
+#: ../src/ui/tools/tweak-tool.cpp:137
 #, c-format
 msgid "%s. Drag to <b>move</b>."
 msgstr "%s. 拖动可 <b>移动</b>。"
 
-#: ../src/ui/tools/tweak-tool.cpp:140
-#, c-format
-msgid "%s. Drag or click to <b>move in</b>; with Shift to <b>move out</b>."
+#: ../src/ui/tools/tweak-tool.cpp:142
+#, fuzzy, c-format
+#| msgid "%s. Drag or click to <b>move in</b>; with Shift to <b>move out</b>."
+msgid "%s. Drag or click to <b>move in</b>; with %s to <b>move out</b>."
 msgstr "%s. 拖动或单击以 <b>向内移动</b>; 使用 Shift <b>向外移动</b>。"
 
-#: ../src/ui/tools/tweak-tool.cpp:148
+#: ../src/ui/tools/tweak-tool.cpp:151
 #, c-format
 msgid "%s. Drag or click to <b>move randomly</b>."
 msgstr "%s. 拖动或单击以 <b>随即移动</b>。"
 
-#: ../src/ui/tools/tweak-tool.cpp:152
-#, c-format
-msgid "%s. Drag or click to <b>scale down</b>; with Shift to <b>scale up</b>."
+#: ../src/ui/tools/tweak-tool.cpp:156
+#, fuzzy, c-format
+#| msgid ""
+#| "%s. Drag or click to <b>scale down</b>; with Shift to <b>scale up</b>."
+msgid "%s. Drag or click to <b>scale down</b>; with %s to <b>scale up</b>."
 msgstr "%s. 拖动或单击以 <b>缩小</b>; 使用 Shift <b>放大</b>。"
 
-#: ../src/ui/tools/tweak-tool.cpp:160
-#, c-format
+#: ../src/ui/tools/tweak-tool.cpp:166
+#, fuzzy, c-format
+#| msgid ""
+#| "%s. Drag or click to <b>rotate clockwise</b>; with Shift, "
+#| "<b>counterclockwise</b>."
 msgid ""
-"%s. Drag or click to <b>rotate clockwise</b>; with Shift, "
-"<b>counterclockwise</b>."
+"%s. Drag or click to <b>rotate clockwise</b>; with %s, <b>counterclockwise</"
+"b>."
 msgstr "%s. 拖动或单击以 <b>顺时针旋转</b>; 使用 Shift, <b>逆时针旋转</b>。"
 
-#: ../src/ui/tools/tweak-tool.cpp:168
-#, c-format
-msgid "%s. Drag or click to <b>duplicate</b>; with Shift, <b>delete</b>."
+#: ../src/ui/tools/tweak-tool.cpp:176
+#, fuzzy, c-format
+#| msgid "%s. Drag or click to <b>duplicate</b>; with Shift, <b>delete</b>."
+msgid "%s. Drag or click to <b>duplicate</b>; with %s, <b>delete</b>."
 msgstr "%s. 拖动或单击以 <b>创建副本</b>; 使用 Shift, <b>删除</b>。"
 
-#: ../src/ui/tools/tweak-tool.cpp:176
+#: ../src/ui/tools/tweak-tool.cpp:185
 #, c-format
 msgid "%s. Drag to <b>push paths</b>."
 msgstr "%s. 拖动可 <b>推挤路径</b>。"
 
-#: ../src/ui/tools/tweak-tool.cpp:180
-#, c-format
-msgid "%s. Drag or click to <b>inset paths</b>; with Shift to <b>outset</b>."
+#: ../src/ui/tools/tweak-tool.cpp:190
+#, fuzzy, c-format
+#| msgid ""
+#| "%s. Drag or click to <b>inset paths</b>; with Shift to <b>outset</b>."
+msgid "%s. Drag or click to <b>inset paths</b>; with %s to <b>outset</b>."
 msgstr "%s. 拖动或单击以 <b>内缩路径</b>; 使用 Shift <b>外扩</b>。"
 
-#: ../src/ui/tools/tweak-tool.cpp:188
-#, c-format
-msgid "%s. Drag or click to <b>attract paths</b>; with Shift to <b>repel</b>."
+#: ../src/ui/tools/tweak-tool.cpp:200
+#, fuzzy, c-format
+#| msgid ""
+#| "%s. Drag or click to <b>attract paths</b>; with Shift to <b>repel</b>."
+msgid "%s. Drag or click to <b>attract paths</b>; with %s to <b>repel</b>."
 msgstr "%s. 拖动或单击以 <b>吸引路径</b>; 用 Shift 切换到 <b>排斥</b>。"
 
-#: ../src/ui/tools/tweak-tool.cpp:196
+#: ../src/ui/tools/tweak-tool.cpp:209
 #, c-format
 msgid "%s. Drag or click to <b>roughen paths</b>."
 msgstr "%s. 拖动或单击以 <b>使路径粗糙</b>。"
 
-#: ../src/ui/tools/tweak-tool.cpp:200
+#: ../src/ui/tools/tweak-tool.cpp:213
 #, c-format
 msgid "%s. Drag or click to <b>paint objects</b> with color."
 msgstr "%s. 拖动或单击以使用颜色 <b>绘制对象</b>。"
 
-#: ../src/ui/tools/tweak-tool.cpp:204
+#: ../src/ui/tools/tweak-tool.cpp:217
 #, c-format
 msgid "%s. Drag or click to <b>randomize colors</b>."
 msgstr "%s.拖动或单击可 <b>随机化颜色</b>。"
 
-#: ../src/ui/tools/tweak-tool.cpp:208
-#, c-format
-msgid ""
-"%s. Drag or click to <b>increase blur</b>; with Shift to <b>decrease</b>."
+#: ../src/ui/tools/tweak-tool.cpp:222
+#, fuzzy, c-format
+#| msgid ""
+#| "%s. Drag or click to <b>increase blur</b>; with Shift to <b>decrease</b>."
+msgid "%s. Drag or click to <b>increase blur</b>; with %s to <b>decrease</b>."
 msgstr "%s. 拖动或单击以 <b>增加模糊度</b>; 使用 Shift <b>减少</b>。"
 
-#: ../src/ui/tools/tweak-tool.cpp:1072
+#: ../src/ui/tools/tweak-tool.cpp:1087
 msgid "<b>Nothing selected!</b> Select objects to tweak."
 msgstr "<b>没有选择对象！</b>请选择对象然后扭曲(tweak)。"
 
-#: ../src/ui/tools/tweak-tool.cpp:1102
+#: ../src/ui/tools/tweak-tool.cpp:1119
 #, fuzzy
 #| msgid "Move tweak"
 msgctxt "Undo"
 msgid "Move tweak"
 msgstr "移动扭曲"
 
-#: ../src/ui/tools/tweak-tool.cpp:1105
+#: ../src/ui/tools/tweak-tool.cpp:1122
 #, fuzzy
 #| msgid "Move in/out tweak"
 msgctxt "Undo"
 msgid "Move in/out tweak"
 msgstr "移入/移出扭曲"
 
-#: ../src/ui/tools/tweak-tool.cpp:1108
+#: ../src/ui/tools/tweak-tool.cpp:1125
 #, fuzzy
 #| msgid "Move jitter tweak"
 msgctxt "Undo"
 msgid "Move jitter tweak"
 msgstr "移动抖动扭曲"
 
-#: ../src/ui/tools/tweak-tool.cpp:1111
+#: ../src/ui/tools/tweak-tool.cpp:1128
 #, fuzzy
 #| msgid "Scale tweak"
 msgctxt "Undo"
 msgid "Scale tweak"
 msgstr "缩放扭曲"
 
-#: ../src/ui/tools/tweak-tool.cpp:1114
+#: ../src/ui/tools/tweak-tool.cpp:1131
 #, fuzzy
 #| msgid "Rotate tweak"
 msgctxt "Undo"
 msgid "Rotate tweak"
 msgstr "旋转扭曲"
 
-#: ../src/ui/tools/tweak-tool.cpp:1117
+#: ../src/ui/tools/tweak-tool.cpp:1134
 #, fuzzy
 #| msgid "Duplicate/delete tweak"
 msgctxt "Undo"
 msgid "Duplicate/delete tweak"
 msgstr "创建扭曲副本/删除扭曲"
 
-#: ../src/ui/tools/tweak-tool.cpp:1120
+#: ../src/ui/tools/tweak-tool.cpp:1137
 #, fuzzy
 #| msgid "Push path tweak"
 msgctxt "Undo"
 msgid "Push path tweak"
 msgstr "推压路径扭曲"
 
-#: ../src/ui/tools/tweak-tool.cpp:1123
+#: ../src/ui/tools/tweak-tool.cpp:1140
 #, fuzzy
 #| msgid "Shrink/grow path tweak"
 msgctxt "Undo"
 msgid "Shrink/grow path tweak"
 msgstr "收缩/扩张路径扭曲"
 
-#: ../src/ui/tools/tweak-tool.cpp:1126
+#: ../src/ui/tools/tweak-tool.cpp:1143
 #, fuzzy
 #| msgid "Attract/repel path tweak"
 msgctxt "Undo"
 msgid "Attract/repel path tweak"
 msgstr "吸引/排斥路径扭曲"
 
-#: ../src/ui/tools/tweak-tool.cpp:1129
+#: ../src/ui/tools/tweak-tool.cpp:1146
 #, fuzzy
 #| msgid "Roughen path tweak"
 msgctxt "Undo"
 msgid "Roughen path tweak"
 msgstr "毛边路径扭曲"
 
-#: ../src/ui/tools/tweak-tool.cpp:1132
+#: ../src/ui/tools/tweak-tool.cpp:1149
 #, fuzzy
 #| msgid "Color paint tweak"
 msgctxt "Undo"
 msgid "Color paint tweak"
 msgstr "色彩绘画扭曲"
 
-#: ../src/ui/tools/tweak-tool.cpp:1135
+#: ../src/ui/tools/tweak-tool.cpp:1152
 #, fuzzy
 #| msgid "Color jitter tweak"
 msgctxt "Undo"
 msgid "Color jitter tweak"
 msgstr "色彩抖动扭曲"
 
-#: ../src/ui/tools/tweak-tool.cpp:1138
+#: ../src/ui/tools/tweak-tool.cpp:1155
 #, fuzzy
 #| msgid "Blur tweak"
 msgctxt "Undo"
@@ -36763,6 +37098,7 @@ msgid "Suffix"
 msgstr "后缀"
 
 #: ../src/ui/widget/export-lists.cpp:166 ../share/ui/page-properties.glade:78
+#: ../share/ui/advanced-tab.ui:15
 msgid "Format"
 msgstr "格式"
 
@@ -36857,47 +37193,47 @@ msgstr "混合模式"
 msgid "Are you sure want to delete the \"%1\" font collection?\n"
 msgstr "确实要删除 \"%1\" 字体集吗？\n"
 
-#: ../src/ui/widget/font-list.cpp:50
+#: ../src/ui/widget/font-list.cpp:51
 msgid "Sans Serif"
 msgstr "Sans Serif"
 
-#: ../src/ui/widget/font-list.cpp:109
+#: ../src/ui/widget/font-list.cpp:110
 msgid "This font is missing"
 msgstr ""
 
-#: ../src/ui/widget/font-list.cpp:113
+#: ../src/ui/widget/font-list.cpp:114
 msgid "This is an alias or synthetic font"
 msgstr ""
 
-#: ../src/ui/widget/font-list.cpp:554
+#: ../src/ui/widget/font-list.cpp:555
 #, fuzzy
 #| msgid "Group by"
 msgid "Group by family"
 msgstr "分组依据"
 
-#: ../src/ui/widget/font-list.cpp:555
+#: ../src/ui/widget/font-list.cpp:556
 msgid "Sort alphabetically"
 msgstr "按字母顺序"
 
-#: ../src/ui/widget/font-list.cpp:556
+#: ../src/ui/widget/font-list.cpp:557
 msgid "Light to heavy"
 msgstr "从右到左翻转"
 
-#: ../src/ui/widget/font-list.cpp:557
+#: ../src/ui/widget/font-list.cpp:558
 msgid "Condensed to expanded"
 msgstr "扩展希腊字符"
 
-#: ../src/ui/widget/font-list.cpp:1161
+#: ../src/ui/widget/font-list.cpp:1162
 msgctxt "N-of-fonts"
 msgid "All fonts"
 msgstr "所有字体"
 
-#: ../src/ui/widget/font-list.cpp:1161
+#: ../src/ui/widget/font-list.cpp:1162
 msgctxt "N-of-fonts"
 msgid "of"
 msgstr "恩科文"
 
-#: ../src/ui/widget/font-list.cpp:1161
+#: ../src/ui/widget/font-list.cpp:1162
 msgctxt "N-of-fonts"
 msgid "fonts"
 msgstr "字体"
@@ -37270,12 +37606,7 @@ msgstr "CSS 表单中的特性设置（例如 “wxyz” 或 “wxyz” 3）。"
 
 #. TRANSLATORS: “Grade” (GRAD in CSS) is an axis that can be used to alter stroke thicknesses (or other forms)
 #. without affecting the type's overall width, inter-letter spacing, or kerning — unlike altering weight.
-#: ../src/ui/widget/font-variations.cpp:56
-msgctxt "Variable font axis"
-msgid "Grade"
-msgstr "渐变"
-
-#: ../src/ui/widget/font-variations.cpp:56
+#: ../src/ui/widget/font-variations.cpp:53
 msgid ""
 "Alter stroke thicknesses (or other forms) without affecting the type’s "
 "overall width"
@@ -37283,440 +37614,211 @@ msgstr "改变笔划粗细(或其它样式)，而不影响字体的整体宽度�
 
 #. TRANSLATORS: “Parametric Thick Stroke”, XOPQ, is a reference to its logical name, “X Opaque”,
 #. which describes how it alters the opaque stroke forms of glyphs typically in the X dimension
-#: ../src/ui/widget/font-variations.cpp:59
-msgctxt "Variable font axis"
-msgid "X opaque"
-msgstr "竖笔粗细"
-
-#: ../src/ui/widget/font-variations.cpp:59
+#: ../src/ui/widget/font-variations.cpp:56
 msgid "Alter the opaque stroke forms of glyphs in the X dimension"
 msgstr "修改字形X轴方向的笔划粗细"
 
 #. TRANSLATORS: “Parametric Thin Stroke”, YOPQ, is a reference to its logical name, “Y Opaque”,
 #. which describes how it alters the opaque stroke forms of glyphs typically in the Y dimension
-#: ../src/ui/widget/font-variations.cpp:62
-msgctxt "Variable font axis"
-msgid "Y opaque"
-msgstr "横笔粗细"
-
-#: ../src/ui/widget/font-variations.cpp:62
+#: ../src/ui/widget/font-variations.cpp:59
 msgid "Alter the opaque stroke forms of glyphs in the Y dimension"
 msgstr "修改字形Y轴方向笔划粗细"
 
 #. TRANSLATORS: “Parametric Counter Width”, XTRA, is a reference to its logical name, “X-Transparent,”
 #. which describes how it alters a font’s transparent spaces (also known as negative shapes)
 #. inside and around all glyphs along the X dimension
-#: ../src/ui/widget/font-variations.cpp:66
-msgctxt "Variable font axis"
-msgid "X transparent"
-msgstr "横向留白"
-
-#: ../src/ui/widget/font-variations.cpp:66
+#: ../src/ui/widget/font-variations.cpp:63
 msgid ""
 "Alter the transparent spaces inside and around all glyphs along the X "
 "dimension"
 msgstr "修改字形X轴方向内外留白"
 
-#: ../src/ui/widget/font-variations.cpp:67
-msgctxt "Variable font axis"
-msgid "Y transparent"
-msgstr "纵向留白"
-
-#: ../src/ui/widget/font-variations.cpp:67
+#: ../src/ui/widget/font-variations.cpp:64
 msgid ""
 "Alter the transparent spaces inside and around all glyphs along the Y "
 "dimension"
 msgstr "修改字形内外Y轴方向留白"
 
 #. TRANSLATORS: Width/height of Chinese glyphs
-#: ../src/ui/widget/font-variations.cpp:69
-msgctxt "Variable font axis"
-msgid "X transparent Chinese"
-msgstr "横向中文留白"
-
-#: ../src/ui/widget/font-variations.cpp:69
+#: ../src/ui/widget/font-variations.cpp:66
 msgid "Alter the width of Chinese glyphs"
 msgstr "修改中文字符的宽度"
 
-#: ../src/ui/widget/font-variations.cpp:70
-msgctxt "Variable font axis"
-msgid "Y transparent Chinese"
-msgstr "纵向中文留白"
-
-#: ../src/ui/widget/font-variations.cpp:70
+#: ../src/ui/widget/font-variations.cpp:67
 msgid "Alter the height of Chinese glyphs"
 msgstr "修改中文字形的高度"
 
 #. TRANSLATORS: “Parametric Lowercase Height”
-#: ../src/ui/widget/font-variations.cpp:72
-msgctxt "Variable font axis"
-msgid "Lowercase height"
-msgstr "小写字母高度"
-
-#: ../src/ui/widget/font-variations.cpp:72
+#: ../src/ui/widget/font-variations.cpp:69
 msgid ""
 "Vary the height of counters and other spaces between the baseline and x-"
 "height"
 msgstr "修改字腔及其它基线与x-字高之间的留白"
 
 #. TRANSLATORS: “Parametric Uppercase Counter Height”
-#: ../src/ui/widget/font-variations.cpp:74
-msgctxt "Variable font axis"
-msgid "Uppercase height"
-msgstr "大写字母高度"
-
-#: ../src/ui/widget/font-variations.cpp:74
+#: ../src/ui/widget/font-variations.cpp:71
 msgid "Vary the height of uppercase letterforms"
 msgstr "变化大写字母的字高"
 
 #. TRANSLATORS: “Parametric Ascender Height”
-#: ../src/ui/widget/font-variations.cpp:76
-msgctxt "Variable font axis"
-msgid "Ascender height"
-msgstr "上伸部高度"
-
-#: ../src/ui/widget/font-variations.cpp:76
+#: ../src/ui/widget/font-variations.cpp:73
 msgid "Vary the height of lowercase ascenders"
 msgstr "变化小写字母上伸部高度"
 
 #. TRANSLATORS: “Parametric Descender Depth”
-#: ../src/ui/widget/font-variations.cpp:78
-msgctxt "Variable font axis"
-msgid "Descender depth"
-msgstr "下伸部深度"
-
-#: ../src/ui/widget/font-variations.cpp:78
+#: ../src/ui/widget/font-variations.cpp:75
 msgid "Vary the depth of lowercase descenders"
 msgstr "变化小写字母下伸部深度"
 
 #. TRANSLATORS: “Parametric Figure Height”
-#: ../src/ui/widget/font-variations.cpp:80
-msgctxt "Variable font axis"
-msgid "Figure height"
-msgstr "数字高度"
-
-#: ../src/ui/widget/font-variations.cpp:80
+#: ../src/ui/widget/font-variations.cpp:77
 msgid "Vary the height of figures"
 msgstr "变化数字高度"
 
 #. TRANSLATORS: "Serif rise" - found in the wild (https://github.com/googlefonts/amstelvar)
-#: ../src/ui/widget/font-variations.cpp:82
-msgctxt "Variable font axis"
-msgid "Serif rise"
-msgstr "衬线宽度"
-
-#: ../src/ui/widget/font-variations.cpp:82
+#: ../src/ui/widget/font-variations.cpp:79
 msgid "Vary the shape of the serifs"
 msgstr "变化衬线的外形"
 
 #. TRANSLATORS: Flare - flaring of the stems
-#: ../src/ui/widget/font-variations.cpp:84
-msgctxt "Variable font axis"
-msgid "Flare"
-msgstr "喇叭口"
-
-#: ../src/ui/widget/font-variations.cpp:84
+#: ../src/ui/widget/font-variations.cpp:81
 msgid "Controls the flaring of the stems"
 msgstr "控制字干的喇叭口"
 
 #. TRANSLATORS: Volume - The volume axis works only in combination with the Flare axis. It transforms the serifs
 #. and adds a little more edge to details.
-#: ../src/ui/widget/font-variations.cpp:87
-msgctxt "Variable font axis"
-msgid "Volume"
-msgstr "细节变化"
-
-#: ../src/ui/widget/font-variations.cpp:87
+#: ../src/ui/widget/font-variations.cpp:84
 msgid "Volume works in combination with flare to transform serifs"
 msgstr "细节变化与喇叭口同时作用能转移视线"
 
-#: ../src/ui/widget/font-variations.cpp:89
-msgctxt "Variable font axis"
-msgid "Softness"
-msgstr "圆滑程度"
-
-#: ../src/ui/widget/font-variations.cpp:89
+#: ../src/ui/widget/font-variations.cpp:86
 msgid "Softness makes letterforms more soft and rounded"
 msgstr "圆滑程度可以润化字母，更加圆润"
 
-#: ../src/ui/widget/font-variations.cpp:91
-msgctxt "Variable font axis"
-msgid "Casual"
-msgstr "休闲程度"
-
-#: ../src/ui/widget/font-variations.cpp:91
+#: ../src/ui/widget/font-variations.cpp:88
 msgid "Adjust the letterforms from a more serious style to a more casual style"
 msgstr "把字母从严肃风格调整到休闲风格"
 
-#: ../src/ui/widget/font-variations.cpp:93
-msgctxt "Variable font axis"
-msgid "Cursive"
-msgstr "草书化"
-
-#: ../src/ui/widget/font-variations.cpp:93
+#: ../src/ui/widget/font-variations.cpp:90
 msgid "Control the substitution of cursive forms"
 msgstr "控制草书写法的字形替换"
 
-#: ../src/ui/widget/font-variations.cpp:95
-msgctxt "Variable font axis"
-msgid "Fill"
-msgstr "填充"
-
-#: ../src/ui/widget/font-variations.cpp:95
+#: ../src/ui/widget/font-variations.cpp:92
 msgid "Fill can turn transparent forms opaque"
 msgstr "留白填充能使用留白处不被填充"
 
-#: ../src/ui/widget/font-variations.cpp:97
-msgctxt "Variable font axis"
-msgid "Monospace"
-msgstr "等宽"
-
-#: ../src/ui/widget/font-variations.cpp:97
+#: ../src/ui/widget/font-variations.cpp:94
 msgid "Adjust the glyphs from a proportional width to a fixed width"
 msgstr "把字符从比例式调整为等宽式"
 
-#: ../src/ui/widget/font-variations.cpp:99
-msgctxt "Variable font axis"
-msgid "Wonky"
-msgstr "歪扭风格"
-
-#: ../src/ui/widget/font-variations.cpp:99
+#: ../src/ui/widget/font-variations.cpp:96
 msgid "Binary switch used to control substitution of “wonky” forms"
 msgstr "控制'歪扭风格'字符替换的开关"
 
-#: ../src/ui/widget/font-variations.cpp:101
-#: ../src/ui/widget/font-variations.cpp:103
-msgctxt "Variable font axis"
-msgid "Element shape"
-msgstr "元素图形"
-
-#: ../src/ui/widget/font-variations.cpp:101
+#: ../src/ui/widget/font-variations.cpp:98
 msgid "Selection of the base element glyphs are composed of"
 msgstr "选择的基本元素字形包括"
 
-#: ../src/ui/widget/font-variations.cpp:103
+#: ../src/ui/widget/font-variations.cpp:100
 msgid "Controls element shape characteristics"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:105
-#: ../src/ui/widget/font-variations.cpp:107
-msgctxt "Variable font axis"
-msgid "Element grid"
-msgstr "元素网格"
-
-#: ../src/ui/widget/font-variations.cpp:105
-#: ../src/ui/widget/font-variations.cpp:107
+#: ../src/ui/widget/font-variations.cpp:102
+#: ../src/ui/widget/font-variations.cpp:104
 msgid "Controls how many elements are used per one grid unit"
 msgstr "控制一个风格单位包含几个元素"
 
-#: ../src/ui/widget/font-variations.cpp:109
-#, fuzzy
-#| msgid "Height"
-msgctxt "Variable font axis"
-msgid "Height"
-msgstr "高度"
-
-#: ../src/ui/widget/font-variations.cpp:109
+#: ../src/ui/widget/font-variations.cpp:106
 #, fuzzy
 #| msgid "Controls the font file’s weight parameter"
 msgid "Controls the font file’s height parameter"
 msgstr "控制字体的字重参数"
 
-#: ../src/ui/widget/font-variations.cpp:111
-#, fuzzy
-#| msgid "Y-Axis"
-msgctxt "Variable font axis"
-msgid "Y-Axis"
-msgstr "Y 轴"
-
-#: ../src/ui/widget/font-variations.cpp:111
+#: ../src/ui/widget/font-variations.cpp:108
 #, fuzzy
 #| msgid "Controls the Y reflection"
 msgid "Controls stem thickness in vertical direction"
 msgstr "控制Y轴向的反射程度"
 
-#: ../src/ui/widget/font-variations.cpp:113
-#, fuzzy
-#| msgid "Vertical lines"
-msgctxt "Variable font axis"
-msgid "Vertical align"
-msgstr "垂直线"
-
-#: ../src/ui/widget/font-variations.cpp:113
+#: ../src/ui/widget/font-variations.cpp:110
 msgid "Controls vertical element alignment"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:115
-#, fuzzy
-#| msgid "Rounded"
-msgctxt "Variable font axis"
-msgid "Roundness"
-msgstr "倒圆"
-
-#: ../src/ui/widget/font-variations.cpp:115
+#: ../src/ui/widget/font-variations.cpp:112
 #, fuzzy
 #| msgid "Color Blindness"
 msgid "Controls corner roundness"
 msgstr "色盲"
 
-#: ../src/ui/widget/font-variations.cpp:117
-#, fuzzy
-#| msgid "Ink Bleed"
-msgctxt "Variable font axis"
-msgid "Bleed"
-msgstr "墨水晕开"
-
-#: ../src/ui/widget/font-variations.cpp:117
+#: ../src/ui/widget/font-variations.cpp:114
 #, fuzzy
 #| msgid "Controls the Y reflection"
 msgid "Controls ink bleed effect"
 msgstr "控制Y轴向的反射程度"
 
-#: ../src/ui/widget/font-variations.cpp:119
-#, fuzzy
-#| msgid "lines"
-msgctxt "Variable font axis"
-msgid "Scanlines"
-msgstr "线"
-
-#: ../src/ui/widget/font-variations.cpp:119
+#: ../src/ui/widget/font-variations.cpp:116
 #, fuzzy
 #| msgid "Controls the Y reflection"
 msgid "Controls scanline effect"
 msgstr "控制Y轴向的反射程度"
 
-#: ../src/ui/widget/font-variations.cpp:121
-#, fuzzy
-#| msgid "Morphology"
-msgctxt "Variable font axis"
-msgid "Morph"
-msgstr "形态"
-
-#: ../src/ui/widget/font-variations.cpp:121
+#: ../src/ui/widget/font-variations.cpp:118
 msgid "Controls morphing characteristics"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:123
-#, fuzzy
-#| msgid "Extrude"
-msgctxt "Variable font axis"
-msgid "Extrusion depth"
-msgstr "拉伸"
-
-#: ../src/ui/widget/font-variations.cpp:123
+#: ../src/ui/widget/font-variations.cpp:120
 #, fuzzy
 #| msgid "Controls the depth of a shadow"
 msgid "Controls depth of extrusion"
 msgstr "控制阴影深度"
 
-#: ../src/ui/widget/font-variations.cpp:125
-#, fuzzy
-#| msgid "Highlights"
-msgctxt "Variable font axis"
-msgid "Edge highlight"
-msgstr "高亮混合"
-
-#: ../src/ui/widget/font-variations.cpp:125
+#: ../src/ui/widget/font-variations.cpp:122
 #, fuzzy
 #| msgid "Combined Lighting"
 msgid "Controls edge highlighting"
 msgstr "混合光照"
 
-#: ../src/ui/widget/font-variations.cpp:127
-#, fuzzy
-#| msgid "Expansion"
-msgctxt "Variable font axis"
-msgid "Hyper expansion"
-msgstr "扩张"
-
-#: ../src/ui/widget/font-variations.cpp:127
+#: ../src/ui/widget/font-variations.cpp:124
 msgid "Controls hyper expansion characteristics"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:129
-msgctxt "Variable font axis"
-msgid "Bounce"
-msgstr ""
-
-#: ../src/ui/widget/font-variations.cpp:129
+#: ../src/ui/widget/font-variations.cpp:126
 #, fuzzy
 #| msgid "Convoluted emboss effect"
 msgid "Controls bounce/spring effect"
 msgstr "旋绕浮雕效果"
 
-#: ../src/ui/widget/font-variations.cpp:131
-#, fuzzy
-#| msgid "Information"
-msgctxt "Variable font axis"
-msgid "Informality"
-msgstr "信息"
-
-#: ../src/ui/widget/font-variations.cpp:131
+#: ../src/ui/widget/font-variations.cpp:128
 #, fuzzy
 #| msgid "ID contains invalid characters"
 msgid "Controls informality characteristics"
 msgstr "ID 含有无效字符"
 
-#: ../src/ui/widget/font-variations.cpp:133
-#, fuzzy
-#| msgid "Spacing"
-msgctxt "Variable font axis"
-msgid "Spacing"
-msgstr "间距"
-
-#: ../src/ui/widget/font-variations.cpp:133
+#: ../src/ui/widget/font-variations.cpp:130
 #, fuzzy
 #| msgid "Contract letter spacing"
 msgid "Controls character spacing"
 msgstr "缩紧字距"
 
-#: ../src/ui/widget/font-variations.cpp:135
-#, fuzzy
-#| msgid "Negative spacing"
-msgctxt "Variable font axis"
-msgid "Negative space"
-msgstr "负间距"
-
-#: ../src/ui/widget/font-variations.cpp:135
+#: ../src/ui/widget/font-variations.cpp:132
 #, fuzzy
 #| msgid "Contract line spacing"
 msgid "Controls negative spacing"
 msgstr "缩紧行距"
 
-#: ../src/ui/widget/font-variations.cpp:137
-#, fuzzy
-#| msgid "X location"
-msgctxt "Variable font axis"
-msgid "X rotation"
-msgstr "X 位置"
-
-#: ../src/ui/widget/font-variations.cpp:137
+#: ../src/ui/widget/font-variations.cpp:134
 #, fuzzy
 #| msgid "Character rotation"
 msgid "Controls character 3D horizontal rotation"
 msgstr "字符旋转"
 
-#: ../src/ui/widget/font-variations.cpp:139
-#, fuzzy
-#| msgid "Y location"
-msgctxt "Variable font axis"
-msgid "Y rotation"
-msgstr "Y 位置"
-
-#: ../src/ui/widget/font-variations.cpp:139
+#: ../src/ui/widget/font-variations.cpp:136
 #, fuzzy
 #| msgid "Character rotation"
 msgid "Controls character 3D vertical rotation"
 msgstr "字符旋转"
 
-#: ../src/ui/widget/font-variations.cpp:141
-#, fuzzy
-#| msgid "Sharpen"
-msgctxt "Variable font axis"
-msgid "Sharpness"
-msgstr "锐化"
-
-#: ../src/ui/widget/font-variations.cpp:141
+#: ../src/ui/widget/font-variations.cpp:138
 msgid "Controls sharpness characteristics"
 msgstr ""
 
@@ -37724,168 +37826,78 @@ msgstr ""
 #. Optical sizes in a variable font are different versions of a typeface optimized for use at singular specific sizes,
 #. such as 14 pt or 144 pt. Small (or body) optical sizes tend to have less stroke contrast, more open and wider spacing,
 #. and a taller x-height than those of their large (or display) counterparts.
-#: ../src/ui/widget/font-variations.cpp:146
-msgctxt "Variable font axis"
-msgid "Optical size"
-msgstr "视觉尺寸"
-
-#: ../src/ui/widget/font-variations.cpp:146
+#: ../src/ui/widget/font-variations.cpp:147
 msgid "Optimize the typeface for use at specific size"
 msgstr "优化特定尺寸使用时的样式"
 
 #. TRANSLATORS: Slant controls the font file’s slant parameter for oblique styles.
-#: ../src/ui/widget/font-variations.cpp:148
-msgctxt "Variable font axis"
-msgid "Slant"
-msgstr "倾斜程度"
-
-#: ../src/ui/widget/font-variations.cpp:148
+#: ../src/ui/widget/font-variations.cpp:149
 msgid "Controls the font file’s slant parameter for oblique styles"
 msgstr "倾斜字体达到假斜体效果"
 
-#: ../src/ui/widget/font-variations.cpp:150
-msgctxt "Variable font axis"
-msgid "Italic"
-msgstr "斜体"
-
-#: ../src/ui/widget/font-variations.cpp:150
+#: ../src/ui/widget/font-variations.cpp:151
 msgid "Turns on the font’s italic forms"
 msgstr "开启字体的倾斜样式"
 
 #. TRANSLATORS: Weight controls the font file’s weight parameter.
-#: ../src/ui/widget/font-variations.cpp:152
-msgctxt "Variable font axis"
-msgid "Weight"
-msgstr "字重"
-
-#: ../src/ui/widget/font-variations.cpp:152
+#: ../src/ui/widget/font-variations.cpp:153
 msgid "Controls the font file’s weight parameter"
 msgstr "控制字体的字重参数"
 
 #. TRANSLATORS: Width controls the font file’s width parameter.
-#: ../src/ui/widget/font-variations.cpp:154
-msgctxt "Variable font axis"
-msgid "Width"
-msgstr "宽度"
-
-#: ../src/ui/widget/font-variations.cpp:154
+#: ../src/ui/widget/font-variations.cpp:155
 msgid "Controls the font file’s width parameter"
 msgstr "控制字体的宽度"
 
-#: ../src/ui/widget/font-variations.cpp:156
-msgctxt "Variable font axis"
-msgid "Tabular width"
-msgstr "表格式字宽"
-
-#: ../src/ui/widget/font-variations.cpp:156
+#: ../src/ui/widget/font-variations.cpp:161
 msgid "Controls the tabular width"
 msgstr "控制表格式字宽的宽度"
 
-#: ../src/ui/widget/font-variations.cpp:157
-msgctxt "Variable font axis"
-msgid "Underline"
-msgstr "底线宽度"
-
-#: ../src/ui/widget/font-variations.cpp:157
+#: ../src/ui/widget/font-variations.cpp:162
 msgid "Controls the weight of an underline"
 msgstr "控制底线宽度"
 
-#: ../src/ui/widget/font-variations.cpp:158
-msgctxt "Variable font axis"
-msgid "Shadow"
-msgstr "阴影深度"
-
-#: ../src/ui/widget/font-variations.cpp:158
+#: ../src/ui/widget/font-variations.cpp:163
 msgid "Controls the depth of a shadow"
 msgstr "控制阴影深度"
 
-#: ../src/ui/widget/font-variations.cpp:159
-msgctxt "Variable font axis"
-msgid "Reflection"
-msgstr "反射程度"
-
-#: ../src/ui/widget/font-variations.cpp:159
+#: ../src/ui/widget/font-variations.cpp:164
 msgid "Controls the Y reflection"
 msgstr "控制Y轴向的反射程度"
 
-#: ../src/ui/widget/font-variations.cpp:160
-msgctxt "Variable font axis"
-msgid "Outline"
-msgstr "轮廓"
-
-#: ../src/ui/widget/font-variations.cpp:160
+#: ../src/ui/widget/font-variations.cpp:165
 msgid "Controls the weight of a font’s outline"
 msgstr "控制字体外框粗细"
 
-#: ../src/ui/widget/font-variations.cpp:161
-msgctxt "Variable font axis"
-msgid "Engrave"
-msgstr "雕刻"
-
-#: ../src/ui/widget/font-variations.cpp:161
+#: ../src/ui/widget/font-variations.cpp:166
 msgid "Controls the width of an engraving"
 msgstr "控制雕刻宽度"
 
-#: ../src/ui/widget/font-variations.cpp:162
-msgctxt "Variable font axis"
-msgid "Emboss"
-msgstr "浮雕"
-
-#: ../src/ui/widget/font-variations.cpp:162
+#: ../src/ui/widget/font-variations.cpp:167
 msgid "Controls the depth of an emboss"
 msgstr "控制浮雕深度"
 
-#: ../src/ui/widget/font-variations.cpp:163
-msgctxt "Variable font axis"
-msgid "Relative X advance"
-msgstr "相对横向位移"
-
-#: ../src/ui/widget/font-variations.cpp:163
+#: ../src/ui/widget/font-variations.cpp:168
 msgid "Controls the relative X advance - horizontal motion of the glyph"
 msgstr "控制相对X轴向位移--字形横向动作"
 
-#: ../src/ui/widget/font-variations.cpp:164
-msgctxt "Variable font axis"
-msgid "Relative Y advance"
-msgstr "相对纵向位移"
-
-#: ../src/ui/widget/font-variations.cpp:164
+#: ../src/ui/widget/font-variations.cpp:169
 msgid "Controls the relative Y advance - vertical motion of the glyph"
 msgstr "控制相对Y轴向位移--字形纵向动作"
 
-#: ../src/ui/widget/font-variations.cpp:165
-msgctxt "Variable font axis"
-msgid "Relative second"
-msgstr "相对秒数"
-
-#: ../src/ui/widget/font-variations.cpp:165
+#: ../src/ui/widget/font-variations.cpp:170
 msgid "Controls the relative second value - as in one second of animation time"
 msgstr "控制相对秒数--对比动画的一秒"
 
-#: ../src/ui/widget/font-variations.cpp:166
-msgctxt "Variable font axis"
-msgid "Rotation"
-msgstr "旋转度数"
-
-#: ../src/ui/widget/font-variations.cpp:166
+#: ../src/ui/widget/font-variations.cpp:171
 msgid "Controls the rotation of the glyph in degrees"
 msgstr "以度为单位控制字形旋转"
 
-#: ../src/ui/widget/font-variations.cpp:167
-msgctxt "Variable font axis"
-msgid "Unicode variation"
-msgstr "Unicode变化"
-
-#: ../src/ui/widget/font-variations.cpp:167
+#: ../src/ui/widget/font-variations.cpp:172
 msgid "Controls the glyph’s unicode ID"
 msgstr "控制字形的unicode ID"
 
-#: ../src/ui/widget/font-variations.cpp:168
-msgctxt "Variable font axis"
-msgid "Feature variation"
-msgstr "特色变化"
-
-#: ../src/ui/widget/font-variations.cpp:168
+#: ../src/ui/widget/font-variations.cpp:173
 msgid "Controls the glyph’s feature variation"
 msgstr "控制字形的特色变化"
 
@@ -39363,6 +39375,18 @@ msgstr "可变"
 msgctxt "Font category"
 msgid "Oblique"
 msgstr "假斜体"
+
+#: ../src/util/join.cpp:51
+msgid "%1, %2"
+msgstr ""
+
+#: ../src/util/join.cpp:57
+msgid "%1, %2, %3"
+msgstr ""
+
+#: ../src/util/join.cpp:64
+msgid "%1, %2, %3, %4"
+msgstr ""
 
 #: ../src/util/paper.cpp:35
 msgid "Failed to create the page file."
@@ -40927,10 +40951,6 @@ msgstr "新文字节点"
 msgid "Duplicate node"
 msgstr "创建节点副本"
 
-#: ../share/ui/dialog-xml.glade:61
-msgid "Delete node"
-msgstr "删除节点"
-
 #: ../share/ui/dialog-xml.glade:70
 msgid "Unindent node"
 msgstr "撤销缩进节点"
@@ -41991,6 +42011,28 @@ msgstr "间隙"
 
 #: ../share/ui/pattern-edit.glade:538
 msgid "Pitch"
+msgstr ""
+
+#: ../share/ui/advanced-tab.ui:33
+msgid ""
+"Format is how the data is stored in the actual document. If you use CMYK, "
+"then this will be the CMYK profile format, otherwise it will be sRGB.\n"
+"\n"
+"The actual format of the color is only important for non-CMYK uses if the "
+"svg is being used in another program or website that will use that data."
+msgstr ""
+
+#: ../share/ui/advanced-tab.ui:47
+#, fuzzy
+#| msgid "Interpolate"
+msgid "Interpolation"
+msgstr "插值"
+
+#: ../share/ui/advanced-tab.ui:65
+msgid ""
+"Interpolation controls how the colors are painted or 'rendered'. This has no "
+"effect for solid paints, but will produce different results for Gradients, "
+"Blending Modes and Filter Effects."
 msgstr ""
 
 #: ../share/ui/align-and-distribute.ui:11
@@ -43914,7 +43956,7 @@ msgid ""
 "Type in the size or sizes of a page's margins or press the button on the left"
 msgstr "输入页面边距的尺寸，或按左侧按钮"
 
-#: ../share/ui/toolbar-page.ui:113 ../share/ui/toolbar-page.ui:227
+#: ../share/ui/toolbar-page.ui:113 ../share/ui/toolbar-page.ui:229
 #: ../share/extensions/guides_creator.inx:23
 msgid "Margins"
 msgstr "边距"
@@ -43943,13 +43985,15 @@ msgstr "删除页面"
 msgid "Objects stick to pages"
 msgstr "对象吸附到页面"
 
-#: ../share/ui/toolbar-page.ui:305
+#: ../share/ui/toolbar-page.ui:292
+#, fuzzy
+#| msgid "Page Bleed"
+msgid "Page Bleed:"
+msgstr "页面出血"
+
+#: ../share/ui/toolbar-page.ui:298
 msgid "e.g. 1.2mm 2mm"
 msgstr "例如 1.2mm 2mm"
-
-#: ../share/ui/toolbar-page.ui:310
-msgid "Page Bleed"
-msgstr "页面出血"
 
 #: ../share/ui/toolbar-paintbucket.ui:23
 msgid "Fill by"
@@ -54460,6 +54504,301 @@ msgstr "字体高度的一半"
 msgid "Percentage"
 msgstr "百分比"
 
+#, fuzzy
+#~| msgid "Color Selector"
+#~ msgid "Recolor selection"
+#~ msgstr "颜色选择"
+
+#~ msgctxt "Status line hint"
+#~ msgid "Shift, Ctrl, Alt"
+#~ msgstr "Shift, Ctrl, Alt"
+
+#~ msgctxt "Status line hint"
+#~ msgid "Shift, Ctrl"
+#~ msgstr "Shift, Ctrl"
+
+#~ msgctxt "Status line hint"
+#~ msgid "Ctrl, Alt"
+#~ msgstr "Ctrl, Alt"
+
+#~ msgctxt "Path node tip"
+#~ msgid "<b>Alt</b>: sculpt nodes"
+#~ msgstr "<b>Alt</b>:定型节点"
+
+#, c-format
+#~ msgctxt "Path node tip"
+#~ msgid "<b>%s</b>: drag to shape the path. (more: Shift, Ctrl, Alt)"
+#~ msgstr "<b>%s</b>: 拖动可修改路径形状. (辅助键: Shift, Ctrl, Alt)"
+
+#~ msgid "<b>Shift</b>: draw around the starting point"
+#~ msgstr "<b>Shift</b>:在起始点周围绘制"
+
+#~ msgid "<b>Ctrl</b>: snap angle"
+#~ msgstr "<b>Ctrl</b>:吸附角度"
+
+#~ msgid "<b>Alt</b>: lock spiral radius"
+#~ msgstr "<b>Alt</b>:锁定螺旋半径"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Grade"
+#~ msgstr "渐变"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "X opaque"
+#~ msgstr "竖笔粗细"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Y opaque"
+#~ msgstr "横笔粗细"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "X transparent"
+#~ msgstr "横向留白"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Y transparent"
+#~ msgstr "纵向留白"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "X transparent Chinese"
+#~ msgstr "横向中文留白"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Y transparent Chinese"
+#~ msgstr "纵向中文留白"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Lowercase height"
+#~ msgstr "小写字母高度"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Uppercase height"
+#~ msgstr "大写字母高度"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Ascender height"
+#~ msgstr "上伸部高度"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Descender depth"
+#~ msgstr "下伸部深度"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Figure height"
+#~ msgstr "数字高度"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Serif rise"
+#~ msgstr "衬线宽度"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Flare"
+#~ msgstr "喇叭口"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Volume"
+#~ msgstr "细节变化"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Softness"
+#~ msgstr "圆滑程度"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Casual"
+#~ msgstr "休闲程度"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Cursive"
+#~ msgstr "草书化"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Fill"
+#~ msgstr "填充"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Monospace"
+#~ msgstr "等宽"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Wonky"
+#~ msgstr "歪扭风格"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Element shape"
+#~ msgstr "元素图形"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Element grid"
+#~ msgstr "元素网格"
+
+#, fuzzy
+#~| msgid "Height"
+#~ msgctxt "Variable font axis"
+#~ msgid "Height"
+#~ msgstr "高度"
+
+#, fuzzy
+#~| msgid "Y-Axis"
+#~ msgctxt "Variable font axis"
+#~ msgid "Y-Axis"
+#~ msgstr "Y 轴"
+
+#, fuzzy
+#~| msgid "Vertical lines"
+#~ msgctxt "Variable font axis"
+#~ msgid "Vertical align"
+#~ msgstr "垂直线"
+
+#, fuzzy
+#~| msgid "Rounded"
+#~ msgctxt "Variable font axis"
+#~ msgid "Roundness"
+#~ msgstr "倒圆"
+
+#, fuzzy
+#~| msgid "Ink Bleed"
+#~ msgctxt "Variable font axis"
+#~ msgid "Bleed"
+#~ msgstr "墨水晕开"
+
+#, fuzzy
+#~| msgid "lines"
+#~ msgctxt "Variable font axis"
+#~ msgid "Scanlines"
+#~ msgstr "线"
+
+#, fuzzy
+#~| msgid "Morphology"
+#~ msgctxt "Variable font axis"
+#~ msgid "Morph"
+#~ msgstr "形态"
+
+#, fuzzy
+#~| msgid "Extrude"
+#~ msgctxt "Variable font axis"
+#~ msgid "Extrusion depth"
+#~ msgstr "拉伸"
+
+#, fuzzy
+#~| msgid "Highlights"
+#~ msgctxt "Variable font axis"
+#~ msgid "Edge highlight"
+#~ msgstr "高亮混合"
+
+#, fuzzy
+#~| msgid "Expansion"
+#~ msgctxt "Variable font axis"
+#~ msgid "Hyper expansion"
+#~ msgstr "扩张"
+
+#, fuzzy
+#~| msgid "Information"
+#~ msgctxt "Variable font axis"
+#~ msgid "Informality"
+#~ msgstr "信息"
+
+#, fuzzy
+#~| msgid "Spacing"
+#~ msgctxt "Variable font axis"
+#~ msgid "Spacing"
+#~ msgstr "间距"
+
+#, fuzzy
+#~| msgid "Negative spacing"
+#~ msgctxt "Variable font axis"
+#~ msgid "Negative space"
+#~ msgstr "负间距"
+
+#, fuzzy
+#~| msgid "X location"
+#~ msgctxt "Variable font axis"
+#~ msgid "X rotation"
+#~ msgstr "X 位置"
+
+#, fuzzy
+#~| msgid "Y location"
+#~ msgctxt "Variable font axis"
+#~ msgid "Y rotation"
+#~ msgstr "Y 位置"
+
+#, fuzzy
+#~| msgid "Sharpen"
+#~ msgctxt "Variable font axis"
+#~ msgid "Sharpness"
+#~ msgstr "锐化"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Optical size"
+#~ msgstr "视觉尺寸"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Slant"
+#~ msgstr "倾斜程度"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Italic"
+#~ msgstr "斜体"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Weight"
+#~ msgstr "字重"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Width"
+#~ msgstr "宽度"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Tabular width"
+#~ msgstr "表格式字宽"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Underline"
+#~ msgstr "底线宽度"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Shadow"
+#~ msgstr "阴影深度"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Reflection"
+#~ msgstr "反射程度"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Outline"
+#~ msgstr "轮廓"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Engrave"
+#~ msgstr "雕刻"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Emboss"
+#~ msgstr "浮雕"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Relative X advance"
+#~ msgstr "相对横向位移"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Relative Y advance"
+#~ msgstr "相对纵向位移"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Relative second"
+#~ msgstr "相对秒数"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Rotation"
+#~ msgstr "旋转度数"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Unicode variation"
+#~ msgstr "Unicode变化"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Feature variation"
+#~ msgstr "特色变化"
+
 #~ msgid "Line height"
 #~ msgstr "行高"
 
@@ -54758,12 +55097,6 @@ msgstr "百分比"
 
 #~ msgid "Cycle node type"
 #~ msgstr "循环切换节点类型"
-
-#~ msgid "Drag handle"
-#~ msgstr "拖动控制柄"
-
-#~ msgid "Retract handle"
-#~ msgstr "收回控制柄"
 
 #~ msgid "3D Box: Change perspective (angle of infinite axis)"
 #~ msgstr "三维透视图:改变透视(无限轴的角度)"
@@ -56259,9 +56592,6 @@ msgstr "百分比"
 #~ msgid "Scale mesh to bounding box:"
 #~ msgstr "将网格缩放到边界框："
 
-#~ msgid "Insert node"
-#~ msgstr "插入节点"
-
 #~ msgid "Insert new nodes at min X into selected segments"
 #~ msgstr "在 X 值最小处插入新节点到选中线段"
 
@@ -57374,9 +57704,6 @@ msgstr "百分比"
 
 #~ msgid "Check this to show movements between paths (Default: Unchecked)"
 #~ msgstr "勾选这个显示路径之间的移动(默认:不勾选)"
-
-#~ msgid "Interpolate"
-#~ msgstr "插值"
 
 #~ msgid "Motion"
 #~ msgstr "运动"
@@ -58832,9 +59159,6 @@ msgstr "百分比"
 
 #~ msgid "Snap other points (centers, guide origins, gradient handles, etc.)"
 #~ msgstr "吸附其他点(中心、辅助原点、渐变手柄等)"
-
-#~ msgid "Snap an item's rotation center"
-#~ msgstr "吸附一个项目的旋转中心"
 
 #~ msgid "Snap text anchors and baselines"
 #~ msgstr "吸附文本锚点和基线"

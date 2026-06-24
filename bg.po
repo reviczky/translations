@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bg\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-06-15 01:26+0000\n"
+"POT-Creation-Date: 2026-06-22 01:27+0000\n"
 "PO-Revision-Date: 2025-12-31 01:03+0000\n"
 "Last-Translator: 974433445247 <stoyan@easyads.bg>\n"
 "Language-Team: Bulgarian <https://translate.inkscape.org/projects/inkscape/"
@@ -7138,7 +7138,7 @@ msgstr "Завърта платното обратно на часовников
 msgid "Reset Rotation"
 msgstr "Премахване на завъртането"
 
-#: ../src/actions/actions-canvas-transform.cpp:322
+#: ../src/actions/actions-canvas-transform.cpp:322 ../src/ui/modifiers.cpp:126
 msgid "Reset canvas rotation"
 msgstr "Нулира завъртането на платното"
 
@@ -9941,7 +9941,7 @@ msgctxt "Undo"
 msgid "Duplicate Page"
 msgstr "Дублиране на слой"
 
-#: ../src/actions/actions-pages.cpp:63 ../src/ui/tools/pages-tool.cpp:433
+#: ../src/actions/actions-pages.cpp:63 ../src/ui/tools/pages-tool.cpp:435
 #, fuzzy
 #| msgid "Delete Page"
 msgctxt "Undo"
@@ -10862,7 +10862,7 @@ msgstr "Избиране"
 msgid "Select and transform objects"
 msgstr "Избира и променя фо̀рмата на обекти"
 
-#: ../src/actions/actions-tools.cpp:283 ../src/ui/modifiers.cpp:157
+#: ../src/actions/actions-tools.cpp:283 ../src/ui/modifiers.cpp:203
 msgid "Node Tool"
 msgstr "Възел"
 
@@ -10894,7 +10894,7 @@ msgstr "Елипса/дъга"
 msgid "Create circles, ellipses and arcs"
 msgstr "Създава окръжности, елипси и дъги"
 
-#: ../src/actions/actions-tools.cpp:288
+#: ../src/actions/actions-tools.cpp:288 ../src/ui/modifiers.cpp:210
 msgid "Star/Polygon Tool"
 msgstr "Звезда/многоъгълник"
 
@@ -10902,7 +10902,7 @@ msgstr "Звезда/многоъгълник"
 msgid "Create stars and polygons"
 msgstr "Създава звезди и многоъгълници"
 
-#: ../src/actions/actions-tools.cpp:289 ../src/ui/modifiers.cpp:159
+#: ../src/actions/actions-tools.cpp:289 ../src/ui/modifiers.cpp:205
 msgid "3D Box Tool"
 msgstr "Триизмерна кутия"
 
@@ -10910,7 +10910,7 @@ msgstr "Триизмерна кутия"
 msgid "Create 3D Boxes"
 msgstr "Създава триизмерни кутии"
 
-#: ../src/actions/actions-tools.cpp:290
+#: ../src/actions/actions-tools.cpp:290 ../src/ui/modifiers.cpp:209
 msgid "Spiral Tool"
 msgstr "Спирала"
 
@@ -10942,7 +10942,7 @@ msgstr "Молив"
 msgid "Draw freehand lines"
 msgstr "Рисува линии на ръка"
 
-#: ../src/actions/actions-tools.cpp:295 ../src/ui/modifiers.cpp:160
+#: ../src/actions/actions-tools.cpp:295 ../src/ui/modifiers.cpp:206
 msgid "Calligraphy Tool"
 msgstr "Калиграфски инструмент"
 
@@ -10974,7 +10974,7 @@ msgstr "Мешове"
 msgid "Create and edit meshes"
 msgstr "Създава и променя мешове"
 
-#: ../src/actions/actions-tools.cpp:300 ../src/ui/modifiers.cpp:161
+#: ../src/actions/actions-tools.cpp:300 ../src/ui/modifiers.cpp:207
 msgid "Dropper Tool"
 msgstr "Пипета"
 
@@ -10982,7 +10982,7 @@ msgstr "Пипета"
 msgid "Pick colors from image"
 msgstr "Избира цвят от изображението"
 
-#: ../src/actions/actions-tools.cpp:301 ../src/ui/modifiers.cpp:162
+#: ../src/actions/actions-tools.cpp:301 ../src/ui/modifiers.cpp:208
 msgid "Paint Bucket Tool"
 msgstr "Кофа с боя"
 
@@ -10990,7 +10990,7 @@ msgstr "Кофа с боя"
 msgid "Fill bounded areas"
 msgstr "Запълва оградени области"
 
-#: ../src/actions/actions-tools.cpp:303
+#: ../src/actions/actions-tools.cpp:303 ../src/ui/modifiers.cpp:211
 msgid "Tweak Tool"
 msgstr "Променяне"
 
@@ -12098,7 +12098,7 @@ msgstr "Геометричен център на описан правоъгъл
 msgid "Bounding box side midpoint"
 msgstr "Среда на страната на описан правоъгълник"
 
-#: ../src/display/control/snap-indicator.cpp:47 ../src/ui/tool/node.cpp:1710
+#: ../src/display/control/snap-indicator.cpp:47 ../src/ui/tool/node.cpp:1745
 msgid "Smooth node"
 msgstr "Заоблен възел"
 
@@ -12416,11 +12416,11 @@ msgstr "Нов документ %d"
 msgid "Memory document %d"
 msgstr ""
 
-#: ../src/document.cpp:887
+#: ../src/document.cpp:888
 msgid "Memory document %1"
 msgstr ""
 
-#: ../src/document.cpp:1230
+#: ../src/document.cpp:1234
 #, c-format
 msgid "Unnamed document %d"
 msgstr "Неименуван документ %d"
@@ -16624,7 +16624,7 @@ msgstr ""
 msgid "Saving document..."
 msgstr "Запазване на документ…"
 
-#: ../src/file.cpp:657 ../src/inkscape-application.cpp:798
+#: ../src/file.cpp:657 ../src/inkscape-application.cpp:795
 #, c-format
 msgid "Failed to load the requested file %s"
 msgstr "Грешка при зареждане на желания файл %s"
@@ -16977,261 +16977,261 @@ msgstr "Неработещите връзки са променени да со�
 
 #
 # File: ../src/inkscape-application.cpp, line: 526
-#: ../src/inkscape-application.cpp:625
+#: ../src/inkscape-application.cpp:622
 msgid "file1 [file2 [fileN]]"
 msgstr "файл1 [файл2 [файлХ]]"
 
 #
 # File: ../src/inkscape-application.cpp, line: 527
-#: ../src/inkscape-application.cpp:626
+#: ../src/inkscape-application.cpp:623
 msgid "Process (or open) one or more files."
 msgstr "Обработва (или отваря) един или повече файла."
 
-#: ../src/inkscape-application.cpp:627
+#: ../src/inkscape-application.cpp:624
 msgid "Examples:"
 msgstr ""
 
 #
 # File: ../src/inkscape-application.cpp, line: 529
-#: ../src/inkscape-application.cpp:628
+#: ../src/inkscape-application.cpp:625
 msgid "Export input SVG (%1) to PDF (%2) format:"
 msgstr ""
 
 #
 # File: ../src/inkscape-application.cpp, line: 531
-#: ../src/inkscape-application.cpp:630
+#: ../src/inkscape-application.cpp:627
 msgid "Export input files (%1) to PNG format keeping original name (%2):"
 msgstr ""
 
 #
 # File: ../src/inkscape-application.cpp, line: 533
-#: ../src/inkscape-application.cpp:632
+#: ../src/inkscape-application.cpp:629
 msgid "See %1 and %2 for more details."
 msgstr ""
 
-#: ../src/inkscape-application.cpp:636
+#: ../src/inkscape-application.cpp:633
 msgid "Print Inkscape version"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:637
+#: ../src/inkscape-application.cpp:634
 #, fuzzy
 msgid "Print debugging information"
 msgstr "Информация за използваната памет"
 
-#: ../src/inkscape-application.cpp:638
+#: ../src/inkscape-application.cpp:635
 msgid "Print system data directory"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:639
+#: ../src/inkscape-application.cpp:636
 msgid "Print user data directory"
 msgstr "Папка с информация на потребителя"
 
-#: ../src/inkscape-application.cpp:640
+#: ../src/inkscape-application.cpp:637
 #, fuzzy
 msgid "List all available input file extensions"
 msgstr "Управление на SVG филтърните ефекти"
 
-#: ../src/inkscape-application.cpp:641
+#: ../src/inkscape-application.cpp:638
 msgid ""
 "Create a unique instance of Inkscape with the application ID "
 "'org.inkscape.Inkscape.TAG'"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:642
+#: ../src/inkscape-application.cpp:639
 msgid "Don't load any extensions"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:645
+#: ../src/inkscape-application.cpp:642
 msgid "File import"
 msgstr "Внасяне на файл"
 
 #
 # File: ../src/inkscape-application.cpp, line: 541
-#: ../src/inkscape-application.cpp:646
+#: ../src/inkscape-application.cpp:643
 msgid "Read input file from standard input (stdin)"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:647
+#: ../src/inkscape-application.cpp:644
 msgid "Page numbers to import from multi-page document, i.e. PDF"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:647
+#: ../src/inkscape-application.cpp:644
 msgid "PAGE[,PAGE]"
 msgstr ""
 
 #
 # File: ../src/inkscape-application.cpp, line: 495
-#: ../src/inkscape-application.cpp:648
+#: ../src/inkscape-application.cpp:645
 msgid "Use poppler when importing via commandline"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:649
+#: ../src/inkscape-application.cpp:646
 msgid ""
 "How fonts are parsed in the internal PDF importer [draw-missing|draw-all|"
 "delete-missing|delete-all|substitute|keep]"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:649
+#: ../src/inkscape-application.cpp:646
 msgid "STRATEGY"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:650
+#: ../src/inkscape-application.cpp:647
 #, fuzzy
 msgid "Convert all colors to sRGB on import"
 msgstr "_Преобразуване в текст"
 
-#: ../src/inkscape-application.cpp:651
+#: ../src/inkscape-application.cpp:648
 msgid "How SVG groups are created from the PDF [xobject|layer]"
 msgstr ""
 
 #
 # File: ../src/inkscape-application.cpp, line: 544
-#: ../src/inkscape-application.cpp:652
+#: ../src/inkscape-application.cpp:649
 msgid ""
 "Method used to convert pre-0.92 document dpi, if needed: [none|scale-viewbox|"
 "scale-document]"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:652
+#: ../src/inkscape-application.cpp:649
 msgid "METHOD"
 msgstr ""
 
 #
 # File: ../src/inkscape-application.cpp, line: 545
-#: ../src/inkscape-application.cpp:653
+#: ../src/inkscape-application.cpp:650
 msgid "Do not fix pre-0.92 document's text baseline spacing on opening"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:656
+#: ../src/inkscape-application.cpp:653
 #, fuzzy
 msgid "File export"
 msgstr "Редактор на преливки"
 
-#: ../src/inkscape-application.cpp:657
+#: ../src/inkscape-application.cpp:654
 msgid ""
 "Output file name (defaults to input filename; file type is guessed from "
 "extension if present; use '-' to write to stdout)"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:657 ../src/inkscape-application.cpp:715
+#: ../src/inkscape-application.cpp:654 ../src/inkscape-application.cpp:712
 #, fuzzy
 msgid "FILENAME"
 msgstr "Файлово име"
 
-#: ../src/inkscape-application.cpp:658
+#: ../src/inkscape-application.cpp:655
 msgid ""
 "Overwrite input file (otherwise add '_out' suffix if type doesn't change)"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:659
+#: ../src/inkscape-application.cpp:656
 msgid "File type(s) to export: [svg,png,ps,eps,pdf,emf,wmf,xaml]"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:659
+#: ../src/inkscape-application.cpp:656
 msgid "TYPE[,TYPE]*"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:660
+#: ../src/inkscape-application.cpp:657
 msgid "Extension ID to use for exporting"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:660
+#: ../src/inkscape-application.cpp:657
 msgid "EXTENSION-ID"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:663
+#: ../src/inkscape-application.cpp:660
 #, fuzzy
 msgid "Export geometry"
 msgstr "Задаване на файлово име"
 
-#: ../src/inkscape-application.cpp:664
+#: ../src/inkscape-application.cpp:661
 #, fuzzy
 msgid "Area to export is page"
 msgstr "Изведената област е цялата работна площ"
 
-#: ../src/inkscape-application.cpp:665
+#: ../src/inkscape-application.cpp:662
 #, fuzzy
 msgid "Area to export is whole drawing (ignoring page size)"
 msgstr "Изведената област е цялата рисунка (не работната площ)"
 
 #
 # File: ../src/inkscape-application.cpp, line: 557
-#: ../src/inkscape-application.cpp:666
+#: ../src/inkscape-application.cpp:663
 msgid "Area to export in SVG user units"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:666
+#: ../src/inkscape-application.cpp:663
 msgid "x0:y0:x1:y1"
 msgstr "x0:y0:x1:y1"
 
-#: ../src/inkscape-application.cpp:667
+#: ../src/inkscape-application.cpp:664
 #, fuzzy
 msgid "Snap the bitmap export area outwards to the nearest integer values"
 msgstr ""
 "Закръгляване областта за изнасяне в растер до най-близката целочислена "
 "стойност (в SVG потребителски единици)"
 
-#: ../src/inkscape-application.cpp:668
+#: ../src/inkscape-application.cpp:665
 #, fuzzy
 msgid "Resolution for bitmaps and rasterized filters; default is 96"
 msgstr "Предпочитане резолюция (точки на инч) на растера"
 
-#: ../src/inkscape-application.cpp:668 ../src/ui/widget/export-lists.cpp:170
+#: ../src/inkscape-application.cpp:665 ../src/ui/widget/export-lists.cpp:170
 #: ../src/ui/widget/rendering-options.cpp:32
 #: ../share/ui/dialog-export.glade:356 ../share/extensions/layer2png.inx:12
 msgid "DPI"
 msgstr "DPI"
 
-#: ../src/inkscape-application.cpp:669
+#: ../src/inkscape-application.cpp:666
 #, fuzzy
 msgid "Bitmap width in pixels (overrides --export-dpi)"
 msgstr "Ширината на изведения растер в пиксели (презаписва резолюцията)"
 
-#: ../src/inkscape-application.cpp:669
+#: ../src/inkscape-application.cpp:666
 msgid "WIDTH"
 msgstr "Ширина"
 
-#: ../src/inkscape-application.cpp:670
+#: ../src/inkscape-application.cpp:667
 #, fuzzy
 msgid "Bitmap height in pixels (overrides --export-dpi)"
 msgstr "Ширината на изведения растер в пиксели (презаписва резолюцията)"
 
-#: ../src/inkscape-application.cpp:670
+#: ../src/inkscape-application.cpp:667
 msgid "HEIGHT"
 msgstr "Височина"
 
-#: ../src/inkscape-application.cpp:671
+#: ../src/inkscape-application.cpp:668
 msgid "Margin around export area: units of page size for SVG, mm for PS/PDF"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:671
+#: ../src/inkscape-application.cpp:668
 msgid "MARGIN"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:674
+#: ../src/inkscape-application.cpp:671
 #, fuzzy
 msgid "Export options"
 msgstr "Ориентация на страницата:"
 
-#: ../src/inkscape-application.cpp:675
+#: ../src/inkscape-application.cpp:672
 #, fuzzy
 msgid "Page number to export"
 msgstr "Брой зъби"
 
-#: ../src/inkscape-application.cpp:675
+#: ../src/inkscape-application.cpp:672
 msgid "all|n[,a-b]"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:676
+#: ../src/inkscape-application.cpp:673
 #, fuzzy
 msgid "ID(s) of object(s) to export"
 msgstr "ID на обекта за изнасяне"
 
-#: ../src/inkscape-application.cpp:676
+#: ../src/inkscape-application.cpp:673
 msgid "OBJECT-ID[;OBJECT-ID]*"
 msgstr "OBJECT-ID[;OBJECT-ID]*"
 
-#: ../src/inkscape-application.cpp:677
+#: ../src/inkscape-application.cpp:674
 #, fuzzy
 msgid "Hide all objects except object with ID selected by export-id"
 msgstr ""
@@ -17239,46 +17239,46 @@ msgstr ""
 
 #
 # File: ../src/inkscape-application.cpp, line: 568
-#: ../src/inkscape-application.cpp:678
+#: ../src/inkscape-application.cpp:675
 msgid "Remove Inkscape-specific SVG attributes/properties"
 msgstr ""
 
 #
 # File: ../src/inkscape-application.cpp, line: 569
-#: ../src/inkscape-application.cpp:679
+#: ../src/inkscape-application.cpp:676
 msgid "Postscript level (2 or 3); default is 3"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:679 ../src/inkscape-application.cpp:691
-#: ../src/inkscape-application.cpp:693
+#: ../src/inkscape-application.cpp:676 ../src/inkscape-application.cpp:688
+#: ../src/inkscape-application.cpp:690
 msgid "LEVEL"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:680
+#: ../src/inkscape-application.cpp:677
 msgid "PDF version (1.4 or 1.5); default is 1.5"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:680
+#: ../src/inkscape-application.cpp:677
 msgid "VERSION"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:681
+#: ../src/inkscape-application.cpp:678
 #, fuzzy
 msgid "Convert text to paths (PS/EPS/PDF/SVG)"
 msgstr "Преобразуване на текста в криви при изнасяне (EPS)"
 
-#: ../src/inkscape-application.cpp:682
+#: ../src/inkscape-application.cpp:679
 #, fuzzy
 msgid "Export text separately to LaTeX file (PS/EPS/PDF)"
 msgstr "Преобразуване на текста в криви при изнасяне (EPS)"
 
 #
 # File: ../src/inkscape-application.cpp, line: 573
-#: ../src/inkscape-application.cpp:683
+#: ../src/inkscape-application.cpp:680
 msgid "Render objects without filters instead of rasterizing (PS/EPS/PDF)"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:684
+#: ../src/inkscape-application.cpp:681
 #, fuzzy
 msgid ""
 "Use stored filename and DPI hints when exporting object selected by --export-"
@@ -17287,110 +17287,110 @@ msgstr ""
 "Използване на запазени файлови имена и DPI за помощ при изнасяне (само с "
 "export-id)"
 
-#: ../src/inkscape-application.cpp:685
+#: ../src/inkscape-application.cpp:682
 #, fuzzy
 msgid "Background color for exported bitmaps (any SVG color string)"
 msgstr "Цвят на фона на изведния растер (всеки, поддържан от SVG)"
 
-#: ../src/inkscape-application.cpp:685
+#: ../src/inkscape-application.cpp:682
 msgid "COLOR"
 msgstr "Цвят"
 
-#: ../src/inkscape-application.cpp:687
+#: ../src/inkscape-application.cpp:684
 #, fuzzy
 msgid "Background opacity for exported bitmaps (0.0 to 1.0, or 1 to 255)"
 msgstr "Плътност на фона на изведения растер (или 0.0 до 1.0, или 1 до 255)"
 
-#: ../src/inkscape-application.cpp:687
+#: ../src/inkscape-application.cpp:684
 msgid "VALUE"
 msgstr "Стойност"
 
-#: ../src/inkscape-application.cpp:688
+#: ../src/inkscape-application.cpp:685
 msgid ""
 "Color mode (bit depth and color type) for exported bitmaps (Gray_1/Gray_2/"
 "Gray_4/Gray_8/Gray_16/RGB_8/RGB_16/GrayAlpha_8/GrayAlpha_16/RGBA_8/RGBA_16)"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:688
+#: ../src/inkscape-application.cpp:685
 #, fuzzy
 msgid "COLOR-MODE"
 msgstr "Цвят"
 
-#: ../src/inkscape-application.cpp:689
+#: ../src/inkscape-application.cpp:686
 msgid "Force dithering or disables it"
 msgstr "Принудително включва или изключва смесването"
 
-#: ../src/inkscape-application.cpp:691
+#: ../src/inkscape-application.cpp:688
 msgid "Compression level for PNG export (0 to 9); default is 6"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:693
+#: ../src/inkscape-application.cpp:690
 msgid "Antialias level for PNG export (0 to 3); default is 2"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:694
+#: ../src/inkscape-application.cpp:691
 msgid "Attempt to make the export directory if it doesn't exist."
 msgstr ""
 
 #
 # File: ../src/inkscape-application.cpp, line: 579
-#: ../src/inkscape-application.cpp:697
+#: ../src/inkscape-application.cpp:694
 msgid "Query object/document geometry"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:698
+#: ../src/inkscape-application.cpp:695
 #, fuzzy
 msgid "ID(s) of object(s) to be queried"
 msgstr "ID на обекта, за чиито параметри е запитването"
 
-#: ../src/inkscape-application.cpp:698 ../src/inkscape-application.cpp:709
+#: ../src/inkscape-application.cpp:695 ../src/inkscape-application.cpp:706
 msgid "OBJECT-ID[,OBJECT-ID]*"
 msgstr "OBJECT-ID[,OBJECT-ID]*"
 
-#: ../src/inkscape-application.cpp:699
+#: ../src/inkscape-application.cpp:696
 msgid "Print bounding boxes of all objects"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:700
+#: ../src/inkscape-application.cpp:697
 #, fuzzy
 msgid "X coordinate of drawing or object (if specified by --query-id)"
 msgstr ""
 "Запитване за X координата на рисунката или, ако е зададено, на обекта с --"
 "query-id"
 
-#: ../src/inkscape-application.cpp:701
+#: ../src/inkscape-application.cpp:698
 #, fuzzy
 msgid "Y coordinate of drawing or object (if specified by --query-id)"
 msgstr ""
 "Запитване за Y координата на рисунката или, ако е зададено, на обекта с --"
 "query-id"
 
-#: ../src/inkscape-application.cpp:702
+#: ../src/inkscape-application.cpp:699
 #, fuzzy
 msgid "Width of drawing or object (if specified by --query-id)"
 msgstr ""
 "Запитване за ширината на рисунката или, ако е зададено, на обекта с --query-"
 "id"
 
-#: ../src/inkscape-application.cpp:703
+#: ../src/inkscape-application.cpp:700
 #, fuzzy
 msgid "Height of drawing or object (if specified by --query-id)"
 msgstr ""
 "Запитване за височината на рисунката или, ако е зададено, на обекта с --"
 "query-id"
 
-#: ../src/inkscape-application.cpp:704
+#: ../src/inkscape-application.cpp:701
 #, fuzzy
 msgid "Number of pages in the opened file."
 msgstr "Преобразуване на текста в пътеки"
 
 #
 # File: ../src/inkscape-application.cpp, line: 588
-#: ../src/inkscape-application.cpp:707
+#: ../src/inkscape-application.cpp:704
 msgid "Advanced file processing"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:708
+#: ../src/inkscape-application.cpp:705
 msgid "Remove unused definitions from the <defs> section(s) of document"
 msgstr ""
 "Премахване на неизползваните определения от секциите с определения (<defs>) "
@@ -17398,57 +17398,57 @@ msgstr ""
 
 #
 # File: ../src/inkscape-application.cpp, line: 590
-#: ../src/inkscape-application.cpp:709
+#: ../src/inkscape-application.cpp:706
 msgid "Select objects: comma-separated list of IDs"
 msgstr ""
 
 #
 # File: ../src/inkscape-application.cpp, line: 594
-#: ../src/inkscape-application.cpp:713
+#: ../src/inkscape-application.cpp:710
 msgid "List of actions (with optional arguments) to execute"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:713
+#: ../src/inkscape-application.cpp:710
 msgid "ACTION(:ARG)[;ACTION(:ARG)]*"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:714
+#: ../src/inkscape-application.cpp:711
 #, fuzzy
 msgid "List all available actions"
 msgstr "Управление на SVG филтърните ефекти"
 
-#: ../src/inkscape-application.cpp:715
+#: ../src/inkscape-application.cpp:712
 msgid "Use a file to input actions list"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:718
+#: ../src/inkscape-application.cpp:715
 #: ../src/ui/dialog/inkscape-preferences.cpp:1576
 msgid "Interface"
 msgstr "Интерфейс"
 
-#: ../src/inkscape-application.cpp:719
+#: ../src/inkscape-application.cpp:716
 msgid "With graphical user interface (required by some actions)"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:720
+#: ../src/inkscape-application.cpp:717
 msgid "Close GUI after executing all actions"
 msgstr ""
 
 #
 # File: ../src/inkscape-application.cpp, line: 608
-#: ../src/inkscape-application.cpp:722
+#: ../src/inkscape-application.cpp:719
 msgid "Start Inkscape in interactive shell mode"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:723
+#: ../src/inkscape-application.cpp:720
 msgid "Use active window from commandline"
 msgstr ""
 
-#: ../src/inkscape-application.cpp:1957 ../src/inkscape-application.cpp:1962
+#: ../src/inkscape-application.cpp:1954 ../src/inkscape-application.cpp:1959
 msgid "(No preferences)"
 msgstr "(Без настройки)"
 
-#: ../src/inkscape-application.cpp:1978
+#: ../src/inkscape-application.cpp:1975
 #, c-format
 msgid "%s..."
 msgstr ""
@@ -17532,16 +17532,16 @@ msgstr "Грешка"
 msgid "No (valid) files to open."
 msgstr "Няма (приемлив) файл, който да бъде отворен."
 
-#: ../src/libnrtype/font-factory.cpp:502
+#: ../src/libnrtype/font-factory.cpp:497
 msgid "Ignoring font without family that will crash Pango"
 msgstr "Пренебрегване на шрифт без семейство, който би блокирал Pango"
 
-#: ../src/libnrtype/font-lister.cpp:158
+#: ../src/libnrtype/font-lister.cpp:159
 #, fuzzy
 msgid "All Fonts"
 msgstr "Всички типове"
 
-#: ../src/libnrtype/font-lister.cpp:161
+#: ../src/libnrtype/font-lister.cpp:162
 msgid "Fonts "
 msgstr "Шрифтове "
 
@@ -22586,7 +22586,7 @@ msgid "Linked Flowed Text"
 msgstr "Свързан обтичащ текст"
 
 #: ../src/object/sp-flowtext.cpp:296 ../src/object/sp-text.cpp:362
-#: ../src/ui/tools/text-tool.cpp:1590
+#: ../src/ui/tools/text-tool.cpp:1592
 msgid " [truncated]"
 msgstr " [отрязан]"
 
@@ -22958,53 +22958,53 @@ msgstr "Обърната е питека"
 msgid "<b>No paths</b> to reverse in the selection."
 msgstr "В избраното <b>няма пътеки</b>, които да бъдат обърнати."
 
-#: ../src/path/path-boolop.cpp:48
+#: ../src/path/path-object-set.cpp:40
 #, fuzzy
 #| msgid "Union"
 msgctxt "Undo"
 msgid "Union"
 msgstr "Обединяване"
 
-#: ../src/path/path-boolop.cpp:53
+#: ../src/path/path-object-set.cpp:45
 #, fuzzy
 #| msgid "Intersection"
 msgctxt "Undo"
 msgid "Intersection"
 msgstr "Сечение"
 
-#: ../src/path/path-boolop.cpp:58
+#: ../src/path/path-object-set.cpp:50
 #, fuzzy
 #| msgid "Difference"
 msgctxt "Undo"
 msgid "Difference"
 msgstr "Разлика"
 
-#: ../src/path/path-boolop.cpp:63
+#: ../src/path/path-object-set.cpp:55
 #, fuzzy
 #| msgid "Exclusion"
 msgctxt "Undo"
 msgid "Exclusion"
 msgstr "Изключване"
 
-#: ../src/path/path-boolop.cpp:68
+#: ../src/path/path-object-set.cpp:60
 #, fuzzy
 #| msgid "Division"
 msgctxt "Undo"
 msgid "Division"
 msgstr "Разделяне"
 
-#: ../src/path/path-boolop.cpp:73
+#: ../src/path/path-object-set.cpp:65
 #, fuzzy
 #| msgid "Cut path"
 msgctxt "Undo"
 msgid "Cut path"
 msgstr "Прерязване на път"
 
-#: ../src/path/path-boolop.cpp:364
+#: ../src/path/path-object-set.cpp:97
 msgid "Select <b>at least 1 path</b> to perform a boolean union."
 msgstr "Изберете <b>поне 1 път</b> за изпълняване на булево обединяване."
 
-#: ../src/path/path-boolop.cpp:370
+#: ../src/path/path-object-set.cpp:103
 #, fuzzy
 #| msgid "Select <b>at least 2 paths</b> to perform a boolean operation."
 msgid ""
@@ -23012,46 +23012,46 @@ msgid ""
 "difference."
 msgstr "Изберете <b>поне 2 пътя</b> за изпълняване на булеви операции."
 
-#: ../src/path/path-boolop.cpp:377
+#: ../src/path/path-object-set.cpp:110
 #, fuzzy
 #| msgid "Select <b>at least 2 paths</b> to perform a boolean operation."
 msgid ""
 "Select <b>exactly 2 paths</b> to perform difference, division, or path cut."
 msgstr "Изберете <b>поне 2 пътя</b> за изпълняване на булеви операции."
 
-#: ../src/path/path-object-set.cpp:34
+#: ../src/path/path-object-set.cpp:569
 msgid "Select <b>stroked path(s)</b> to convert stroke to path."
 msgstr ""
 "Изберете <b>очертана пътека(и)</b> за преобразуване на очертанието в пътека."
 
-#: ../src/path/path-object-set.cpp:65
+#: ../src/path/path-object-set.cpp:600
 msgid "<b>No stroked paths</b> in the selection."
 msgstr "<b>Няма очертани пътеки</b> в избраното."
 
-#: ../src/path/path-object-set.cpp:69
+#: ../src/path/path-object-set.cpp:604
 #, fuzzy
 #| msgid "Convert stroke to path"
 msgctxt "Undo"
 msgid "Convert stroke to path"
 msgstr "Преобразуване на очертанието в пътека"
 
-#: ../src/path/path-object-set.cpp:81
+#: ../src/path/path-object-set.cpp:616
 msgid "Select <b>path(s)</b> to simplify."
 msgstr "Изберете <b>път(ища)</b> за опростяване."
 
-#: ../src/path/path-object-set.cpp:129
+#: ../src/path/path-object-set.cpp:664
 #, fuzzy
 #| msgid "Simplify"
 msgctxt "Undo"
 msgid "Simplify"
 msgstr "Опростяване"
 
-#: ../src/path/path-object-set.cpp:135
+#: ../src/path/path-object-set.cpp:670
 #, c-format
 msgid "<b>%d</b> paths simplified."
 msgstr "Опростени са <b>%d</b> пътеки."
 
-#: ../src/path/path-object-set.cpp:137
+#: ../src/path/path-object-set.cpp:672
 msgid "<b>No paths</b> to simplify in the selection."
 msgstr "<b>Няма пътища</b> за опростяване в избраното."
 
@@ -23354,7 +23354,7 @@ msgstr "Фрагмент от XML за секцията „Лиценз“ от 
 msgid "<b>Nothing</b> was deleted."
 msgstr "<b>Нищо</b> не е премахнато."
 
-#: ../src/selection-chemistry.cpp:380 ../src/ui/tools/text-tool.cpp:915
+#: ../src/selection-chemistry.cpp:380 ../src/ui/tools/text-tool.cpp:917
 #, fuzzy
 #| msgid "Delete"
 msgctxt "Undo"
@@ -24237,7 +24237,7 @@ msgstr "Обтичащият текст трябва да бъде <b>видим
 msgid "<b>No flowed text(s)</b> to convert in the selection."
 msgstr "В избраното <b>няма обтичащ текст</b>, който да бъде преобразуван."
 
-#: ../src/text-editing.cpp:38
+#: ../src/text-editing.cpp:40
 msgid "You cannot edit <b>cloned character data</b>."
 msgstr ""
 
@@ -24693,7 +24693,7 @@ msgstr ""
 msgid "No items found"
 msgstr "Не са намерени обекти"
 
-#: ../src/ui/dialog/attrdialog.cpp:130 ../src/ui/tools/text-tool.cpp:1810
+#: ../src/ui/dialog/attrdialog.cpp:130 ../src/ui/tools/text-tool.cpp:1812
 #, fuzzy
 #| msgid "Type text"
 msgctxt "Undo"
@@ -25606,7 +25606,7 @@ msgstr "Закачане на цвета"
 msgid "Convert"
 msgstr "Преобразуване"
 
-#: ../src/ui/dialog/color-item.cpp:425 ../src/ui/dialog/fill-and-stroke.cpp:224
+#: ../src/ui/dialog/color-item.cpp:425 ../src/ui/dialog/fill-and-stroke.cpp:215
 #: ../src/ui/widget/paint-attribute.cpp:227
 #, fuzzy
 #| msgid "Delete swatch"
@@ -26783,32 +26783,33 @@ msgctxt "take-input"
 msgid "..."
 msgstr "…"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:56
+#: ../src/ui/dialog/fill-and-stroke.cpp:57
 msgid "_Fill"
 msgstr "_Запълване"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:57
+#: ../src/ui/dialog/fill-and-stroke.cpp:58
 msgid "Stroke _paint"
 msgstr "_Очертание"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:58
+#: ../src/ui/dialog/fill-and-stroke.cpp:59
 msgid "Stroke st_yle"
 msgstr "_Стил на очертание"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:94
-#: ../src/ui/widget/paint-selector.cpp:207
+#: ../src/ui/dialog/fill-and-stroke.cpp:60
+#, fuzzy
+#| msgid "Advanced"
+msgid "Ad_vanced"
+msgstr "Разширени"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:96
+#: ../src/ui/widget/paint-selector.cpp:207 ../share/ui/advanced-tab.ui:79
+#: ../share/ui/advanced-tab.ui:80
 #, fuzzy
 #| msgid "Color Selector"
 msgid "Recolor Selection"
 msgstr "Избиране на цветове"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:98
-#, fuzzy
-#| msgid "Color Selector"
-msgid "Recolor selection"
-msgstr "Избиране на цветове"
-
-#: ../src/ui/dialog/fill-and-stroke.cpp:123
+#: ../src/ui/dialog/fill-and-stroke.cpp:114
 #: ../src/ui/widget/paint-attribute.cpp:393
 #: ../src/ui/widget/paint-attribute.cpp:405
 #, fuzzy
@@ -26817,7 +26818,7 @@ msgctxt "Undo"
 msgid "Set pattern on fill"
 msgstr "Задаване на шарка при запълване"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:123
+#: ../src/ui/dialog/fill-and-stroke.cpp:114
 #: ../src/ui/widget/paint-attribute.cpp:393
 #: ../src/ui/widget/paint-attribute.cpp:405
 #, fuzzy
@@ -26826,19 +26827,19 @@ msgctxt "Undo"
 msgid "Set pattern on stroke"
 msgstr "Задаване шарка на линията"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:138
+#: ../src/ui/dialog/fill-and-stroke.cpp:129
 #, fuzzy
 msgctxt "Undo"
 msgid "Set hatch on fill"
 msgstr "Задаване на шарка при запълване"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:138
+#: ../src/ui/dialog/fill-and-stroke.cpp:129
 #, fuzzy
 msgctxt "Undo"
 msgid "Set hatch on stroke"
 msgstr "Задаване шарка на линията"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:154
+#: ../src/ui/dialog/fill-and-stroke.cpp:145
 #: ../src/ui/widget/paint-attribute.cpp:417
 #, fuzzy
 #| msgid "Set gradient on fill"
@@ -26846,7 +26847,7 @@ msgctxt "Undo"
 msgid "Set gradient on fill"
 msgstr "Зададена е преливка на запълване"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:154
+#: ../src/ui/dialog/fill-and-stroke.cpp:145
 #: ../src/ui/widget/paint-attribute.cpp:417
 #, fuzzy
 #| msgid "Set gradient on stroke"
@@ -26854,22 +26855,22 @@ msgctxt "Undo"
 msgid "Set gradient on stroke"
 msgstr "Зададена е преливка на очертание"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:171
+#: ../src/ui/dialog/fill-and-stroke.cpp:162
 #: ../src/ui/widget/paint-attribute.cpp:429
 #, fuzzy
 msgctxt "Undo"
 msgid "Set mesh on fill"
 msgstr "Задаване на шарка при запълване"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:171
+#: ../src/ui/dialog/fill-and-stroke.cpp:162
 #: ../src/ui/widget/paint-attribute.cpp:429
 #, fuzzy
 msgctxt "Undo"
 msgid "Set mesh on stroke"
 msgstr "Задаване шарка на линията"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:198
-#: ../src/ui/dialog/fill-and-stroke.cpp:211
+#: ../src/ui/dialog/fill-and-stroke.cpp:189
+#: ../src/ui/dialog/fill-and-stroke.cpp:202
 #: ../src/ui/widget/paint-attribute.cpp:208
 #: ../src/ui/widget/paint-attribute.cpp:220
 #, fuzzy
@@ -26877,8 +26878,8 @@ msgctxt "Undo"
 msgid "Set swatch on fill"
 msgstr "Задаване на шарка при запълване"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:198
-#: ../src/ui/dialog/fill-and-stroke.cpp:211
+#: ../src/ui/dialog/fill-and-stroke.cpp:189
+#: ../src/ui/dialog/fill-and-stroke.cpp:202
 #: ../src/ui/widget/paint-attribute.cpp:208
 #: ../src/ui/widget/paint-attribute.cpp:220
 #, fuzzy
@@ -26886,7 +26887,7 @@ msgctxt "Undo"
 msgid "Set swatch on stroke"
 msgstr "Задаване шарка на линията"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:204
+#: ../src/ui/dialog/fill-and-stroke.cpp:195
 #: ../src/ui/widget/paint-attribute.cpp:213
 #: ../src/ui/widget/swatch-selector.cpp:64
 #, fuzzy
@@ -26895,7 +26896,7 @@ msgctxt "Undo"
 msgid "Change swatch color"
 msgstr "Променен е цвят в картелината"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:230
+#: ../src/ui/dialog/fill-and-stroke.cpp:221
 #: ../src/ui/widget/paint-attribute.cpp:231
 #, fuzzy
 #| msgid "Pin swatch"
@@ -26903,7 +26904,7 @@ msgctxt "Undo"
 msgid "Rename swatch"
 msgstr "Закачане на картелина"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:246
+#: ../src/ui/dialog/fill-and-stroke.cpp:237
 #: ../src/ui/widget/paint-attribute.cpp:376
 #, fuzzy
 #| msgid "Set fill color"
@@ -26911,7 +26912,7 @@ msgctxt "Undo"
 msgid "Set fill color"
 msgstr "Зададен е цвят за запълване"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:246
+#: ../src/ui/dialog/fill-and-stroke.cpp:237
 #: ../src/ui/widget/paint-attribute.cpp:376
 #, fuzzy
 #| msgid "Set stroke color"
@@ -26919,7 +26920,7 @@ msgctxt "Undo"
 msgid "Set stroke color"
 msgstr "Зададен е цвят на очертание"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:261
+#: ../src/ui/dialog/fill-and-stroke.cpp:252
 #: ../src/ui/widget/paint-attribute.cpp:340
 #, fuzzy
 #| msgid "Change fill rule"
@@ -26927,7 +26928,7 @@ msgctxt "Undo"
 msgid "Change fill rule"
 msgstr "Променено е правило за запълване"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:279
+#: ../src/ui/dialog/fill-and-stroke.cpp:270
 #: ../src/ui/widget/paint-attribute.cpp:298
 #: ../src/ui/widget/selected-style.cpp:282
 #, fuzzy
@@ -26936,7 +26937,7 @@ msgctxt "Undo"
 msgid "Remove fill"
 msgstr "Изклюено е запълване"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:279
+#: ../src/ui/dialog/fill-and-stroke.cpp:270
 #: ../src/ui/widget/paint-attribute.cpp:298
 #: ../src/ui/widget/selected-style.cpp:290
 #, fuzzy
@@ -26945,7 +26946,7 @@ msgctxt "Undo"
 msgid "Remove stroke"
 msgstr "Изключено е очертание"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:289
+#: ../src/ui/dialog/fill-and-stroke.cpp:280
 #: ../src/ui/widget/paint-attribute.cpp:490
 #: ../src/ui/widget/selected-style.cpp:298
 #, fuzzy
@@ -26954,7 +26955,7 @@ msgctxt "Undo"
 msgid "Unset fill"
 msgstr "Премахване на запълването"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:289
+#: ../src/ui/dialog/fill-and-stroke.cpp:280
 #: ../src/ui/widget/paint-attribute.cpp:490
 #: ../src/ui/widget/selected-style.cpp:314
 #, fuzzy
@@ -26963,14 +26964,14 @@ msgctxt "Undo"
 msgid "Unset stroke"
 msgstr "Премахване на очертанието"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:312
-#: ../src/ui/dialog/fill-and-stroke.cpp:315
+#: ../src/ui/dialog/fill-and-stroke.cpp:307
+#: ../src/ui/dialog/fill-and-stroke.cpp:310
 #, fuzzy
 #| msgid "No effect selected"
 msgid "No object selected"
 msgstr "Не е избран ефект"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:343
+#: ../src/ui/dialog/fill-and-stroke.cpp:330
 #, fuzzy
 #| msgid "<b>Multiple styles</b>"
 msgid "Multiple styles"
@@ -32803,7 +32804,7 @@ msgstr "%1:"
 msgid "Modify Node Position"
 msgstr "Променяне на мястото на възел"
 
-#: ../src/ui/dialog/new-from-template.cpp:24
+#: ../src/ui/dialog/new-from-template.cpp:23
 msgid "New From Template"
 msgstr "Нов от шаблон"
 
@@ -33878,7 +33879,7 @@ msgid "AaBbCcIiPpQq12369$€¢?.;/()"
 msgstr "АаБбВвЖжШшЮюЯя123469$€¢?.;/()"
 
 #: ../src/ui/dialog/text-edit.cpp:524 ../src/ui/dialog/text-edit.cpp:527
-#: ../src/ui/tools/text-tool.cpp:1434
+#: ../src/ui/tools/text-tool.cpp:1436
 #, fuzzy
 #| msgid "Set text style"
 msgctxt "Undo"
@@ -34185,36 +34186,36 @@ msgctxt "Undo/XML Editor"
 msgid "Unindent node"
 msgstr "Премахва отстъп"
 
-#: ../src/ui/drag-and-drop.cpp:238
+#: ../src/ui/drag-and-drop.cpp:239
 #, fuzzy
 msgctxt "Undo"
 msgid "Drop color on gradient"
 msgstr "Влачене на цвят в преивката"
 
-#: ../src/ui/drag-and-drop.cpp:278 ../src/ui/widget/selected-style.cpp:182
+#: ../src/ui/drag-and-drop.cpp:279 ../src/ui/widget/selected-style.cpp:182
 #, fuzzy
 msgctxt "Undo"
 msgid "Drop color"
 msgstr "Премахване на цвят"
 
-#: ../src/ui/drag-and-drop.cpp:288
+#: ../src/ui/drag-and-drop.cpp:289
 #, fuzzy
 msgid "Could not parse SVG data"
 msgstr "Не могат да бъдат обработени SVG данни"
 
-#: ../src/ui/drag-and-drop.cpp:319
+#: ../src/ui/drag-and-drop.cpp:320
 #, fuzzy
 msgctxt "Undo"
 msgid "Drop SVG"
 msgstr "Пускане на SVG"
 
-#: ../src/ui/drag-and-drop.cpp:344
+#: ../src/ui/drag-and-drop.cpp:345
 #, fuzzy
 msgctxt "Undo"
 msgid "Drop Symbol"
 msgstr "Премахване на цвят"
 
-#: ../src/ui/drag-and-drop.cpp:361
+#: ../src/ui/drag-and-drop.cpp:362
 #, fuzzy
 msgctxt "Undo"
 msgid "Drop bitmap image"
@@ -34336,402 +34337,616 @@ msgstr ""
 msgid "Node or handle drag canceled."
 msgstr "Влаченето на възел или дръжка е отменено."
 
-#: ../src/ui/modifiers.cpp:98
+#: ../src/ui/modifiers.cpp:121
 #, fuzzy
-msgid "Vertical pan"
-msgstr "Вертикално разстояние:"
+#| msgid "Drag handle"
+msgid "Drag pan"
+msgstr "Преместен е манипулатор"
 
-#: ../src/ui/modifiers.cpp:98
-msgid "Pan/Scroll up and down"
+#: ../src/ui/modifiers.cpp:121
+msgid "Pan/Scroll by right click drag"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:99
+#: ../src/ui/modifiers.cpp:122
 #, fuzzy
 msgid "Horizontal pan"
 msgstr "Хоризонтално разстояние:"
 
-#: ../src/ui/modifiers.cpp:99
+#: ../src/ui/modifiers.cpp:122
 msgid "Pan/Scroll left and right"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:100
-msgid "Canvas zoom"
+#: ../src/ui/modifiers.cpp:123
+#, fuzzy
+msgid "Vertical pan"
+msgstr "Вертикално разстояние:"
+
+#: ../src/ui/modifiers.cpp:123
+msgid "Pan/Scroll up and down"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:100
-msgid "Zoom in and out with scroll wheel"
-msgstr ""
-
-#: ../src/ui/modifiers.cpp:101
+#: ../src/ui/modifiers.cpp:124 ../src/ui/modifiers.cpp:125
 #, fuzzy
 msgid "Canvas rotate"
 msgstr "_Завъртане на платното"
 
-#: ../src/ui/modifiers.cpp:101
+#: ../src/ui/modifiers.cpp:124
 #, fuzzy
 msgid "Rotate the canvas with scroll wheel"
 msgstr "Завърта платното по часовниковата стрелка"
 
-#: ../src/ui/modifiers.cpp:104
+#: ../src/ui/modifiers.cpp:125
+#, fuzzy
+msgid "Rotate the canvas with middle click drag"
+msgstr "Завърта платното по часовниковата стрелка"
+
+#: ../src/ui/modifiers.cpp:126
+msgid "Reset the angle while rotating canvas"
+msgstr ""
+
+#: ../src/ui/modifiers.cpp:127
+#, fuzzy
+msgid "Canvas rotate snapping"
+msgstr "_Завъртане на платното"
+
+#: ../src/ui/modifiers.cpp:127
+#, fuzzy
+#| msgid "Snap an item's rotation center"
+msgid "Snap while rotating canvas"
+msgstr "Центровете на въртене на обектите прилепвт"
+
+#: ../src/ui/modifiers.cpp:128
+msgid "Canvas zoom"
+msgstr ""
+
+#: ../src/ui/modifiers.cpp:128
+msgid "Zoom in and out with scroll wheel"
+msgstr ""
+
+#: ../src/ui/modifiers.cpp:129
+#, fuzzy
+#| msgid "Invert"
+msgid "Invert zoom"
+msgstr "Негатив"
+
+#: ../src/ui/modifiers.cpp:129
+#, fuzzy
+#| msgid "Reverse the direction of the gradient"
+msgid "Reverse direction of middle click zoom"
+msgstr "Обръщане посоката на преливката"
+
+#: ../src/ui/modifiers.cpp:130
+msgid "Rubberband zoom"
+msgstr ""
+
+#: ../src/ui/modifiers.cpp:130
+msgid "Start a rubberband zoom with middle click drag"
+msgstr ""
+
+#: ../src/ui/modifiers.cpp:133
 #, fuzzy
 msgid "Add to selection"
 msgstr "Средата на избраното"
 
-#: ../src/ui/modifiers.cpp:104
+#: ../src/ui/modifiers.cpp:133
 #, fuzzy
 msgid "Add items to existing selection"
 msgstr "Средата на избраното"
 
-#: ../src/ui/modifiers.cpp:105
+#: ../src/ui/modifiers.cpp:134
 #, fuzzy
 msgid "Select inside groups"
 msgstr "Избиране на съществуващи папки"
 
-#: ../src/ui/modifiers.cpp:105
+#: ../src/ui/modifiers.cpp:134
 #, fuzzy
 msgid "Ignore groups when selecting items"
 msgstr "Пропускане на думите с цифри"
 
-#: ../src/ui/modifiers.cpp:106
+#: ../src/ui/modifiers.cpp:135
 #, fuzzy
 msgid "Select with touch-path"
 msgstr "Избор на нова пътека"
 
-#: ../src/ui/modifiers.cpp:106
+#: ../src/ui/modifiers.cpp:135
 #, fuzzy
 msgid "Draw a band around items to select them"
 msgstr "<b>Влачете около</b> дръжки за да ги изберете"
 
-#: ../src/ui/modifiers.cpp:107
+#: ../src/ui/modifiers.cpp:136
 #, fuzzy
 msgid "Select with box"
 msgstr "Избор на нова пътека"
 
-#: ../src/ui/modifiers.cpp:107
+#: ../src/ui/modifiers.cpp:136
 msgid "Don't drag items, select more with a box"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:108
+#: ../src/ui/modifiers.cpp:137
 #, fuzzy
 #| msgid "Remove mask from selection"
 msgid "Remove from selection"
 msgstr "Премахва маската от избраното"
 
-#: ../src/ui/modifiers.cpp:108
+#: ../src/ui/modifiers.cpp:137
 #, fuzzy
 msgid "Remove items from existing selection"
 msgstr "Средата на избраното"
 
-#: ../src/ui/modifiers.cpp:109
+#: ../src/ui/modifiers.cpp:138
 #, fuzzy
 msgid "Forced Drag"
 msgstr "Сила:"
 
-#: ../src/ui/modifiers.cpp:109
+#: ../src/ui/modifiers.cpp:138
 msgid "Drag objects even if the mouse isn't over them"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:110
+#: ../src/ui/modifiers.cpp:139
 #, fuzzy
 msgid "Cycle through objects"
 msgstr "Стил на новите обекти"
 
-#: ../src/ui/modifiers.cpp:110
+#: ../src/ui/modifiers.cpp:139
 msgid "Scroll through objects under the cursor"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:111
+#: ../src/ui/modifiers.cpp:140
 #, fuzzy
 #| msgid "Duplicate/delete mode"
 msgid "Duplicate selection on drag"
 msgstr "Режим на дублиране/изтриване"
 
-#: ../src/ui/modifiers.cpp:112
+#: ../src/ui/modifiers.cpp:140
 #, fuzzy
 #| msgid "Duplicate an existing layer"
 msgid "Duplicate selection when starting a drag"
 msgstr "Дублира теущия слой"
 
-#: ../src/ui/modifiers.cpp:115
+#: ../src/ui/modifiers.cpp:141
+#, fuzzy
+#| msgid "Remove stroke"
+msgid "Remove snap target"
+msgstr "Изключено е очертание"
+
+#: ../src/ui/modifiers.cpp:141
+msgid "Remove snap target during a drag"
+msgstr ""
+
+#: ../src/ui/modifiers.cpp:144
 #, fuzzy
 msgid "Move one axis only"
 msgstr "Преместени са възли водоравно"
 
-#: ../src/ui/modifiers.cpp:115
+#: ../src/ui/modifiers.cpp:144
 msgid "When dragging items, confine to either x or y axis"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:116
+#: ../src/ui/modifiers.cpp:145
 #, fuzzy
 msgid "Move in increments"
 msgstr "Преместване на преливки"
 
-#: ../src/ui/modifiers.cpp:116
+#: ../src/ui/modifiers.cpp:145
 msgid "Move the objects by increments of grid pitch when dragging"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:117
+#: ../src/ui/modifiers.cpp:146
 #, fuzzy
 msgid "No Move Snapping"
 msgstr "Прилепване"
 
-#: ../src/ui/modifiers.cpp:117
+#: ../src/ui/modifiers.cpp:146
 #, fuzzy
 msgid "Disable snapping when moving objects"
 msgstr "Трасиране: Няма активен документ"
 
-#: ../src/ui/modifiers.cpp:118
+#: ../src/ui/modifiers.cpp:147
 msgid "Keep aspect ratio"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:118
+#: ../src/ui/modifiers.cpp:147
 msgid "When resizing objects, confine the aspect ratio"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:119
+#: ../src/ui/modifiers.cpp:148
 #, fuzzy
 msgid "Transform in increments"
 msgstr "Трансформиране на преливки"
 
-#: ../src/ui/modifiers.cpp:119
+#: ../src/ui/modifiers.cpp:148
 msgid "Scale, rotate or skew by set increments"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:120
+#: ../src/ui/modifiers.cpp:149
 #, fuzzy
 msgid "Transform around center"
 msgstr "Трансформиране на преливки"
 
-#: ../src/ui/modifiers.cpp:120
+#: ../src/ui/modifiers.cpp:149
 msgid ""
 "When scaling, scale selection symmetrically around its rotation center. When "
 "rotating/skewing, transform relative to opposite corner/edge."
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:121
+#: ../src/ui/modifiers.cpp:150
 #, fuzzy
 msgid "No Transform Snapping"
 msgstr "Показване на манипулатори"
 
-#: ../src/ui/modifiers.cpp:121
-msgid "Disable snapping when transforming object."
+#: ../src/ui/modifiers.cpp:150
+#, fuzzy
+#| msgid "Disable snapping when transforming object."
+msgid "Disable snapping when transforming object"
 msgstr "Изкючване на прилепването при трнсформиране на обект."
 
-#: ../src/ui/modifiers.cpp:125
+#: ../src/ui/modifiers.cpp:154
 #, fuzzy
 msgid "Switch mode"
 msgstr "Задаване"
 
-#: ../src/ui/modifiers.cpp:125
-msgid "Change shape builder mode temporarily by holding a modifier key."
+#: ../src/ui/modifiers.cpp:154
+#, fuzzy
+#| msgid "Change shape builder mode temporarily by holding a modifier key."
+msgid "Change shape builder mode temporarily by holding a modifier key"
 msgstr "Временно променя режима на създаване на фо̀рми при задържане на клавиш."
 
-#: ../src/ui/modifiers.cpp:127
+#: ../src/ui/modifiers.cpp:156
 #, fuzzy
 msgid "Extrude along the Z axis"
 msgstr "Ширина на шарката"
 
-#: ../src/ui/modifiers.cpp:127
-msgid "Extends the 3D box in one dimension only."
+#: ../src/ui/modifiers.cpp:156
+msgid "Extend the 3D box in one dimension only"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:128
+#: ../src/ui/modifiers.cpp:157
 msgid "Extrude along the Y and Z axes"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:128
-msgid "Extends the 3D box in two dimensions."
+#: ../src/ui/modifiers.cpp:157
+msgid "Extend the 3D box in two dimensions"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:130
+#: ../src/ui/modifiers.cpp:159
 #, fuzzy
 #| msgid "Cleanup"
 msgid "Use a guide path"
 msgstr "Изчистване"
 
-#: ../src/ui/modifiers.cpp:130
+#: ../src/ui/modifiers.cpp:159
 #, fuzzy
 #| msgid "Inset selected paths"
-msgid "Use a selected path as a guide."
+msgid "Use a selected path as a guide"
 msgstr "Свива избраните пътеки"
 
-#: ../src/ui/modifiers.cpp:131
+#: ../src/ui/modifiers.cpp:160
 #, fuzzy
 #| msgid "Set pattern on stroke"
 msgid "Subtract the drawn stroke"
 msgstr "Задаване шарка на линията"
 
-#: ../src/ui/modifiers.cpp:131
+#: ../src/ui/modifiers.cpp:160
 #, fuzzy
 #| msgid "Create and tile the clones of the selection"
-msgid "Subtracts the drawn stroke from the selection."
+msgid "Subtract the drawn stroke from the selection"
 msgstr "Създаване и подреждане на свързаните копия на избраното"
 
-#: ../src/ui/modifiers.cpp:132
+#: ../src/ui/modifiers.cpp:161
 #, fuzzy
 #| msgid "stroke"
 msgid "Add in the drawn stroke"
 msgstr "очертание"
 
-#: ../src/ui/modifiers.cpp:132
+#: ../src/ui/modifiers.cpp:161
 #, fuzzy
-msgid "Adds the drawn stroke into the selection."
+msgid "Add the drawn stroke into the selection"
 msgstr "Прилагане на трансформацията"
 
-#: ../src/ui/modifiers.cpp:134
+#: ../src/ui/modifiers.cpp:163
 #, fuzzy
 #| msgid "Reverse the direction of the gradient"
 msgid "Reverse direction of drop"
 msgstr "Обръщане посоката на преливката"
 
-#: ../src/ui/modifiers.cpp:134
+#: ../src/ui/modifiers.cpp:163
 msgid ""
 "Drop onto the hovered item from the selected item, instead of the other way "
-"around."
+"around"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:135
+#: ../src/ui/modifiers.cpp:164
 #, fuzzy
 #| msgid "Invert gradient colors"
 msgid "Invert the color"
 msgstr "Негатив на преливката"
 
-#: ../src/ui/modifiers.cpp:135
-msgid "Invert the chosen color when applying it."
+#: ../src/ui/modifiers.cpp:164
+msgid "Invert the chosen color when applying it"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:136
+#: ../src/ui/modifiers.cpp:165
 #, fuzzy
 #| msgid "Apply last set color to stroke"
 msgid "Apply color to stroke"
 msgstr "Очертаване с последния зададен цвят"
 
-#: ../src/ui/modifiers.cpp:136
+#: ../src/ui/modifiers.cpp:165
 #, fuzzy
 #| msgid "Apply last set color to stroke"
-msgid "Apply the chosen color to the stroke, not the fill."
+msgid "Apply the chosen color to the stroke, not the fill"
 msgstr "Очертаване с последния зададен цвят"
 
-#: ../src/ui/modifiers.cpp:138
+#: ../src/ui/modifiers.cpp:167
 #, fuzzy
 #| msgid "Apply last set color to stroke"
 msgid "Apply style to item"
 msgstr "Очертаване с последния зададен цвят"
 
-#: ../src/ui/modifiers.cpp:138
+#: ../src/ui/modifiers.cpp:167
 #, fuzzy
-msgid "Apply the chosen color to the stroke and fill of an item."
+msgid "Apply the chosen color to the stroke and fill of an item"
 msgstr "Прилагане на последния задаван на обект стил"
 
-#: ../src/ui/modifiers.cpp:139
+#: ../src/ui/modifiers.cpp:168
 msgid "Replace only the first color in drag"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:139
-msgid "Replace only the initial color from drag throughout the drag."
+#: ../src/ui/modifiers.cpp:168
+msgid "Replace only the initial color from drag throughout the drag"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:141
+#: ../src/ui/modifiers.cpp:170
+#, fuzzy
+#| msgid "Move handle"
+msgid "Move B-Spline handles"
+msgstr "Преместен е манипулатор"
+
+#: ../src/ui/modifiers.cpp:170
+msgid "When dragging a B-Spline segment, create and/or move handles instead"
+msgstr ""
+
+#: ../src/ui/modifiers.cpp:171
+#, fuzzy
+#| msgid "Corner node handle"
+msgid "Confine to handles"
+msgstr "Манипулатор на заострен възел"
+
+#: ../src/ui/modifiers.cpp:171
+msgid "When dragging, confine to the handle lines"
+msgstr ""
+
+#: ../src/ui/modifiers.cpp:172
+#, fuzzy
+#| msgid "Change node type"
+msgid "Change node type"
+msgstr "Променен е типа на възела"
+
+#: ../src/ui/modifiers.cpp:172
+#, fuzzy
+msgid "Cycle through node types when clicked"
+msgstr "Стил на новите обекти"
+
+#: ../src/ui/modifiers.cpp:173 ../share/ui/dialog-xml.glade:61
+msgid "Delete node"
+msgstr "Изтриване на възела"
+
+#: ../src/ui/modifiers.cpp:173
+#, fuzzy
+#| msgid "Delete node"
+msgid "Delete node when clicked"
+msgstr "Изтриване на възела"
+
+#: ../src/ui/modifiers.cpp:174
+#, fuzzy
+#| msgid "Delete gradient"
+msgid "Delete segment"
+msgstr "Премахната е преливка"
+
+#: ../src/ui/modifiers.cpp:174
+msgid "Delete segment when double-clicked"
+msgstr ""
+
+#: ../src/ui/modifiers.cpp:175
+#, fuzzy
+#| msgid "Drag handle"
+msgid "Drag handle from node"
+msgstr "Преместен е манипулатор"
+
+#: ../src/ui/modifiers.cpp:175
+#, fuzzy
+msgid "Create a new handle from a node"
+msgstr "Създаден е възел на елемент"
+
+#: ../src/ui/modifiers.cpp:176
 #, fuzzy
 msgid "Linear node selection"
 msgstr "Средата на избраното"
 
-#: ../src/ui/modifiers.cpp:141
+#: ../src/ui/modifiers.cpp:176
 msgid "Select the next nodes with scroll wheel or keyboard"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:142
+#: ../src/ui/modifiers.cpp:177
+#, fuzzy
+msgid "Spatial node selection"
+msgstr "Средата на избраното"
+
+#: ../src/ui/modifiers.cpp:177
+msgid "Select more nodes with scroll wheel or keyboard"
+msgstr ""
+
+#: ../src/ui/modifiers.cpp:178
+#, fuzzy
+#| msgid "Insert node"
+msgid "Insert new node"
+msgstr "Вмъкване на възел"
+
+#: ../src/ui/modifiers.cpp:178
+#, fuzzy
+#| msgid "Add node"
+msgid "Add a new node to a curve"
+msgstr "Добавен е възел"
+
+#: ../src/ui/modifiers.cpp:179
 #, fuzzy
 msgid "Inverted node selection"
 msgstr "Средата на избраното"
 
-#: ../src/ui/modifiers.cpp:142
+#: ../src/ui/modifiers.cpp:179
 #, fuzzy
 #| msgid "Select all objects matching the selection criteria"
 msgid "Select nodes outside the selection area"
 msgstr "Избиране на обектите, отговарящи на всички от избраните критерии"
 
-#: ../src/ui/modifiers.cpp:143
+#: ../src/ui/modifiers.cpp:180
+#, fuzzy
+#| msgid "Move handle"
+msgid "Move handles together"
+msgstr "Преместен е манипулатор"
+
+#: ../src/ui/modifiers.cpp:180
+msgid "Move both node handles together during a drag"
+msgstr ""
+
+#: ../src/ui/modifiers.cpp:181
+#, fuzzy
+#| msgid "Preserve"
+msgid "Preserve handle length"
+msgstr "Запазване"
+
+#: ../src/ui/modifiers.cpp:181
+msgid "Keep the node handle length constant during a drag"
+msgstr ""
+
+#: ../src/ui/modifiers.cpp:182
 #, fuzzy
 #| msgid "Remove mask from selection"
 msgid "Remove nodes from selection"
 msgstr "Премахва маската от избраното"
 
-#: ../src/ui/modifiers.cpp:143
+#: ../src/ui/modifiers.cpp:182
 #, fuzzy
 #| msgid "Remove mask from selection"
 msgid "Remove selected nodes from the selection"
 msgstr "Премахва маската от избраното"
 
-#: ../src/ui/modifiers.cpp:144
+#: ../src/ui/modifiers.cpp:183
 #, fuzzy
-msgid "Spatial node selection"
-msgstr "Средата на избраното"
+#| msgid "Retract handle"
+msgid "Retract handle into node"
+msgstr "Прибран е манипулатор"
 
-#: ../src/ui/modifiers.cpp:144
-msgid "Select more nodes with scroll wheel or keyboard"
+#: ../src/ui/modifiers.cpp:183
+#, fuzzy
+#| msgid "Alignment handles with third click"
+msgid "Remove handle when clicked"
+msgstr "Манипулатори за подравняване с трето щракване"
+
+#: ../src/ui/modifiers.cpp:184
+#, fuzzy
+#| msgid "Straighten segments"
+msgid "Straighten segment"
+msgstr "Отсечки са изправени"
+
+#: ../src/ui/modifiers.cpp:184
+#, fuzzy
+#| msgid "Straighten segments"
+msgid "Straighten segment when double-clicked"
+msgstr "Отсечки са изправени"
+
+#: ../src/ui/modifiers.cpp:186
+#, fuzzy
+msgid "Snap angle"
+msgstr "Показване на дръжките"
+
+#: ../src/ui/modifiers.cpp:186
+#, fuzzy
+#| msgid "Snap an item's rotation center"
+msgid "Snap while rotating spiral"
+msgstr "Центровете на въртене на обектите прилепвт"
+
+#: ../src/ui/modifiers.cpp:188
+#, fuzzy
+#| msgid "<b>Ctrl</b>: snap angle; keep rays radial"
+msgid "Snap angle; keep rays radial"
+msgstr "<b>Ctrl</b>: ъгъл на прилепване, държи лъчите радиални"
+
+#: ../src/ui/modifiers.cpp:188
+msgid "Snap while rotating star or polygon"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:152
+#: ../src/ui/modifiers.cpp:190
+#, fuzzy
+msgid "Invert tweak"
+msgstr "Нарастващо променяне"
+
+#: ../src/ui/modifiers.cpp:190
+#, fuzzy
+#| msgid "Reverse the direction of the gradient"
+msgid "Reverse the direction of the tweak"
+msgstr "Обръщане посоката на преливката"
+
+#: ../src/ui/modifiers.cpp:198
 msgid "No Category"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:153 ../share/ui/inkscape-welcome.glade:287
+#: ../src/ui/modifiers.cpp:199 ../share/ui/inkscape-welcome.glade:287
 #: ../share/extensions/printing_marks.inx:17
 msgid "Canvas"
 msgstr "Платно"
 
-#: ../src/ui/modifiers.cpp:154 ../share/ui/dialog-export.glade:45
+#: ../src/ui/modifiers.cpp:200 ../share/ui/dialog-export.glade:45
 #: ../share/ui/dialog-export.glade:685 ../share/ui/object-properties.ui:197
 #: ../share/extensions/printing_marks.inx:18
 msgid "Selection"
 msgstr "Избраното"
 
-#: ../src/ui/modifiers.cpp:155
+#: ../src/ui/modifiers.cpp:201
 #, fuzzy
 msgid "Movement"
 msgstr "Режим на преместване"
 
-#: ../src/ui/modifiers.cpp:156
+#: ../src/ui/modifiers.cpp:202
 #, fuzzy
 msgid "Transformations"
 msgstr "Трансформиране"
 
-#: ../src/ui/modifiers.cpp:158
+#: ../src/ui/modifiers.cpp:204
 msgid "Shape Builder"
 msgstr "Строител на фо̀рми"
 
-#: ../src/ui/modifiers.cpp:270
+#: ../src/ui/modifiers.cpp:319
 msgid "[NEVER]"
 msgstr ""
 
 #
 # File: ../src/ui/tool/node.cpp, line: 611
-#: ../src/ui/modifiers.cpp:273
+#: ../src/ui/modifiers.cpp:322
 #, fuzzy
 msgid "Ctrl"
 msgstr "Ctrl"
 
-#: ../src/ui/modifiers.cpp:276
+#: ../src/ui/modifiers.cpp:325
 #, fuzzy
 #| msgid "S_hift"
 msgid "Shift"
 msgstr "_Отместване"
 
-#: ../src/ui/modifiers.cpp:280
+#: ../src/ui/modifiers.cpp:329
 msgid "Alt"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:284
+#: ../src/ui/modifiers.cpp:333
 #, fuzzy
 msgid "Super"
 msgstr "Задаване на маркери"
 
-#: ../src/ui/modifiers.cpp:288
+#: ../src/ui/modifiers.cpp:337
 msgid "Hyper"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:292
+#: ../src/ui/modifiers.cpp:341
 #, fuzzy
 #| msgid "Metadata"
 msgid "Meta"
@@ -34857,11 +35072,11 @@ msgstr ""
 msgid "Drag to move the star"
 msgstr "Влачете за преместване на звездата"
 
-#: ../src/ui/shape-editor-knotholders.cpp:2094
+#: ../src/ui/shape-editor-knotholders.cpp:2093
 msgid "Drag to move the spiral"
 msgstr "Влачете за преместване на спиралата"
 
-#: ../src/ui/shape-editor-knotholders.cpp:2097
+#: ../src/ui/shape-editor-knotholders.cpp:2096
 msgid ""
 "Roll/unroll the spiral from <b>inside</b>; with <b>Ctrl</b> to snap angle; "
 "with <b>Alt</b> to converge/diverge"
@@ -34869,7 +35084,7 @@ msgstr ""
 "Завива/развива спиралата <b>отвътре</b>; с <b>Ctrl</b> за прилепващ ъгъл; с "
 "<b>Alt</b> за плътна/рехава"
 
-#: ../src/ui/shape-editor-knotholders.cpp:2101
+#: ../src/ui/shape-editor-knotholders.cpp:2100
 msgid ""
 "Roll/unroll the spiral from <b>outside</b>; with <b>Ctrl</b> to snap angle; "
 "with <b>Shift</b> to scale/rotate; with <b>Alt</b> to lock radius"
@@ -34877,50 +35092,50 @@ msgstr ""
 "Завива/развива спиралата <b>отвън</b>; с <b>Ctrl</b> за прилепващ ъгъл; с "
 "<b>Shift</b> за мащабиране/завъртане; с <b>Alt</b> за заключване на радиуса"
 
-#: ../src/ui/shape-editor-knotholders.cpp:2153
+#: ../src/ui/shape-editor-knotholders.cpp:2152
 msgid "Adjust the <b>offset distance</b>"
 msgstr "Настройване на <b>разстоянието на отместване</b>"
 
-#: ../src/ui/shape-editor-knotholders.cpp:2440
+#: ../src/ui/shape-editor-knotholders.cpp:2439
 msgctxt "Undo"
 msgid "Modify textpath startOffset"
 msgstr ""
 
-#: ../src/ui/shape-editor-knotholders.cpp:2461
+#: ../src/ui/shape-editor-knotholders.cpp:2460
 #, fuzzy
 msgctxt "Undo"
 msgid "Change textpath side"
 msgstr "Промяна параметъра на точката"
 
-#: ../src/ui/shape-editor-knotholders.cpp:2854
+#: ../src/ui/shape-editor-knotholders.cpp:2853
 msgid "Adjust the <b>rectangular</b> region of the text."
 msgstr ""
 
-#: ../src/ui/shape-editor-knotholders.cpp:2861
+#: ../src/ui/shape-editor-knotholders.cpp:2860
 msgid "Adjust the text <b>shape padding</b>."
 msgstr "Настройване на <b>формата на отстъпа</b> на текста."
 
-#: ../src/ui/shape-editor-knotholders.cpp:2872
+#: ../src/ui/shape-editor-knotholders.cpp:2871
 msgid "Adjust the shape's <b>text margin</b>."
 msgstr "Настройване на <b>полето на текста</b> на формата."
 
-#: ../src/ui/shape-editor-knotholders.cpp:2885
+#: ../src/ui/shape-editor-knotholders.cpp:2884
 msgid "Adjust the <b>inline size</b> (line length) of the text."
 msgstr ""
 
-#: ../src/ui/shape-editor-knotholders.cpp:2907
+#: ../src/ui/shape-editor-knotholders.cpp:2906
 msgid ""
 "<b>Drag</b> to adjust the <b>start offset</b>. <b>Click</b> to open on-"
 "canvas textPath controls."
 msgstr ""
 
-#: ../src/ui/shape-editor-knotholders.cpp:2914
+#: ../src/ui/shape-editor-knotholders.cpp:2913
 msgid ""
 "<b>Drag</b> to adjust the <b>textpath side</b>. <b>Click</b> to open on-"
 "canvas textPath controls."
 msgstr ""
 
-#: ../src/ui/shape-editor-knotholders.cpp:2953
+#: ../src/ui/shape-editor-knotholders.cpp:2952
 msgid "Drag to resize the <b>flowed text frame</b>"
 msgstr "Влачете за преоразмеряване на <b>блока с обтичащ текст</b>"
 
@@ -34938,180 +35153,173 @@ msgstr "Избиране на файл за внасяне"
 msgid "Select a filename for export"
 msgstr "Избор на файлово име за извличане"
 
-#: ../src/ui/tool/curve-drag-point.cpp:133
+#: ../src/ui/tool/curve-drag-point.cpp:137
 #, fuzzy
 #| msgid "Drag curve"
 msgctxt "Undo"
 msgid "Drag curve"
 msgstr "Влачена е крива"
 
-#: ../src/ui/tool/curve-drag-point.cpp:177
+#: ../src/ui/tool/curve-drag-point.cpp:187
 #, fuzzy
 msgctxt "Undo"
 msgid "Remove segment"
 msgstr "Премахване на зелено"
 
-#: ../src/ui/tool/curve-drag-point.cpp:181
+#: ../src/ui/tool/curve-drag-point.cpp:191
 #, fuzzy
 #| msgid "Straighten segments"
 msgctxt "Undo"
 msgid "Straighten segments"
 msgstr "Отсечки са изправени"
 
-#: ../src/ui/tool/curve-drag-point.cpp:206
+#: ../src/ui/tool/curve-drag-point.cpp:221
 msgctxt "Path segment tip"
-msgid "<b>Shift</b>: drag to open or move BSpline handles"
+msgid "<b>%1</b>: drag to open or move BSpline handles"
 msgstr ""
 
-#: ../src/ui/tool/curve-drag-point.cpp:210
+#: ../src/ui/tool/curve-drag-point.cpp:225
+#, fuzzy
+#| msgid "<b>Shift</b>: click to toggle select; drag for rubberband selection"
 msgctxt "Path segment tip"
-msgid "<b>Shift</b>: click to toggle segment selection"
+msgid "<b>%1</b>: click to toggle segment selection"
+msgstr ""
+"<b>Shift</b>: щракнете за превключване на избирането, влачете за избиране с "
+"гумена лента"
+
+#: ../src/ui/tool/curve-drag-point.cpp:229
+msgctxt "Path segment tip"
+msgid "<b>%1</b>: click to insert a node"
 msgstr ""
 
-#: ../src/ui/tool/curve-drag-point.cpp:214
-msgctxt "Path segment tip"
-msgid "<b>Ctrl+Alt</b>: click to insert a node"
-msgstr ""
-
-#: ../src/ui/tool/curve-drag-point.cpp:217
+#: ../src/ui/tool/curve-drag-point.cpp:233
 #, fuzzy
 msgctxt "Path segment tip"
-msgid "<b>Alt</b>: double click to change line type"
+msgid "<b>%1</b>: double click to change line type"
 msgstr "<b>Ctrl</b>: ъгълът прилепва"
 
-#: ../src/ui/tool/curve-drag-point.cpp:220
+#: ../src/ui/tool/curve-drag-point.cpp:247
 msgctxt "Path segment tip"
 msgid ""
 "<b>BSpline segment</b>: drag to shape the segment, doubleclick to insert "
-"node, click to select (more: Alt, Shift, Ctrl+Alt)"
+"node, click to select (more: %1)"
 msgstr ""
 
-#: ../src/ui/tool/curve-drag-point.cpp:224
+#: ../src/ui/tool/curve-drag-point.cpp:251
 msgctxt "Path segment tip"
 msgid ""
 "<b>Linear segment</b>: drag to convert to a Bezier segment, doubleclick to "
-"insert node, click to select (more: Alt, Shift, Ctrl+Alt)"
+"insert node, click to select (more: %1)"
 msgstr ""
 
-#: ../src/ui/tool/curve-drag-point.cpp:227
+#: ../src/ui/tool/curve-drag-point.cpp:254
 msgctxt "Path segment tip"
 msgid ""
 "<b>Bezier segment</b>: drag to shape the segment, doubleclick to insert "
-"node, click to select (more: Alt, Shift, Ctrl+Alt)"
+"node, click to select (more: %1)"
 msgstr ""
 
-#: ../src/ui/tool/node.cpp:336
+#: ../src/ui/tool/node.cpp:337
 msgid "Corner node handle"
 msgstr "Манипулатор на заострен възел"
 
-#: ../src/ui/tool/node.cpp:338
+#: ../src/ui/tool/node.cpp:339
 msgid "Smooth node handle"
 msgstr "Манипулатор на заоблен възел"
 
-#: ../src/ui/tool/node.cpp:340
+#: ../src/ui/tool/node.cpp:341
 msgid "Symmetric node handle"
 msgstr "Манипулатор на симетричен възел"
 
-#: ../src/ui/tool/node.cpp:342
+#: ../src/ui/tool/node.cpp:343
 msgid "Auto-smooth node handle"
 msgstr "Манипулатор на самозаоблящ възел"
 
-#: ../src/ui/tool/node.cpp:374 ../src/ui/tool/node.cpp:397
+#: ../src/ui/tool/node.cpp:375 ../src/ui/tool/node.cpp:398
 #, fuzzy
 #| msgid "Change node type"
 msgctxt "Undo"
 msgid "Change node type"
 msgstr "Променен е типа на възела"
 
-#: ../src/ui/tool/node.cpp:623
+#: ../src/ui/tool/node.cpp:621
 #, fuzzy
 msgctxt "Status line hint"
 msgid "node control handle"
 msgstr "манипулатор на възел"
 
-#: ../src/ui/tool/node.cpp:628
+#: ../src/ui/tool/node.cpp:634
 #, fuzzy, c-format
 msgctxt "Status line hint"
 msgid ""
-"<b>Shift+Ctrl+Alt</b>: preserve length and snap rotation angle to %g° "
-"increments, and rotate both handles"
+"<b>%s</b>: preserve length and snap rotation angle to %g° increments, and "
+"rotate both handles"
 msgstr ""
 "<b>Ctrl+Alt</b>: запазва дължината на рамото и при въртене има ъгъл на "
 "прилепване от %g°"
-
-#: ../src/ui/tool/node.cpp:633
-#, fuzzy, c-format
-msgctxt "Status line hint"
-msgid ""
-"<b>Ctrl+Alt</b>: preserve length and snap rotation angle to %g° increments"
-msgstr ""
-"<b>Ctrl+Alt</b>: запазва дължината на рамото и при въртене има ъгъл на "
-"прилепване от %g°"
-
-#: ../src/ui/tool/node.cpp:639
-msgctxt "Path handle tip"
-msgid "<b>Shift+Alt</b>: preserve handle length and rotate both handles"
-msgstr ""
 
 #: ../src/ui/tool/node.cpp:641
-msgctxt "Path handle tip"
-msgid "<b>Alt</b>: preserve handle length while dragging"
+#, fuzzy, c-format
+msgctxt "Status line hint"
+msgid "<b>%s</b>: preserve length and snap rotation angle to %g° increments"
 msgstr ""
+"<b>Ctrl+Alt</b>: запазва дължината на рамото и при въртене има ъгъл на "
+"прилепване от %g°"
 
-#: ../src/ui/tool/node.cpp:647
+#: ../src/ui/tool/node.cpp:649
+#, fuzzy, c-format
+msgctxt "Path handle tip"
+msgid "<b>%s</b>: preserve handle length and rotate both handles"
+msgstr ""
+"<b>Ctrl+Alt</b>: запазва дължината на рамото и при въртене има ъгъл на "
+"прилепване от %g°"
+
+#: ../src/ui/tool/node.cpp:652
 #, c-format
 msgctxt "Path handle tip"
-msgid ""
-"<b>Shift+Ctrl</b>: snap rotation angle to %g° increments, and rotate both "
-"handles"
-msgstr ""
-
-#: ../src/ui/tool/node.cpp:651
-msgctxt "Path handle tip"
-msgid "<b>Ctrl</b>: Snap handle to steps defined in BSpline Live Path Effect"
-msgstr ""
-
-#: ../src/ui/tool/node.cpp:654
-#, c-format
-msgctxt "Path handle tip"
-msgid "<b>Ctrl</b>: snap rotation angle to %g° increments, click to retract"
-msgstr ""
-"<b>Ctrl</b>: при въртене има ъгъл на прилепване от %g°, щракване за прибиране"
-
-#: ../src/ui/tool/node.cpp:659
-msgctxt "Path handle tip"
-msgid "<b>Shift</b>: rotate both handles by the same angle"
+msgid "<b>%s</b>: preserve handle length while dragging"
 msgstr ""
 
 #: ../src/ui/tool/node.cpp:661
+#, fuzzy, c-format
 msgctxt "Path handle tip"
-msgid "<b>Shift</b>: move handle"
+msgid ""
+"<b>%s</b>: snap rotation angle to %g° increments, and rotate both handles"
+msgstr ""
+"<b>Ctrl+Alt</b>: запазва дължината на рамото и при въртене има ъгъл на "
+"прилепване от %g°"
+
+#: ../src/ui/tool/node.cpp:666
+#, c-format
+msgctxt "Path handle tip"
+msgid "<b>%s</b>: Snap handle to steps defined in BSpline Live Path Effect"
 msgstr ""
 
-#
-# File: ../src/ui/tool/node.cpp, line: 607
-#: ../src/ui/tool/node.cpp:667
-#, fuzzy
-msgctxt "Status line hint"
-msgid "Shift, Ctrl, Alt"
-msgstr "Shift, Ctrl, Alt"
-
-#
-# File: ../src/ui/tool/node.cpp, line: 607
-#: ../src/ui/tool/node.cpp:669
-msgctxt "Status line hint"
-msgid "Shift, Ctrl"
-msgstr "Shift, Ctrl"
-
-#
-# File: ../src/ui/tool/node.cpp, line: 615
-#: ../src/ui/tool/node.cpp:671
-#, fuzzy
-msgctxt "Status line hint"
-msgid "Ctrl, Alt"
-msgstr "Ctrl, Alt"
+#: ../src/ui/tool/node.cpp:670
+#, fuzzy, c-format
+#| msgctxt "Path handle tip"
+#| msgid "<b>Ctrl</b>: snap rotation angle to %g° increments, click to retract"
+msgctxt "Path handle tip"
+msgid "<b>%s</b>: snap rotation angle to %g° increments, click to retract"
+msgstr ""
+"<b>Ctrl</b>: при въртене има ъгъл на прилепване от %g°, щракване за прибиране"
 
 #: ../src/ui/tool/node.cpp:675
+#, fuzzy
+#| msgctxt "Node tool tip"
+#| msgid "<b>Shift</b>: drag to add nodes to the selection"
+msgctxt "Path handle tip"
+msgid "<b>%1</b>: rotate both handles by the same angle"
+msgstr "<b>Shift</b>: влачете за добавяне на възли към избраните"
+
+#: ../src/ui/tool/node.cpp:677
+#, fuzzy
+#| msgid "<b>P1</b>: simple translation"
+msgctxt "Path handle tip"
+msgid "<b>%1</b>: move handle"
+msgstr "<b>P1</b>: обикновено преместване"
+
+#: ../src/ui/tool/node.cpp:696
 #, c-format
 msgctxt "Status line hint"
 msgid ""
@@ -35119,7 +35327,7 @@ msgid ""
 "reset. (more: %s)"
 msgstr ""
 
-#: ../src/ui/tool/node.cpp:681
+#: ../src/ui/tool/node.cpp:702
 #, c-format
 msgctxt "Status line hint"
 msgid ""
@@ -35127,7 +35335,7 @@ msgid ""
 "Shift+Y to make symmetric. (more: %s)"
 msgstr ""
 
-#: ../src/ui/tool/node.cpp:693
+#: ../src/ui/tool/node.cpp:714
 #, c-format
 msgctxt "Status line hint"
 msgid ""
@@ -35135,7 +35343,7 @@ msgid ""
 "(more: %s)"
 msgstr ""
 
-#: ../src/ui/tool/node.cpp:703
+#: ../src/ui/tool/node.cpp:724
 #, c-format
 msgctxt "Status line hint"
 msgid ""
@@ -35143,220 +35351,237 @@ msgid ""
 "(more: %s)"
 msgstr ""
 
-#: ../src/ui/tool/node.cpp:712
+#: ../src/ui/tool/node.cpp:733
 #, c-format
 msgctxt "Status line hint"
 msgid "<b>%s</b>: drag to shape the path. (more: %s)"
 msgstr ""
 
-#: ../src/ui/tool/node.cpp:719
+#: ../src/ui/tool/node.cpp:740
 msgctxt "Status line hint"
 msgid "<b>unknown node handle</b>"
 msgstr "<b>неизвестен манипулатор на възел</b>"
 
-#: ../src/ui/tool/node.cpp:741
+#: ../src/ui/tool/node.cpp:762
 #, c-format
 msgctxt "Status line hint"
 msgid "Move handle by %s, %s; angle %.2f°, length %s"
 msgstr ""
 
-#: ../src/ui/tool/node.cpp:1610
+#: ../src/ui/tool/node.cpp:1634
 msgctxt "Path node tip"
 msgid "node handle"
 msgstr "манипулатор на възел"
 
-#: ../src/ui/tool/node.cpp:1621
+#: ../src/ui/tool/node.cpp:1651
+#, fuzzy
+#| msgctxt "Node tool tip"
+#| msgid "<b>Shift</b>: drag to add nodes to the selection"
 msgctxt "Path node tip"
-msgid "<b>Shift</b>: drag out a handle, click to toggle selection"
-msgstr ""
+msgid "<b>%1</b>: drag out a handle, click to toggle selection"
+msgstr "<b>Shift</b>: влачете за добавяне на възли към избраните"
 
-#: ../src/ui/tool/node.cpp:1623
+#: ../src/ui/tool/node.cpp:1654
+#, fuzzy
+#| msgid "<b>CM</b>: reflection + glide reflection"
 msgctxt "Path node tip"
-msgid "<b>Shift</b>: click to toggle selection"
-msgstr ""
+msgid "<b>%1</b>: click to toggle selection"
+msgstr "<b>CM</b>: отразяване + плъзгащо отражение"
 
-#: ../src/ui/tool/node.cpp:1629
+#: ../src/ui/tool/node.cpp:1660
 #, fuzzy
 msgctxt "Path node tip"
 msgid ""
-"<b>Ctrl+Alt</b>: move along handle lines or line segment, click to delete "
-"node"
+"<b>%1</b>: move along handle lines or line segment, click to delete node"
 msgstr ""
 "<b>Ctrl</b>: при въртене има ъгъл на прилепване от %g°, щракване за прибиране"
 
-#: ../src/ui/tool/node.cpp:1631
+#: ../src/ui/tool/node.cpp:1665
+#, fuzzy
 msgctxt "Path node tip"
-msgid "<b>Ctrl</b>: move along axes, click to change node type"
-msgstr ""
+msgid "<b>%1</b>: move along axes, click to change node type"
+msgstr "<b>Ctrl</b>: ъгълът прилепва"
 
-#: ../src/ui/tool/node.cpp:1636
-msgctxt "Path node tip"
-msgid "<b>Alt</b>: sculpt nodes"
-msgstr ""
-
-#: ../src/ui/tool/node.cpp:1646
+#: ../src/ui/tool/node.cpp:1681
 #, c-format
 msgctxt "Path node tip"
-msgid "<b>%s</b>: drag to shape the path. (more: Shift, Ctrl, Alt)"
+msgid "<b>%s</b>: drag to shape the path. (more: %s)"
 msgstr ""
 
-#: ../src/ui/tool/node.cpp:1652
+#: ../src/ui/tool/node.cpp:1687
 #, c-format
 msgctxt "Path node tip"
-msgid ""
-"<b>BSpline node</b> (%.3g power): drag to shape the path. (more: Shift, "
-"Ctrl, Alt)"
+msgid "<b>BSpline node</b> (%.3g power): drag to shape the path. (more: %s)"
 msgstr ""
 
-#: ../src/ui/tool/node.cpp:1659
+#: ../src/ui/tool/node.cpp:1694
 #, c-format
 msgctxt "Path node tip"
 msgid ""
 "<b>%s</b>: drag to shape the path, click to toggle scale/rotation handles. "
-"(more: Shift, Ctrl, Alt)"
+"(more: %s)"
 msgstr ""
 
-#: ../src/ui/tool/node.cpp:1668
-#, c-format
+#: ../src/ui/tool/node.cpp:1703
+#, fuzzy, c-format
+#| msgctxt "Node tool tip"
+#| msgid ""
+#| "%1 Drag to select nodes, click to edit only this object (more: Shift)"
 msgctxt "Path node tip"
 msgid ""
-"<b>%s</b>: drag to shape the path, click to select only this node. (more: "
-"Shift, Ctrl, Alt)"
+"<b>%s</b>: drag to shape the path, click to select only this node. (more: %s)"
 msgstr ""
+"%1 Влачете за избиране на възли; щракнете за променяне на обекта (повече: "
+"Shift)"
 
-#: ../src/ui/tool/node.cpp:1676
+#: ../src/ui/tool/node.cpp:1711
 #, c-format
 msgctxt "Path node tip"
 msgid ""
 "<b>BSpline node</b> (%.3g power): drag to shape the path, click to select "
-"only this node. (more: Shift, Ctrl, Alt)"
+"only this node. (more: %s)"
 msgstr ""
 
-#: ../src/ui/tool/node.cpp:1697
+#: ../src/ui/tool/node.cpp:1732
 #, c-format
 msgctxt "Path node tip"
 msgid "Move node by %s, %s"
 msgstr ""
 
-#: ../src/ui/tool/node.cpp:1708
+#: ../src/ui/tool/node.cpp:1743
 msgid "Corner node"
 msgstr "Заострен възел"
 
-#: ../src/ui/tool/node.cpp:1712
+#: ../src/ui/tool/node.cpp:1747
 msgid "Symmetric node"
 msgstr "Симетричен възел"
 
-#: ../src/ui/tool/node.cpp:1714
+#: ../src/ui/tool/node.cpp:1749
 msgid "Auto-smooth node"
 msgstr "Самозаоблящ се възел"
 
-#: ../src/ui/tool/transform-handle-set.cpp:188
+#: ../src/ui/tool/transform-handle-set.cpp:194
 msgctxt "Transform handle tip"
-msgid "<b>Shift+Ctrl</b>: scale uniformly about the rotation center"
+msgid "<b>%1</b>: scale uniformly about the rotation center"
 msgstr ""
 
-#: ../src/ui/tool/transform-handle-set.cpp:190
+#: ../src/ui/tool/transform-handle-set.cpp:196
+#, fuzzy
+#| msgid "<b>P1</b>: simple translation"
 msgctxt "Transform handle tip"
-msgid "<b>Ctrl:</b> scale uniformly"
+msgid "<b>%1</b>: scale uniformly"
+msgstr "<b>P1</b>: обикновено преместване"
+
+#: ../src/ui/tool/transform-handle-set.cpp:204
+msgctxt "Transform handle tip"
+msgid "<b>%1</b>: scale using an integer ratio about the rotation center"
 msgstr ""
 
-#: ../src/ui/tool/transform-handle-set.cpp:195
+#: ../src/ui/tool/transform-handle-set.cpp:208
+#, fuzzy
+#| msgid "<b>Shift</b>: draw around the starting point"
 msgctxt "Transform handle tip"
-msgid ""
-"<b>Shift+Alt</b>: scale using an integer ratio about the rotation center"
+msgid "<b>%1</b>: scale from the rotation center"
+msgstr "<b>Shift</b>: рисува около началната точка"
+
+#: ../src/ui/tool/transform-handle-set.cpp:212
+msgctxt "Transform handle tip"
+msgid "<b>%1</b>: scale using an integer ratio"
 msgstr ""
 
-#: ../src/ui/tool/transform-handle-set.cpp:197
-msgctxt "Transform handle tip"
-msgid "<b>Shift</b>: scale from the rotation center"
-msgstr ""
-
-#: ../src/ui/tool/transform-handle-set.cpp:200
-msgctxt "Transform handle tip"
-msgid "<b>Alt</b>: scale using an integer ratio"
-msgstr ""
-
-#: ../src/ui/tool/transform-handle-set.cpp:202
+#: ../src/ui/tool/transform-handle-set.cpp:214
 msgctxt "Transform handle tip"
 msgid "<b>Scale handle</b>: drag to scale the selection"
 msgstr ""
 
-#: ../src/ui/tool/transform-handle-set.cpp:208
+#: ../src/ui/tool/transform-handle-set.cpp:220
 #, c-format
 msgctxt "Transform handle tip"
 msgid "Scale by %.2f%% x %.2f%%"
 msgstr ""
 
-#: ../src/ui/tool/transform-handle-set.cpp:427
-#, c-format
+#: ../src/ui/tool/transform-handle-set.cpp:454
+#, fuzzy
 msgctxt "Transform handle tip"
 msgid ""
-"<b>Shift+Ctrl</b>: rotate around the opposite corner and snap angle to %f° "
-"increments"
+"<b>%1</b>: rotate around the opposite corner and snap angle to %2° increments"
 msgstr ""
+"<b>Ctrl+Alt</b>: запазва дължината на рамото и при въртене има ъгъл на "
+"прилепване от %g°"
 
-#: ../src/ui/tool/transform-handle-set.cpp:430
+#: ../src/ui/tool/transform-handle-set.cpp:458
+#, fuzzy
+#| msgid "<b>Shift</b>: draw around the starting point"
 msgctxt "Transform handle tip"
-msgid "<b>Shift</b>: rotate around the opposite corner"
-msgstr ""
+msgid "<b>%1</b>: rotate around the opposite corner"
+msgstr "<b>Shift</b>: рисува около началната точка"
 
-#: ../src/ui/tool/transform-handle-set.cpp:434
-#, c-format
+#: ../src/ui/tool/transform-handle-set.cpp:462
+#, fuzzy
+#| msgctxt "Path handle tip"
+#| msgid "<b>Ctrl</b>: snap rotation angle to %g° increments, click to retract"
 msgctxt "Transform handle tip"
-msgid "<b>Ctrl</b>: snap angle to %f° increments"
+msgid "<b>%1</b>: snap angle to %2° increments"
 msgstr ""
+"<b>Ctrl</b>: при въртене има ъгъл на прилепване от %g°, щракване за прибиране"
 
-#: ../src/ui/tool/transform-handle-set.cpp:436
+#: ../src/ui/tool/transform-handle-set.cpp:465
 msgctxt "Transform handle tip"
 msgid ""
 "<b>Rotation handle</b>: drag to rotate the selection around the rotation "
 "center"
 msgstr ""
 
-#: ../src/ui/tool/transform-handle-set.cpp:442
+#: ../src/ui/tool/transform-handle-set.cpp:471
 #, c-format
 msgctxt "Transform handle tip"
 msgid "Rotate by %.2f°"
 msgstr ""
 
-#: ../src/ui/tool/transform-handle-set.cpp:561
-#, c-format
+#: ../src/ui/tool/transform-handle-set.cpp:598
+#, fuzzy
 msgctxt "Transform handle tip"
 msgid ""
-"<b>Shift+Ctrl</b>: skew about the rotation center with snapping to %f° "
-"increments"
+"<b>%1</b>: skew about the rotation center with snapping to %2° increments"
 msgstr ""
+"<b>Ctrl+Alt</b>: запазва дължината на рамото и при въртене има ъгъл на "
+"прилепване от %g°"
 
-#: ../src/ui/tool/transform-handle-set.cpp:564
+#: ../src/ui/tool/transform-handle-set.cpp:602
+#, fuzzy
+#| msgid "<b>Shift</b>: draw around the starting point"
 msgctxt "Transform handle tip"
-msgid "<b>Shift</b>: skew about the rotation center"
-msgstr ""
+msgid "<b>%1</b>: skew about the rotation center"
+msgstr "<b>Shift</b>: рисува около началната точка"
 
-#: ../src/ui/tool/transform-handle-set.cpp:568
-#, c-format
+#: ../src/ui/tool/transform-handle-set.cpp:606
+#, fuzzy
+#| msgctxt "Path handle tip"
+#| msgid "<b>Ctrl</b>: snap rotation angle to %g° increments, click to retract"
 msgctxt "Transform handle tip"
-msgid "<b>Ctrl</b>: snap skew angle to %f° increments"
+msgid "<b>%1</b>: snap skew angle to %2° increments"
 msgstr ""
+"<b>Ctrl</b>: при въртене има ъгъл на прилепване от %g°, щракване за прибиране"
 
-#: ../src/ui/tool/transform-handle-set.cpp:571
+#: ../src/ui/tool/transform-handle-set.cpp:610
 msgctxt "Transform handle tip"
 msgid ""
 "<b>Skew handle</b>: drag to skew (shear) selection about the opposite handle"
 msgstr ""
 
-#: ../src/ui/tool/transform-handle-set.cpp:578
+#: ../src/ui/tool/transform-handle-set.cpp:617
 #, c-format
 msgctxt "Transform handle tip"
 msgid "Skew horizontally by %.2f°"
 msgstr ""
 
-#: ../src/ui/tool/transform-handle-set.cpp:581
+#: ../src/ui/tool/transform-handle-set.cpp:620
 #, c-format
 msgctxt "Transform handle tip"
 msgid "Skew vertically by %.2f°"
 msgstr ""
 
-#: ../src/ui/tool/transform-handle-set.cpp:632
+#: ../src/ui/tool/transform-handle-set.cpp:674
 msgctxt "Transform handle tip"
 msgid "<b>Rotation center</b>: drag to change the origin of transforms"
 msgstr ""
@@ -36135,7 +36360,7 @@ msgstr "Стил на шрифта"
 
 #: ../src/ui/toolbar/text-toolbar.cpp:261
 #: ../src/ui/toolbar/text-toolbar.cpp:1517
-#: ../src/ui/widget/font-selector.cpp:38 ../src/ui/widget/font-selector.cpp:223
+#: ../src/ui/widget/font-selector.cpp:38 ../src/ui/widget/font-selector.cpp:226
 #: ../share/ui/font-list.glade:419 ../share/ui/font-list.glade:602
 msgid "Font size"
 msgstr "Размер"
@@ -36285,7 +36510,7 @@ msgstr ""
 msgid "Snap ellipse to mouse pointer"
 msgstr "Шарка в обекти"
 
-#: ../src/ui/tools/arc-tool.cpp:203
+#: ../src/ui/tools/arc-tool.cpp:203 ../src/ui/tools/rect-tool.cpp:222
 #, fuzzy
 #| msgid "<b>Shift</b>: draw around the starting point"
 msgid "Draw around the starting point"
@@ -36975,7 +37200,7 @@ msgctxt "Undo"
 msgid "Create mesh"
 msgstr "Създаване на меш"
 
-#: ../src/ui/tools/node-tool.cpp:418
+#: ../src/ui/tools/node-tool.cpp:424
 #, c-format
 msgid ""
 "<b>Draw over</b> lines to select their nodes; release <b>%s</b> to switch to "
@@ -36984,7 +37209,7 @@ msgstr ""
 "<b>Влачете през</b> прави за избиране на техните възли; отпуснете <b>%s</b> "
 "за включване на ластично избиране"
 
-#: ../src/ui/tools/node-tool.cpp:421
+#: ../src/ui/tools/node-tool.cpp:427
 #, c-format
 msgid ""
 "<b>Drag around</b> nodes to select them; press <b>%s</b> to switch to box "
@@ -36993,105 +37218,113 @@ msgstr ""
 "<b>Влачете около</b> възли за избирането им; натиснете <b>%s</b> за "
 "превключване към избиране на кутии"
 
-#: ../src/ui/tools/node-tool.cpp:633
+#: ../src/ui/tools/node-tool.cpp:639
+#, fuzzy, c-format
+#| msgctxt "Node tool tip"
+#| msgid ""
+#| "<b>Shift</b>: drag to add nodes to the selection, click to toggle object "
+#| "selection"
 msgctxt "Node tool tip"
 msgid ""
-"<b>Shift</b>: drag to add nodes to the selection, click to toggle object "
+"<b>%s</b>: drag to add nodes to the selection, click to toggle object "
 "selection"
 msgstr ""
 "<b>Shift</b>: влачете за добавяне на възли към избраните; щракнете за "
 "превключване избора на обекти"
 
-#: ../src/ui/tools/node-tool.cpp:637
+#: ../src/ui/tools/node-tool.cpp:643
+#, fuzzy, c-format
+#| msgctxt "Node tool tip"
+#| msgid "<b>Shift</b>: drag to add nodes to the selection"
 msgctxt "Node tool tip"
-msgid "<b>Shift</b>: drag to add nodes to the selection"
+msgid "<b>%s</b>: drag to add nodes to the selection"
 msgstr "<b>Shift</b>: влачете за добавяне на възли към избраните"
 
-#: ../src/ui/tools/node-tool.cpp:655
+#: ../src/ui/tools/node-tool.cpp:662
 msgid "<b>%1 of %2</b> node selected."
 msgid_plural "<b>%1 of %2</b> nodes selected."
 msgstr[0] "<b>%1 от %2</b> възел избран."
 msgstr[1] "<b>%1 от %2</b> възела избрани."
 
 #. TRANSLATORS: %1 is an angle in degrees, formatted with two decimal places.
-#: ../src/ui/tools/node-tool.cpp:673
+#: ../src/ui/tools/node-tool.cpp:680
 msgid "Angle: %1°."
 msgstr "Ъгъл: %1°."
 
-#: ../src/ui/tools/node-tool.cpp:680
+#: ../src/ui/tools/node-tool.cpp:687
 msgctxt "Node tool tip"
 msgid "%1 Drag to select nodes, click to edit only this object (more: Shift)"
 msgstr ""
 "%1 Влачете за избиране на възли; щракнете за променяне на обекта (повече: "
 "Shift)"
 
-#: ../src/ui/tools/node-tool.cpp:686
+#: ../src/ui/tools/node-tool.cpp:693
 msgctxt "Node tool tip"
 msgid "%1 Drag to select nodes, click to clear the selection"
 msgstr "%1 Влачете за избиране на възли; щракнете за отмяна на избора"
 
-#: ../src/ui/tools/node-tool.cpp:693
+#: ../src/ui/tools/node-tool.cpp:700
 msgctxt "Node tool tip"
 msgid "Drag to select nodes, click to edit only this object"
 msgstr "Влачете за избиране на възли; щракнете за променяне на обекта"
 
-#: ../src/ui/tools/node-tool.cpp:696
+#: ../src/ui/tools/node-tool.cpp:703
 msgctxt "Node tool tip"
 msgid "Drag to select nodes, click to clear the selection"
 msgstr "Влачете за избиране на възли; щракнете за отмяна на избора"
 
-#: ../src/ui/tools/node-tool.cpp:701
+#: ../src/ui/tools/node-tool.cpp:708
 msgctxt "Node tool tip"
 msgid "Drag to select objects to edit, click to edit this object (more: Shift)"
 msgstr ""
 "Влачете за избиране на обекта който да променяте; щракнете за променяне на "
 "обекта (подробности с Shift)"
 
-#: ../src/ui/tools/node-tool.cpp:704
+#: ../src/ui/tools/node-tool.cpp:711
 msgctxt "Node tool tip"
 msgid "Drag to select objects to edit"
 msgstr "Влачете за избиране на обекта който да променяте"
 
-#: ../src/ui/tools/pages-tool.cpp:54
+#: ../src/ui/tools/pages-tool.cpp:56
 msgid "Resize page"
 msgstr "Преоразмерява страница"
 
-#: ../src/ui/tools/pages-tool.cpp:62
+#: ../src/ui/tools/pages-tool.cpp:64
 msgid "Set page margin"
 msgstr "Задава полета на страницата"
 
-#: ../src/ui/tools/pages-tool.cpp:77
+#: ../src/ui/tools/pages-tool.cpp:79
 #, fuzzy
 #| msgid "Horizontal Offset:"
 msgid "Root Canvas Offset"
 msgstr "Хоризонтално отместване:"
 
-#: ../src/ui/tools/pages-tool.cpp:234
+#: ../src/ui/tools/pages-tool.cpp:236
 #, fuzzy
 msgctxt "Undo"
 msgid "Move page offset"
 msgstr "Отместване на нормалите"
 
-#: ../src/ui/tools/pages-tool.cpp:260
+#: ../src/ui/tools/pages-tool.cpp:262
 #, fuzzy
 #| msgid "Resize page"
 msgctxt "Undo"
 msgid "Resize page"
 msgstr "Преоразмерява страница"
 
-#: ../src/ui/tools/pages-tool.cpp:295
+#: ../src/ui/tools/pages-tool.cpp:297
 #, fuzzy
 msgctxt "Undo"
 msgid "Adjust page margin"
 msgstr "Полета на документа"
 
-#: ../src/ui/tools/pages-tool.cpp:412
+#: ../src/ui/tools/pages-tool.cpp:414
 #, fuzzy
 msgctxt "Undo"
 msgid "Move page position"
 msgstr "Отместване на нормалите"
 
-#: ../src/ui/tools/pages-tool.cpp:416
+#: ../src/ui/tools/pages-tool.cpp:418
 #, fuzzy
 #| msgid "Create a new page"
 msgctxt "Undo"
@@ -37238,91 +37471,105 @@ msgstr ""
 msgid "Finishing freehand sketch"
 msgstr "Завършване на скицирането наръка"
 
-#: ../src/ui/tools/rect-tool.cpp:219
-msgid ""
-"<b>Ctrl</b>: make square or integer-ratio rect, lock a rounded corner "
-"circular"
+#: ../src/ui/tools/rect-tool.cpp:220
+#, fuzzy
+#| msgid ""
+#| "<b>Ctrl</b>: make square or integer-ratio rect, lock a rounded corner "
+#| "circular"
+msgid "Make square or integer-ratio rect, lock a rounded corner circular"
 msgstr ""
 "<b>Ctrl</b>: създава квадрат или правоъгълник с кратни страни, заключва "
 "заоблени ъгли"
 
-#: ../src/ui/tools/rect-tool.cpp:220
-msgid "<b>Shift</b>: draw around the starting point"
-msgstr "<b>Shift</b>: рисува около началната точка"
-
 #: ../src/ui/tools/rect-tool.cpp:221
-msgid "<b>Alt</b>: use with Ctrl to make square"
+msgid "Use with Ctrl to make square"
 msgstr ""
 
-#: ../src/ui/tools/rect-tool.cpp:356
-#, c-format
+#: ../src/ui/tools/rect-tool.cpp:350
+#, fuzzy, c-format
+#| msgid ""
+#| "<b>Rectangle</b>: %s &#215; %s (constrained to ratio %d:%d); with "
+#| "<b>Shift</b> to draw around the starting point"
 msgid ""
-"<b>Rectangle</b>: %s &#215; %s (constrained to ratio %d:%d); with <b>Shift</"
-"b> to draw around the starting point"
+"<b>Rectangle</b>: %s &#215; %s (constrained to ratio %d:%d); with <b>%s</b> "
+"to draw around the starting point"
 msgstr ""
 "<b>Правоъгълник</b>: %s &#215; %s; (ограничен до пропорции %d:%d); с "
 "<b>Shift</b> рисува около началната точка"
 
-#: ../src/ui/tools/rect-tool.cpp:361
-#, c-format
+#: ../src/ui/tools/rect-tool.cpp:356
+#, fuzzy, c-format
+#| msgid ""
+#| "<b>Rectangle</b>: %s &#215; %s (constrained to golden ratio 1.618 : 1); "
+#| "with <b>Shift</b> to draw around the starting point"
 msgid ""
 "<b>Rectangle</b>: %s &#215; %s (constrained to golden ratio 1.618 : 1); with "
-"<b>Shift</b> to draw around the starting point"
+"<b>%s</b> to draw around the starting point"
 msgstr ""
 "<b>Правоъгълник</b>: %s &#215; %s; (ограничен до златното сечение 1,618 : "
 "1); с <b>Shift</b> да рисувате около началната точка"
 
-#: ../src/ui/tools/rect-tool.cpp:365
-#, c-format
+#: ../src/ui/tools/rect-tool.cpp:360
+#, fuzzy, c-format
+#| msgid ""
+#| "<b>Rectangle</b>: %s &#215; %s (constrained to golden ratio 1 : 1.618); "
+#| "with <b>Shift</b> to draw around the starting point"
 msgid ""
 "<b>Rectangle</b>: %s &#215; %s (constrained to golden ratio 1 : 1.618); with "
-"<b>Shift</b> to draw around the starting point"
+"<b>%s</b> to draw around the starting point"
 msgstr ""
 "<b>Правоъгълник</b>: %s &#215; %s; (ограничен до златното сечение 1 : "
 "1,618); с <b>Shift</b> да рисувате около началната точка"
 
-#: ../src/ui/tools/rect-tool.cpp:371
-#, c-format
+#: ../src/ui/tools/rect-tool.cpp:366
+#, fuzzy, c-format
+#| msgid ""
+#| "<b>Rectangle</b>: %s &#215; %s; with <b>Ctrl</b> to make square, integer-"
+#| "ratio, or golden-ratio rectangle; with <b>Shift</b> to draw around the "
+#| "starting point"
 msgid ""
-"<b>Rectangle</b>: %s &#215; %s; with <b>Ctrl</b> to make square, integer-"
-"ratio, or golden-ratio rectangle; with <b>Shift</b> to draw around the "
-"starting point"
+"<b>Rectangle</b>: %s &#215; %s; with <b>%s</b> to make square, integer-"
+"ratio, or golden-ratio rectangle; with <b>%s</b> to draw around the starting "
+"point"
 msgstr ""
 "<b>Правоъгълник</b>: %s &#215; %s; с <b>Ctrl</b> можете да го направите "
 "квадрат, с целочислени страни или кратен на златното сечение; с <b>Shift</b> "
 "да рисувате около началната точка"
 
-#: ../src/ui/tools/rect-tool.cpp:391
+#: ../src/ui/tools/rect-tool.cpp:387
 #, fuzzy
 #| msgid "Create rectangle"
 msgctxt "Undo"
 msgid "Create rectangle"
 msgstr "Създаден е правоъгълник"
 
-#: ../src/ui/tools/select-tool.cpp:68
-#, c-format
+#: ../src/ui/tools/select-tool.cpp:73
+#, fuzzy, c-format
+#| msgid ""
+#| "No objects selected. Click, %s+click, %s+scroll mouse on top of objects, "
+#| "or drag around objects to select."
 msgid ""
-"No objects selected. Click, %s+click, %s+scroll mouse on top of objects, or "
+"No objects selected. Click, %s+Click, %s+Scroll mouse on top of objects, or "
 "drag around objects to select."
 msgstr ""
 "Не са избрани обекти. Щракнете, щракнете с %s, въртете колелцето на мишката "
 "върху обект с %s, или влачете около обектите за избиране."
 
-#: ../src/ui/tools/select-tool.cpp:74
+#: ../src/ui/tools/select-tool.cpp:79
 msgid "Click selection again to toggle scale/rotation handles"
 msgstr ""
 "Щракнете върху избраното за превключване на манипулаторите между мащабиране "
 "и завъртане"
 
-#: ../src/ui/tools/select-tool.cpp:143
+#: ../src/ui/tools/select-tool.cpp:148
 msgid "Move canceled."
 msgstr "Преместването е отменено."
 
-#: ../src/ui/tools/select-tool.cpp:151
+#: ../src/ui/tools/select-tool.cpp:156
 msgid "Selection canceled."
 msgstr "Избирането е отменено."
 
-#: ../src/ui/tools/select-tool.cpp:605
+#: ../src/ui/tools/select-tool.cpp:610
 #, c-format
 msgid ""
 "<b>Draw over</b> objects to select them; press <b>%s</b> to deselect them; "
@@ -37331,7 +37578,7 @@ msgstr ""
 "<b>Влачете през</b> обекти избиране; натискане на <b>%s</b> премахва от "
 "избраните; отпуснете <b>%s</b> включва ластичното избиране"
 
-#: ../src/ui/tools/select-tool.cpp:608
+#: ../src/ui/tools/select-tool.cpp:613
 #, c-format
 msgid ""
 "<b>Drag near</b> objects to select them; press <b>%s</b> to deselect them; "
@@ -37340,7 +37587,7 @@ msgstr ""
 "<b>Влачете близо до</b> обекти за избиране; натискане на <b>%s</b> премахва "
 "от избраните; натискане на <b>%s</b> превключва избиране с докосване"
 
-#: ../src/ui/tools/select-tool.cpp:611
+#: ../src/ui/tools/select-tool.cpp:616
 #, c-format
 msgid ""
 "<b>Drag around</b> objects to select them; press <b>%s</b> to deselect them; "
@@ -37349,7 +37596,7 @@ msgstr ""
 "<b>Влачете около</b> обекти за избиране; натискане на <b>%s</b> премахва от "
 "избраните; натискане на <b>%s</b> превключва избиране с докосване"
 
-#: ../src/ui/tools/select-tool.cpp:978
+#: ../src/ui/tools/select-tool.cpp:983
 msgid "Selected object is not a group. Cannot enter."
 msgstr "Избраният обект не е група. Не може да се влезе."
 
@@ -37447,36 +37694,30 @@ msgstr "Отсечки са заоблени"
 msgid "Convert the pen shape into guides."
 msgstr "_Преобразуване в текст"
 
-#: ../src/ui/tools/spiral-tool.cpp:203
-msgid "<b>Ctrl</b>: snap angle"
-msgstr "<b>Ctrl</b>: ъгълът прилепва"
-
-#: ../src/ui/tools/spiral-tool.cpp:205
-msgid "<b>Alt</b>: lock spiral radius"
-msgstr "<b>Alt</b>: заключва радиуса на спиралата"
-
-#: ../src/ui/tools/spiral-tool.cpp:319
-#, c-format
+#: ../src/ui/tools/spiral-tool.cpp:306
+#, fuzzy, c-format
+#| msgid ""
+#| "<b>Spiral</b>: radius %s, angle %.2f&#176;; with <b>Ctrl</b> to snap angle"
 msgid ""
-"<b>Spiral</b>: radius %s, angle %.2f&#176;; with <b>Ctrl</b> to snap angle"
+"<b>Spiral</b>: radius %s, angle %.2f&#176;; with <b>%s</b> to snap angle"
 msgstr ""
 "<b>Спирала</b>: радиус %s, ъгъл %.2f&#176;; с <b>Ctrl</b>ъгълът прилепва"
 
-#: ../src/ui/tools/spiral-tool.cpp:344
+#: ../src/ui/tools/spiral-tool.cpp:332
 #, fuzzy
 #| msgid "Create spiral"
 msgctxt "Undo"
 msgid "Create spiral"
 msgstr "Създадена е спирала"
 
-#: ../src/ui/tools/spray-tool.cpp:193 ../src/ui/tools/tweak-tool.cpp:129
+#: ../src/ui/tools/spray-tool.cpp:193 ../src/ui/tools/tweak-tool.cpp:130
 #, c-format
 msgid "<b>%i</b> object selected"
 msgid_plural "<b>%i</b> objects selected"
 msgstr[0] "Избран е <b>%i</b> обект"
 msgstr[1] "Избрани са <b>%i</b> обекта"
 
-#: ../src/ui/tools/spray-tool.cpp:195 ../src/ui/tools/tweak-tool.cpp:131
+#: ../src/ui/tools/spray-tool.cpp:195 ../src/ui/tools/tweak-tool.cpp:132
 msgid "<b>Nothing</b> selected"
 msgstr "<b>Нищо</b> не е избрано"
 
@@ -37501,51 +37742,51 @@ msgid ""
 "Right-click + move to update single click item."
 msgstr ""
 
-#: ../src/ui/tools/spray-tool.cpp:1240
+#: ../src/ui/tools/spray-tool.cpp:1238
 msgid "<b>Nothing selected!</b> Select objects to spray."
 msgstr "<b>Нищо не е избрано!</b> Изберете обекти, с които да се изпръсква."
 
-#: ../src/ui/tools/spray-tool.cpp:1300
+#: ../src/ui/tools/spray-tool.cpp:1298
 #, fuzzy
 #| msgid "Space between copies:"
 msgctxt "Undo"
 msgid "Spray with copies"
 msgstr "Разстояния между копията:"
 
-#: ../src/ui/tools/spray-tool.cpp:1303
+#: ../src/ui/tools/spray-tool.cpp:1301
 #, fuzzy
 #| msgid "Search clones"
 msgctxt "Undo"
 msgid "Spray with clones"
 msgstr "Търсене на свързани копия"
 
-#: ../src/ui/tools/spray-tool.cpp:1306
+#: ../src/ui/tools/spray-tool.cpp:1304
 #, fuzzy
 msgctxt "Undo"
 msgid "Spray in single path"
 msgstr "Създаване на нова пътека"
 
-#: ../src/ui/tools/star-tool.cpp:210
-msgid "<b>Ctrl</b>: snap angle; keep rays radial"
-msgstr "<b>Ctrl</b>: ъгъл на прилепване, държи лъчите радиални"
-
-#: ../src/ui/tools/star-tool.cpp:332
-#, c-format
+#: ../src/ui/tools/star-tool.cpp:318
+#, fuzzy, c-format
+#| msgid ""
+#| "<b>Polygon</b>: radius %s, angle %.2f&#176;; with <b>Ctrl</b> to snap "
+#| "angle"
 msgid ""
-"<b>Polygon</b>: radius %s, angle %.2f&#176;; with <b>Ctrl</b> to snap angle"
+"<b>Polygon</b>: radius %s, angle %.2f&#176;; with <b>%s</b> to snap angle"
 msgstr ""
 "<b>Многоъгълник</b>: радиус %s, ъгъл %.2f&#176;; с <b>Ctrl</b> за прилепване "
 "на ъгъла"
 
-#: ../src/ui/tools/star-tool.cpp:333
-#, c-format
-msgid ""
-"<b>Star</b>: radius %s, angle %.2f&#176;; with <b>Ctrl</b> to snap angle"
+#: ../src/ui/tools/star-tool.cpp:319
+#, fuzzy, c-format
+#| msgid ""
+#| "<b>Star</b>: radius %s, angle %.2f&#176;; with <b>Ctrl</b> to snap angle"
+msgid "<b>Star</b>: radius %s, angle %.2f&#176;; with <b>%s</b> to snap angle"
 msgstr ""
 "<b>Звезда</b>: радиус %s, ъгъл %.2f&#176;; с <b>Ctrl</b> за прилепване на "
 "ъгъла"
 
-#: ../src/ui/tools/star-tool.cpp:357
+#: ../src/ui/tools/star-tool.cpp:343
 #, fuzzy
 #| msgid "Create star"
 msgctxt "Undo"
@@ -37559,39 +37800,39 @@ msgctxt "Undo"
 msgid "Delete text"
 msgstr "Премахване на текст"
 
-#: ../src/ui/tools/text-tool.cpp:277
+#: ../src/ui/tools/text-tool.cpp:279
 #, fuzzy
 #| msgid "Create text"
 msgctxt "Undo"
 msgid "Create text"
 msgstr "Създаване на текст"
 
-#: ../src/ui/tools/text-tool.cpp:299
+#: ../src/ui/tools/text-tool.cpp:301
 msgid "Non-printable character"
 msgstr "Непечатаем знак"
 
-#: ../src/ui/tools/text-tool.cpp:317
+#: ../src/ui/tools/text-tool.cpp:319
 #, fuzzy
 #| msgid "Insert Unicode character"
 msgctxt "Undo"
 msgid "Insert Unicode character"
 msgstr "Вмъкване на знак от Юникод"
 
-#: ../src/ui/tools/text-tool.cpp:349
+#: ../src/ui/tools/text-tool.cpp:351
 #, c-format
 msgid "Unicode (<b>Enter</b> to finish): %s: %s"
 msgstr "Юникод (<b>Enter</b> за завършване): %s: %s"
 
-#: ../src/ui/tools/text-tool.cpp:351 ../src/ui/tools/text-tool.cpp:727
+#: ../src/ui/tools/text-tool.cpp:353 ../src/ui/tools/text-tool.cpp:729
 msgid "Unicode (<b>Enter</b> to finish): "
 msgstr "Юникод (<b>Enter</b> за завършване): "
 
-#: ../src/ui/tools/text-tool.cpp:422
+#: ../src/ui/tools/text-tool.cpp:424
 #, c-format
 msgid "<b>Flowed text frame</b>: %s &#215; %s"
 msgstr "<b>Рамка на обтичащ текст</b>: %s &#215; %s"
 
-#: ../src/ui/tools/text-tool.cpp:495
+#: ../src/ui/tools/text-tool.cpp:497
 #, c-format
 msgid ""
 "<b>Click</b> to edit the %s text, <b>drag</b> to select part of the text."
@@ -37599,22 +37840,22 @@ msgstr ""
 "<b>Щракнете</b> за променяне на текста %s, <b>влачете</b> за избиране част "
 "от него."
 
-#: ../src/ui/tools/text-tool.cpp:552
+#: ../src/ui/tools/text-tool.cpp:554
 msgid "Type text; <b>Enter</b> to start new line."
 msgstr "Написване на текст; <b>Enter</b> за преминаване на нов ред."
 
-#: ../src/ui/tools/text-tool.cpp:570
+#: ../src/ui/tools/text-tool.cpp:572
 msgid "Flowed text is created."
 msgstr "Създаден е обтичащ текст."
 
-#: ../src/ui/tools/text-tool.cpp:571
+#: ../src/ui/tools/text-tool.cpp:573
 #, fuzzy
 #| msgid "Create flowed text"
 msgctxt "Undo"
 msgid "Create flowed text"
 msgstr "Създаване на обтичащ текст"
 
-#: ../src/ui/tools/text-tool.cpp:574
+#: ../src/ui/tools/text-tool.cpp:576
 msgid ""
 "The frame is <b>too small</b> for the current font size. Flowed text not "
 "created."
@@ -37622,127 +37863,127 @@ msgstr ""
 "Рамката е <b>твърде малка</b> за текущия размер на шрифта. Не е създаден "
 "обтичащ текст."
 
-#: ../src/ui/tools/text-tool.cpp:583
+#: ../src/ui/tools/text-tool.cpp:585
 msgid "Text spacing modification is not supported in SVG Flowtext"
 msgstr ""
 
-#: ../src/ui/tools/text-tool.cpp:712
+#: ../src/ui/tools/text-tool.cpp:714
 msgid "No-break space"
 msgstr "Непрекъсваемо пространство"
 
-#: ../src/ui/tools/text-tool.cpp:713
+#: ../src/ui/tools/text-tool.cpp:715
 #, fuzzy
 #| msgid "Insert no-break space"
 msgctxt "Undo"
 msgid "Insert no-break space"
 msgstr "Вмъкване на непрекъсваемо пространство"
 
-#: ../src/ui/tools/text-tool.cpp:762
+#: ../src/ui/tools/text-tool.cpp:764
 #, fuzzy
 #| msgid "Make bold"
 msgctxt "Undo"
 msgid "Make bold"
 msgstr "Правене удебелено"
 
-#: ../src/ui/tools/text-tool.cpp:792
+#: ../src/ui/tools/text-tool.cpp:794
 #, fuzzy
 #| msgid "Make italic"
 msgctxt "Undo"
 msgid "Make italic"
 msgstr "Наклонен"
 
-#: ../src/ui/tools/text-tool.cpp:835
+#: ../src/ui/tools/text-tool.cpp:837
 #, fuzzy
 #| msgid "New line"
 msgctxt "Undo"
 msgid "New line"
 msgstr "Нов ред"
 
-#: ../src/ui/tools/text-tool.cpp:877
+#: ../src/ui/tools/text-tool.cpp:879
 #, fuzzy
 #| msgid "Backspace"
 msgctxt "Undo"
 msgid "Backspace"
 msgstr "Назад"
 
-#: ../src/ui/tools/text-tool.cpp:930
+#: ../src/ui/tools/text-tool.cpp:932
 #, fuzzy
 #| msgid "Kern to the left"
 msgctxt "Undo"
 msgid "Kern to the left"
 msgstr "Разредка на ляво"
 
-#: ../src/ui/tools/text-tool.cpp:957
+#: ../src/ui/tools/text-tool.cpp:959
 #, fuzzy
 #| msgid "Kern to the right"
 msgctxt "Undo"
 msgid "Kern to the right"
 msgstr "Равняване на дясно"
 
-#: ../src/ui/tools/text-tool.cpp:984
+#: ../src/ui/tools/text-tool.cpp:986
 #, fuzzy
 #| msgid "Kern up"
 msgctxt "Undo"
 msgid "Kern up"
 msgstr "Разредка нагоре"
 
-#: ../src/ui/tools/text-tool.cpp:1011
+#: ../src/ui/tools/text-tool.cpp:1013
 #, fuzzy
 #| msgid "Kern down"
 msgctxt "Undo"
 msgid "Kern down"
 msgstr "Разредка надолу"
 
-#: ../src/ui/tools/text-tool.cpp:1095
+#: ../src/ui/tools/text-tool.cpp:1097
 #, fuzzy
 #| msgid "Rotate counterclockwise"
 msgctxt "Undo"
 msgid "Rotate counter-clockwise"
 msgstr "Завъртане обратно на часовника"
 
-#: ../src/ui/tools/text-tool.cpp:1116
+#: ../src/ui/tools/text-tool.cpp:1118
 #, fuzzy
 #| msgid "Rotate clockwise"
 msgctxt "Undo"
 msgid "Rotate clockwise"
 msgstr "Завъртане по часовника"
 
-#: ../src/ui/tools/text-tool.cpp:1134
+#: ../src/ui/tools/text-tool.cpp:1136
 #, fuzzy
 #| msgid "Contract line spacing"
 msgctxt "Undo"
 msgid "Contract line spacing"
 msgstr "Свиване на междуредието"
 
-#: ../src/ui/tools/text-tool.cpp:1141
+#: ../src/ui/tools/text-tool.cpp:1143
 #, fuzzy
 #| msgid "Contract letter spacing"
 msgctxt "Undo"
 msgid "Contract letter spacing"
 msgstr "Свиване разстоянията между буквите"
 
-#: ../src/ui/tools/text-tool.cpp:1160
+#: ../src/ui/tools/text-tool.cpp:1162
 #, fuzzy
 #| msgid "Expand line spacing"
 msgctxt "Undo"
 msgid "Expand line spacing"
 msgstr "Увеличаване на междуредието"
 
-#: ../src/ui/tools/text-tool.cpp:1167
+#: ../src/ui/tools/text-tool.cpp:1169
 #, fuzzy
 #| msgid "Expand letter spacing"
 msgctxt "Undo"
 msgid "Expand letter spacing"
 msgstr "Увеличаване на междубуквието"
 
-#: ../src/ui/tools/text-tool.cpp:1302
+#: ../src/ui/tools/text-tool.cpp:1304
 #, fuzzy
 #| msgid "Paste text"
 msgctxt "Undo"
 msgid "Paste text"
 msgstr "Поставяне на текст"
 
-#: ../src/ui/tools/text-tool.cpp:1587
+#: ../src/ui/tools/text-tool.cpp:1589
 #, c-format
 msgid "Type or edit text (%d character%s); <b>Enter</b> to start new line."
 msgid_plural ""
@@ -37750,7 +37991,7 @@ msgid_plural ""
 msgstr[0] "Въведете или променете текст (%d знак%s); <b>Enter</b> за нов ред."
 msgstr[1] "Въведете или променете текст (%d знака%s); <b>Enter</b> за нов ред."
 
-#: ../src/ui/tools/text-tool.cpp:1588
+#: ../src/ui/tools/text-tool.cpp:1590
 #, c-format
 msgid ""
 "Type or edit flowed text (%d character%s); <b>Enter</b> to start new "
@@ -37761,7 +38002,7 @@ msgid_plural ""
 msgstr[0] "Въведете обтичащ текст (%d знак%s); <b>Enter</b> за нов параграф."
 msgstr[1] "Въведете обтичащ текст (%d знака%s); <b>Enter</b> за нов параграф."
 
-#: ../src/ui/tools/text-tool.cpp:1707 ../src/ui/tools/tool-data.cpp:62
+#: ../src/ui/tools/text-tool.cpp:1709 ../src/ui/tools/tool-data.cpp:62
 msgid ""
 "<b>Click</b> to select or create text, <b>drag</b> to create flowed text; "
 "then type."
@@ -37769,7 +38010,7 @@ msgstr ""
 "<b>Щракнете</b> за избиране или създаване на текст, <b>влачете</b> за "
 "създаване на обтичащ текст; след това въведете текста."
 
-#: ../src/ui/tools/tool-base.cpp:661
+#: ../src/ui/tools/tool-base.cpp:663
 msgid "<b>Space+mouse move</b> to pan canvas"
 msgstr "<b>Интервал+движение на мишката</b> за преместване на платното"
 
@@ -37888,14 +38129,18 @@ msgstr ""
 "избраните обекти, с <b>с влачене на дръжките</b> се настройват преливки."
 
 #: ../src/ui/tools/tool-data.cpp:65
+#, fuzzy
+#| msgid ""
+#| "<b>Click</b> or <b>drag around an area</b> to zoom in, <b>Shift+click</b> "
+#| "to zoom out."
 msgid ""
-"<b>Click</b> or <b>drag around an area</b> to zoom in, <b>Shift+click</b> to "
+"<b>Click</b> or <b>drag around an area</b> to zoom in, <b>%1+Click</b> to "
 "zoom out."
 msgstr ""
 "<b>Щракнете</b> или <b>влачете около област</b> за приближаване; с <b>Shift</"
 "b> за отдалечаване."
 
-#: ../src/ui/tools/tool-data.cpp:66
+#: ../src/ui/tools/tool-data.cpp:67
 msgid ""
 "<b>Drag</b> to measure the dimensions of objects.  Press <b>Alt+C</b> to "
 "copy the length to the clipboard."
@@ -37903,7 +38148,7 @@ msgstr ""
 "<b>Влачете</b> за взимане на размери на обекти. Задръжте  <b>Alt+C</b> за "
 "копиране на дължината."
 
-#: ../src/ui/tools/tool-data.cpp:67
+#: ../src/ui/tools/tool-data.cpp:68
 #, fuzzy
 #| msgid ""
 #| "<b>Click</b> to set fill, <b>Shift+click</b> to set stroke; <b>drag</b> "
@@ -37918,11 +38163,11 @@ msgstr ""
 "очертание; <b>влачете</b> за осреднен цвят от областта; с <b>Alt</b> за "
 "вземане на негативен цвят; <b>Ctrl+C</b> за копиране на цвета под показалеца"
 
-#: ../src/ui/tools/tool-data.cpp:70
+#: ../src/ui/tools/tool-data.cpp:71
 msgid "To tweak a path by pushing, select it and drag over it."
 msgstr "За да промените пътека с бутане я изберете и влачете през нея."
 
-#: ../src/ui/tools/tool-data.cpp:71
+#: ../src/ui/tools/tool-data.cpp:72
 msgid ""
 "<b>Drag</b>, <b>click</b> or <b>click and scroll</b> to spray the selected "
 "objects."
@@ -37930,12 +38175,12 @@ msgstr ""
 "<b>Влачете</b>, <b>щракнете</b> или <b>щракнете и влачете</b> за изпръскване "
 "с избраните обекти."
 
-#: ../src/ui/tools/tool-data.cpp:72
+#: ../src/ui/tools/tool-data.cpp:73
 #, fuzzy
 msgid "<b>Click and drag</b> between shapes to create a connector."
 msgstr "<b>Натиснете и влачете</b> между формите за създаване на връзка."
 
-#: ../src/ui/tools/tool-data.cpp:73
+#: ../src/ui/tools/tool-data.cpp:74
 #, fuzzy
 #| msgid ""
 #| "<b>Click</b> to paint a bounded area, <b>Shift+click</b> to union the new "
@@ -37950,169 +38195,168 @@ msgstr ""
 "обединяване на новото запълване с текущо избраното; с <b>Ctrl</b> за промяна "
 "на запълването и очертанието на избраните обекти с текущата настройка."
 
-#: ../src/ui/tools/tool-data.cpp:76
+#: ../src/ui/tools/tool-data.cpp:77
 msgid "<b>Drag</b> to erase."
 msgstr "<b>Влачете</b> за да изтривате."
 
-#: ../src/ui/tools/tool-data.cpp:77
+#: ../src/ui/tools/tool-data.cpp:78
 msgid "Choose a subtool from the toolbar"
 msgstr "Изберете инструмент от лентата"
 
-#: ../src/ui/tools/tool-data.cpp:78
+#: ../src/ui/tools/tool-data.cpp:79
 msgid "Create and manage pages."
 msgstr "Създаване и управление на страници."
 
-#: ../src/ui/tools/tool-data.cpp:79
+#: ../src/ui/tools/tool-data.cpp:80
 msgid "Pick objects."
 msgstr "Избиране на обекти."
 
-#: ../src/ui/tools/tweak-tool.cpp:136
+#: ../src/ui/tools/tweak-tool.cpp:137
 #, c-format
 msgid "%s. Drag to <b>move</b>."
 msgstr ""
 
-#: ../src/ui/tools/tweak-tool.cpp:140
+#: ../src/ui/tools/tweak-tool.cpp:142
 #, c-format
-msgid "%s. Drag or click to <b>move in</b>; with Shift to <b>move out</b>."
+msgid "%s. Drag or click to <b>move in</b>; with %s to <b>move out</b>."
 msgstr ""
 
-#: ../src/ui/tools/tweak-tool.cpp:148
+#: ../src/ui/tools/tweak-tool.cpp:151
 #, c-format
 msgid "%s. Drag or click to <b>move randomly</b>."
 msgstr ""
 
-#: ../src/ui/tools/tweak-tool.cpp:152
+#: ../src/ui/tools/tweak-tool.cpp:156
 #, c-format
-msgid "%s. Drag or click to <b>scale down</b>; with Shift to <b>scale up</b>."
+msgid "%s. Drag or click to <b>scale down</b>; with %s to <b>scale up</b>."
 msgstr ""
 
-#: ../src/ui/tools/tweak-tool.cpp:160
+#: ../src/ui/tools/tweak-tool.cpp:166
 #, c-format
 msgid ""
-"%s. Drag or click to <b>rotate clockwise</b>; with Shift, "
-"<b>counterclockwise</b>."
-msgstr ""
-
-#: ../src/ui/tools/tweak-tool.cpp:168
-#, c-format
-msgid "%s. Drag or click to <b>duplicate</b>; with Shift, <b>delete</b>."
+"%s. Drag or click to <b>rotate clockwise</b>; with %s, <b>counterclockwise</"
+"b>."
 msgstr ""
 
 #: ../src/ui/tools/tweak-tool.cpp:176
 #, c-format
+msgid "%s. Drag or click to <b>duplicate</b>; with %s, <b>delete</b>."
+msgstr ""
+
+#: ../src/ui/tools/tweak-tool.cpp:185
+#, c-format
 msgid "%s. Drag to <b>push paths</b>."
 msgstr ""
 
-#: ../src/ui/tools/tweak-tool.cpp:180
+#: ../src/ui/tools/tweak-tool.cpp:190
 #, c-format
-msgid "%s. Drag or click to <b>inset paths</b>; with Shift to <b>outset</b>."
-msgstr ""
-
-#: ../src/ui/tools/tweak-tool.cpp:188
-#, c-format
-msgid "%s. Drag or click to <b>attract paths</b>; with Shift to <b>repel</b>."
-msgstr ""
-
-#: ../src/ui/tools/tweak-tool.cpp:196
-#, c-format
-msgid "%s. Drag or click to <b>roughen paths</b>."
+msgid "%s. Drag or click to <b>inset paths</b>; with %s to <b>outset</b>."
 msgstr ""
 
 #: ../src/ui/tools/tweak-tool.cpp:200
 #, c-format
+msgid "%s. Drag or click to <b>attract paths</b>; with %s to <b>repel</b>."
+msgstr ""
+
+#: ../src/ui/tools/tweak-tool.cpp:209
+#, c-format
+msgid "%s. Drag or click to <b>roughen paths</b>."
+msgstr ""
+
+#: ../src/ui/tools/tweak-tool.cpp:213
+#, c-format
 msgid "%s. Drag or click to <b>paint objects</b> with color."
 msgstr ""
 
-#: ../src/ui/tools/tweak-tool.cpp:204
+#: ../src/ui/tools/tweak-tool.cpp:217
 #, c-format
 msgid "%s. Drag or click to <b>randomize colors</b>."
 msgstr ""
 
-#: ../src/ui/tools/tweak-tool.cpp:208
+#: ../src/ui/tools/tweak-tool.cpp:222
 #, c-format
-msgid ""
-"%s. Drag or click to <b>increase blur</b>; with Shift to <b>decrease</b>."
+msgid "%s. Drag or click to <b>increase blur</b>; with %s to <b>decrease</b>."
 msgstr ""
 
-#: ../src/ui/tools/tweak-tool.cpp:1072
+#: ../src/ui/tools/tweak-tool.cpp:1087
 msgid "<b>Nothing selected!</b> Select objects to tweak."
 msgstr "<b>Нищо</b> не е избрано. Изберете обекти, които да бъдат променени."
 
-#: ../src/ui/tools/tweak-tool.cpp:1102
+#: ../src/ui/tools/tweak-tool.cpp:1119
 #, fuzzy
 msgctxt "Undo"
 msgid "Move tweak"
 msgstr "Нарастващо променяне"
 
-#: ../src/ui/tools/tweak-tool.cpp:1105
+#: ../src/ui/tools/tweak-tool.cpp:1122
 #, fuzzy
 msgctxt "Undo"
 msgid "Move in/out tweak"
 msgstr "Променяне на оцветяването"
 
-#: ../src/ui/tools/tweak-tool.cpp:1108
+#: ../src/ui/tools/tweak-tool.cpp:1125
 #, fuzzy
 msgctxt "Undo"
 msgid "Move jitter tweak"
 msgstr "Променяне колебанията на цвета"
 
-#: ../src/ui/tools/tweak-tool.cpp:1111
+#: ../src/ui/tools/tweak-tool.cpp:1128
 #, fuzzy
 msgctxt "Undo"
 msgid "Scale tweak"
 msgstr "Мащабиране"
 
-#: ../src/ui/tools/tweak-tool.cpp:1114
+#: ../src/ui/tools/tweak-tool.cpp:1131
 #, fuzzy
 msgctxt "Undo"
 msgid "Rotate tweak"
 msgstr "Привличащо променяне"
 
-#: ../src/ui/tools/tweak-tool.cpp:1117
+#: ../src/ui/tools/tweak-tool.cpp:1134
 #, fuzzy
 msgctxt "Undo"
 msgid "Duplicate/delete tweak"
 msgstr "Дублира избраните обекти"
 
-#: ../src/ui/tools/tweak-tool.cpp:1120
+#: ../src/ui/tools/tweak-tool.cpp:1137
 #, fuzzy
 msgctxt "Undo"
 msgid "Push path tweak"
 msgstr "Променяне с бутане"
 
-#: ../src/ui/tools/tweak-tool.cpp:1123
+#: ../src/ui/tools/tweak-tool.cpp:1140
 #, fuzzy
 msgctxt "Undo"
 msgid "Shrink/grow path tweak"
 msgstr "Свиващо променяне"
 
-#: ../src/ui/tools/tweak-tool.cpp:1126
+#: ../src/ui/tools/tweak-tool.cpp:1143
 #, fuzzy
 msgctxt "Undo"
 msgid "Attract/repel path tweak"
 msgstr "Привличащо променяне"
 
-#: ../src/ui/tools/tweak-tool.cpp:1129
+#: ../src/ui/tools/tweak-tool.cpp:1146
 #, fuzzy
 msgctxt "Undo"
 msgid "Roughen path tweak"
 msgstr "Грапаво променяне"
 
-#: ../src/ui/tools/tweak-tool.cpp:1132
+#: ../src/ui/tools/tweak-tool.cpp:1149
 #, fuzzy
 #| msgid "Color paint tweak"
 msgctxt "Undo"
 msgid "Color paint tweak"
 msgstr "Променяне на оцветяването"
 
-#: ../src/ui/tools/tweak-tool.cpp:1135
+#: ../src/ui/tools/tweak-tool.cpp:1152
 #, fuzzy
 #| msgid "Color jitter tweak"
 msgctxt "Undo"
 msgid "Color jitter tweak"
 msgstr "Променяне колебанията на цвета"
 
-#: ../src/ui/tools/tweak-tool.cpp:1138
+#: ../src/ui/tools/tweak-tool.cpp:1155
 #, fuzzy
 msgctxt "Undo"
 msgid "Blur tweak"
@@ -38252,6 +38496,7 @@ msgid "Suffix"
 msgstr "Представка"
 
 #: ../src/ui/widget/export-lists.cpp:166 ../share/ui/page-properties.glade:78
+#: ../share/ui/advanced-tab.ui:15
 msgid "Format"
 msgstr "Формат"
 
@@ -38345,49 +38590,49 @@ msgstr "Режим на смесване"
 msgid "Are you sure want to delete the \"%1\" font collection?\n"
 msgstr ""
 
-#: ../src/ui/widget/font-list.cpp:50
+#: ../src/ui/widget/font-list.cpp:51
 msgid "Sans Serif"
 msgstr ""
 
-#: ../src/ui/widget/font-list.cpp:109
+#: ../src/ui/widget/font-list.cpp:110
 msgid "This font is missing"
 msgstr ""
 
-#: ../src/ui/widget/font-list.cpp:113
+#: ../src/ui/widget/font-list.cpp:114
 msgid "This is an alias or synthetic font"
 msgstr ""
 
-#: ../src/ui/widget/font-list.cpp:554
+#: ../src/ui/widget/font-list.cpp:555
 #, fuzzy
 msgid "Group by family"
 msgstr "Групиране"
 
-#: ../src/ui/widget/font-list.cpp:555
+#: ../src/ui/widget/font-list.cpp:556
 msgid "Sort alphabetically"
 msgstr ""
 
-#: ../src/ui/widget/font-list.cpp:556
+#: ../src/ui/widget/font-list.cpp:557
 #, fuzzy
 #| msgid "Right to left"
 msgid "Light to heavy"
 msgstr "Отдясно наляво"
 
-#: ../src/ui/widget/font-list.cpp:557
+#: ../src/ui/widget/font-list.cpp:558
 msgid "Condensed to expanded"
 msgstr ""
 
-#: ../src/ui/widget/font-list.cpp:1161
+#: ../src/ui/widget/font-list.cpp:1162
 #, fuzzy
 msgctxt "N-of-fonts"
 msgid "All fonts"
 msgstr "Всички типове"
 
-#: ../src/ui/widget/font-list.cpp:1161
+#: ../src/ui/widget/font-list.cpp:1162
 msgctxt "N-of-fonts"
 msgid "of"
 msgstr ""
 
-#: ../src/ui/widget/font-list.cpp:1161
+#: ../src/ui/widget/font-list.cpp:1162
 #, fuzzy
 msgctxt "N-of-fonts"
 msgid "fonts"
@@ -38763,14 +39008,7 @@ msgstr ""
 
 #. TRANSLATORS: “Grade” (GRAD in CSS) is an axis that can be used to alter stroke thicknesses (or other forms)
 #. without affecting the type's overall width, inter-letter spacing, or kerning — unlike altering weight.
-#: ../src/ui/widget/font-variations.cpp:56
-#, fuzzy
-#| msgid "Gradient"
-msgctxt "Variable font axis"
-msgid "Grade"
-msgstr "Преливка"
-
-#: ../src/ui/widget/font-variations.cpp:56
+#: ../src/ui/widget/font-variations.cpp:53
 msgid ""
 "Alter stroke thicknesses (or other forms) without affecting the type’s "
 "overall width"
@@ -38778,450 +39016,198 @@ msgstr ""
 
 #. TRANSLATORS: “Parametric Thick Stroke”, XOPQ, is a reference to its logical name, “X Opaque”,
 #. which describes how it alters the opaque stroke forms of glyphs typically in the X dimension
-#: ../src/ui/widget/font-variations.cpp:59
-#, fuzzy
-#| msgid "100% (opaque)"
-msgctxt "Variable font axis"
-msgid "X opaque"
-msgstr "100% (плътно)"
-
-#: ../src/ui/widget/font-variations.cpp:59
+#: ../src/ui/widget/font-variations.cpp:56
 msgid "Alter the opaque stroke forms of glyphs in the X dimension"
 msgstr ""
 
 #. TRANSLATORS: “Parametric Thin Stroke”, YOPQ, is a reference to its logical name, “Y Opaque”,
 #. which describes how it alters the opaque stroke forms of glyphs typically in the Y dimension
-#: ../src/ui/widget/font-variations.cpp:62
-#, fuzzy
-#| msgid "100% (opaque)"
-msgctxt "Variable font axis"
-msgid "Y opaque"
-msgstr "100% (плътно)"
-
-#: ../src/ui/widget/font-variations.cpp:62
+#: ../src/ui/widget/font-variations.cpp:59
 msgid "Alter the opaque stroke forms of glyphs in the Y dimension"
 msgstr ""
 
 #. TRANSLATORS: “Parametric Counter Width”, XTRA, is a reference to its logical name, “X-Transparent,”
 #. which describes how it alters a font’s transparent spaces (also known as negative shapes)
 #. inside and around all glyphs along the X dimension
-#: ../src/ui/widget/font-variations.cpp:66
-#, fuzzy
-#| msgid "0 (transparent)"
-msgctxt "Variable font axis"
-msgid "X transparent"
-msgstr "0 (прозрачно)"
-
-#: ../src/ui/widget/font-variations.cpp:66
+#: ../src/ui/widget/font-variations.cpp:63
 msgid ""
 "Alter the transparent spaces inside and around all glyphs along the X "
 "dimension"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:67
-#, fuzzy
-#| msgid "0 (transparent)"
-msgctxt "Variable font axis"
-msgid "Y transparent"
-msgstr "0 (прозрачно)"
-
-#: ../src/ui/widget/font-variations.cpp:67
+#: ../src/ui/widget/font-variations.cpp:64
 msgid ""
 "Alter the transparent spaces inside and around all glyphs along the Y "
 "dimension"
 msgstr ""
 
 #. TRANSLATORS: Width/height of Chinese glyphs
-#: ../src/ui/widget/font-variations.cpp:69
-#, fuzzy
-#| msgid "0 (transparent)"
-msgctxt "Variable font axis"
-msgid "X transparent Chinese"
-msgstr "0 (прозрачно)"
-
-#: ../src/ui/widget/font-variations.cpp:69
+#: ../src/ui/widget/font-variations.cpp:66
 msgid "Alter the width of Chinese glyphs"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:70
-#, fuzzy
-#| msgid "0 (transparent)"
-msgctxt "Variable font axis"
-msgid "Y transparent Chinese"
-msgstr "0 (прозрачно)"
-
-#: ../src/ui/widget/font-variations.cpp:70
+#: ../src/ui/widget/font-variations.cpp:67
 msgid "Alter the height of Chinese glyphs"
 msgstr ""
 
 #. TRANSLATORS: “Parametric Lowercase Height”
-#: ../src/ui/widget/font-variations.cpp:72
-#, fuzzy
-msgctxt "Variable font axis"
-msgid "Lowercase height"
-msgstr "Височина:"
-
-#: ../src/ui/widget/font-variations.cpp:72
+#: ../src/ui/widget/font-variations.cpp:69
 msgid ""
 "Vary the height of counters and other spaces between the baseline and x-"
 "height"
 msgstr ""
 
 #. TRANSLATORS: “Parametric Uppercase Counter Height”
-#: ../src/ui/widget/font-variations.cpp:74
-#, fuzzy
-msgctxt "Variable font axis"
-msgid "Uppercase height"
-msgstr "Височина:"
-
-#: ../src/ui/widget/font-variations.cpp:74
+#: ../src/ui/widget/font-variations.cpp:71
 msgid "Vary the height of uppercase letterforms"
 msgstr ""
 
 #. TRANSLATORS: “Parametric Ascender Height”
-#: ../src/ui/widget/font-variations.cpp:76
-#, fuzzy
-msgctxt "Variable font axis"
-msgid "Ascender height"
-msgstr "Прожекторна светлина"
-
-#: ../src/ui/widget/font-variations.cpp:76
+#: ../src/ui/widget/font-variations.cpp:73
 msgid "Vary the height of lowercase ascenders"
 msgstr ""
 
 #. TRANSLATORS: “Parametric Descender Depth”
-#: ../src/ui/widget/font-variations.cpp:78
-#, fuzzy
-msgctxt "Variable font axis"
-msgid "Descender depth"
-msgstr "Генериране"
-
-#: ../src/ui/widget/font-variations.cpp:78
+#: ../src/ui/widget/font-variations.cpp:75
 msgid "Vary the depth of lowercase descenders"
 msgstr ""
 
 #. TRANSLATORS: “Parametric Figure Height”
-#: ../src/ui/widget/font-variations.cpp:80
-#, fuzzy
-msgctxt "Variable font axis"
-msgid "Figure height"
-msgstr "Височина:"
-
-#: ../src/ui/widget/font-variations.cpp:80
+#: ../src/ui/widget/font-variations.cpp:77
 msgid "Vary the height of figures"
 msgstr ""
 
 #. TRANSLATORS: "Serif rise" - found in the wild (https://github.com/googlefonts/amstelvar)
-#: ../src/ui/widget/font-variations.cpp:82
-#, fuzzy
-msgctxt "Variable font axis"
-msgid "Serif rise"
-msgstr "Квадратен"
-
-#: ../src/ui/widget/font-variations.cpp:82
+#: ../src/ui/widget/font-variations.cpp:79
 #, fuzzy
 msgid "Vary the shape of the serifs"
 msgstr "Вземане светлостта на цвета"
 
 #. TRANSLATORS: Flare - flaring of the stems
-#: ../src/ui/widget/font-variations.cpp:84
-msgctxt "Variable font axis"
-msgid "Flare"
-msgstr ""
-
-#: ../src/ui/widget/font-variations.cpp:84
+#: ../src/ui/widget/font-variations.cpp:81
 msgid "Controls the flaring of the stems"
 msgstr ""
 
 #. TRANSLATORS: Volume - The volume axis works only in combination with the Flare axis. It transforms the serifs
 #. and adds a little more edge to details.
-#: ../src/ui/widget/font-variations.cpp:87
-#, fuzzy
-msgctxt "Variable font axis"
-msgid "Volume"
-msgstr "Колони"
-
-#: ../src/ui/widget/font-variations.cpp:87
+#: ../src/ui/widget/font-variations.cpp:84
 msgid "Volume works in combination with flare to transform serifs"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:89
-msgctxt "Variable font axis"
-msgid "Softness"
-msgstr ""
-
-#: ../src/ui/widget/font-variations.cpp:89
+#: ../src/ui/widget/font-variations.cpp:86
 msgid "Softness makes letterforms more soft and rounded"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:91
-#, fuzzy
-msgctxt "Variable font axis"
-msgid "Casual"
-msgstr "Показване на пътеката"
-
-#: ../src/ui/widget/font-variations.cpp:91
+#: ../src/ui/widget/font-variations.cpp:88
 msgid "Adjust the letterforms from a more serious style to a more casual style"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:93
-#, fuzzy
-msgctxt "Variable font axis"
-msgid "Cursive"
-msgstr "Параметри"
-
-#: ../src/ui/widget/font-variations.cpp:93
+#: ../src/ui/widget/font-variations.cpp:90
 msgid "Control the substitution of cursive forms"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:95
-#, fuzzy
-#| msgid "Fill"
-msgctxt "Variable font axis"
-msgid "Fill"
-msgstr "Запълване"
-
-#: ../src/ui/widget/font-variations.cpp:95
+#: ../src/ui/widget/font-variations.cpp:92
 msgid "Fill can turn transparent forms opaque"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:97
-#, fuzzy
-msgctxt "Variable font axis"
-msgid "Monospace"
-msgstr "Заменяне на шрифт"
-
-#: ../src/ui/widget/font-variations.cpp:97
+#: ../src/ui/widget/font-variations.cpp:94
 msgid "Adjust the glyphs from a proportional width to a fixed width"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:99
-msgctxt "Variable font axis"
-msgid "Wonky"
-msgstr ""
-
-#: ../src/ui/widget/font-variations.cpp:99
+#: ../src/ui/widget/font-variations.cpp:96
 msgid "Binary switch used to control substitution of “wonky” forms"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:101
-#: ../src/ui/widget/font-variations.cpp:103
-#, fuzzy
-msgctxt "Variable font axis"
-msgid "Element shape"
-msgstr "Ниво"
-
-#: ../src/ui/widget/font-variations.cpp:101
+#: ../src/ui/widget/font-variations.cpp:98
 msgid "Selection of the base element glyphs are composed of"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:103
+#: ../src/ui/widget/font-variations.cpp:100
 msgid "Controls element shape characteristics"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:105
-#: ../src/ui/widget/font-variations.cpp:107
-#, fuzzy
-#| msgid "Reset grid"
-msgctxt "Variable font axis"
-msgid "Element grid"
-msgstr "Нулиране на решетката"
-
-#: ../src/ui/widget/font-variations.cpp:105
-#: ../src/ui/widget/font-variations.cpp:107
+#: ../src/ui/widget/font-variations.cpp:102
+#: ../src/ui/widget/font-variations.cpp:104
 msgid "Controls how many elements are used per one grid unit"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:109
-#, fuzzy
-#| msgid "Height"
-msgctxt "Variable font axis"
-msgid "Height"
-msgstr "Височина"
-
-#: ../src/ui/widget/font-variations.cpp:109
+#: ../src/ui/widget/font-variations.cpp:106
 msgid "Controls the font file’s height parameter"
 msgstr ""
 
-#
-# File: ../share/extensions/grid_cartesian.inx, line: 38
-#: ../src/ui/widget/font-variations.cpp:111
-#, fuzzy
-#| msgid "Y Axis"
-msgctxt "Variable font axis"
-msgid "Y-Axis"
-msgstr "Ос Y"
-
-#: ../src/ui/widget/font-variations.cpp:111
+#: ../src/ui/widget/font-variations.cpp:108
 #, fuzzy
 msgid "Controls stem thickness in vertical direction"
 msgstr "Прилага стила от копирания обект към избраното"
 
-#: ../src/ui/widget/font-variations.cpp:113
-#, fuzzy
-msgctxt "Variable font axis"
-msgid "Vertical align"
-msgstr "Вертикално разстояние:"
-
-#: ../src/ui/widget/font-variations.cpp:113
+#: ../src/ui/widget/font-variations.cpp:110
 msgid "Controls vertical element alignment"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:115
-#, fuzzy
-msgctxt "Variable font axis"
-msgid "Roundness"
-msgstr "Заоблен"
-
-#: ../src/ui/widget/font-variations.cpp:115
+#: ../src/ui/widget/font-variations.cpp:112
 msgid "Controls corner roundness"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:117
-#, fuzzy
-#| msgid "Ink Bleed"
-msgctxt "Variable font axis"
-msgid "Bleed"
-msgstr "Разсипано мастило"
-
-#: ../src/ui/widget/font-variations.cpp:117
+#: ../src/ui/widget/font-variations.cpp:114
 #, fuzzy
 msgid "Controls ink bleed effect"
 msgstr "Прилага стила от копирания обект към избраното"
 
-#: ../src/ui/widget/font-variations.cpp:119
-#, fuzzy
-#| msgid "lines"
-msgctxt "Variable font axis"
-msgid "Scanlines"
-msgstr "линии"
-
-#: ../src/ui/widget/font-variations.cpp:119
+#: ../src/ui/widget/font-variations.cpp:116
 #, fuzzy
 msgid "Controls scanline effect"
 msgstr "Прилага стила от копирания обект към избраното"
 
-#: ../src/ui/widget/font-variations.cpp:121
-#, fuzzy
-#| msgid "Morphology"
-msgctxt "Variable font axis"
-msgid "Morph"
-msgstr "Морфология"
-
-#: ../src/ui/widget/font-variations.cpp:121
+#: ../src/ui/widget/font-variations.cpp:118
 msgid "Controls morphing characteristics"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:123
-#, fuzzy
-msgctxt "Variable font axis"
-msgid "Extrusion depth"
-msgstr "Изтегляне"
-
-#: ../src/ui/widget/font-variations.cpp:123
+#: ../src/ui/widget/font-variations.cpp:120
 #, fuzzy
 msgid "Controls depth of extrusion"
 msgstr "Прилага стила от копирания обект към избраното"
 
-#: ../src/ui/widget/font-variations.cpp:125
-#, fuzzy
-msgctxt "Variable font axis"
-msgid "Edge highlight"
-msgstr "Цвят на _активните:"
-
-#: ../src/ui/widget/font-variations.cpp:125
+#: ../src/ui/widget/font-variations.cpp:122
 msgid "Controls edge highlighting"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:127
-#, fuzzy
-#| msgid "User extensions:"
-msgctxt "Variable font axis"
-msgid "Hyper expansion"
-msgstr "Потребителски добавки:"
-
-#: ../src/ui/widget/font-variations.cpp:127
+#: ../src/ui/widget/font-variations.cpp:124
 msgid "Controls hyper expansion characteristics"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:129
-msgctxt "Variable font axis"
-msgid "Bounce"
-msgstr ""
-
-#: ../src/ui/widget/font-variations.cpp:129
+#: ../src/ui/widget/font-variations.cpp:126
 msgid "Controls bounce/spring effect"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:131
-#, fuzzy
-msgctxt "Variable font axis"
-msgid "Informality"
-msgstr "Трансформиране"
-
-#: ../src/ui/widget/font-variations.cpp:131
+#: ../src/ui/widget/font-variations.cpp:128
 #, fuzzy
 #| msgid "Indentation characters:"
 msgid "Controls informality characteristics"
 msgstr "Знаци за отместване:"
 
-#: ../src/ui/widget/font-variations.cpp:133
-#, fuzzy
-msgctxt "Variable font axis"
-msgid "Spacing"
-msgstr "Разстояние:"
-
-#: ../src/ui/widget/font-variations.cpp:133
+#: ../src/ui/widget/font-variations.cpp:130
 #, fuzzy
 #| msgid "Contract letter spacing"
 msgid "Controls character spacing"
 msgstr "Свиване разстоянията между буквите"
 
-#: ../src/ui/widget/font-variations.cpp:135
-#, fuzzy
-#| msgid "Negative"
-msgctxt "Variable font axis"
-msgid "Negative space"
-msgstr "Негативно"
-
-#: ../src/ui/widget/font-variations.cpp:135
+#: ../src/ui/widget/font-variations.cpp:132
 #, fuzzy
 #| msgid "Contract line spacing"
 msgid "Controls negative spacing"
 msgstr "Свиване на междуредието"
 
-#: ../src/ui/widget/font-variations.cpp:137
-#, fuzzy
-#| msgid "_Rotation"
-msgctxt "Variable font axis"
-msgid "X rotation"
-msgstr "_Завъртане"
-
-#: ../src/ui/widget/font-variations.cpp:137
+#: ../src/ui/widget/font-variations.cpp:134
 #, fuzzy
 msgid "Controls character 3D horizontal rotation"
 msgstr "_Завъртане на платното"
 
-#: ../src/ui/widget/font-variations.cpp:139
-#, fuzzy
-#| msgid "_Rotation"
-msgctxt "Variable font axis"
-msgid "Y rotation"
-msgstr "_Завъртане"
-
-#: ../src/ui/widget/font-variations.cpp:139
+#: ../src/ui/widget/font-variations.cpp:136
 #, fuzzy
 msgid "Controls character 3D vertical rotation"
 msgstr "_Завъртане на платното"
 
-#: ../src/ui/widget/font-variations.cpp:141
-#, fuzzy
-#| msgid "Sharpen"
-msgctxt "Variable font axis"
-msgid "Sharpness"
-msgstr "Изостряне"
-
-#: ../src/ui/widget/font-variations.cpp:141
+#: ../src/ui/widget/font-variations.cpp:138
 msgid "Controls sharpness characteristics"
 msgstr ""
 
@@ -39229,193 +39215,79 @@ msgstr ""
 #. Optical sizes in a variable font are different versions of a typeface optimized for use at singular specific sizes,
 #. such as 14 pt or 144 pt. Small (or body) optical sizes tend to have less stroke contrast, more open and wider spacing,
 #. and a taller x-height than those of their large (or display) counterparts.
-#: ../src/ui/widget/font-variations.cpp:146
-#, fuzzy
-#| msgid "Optimize"
-msgctxt "Variable font axis"
-msgid "Optical size"
-msgstr "Оптимизиране"
-
-#: ../src/ui/widget/font-variations.cpp:146
+#: ../src/ui/widget/font-variations.cpp:147
 msgid "Optimize the typeface for use at specific size"
 msgstr ""
 
 #. TRANSLATORS: Slant controls the font file’s slant parameter for oblique styles.
-#: ../src/ui/widget/font-variations.cpp:148
-msgctxt "Variable font axis"
-msgid "Slant"
-msgstr ""
-
-#: ../src/ui/widget/font-variations.cpp:148
+#: ../src/ui/widget/font-variations.cpp:149
 msgid "Controls the font file’s slant parameter for oblique styles"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:150
-msgctxt "Variable font axis"
-msgid "Italic"
-msgstr ""
-
-#: ../src/ui/widget/font-variations.cpp:150
+#: ../src/ui/widget/font-variations.cpp:151
 msgid "Turns on the font’s italic forms"
 msgstr ""
 
 #. TRANSLATORS: Weight controls the font file’s weight parameter.
-#: ../src/ui/widget/font-variations.cpp:152
-#, fuzzy
-msgctxt "Variable font axis"
-msgid "Weight"
-msgstr "Височина"
-
-#: ../src/ui/widget/font-variations.cpp:152
+#: ../src/ui/widget/font-variations.cpp:153
 msgid "Controls the font file’s weight parameter"
 msgstr ""
 
 #. TRANSLATORS: Width controls the font file’s width parameter.
-#: ../src/ui/widget/font-variations.cpp:154
-#, fuzzy
-#| msgid "Width"
-msgctxt "Variable font axis"
-msgid "Width"
-msgstr "Ширина"
-
-#: ../src/ui/widget/font-variations.cpp:154
+#: ../src/ui/widget/font-variations.cpp:155
 msgid "Controls the font file’s width parameter"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:156
-#, fuzzy
-msgctxt "Variable font axis"
-msgid "Tabular width"
-msgstr "Равна ширина"
-
-#: ../src/ui/widget/font-variations.cpp:156
+#: ../src/ui/widget/font-variations.cpp:161
 msgid "Controls the tabular width"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:157
-#, fuzzy
-#| msgid "Guideline"
-msgctxt "Variable font axis"
-msgid "Underline"
-msgstr "Водач"
-
-#: ../src/ui/widget/font-variations.cpp:157
+#: ../src/ui/widget/font-variations.cpp:162
 msgid "Controls the weight of an underline"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:158
-#, fuzzy
-#| msgid "Shade"
-msgctxt "Variable font axis"
-msgid "Shadow"
-msgstr "Сянка"
-
-#: ../src/ui/widget/font-variations.cpp:158
+#: ../src/ui/widget/font-variations.cpp:163
 msgid "Controls the depth of a shadow"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:159
-#, fuzzy
-#| msgid "Selection"
-msgctxt "Variable font axis"
-msgid "Reflection"
-msgstr "Избраното"
-
-#: ../src/ui/widget/font-variations.cpp:159
+#: ../src/ui/widget/font-variations.cpp:164
 #, fuzzy
 msgid "Controls the Y reflection"
 msgstr "Прилага стила от копирания обект към избраното"
 
-#: ../src/ui/widget/font-variations.cpp:160
-#, fuzzy
-#| msgid "Outline"
-msgctxt "Variable font axis"
-msgid "Outline"
-msgstr "Контур"
-
-#: ../src/ui/widget/font-variations.cpp:160
+#: ../src/ui/widget/font-variations.cpp:165
 msgid "Controls the weight of a font’s outline"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:161
-#, fuzzy
-#| msgid "Engraving"
-msgctxt "Variable font axis"
-msgid "Engrave"
-msgstr "Гравиране"
-
-#: ../src/ui/widget/font-variations.cpp:161
+#: ../src/ui/widget/font-variations.cpp:166
 msgid "Controls the width of an engraving"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:162
-#, fuzzy
-#| msgid "Emboss"
-msgctxt "Variable font axis"
-msgid "Emboss"
-msgstr "Релеф"
-
-#: ../src/ui/widget/font-variations.cpp:162
+#: ../src/ui/widget/font-variations.cpp:167
 msgid "Controls the depth of an emboss"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:163
-#, fuzzy
-msgctxt "Variable font axis"
-msgid "Relative X advance"
-msgstr "_Относително движение"
-
-#: ../src/ui/widget/font-variations.cpp:163
+#: ../src/ui/widget/font-variations.cpp:168
 msgid "Controls the relative X advance - horizontal motion of the glyph"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:164
-#, fuzzy
-msgctxt "Variable font axis"
-msgid "Relative Y advance"
-msgstr "_Относително движение"
-
-#: ../src/ui/widget/font-variations.cpp:164
+#: ../src/ui/widget/font-variations.cpp:169
 msgid "Controls the relative Y advance - vertical motion of the glyph"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:165
-#, fuzzy
-msgctxt "Variable font axis"
-msgid "Relative second"
-msgstr "Спрямо:"
-
-#: ../src/ui/widget/font-variations.cpp:165
+#: ../src/ui/widget/font-variations.cpp:170
 msgid "Controls the relative second value - as in one second of animation time"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:166
-#, fuzzy
-#| msgid "_Rotation"
-msgctxt "Variable font axis"
-msgid "Rotation"
-msgstr "_Завъртане"
-
-#: ../src/ui/widget/font-variations.cpp:166
+#: ../src/ui/widget/font-variations.cpp:171
 msgid "Controls the rotation of the glyph in degrees"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:167
-msgctxt "Variable font axis"
-msgid "Unicode variation"
-msgstr "Варианти на Юникод"
-
-#: ../src/ui/widget/font-variations.cpp:167
+#: ../src/ui/widget/font-variations.cpp:172
 msgid "Controls the glyph’s unicode ID"
 msgstr "Управлява идентификатора на Юникод на глифа"
 
-#: ../src/ui/widget/font-variations.cpp:168
-#, fuzzy
-msgctxt "Variable font axis"
-msgid "Feature variation"
-msgstr "По-малко насищане"
-
-#: ../src/ui/widget/font-variations.cpp:168
+#: ../src/ui/widget/font-variations.cpp:173
 msgid "Controls the glyph’s feature variation"
 msgstr ""
 
@@ -40996,6 +40868,18 @@ msgstr "Изключен"
 #: ../src/util/font-tags.cpp:22
 msgctxt "Font category"
 msgid "Oblique"
+msgstr ""
+
+#: ../src/util/join.cpp:51
+msgid "%1, %2"
+msgstr ""
+
+#: ../src/util/join.cpp:57
+msgid "%1, %2, %3"
+msgstr ""
+
+#: ../src/util/join.cpp:64
+msgid "%1, %2, %3, %4"
 msgstr ""
 
 #: ../src/util/paper.cpp:35
@@ -42621,10 +42505,6 @@ msgstr "Нов текстов възел"
 msgid "Duplicate node"
 msgstr "Дублира възела"
 
-#: ../share/ui/dialog-xml.glade:61
-msgid "Delete node"
-msgstr "Изтриване на възела"
-
 #: ../share/ui/dialog-xml.glade:70
 msgid "Unindent node"
 msgstr "Премахва отстъп"
@@ -43725,6 +43605,27 @@ msgstr "Отстъп"
 
 #: ../share/ui/pattern-edit.glade:538
 msgid "Pitch"
+msgstr ""
+
+#: ../share/ui/advanced-tab.ui:33
+msgid ""
+"Format is how the data is stored in the actual document. If you use CMYK, "
+"then this will be the CMYK profile format, otherwise it will be sRGB.\n"
+"\n"
+"The actual format of the color is only important for non-CMYK uses if the "
+"svg is being used in another program or website that will use that data."
+msgstr ""
+
+#: ../share/ui/advanced-tab.ui:47
+#, fuzzy
+msgid "Interpolation"
+msgstr "Цел на отпечатване"
+
+#: ../share/ui/advanced-tab.ui:65
+msgid ""
+"Interpolation controls how the colors are painted or 'rendered'. This has no "
+"effect for solid paints, but will produce different results for Gradients, "
+"Blending Modes and Filter Effects."
 msgstr ""
 
 #: ../share/ui/align-and-distribute.ui:11
@@ -45784,7 +45685,7 @@ msgid ""
 "Type in the size or sizes of a page's margins or press the button on the left"
 msgstr ""
 
-#: ../share/ui/toolbar-page.ui:113 ../share/ui/toolbar-page.ui:227
+#: ../share/ui/toolbar-page.ui:113 ../share/ui/toolbar-page.ui:229
 #: ../share/extensions/guides_creator.inx:23
 msgid "Margins"
 msgstr "Полета"
@@ -45822,13 +45723,15 @@ msgstr "Изтрива страница"
 msgid "Objects stick to pages"
 msgstr "Обекти във водачи"
 
-#: ../share/ui/toolbar-page.ui:305
+#: ../share/ui/toolbar-page.ui:292
+#, fuzzy
+#| msgid "Page Bleed"
+msgid "Page Bleed:"
+msgstr "Обрязаност"
+
+#: ../share/ui/toolbar-page.ui:298
 msgid "e.g. 1.2mm 2mm"
 msgstr "напр: 1.2mm 2mm"
-
-#: ../share/ui/toolbar-page.ui:310
-msgid "Page Bleed"
-msgstr "Обрязаност"
 
 #: ../share/ui/toolbar-paintbucket.ui:23
 #, fuzzy
@@ -56391,6 +56294,326 @@ msgid "Percentage"
 msgstr "Проценти"
 
 #, fuzzy
+#~| msgid "Color Selector"
+#~ msgid "Recolor selection"
+#~ msgstr "Избиране на цветове"
+
+#
+# File: ../src/ui/tool/node.cpp, line: 607
+#, fuzzy
+#~ msgctxt "Status line hint"
+#~ msgid "Shift, Ctrl, Alt"
+#~ msgstr "Shift, Ctrl, Alt"
+
+#
+# File: ../src/ui/tool/node.cpp, line: 607
+#~ msgctxt "Status line hint"
+#~ msgid "Shift, Ctrl"
+#~ msgstr "Shift, Ctrl"
+
+#
+# File: ../src/ui/tool/node.cpp, line: 615
+#, fuzzy
+#~ msgctxt "Status line hint"
+#~ msgid "Ctrl, Alt"
+#~ msgstr "Ctrl, Alt"
+
+#~ msgid "<b>Ctrl</b>: snap angle"
+#~ msgstr "<b>Ctrl</b>: ъгълът прилепва"
+
+#~ msgid "<b>Alt</b>: lock spiral radius"
+#~ msgstr "<b>Alt</b>: заключва радиуса на спиралата"
+
+#, fuzzy
+#~| msgid "Gradient"
+#~ msgctxt "Variable font axis"
+#~ msgid "Grade"
+#~ msgstr "Преливка"
+
+#, fuzzy
+#~| msgid "100% (opaque)"
+#~ msgctxt "Variable font axis"
+#~ msgid "X opaque"
+#~ msgstr "100% (плътно)"
+
+#, fuzzy
+#~| msgid "100% (opaque)"
+#~ msgctxt "Variable font axis"
+#~ msgid "Y opaque"
+#~ msgstr "100% (плътно)"
+
+#, fuzzy
+#~| msgid "0 (transparent)"
+#~ msgctxt "Variable font axis"
+#~ msgid "X transparent"
+#~ msgstr "0 (прозрачно)"
+
+#, fuzzy
+#~| msgid "0 (transparent)"
+#~ msgctxt "Variable font axis"
+#~ msgid "Y transparent"
+#~ msgstr "0 (прозрачно)"
+
+#, fuzzy
+#~| msgid "0 (transparent)"
+#~ msgctxt "Variable font axis"
+#~ msgid "X transparent Chinese"
+#~ msgstr "0 (прозрачно)"
+
+#, fuzzy
+#~| msgid "0 (transparent)"
+#~ msgctxt "Variable font axis"
+#~ msgid "Y transparent Chinese"
+#~ msgstr "0 (прозрачно)"
+
+#, fuzzy
+#~ msgctxt "Variable font axis"
+#~ msgid "Lowercase height"
+#~ msgstr "Височина:"
+
+#, fuzzy
+#~ msgctxt "Variable font axis"
+#~ msgid "Uppercase height"
+#~ msgstr "Височина:"
+
+#, fuzzy
+#~ msgctxt "Variable font axis"
+#~ msgid "Ascender height"
+#~ msgstr "Прожекторна светлина"
+
+#, fuzzy
+#~ msgctxt "Variable font axis"
+#~ msgid "Descender depth"
+#~ msgstr "Генериране"
+
+#, fuzzy
+#~ msgctxt "Variable font axis"
+#~ msgid "Figure height"
+#~ msgstr "Височина:"
+
+#, fuzzy
+#~ msgctxt "Variable font axis"
+#~ msgid "Serif rise"
+#~ msgstr "Квадратен"
+
+#, fuzzy
+#~ msgctxt "Variable font axis"
+#~ msgid "Volume"
+#~ msgstr "Колони"
+
+#, fuzzy
+#~ msgctxt "Variable font axis"
+#~ msgid "Casual"
+#~ msgstr "Показване на пътеката"
+
+#, fuzzy
+#~ msgctxt "Variable font axis"
+#~ msgid "Cursive"
+#~ msgstr "Параметри"
+
+#, fuzzy
+#~| msgid "Fill"
+#~ msgctxt "Variable font axis"
+#~ msgid "Fill"
+#~ msgstr "Запълване"
+
+#, fuzzy
+#~ msgctxt "Variable font axis"
+#~ msgid "Monospace"
+#~ msgstr "Заменяне на шрифт"
+
+#, fuzzy
+#~ msgctxt "Variable font axis"
+#~ msgid "Element shape"
+#~ msgstr "Ниво"
+
+#, fuzzy
+#~| msgid "Reset grid"
+#~ msgctxt "Variable font axis"
+#~ msgid "Element grid"
+#~ msgstr "Нулиране на решетката"
+
+#, fuzzy
+#~| msgid "Height"
+#~ msgctxt "Variable font axis"
+#~ msgid "Height"
+#~ msgstr "Височина"
+
+#
+# File: ../share/extensions/grid_cartesian.inx, line: 38
+#, fuzzy
+#~| msgid "Y Axis"
+#~ msgctxt "Variable font axis"
+#~ msgid "Y-Axis"
+#~ msgstr "Ос Y"
+
+#, fuzzy
+#~ msgctxt "Variable font axis"
+#~ msgid "Vertical align"
+#~ msgstr "Вертикално разстояние:"
+
+#, fuzzy
+#~ msgctxt "Variable font axis"
+#~ msgid "Roundness"
+#~ msgstr "Заоблен"
+
+#, fuzzy
+#~| msgid "Ink Bleed"
+#~ msgctxt "Variable font axis"
+#~ msgid "Bleed"
+#~ msgstr "Разсипано мастило"
+
+#, fuzzy
+#~| msgid "lines"
+#~ msgctxt "Variable font axis"
+#~ msgid "Scanlines"
+#~ msgstr "линии"
+
+#, fuzzy
+#~| msgid "Morphology"
+#~ msgctxt "Variable font axis"
+#~ msgid "Morph"
+#~ msgstr "Морфология"
+
+#, fuzzy
+#~ msgctxt "Variable font axis"
+#~ msgid "Extrusion depth"
+#~ msgstr "Изтегляне"
+
+#, fuzzy
+#~ msgctxt "Variable font axis"
+#~ msgid "Edge highlight"
+#~ msgstr "Цвят на _активните:"
+
+#, fuzzy
+#~| msgid "User extensions:"
+#~ msgctxt "Variable font axis"
+#~ msgid "Hyper expansion"
+#~ msgstr "Потребителски добавки:"
+
+#, fuzzy
+#~ msgctxt "Variable font axis"
+#~ msgid "Informality"
+#~ msgstr "Трансформиране"
+
+#, fuzzy
+#~ msgctxt "Variable font axis"
+#~ msgid "Spacing"
+#~ msgstr "Разстояние:"
+
+#, fuzzy
+#~| msgid "Negative"
+#~ msgctxt "Variable font axis"
+#~ msgid "Negative space"
+#~ msgstr "Негативно"
+
+#, fuzzy
+#~| msgid "_Rotation"
+#~ msgctxt "Variable font axis"
+#~ msgid "X rotation"
+#~ msgstr "_Завъртане"
+
+#, fuzzy
+#~| msgid "_Rotation"
+#~ msgctxt "Variable font axis"
+#~ msgid "Y rotation"
+#~ msgstr "_Завъртане"
+
+#, fuzzy
+#~| msgid "Sharpen"
+#~ msgctxt "Variable font axis"
+#~ msgid "Sharpness"
+#~ msgstr "Изостряне"
+
+#, fuzzy
+#~| msgid "Optimize"
+#~ msgctxt "Variable font axis"
+#~ msgid "Optical size"
+#~ msgstr "Оптимизиране"
+
+#, fuzzy
+#~ msgctxt "Variable font axis"
+#~ msgid "Weight"
+#~ msgstr "Височина"
+
+#, fuzzy
+#~| msgid "Width"
+#~ msgctxt "Variable font axis"
+#~ msgid "Width"
+#~ msgstr "Ширина"
+
+#, fuzzy
+#~ msgctxt "Variable font axis"
+#~ msgid "Tabular width"
+#~ msgstr "Равна ширина"
+
+#, fuzzy
+#~| msgid "Guideline"
+#~ msgctxt "Variable font axis"
+#~ msgid "Underline"
+#~ msgstr "Водач"
+
+#, fuzzy
+#~| msgid "Shade"
+#~ msgctxt "Variable font axis"
+#~ msgid "Shadow"
+#~ msgstr "Сянка"
+
+#, fuzzy
+#~| msgid "Selection"
+#~ msgctxt "Variable font axis"
+#~ msgid "Reflection"
+#~ msgstr "Избраното"
+
+#, fuzzy
+#~| msgid "Outline"
+#~ msgctxt "Variable font axis"
+#~ msgid "Outline"
+#~ msgstr "Контур"
+
+#, fuzzy
+#~| msgid "Engraving"
+#~ msgctxt "Variable font axis"
+#~ msgid "Engrave"
+#~ msgstr "Гравиране"
+
+#, fuzzy
+#~| msgid "Emboss"
+#~ msgctxt "Variable font axis"
+#~ msgid "Emboss"
+#~ msgstr "Релеф"
+
+#, fuzzy
+#~ msgctxt "Variable font axis"
+#~ msgid "Relative X advance"
+#~ msgstr "_Относително движение"
+
+#, fuzzy
+#~ msgctxt "Variable font axis"
+#~ msgid "Relative Y advance"
+#~ msgstr "_Относително движение"
+
+#, fuzzy
+#~ msgctxt "Variable font axis"
+#~ msgid "Relative second"
+#~ msgstr "Спрямо:"
+
+#, fuzzy
+#~| msgid "_Rotation"
+#~ msgctxt "Variable font axis"
+#~ msgid "Rotation"
+#~ msgstr "_Завъртане"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Unicode variation"
+#~ msgstr "Варианти на Юникод"
+
+#, fuzzy
+#~ msgctxt "Variable font axis"
+#~ msgid "Feature variation"
+#~ msgstr "По-малко насищане"
+
+#, fuzzy
 #~ msgid "Line height"
 #~ msgstr "Височина:"
 
@@ -56663,12 +56886,6 @@ msgstr "Проценти"
 
 #~ msgid "Cycle node type"
 #~ msgstr "Променен е типа на възел"
-
-#~ msgid "Drag handle"
-#~ msgstr "Преместен е манипулатор"
-
-#~ msgid "Retract handle"
-#~ msgstr "Прибран е манипулатор"
 
 #~ msgid "Arrange connector network"
 #~ msgstr "Подреждане на мрежата от връзки"
@@ -57645,9 +57862,6 @@ msgstr "Проценти"
 
 #~ msgid "Show Handles"
 #~ msgstr "Показване на дръжките"
-
-#~ msgid "Insert node"
-#~ msgstr "Вмъкване на възел"
 
 #~ msgid "Join with segment"
 #~ msgstr "Свързване с отсечка"
@@ -58662,9 +58876,6 @@ msgstr "Проценти"
 #~ "Другите точки (центрове, начало на водачи, манипулатори на преливки и "
 #~ "т.н.) прилепват"
 
-#~ msgid "Snap an item's rotation center"
-#~ msgstr "Центровете на въртене на обектите прилепвт"
-
 #~ msgid "Snap text anchors and baselines"
 #~ msgstr "Текстовите котви и основните линии прилепват"
 
@@ -58672,11 +58883,6 @@ msgstr "Проценти"
 #~ msgstr ""
 #~ "<b>Ctrl</b>: щракнете за избиране в групи, влачете за хоризонтално/"
 #~ "вертикално преместване"
-
-#~ msgid "<b>Shift</b>: click to toggle select; drag for rubberband selection"
-#~ msgstr ""
-#~ "<b>Shift</b>: щракнете за превключване на избирането, влачете за избиране "
-#~ "с гумена лента"
 
 #, fuzzy
 #~ msgid ""

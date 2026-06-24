@@ -22,7 +22,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkscape\n"
 "Report-Msgid-Bugs-To: inkscape-translator@lists.inkscape.org\n"
-"POT-Creation-Date: 2026-06-15 01:26+0000\n"
+"POT-Creation-Date: 2026-06-22 01:27+0000\n"
 "PO-Revision-Date: 2025-12-15 02:55+0000\n"
 "Last-Translator: WimPum <n1v0x.5127e@gmail.com>\n"
 "Language-Team: Japanese <https://translate.inkscape.org/projects/inkscape/"
@@ -6963,7 +6963,7 @@ msgstr "キャンバスを反時計回りに回転"
 msgid "Reset Rotation"
 msgstr "回転を初期化"
 
-#: ../src/actions/actions-canvas-transform.cpp:322
+#: ../src/actions/actions-canvas-transform.cpp:322 ../src/ui/modifiers.cpp:126
 msgid "Reset canvas rotation"
 msgstr "キャンバスの回転を初期化"
 
@@ -9671,7 +9671,7 @@ msgctxt "Undo"
 msgid "Duplicate Page"
 msgstr "レイヤーの複製"
 
-#: ../src/actions/actions-pages.cpp:63 ../src/ui/tools/pages-tool.cpp:433
+#: ../src/actions/actions-pages.cpp:63 ../src/ui/tools/pages-tool.cpp:435
 #, fuzzy
 #| msgid "Delete Page"
 msgctxt "Undo"
@@ -10546,7 +10546,7 @@ msgstr "選択ツール"
 msgid "Select and transform objects"
 msgstr "選択ツール (オブジェクトを選択/移動/変形)"
 
-#: ../src/actions/actions-tools.cpp:283 ../src/ui/modifiers.cpp:157
+#: ../src/actions/actions-tools.cpp:283 ../src/ui/modifiers.cpp:203
 msgid "Node Tool"
 msgstr "ノードツール"
 
@@ -10578,7 +10578,7 @@ msgstr "円/弧ツール"
 msgid "Create circles, ellipses and arcs"
 msgstr "円/弧を作成"
 
-#: ../src/actions/actions-tools.cpp:288
+#: ../src/actions/actions-tools.cpp:288 ../src/ui/modifiers.cpp:210
 msgid "Star/Polygon Tool"
 msgstr "星型/多角形ツール"
 
@@ -10586,7 +10586,7 @@ msgstr "星型/多角形ツール"
 msgid "Create stars and polygons"
 msgstr "星形ツール (星形や多角形を作成)"
 
-#: ../src/actions/actions-tools.cpp:289 ../src/ui/modifiers.cpp:159
+#: ../src/actions/actions-tools.cpp:289 ../src/ui/modifiers.cpp:205
 msgid "3D Box Tool"
 msgstr "3D ボックスツール"
 
@@ -10594,7 +10594,7 @@ msgstr "3D ボックスツール"
 msgid "Create 3D Boxes"
 msgstr "3D ボックスを作成"
 
-#: ../src/actions/actions-tools.cpp:290
+#: ../src/actions/actions-tools.cpp:290 ../src/ui/modifiers.cpp:209
 msgid "Spiral Tool"
 msgstr "らせんツール"
 
@@ -10626,7 +10626,7 @@ msgstr "鉛筆ツール"
 msgid "Draw freehand lines"
 msgstr "鉛筆ツール (フリーハンド線を描く)"
 
-#: ../src/actions/actions-tools.cpp:295 ../src/ui/modifiers.cpp:160
+#: ../src/actions/actions-tools.cpp:295 ../src/ui/modifiers.cpp:206
 msgid "Calligraphy Tool"
 msgstr "カリグラフィツール"
 
@@ -10658,7 +10658,7 @@ msgstr "メッシュツール"
 msgid "Create and edit meshes"
 msgstr "メッシュを作成/編集"
 
-#: ../src/actions/actions-tools.cpp:300 ../src/ui/modifiers.cpp:161
+#: ../src/actions/actions-tools.cpp:300 ../src/ui/modifiers.cpp:207
 msgid "Dropper Tool"
 msgstr "スポイトツール"
 
@@ -10666,7 +10666,7 @@ msgstr "スポイトツール"
 msgid "Pick colors from image"
 msgstr "スポイトツール (画像から色を採取)"
 
-#: ../src/actions/actions-tools.cpp:301 ../src/ui/modifiers.cpp:162
+#: ../src/actions/actions-tools.cpp:301 ../src/ui/modifiers.cpp:208
 msgid "Paint Bucket Tool"
 msgstr "バケツ (塗りつぶし) ツール"
 
@@ -10674,7 +10674,7 @@ msgstr "バケツ (塗りつぶし) ツール"
 msgid "Fill bounded areas"
 msgstr "バケツツール (境界の中を塗りつぶす)"
 
-#: ../src/actions/actions-tools.cpp:303
+#: ../src/actions/actions-tools.cpp:303 ../src/ui/modifiers.cpp:211
 msgid "Tweak Tool"
 msgstr "微調整ツール"
 
@@ -11705,7 +11705,7 @@ msgstr "境界枠の中間点"
 msgid "Bounding box side midpoint"
 msgstr "境界枠辺の中間点"
 
-#: ../src/display/control/snap-indicator.cpp:47 ../src/ui/tool/node.cpp:1710
+#: ../src/display/control/snap-indicator.cpp:47 ../src/ui/tool/node.cpp:1745
 msgid "Smooth node"
 msgstr "スムーズノード"
 
@@ -12051,11 +12051,11 @@ msgstr "新規ドキュメント %d"
 msgid "Memory document %d"
 msgstr "メモリドキュメント %d"
 
-#: ../src/document.cpp:887
+#: ../src/document.cpp:888
 msgid "Memory document %1"
 msgstr "メモリドキュメント %1"
 
-#: ../src/document.cpp:1230
+#: ../src/document.cpp:1234
 #, c-format
 msgid "Unnamed document %d"
 msgstr "無題ドキュメント %d"
@@ -16247,7 +16247,7 @@ msgstr ""
 msgid "Saving document..."
 msgstr "ドキュメントを保存しています..."
 
-#: ../src/file.cpp:657 ../src/inkscape-application.cpp:798
+#: ../src/file.cpp:657 ../src/inkscape-application.cpp:795
 #, c-format
 msgid "Failed to load the requested file %s"
 msgstr "要求されたファイル %s の読み込みに失敗しました"
@@ -16596,59 +16596,59 @@ msgstr "壊れたリンクは実在するファイルへのポイントに変更
 
 #
 # File: ../src/inkscape-application.cpp, line: 526
-#: ../src/inkscape-application.cpp:625
+#: ../src/inkscape-application.cpp:622
 msgid "file1 [file2 [fileN]]"
 msgstr "ファイル1 [ファイル2 [ファイルN]]"
 
 #
 # File: ../src/inkscape-application.cpp, line: 527
-#: ../src/inkscape-application.cpp:626
+#: ../src/inkscape-application.cpp:623
 msgid "Process (or open) one or more files."
 msgstr "ひとつ以上のファイルを処理します (または開きます)。"
 
-#: ../src/inkscape-application.cpp:627
+#: ../src/inkscape-application.cpp:624
 msgid "Examples:"
 msgstr "例:"
 
 #
 # File: ../src/inkscape-application.cpp, line: 529
-#: ../src/inkscape-application.cpp:628
+#: ../src/inkscape-application.cpp:625
 msgid "Export input SVG (%1) to PDF (%2) format:"
 msgstr "SVG (%1) 入力を PDF (%2) 形式にエクスポート:"
 
 #
 # File: ../src/inkscape-application.cpp, line: 531
-#: ../src/inkscape-application.cpp:630
+#: ../src/inkscape-application.cpp:627
 msgid "Export input files (%1) to PNG format keeping original name (%2):"
 msgstr "入力ファイル (%1) を PNG 形式にもとの名前 (%2) のままエクスポート:"
 
 #
 # File: ../src/inkscape-application.cpp, line: 533
-#: ../src/inkscape-application.cpp:632
+#: ../src/inkscape-application.cpp:629
 msgid "See %1 and %2 for more details."
 msgstr "%1 を参照し、詳しくは %2 を参照してください。"
 
-#: ../src/inkscape-application.cpp:636
+#: ../src/inkscape-application.cpp:633
 msgid "Print Inkscape version"
 msgstr "Inkscape のバージョンを表示"
 
-#: ../src/inkscape-application.cpp:637
+#: ../src/inkscape-application.cpp:634
 msgid "Print debugging information"
 msgstr "デバッグ情報を表示"
 
-#: ../src/inkscape-application.cpp:638
+#: ../src/inkscape-application.cpp:635
 msgid "Print system data directory"
 msgstr "システムデータディレクトリを表示"
 
-#: ../src/inkscape-application.cpp:639
+#: ../src/inkscape-application.cpp:636
 msgid "Print user data directory"
 msgstr "ユーザーディレクトリを表示"
 
-#: ../src/inkscape-application.cpp:640
+#: ../src/inkscape-application.cpp:637
 msgid "List all available input file extensions"
 msgstr "利用可能な入力ファイル拡張子をすべて一覧表示"
 
-#: ../src/inkscape-application.cpp:641
+#: ../src/inkscape-application.cpp:638
 msgid ""
 "Create a unique instance of Inkscape with the application ID "
 "'org.inkscape.Inkscape.TAG'"
@@ -16656,37 +16656,37 @@ msgstr ""
 "アプリケーション ID 'org.inkscape.Inkscape.TAG' を使用して Inkscape の一意の"
 "インスタンスを作成します。"
 
-#: ../src/inkscape-application.cpp:642
+#: ../src/inkscape-application.cpp:639
 #, fuzzy
 #| msgid "Don't show any arrows"
 msgid "Don't load any extensions"
 msgstr "矢印を表示しない"
 
-#: ../src/inkscape-application.cpp:645
+#: ../src/inkscape-application.cpp:642
 msgid "File import"
 msgstr "ファイルをインポート"
 
 #
 # File: ../src/inkscape-application.cpp, line: 541
-#: ../src/inkscape-application.cpp:646
+#: ../src/inkscape-application.cpp:643
 msgid "Read input file from standard input (stdin)"
 msgstr "入力ファイルを標準入力 (stdin) から読み込む"
 
-#: ../src/inkscape-application.cpp:647
+#: ../src/inkscape-application.cpp:644
 msgid "Page numbers to import from multi-page document, i.e. PDF"
 msgstr "複数ページからなるドキュメント (PDF) からインポートするページ番号"
 
-#: ../src/inkscape-application.cpp:647
+#: ../src/inkscape-application.cpp:644
 msgid "PAGE[,PAGE]"
 msgstr "PAGE[,PAGE]"
 
 #
 # File: ../src/inkscape-application.cpp, line: 495
-#: ../src/inkscape-application.cpp:648
+#: ../src/inkscape-application.cpp:645
 msgid "Use poppler when importing via commandline"
 msgstr "コマンドラインからのインポート時に poppler を使用"
 
-#: ../src/inkscape-application.cpp:649
+#: ../src/inkscape-application.cpp:646
 msgid ""
 "How fonts are parsed in the internal PDF importer [draw-missing|draw-all|"
 "delete-missing|delete-all|substitute|keep]"
@@ -16694,23 +16694,23 @@ msgstr ""
 "内部PDFインポーターでのフォントの解析方法 [draw-missing|draw-all|delete-"
 "missing|delete-all|substitute|keep]"
 
-#: ../src/inkscape-application.cpp:649
+#: ../src/inkscape-application.cpp:646
 msgid "STRATEGY"
 msgstr "方法"
 
-#: ../src/inkscape-application.cpp:650
+#: ../src/inkscape-application.cpp:647
 #, fuzzy
 #| msgid "Convert all guides to Gimp guides."
 msgid "Convert all colors to sRGB on import"
 msgstr "すべてのガイドを Gimp のガイドへ変換します。"
 
-#: ../src/inkscape-application.cpp:651
+#: ../src/inkscape-application.cpp:648
 msgid "How SVG groups are created from the PDF [xobject|layer]"
 msgstr ""
 
 #
 # File: ../src/inkscape-application.cpp, line: 544
-#: ../src/inkscape-application.cpp:652
+#: ../src/inkscape-application.cpp:649
 msgid ""
 "Method used to convert pre-0.92 document dpi, if needed: [none|scale-viewbox|"
 "scale-document]"
@@ -16718,21 +16718,21 @@ msgstr ""
 "必要に応じて 0.92 以前のドキュメント DPI の変換に使用する方式: [none|scale-"
 "viewbox|scale-document]"
 
-#: ../src/inkscape-application.cpp:652
+#: ../src/inkscape-application.cpp:649
 msgid "METHOD"
 msgstr "方法"
 
 #
 # File: ../src/inkscape-application.cpp, line: 545
-#: ../src/inkscape-application.cpp:653
+#: ../src/inkscape-application.cpp:650
 msgid "Do not fix pre-0.92 document's text baseline spacing on opening"
 msgstr "開くときに 0.92 以前のドキュメントのベースライン間隔を修正しない"
 
-#: ../src/inkscape-application.cpp:656
+#: ../src/inkscape-application.cpp:653
 msgid "File export"
 msgstr "ファイルエクスポート"
 
-#: ../src/inkscape-application.cpp:657
+#: ../src/inkscape-application.cpp:654
 msgid ""
 "Output file name (defaults to input filename; file type is guessed from "
 "extension if present; use '-' to write to stdout)"
@@ -16740,11 +16740,11 @@ msgstr ""
 "出力ファイル名 (デフォルトでは入力ファイル名。ファイル形式は拡張子があればそ"
 "れで判断します。標準出力に書き込むには '-' を使用します。)"
 
-#: ../src/inkscape-application.cpp:657 ../src/inkscape-application.cpp:715
+#: ../src/inkscape-application.cpp:654 ../src/inkscape-application.cpp:712
 msgid "FILENAME"
 msgstr "FILENAME"
 
-#: ../src/inkscape-application.cpp:658
+#: ../src/inkscape-application.cpp:655
 msgid ""
 "Overwrite input file (otherwise add '_out' suffix if type doesn't change)"
 msgstr ""
@@ -16752,147 +16752,147 @@ msgstr ""
 "クスに追加)"
 
 #
-#: ../src/inkscape-application.cpp:659
+#: ../src/inkscape-application.cpp:656
 msgid "File type(s) to export: [svg,png,ps,eps,pdf,emf,wmf,xaml]"
 msgstr "エクスポートするファイルタイプ: [svg,png,ps,eps,pdf,emf,wmf,xaml]"
 
-#: ../src/inkscape-application.cpp:659
+#: ../src/inkscape-application.cpp:656
 msgid "TYPE[,TYPE]*"
 msgstr "TYPE[,TYPE]*"
 
-#: ../src/inkscape-application.cpp:660
+#: ../src/inkscape-application.cpp:657
 msgid "Extension ID to use for exporting"
 msgstr "エクスポートに使用するエクステンション ID"
 
-#: ../src/inkscape-application.cpp:660
+#: ../src/inkscape-application.cpp:657
 msgid "EXTENSION-ID"
 msgstr "EXTENSION-ID"
 
-#: ../src/inkscape-application.cpp:663
+#: ../src/inkscape-application.cpp:660
 msgid "Export geometry"
 msgstr "位置情報をエクスポート"
 
-#: ../src/inkscape-application.cpp:664
+#: ../src/inkscape-application.cpp:661
 msgid "Area to export is page"
 msgstr "エクスポートする領域はページ全体"
 
-#: ../src/inkscape-application.cpp:665
+#: ../src/inkscape-application.cpp:662
 msgid "Area to export is whole drawing (ignoring page size)"
 msgstr "エクスポートする領域は描画全体 (ページサイズは無視)"
 
 #
 # File: ../src/inkscape-application.cpp, line: 557
-#: ../src/inkscape-application.cpp:666
+#: ../src/inkscape-application.cpp:663
 msgid "Area to export in SVG user units"
 msgstr "SVG ユーザーの単位でエクスポートする領域"
 
-#: ../src/inkscape-application.cpp:666
+#: ../src/inkscape-application.cpp:663
 msgid "x0:y0:x1:y1"
 msgstr "x0:y0:x1:y1"
 
-#: ../src/inkscape-application.cpp:667
+#: ../src/inkscape-application.cpp:664
 msgid "Snap the bitmap export area outwards to the nearest integer values"
 msgstr "エクスポート領域外のビットマップを一番近い整数値にスナップ"
 
-#: ../src/inkscape-application.cpp:668
+#: ../src/inkscape-application.cpp:665
 msgid "Resolution for bitmaps and rasterized filters; default is 96"
 msgstr "ビットマップおよびフィルターのラスタライズの解像度 (デフォルトは 96)"
 
-#: ../src/inkscape-application.cpp:668 ../src/ui/widget/export-lists.cpp:170
+#: ../src/inkscape-application.cpp:665 ../src/ui/widget/export-lists.cpp:170
 #: ../src/ui/widget/rendering-options.cpp:32
 #: ../share/ui/dialog-export.glade:356 ../share/extensions/layer2png.inx:12
 msgid "DPI"
 msgstr "DPI"
 
-#: ../src/inkscape-application.cpp:669
+#: ../src/inkscape-application.cpp:666
 msgid "Bitmap width in pixels (overrides --export-dpi)"
 msgstr "ビットマップ幅をピクセル値で (--export-dpi を上書き)"
 
-#: ../src/inkscape-application.cpp:669
+#: ../src/inkscape-application.cpp:666
 msgid "WIDTH"
 msgstr "幅"
 
-#: ../src/inkscape-application.cpp:670
+#: ../src/inkscape-application.cpp:667
 msgid "Bitmap height in pixels (overrides --export-dpi)"
 msgstr "ビットマップ高さをピクセル値で (--export-dpi を上書き)"
 
-#: ../src/inkscape-application.cpp:670
+#: ../src/inkscape-application.cpp:667
 msgid "HEIGHT"
 msgstr "高さ"
 
-#: ../src/inkscape-application.cpp:671
+#: ../src/inkscape-application.cpp:668
 msgid "Margin around export area: units of page size for SVG, mm for PS/PDF"
 msgstr ""
 "エクスポート領域の周囲のマージン: SVG ではページサイズの単位、PS/PDF では mm"
 
-#: ../src/inkscape-application.cpp:671
+#: ../src/inkscape-application.cpp:668
 msgid "MARGIN"
 msgstr "MARGIN"
 
-#: ../src/inkscape-application.cpp:674
+#: ../src/inkscape-application.cpp:671
 msgid "Export options"
 msgstr "オプションをエクスポート"
 
-#: ../src/inkscape-application.cpp:675
+#: ../src/inkscape-application.cpp:672
 msgid "Page number to export"
 msgstr "エクスポートするページ番号"
 
-#: ../src/inkscape-application.cpp:675
+#: ../src/inkscape-application.cpp:672
 msgid "all|n[,a-b]"
 msgstr "all|n[,a-b]"
 
-#: ../src/inkscape-application.cpp:676
+#: ../src/inkscape-application.cpp:673
 msgid "ID(s) of object(s) to export"
 msgstr "エクスポートするオブジェクトの ID"
 
-#: ../src/inkscape-application.cpp:676
+#: ../src/inkscape-application.cpp:673
 msgid "OBJECT-ID[;OBJECT-ID]*"
 msgstr "OBJECT-ID[;OBJECT-ID]*"
 
-#: ../src/inkscape-application.cpp:677
+#: ../src/inkscape-application.cpp:674
 msgid "Hide all objects except object with ID selected by export-id"
 msgstr "export-id で選択した ID のオブジェクト以外すべてのオブジェクトを非表示"
 
 #
 # File: ../src/inkscape-application.cpp, line: 568
-#: ../src/inkscape-application.cpp:678
+#: ../src/inkscape-application.cpp:675
 msgid "Remove Inkscape-specific SVG attributes/properties"
 msgstr "Inkscape 独自の属性/プロパティを削除"
 
 #
 # File: ../src/inkscape-application.cpp, line: 569
-#: ../src/inkscape-application.cpp:679
+#: ../src/inkscape-application.cpp:676
 msgid "Postscript level (2 or 3); default is 3"
 msgstr "Postscript レベル (2 または 3)、デフォルトは 3"
 
-#: ../src/inkscape-application.cpp:679 ../src/inkscape-application.cpp:691
-#: ../src/inkscape-application.cpp:693
+#: ../src/inkscape-application.cpp:676 ../src/inkscape-application.cpp:688
+#: ../src/inkscape-application.cpp:690
 msgid "LEVEL"
 msgstr "LEVEL"
 
-#: ../src/inkscape-application.cpp:680
+#: ../src/inkscape-application.cpp:677
 msgid "PDF version (1.4 or 1.5); default is 1.5"
 msgstr "PDF バージョン (1.4 or 1.5); デフォルトは 1.5"
 
-#: ../src/inkscape-application.cpp:680
+#: ../src/inkscape-application.cpp:677
 msgid "VERSION"
 msgstr "VERSION"
 
-#: ../src/inkscape-application.cpp:681
+#: ../src/inkscape-application.cpp:678
 msgid "Convert text to paths (PS/EPS/PDF/SVG)"
 msgstr "テキストをパスに変換 (PS/EPS/PDF/SVG)"
 
-#: ../src/inkscape-application.cpp:682
+#: ../src/inkscape-application.cpp:679
 msgid "Export text separately to LaTeX file (PS/EPS/PDF)"
 msgstr "テキストを別々のLaTeXファイル (PS/EPS/PDF) にエクスポート"
 
-#: ../src/inkscape-application.cpp:683
+#: ../src/inkscape-application.cpp:680
 msgid "Render objects without filters instead of rasterizing (PS/EPS/PDF)"
 msgstr ""
 "ラスタライズの代わりにフィルターされたオブジェクトをフィルターなしでレンダリ"
 "ング (PS, EPS, PDF)"
 
-#: ../src/inkscape-application.cpp:684
+#: ../src/inkscape-application.cpp:681
 msgid ""
 "Use stored filename and DPI hints when exporting object selected by --export-"
 "id"
@@ -16900,25 +16900,25 @@ msgstr ""
 "--export-id で選択したオブジェクトのエクスポートするとき、保存されているファ"
 "イル名と DPI ヒントを使用"
 
-#: ../src/inkscape-application.cpp:685
+#: ../src/inkscape-application.cpp:682
 msgid "Background color for exported bitmaps (any SVG color string)"
 msgstr ""
 "エクスポートしたビットマップの背景色 (SVG でサポートされるカラー文字列)"
 
-#: ../src/inkscape-application.cpp:685
+#: ../src/inkscape-application.cpp:682
 msgid "COLOR"
 msgstr "色"
 
-#: ../src/inkscape-application.cpp:687
+#: ../src/inkscape-application.cpp:684
 msgid "Background opacity for exported bitmaps (0.0 to 1.0, or 1 to 255)"
 msgstr ""
 "エクスポートしたビットマップの不透明度 (0.0 から 1.0、または 1 から 255)"
 
-#: ../src/inkscape-application.cpp:687
+#: ../src/inkscape-application.cpp:684
 msgid "VALUE"
 msgstr "値"
 
-#: ../src/inkscape-application.cpp:688
+#: ../src/inkscape-application.cpp:685
 msgid ""
 "Color mode (bit depth and color type) for exported bitmaps (Gray_1/Gray_2/"
 "Gray_4/Gray_8/Gray_16/RGB_8/RGB_16/GrayAlpha_8/GrayAlpha_16/RGBA_8/RGBA_16)"
@@ -16927,27 +16927,27 @@ msgstr ""
 "RGB_16/GrayAlpha_8/GrayAlpha_16/RGBA_8/RGBA_16) のカラーモード (bit depth "
 "and color type)"
 
-#: ../src/inkscape-application.cpp:688
+#: ../src/inkscape-application.cpp:685
 msgid "COLOR-MODE"
 msgstr "カラーモード"
 
-#: ../src/inkscape-application.cpp:689
+#: ../src/inkscape-application.cpp:686
 msgid "Force dithering or disables it"
 msgstr "ディザリングを強制、または無効にします"
 
 #
 # File: ../src/inkscape-application.cpp, line: 569
-#: ../src/inkscape-application.cpp:691
+#: ../src/inkscape-application.cpp:688
 msgid "Compression level for PNG export (0 to 9); default is 6"
 msgstr "PNG エクスポートの圧縮レベル (0 〜 9): デフォルトは6"
 
 #
 # File: ../src/inkscape-application.cpp, line: 569
-#: ../src/inkscape-application.cpp:693
+#: ../src/inkscape-application.cpp:690
 msgid "Antialias level for PNG export (0 to 3); default is 2"
 msgstr "PNG エクスポートのアンチエイリアスレベル (0 〜3); デフォルトは 2"
 
-#: ../src/inkscape-application.cpp:694
+#: ../src/inkscape-application.cpp:691
 #, fuzzy
 #| msgid "Create directory, if it does not exists"
 msgid "Attempt to make the export directory if it doesn't exist."
@@ -16955,39 +16955,39 @@ msgstr "ディレクトリがないときに作成する"
 
 #
 # File: ../src/inkscape-application.cpp, line: 579
-#: ../src/inkscape-application.cpp:697
+#: ../src/inkscape-application.cpp:694
 msgid "Query object/document geometry"
 msgstr "オブジェクト/ドキュメントの位置情報を問合せ"
 
-#: ../src/inkscape-application.cpp:698
+#: ../src/inkscape-application.cpp:695
 msgid "ID(s) of object(s) to be queried"
 msgstr "問い合わせるオブジェクトの ID"
 
-#: ../src/inkscape-application.cpp:698 ../src/inkscape-application.cpp:709
+#: ../src/inkscape-application.cpp:695 ../src/inkscape-application.cpp:706
 msgid "OBJECT-ID[,OBJECT-ID]*"
 msgstr "OBJECT-ID[,OBJECT-ID]*"
 
-#: ../src/inkscape-application.cpp:699
+#: ../src/inkscape-application.cpp:696
 msgid "Print bounding boxes of all objects"
 msgstr "すべてのオブジェクトの境界枠を表示"
 
-#: ../src/inkscape-application.cpp:700
+#: ../src/inkscape-application.cpp:697
 msgid "X coordinate of drawing or object (if specified by --query-id)"
 msgstr "描画またはオブジェクトの X 座標 (--query-id で指定されている場合)"
 
-#: ../src/inkscape-application.cpp:701
+#: ../src/inkscape-application.cpp:698
 msgid "Y coordinate of drawing or object (if specified by --query-id)"
 msgstr "描画またはオブジェクトの Y 座標 (--query-id で指定されている場合)"
 
-#: ../src/inkscape-application.cpp:702
+#: ../src/inkscape-application.cpp:699
 msgid "Width of drawing or object (if specified by --query-id)"
 msgstr "描画またはオブジェクトの幅 (--query-id で指定されている場合)"
 
-#: ../src/inkscape-application.cpp:703
+#: ../src/inkscape-application.cpp:700
 msgid "Height of drawing or object (if specified by --query-id)"
 msgstr "描画またはオブジェクトの高さ (--query-id で指定されている場合)"
 
-#: ../src/inkscape-application.cpp:704
+#: ../src/inkscape-application.cpp:701
 #, fuzzy
 #| msgid "Number of rows in new mesh"
 msgid "Number of pages in the opened file."
@@ -16995,68 +16995,68 @@ msgstr "新規メッシュ内の行数"
 
 #
 # File: ../src/inkscape-application.cpp, line: 588
-#: ../src/inkscape-application.cpp:707
+#: ../src/inkscape-application.cpp:704
 msgid "Advanced file processing"
 msgstr "高度なファイル処理"
 
-#: ../src/inkscape-application.cpp:708
+#: ../src/inkscape-application.cpp:705
 msgid "Remove unused definitions from the <defs> section(s) of document"
 msgstr "未使用の定義をドキュメントの <defs> セクションから削除"
 
 #
 # File: ../src/inkscape-application.cpp, line: 590
-#: ../src/inkscape-application.cpp:709
+#: ../src/inkscape-application.cpp:706
 msgid "Select objects: comma-separated list of IDs"
 msgstr "オブジェクトを選択: カンマ区切りの ID のリスト"
 
 #
 # File: ../src/inkscape-application.cpp, line: 594
-#: ../src/inkscape-application.cpp:713
+#: ../src/inkscape-application.cpp:710
 msgid "List of actions (with optional arguments) to execute"
 msgstr "実行する操作 (オプション引数も) の一覧"
 
-#: ../src/inkscape-application.cpp:713
+#: ../src/inkscape-application.cpp:710
 msgid "ACTION(:ARG)[;ACTION(:ARG)]*"
 msgstr "ACTION(:ARG)[;ACTION(:ARG)]*"
 
-#: ../src/inkscape-application.cpp:714
+#: ../src/inkscape-application.cpp:711
 msgid "List all available actions"
 msgstr "利用可能な操作をすべて一覧表示"
 
-#: ../src/inkscape-application.cpp:715
+#: ../src/inkscape-application.cpp:712
 msgid "Use a file to input actions list"
 msgstr "アクションリストの入力にファイルを使用"
 
-#: ../src/inkscape-application.cpp:718
+#: ../src/inkscape-application.cpp:715
 #: ../src/ui/dialog/inkscape-preferences.cpp:1576
 msgid "Interface"
 msgstr "インターフェイス"
 
 #
 # File: ../src/inkscape-application.cpp, line: 605
-#: ../src/inkscape-application.cpp:719
+#: ../src/inkscape-application.cpp:716
 msgid "With graphical user interface (required by some actions)"
 msgstr "グラフィカルユーザーインタフェースを使用 (一部操作で必要)"
 
 #
 # File: ../src/inkscape-application.cpp, line: 606
-#: ../src/inkscape-application.cpp:720
+#: ../src/inkscape-application.cpp:717
 msgid "Close GUI after executing all actions"
 msgstr "すべての操作を実行後に GUI を閉じる"
 
-#: ../src/inkscape-application.cpp:722
+#: ../src/inkscape-application.cpp:719
 msgid "Start Inkscape in interactive shell mode"
 msgstr "Inkscape をインタラクティブシェルモードで起動"
 
-#: ../src/inkscape-application.cpp:723
+#: ../src/inkscape-application.cpp:720
 msgid "Use active window from commandline"
 msgstr "アクティブウィンドウをコマンドラインから使用"
 
-#: ../src/inkscape-application.cpp:1957 ../src/inkscape-application.cpp:1962
+#: ../src/inkscape-application.cpp:1954 ../src/inkscape-application.cpp:1959
 msgid "(No preferences)"
 msgstr "(設定なし)"
 
-#: ../src/inkscape-application.cpp:1978
+#: ../src/inkscape-application.cpp:1975
 #, c-format
 msgid "%s..."
 msgstr "%s..."
@@ -17134,15 +17134,15 @@ msgstr "エラー"
 msgid "No (valid) files to open."
 msgstr "開けるファイルがありません。"
 
-#: ../src/libnrtype/font-factory.cpp:502
+#: ../src/libnrtype/font-factory.cpp:497
 msgid "Ignoring font without family that will crash Pango"
 msgstr "Pango をクラッシュさせる、ファミリのないフォントを無視します"
 
-#: ../src/libnrtype/font-lister.cpp:158
+#: ../src/libnrtype/font-lister.cpp:159
 msgid "All Fonts"
 msgstr "すべてのフォント"
 
-#: ../src/libnrtype/font-lister.cpp:161
+#: ../src/libnrtype/font-lister.cpp:162
 msgid "Fonts "
 msgstr "フォント"
 
@@ -22034,7 +22034,7 @@ msgid "Linked Flowed Text"
 msgstr "リンク付き流し込みテキスト"
 
 #: ../src/object/sp-flowtext.cpp:296 ../src/object/sp-text.cpp:362
-#: ../src/ui/tools/text-tool.cpp:1590
+#: ../src/ui/tools/text-tool.cpp:1592
 msgid " [truncated]"
 msgstr " [溢れあり]"
 
@@ -22406,54 +22406,54 @@ msgstr "パスの方向を逆に"
 msgid "<b>No paths</b> to reverse in the selection."
 msgstr "選択された中に、向きを逆にする<b>パスがありません</b>。"
 
-#: ../src/path/path-boolop.cpp:48
+#: ../src/path/path-object-set.cpp:40
 #, fuzzy
 #| msgid "Union"
 msgctxt "Undo"
 msgid "Union"
 msgstr "統合"
 
-#: ../src/path/path-boolop.cpp:53
+#: ../src/path/path-object-set.cpp:45
 #, fuzzy
 #| msgid "Intersection"
 msgctxt "Undo"
 msgid "Intersection"
 msgstr "交差"
 
-#: ../src/path/path-boolop.cpp:58
+#: ../src/path/path-object-set.cpp:50
 #, fuzzy
 #| msgid "Difference"
 msgctxt "Undo"
 msgid "Difference"
 msgstr "差分"
 
-#: ../src/path/path-boolop.cpp:63
+#: ../src/path/path-object-set.cpp:55
 #, fuzzy
 #| msgid "Exclusion"
 msgctxt "Undo"
 msgid "Exclusion"
 msgstr "排他"
 
-#: ../src/path/path-boolop.cpp:68
+#: ../src/path/path-object-set.cpp:60
 #, fuzzy
 #| msgid "Division"
 msgctxt "Undo"
 msgid "Division"
 msgstr "分割"
 
-#: ../src/path/path-boolop.cpp:73
+#: ../src/path/path-object-set.cpp:65
 #, fuzzy
 #| msgid "Cut path"
 msgctxt "Undo"
 msgid "Cut path"
 msgstr "パスをカット"
 
-#: ../src/path/path-boolop.cpp:364
+#: ../src/path/path-object-set.cpp:97
 msgid "Select <b>at least 1 path</b> to perform a boolean union."
 msgstr ""
 "ブーリアン統合を行うための<b>少なくとも 1 個のパス</b>を選択してください。"
 
-#: ../src/path/path-boolop.cpp:370
+#: ../src/path/path-object-set.cpp:103
 msgid ""
 "Select <b>at least 2 paths</b> to perform an intersection or symmetric "
 "difference."
@@ -22461,45 +22461,45 @@ msgstr ""
 "交差または対称差を実施するための<b>少なくとも 2 個のパス</b>を選択してくださ"
 "い。"
 
-#: ../src/path/path-boolop.cpp:377
+#: ../src/path/path-object-set.cpp:110
 msgid ""
 "Select <b>exactly 2 paths</b> to perform difference, division, or path cut."
 msgstr ""
 "差分、分割、またはパスのカット操作を行うための <b>2 個だけのパス</b>を選択し"
 "てください。"
 
-#: ../src/path/path-object-set.cpp:34
+#: ../src/path/path-object-set.cpp:569
 msgid "Select <b>stroked path(s)</b> to convert stroke to path."
 msgstr "パスに変換する<b>ストロークパス</b>を選択してください。"
 
-#: ../src/path/path-object-set.cpp:65
+#: ../src/path/path-object-set.cpp:600
 msgid "<b>No stroked paths</b> in the selection."
 msgstr "選択オブジェクト内に<b>ストロークパスがありません</b>。"
 
-#: ../src/path/path-object-set.cpp:69
+#: ../src/path/path-object-set.cpp:604
 #, fuzzy
 #| msgid "Convert stroke to path"
 msgctxt "Undo"
 msgid "Convert stroke to path"
 msgstr "ストロークをパスに変換"
 
-#: ../src/path/path-object-set.cpp:81
+#: ../src/path/path-object-set.cpp:616
 msgid "Select <b>path(s)</b> to simplify."
 msgstr "簡略化する<b>パス</b>を選択してください。"
 
-#: ../src/path/path-object-set.cpp:129
+#: ../src/path/path-object-set.cpp:664
 #, fuzzy
 #| msgid "Simplify"
 msgctxt "Undo"
 msgid "Simplify"
 msgstr "簡略化"
 
-#: ../src/path/path-object-set.cpp:135
+#: ../src/path/path-object-set.cpp:670
 #, c-format
 msgid "<b>%d</b> paths simplified."
 msgstr "<b>%d</b> 個のパスを簡略化しました。"
 
-#: ../src/path/path-object-set.cpp:137
+#: ../src/path/path-object-set.cpp:672
 msgid "<b>No paths</b> to simplify in the selection."
 msgstr "選択オブジェクトに簡略化する<b>パスがありません</b>。"
 
@@ -22801,7 +22801,7 @@ msgstr "RDF のライセンス部の XML フラグメント"
 msgid "<b>Nothing</b> was deleted."
 msgstr "<b>何も</b>削除されませんでした。"
 
-#: ../src/selection-chemistry.cpp:380 ../src/ui/tools/text-tool.cpp:915
+#: ../src/selection-chemistry.cpp:380 ../src/ui/tools/text-tool.cpp:917
 #, fuzzy
 #| msgid "Delete"
 msgctxt "Undo"
@@ -23697,7 +23697,7 @@ msgstr "流し込みテキストを変換するには<b>可視状態</b>でな�
 msgid "<b>No flowed text(s)</b> to convert in the selection."
 msgstr "選択オブジェクトの中に変換する<b>流し込みテキストがありません</b>。"
 
-#: ../src/text-editing.cpp:38
+#: ../src/text-editing.cpp:40
 msgid "You cannot edit <b>cloned character data</b>."
 msgstr "<b>クローンされた文字データ</b>は編集できません。"
 
@@ -24129,7 +24129,7 @@ msgstr ""
 msgid "No items found"
 msgstr "項目が見つかりません"
 
-#: ../src/ui/dialog/attrdialog.cpp:130 ../src/ui/tools/text-tool.cpp:1810
+#: ../src/ui/dialog/attrdialog.cpp:130 ../src/ui/tools/text-tool.cpp:1812
 #, fuzzy
 #| msgid "Type text"
 msgctxt "Undo"
@@ -25018,7 +25018,7 @@ msgstr "カラーをピン止め"
 msgid "Convert"
 msgstr "変換"
 
-#: ../src/ui/dialog/color-item.cpp:425 ../src/ui/dialog/fill-and-stroke.cpp:224
+#: ../src/ui/dialog/color-item.cpp:425 ../src/ui/dialog/fill-and-stroke.cpp:215
 #: ../src/ui/widget/paint-attribute.cpp:227
 #, fuzzy
 #| msgid "Delete swatch"
@@ -26178,32 +26178,33 @@ msgctxt "take-input"
 msgid "..."
 msgstr "…"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:56
+#: ../src/ui/dialog/fill-and-stroke.cpp:57
 msgid "_Fill"
 msgstr "フィル(_F)"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:57
+#: ../src/ui/dialog/fill-and-stroke.cpp:58
 msgid "Stroke _paint"
 msgstr "ストロークの塗り(_P)"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:58
+#: ../src/ui/dialog/fill-and-stroke.cpp:59
 msgid "Stroke st_yle"
 msgstr "ストロークのスタイル(_Y)"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:94
-#: ../src/ui/widget/paint-selector.cpp:207
+#: ../src/ui/dialog/fill-and-stroke.cpp:60
+#, fuzzy
+#| msgid "Advanced"
+msgid "Ad_vanced"
+msgstr "上級者用"
+
+#: ../src/ui/dialog/fill-and-stroke.cpp:96
+#: ../src/ui/widget/paint-selector.cpp:207 ../share/ui/advanced-tab.ui:79
+#: ../share/ui/advanced-tab.ui:80
 #, fuzzy
 #| msgid "Color Selector"
 msgid "Recolor Selection"
 msgstr "カラー選択"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:98
-#, fuzzy
-#| msgid "Color Selector"
-msgid "Recolor selection"
-msgstr "カラー選択"
-
-#: ../src/ui/dialog/fill-and-stroke.cpp:123
+#: ../src/ui/dialog/fill-and-stroke.cpp:114
 #: ../src/ui/widget/paint-attribute.cpp:393
 #: ../src/ui/widget/paint-attribute.cpp:405
 #, fuzzy
@@ -26212,7 +26213,7 @@ msgctxt "Undo"
 msgid "Set pattern on fill"
 msgstr "フィルのパターン設定"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:123
+#: ../src/ui/dialog/fill-and-stroke.cpp:114
 #: ../src/ui/widget/paint-attribute.cpp:393
 #: ../src/ui/widget/paint-attribute.cpp:405
 #, fuzzy
@@ -26221,21 +26222,21 @@ msgctxt "Undo"
 msgid "Set pattern on stroke"
 msgstr "ストロークのパターンの設定"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:138
+#: ../src/ui/dialog/fill-and-stroke.cpp:129
 #, fuzzy
 #| msgid "Set mesh on fill"
 msgctxt "Undo"
 msgid "Set hatch on fill"
 msgstr "フィルにメッシュを設定"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:138
+#: ../src/ui/dialog/fill-and-stroke.cpp:129
 #, fuzzy
 #| msgid "Set mesh on stroke"
 msgctxt "Undo"
 msgid "Set hatch on stroke"
 msgstr "ストロークにメッシュを設定"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:154
+#: ../src/ui/dialog/fill-and-stroke.cpp:145
 #: ../src/ui/widget/paint-attribute.cpp:417
 #, fuzzy
 #| msgid "Set gradient on fill"
@@ -26243,7 +26244,7 @@ msgctxt "Undo"
 msgid "Set gradient on fill"
 msgstr "フィルのグラデーション設定"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:154
+#: ../src/ui/dialog/fill-and-stroke.cpp:145
 #: ../src/ui/widget/paint-attribute.cpp:417
 #, fuzzy
 #| msgid "Set gradient on stroke"
@@ -26251,7 +26252,7 @@ msgctxt "Undo"
 msgid "Set gradient on stroke"
 msgstr "ストロークのグラデーションの設定"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:171
+#: ../src/ui/dialog/fill-and-stroke.cpp:162
 #: ../src/ui/widget/paint-attribute.cpp:429
 #, fuzzy
 #| msgid "Set mesh on fill"
@@ -26259,7 +26260,7 @@ msgctxt "Undo"
 msgid "Set mesh on fill"
 msgstr "フィルにメッシュを設定"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:171
+#: ../src/ui/dialog/fill-and-stroke.cpp:162
 #: ../src/ui/widget/paint-attribute.cpp:429
 #, fuzzy
 #| msgid "Set mesh on stroke"
@@ -26267,8 +26268,8 @@ msgctxt "Undo"
 msgid "Set mesh on stroke"
 msgstr "ストロークにメッシュを設定"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:198
-#: ../src/ui/dialog/fill-and-stroke.cpp:211
+#: ../src/ui/dialog/fill-and-stroke.cpp:189
+#: ../src/ui/dialog/fill-and-stroke.cpp:202
 #: ../src/ui/widget/paint-attribute.cpp:208
 #: ../src/ui/widget/paint-attribute.cpp:220
 #, fuzzy
@@ -26277,8 +26278,8 @@ msgctxt "Undo"
 msgid "Set swatch on fill"
 msgstr "フィルにメッシュを設定"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:198
-#: ../src/ui/dialog/fill-and-stroke.cpp:211
+#: ../src/ui/dialog/fill-and-stroke.cpp:189
+#: ../src/ui/dialog/fill-and-stroke.cpp:202
 #: ../src/ui/widget/paint-attribute.cpp:208
 #: ../src/ui/widget/paint-attribute.cpp:220
 #, fuzzy
@@ -26287,7 +26288,7 @@ msgctxt "Undo"
 msgid "Set swatch on stroke"
 msgstr "ストロークにメッシュを設定"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:204
+#: ../src/ui/dialog/fill-and-stroke.cpp:195
 #: ../src/ui/widget/paint-attribute.cpp:213
 #: ../src/ui/widget/swatch-selector.cpp:64
 #, fuzzy
@@ -26296,7 +26297,7 @@ msgctxt "Undo"
 msgid "Change swatch color"
 msgstr "スウォッチ色の変更"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:230
+#: ../src/ui/dialog/fill-and-stroke.cpp:221
 #: ../src/ui/widget/paint-attribute.cpp:231
 #, fuzzy
 #| msgid "Pin swatch"
@@ -26304,7 +26305,7 @@ msgctxt "Undo"
 msgid "Rename swatch"
 msgstr "スウォッチをピン止め"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:246
+#: ../src/ui/dialog/fill-and-stroke.cpp:237
 #: ../src/ui/widget/paint-attribute.cpp:376
 #, fuzzy
 #| msgid "Set fill color"
@@ -26312,7 +26313,7 @@ msgctxt "Undo"
 msgid "Set fill color"
 msgstr "フィル色の設定"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:246
+#: ../src/ui/dialog/fill-and-stroke.cpp:237
 #: ../src/ui/widget/paint-attribute.cpp:376
 #, fuzzy
 #| msgid "Set stroke color"
@@ -26320,7 +26321,7 @@ msgctxt "Undo"
 msgid "Set stroke color"
 msgstr "ストロークの色の設定"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:261
+#: ../src/ui/dialog/fill-and-stroke.cpp:252
 #: ../src/ui/widget/paint-attribute.cpp:340
 #, fuzzy
 #| msgid "Change fill rule"
@@ -26328,7 +26329,7 @@ msgctxt "Undo"
 msgid "Change fill rule"
 msgstr "フィルルールの変更"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:279
+#: ../src/ui/dialog/fill-and-stroke.cpp:270
 #: ../src/ui/widget/paint-attribute.cpp:298
 #: ../src/ui/widget/selected-style.cpp:282
 #, fuzzy
@@ -26337,7 +26338,7 @@ msgctxt "Undo"
 msgid "Remove fill"
 msgstr "フィルを削除"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:279
+#: ../src/ui/dialog/fill-and-stroke.cpp:270
 #: ../src/ui/widget/paint-attribute.cpp:298
 #: ../src/ui/widget/selected-style.cpp:290
 #, fuzzy
@@ -26346,7 +26347,7 @@ msgctxt "Undo"
 msgid "Remove stroke"
 msgstr "ストロークを削除"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:289
+#: ../src/ui/dialog/fill-and-stroke.cpp:280
 #: ../src/ui/widget/paint-attribute.cpp:490
 #: ../src/ui/widget/selected-style.cpp:298
 #, fuzzy
@@ -26355,7 +26356,7 @@ msgctxt "Undo"
 msgid "Unset fill"
 msgstr "フィルをアンセット"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:289
+#: ../src/ui/dialog/fill-and-stroke.cpp:280
 #: ../src/ui/widget/paint-attribute.cpp:490
 #: ../src/ui/widget/selected-style.cpp:314
 #, fuzzy
@@ -26364,14 +26365,14 @@ msgctxt "Undo"
 msgid "Unset stroke"
 msgstr "ストロークをアンセット"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:312
-#: ../src/ui/dialog/fill-and-stroke.cpp:315
+#: ../src/ui/dialog/fill-and-stroke.cpp:307
+#: ../src/ui/dialog/fill-and-stroke.cpp:310
 #, fuzzy
 #| msgid "No effect selected"
 msgid "No object selected"
 msgstr "エフェクトが選択されていません"
 
-#: ../src/ui/dialog/fill-and-stroke.cpp:343
+#: ../src/ui/dialog/fill-and-stroke.cpp:330
 #, fuzzy
 #| msgid "Multiple stops"
 msgid "Multiple styles"
@@ -32213,7 +32214,7 @@ msgstr "%1:"
 msgid "Modify Node Position"
 msgstr "ノード位置を変更"
 
-#: ../src/ui/dialog/new-from-template.cpp:24
+#: ../src/ui/dialog/new-from-template.cpp:23
 msgid "New From Template"
 msgstr "テンプレートから作成"
 
@@ -33262,7 +33263,7 @@ msgid "AaBbCcIiPpQq12369$€¢?.;/()"
 msgstr "AaBbCcIiPpQq12369$€¢?.;/()"
 
 #: ../src/ui/dialog/text-edit.cpp:524 ../src/ui/dialog/text-edit.cpp:527
-#: ../src/ui/tools/text-tool.cpp:1434
+#: ../src/ui/tools/text-tool.cpp:1436
 #, fuzzy
 #| msgid "Set text style"
 msgctxt "Undo"
@@ -33565,39 +33566,39 @@ msgctxt "Undo/XML Editor"
 msgid "Unindent node"
 msgstr "ノードのインデントを除去"
 
-#: ../src/ui/drag-and-drop.cpp:238
+#: ../src/ui/drag-and-drop.cpp:239
 #, fuzzy
 #| msgid "Drop color on gradient"
 msgctxt "Undo"
 msgid "Drop color on gradient"
 msgstr "グラデーションの色を落とします"
 
-#: ../src/ui/drag-and-drop.cpp:278 ../src/ui/widget/selected-style.cpp:182
+#: ../src/ui/drag-and-drop.cpp:279 ../src/ui/widget/selected-style.cpp:182
 #, fuzzy
 #| msgid "Drop color"
 msgctxt "Undo"
 msgid "Drop color"
 msgstr "色を落とす"
 
-#: ../src/ui/drag-and-drop.cpp:288
+#: ../src/ui/drag-and-drop.cpp:289
 msgid "Could not parse SVG data"
 msgstr "SVG データを解析できませんでした"
 
-#: ../src/ui/drag-and-drop.cpp:319
+#: ../src/ui/drag-and-drop.cpp:320
 #, fuzzy
 #| msgid "Drop SVG"
 msgctxt "Undo"
 msgid "Drop SVG"
 msgstr "SVG を落とす"
 
-#: ../src/ui/drag-and-drop.cpp:344
+#: ../src/ui/drag-and-drop.cpp:345
 #, fuzzy
 #| msgid "Drop Symbol"
 msgctxt "Undo"
 msgid "Drop Symbol"
 msgstr "シンボルを落とす"
 
-#: ../src/ui/drag-and-drop.cpp:361
+#: ../src/ui/drag-and-drop.cpp:362
 #, fuzzy
 #| msgid "Drop bitmap image"
 msgctxt "Undo"
@@ -33710,156 +33711,220 @@ msgstr ""
 msgid "Node or handle drag canceled."
 msgstr "ノードまたはハンドルのドラッグはキャンセルされました。"
 
-#: ../src/ui/modifiers.cpp:98
-msgid "Vertical pan"
-msgstr "垂直方向の視点移動"
+#: ../src/ui/modifiers.cpp:121
+#, fuzzy
+#| msgid "Drag handle"
+msgid "Drag pan"
+msgstr "ハンドルをドラッグ"
 
-#: ../src/ui/modifiers.cpp:98
-msgid "Pan/Scroll up and down"
-msgstr "視点/スクロールを上下に移動"
+#: ../src/ui/modifiers.cpp:121
+#, fuzzy
+#| msgid "Pan/Scroll left and right"
+msgid "Pan/Scroll by right click drag"
+msgstr "視点/スクロールを左右に移動"
 
-#: ../src/ui/modifiers.cpp:99
+#: ../src/ui/modifiers.cpp:122
 msgid "Horizontal pan"
 msgstr "水平方向の視点移動"
 
-#: ../src/ui/modifiers.cpp:99
+#: ../src/ui/modifiers.cpp:122
 msgid "Pan/Scroll left and right"
 msgstr "視点/スクロールを左右に移動"
 
-#: ../src/ui/modifiers.cpp:100
-msgid "Canvas zoom"
-msgstr "キャンバスの表示倍率"
+#: ../src/ui/modifiers.cpp:123
+msgid "Vertical pan"
+msgstr "垂直方向の視点移動"
 
-#: ../src/ui/modifiers.cpp:100
-msgid "Zoom in and out with scroll wheel"
-msgstr "スクロールホイールでズームイン/アウト"
+#: ../src/ui/modifiers.cpp:123
+msgid "Pan/Scroll up and down"
+msgstr "視点/スクロールを上下に移動"
 
-#: ../src/ui/modifiers.cpp:101
+#: ../src/ui/modifiers.cpp:124 ../src/ui/modifiers.cpp:125
 msgid "Canvas rotate"
 msgstr "キャンバスの回転"
 
-#: ../src/ui/modifiers.cpp:101
+#: ../src/ui/modifiers.cpp:124
 msgid "Rotate the canvas with scroll wheel"
 msgstr "スクロールホイールでキャンバスを回転"
 
-#: ../src/ui/modifiers.cpp:104
+#: ../src/ui/modifiers.cpp:125
+#, fuzzy
+#| msgid "Rotate the canvas with scroll wheel"
+msgid "Rotate the canvas with middle click drag"
+msgstr "スクロールホイールでキャンバスを回転"
+
+#: ../src/ui/modifiers.cpp:126
+msgid "Reset the angle while rotating canvas"
+msgstr ""
+
+#: ../src/ui/modifiers.cpp:127
+#, fuzzy
+#| msgid "Canvas rotation"
+msgid "Canvas rotate snapping"
+msgstr "キャンバスの回転"
+
+#: ../src/ui/modifiers.cpp:127
+#, fuzzy
+#| msgid "Snap an item's rotation center"
+msgid "Snap while rotating canvas"
+msgstr "アイテムの回転中心をスナップ"
+
+#: ../src/ui/modifiers.cpp:128
+msgid "Canvas zoom"
+msgstr "キャンバスの表示倍率"
+
+#: ../src/ui/modifiers.cpp:128
+msgid "Zoom in and out with scroll wheel"
+msgstr "スクロールホイールでズームイン/アウト"
+
+#: ../src/ui/modifiers.cpp:129
+#, fuzzy
+#| msgid "Invert colors"
+msgid "Invert zoom"
+msgstr "色を反転する"
+
+#: ../src/ui/modifiers.cpp:129
+#, fuzzy
+#| msgid "Reverse the direction of the gradient"
+msgid "Reverse direction of middle click zoom"
+msgstr "グラデーションの方向を反転"
+
+#: ../src/ui/modifiers.cpp:130
+msgid "Rubberband zoom"
+msgstr ""
+
+#: ../src/ui/modifiers.cpp:130
+msgid "Start a rubberband zoom with middle click drag"
+msgstr ""
+
+#: ../src/ui/modifiers.cpp:133
 msgid "Add to selection"
 msgstr "選択に追加"
 
-#: ../src/ui/modifiers.cpp:104
+#: ../src/ui/modifiers.cpp:133
 msgid "Add items to existing selection"
 msgstr "既存の選択範囲にアイテムを追加"
 
-#: ../src/ui/modifiers.cpp:105
+#: ../src/ui/modifiers.cpp:134
 msgid "Select inside groups"
 msgstr "グループ内部を選択"
 
-#: ../src/ui/modifiers.cpp:105
+#: ../src/ui/modifiers.cpp:134
 msgid "Ignore groups when selecting items"
 msgstr "アイテム選択時にグループを無視"
 
-#: ../src/ui/modifiers.cpp:106
+#: ../src/ui/modifiers.cpp:135
 msgid "Select with touch-path"
 msgstr "パスをタッチして選択"
 
-#: ../src/ui/modifiers.cpp:106
+#: ../src/ui/modifiers.cpp:135
 msgid "Draw a band around items to select them"
 msgstr "アイテムを線で囲って選択します"
 
-#: ../src/ui/modifiers.cpp:107
+#: ../src/ui/modifiers.cpp:136
 msgid "Select with box"
 msgstr "箱で選択"
 
-#: ../src/ui/modifiers.cpp:107
+#: ../src/ui/modifiers.cpp:136
 msgid "Don't drag items, select more with a box"
 msgstr "アイテムをドラッグせず、ボックスでさらに選択"
 
-#: ../src/ui/modifiers.cpp:108
+#: ../src/ui/modifiers.cpp:137
 #, fuzzy
 msgid "Remove from selection"
 msgstr "選択オブジェクトからマスクを除去します"
 
-#: ../src/ui/modifiers.cpp:108
+#: ../src/ui/modifiers.cpp:137
 #, fuzzy
 #| msgid "Add items to existing selection"
 msgid "Remove items from existing selection"
 msgstr "既存の選択範囲にアイテムを追加"
 
-#: ../src/ui/modifiers.cpp:109
+#: ../src/ui/modifiers.cpp:138
 msgid "Forced Drag"
 msgstr "強制ドラッグ"
 
-#: ../src/ui/modifiers.cpp:109
+#: ../src/ui/modifiers.cpp:138
 msgid "Drag objects even if the mouse isn't over them"
 msgstr "マウスが上になくてもオブジェクトをドラッグ"
 
-#: ../src/ui/modifiers.cpp:110
+#: ../src/ui/modifiers.cpp:139
 msgid "Cycle through objects"
 msgstr "オブジェクトを順に選択"
 
-#: ../src/ui/modifiers.cpp:110
+#: ../src/ui/modifiers.cpp:139
 msgid "Scroll through objects under the cursor"
 msgstr "カーソルの下のオブジェクトをスクロール"
 
-#: ../src/ui/modifiers.cpp:111
+#: ../src/ui/modifiers.cpp:140
 #, fuzzy
 #| msgid "Duplicate/delete mode"
 msgid "Duplicate selection on drag"
 msgstr "複製/削除モード"
 
-#: ../src/ui/modifiers.cpp:112
+#: ../src/ui/modifiers.cpp:140
 #, fuzzy
 #| msgid "Duplicate an existing layer"
 msgid "Duplicate selection when starting a drag"
 msgstr "既存のレイヤーの複製を作成します"
 
-#: ../src/ui/modifiers.cpp:115
+#: ../src/ui/modifiers.cpp:141
+#, fuzzy
+#| msgid "Remove stroke"
+msgid "Remove snap target"
+msgstr "ストロークを削除"
+
+#: ../src/ui/modifiers.cpp:141
+msgid "Remove snap target during a drag"
+msgstr ""
+
+#: ../src/ui/modifiers.cpp:144
 msgid "Move one axis only"
 msgstr "ひとつの軸のみ移動"
 
-#: ../src/ui/modifiers.cpp:115
+#: ../src/ui/modifiers.cpp:144
 msgid "When dragging items, confine to either x or y axis"
 msgstr "アイテムのドラッグ時に X または Y 軸に制限"
 
-#: ../src/ui/modifiers.cpp:116
+#: ../src/ui/modifiers.cpp:145
 msgid "Move in increments"
 msgstr "刻み幅で移動"
 
-#: ../src/ui/modifiers.cpp:116
+#: ../src/ui/modifiers.cpp:145
 #, fuzzy
 #| msgid "Move the objects by set increments when dragging"
 msgid "Move the objects by increments of grid pitch when dragging"
 msgstr "ドラッグ時にオブジェクトを設定された刻み幅で移動"
 
-#: ../src/ui/modifiers.cpp:117
+#: ../src/ui/modifiers.cpp:146
 msgid "No Move Snapping"
 msgstr "移動スナップなし"
 
-#: ../src/ui/modifiers.cpp:117
+#: ../src/ui/modifiers.cpp:146
 msgid "Disable snapping when moving objects"
 msgstr "オブジェクト移動時にスナップを無効にする"
 
-#: ../src/ui/modifiers.cpp:118
+#: ../src/ui/modifiers.cpp:147
 msgid "Keep aspect ratio"
 msgstr "縦横比を維持"
 
-#: ../src/ui/modifiers.cpp:118
+#: ../src/ui/modifiers.cpp:147
 msgid "When resizing objects, confine the aspect ratio"
 msgstr "オブジェクトのサイズ変更時、縦横比を制限"
 
-#: ../src/ui/modifiers.cpp:119
+#: ../src/ui/modifiers.cpp:148
 msgid "Transform in increments"
 msgstr "刻み幅で変形"
 
-#: ../src/ui/modifiers.cpp:119
+#: ../src/ui/modifiers.cpp:148
 msgid "Scale, rotate or skew by set increments"
 msgstr "指定した刻み幅で拡大縮小、回転、または変形"
 
-#: ../src/ui/modifiers.cpp:120
+#: ../src/ui/modifiers.cpp:149
 msgid "Transform around center"
 msgstr "中心周囲を変形"
 
-#: ../src/ui/modifiers.cpp:120
+#: ../src/ui/modifiers.cpp:149
 msgid ""
 "When scaling, scale selection symmetrically around its rotation center. When "
 "rotating/skewing, transform relative to opposite corner/edge."
@@ -33867,224 +33932,385 @@ msgstr ""
 "拡大/縮小時、選択オブジェクトを回転中心から見て左右対称に拡大/縮小します。回"
 "転/変形時、対角/対辺と比例して回転/変形します。"
 
-#: ../src/ui/modifiers.cpp:121
+#: ../src/ui/modifiers.cpp:150
 msgid "No Transform Snapping"
 msgstr "変形スナップなし"
 
-#: ../src/ui/modifiers.cpp:121
-msgid "Disable snapping when transforming object."
+#: ../src/ui/modifiers.cpp:150
+#, fuzzy
+#| msgid "Disable snapping when transforming object."
+msgid "Disable snapping when transforming object"
 msgstr "オブジェクトの変形時にスナップを無効。"
 
-#: ../src/ui/modifiers.cpp:125
+#: ../src/ui/modifiers.cpp:154
 msgid "Switch mode"
 msgstr "モードを切り替え"
 
-#: ../src/ui/modifiers.cpp:125
-msgid "Change shape builder mode temporarily by holding a modifier key."
+#: ../src/ui/modifiers.cpp:154
+#, fuzzy
+#| msgid "Change shape builder mode temporarily by holding a modifier key."
+msgid "Change shape builder mode temporarily by holding a modifier key"
 msgstr "装飾キーを長押ししてシェイプビルダーのモードを一時的に変更します。"
 
-#: ../src/ui/modifiers.cpp:127
+#: ../src/ui/modifiers.cpp:156
 #, fuzzy
 #| msgid "Scale along Z axis:"
 msgid "Extrude along the Z axis"
 msgstr "Z軸の縮尺:"
 
-#: ../src/ui/modifiers.cpp:127
-msgid "Extends the 3D box in one dimension only."
+#: ../src/ui/modifiers.cpp:156
+msgid "Extend the 3D box in one dimension only"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:128
+#: ../src/ui/modifiers.cpp:157
 msgid "Extrude along the Y and Z axes"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:128
-msgid "Extends the 3D box in two dimensions."
+#: ../src/ui/modifiers.cpp:157
+msgid "Extend the 3D box in two dimensions"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:130
+#: ../src/ui/modifiers.cpp:159
 #, fuzzy
 #| msgid "Clean up path"
 msgid "Use a guide path"
 msgstr "パスのクリーンアップ"
 
-#: ../src/ui/modifiers.cpp:130
+#: ../src/ui/modifiers.cpp:159
 #, fuzzy
 #| msgid "Inset selected paths"
-msgid "Use a selected path as a guide."
+msgid "Use a selected path as a guide"
 msgstr "選択パスをインセット (内側へオフセット) します"
 
-#: ../src/ui/modifiers.cpp:131
+#: ../src/ui/modifiers.cpp:160
 #, fuzzy
 #| msgid "Set pattern on stroke"
 msgid "Subtract the drawn stroke"
 msgstr "ストロークのパターンの設定"
 
-#: ../src/ui/modifiers.cpp:131
+#: ../src/ui/modifiers.cpp:160
 #, fuzzy
 #| msgid "Create and tile the clones of the selection"
-msgid "Subtracts the drawn stroke from the selection."
+msgid "Subtract the drawn stroke from the selection"
 msgstr "選択オブジェクトのタイルクローンを作成します"
 
-#: ../src/ui/modifiers.cpp:132
+#: ../src/ui/modifiers.cpp:161
 #, fuzzy
 #| msgid "Add stop"
 msgid "Add in the drawn stroke"
 msgstr "色フェーズを追加"
 
-#: ../src/ui/modifiers.cpp:132
+#: ../src/ui/modifiers.cpp:161
 #, fuzzy
 #| msgid "Reapply the last transformation to the selection"
-msgid "Adds the drawn stroke into the selection."
+msgid "Add the drawn stroke into the selection"
 msgstr "最後の変形を選択範囲に再適用します"
 
-#: ../src/ui/modifiers.cpp:134
+#: ../src/ui/modifiers.cpp:163
 #, fuzzy
 #| msgid "Reverse the direction of the gradient"
 msgid "Reverse direction of drop"
 msgstr "グラデーションの方向を反転"
 
-#: ../src/ui/modifiers.cpp:134
+#: ../src/ui/modifiers.cpp:163
 msgid ""
 "Drop onto the hovered item from the selected item, instead of the other way "
-"around."
+"around"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:135
+#: ../src/ui/modifiers.cpp:164
 #, fuzzy
 #| msgid "Invert colors"
 msgid "Invert the color"
 msgstr "色を反転する"
 
-#: ../src/ui/modifiers.cpp:135
-msgid "Invert the chosen color when applying it."
+#: ../src/ui/modifiers.cpp:164
+msgid "Invert the chosen color when applying it"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:136
+#: ../src/ui/modifiers.cpp:165
 #, fuzzy
 #| msgid "Apply picked color to stroke"
 msgid "Apply color to stroke"
 msgstr "最後に選択した色をストロークに適用"
 
-#: ../src/ui/modifiers.cpp:136
+#: ../src/ui/modifiers.cpp:165
 #, fuzzy
 #| msgid "Apply last set color to stroke"
-msgid "Apply the chosen color to the stroke, not the fill."
+msgid "Apply the chosen color to the stroke, not the fill"
 msgstr "最後に設定した色をストロークに適用"
 
-#: ../src/ui/modifiers.cpp:138
+#: ../src/ui/modifiers.cpp:167
 #, fuzzy
 #| msgid "Apply last set color to stroke"
 msgid "Apply style to item"
 msgstr "最後に設定した色をストロークに適用"
 
-#: ../src/ui/modifiers.cpp:138
+#: ../src/ui/modifiers.cpp:167
 #, fuzzy
 #| msgid "Apply the paint to the stroke of objects"
-msgid "Apply the chosen color to the stroke and fill of an item."
+msgid "Apply the chosen color to the stroke and fill of an item"
 msgstr "オブジェクトのストロークに塗りつぶしを適用"
 
-#: ../src/ui/modifiers.cpp:139
+#: ../src/ui/modifiers.cpp:168
 msgid "Replace only the first color in drag"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:139
-msgid "Replace only the initial color from drag throughout the drag."
+#: ../src/ui/modifiers.cpp:168
+msgid "Replace only the initial color from drag throughout the drag"
 msgstr ""
 
-#: ../src/ui/modifiers.cpp:141
+#: ../src/ui/modifiers.cpp:170
+#, fuzzy
+#| msgid "Move handle"
+msgid "Move B-Spline handles"
+msgstr "ハンドルの移動"
+
+#: ../src/ui/modifiers.cpp:170
+msgid "When dragging a B-Spline segment, create and/or move handles instead"
+msgstr ""
+
+#: ../src/ui/modifiers.cpp:171
+#, fuzzy
+#| msgid "Corner node handle"
+msgid "Confine to handles"
+msgstr "角ノードハンドル"
+
+#: ../src/ui/modifiers.cpp:171
+#, fuzzy
+#| msgid "When dragging items, confine to either x or y axis"
+msgid "When dragging, confine to the handle lines"
+msgstr "アイテムのドラッグ時に X または Y 軸に制限"
+
+#: ../src/ui/modifiers.cpp:172
+#, fuzzy
+#| msgid "Change node type"
+msgid "Change node type"
+msgstr "ノードの種類を変更"
+
+#: ../src/ui/modifiers.cpp:172
+#, fuzzy
+#| msgid "Cycle through objects"
+msgid "Cycle through node types when clicked"
+msgstr "オブジェクトを順に選択"
+
+#: ../src/ui/modifiers.cpp:173 ../share/ui/dialog-xml.glade:61
+msgid "Delete node"
+msgstr "ノードを削除"
+
+#: ../src/ui/modifiers.cpp:173
+#, fuzzy
+#| msgid "Delete node"
+msgid "Delete node when clicked"
+msgstr "ノードを削除"
+
+#: ../src/ui/modifiers.cpp:174
+#, fuzzy
+#| msgid "Delete gradient"
+msgid "Delete segment"
+msgstr "グラデーションを削除"
+
+#: ../src/ui/modifiers.cpp:174
+msgid "Delete segment when double-clicked"
+msgstr ""
+
+#: ../src/ui/modifiers.cpp:175
+#, fuzzy
+#| msgid "Drag handle"
+msgid "Drag handle from node"
+msgstr "ハンドルをドラッグ"
+
+#: ../src/ui/modifiers.cpp:175
+#, fuzzy
+#| msgctxt "Undo History / XML Editor"
+#| msgid "Create new element node"
+msgid "Create a new handle from a node"
+msgstr "要素ノードを新規作成"
+
+#: ../src/ui/modifiers.cpp:176
 msgid "Linear node selection"
 msgstr "線形ノードを選択"
 
-#: ../src/ui/modifiers.cpp:141
+#: ../src/ui/modifiers.cpp:176
 msgid "Select the next nodes with scroll wheel or keyboard"
 msgstr "次のノードをキーボードまたはホイールのスクロールで選択"
 
-#: ../src/ui/modifiers.cpp:142
+#: ../src/ui/modifiers.cpp:177
+msgid "Spatial node selection"
+msgstr "空間的なノード選択"
+
+#: ../src/ui/modifiers.cpp:177
+msgid "Select more nodes with scroll wheel or keyboard"
+msgstr "キーボードまたはホイールのスクロールでさらにノードを選択"
+
+#: ../src/ui/modifiers.cpp:178
+#, fuzzy
+#| msgid "Insert node"
+msgid "Insert new node"
+msgstr "ノードを挿入"
+
+#: ../src/ui/modifiers.cpp:178
+#, fuzzy
+#| msgid "Add node to Left"
+msgid "Add a new node to a curve"
+msgstr "左にノードを追加"
+
+#: ../src/ui/modifiers.cpp:179
 #, fuzzy
 #| msgid "Linear node selection"
 msgid "Inverted node selection"
 msgstr "線形ノードを選択"
 
-#: ../src/ui/modifiers.cpp:142
+#: ../src/ui/modifiers.cpp:179
 #, fuzzy
 #| msgid "Select all objects matching the selection criteria"
 msgid "Select nodes outside the selection area"
 msgstr "選択基準にマッチした全オブジェクトを選択します"
 
-#: ../src/ui/modifiers.cpp:143
+#: ../src/ui/modifiers.cpp:180
+#, fuzzy
+#| msgid "Move handle"
+msgid "Move handles together"
+msgstr "ハンドルの移動"
+
+#: ../src/ui/modifiers.cpp:180
+msgid "Move both node handles together during a drag"
+msgstr ""
+
+#: ../src/ui/modifiers.cpp:181
+#, fuzzy
+#| msgid "Preserve original text"
+msgid "Preserve handle length"
+msgstr "元のテキストを維持"
+
+#: ../src/ui/modifiers.cpp:181
+msgid "Keep the node handle length constant during a drag"
+msgstr ""
+
+#: ../src/ui/modifiers.cpp:182
 #, fuzzy
 #| msgid "Remove mask from selection"
 msgid "Remove nodes from selection"
 msgstr "選択オブジェクトからマスクを除去します"
 
-#: ../src/ui/modifiers.cpp:143
+#: ../src/ui/modifiers.cpp:182
 #, fuzzy
 #| msgid "Remove mask from selection"
 msgid "Remove selected nodes from the selection"
 msgstr "選択オブジェクトからマスクを除去します"
 
-#: ../src/ui/modifiers.cpp:144
-msgid "Spatial node selection"
-msgstr "空間的なノード選択"
+#: ../src/ui/modifiers.cpp:183
+#, fuzzy
+#| msgid "Retract handle"
+msgid "Retract handle into node"
+msgstr "ハンドルを引っ込める"
 
-#: ../src/ui/modifiers.cpp:144
-msgid "Select more nodes with scroll wheel or keyboard"
-msgstr "キーボードまたはホイールのスクロールでさらにノードを選択"
+#: ../src/ui/modifiers.cpp:183
+#, fuzzy
+#| msgid "Alignment handles with third click"
+msgid "Remove handle when clicked"
+msgstr "3 回目のクリックでハンドルを整列"
 
-#: ../src/ui/modifiers.cpp:152
+#: ../src/ui/modifiers.cpp:184
+#, fuzzy
+#| msgid "Straighten segments"
+msgid "Straighten segment"
+msgstr "セグメントを直線に"
+
+#: ../src/ui/modifiers.cpp:184
+#, fuzzy
+#| msgid "Straighten segments"
+msgid "Straighten segment when double-clicked"
+msgstr "セグメントを直線に"
+
+#: ../src/ui/modifiers.cpp:186
+#, fuzzy
+#| msgid "Cone angle"
+msgid "Snap angle"
+msgstr "コーン角度"
+
+#: ../src/ui/modifiers.cpp:186
+#, fuzzy
+#| msgid "Snap an item's rotation center"
+msgid "Snap while rotating spiral"
+msgstr "アイテムの回転中心をスナップ"
+
+#: ../src/ui/modifiers.cpp:188
+#, fuzzy
+#| msgid "<b>Ctrl</b>: snap angle; keep rays radial"
+msgid "Snap angle; keep rays radial"
+msgstr "<b>Ctrl</b> で角度をスナップ、または光線半径を維持します"
+
+#: ../src/ui/modifiers.cpp:188
+msgid "Snap while rotating star or polygon"
+msgstr ""
+
+#: ../src/ui/modifiers.cpp:190
+#, fuzzy
+#| msgid "Invert mask"
+msgid "Invert tweak"
+msgstr "マスクを反転"
+
+#: ../src/ui/modifiers.cpp:190
+#, fuzzy
+#| msgid "Reverse the direction of the gradient"
+msgid "Reverse the direction of the tweak"
+msgstr "グラデーションの方向を反転"
+
+#: ../src/ui/modifiers.cpp:198
 msgid "No Category"
 msgstr "カテゴリーなし"
 
-#: ../src/ui/modifiers.cpp:153 ../share/ui/inkscape-welcome.glade:287
+#: ../src/ui/modifiers.cpp:199 ../share/ui/inkscape-welcome.glade:287
 #: ../share/extensions/printing_marks.inx:17
 msgid "Canvas"
 msgstr "キャンバス"
 
-#: ../src/ui/modifiers.cpp:154 ../share/ui/dialog-export.glade:45
+#: ../src/ui/modifiers.cpp:200 ../share/ui/dialog-export.glade:45
 #: ../share/ui/dialog-export.glade:685 ../share/ui/object-properties.ui:197
 #: ../share/extensions/printing_marks.inx:18
 msgid "Selection"
 msgstr "選択範囲"
 
-#: ../src/ui/modifiers.cpp:155
+#: ../src/ui/modifiers.cpp:201
 msgid "Movement"
 msgstr "動き"
 
-#: ../src/ui/modifiers.cpp:156
+#: ../src/ui/modifiers.cpp:202
 msgid "Transformations"
 msgstr "変形"
 
-#: ../src/ui/modifiers.cpp:158
+#: ../src/ui/modifiers.cpp:204
 msgid "Shape Builder"
 msgstr "シェイプビルダー"
 
-#: ../src/ui/modifiers.cpp:270
+#: ../src/ui/modifiers.cpp:319
 msgid "[NEVER]"
 msgstr "[NEVER]"
 
 #
 # File: ../src/ui/tool/node.cpp, line: 611
-#: ../src/ui/modifiers.cpp:273
+#: ../src/ui/modifiers.cpp:322
 msgid "Ctrl"
 msgstr "Ctrl"
 
-#: ../src/ui/modifiers.cpp:276
+#: ../src/ui/modifiers.cpp:325
 msgid "Shift"
 msgstr "Shift"
 
-#: ../src/ui/modifiers.cpp:280
+#: ../src/ui/modifiers.cpp:329
 msgid "Alt"
 msgstr "Alt"
 
-#: ../src/ui/modifiers.cpp:284
+#: ../src/ui/modifiers.cpp:333
 msgid "Super"
 msgstr "上付き"
 
-#: ../src/ui/modifiers.cpp:288
+#: ../src/ui/modifiers.cpp:337
 msgid "Hyper"
 msgstr "Hyper"
 
-#: ../src/ui/modifiers.cpp:292
+#: ../src/ui/modifiers.cpp:341
 msgid "Meta"
 msgstr "メタ"
 
@@ -34208,11 +34434,11 @@ msgstr ""
 msgid "Drag to move the star"
 msgstr "ドラッグして星型を移動"
 
-#: ../src/ui/shape-editor-knotholders.cpp:2094
+#: ../src/ui/shape-editor-knotholders.cpp:2093
 msgid "Drag to move the spiral"
 msgstr "ドラッグしてらせんを移動"
 
-#: ../src/ui/shape-editor-knotholders.cpp:2097
+#: ../src/ui/shape-editor-knotholders.cpp:2096
 msgid ""
 "Roll/unroll the spiral from <b>inside</b>; with <b>Ctrl</b> to snap angle; "
 "with <b>Alt</b> to converge/diverge"
@@ -34220,7 +34446,7 @@ msgstr ""
 "らせんの<b>内側</b>の巻きを増減します。<b>Ctrl</b> で角度をスナップ、<b>Alt</"
 "b> で収れん/発散します"
 
-#: ../src/ui/shape-editor-knotholders.cpp:2101
+#: ../src/ui/shape-editor-knotholders.cpp:2100
 msgid ""
 "Roll/unroll the spiral from <b>outside</b>; with <b>Ctrl</b> to snap angle; "
 "with <b>Shift</b> to scale/rotate; with <b>Alt</b> to lock radius"
@@ -34228,53 +34454,53 @@ msgstr ""
 "らせんの<b>外側</b>の巻きを増減します。<b>Ctrl</b> で角度をスナップ、"
 "<b>Shift</b> で拡大縮小/回転、<b>Alt</b> で半径を固定します"
 
-#: ../src/ui/shape-editor-knotholders.cpp:2153
+#: ../src/ui/shape-editor-knotholders.cpp:2152
 msgid "Adjust the <b>offset distance</b>"
 msgstr "<b>オフセット距離</b>を調整します"
 
-#: ../src/ui/shape-editor-knotholders.cpp:2440
+#: ../src/ui/shape-editor-knotholders.cpp:2439
 #, fuzzy
 #| msgid "Text path offset"
 msgctxt "Undo"
 msgid "Modify textpath startOffset"
 msgstr "パス上テキストのオフセット"
 
-#: ../src/ui/shape-editor-knotholders.cpp:2461
+#: ../src/ui/shape-editor-knotholders.cpp:2460
 #, fuzzy
 #| msgid "Change text parameter"
 msgctxt "Undo"
 msgid "Change textpath side"
 msgstr "テキストパラメーターの変更"
 
-#: ../src/ui/shape-editor-knotholders.cpp:2854
+#: ../src/ui/shape-editor-knotholders.cpp:2853
 msgid "Adjust the <b>rectangular</b> region of the text."
 msgstr "テキストの<b>矩形</b>領域を調整します。"
 
-#: ../src/ui/shape-editor-knotholders.cpp:2861
+#: ../src/ui/shape-editor-knotholders.cpp:2860
 msgid "Adjust the text <b>shape padding</b>."
 msgstr "テキストの<b>シェイプとのパディング</b>を調整します。"
 
-#: ../src/ui/shape-editor-knotholders.cpp:2872
+#: ../src/ui/shape-editor-knotholders.cpp:2871
 msgid "Adjust the shape's <b>text margin</b>."
 msgstr "シェイプの<b>テキストマージン</b>を調整します。"
 
-#: ../src/ui/shape-editor-knotholders.cpp:2885
+#: ../src/ui/shape-editor-knotholders.cpp:2884
 msgid "Adjust the <b>inline size</b> (line length) of the text."
 msgstr "テキストの <b>インラインサイズ</b> (行の長さ) を調整します。"
 
-#: ../src/ui/shape-editor-knotholders.cpp:2907
+#: ../src/ui/shape-editor-knotholders.cpp:2906
 msgid ""
 "<b>Drag</b> to adjust the <b>start offset</b>. <b>Click</b> to open on-"
 "canvas textPath controls."
 msgstr ""
 
-#: ../src/ui/shape-editor-knotholders.cpp:2914
+#: ../src/ui/shape-editor-knotholders.cpp:2913
 msgid ""
 "<b>Drag</b> to adjust the <b>textpath side</b>. <b>Click</b> to open on-"
 "canvas textPath controls."
 msgstr ""
 
-#: ../src/ui/shape-editor-knotholders.cpp:2953
+#: ../src/ui/shape-editor-knotholders.cpp:2952
 msgid "Drag to resize the <b>flowed text frame</b>"
 msgstr "ドラッグで<b>流し込みテキストのフレームサイズ</b>を変更します"
 
@@ -34290,178 +34516,217 @@ msgstr "インポートファイルの選択"
 msgid "Select a filename for export"
 msgstr "エクスポートするファイル名を選択"
 
-#: ../src/ui/tool/curve-drag-point.cpp:133
+#: ../src/ui/tool/curve-drag-point.cpp:137
 #, fuzzy
 #| msgid "Drag curve"
 msgctxt "Undo"
 msgid "Drag curve"
 msgstr "曲線をドラッグ"
 
-#: ../src/ui/tool/curve-drag-point.cpp:177
+#: ../src/ui/tool/curve-drag-point.cpp:187
 #, fuzzy
 #| msgid "Remove segment"
 msgctxt "Undo"
 msgid "Remove segment"
 msgstr "セグメントを除去"
 
-#: ../src/ui/tool/curve-drag-point.cpp:181
+#: ../src/ui/tool/curve-drag-point.cpp:191
 #, fuzzy
 #| msgid "Straighten segments"
 msgctxt "Undo"
 msgid "Straighten segments"
 msgstr "セグメントを直線に"
 
-#: ../src/ui/tool/curve-drag-point.cpp:206
+#: ../src/ui/tool/curve-drag-point.cpp:221
+#, fuzzy
+#| msgctxt "Path segment tip"
+#| msgid "<b>Shift</b>: drag to open or move BSpline handles"
 msgctxt "Path segment tip"
-msgid "<b>Shift</b>: drag to open or move BSpline handles"
+msgid "<b>%1</b>: drag to open or move BSpline handles"
 msgstr "<b>Shift</b>: ドラッグして B スプラインハンドルを開く、または移動"
 
 # This 'toggle' means more like 'fasten'.
-#: ../src/ui/tool/curve-drag-point.cpp:210
+#: ../src/ui/tool/curve-drag-point.cpp:225
+#, fuzzy
+#| msgctxt "Path segment tip"
+#| msgid "<b>Shift</b>: click to toggle segment selection"
 msgctxt "Path segment tip"
-msgid "<b>Shift</b>: click to toggle segment selection"
+msgid "<b>%1</b>: click to toggle segment selection"
 msgstr "<b>Shift</b>: クリックで選択セグメントに追加します"
 
-#: ../src/ui/tool/curve-drag-point.cpp:214
+#: ../src/ui/tool/curve-drag-point.cpp:229
+#, fuzzy
+#| msgctxt "Path segment tip"
+#| msgid "<b>Ctrl+Alt</b>: click to insert a node"
 msgctxt "Path segment tip"
-msgid "<b>Ctrl+Alt</b>: click to insert a node"
+msgid "<b>%1</b>: click to insert a node"
 msgstr "<b>Ctrl+Alt</b>: クリックでノードを挿入します"
 
-#: ../src/ui/tool/curve-drag-point.cpp:217
+#: ../src/ui/tool/curve-drag-point.cpp:233
+#, fuzzy
+#| msgctxt "Path segment tip"
+#| msgid "<b>Alt</b>: double click to change line type"
 msgctxt "Path segment tip"
-msgid "<b>Alt</b>: double click to change line type"
+msgid "<b>%1</b>: double click to change line type"
 msgstr "<b>Alt</b>: ダブルクリックで線タイプを変更します"
 
-#: ../src/ui/tool/curve-drag-point.cpp:220
+#: ../src/ui/tool/curve-drag-point.cpp:247
+#, fuzzy
+#| msgctxt "Path segment tip"
+#| msgid ""
+#| "<b>BSpline segment</b>: drag to shape the segment, doubleclick to insert "
+#| "node, click to select (more: Alt, Shift, Ctrl+Alt)"
 msgctxt "Path segment tip"
 msgid ""
 "<b>BSpline segment</b>: drag to shape the segment, doubleclick to insert "
-"node, click to select (more: Alt, Shift, Ctrl+Alt)"
+"node, click to select (more: %1)"
 msgstr ""
 "<b>B スプラインセグメント</b>: ドラッグでセグメントを成形、ダブルクリックで"
 "ノードを追加、クリックで選択します。(もっと: Alt, Shift, Ctrl+Alt)"
 
-#: ../src/ui/tool/curve-drag-point.cpp:224
+#: ../src/ui/tool/curve-drag-point.cpp:251
+#, fuzzy
+#| msgctxt "Path segment tip"
+#| msgid ""
+#| "<b>Linear segment</b>: drag to convert to a Bezier segment, doubleclick "
+#| "to insert node, click to select (more: Alt, Shift, Ctrl+Alt)"
 msgctxt "Path segment tip"
 msgid ""
 "<b>Linear segment</b>: drag to convert to a Bezier segment, doubleclick to "
-"insert node, click to select (more: Alt, Shift, Ctrl+Alt)"
+"insert node, click to select (more: %1)"
 msgstr ""
 "<b>直線セグメント</b>: ドラッグでベジエセグメントへ変換、ダブルクリックでノー"
 "ドを追加、クリックで選択します。(もっと: Alt, Shift, Ctrl+Alt)"
 
-#: ../src/ui/tool/curve-drag-point.cpp:227
+#: ../src/ui/tool/curve-drag-point.cpp:254
+#, fuzzy
+#| msgctxt "Path segment tip"
+#| msgid ""
+#| "<b>Bezier segment</b>: drag to shape the segment, doubleclick to insert "
+#| "node, click to select (more: Alt, Shift, Ctrl+Alt)"
 msgctxt "Path segment tip"
 msgid ""
 "<b>Bezier segment</b>: drag to shape the segment, doubleclick to insert "
-"node, click to select (more: Alt, Shift, Ctrl+Alt)"
+"node, click to select (more: %1)"
 msgstr ""
 "<b>ベジエセグメント</b>: ドラッグでセグメントを成形、ダブルクリックでノードを"
 "追加、クリックで選択します。(もっと: Alt, Shift, Ctrl+Alt)"
 
-#: ../src/ui/tool/node.cpp:336
+#: ../src/ui/tool/node.cpp:337
 msgid "Corner node handle"
 msgstr "角ノードハンドル"
 
-#: ../src/ui/tool/node.cpp:338
+#: ../src/ui/tool/node.cpp:339
 msgid "Smooth node handle"
 msgstr "スムーズノードハンドル"
 
-#: ../src/ui/tool/node.cpp:340
+#: ../src/ui/tool/node.cpp:341
 msgid "Symmetric node handle"
 msgstr "対称ノードハンドル"
 
-#: ../src/ui/tool/node.cpp:342
+#: ../src/ui/tool/node.cpp:343
 msgid "Auto-smooth node handle"
 msgstr "自動スムーズノードハンドル"
 
-#: ../src/ui/tool/node.cpp:374 ../src/ui/tool/node.cpp:397
+#: ../src/ui/tool/node.cpp:375 ../src/ui/tool/node.cpp:398
 #, fuzzy
 #| msgid "Change node type"
 msgctxt "Undo"
 msgid "Change node type"
 msgstr "ノードの種類を変更"
 
-#: ../src/ui/tool/node.cpp:623
+#: ../src/ui/tool/node.cpp:621
 msgctxt "Status line hint"
 msgid "node control handle"
 msgstr "ノードのコントロールハンドル"
 
-#: ../src/ui/tool/node.cpp:628
-#, c-format
+#: ../src/ui/tool/node.cpp:634
+#, fuzzy, c-format
+#| msgctxt "Status line hint"
+#| msgid ""
+#| "<b>Shift+Ctrl+Alt</b>: preserve length and snap rotation angle to %g° "
+#| "increments, and rotate both handles"
 msgctxt "Status line hint"
 msgid ""
-"<b>Shift+Ctrl+Alt</b>: preserve length and snap rotation angle to %g° "
-"increments, and rotate both handles"
+"<b>%s</b>: preserve length and snap rotation angle to %g° increments, and "
+"rotate both handles"
 msgstr ""
 "<b>Shift+Ctrl+Alt</b>: 両方のハンドルを長さを維持し、回転角度を %g°単位にス"
 "ナップして両方のハンドルを回転します"
 
-#: ../src/ui/tool/node.cpp:633
-#, c-format
+#: ../src/ui/tool/node.cpp:641
+#, fuzzy, c-format
+#| msgctxt "Status line hint"
+#| msgid ""
+#| "<b>Ctrl+Alt</b>: preserve length and snap rotation angle to %g° increments"
 msgctxt "Status line hint"
-msgid ""
-"<b>Ctrl+Alt</b>: preserve length and snap rotation angle to %g° increments"
+msgid "<b>%s</b>: preserve length and snap rotation angle to %g° increments"
 msgstr "<b>Ctrl+Alt</b>: 長さを維持し、回転角度を %g°単位にスナップします"
 
-#: ../src/ui/tool/node.cpp:639
+#: ../src/ui/tool/node.cpp:649
+#, fuzzy, c-format
+#| msgctxt "Path handle tip"
+#| msgid "<b>Shift+Alt</b>: preserve handle length and rotate both handles"
 msgctxt "Path handle tip"
-msgid "<b>Shift+Alt</b>: preserve handle length and rotate both handles"
+msgid "<b>%s</b>: preserve handle length and rotate both handles"
 msgstr "<b>Shift+Alt</b>: 両方のハンドルの長さと回転角度を維持します"
 
-#: ../src/ui/tool/node.cpp:641
+#: ../src/ui/tool/node.cpp:652
+#, fuzzy, c-format
+#| msgctxt "Path handle tip"
+#| msgid "<b>Alt</b>: preserve handle length while dragging"
 msgctxt "Path handle tip"
-msgid "<b>Alt</b>: preserve handle length while dragging"
+msgid "<b>%s</b>: preserve handle length while dragging"
 msgstr "<b>Alt</b>: ドラッグ中ハンドルの長さを維持します"
 
-#: ../src/ui/tool/node.cpp:647
-#, c-format
+#: ../src/ui/tool/node.cpp:661
+#, fuzzy, c-format
+#| msgctxt "Path handle tip"
+#| msgid ""
+#| "<b>Shift+Ctrl</b>: snap rotation angle to %g° increments, and rotate both "
+#| "handles"
 msgctxt "Path handle tip"
 msgid ""
-"<b>Shift+Ctrl</b>: snap rotation angle to %g° increments, and rotate both "
-"handles"
+"<b>%s</b>: snap rotation angle to %g° increments, and rotate both handles"
 msgstr ""
 "<b>Shift+Ctrl</b>: 回転角度を %g°単位にスナップし両方のハンドルを回転します"
 
-#: ../src/ui/tool/node.cpp:651
+#: ../src/ui/tool/node.cpp:666
+#, fuzzy, c-format
+#| msgctxt "Path handle tip"
+#| msgid ""
+#| "<b>Ctrl</b>: Snap handle to steps defined in BSpline Live Path Effect"
 msgctxt "Path handle tip"
-msgid "<b>Ctrl</b>: Snap handle to steps defined in BSpline Live Path Effect"
+msgid "<b>%s</b>: Snap handle to steps defined in BSpline Live Path Effect"
 msgstr ""
 "<b>Ctrl</b>: ハンドルを B スプライン LPE で定義した角度ずつスナップします"
 
-#: ../src/ui/tool/node.cpp:654
-#, c-format
+#: ../src/ui/tool/node.cpp:670
+#, fuzzy, c-format
+#| msgctxt "Path handle tip"
+#| msgid "<b>Ctrl</b>: snap rotation angle to %g° increments, click to retract"
 msgctxt "Path handle tip"
-msgid "<b>Ctrl</b>: snap rotation angle to %g° increments, click to retract"
+msgid "<b>%s</b>: snap rotation angle to %g° increments, click to retract"
 msgstr ""
 "<b>Ctrl</b>: 回転角度を %g°単位にスナップします。クリックで引き込みます"
 
-#: ../src/ui/tool/node.cpp:659
+#: ../src/ui/tool/node.cpp:675
+#, fuzzy
+#| msgctxt "Path handle tip"
+#| msgid "<b>Shift</b>: rotate both handles by the same angle"
 msgctxt "Path handle tip"
-msgid "<b>Shift</b>: rotate both handles by the same angle"
+msgid "<b>%1</b>: rotate both handles by the same angle"
 msgstr "<b>Shift</b>: 両方のハンドルを同じ角度で回転します"
 
-#: ../src/ui/tool/node.cpp:661
+#: ../src/ui/tool/node.cpp:677
+#, fuzzy
+#| msgctxt "Path handle tip"
+#| msgid "<b>Shift</b>: move handle"
 msgctxt "Path handle tip"
-msgid "<b>Shift</b>: move handle"
+msgid "<b>%1</b>: move handle"
 msgstr "<b>Shift</b>: ハンドルを移動"
 
-#: ../src/ui/tool/node.cpp:667
-msgctxt "Status line hint"
-msgid "Shift, Ctrl, Alt"
-msgstr "Shift, Ctrl, Alt"
-
-#: ../src/ui/tool/node.cpp:669
-msgctxt "Status line hint"
-msgid "Shift, Ctrl"
-msgstr "Shift, Ctrl"
-
-#: ../src/ui/tool/node.cpp:671
-msgctxt "Status line hint"
-msgid "Ctrl, Alt"
-msgstr "Ctrl, Alt"
-
-#: ../src/ui/tool/node.cpp:675
+#: ../src/ui/tool/node.cpp:696
 #, c-format
 msgctxt "Status line hint"
 msgid ""
@@ -34471,7 +34736,7 @@ msgstr ""
 "<b>B スプラインノードハンドル</b> (%.3g 乗): Shift+ドラッグで移動、ダブルク"
 "リックで初期化。(もっと: %s)"
 
-#: ../src/ui/tool/node.cpp:681
+#: ../src/ui/tool/node.cpp:702
 #, c-format
 msgctxt "Status line hint"
 msgid ""
@@ -34481,7 +34746,7 @@ msgstr ""
 "<b>%s</b>: ドラッグでパスを成形します。マウスカーソルを上に置くと固定し、"
 "Shift+S でスムーズに、Shift+Y で対称ノードにします。 (もっと: %s)"
 
-#: ../src/ui/tool/node.cpp:693
+#: ../src/ui/tool/node.cpp:714
 #, c-format
 msgctxt "Status line hint"
 msgid ""
@@ -34491,7 +34756,7 @@ msgstr ""
 "<b>%s</b>: ドラッグでパスを成形します。マウスカーソルを上に置くと固定し、"
 "Shift+Y で対称ノードにします。 (もっと: %s)"
 
-#: ../src/ui/tool/node.cpp:703
+#: ../src/ui/tool/node.cpp:724
 #, c-format
 msgctxt "Status line hint"
 msgid ""
@@ -34501,215 +34766,269 @@ msgstr ""
 "<b>%s</b>: ドラッグしてスムーズに、マウスを上に置いてロック、Shift+Y で対称に"
 "します。 (もっと: %s)"
 
-#: ../src/ui/tool/node.cpp:712
+#: ../src/ui/tool/node.cpp:733
 #, c-format
 msgctxt "Status line hint"
 msgid "<b>%s</b>: drag to shape the path. (more: %s)"
 msgstr "<b>%s</b>: ドラッグでパスを成形します。(もっと: %s)"
 
-#: ../src/ui/tool/node.cpp:719
+#: ../src/ui/tool/node.cpp:740
 msgctxt "Status line hint"
 msgid "<b>unknown node handle</b>"
 msgstr "<b>不明なノードハンドル</b>"
 
-#: ../src/ui/tool/node.cpp:741
+#: ../src/ui/tool/node.cpp:762
 #, c-format
 msgctxt "Status line hint"
 msgid "Move handle by %s, %s; angle %.2f°, length %s"
 msgstr "ハンドルの移動: %s, %s; 角度 %.2f°, 長さ %s"
 
-#: ../src/ui/tool/node.cpp:1610
+#: ../src/ui/tool/node.cpp:1634
 msgctxt "Path node tip"
 msgid "node handle"
 msgstr "ノードのハンドル"
 
 # This 'toggle' means more like 'fasten'.
-#: ../src/ui/tool/node.cpp:1621
+#: ../src/ui/tool/node.cpp:1651
+#, fuzzy
+#| msgctxt "Path node tip"
+#| msgid "<b>Shift</b>: drag out a handle, click to toggle selection"
 msgctxt "Path node tip"
-msgid "<b>Shift</b>: drag out a handle, click to toggle selection"
+msgid "<b>%1</b>: drag out a handle, click to toggle selection"
 msgstr ""
 "<b>Shift</b>: ドラッグでハンドルを引き出し、クリックで選択範囲に追加します"
 
 # This 'toggle' means more like 'fasten'.
-#: ../src/ui/tool/node.cpp:1623
+#: ../src/ui/tool/node.cpp:1654
+#, fuzzy
+#| msgctxt "Path node tip"
+#| msgid "<b>Shift</b>: click to toggle selection"
 msgctxt "Path node tip"
-msgid "<b>Shift</b>: click to toggle selection"
+msgid "<b>%1</b>: click to toggle selection"
 msgstr "<b>Shift</b>: クリックで選択範囲に追加します"
 
-#: ../src/ui/tool/node.cpp:1629
+#: ../src/ui/tool/node.cpp:1660
+#, fuzzy
+#| msgctxt "Path node tip"
+#| msgid ""
+#| "<b>Ctrl+Alt</b>: move along handle lines or line segment, click to delete "
+#| "node"
 msgctxt "Path node tip"
 msgid ""
-"<b>Ctrl+Alt</b>: move along handle lines or line segment, click to delete "
-"node"
+"<b>%1</b>: move along handle lines or line segment, click to delete node"
 msgstr ""
 "<b>Ctrl+Alt</b>: ハンドルまたは線分の方向に沿って移動します。クリックでノード"
 "を削除します"
 
-#: ../src/ui/tool/node.cpp:1631
+#: ../src/ui/tool/node.cpp:1665
+#, fuzzy
+#| msgctxt "Path node tip"
+#| msgid "<b>Ctrl</b>: move along axes, click to change node type"
 msgctxt "Path node tip"
-msgid "<b>Ctrl</b>: move along axes, click to change node type"
+msgid "<b>%1</b>: move along axes, click to change node type"
 msgstr ""
 "<b>Ctrl</b>: 軸方向に沿って移動します。クリックでノードタイプを変更します"
 
-#: ../src/ui/tool/node.cpp:1636
+#: ../src/ui/tool/node.cpp:1681
+#, fuzzy, c-format
+#| msgctxt "Status line hint"
+#| msgid "<b>%s</b>: drag to shape the path. (more: %s)"
 msgctxt "Path node tip"
-msgid "<b>Alt</b>: sculpt nodes"
-msgstr "<b>Alt</b>: スカルプトノード"
+msgid "<b>%s</b>: drag to shape the path. (more: %s)"
+msgstr "<b>%s</b>: ドラッグでパスを成形します。(もっと: %s)"
 
-#: ../src/ui/tool/node.cpp:1646
-#, c-format
+#: ../src/ui/tool/node.cpp:1687
+#, fuzzy, c-format
+#| msgctxt "Path node tip"
+#| msgid ""
+#| "<b>BSpline node</b> (%.3g power): drag to shape the path. (more: Shift, "
+#| "Ctrl, Alt)"
 msgctxt "Path node tip"
-msgid "<b>%s</b>: drag to shape the path. (more: Shift, Ctrl, Alt)"
-msgstr "<b>%s</b>: ドラッグでパスを成形します。(もっと: Shift、Ctrl、Alt)"
-
-#: ../src/ui/tool/node.cpp:1652
-#, c-format
-msgctxt "Path node tip"
-msgid ""
-"<b>BSpline node</b> (%.3g power): drag to shape the path. (more: Shift, "
-"Ctrl, Alt)"
+msgid "<b>BSpline node</b> (%.3g power): drag to shape the path. (more: %s)"
 msgstr ""
 "<b>B スプラインノード</b> (%.3g 乗): ドラッグしてパスを成形。(もっと: Shift、"
 "Ctrl、Alt)"
 
-#: ../src/ui/tool/node.cpp:1659
-#, c-format
+#: ../src/ui/tool/node.cpp:1694
+#, fuzzy, c-format
+#| msgctxt "Path node tip"
+#| msgid ""
+#| "<b>%s</b>: drag to shape the path, click to toggle scale/rotation "
+#| "handles. (more: Shift, Ctrl, Alt)"
 msgctxt "Path node tip"
 msgid ""
 "<b>%s</b>: drag to shape the path, click to toggle scale/rotation handles. "
-"(more: Shift, Ctrl, Alt)"
+"(more: %s)"
 msgstr ""
 "<b>%s</b>: ドラッグでパスを成形します。クリックで拡大縮小/回転ハンドルに切り"
 "替えます。(もっと: Shift、Ctrl、Alt)"
 
-#: ../src/ui/tool/node.cpp:1668
-#, c-format
+#: ../src/ui/tool/node.cpp:1703
+#, fuzzy, c-format
+#| msgctxt "Path node tip"
+#| msgid ""
+#| "<b>%s</b>: drag to shape the path, click to select only this node. (more: "
+#| "Shift, Ctrl, Alt)"
 msgctxt "Path node tip"
 msgid ""
-"<b>%s</b>: drag to shape the path, click to select only this node. (more: "
-"Shift, Ctrl, Alt)"
+"<b>%s</b>: drag to shape the path, click to select only this node. (more: %s)"
 msgstr ""
 "<b>%s</b>: ドラッグでパスを成形します。クリックでこのノードのみを選択します。"
 "(もっと: Shift、Ctrl、Alt)"
 
-#: ../src/ui/tool/node.cpp:1676
-#, c-format
+#: ../src/ui/tool/node.cpp:1711
+#, fuzzy, c-format
+#| msgctxt "Path node tip"
+#| msgid ""
+#| "<b>BSpline node</b> (%.3g power): drag to shape the path, click to select "
+#| "only this node. (more: Shift, Ctrl, Alt)"
 msgctxt "Path node tip"
 msgid ""
 "<b>BSpline node</b> (%.3g power): drag to shape the path, click to select "
-"only this node. (more: Shift, Ctrl, Alt)"
+"only this node. (more: %s)"
 msgstr ""
 "<b>B スプラインノード</b> (%.3g 乗): ドラッグしてパスを成形、クリックしてこの"
 "ノードのみ選択。 (もっと: Shift、Ctrl、Alt)"
 
-#: ../src/ui/tool/node.cpp:1697
+#: ../src/ui/tool/node.cpp:1732
 #, c-format
 msgctxt "Path node tip"
 msgid "Move node by %s, %s"
 msgstr "ノードを移動: %s, %s"
 
-#: ../src/ui/tool/node.cpp:1708
+#: ../src/ui/tool/node.cpp:1743
 msgid "Corner node"
 msgstr "角ノード"
 
-#: ../src/ui/tool/node.cpp:1712
+#: ../src/ui/tool/node.cpp:1747
 msgid "Symmetric node"
 msgstr "対称ノード"
 
-#: ../src/ui/tool/node.cpp:1714
+#: ../src/ui/tool/node.cpp:1749
 msgid "Auto-smooth node"
 msgstr "自動スムーズノード"
 
-#: ../src/ui/tool/transform-handle-set.cpp:188
+#: ../src/ui/tool/transform-handle-set.cpp:194
+#, fuzzy
+#| msgctxt "Transform handle tip"
+#| msgid "<b>Shift+Ctrl</b>: scale uniformly about the rotation center"
 msgctxt "Transform handle tip"
-msgid "<b>Shift+Ctrl</b>: scale uniformly about the rotation center"
+msgid "<b>%1</b>: scale uniformly about the rotation center"
 msgstr "<b>Shift+Ctrl</b>: 回転中心を軸にして均一に拡大縮小します"
 
-#: ../src/ui/tool/transform-handle-set.cpp:190
+#: ../src/ui/tool/transform-handle-set.cpp:196
+#, fuzzy
+#| msgctxt "Transform handle tip"
+#| msgid "<b>Ctrl:</b> scale uniformly"
 msgctxt "Transform handle tip"
-msgid "<b>Ctrl:</b> scale uniformly"
+msgid "<b>%1</b>: scale uniformly"
 msgstr "<b>Ctrl:</b> 均一に拡大縮小します"
 
-#: ../src/ui/tool/transform-handle-set.cpp:195
+#: ../src/ui/tool/transform-handle-set.cpp:204
+#, fuzzy
+#| msgctxt "Transform handle tip"
+#| msgid ""
+#| "<b>Shift+Alt</b>: scale using an integer ratio about the rotation center"
 msgctxt "Transform handle tip"
-msgid ""
-"<b>Shift+Alt</b>: scale using an integer ratio about the rotation center"
+msgid "<b>%1</b>: scale using an integer ratio about the rotation center"
 msgstr "<b>Shift+Alt</b>: 回転中心を軸にして整数比で拡大縮小します"
 
-#: ../src/ui/tool/transform-handle-set.cpp:197
+#: ../src/ui/tool/transform-handle-set.cpp:208
+#, fuzzy
+#| msgctxt "Transform handle tip"
+#| msgid "<b>Shift</b>: scale from the rotation center"
 msgctxt "Transform handle tip"
-msgid "<b>Shift</b>: scale from the rotation center"
+msgid "<b>%1</b>: scale from the rotation center"
 msgstr "<b>Shift</b>: 回転中心から拡大縮小します"
 
-#: ../src/ui/tool/transform-handle-set.cpp:200
+#: ../src/ui/tool/transform-handle-set.cpp:212
+#, fuzzy
+#| msgctxt "Transform handle tip"
+#| msgid "<b>Alt</b>: scale using an integer ratio"
 msgctxt "Transform handle tip"
-msgid "<b>Alt</b>: scale using an integer ratio"
+msgid "<b>%1</b>: scale using an integer ratio"
 msgstr "<b>Alt</b>: 整数比で拡大縮小します"
 
-#: ../src/ui/tool/transform-handle-set.cpp:202
+#: ../src/ui/tool/transform-handle-set.cpp:214
 msgctxt "Transform handle tip"
 msgid "<b>Scale handle</b>: drag to scale the selection"
 msgstr "<b>拡大縮小ハンドル</b>: ドラッグで選択範囲を拡大縮小します"
 
-#: ../src/ui/tool/transform-handle-set.cpp:208
+#: ../src/ui/tool/transform-handle-set.cpp:220
 #, c-format
 msgctxt "Transform handle tip"
 msgid "Scale by %.2f%% x %.2f%%"
 msgstr "拡大縮小: %.2f%% × %.2f%%"
 
-#: ../src/ui/tool/transform-handle-set.cpp:427
-#, c-format
+#: ../src/ui/tool/transform-handle-set.cpp:454
+#, fuzzy
+#| msgctxt "Transform handle tip"
+#| msgid ""
+#| "<b>Shift+Ctrl</b>: rotate around the opposite corner and snap angle to "
+#| "%f° increments"
 msgctxt "Transform handle tip"
 msgid ""
-"<b>Shift+Ctrl</b>: rotate around the opposite corner and snap angle to %f° "
-"increments"
+"<b>%1</b>: rotate around the opposite corner and snap angle to %2° increments"
 msgstr ""
 "<b>Shift+Ctrl</b>: 対角線上の角を中心に %f°単位にスナップして回転します"
 
-#: ../src/ui/tool/transform-handle-set.cpp:430
+#: ../src/ui/tool/transform-handle-set.cpp:458
+#, fuzzy
+#| msgctxt "Transform handle tip"
+#| msgid "<b>Shift</b>: rotate around the opposite corner"
 msgctxt "Transform handle tip"
-msgid "<b>Shift</b>: rotate around the opposite corner"
+msgid "<b>%1</b>: rotate around the opposite corner"
 msgstr "<b>Shift</b>: 対角線上の角を中心に回転します"
 
-#: ../src/ui/tool/transform-handle-set.cpp:434
-#, c-format
+#: ../src/ui/tool/transform-handle-set.cpp:462
+#, fuzzy
+#| msgctxt "Transform handle tip"
+#| msgid "<b>Ctrl</b>: snap angle to %f° increments"
 msgctxt "Transform handle tip"
-msgid "<b>Ctrl</b>: snap angle to %f° increments"
+msgid "<b>%1</b>: snap angle to %2° increments"
 msgstr "<b>Ctrl</b>: 角度を %f°単位でスナップします"
 
-#: ../src/ui/tool/transform-handle-set.cpp:436
+#: ../src/ui/tool/transform-handle-set.cpp:465
 msgctxt "Transform handle tip"
 msgid ""
 "<b>Rotation handle</b>: drag to rotate the selection around the rotation "
 "center"
 msgstr "<b>回転ハンドル</b>: ドラッグで回転中心を軸にして選択範囲を回転します"
 
-#: ../src/ui/tool/transform-handle-set.cpp:442
+#: ../src/ui/tool/transform-handle-set.cpp:471
 #, c-format
 msgctxt "Transform handle tip"
 msgid "Rotate by %.2f°"
 msgstr "回転: %.2f°"
 
-#: ../src/ui/tool/transform-handle-set.cpp:561
-#, c-format
+#: ../src/ui/tool/transform-handle-set.cpp:598
+#, fuzzy
+#| msgctxt "Transform handle tip"
+#| msgid ""
+#| "<b>Shift+Ctrl</b>: skew about the rotation center with snapping to %f° "
+#| "increments"
 msgctxt "Transform handle tip"
 msgid ""
-"<b>Shift+Ctrl</b>: skew about the rotation center with snapping to %f° "
-"increments"
+"<b>%1</b>: skew about the rotation center with snapping to %2° increments"
 msgstr "<b>Shift+Ctrl</b>: 回転中心を軸にし、%f°単位にスナップして傾斜します"
 
-#: ../src/ui/tool/transform-handle-set.cpp:564
+#: ../src/ui/tool/transform-handle-set.cpp:602
+#, fuzzy
+#| msgctxt "Transform handle tip"
+#| msgid "<b>Shift</b>: skew about the rotation center"
 msgctxt "Transform handle tip"
-msgid "<b>Shift</b>: skew about the rotation center"
+msgid "<b>%1</b>: skew about the rotation center"
 msgstr "<b>Shift</b>: 回転中心を軸に傾斜します"
 
-#: ../src/ui/tool/transform-handle-set.cpp:568
-#, c-format
+#: ../src/ui/tool/transform-handle-set.cpp:606
+#, fuzzy
+#| msgctxt "Transform handle tip"
+#| msgid "<b>Ctrl</b>: snap skew angle to %f° increments"
 msgctxt "Transform handle tip"
-msgid "<b>Ctrl</b>: snap skew angle to %f° increments"
+msgid "<b>%1</b>: snap skew angle to %2° increments"
 msgstr "<b>Ctrl</b>: 角度 %f°単位にスナップして傾斜します"
 
-#: ../src/ui/tool/transform-handle-set.cpp:571
+#: ../src/ui/tool/transform-handle-set.cpp:610
 msgctxt "Transform handle tip"
 msgid ""
 "<b>Skew handle</b>: drag to skew (shear) selection about the opposite handle"
@@ -34717,19 +35036,19 @@ msgstr ""
 "<b>傾斜ハンドル</b>: ドラッグで反対側のハンドルを軸にして選択範囲を傾斜 (せん"
 "断) します"
 
-#: ../src/ui/tool/transform-handle-set.cpp:578
+#: ../src/ui/tool/transform-handle-set.cpp:617
 #, c-format
 msgctxt "Transform handle tip"
 msgid "Skew horizontally by %.2f°"
 msgstr "水平方向の傾斜: %.2f°"
 
-#: ../src/ui/tool/transform-handle-set.cpp:581
+#: ../src/ui/tool/transform-handle-set.cpp:620
 #, c-format
 msgctxt "Transform handle tip"
 msgid "Skew vertically by %.2f°"
 msgstr "垂直方向の傾斜: %.2f°"
 
-#: ../src/ui/tool/transform-handle-set.cpp:632
+#: ../src/ui/tool/transform-handle-set.cpp:674
 msgctxt "Transform handle tip"
 msgid "<b>Rotation center</b>: drag to change the origin of transforms"
 msgstr "<b>回転中心</b>: ドラッグで変形の原点を変更します"
@@ -35511,7 +35830,7 @@ msgstr "フォントスタイル"
 
 #: ../src/ui/toolbar/text-toolbar.cpp:261
 #: ../src/ui/toolbar/text-toolbar.cpp:1517
-#: ../src/ui/widget/font-selector.cpp:38 ../src/ui/widget/font-selector.cpp:223
+#: ../src/ui/widget/font-selector.cpp:38 ../src/ui/widget/font-selector.cpp:226
 #: ../share/ui/font-list.glade:419 ../share/ui/font-list.glade:602
 msgid "Font size"
 msgstr "フォントサイズ"
@@ -35664,7 +35983,7 @@ msgstr ""
 msgid "Snap ellipse to mouse pointer"
 msgstr "<b>Alt</b>: 楕円をマウスポインタにスナップ"
 
-#: ../src/ui/tools/arc-tool.cpp:203
+#: ../src/ui/tools/arc-tool.cpp:203 ../src/ui/tools/rect-tool.cpp:222
 #, fuzzy
 #| msgid "<b>Shift</b>: draw around the starting point"
 msgid "Draw around the starting point"
@@ -36350,7 +36669,7 @@ msgctxt "Undo"
 msgid "Create mesh"
 msgstr "メッシュを作成"
 
-#: ../src/ui/tools/node-tool.cpp:418
+#: ../src/ui/tools/node-tool.cpp:424
 #, c-format
 msgid ""
 "<b>Draw over</b> lines to select their nodes; release <b>%s</b> to switch to "
@@ -36359,7 +36678,7 @@ msgstr ""
 "オブジェクト上に<b>線を引く</b>とそのオブジェクトのノードを選択します。"
 "<b>%s</b> を放すとラバーバンド選択に切り替わります"
 
-#: ../src/ui/tools/node-tool.cpp:421
+#: ../src/ui/tools/node-tool.cpp:427
 #, c-format
 msgid ""
 "<b>Drag around</b> nodes to select them; press <b>%s</b> to switch to box "
@@ -36369,107 +36688,115 @@ msgstr ""
 "すとボックス選択に切り替わります"
 
 # This 'toggle' means more like 'fasten'.
-#: ../src/ui/tools/node-tool.cpp:633
+#: ../src/ui/tools/node-tool.cpp:639
+#, fuzzy, c-format
+#| msgctxt "Node tool tip"
+#| msgid ""
+#| "<b>Shift</b>: drag to add nodes to the selection, click to toggle object "
+#| "selection"
 msgctxt "Node tool tip"
 msgid ""
-"<b>Shift</b>: drag to add nodes to the selection, click to toggle object "
+"<b>%s</b>: drag to add nodes to the selection, click to toggle object "
 "selection"
 msgstr ""
 "<b>Shift</b>: ドラッグで選択範囲にノードを追加、クリックで選択オブジェクトに"
 "追加します"
 
-#: ../src/ui/tools/node-tool.cpp:637
+#: ../src/ui/tools/node-tool.cpp:643
+#, fuzzy, c-format
+#| msgctxt "Node tool tip"
+#| msgid "<b>Shift</b>: drag to add nodes to the selection"
 msgctxt "Node tool tip"
-msgid "<b>Shift</b>: drag to add nodes to the selection"
+msgid "<b>%s</b>: drag to add nodes to the selection"
 msgstr "<b>Shift</b>: ドラッグで選択範囲にノードを追加します"
 
-#: ../src/ui/tools/node-tool.cpp:655
+#: ../src/ui/tools/node-tool.cpp:662
 msgid "<b>%1 of %2</b> node selected."
 msgid_plural "<b>%1 of %2</b> nodes selected."
 msgstr[0] "<b>%1 個中 %2 個</b> のノードを選択。"
 
 #. TRANSLATORS: %1 is an angle in degrees, formatted with two decimal places.
-#: ../src/ui/tools/node-tool.cpp:673
+#: ../src/ui/tools/node-tool.cpp:680
 msgid "Angle: %1°."
 msgstr "角度: %1°."
 
-#: ../src/ui/tools/node-tool.cpp:680
+#: ../src/ui/tools/node-tool.cpp:687
 msgctxt "Node tool tip"
 msgid "%1 Drag to select nodes, click to edit only this object (more: Shift)"
 msgstr ""
 "%1 ドラッグでノードを選択、クリックでこのオブジェクトのみを編集します (もっ"
 "と: Shift)"
 
-#: ../src/ui/tools/node-tool.cpp:686
+#: ../src/ui/tools/node-tool.cpp:693
 msgctxt "Node tool tip"
 msgid "%1 Drag to select nodes, click to clear the selection"
 msgstr "%1 ドラッグでノードを選択、クリックで選択を解除します"
 
-#: ../src/ui/tools/node-tool.cpp:693
+#: ../src/ui/tools/node-tool.cpp:700
 msgctxt "Node tool tip"
 msgid "Drag to select nodes, click to edit only this object"
 msgstr "ドラッグでノードを選択、クリックでこのオブジェクトのみを編集します"
 
-#: ../src/ui/tools/node-tool.cpp:696
+#: ../src/ui/tools/node-tool.cpp:703
 msgctxt "Node tool tip"
 msgid "Drag to select nodes, click to clear the selection"
 msgstr "ドラッグでノードを選択、クリックで選択を解除します"
 
-#: ../src/ui/tools/node-tool.cpp:701
+#: ../src/ui/tools/node-tool.cpp:708
 msgctxt "Node tool tip"
 msgid "Drag to select objects to edit, click to edit this object (more: Shift)"
 msgstr ""
 "ドラッグして編集するオブジェクトを選択してください。クリックでこのオブジェク"
 "トを編集します。(もっと: Shift)"
 
-#: ../src/ui/tools/node-tool.cpp:704
+#: ../src/ui/tools/node-tool.cpp:711
 msgctxt "Node tool tip"
 msgid "Drag to select objects to edit"
 msgstr "ドラッグして編集するオブジェクトを選択してください"
 
-#: ../src/ui/tools/pages-tool.cpp:54
+#: ../src/ui/tools/pages-tool.cpp:56
 msgid "Resize page"
 msgstr "ページのサイズを変更"
 
-#: ../src/ui/tools/pages-tool.cpp:62
+#: ../src/ui/tools/pages-tool.cpp:64
 msgid "Set page margin"
 msgstr "ページ余白を設定"
 
-#: ../src/ui/tools/pages-tool.cpp:77
+#: ../src/ui/tools/pages-tool.cpp:79
 #, fuzzy
 #| msgid "Cyan offset"
 msgid "Root Canvas Offset"
 msgstr "シアンのオフセット"
 
-#: ../src/ui/tools/pages-tool.cpp:234
+#: ../src/ui/tools/pages-tool.cpp:236
 #, fuzzy
 #| msgid "Average offset:"
 msgctxt "Undo"
 msgid "Move page offset"
 msgstr "平均オフセット量:"
 
-#: ../src/ui/tools/pages-tool.cpp:260
+#: ../src/ui/tools/pages-tool.cpp:262
 #, fuzzy
 #| msgid "Resize page"
 msgctxt "Undo"
 msgid "Resize page"
 msgstr "ページのサイズを変更"
 
-#: ../src/ui/tools/pages-tool.cpp:295
+#: ../src/ui/tools/pages-tool.cpp:297
 #, fuzzy
 #| msgid "Edit page margin"
 msgctxt "Undo"
 msgid "Adjust page margin"
 msgstr "ページ余白を編集"
 
-#: ../src/ui/tools/pages-tool.cpp:412
+#: ../src/ui/tools/pages-tool.cpp:414
 #, fuzzy
 #| msgid "Average offset:"
 msgctxt "Undo"
 msgid "Move page position"
 msgstr "平均オフセット量:"
 
-#: ../src/ui/tools/pages-tool.cpp:416
+#: ../src/ui/tools/pages-tool.cpp:418
 #, fuzzy
 #| msgid "Create a new page"
 msgctxt "Undo"
@@ -36618,90 +36945,106 @@ msgstr ""
 msgid "Finishing freehand sketch"
 msgstr "フリーハンドスケッチを終了"
 
-#: ../src/ui/tools/rect-tool.cpp:219
-msgid ""
-"<b>Ctrl</b>: make square or integer-ratio rect, lock a rounded corner "
-"circular"
+#: ../src/ui/tools/rect-tool.cpp:220
+#, fuzzy
+#| msgid ""
+#| "<b>Ctrl</b>: make square or integer-ratio rect, lock a rounded corner "
+#| "circular"
+msgid "Make square or integer-ratio rect, lock a rounded corner circular"
 msgstr ""
 "<b>Ctrl</b>: 正方形または縦横が整数比の矩形を作成、または角の丸みを真円にしま"
 "す"
 
-#: ../src/ui/tools/rect-tool.cpp:220
-msgid "<b>Shift</b>: draw around the starting point"
-msgstr "<b>Shift</b>: 始点を中心に描画します"
-
 #: ../src/ui/tools/rect-tool.cpp:221
-msgid "<b>Alt</b>: use with Ctrl to make square"
+#, fuzzy
+#| msgid "<b>Alt</b>: use with Ctrl to make square"
+msgid "Use with Ctrl to make square"
 msgstr "<b>Alt</b>: Ctrl と一緒に使用すると矩形作成"
 
-#: ../src/ui/tools/rect-tool.cpp:356
-#, c-format
+#: ../src/ui/tools/rect-tool.cpp:350
+#, fuzzy, c-format
+#| msgid ""
+#| "<b>Rectangle</b>: %s &#215; %s (constrained to ratio %d:%d); with "
+#| "<b>Shift</b> to draw around the starting point"
 msgid ""
-"<b>Rectangle</b>: %s &#215; %s (constrained to ratio %d:%d); with <b>Shift</"
-"b> to draw around the starting point"
+"<b>Rectangle</b>: %s &#215; %s (constrained to ratio %d:%d); with <b>%s</b> "
+"to draw around the starting point"
 msgstr ""
 "<b>矩形</b>: %s x %s (縦横比 %d:%d 固定)。<b>Shift</b> で始点を中心に描画しま"
 "す"
 
-#: ../src/ui/tools/rect-tool.cpp:361
-#, c-format
+#: ../src/ui/tools/rect-tool.cpp:356
+#, fuzzy, c-format
+#| msgid ""
+#| "<b>Rectangle</b>: %s &#215; %s (constrained to golden ratio 1.618 : 1); "
+#| "with <b>Shift</b> to draw around the starting point"
 msgid ""
 "<b>Rectangle</b>: %s &#215; %s (constrained to golden ratio 1.618 : 1); with "
-"<b>Shift</b> to draw around the starting point"
+"<b>%s</b> to draw around the starting point"
 msgstr ""
 "<b>矩形</b>: %s x %s (黄金比 1.618 : 1 固定)。<b>Shift</b> で始点を中心に描画"
 "します"
 
-#: ../src/ui/tools/rect-tool.cpp:365
-#, c-format
+#: ../src/ui/tools/rect-tool.cpp:360
+#, fuzzy, c-format
+#| msgid ""
+#| "<b>Rectangle</b>: %s &#215; %s (constrained to golden ratio 1 : 1.618); "
+#| "with <b>Shift</b> to draw around the starting point"
 msgid ""
 "<b>Rectangle</b>: %s &#215; %s (constrained to golden ratio 1 : 1.618); with "
-"<b>Shift</b> to draw around the starting point"
+"<b>%s</b> to draw around the starting point"
 msgstr ""
 "<b>矩形</b>: %s x %s (黄金比 1 : 1.618 固定)。<b>Shift</b> で始点を中心に描画"
 "します"
 
-#: ../src/ui/tools/rect-tool.cpp:371
-#, c-format
+#: ../src/ui/tools/rect-tool.cpp:366
+#, fuzzy, c-format
+#| msgid ""
+#| "<b>Rectangle</b>: %s &#215; %s; with <b>Ctrl</b> to make square, integer-"
+#| "ratio, or golden-ratio rectangle; with <b>Shift</b> to draw around the "
+#| "starting point"
 msgid ""
-"<b>Rectangle</b>: %s &#215; %s; with <b>Ctrl</b> to make square, integer-"
-"ratio, or golden-ratio rectangle; with <b>Shift</b> to draw around the "
-"starting point"
+"<b>Rectangle</b>: %s &#215; %s; with <b>%s</b> to make square, integer-"
+"ratio, or golden-ratio rectangle; with <b>%s</b> to draw around the starting "
+"point"
 msgstr ""
 "<b>矩形</b>: %s x %s。<b>Ctrl</b> で縦横が整数比または黄金比の矩形を作成、"
 "<b>Shift</b> で始点を中心に描画します"
 
-#: ../src/ui/tools/rect-tool.cpp:391
+#: ../src/ui/tools/rect-tool.cpp:387
 #, fuzzy
 #| msgid "Create rectangle"
 msgctxt "Undo"
 msgid "Create rectangle"
 msgstr "矩形を作成"
 
-#: ../src/ui/tools/select-tool.cpp:68
-#, c-format
+#: ../src/ui/tools/select-tool.cpp:73
+#, fuzzy, c-format
+#| msgid ""
+#| "No objects selected. Click, %s+click, %s+scroll mouse on top of objects, "
+#| "or drag around objects to select."
 msgid ""
-"No objects selected. Click, %s+click, %s+scroll mouse on top of objects, or "
+"No objects selected. Click, %s+Click, %s+Scroll mouse on top of objects, or "
 "drag around objects to select."
 msgstr ""
 "オブジェクトが選択されていません。オブジェクトをクリック、%s+クリック、オブ"
 "ジェクト上で%s+マウススクロール、または囲むようにドラッグして選択してくださ"
 "い。"
 
-#: ../src/ui/tools/select-tool.cpp:74
+#: ../src/ui/tools/select-tool.cpp:79
 msgid "Click selection again to toggle scale/rotation handles"
 msgstr ""
 "選択オブジェクトのクリックで拡大縮小ハンドル/回転ハンドルが切り替わります"
 
-#: ../src/ui/tools/select-tool.cpp:143
+#: ../src/ui/tools/select-tool.cpp:148
 msgid "Move canceled."
 msgstr "移動をキャンセルしました。"
 
-#: ../src/ui/tools/select-tool.cpp:151
+#: ../src/ui/tools/select-tool.cpp:156
 msgid "Selection canceled."
 msgstr "選択をキャンセルしました。"
 
-#: ../src/ui/tools/select-tool.cpp:605
+#: ../src/ui/tools/select-tool.cpp:610
 #, fuzzy, c-format
 #| msgid ""
 #| "<b>Draw over</b> objects to select them; release <b>%s</b> to switch to "
@@ -36713,7 +37056,7 @@ msgstr ""
 "オブジェクト上に<b>線を引く</b>と選択します。<b>%s</b> を放すとラバーバンド選"
 "択に切り替わります"
 
-#: ../src/ui/tools/select-tool.cpp:608
+#: ../src/ui/tools/select-tool.cpp:613
 #, fuzzy, c-format
 #| msgid ""
 #| "<b>Drag near</b> objects to select them; press <b>%s</b> to switch to "
@@ -36725,7 +37068,7 @@ msgstr ""
 "オブジェクトの<b>周囲をドラッグ</b>すると選択します。<b>%s</b> を押すとタッチ"
 "選択に切り替わります"
 
-#: ../src/ui/tools/select-tool.cpp:611
+#: ../src/ui/tools/select-tool.cpp:616
 #, fuzzy, c-format
 #| msgid ""
 #| "<b>Drag around</b> objects to select them; press <b>%s</b> to switch to "
@@ -36737,7 +37080,7 @@ msgstr ""
 "オブジェクトの<b>周囲をドラッグ</b>すると選択します。<b>%s</b> を押すとタッチ"
 "選択に切り替わります"
 
-#: ../src/ui/tools/select-tool.cpp:978
+#: ../src/ui/tools/select-tool.cpp:983
 msgid "Selected object is not a group. Cannot enter."
 msgstr "選択オブジェクトはグループでありません。グループに入れません。"
 
@@ -36833,35 +37176,29 @@ msgstr "ペンセグメントをガイドに"
 msgid "Convert the pen shape into guides."
 msgstr "ペンのシェイプをガイドへ変換"
 
-#: ../src/ui/tools/spiral-tool.cpp:203
-msgid "<b>Ctrl</b>: snap angle"
-msgstr "<b>Ctrl</b> で角度をスナップします"
-
-#: ../src/ui/tools/spiral-tool.cpp:205
-msgid "<b>Alt</b>: lock spiral radius"
-msgstr "<b>Alt</b> でらせんの半径を固定します"
-
-#: ../src/ui/tools/spiral-tool.cpp:319
-#, c-format
+#: ../src/ui/tools/spiral-tool.cpp:306
+#, fuzzy, c-format
+#| msgid ""
+#| "<b>Spiral</b>: radius %s, angle %.2f&#176;; with <b>Ctrl</b> to snap angle"
 msgid ""
-"<b>Spiral</b>: radius %s, angle %.2f&#176;; with <b>Ctrl</b> to snap angle"
+"<b>Spiral</b>: radius %s, angle %.2f&#176;; with <b>%s</b> to snap angle"
 msgstr ""
 "<b>らせん</b>: 半径%s, 角度%.2f&#176;。<b>Ctrl</b> で角度をスナップします"
 
-#: ../src/ui/tools/spiral-tool.cpp:344
+#: ../src/ui/tools/spiral-tool.cpp:332
 #, fuzzy
 #| msgid "Create spiral"
 msgctxt "Undo"
 msgid "Create spiral"
 msgstr "らせんを作成"
 
-#: ../src/ui/tools/spray-tool.cpp:193 ../src/ui/tools/tweak-tool.cpp:129
+#: ../src/ui/tools/spray-tool.cpp:193 ../src/ui/tools/tweak-tool.cpp:130
 #, c-format
 msgid "<b>%i</b> object selected"
 msgid_plural "<b>%i</b> objects selected"
 msgstr[0] "<b>%i</b> 個のオブジェクトが選択されています"
 
-#: ../src/ui/tools/spray-tool.cpp:195 ../src/ui/tools/tweak-tool.cpp:131
+#: ../src/ui/tools/spray-tool.cpp:195 ../src/ui/tools/tweak-tool.cpp:132
 msgid "<b>Nothing</b> selected"
 msgstr "<b>何も</b>選択されていません"
 
@@ -36895,51 +37232,51 @@ msgstr ""
 "単一パス</b>でスプレーします。右クリック+移動でシングルクリックしたアイテムを"
 "更新します。"
 
-#: ../src/ui/tools/spray-tool.cpp:1240
+#: ../src/ui/tools/spray-tool.cpp:1238
 msgid "<b>Nothing selected!</b> Select objects to spray."
 msgstr ""
 "<b>何も選択されていません!</b> スプレーするオブジェクトを選択してください。"
 
-#: ../src/ui/tools/spray-tool.cpp:1300
+#: ../src/ui/tools/spray-tool.cpp:1298
 #, fuzzy
 #| msgid "Spray with copies"
 msgctxt "Undo"
 msgid "Spray with copies"
 msgstr "コピーでスプレー"
 
-#: ../src/ui/tools/spray-tool.cpp:1303
+#: ../src/ui/tools/spray-tool.cpp:1301
 #, fuzzy
 #| msgid "Spray with clones"
 msgctxt "Undo"
 msgid "Spray with clones"
 msgstr "クローンでスプレー"
 
-#: ../src/ui/tools/spray-tool.cpp:1306
+#: ../src/ui/tools/spray-tool.cpp:1304
 #, fuzzy
 #| msgid "Spray in single path"
 msgctxt "Undo"
 msgid "Spray in single path"
 msgstr "単一パスのスプレー"
 
-#: ../src/ui/tools/star-tool.cpp:210
-msgid "<b>Ctrl</b>: snap angle; keep rays radial"
-msgstr "<b>Ctrl</b> で角度をスナップ、または光線半径を維持します"
-
-#: ../src/ui/tools/star-tool.cpp:332
-#, c-format
+#: ../src/ui/tools/star-tool.cpp:318
+#, fuzzy, c-format
+#| msgid ""
+#| "<b>Polygon</b>: radius %s, angle %.2f&#176;; with <b>Ctrl</b> to snap "
+#| "angle"
 msgid ""
-"<b>Polygon</b>: radius %s, angle %.2f&#176;; with <b>Ctrl</b> to snap angle"
+"<b>Polygon</b>: radius %s, angle %.2f&#176;; with <b>%s</b> to snap angle"
 msgstr ""
 "<b>多角形</b>: 半径 %s、角度 %.2f&#176;。<b>Ctrl</b> で角度をスナップします"
 
-#: ../src/ui/tools/star-tool.cpp:333
-#, c-format
-msgid ""
-"<b>Star</b>: radius %s, angle %.2f&#176;; with <b>Ctrl</b> to snap angle"
+#: ../src/ui/tools/star-tool.cpp:319
+#, fuzzy, c-format
+#| msgid ""
+#| "<b>Star</b>: radius %s, angle %.2f&#176;; with <b>Ctrl</b> to snap angle"
+msgid "<b>Star</b>: radius %s, angle %.2f&#176;; with <b>%s</b> to snap angle"
 msgstr ""
 "<b>星形</b>: 半径 %s、角度 %.2f&#176;。<b>Ctrl</b> で角度をスナップします"
 
-#: ../src/ui/tools/star-tool.cpp:357
+#: ../src/ui/tools/star-tool.cpp:343
 #, fuzzy
 #| msgid "Create star"
 msgctxt "Undo"
@@ -36953,39 +37290,39 @@ msgctxt "Undo"
 msgid "Delete text"
 msgstr "テキストを削除"
 
-#: ../src/ui/tools/text-tool.cpp:277
+#: ../src/ui/tools/text-tool.cpp:279
 #, fuzzy
 #| msgid "Create text"
 msgctxt "Undo"
 msgid "Create text"
 msgstr "テキストを作成"
 
-#: ../src/ui/tools/text-tool.cpp:299
+#: ../src/ui/tools/text-tool.cpp:301
 msgid "Non-printable character"
 msgstr "印刷不可能な文字"
 
-#: ../src/ui/tools/text-tool.cpp:317
+#: ../src/ui/tools/text-tool.cpp:319
 #, fuzzy
 #| msgid "Insert Unicode character"
 msgctxt "Undo"
 msgid "Insert Unicode character"
 msgstr "Unicode 文字を挿入"
 
-#: ../src/ui/tools/text-tool.cpp:349
+#: ../src/ui/tools/text-tool.cpp:351
 #, c-format
 msgid "Unicode (<b>Enter</b> to finish): %s: %s"
 msgstr "Unicode (<b>Enter</b> で完了): %s: %s"
 
-#: ../src/ui/tools/text-tool.cpp:351 ../src/ui/tools/text-tool.cpp:727
+#: ../src/ui/tools/text-tool.cpp:353 ../src/ui/tools/text-tool.cpp:729
 msgid "Unicode (<b>Enter</b> to finish): "
 msgstr "Unicode (<b>Enter</b> で完了): "
 
-#: ../src/ui/tools/text-tool.cpp:422
+#: ../src/ui/tools/text-tool.cpp:424
 #, c-format
 msgid "<b>Flowed text frame</b>: %s &#215; %s"
 msgstr "<b>流し込みテキストのフレーム</b>: %s &#215; %s"
 
-#: ../src/ui/tools/text-tool.cpp:495
+#: ../src/ui/tools/text-tool.cpp:497
 #, fuzzy, c-format
 #| msgid ""
 #| "<b>Click</b> to edit the text, <b>drag</b> to select part of the text."
@@ -36995,22 +37332,22 @@ msgstr ""
 "<b>クリック</b>でテキストを編集、<b>ドラッグ</b>でテキストの一部を選択しま"
 "す。"
 
-#: ../src/ui/tools/text-tool.cpp:552
+#: ../src/ui/tools/text-tool.cpp:554
 msgid "Type text; <b>Enter</b> to start new line."
 msgstr "テキストをキーボードから入力してください。<b>Enter</b> で改行します。"
 
-#: ../src/ui/tools/text-tool.cpp:570
+#: ../src/ui/tools/text-tool.cpp:572
 msgid "Flowed text is created."
 msgstr "流し込みテキストが作成されました。"
 
-#: ../src/ui/tools/text-tool.cpp:571
+#: ../src/ui/tools/text-tool.cpp:573
 #, fuzzy
 #| msgid "Create flowed text"
 msgctxt "Undo"
 msgid "Create flowed text"
 msgstr "流し込みテキストの作成"
 
-#: ../src/ui/tools/text-tool.cpp:574
+#: ../src/ui/tools/text-tool.cpp:576
 msgid ""
 "The frame is <b>too small</b> for the current font size. Flowed text not "
 "created."
@@ -37018,134 +37355,134 @@ msgstr ""
 "そのフレームは現在のフォントサイズに対して<b>小さすぎます</b>。流し込みテキス"
 "トは作成されません。"
 
-#: ../src/ui/tools/text-tool.cpp:583
+#: ../src/ui/tools/text-tool.cpp:585
 msgid "Text spacing modification is not supported in SVG Flowtext"
 msgstr ""
 
-#: ../src/ui/tools/text-tool.cpp:712
+#: ../src/ui/tools/text-tool.cpp:714
 msgid "No-break space"
 msgstr "ノーブレークスペース"
 
-#: ../src/ui/tools/text-tool.cpp:713
+#: ../src/ui/tools/text-tool.cpp:715
 #, fuzzy
 #| msgid "Insert no-break space"
 msgctxt "Undo"
 msgid "Insert no-break space"
 msgstr "ノーブレークスペースの挿入"
 
-#: ../src/ui/tools/text-tool.cpp:762
+#: ../src/ui/tools/text-tool.cpp:764
 #, fuzzy
 #| msgid "Make bold"
 msgctxt "Undo"
 msgid "Make bold"
 msgstr "太字にする"
 
-#: ../src/ui/tools/text-tool.cpp:792
+#: ../src/ui/tools/text-tool.cpp:794
 #, fuzzy
 #| msgid "Make italic"
 msgctxt "Undo"
 msgid "Make italic"
 msgstr "斜体にする"
 
-#: ../src/ui/tools/text-tool.cpp:835
+#: ../src/ui/tools/text-tool.cpp:837
 #, fuzzy
 #| msgid "New line"
 msgctxt "Undo"
 msgid "New line"
 msgstr "改行"
 
-#: ../src/ui/tools/text-tool.cpp:877
+#: ../src/ui/tools/text-tool.cpp:879
 #, fuzzy
 #| msgid "Backspace"
 msgctxt "Undo"
 msgid "Backspace"
 msgstr "バックスペース"
 
-#: ../src/ui/tools/text-tool.cpp:930
+#: ../src/ui/tools/text-tool.cpp:932
 #, fuzzy
 #| msgid "Kern to the left"
 msgctxt "Undo"
 msgid "Kern to the left"
 msgstr "左に揃える"
 
-#: ../src/ui/tools/text-tool.cpp:957
+#: ../src/ui/tools/text-tool.cpp:959
 #, fuzzy
 #| msgid "Kern to the right"
 msgctxt "Undo"
 msgid "Kern to the right"
 msgstr "右に揃える"
 
-#: ../src/ui/tools/text-tool.cpp:984
+#: ../src/ui/tools/text-tool.cpp:986
 #, fuzzy
 #| msgid "Kern up"
 msgctxt "Undo"
 msgid "Kern up"
 msgstr "上に詰める"
 
-#: ../src/ui/tools/text-tool.cpp:1011
+#: ../src/ui/tools/text-tool.cpp:1013
 #, fuzzy
 #| msgid "Kern down"
 msgctxt "Undo"
 msgid "Kern down"
 msgstr "下に詰める"
 
-#: ../src/ui/tools/text-tool.cpp:1095
+#: ../src/ui/tools/text-tool.cpp:1097
 #, fuzzy
 #| msgid "Rotate counterclockwise"
 msgctxt "Undo"
 msgid "Rotate counter-clockwise"
 msgstr "反時計回りに回転"
 
-#: ../src/ui/tools/text-tool.cpp:1116
+#: ../src/ui/tools/text-tool.cpp:1118
 #, fuzzy
 #| msgid "Rotate clockwise"
 msgctxt "Undo"
 msgid "Rotate clockwise"
 msgstr "時計回りに回転"
 
-#: ../src/ui/tools/text-tool.cpp:1134
+#: ../src/ui/tools/text-tool.cpp:1136
 #, fuzzy
 #| msgid "Contract line spacing"
 msgctxt "Undo"
 msgid "Contract line spacing"
 msgstr "行間隔を縮める"
 
-#: ../src/ui/tools/text-tool.cpp:1141
+#: ../src/ui/tools/text-tool.cpp:1143
 #, fuzzy
 #| msgid "Contract letter spacing"
 msgctxt "Undo"
 msgid "Contract letter spacing"
 msgstr "文字間隔を縮める"
 
-#: ../src/ui/tools/text-tool.cpp:1160
+#: ../src/ui/tools/text-tool.cpp:1162
 #, fuzzy
 #| msgid "Expand line spacing"
 msgctxt "Undo"
 msgid "Expand line spacing"
 msgstr "行間隔を広げる"
 
-#: ../src/ui/tools/text-tool.cpp:1167
+#: ../src/ui/tools/text-tool.cpp:1169
 #, fuzzy
 #| msgid "Expand letter spacing"
 msgctxt "Undo"
 msgid "Expand letter spacing"
 msgstr "文字間隔を広げる"
 
-#: ../src/ui/tools/text-tool.cpp:1302
+#: ../src/ui/tools/text-tool.cpp:1304
 #, fuzzy
 #| msgid "Paste text"
 msgctxt "Undo"
 msgid "Paste text"
 msgstr "テキストの貼り付け"
 
-#: ../src/ui/tools/text-tool.cpp:1587
+#: ../src/ui/tools/text-tool.cpp:1589
 #, c-format
 msgid "Type or edit text (%d character%s); <b>Enter</b> to start new line."
 msgid_plural ""
 "Type or edit text (%d characters%s); <b>Enter</b> to start new line."
 msgstr[0] "テキストの編集 (%d 個の文字%s); <b>Enter</b> で改行します。"
 
-#: ../src/ui/tools/text-tool.cpp:1588
+#: ../src/ui/tools/text-tool.cpp:1590
 #, c-format
 msgid ""
 "Type or edit flowed text (%d character%s); <b>Enter</b> to start new "
@@ -37157,7 +37494,7 @@ msgstr[0] ""
 "流し込みテキストの編集 (%d 個の文字%s); <b>Enter</b> で新しい段落を開始しま"
 "す。"
 
-#: ../src/ui/tools/text-tool.cpp:1707 ../src/ui/tools/tool-data.cpp:62
+#: ../src/ui/tools/text-tool.cpp:1709 ../src/ui/tools/tool-data.cpp:62
 msgid ""
 "<b>Click</b> to select or create text, <b>drag</b> to create flowed text; "
 "then type."
@@ -37165,7 +37502,7 @@ msgstr ""
 "<b>クリック</b>でテキストを選択または作成、<b>ドラッグ</b>で流し込みテキスト"
 "を作成します。その後に入力してください。"
 
-#: ../src/ui/tools/tool-base.cpp:661
+#: ../src/ui/tools/tool-base.cpp:663
 msgid "<b>Space+mouse move</b> to pan canvas"
 msgstr "<b>スペース+マウス移動</b> でキャンバスをパンします"
 
@@ -37282,14 +37619,18 @@ msgstr ""
 "成、<b>ハンドルをドラッグ</b>でメッシュを調整します。"
 
 #: ../src/ui/tools/tool-data.cpp:65
+#, fuzzy
+#| msgid ""
+#| "<b>Click</b> or <b>drag around an area</b> to zoom in, <b>Shift+click</b> "
+#| "to zoom out."
 msgid ""
-"<b>Click</b> or <b>drag around an area</b> to zoom in, <b>Shift+click</b> to "
+"<b>Click</b> or <b>drag around an area</b> to zoom in, <b>%1+Click</b> to "
 "zoom out."
 msgstr ""
 "<b>クリック</b>または<b>領域を囲むようにドラッグ</b>してズームイン、"
 "<b>Shift+クリック</b>でズームアウトします。"
 
-#: ../src/ui/tools/tool-data.cpp:66
+#: ../src/ui/tools/tool-data.cpp:67
 msgid ""
 "<b>Drag</b> to measure the dimensions of objects.  Press <b>Alt+C</b> to "
 "copy the length to the clipboard."
@@ -37297,7 +37638,7 @@ msgstr ""
 "<b>ドラッグ</b>でオブジェクトの寸法を測ります。<b>Alt+C</b> を押すと寸法をク"
 "リップボードにコピーします。"
 
-#: ../src/ui/tools/tool-data.cpp:67
+#: ../src/ui/tools/tool-data.cpp:68
 #, fuzzy
 #| msgid ""
 #| "<b>Click</b> to set fill, <b>Shift+click</b> to set stroke; <b>drag</b> "
@@ -37312,11 +37653,11 @@ msgstr ""
 "定します。<b>ドラッグ</b>でドラッグ領域の平均色を設定します。<b>Alt</b>で反転"
 "色を設定します。<b>Ctrl+C</b>でマウス位置の色をクリップボードへコピーします"
 
-#: ../src/ui/tools/tool-data.cpp:70
+#: ../src/ui/tools/tool-data.cpp:71
 msgid "To tweak a path by pushing, select it and drag over it."
 msgstr "パスを押して微調整するには、選択してその上でドラッグしてください。"
 
-#: ../src/ui/tools/tool-data.cpp:71
+#: ../src/ui/tools/tool-data.cpp:72
 msgid ""
 "<b>Drag</b>, <b>click</b> or <b>click and scroll</b> to spray the selected "
 "objects."
@@ -37324,12 +37665,12 @@ msgstr ""
 "<b>ドラッグ</b>、<b>クリック</b>、あるいは<b>クリック+マウススクロール</b>で"
 "選択オブジェクトをスプレーします。"
 
-#: ../src/ui/tools/tool-data.cpp:72
+#: ../src/ui/tools/tool-data.cpp:73
 msgid "<b>Click and drag</b> between shapes to create a connector."
 msgstr ""
 "シェイプの間で<b>クリックおよびドラッグ</b>してコネクターを作成します。"
 
-#: ../src/ui/tools/tool-data.cpp:73
+#: ../src/ui/tools/tool-data.cpp:74
 #, fuzzy
 #| msgid ""
 #| "<b>Click</b> to paint a bounded area, <b>Shift+click</b> to union the new "
@@ -37344,193 +37685,205 @@ msgstr ""
 "択オブジェクトを統合して新しく塗り、<b>Ctrl+クリック</b>でクリックしたオブ"
 "ジェクトのフィルとストロークを現在の設定に変更します。"
 
-#: ../src/ui/tools/tool-data.cpp:76
+#: ../src/ui/tools/tool-data.cpp:77
 msgid "<b>Drag</b> to erase."
 msgstr "<b>ドラッグ</b>で消去します。"
 
-#: ../src/ui/tools/tool-data.cpp:77
+#: ../src/ui/tools/tool-data.cpp:78
 msgid "Choose a subtool from the toolbar"
 msgstr "ツールバーからサブツールを選択してください"
 
-#: ../src/ui/tools/tool-data.cpp:78
+#: ../src/ui/tools/tool-data.cpp:79
 msgid "Create and manage pages."
 msgstr "ページを作成および管理。"
 
-#: ../src/ui/tools/tool-data.cpp:79
+#: ../src/ui/tools/tool-data.cpp:80
 msgid "Pick objects."
 msgstr "オブジェクトを選択"
 
-#: ../src/ui/tools/tweak-tool.cpp:136
+#: ../src/ui/tools/tweak-tool.cpp:137
 #, c-format
 msgid "%s. Drag to <b>move</b>."
 msgstr "%s。ドラッグで<b>move</b>します。"
 
-#: ../src/ui/tools/tweak-tool.cpp:140
-#, c-format
-msgid "%s. Drag or click to <b>move in</b>; with Shift to <b>move out</b>."
+#: ../src/ui/tools/tweak-tool.cpp:142
+#, fuzzy, c-format
+#| msgid "%s. Drag or click to <b>move in</b>; with Shift to <b>move out</b>."
+msgid "%s. Drag or click to <b>move in</b>; with %s to <b>move out</b>."
 msgstr ""
 "%s。ドラッグまたはクリックで<b>近づきます</b>。Shift で<b>離れます</b>。"
 
-#: ../src/ui/tools/tweak-tool.cpp:148
+#: ../src/ui/tools/tweak-tool.cpp:151
 #, c-format
 msgid "%s. Drag or click to <b>move randomly</b>."
 msgstr "%s。ドラッグまたはクリックで<b>不規則に移動</b>します。"
 
-#: ../src/ui/tools/tweak-tool.cpp:152
-#, c-format
-msgid "%s. Drag or click to <b>scale down</b>; with Shift to <b>scale up</b>."
+#: ../src/ui/tools/tweak-tool.cpp:156
+#, fuzzy, c-format
+#| msgid ""
+#| "%s. Drag or click to <b>scale down</b>; with Shift to <b>scale up</b>."
+msgid "%s. Drag or click to <b>scale down</b>; with %s to <b>scale up</b>."
 msgstr ""
 "%s。ドラッグまたはクリックで<b>小さく</b>します。Shift で<b>大きく</b>しま"
 "す。"
 
-#: ../src/ui/tools/tweak-tool.cpp:160
-#, c-format
+#: ../src/ui/tools/tweak-tool.cpp:166
+#, fuzzy, c-format
+#| msgid ""
+#| "%s. Drag or click to <b>rotate clockwise</b>; with Shift, "
+#| "<b>counterclockwise</b>."
 msgid ""
-"%s. Drag or click to <b>rotate clockwise</b>; with Shift, "
-"<b>counterclockwise</b>."
+"%s. Drag or click to <b>rotate clockwise</b>; with %s, <b>counterclockwise</"
+"b>."
 msgstr ""
 "%s。ドラッグまたはクリックで<b>時計回りに回転</b>します。Shift で<b>反時計回"
 "りに回転</b>します。"
 
-#: ../src/ui/tools/tweak-tool.cpp:168
-#, c-format
-msgid "%s. Drag or click to <b>duplicate</b>; with Shift, <b>delete</b>."
+#: ../src/ui/tools/tweak-tool.cpp:176
+#, fuzzy, c-format
+#| msgid "%s. Drag or click to <b>duplicate</b>; with Shift, <b>delete</b>."
+msgid "%s. Drag or click to <b>duplicate</b>; with %s, <b>delete</b>."
 msgstr ""
 "%s。ドラッグまたはクリックで<b>複製を作成</b>します。Shift で<b>削除</b>しま"
 "す。"
 
-#: ../src/ui/tools/tweak-tool.cpp:176
+#: ../src/ui/tools/tweak-tool.cpp:185
 #, c-format
 msgid "%s. Drag to <b>push paths</b>."
 msgstr "%s。ドラッグで<b>パスを押します</b>。"
 
-#: ../src/ui/tools/tweak-tool.cpp:180
-#, c-format
-msgid "%s. Drag or click to <b>inset paths</b>; with Shift to <b>outset</b>."
+#: ../src/ui/tools/tweak-tool.cpp:190
+#, fuzzy, c-format
+#| msgid ""
+#| "%s. Drag or click to <b>inset paths</b>; with Shift to <b>outset</b>."
+msgid "%s. Drag or click to <b>inset paths</b>; with %s to <b>outset</b>."
 msgstr ""
 "%s。ドラッグまたはクリックでパスを<b>インセット</b>します。Shift で<b>アウト"
 "セット</b>します。"
 
-#: ../src/ui/tools/tweak-tool.cpp:188
-#, c-format
-msgid "%s. Drag or click to <b>attract paths</b>; with Shift to <b>repel</b>."
+#: ../src/ui/tools/tweak-tool.cpp:200
+#, fuzzy, c-format
+#| msgid ""
+#| "%s. Drag or click to <b>attract paths</b>; with Shift to <b>repel</b>."
+msgid "%s. Drag or click to <b>attract paths</b>; with %s to <b>repel</b>."
 msgstr ""
 "%s。ドラッグまたはクリックでパスを<b>引き寄せます</b>。Shift で<b>押し出しま"
 "す</b>。"
 
-#: ../src/ui/tools/tweak-tool.cpp:196
+#: ../src/ui/tools/tweak-tool.cpp:209
 #, c-format
 msgid "%s. Drag or click to <b>roughen paths</b>."
 msgstr "%s。ドラッグまたはクリックで<b>パスをラフに</b>します。"
 
-#: ../src/ui/tools/tweak-tool.cpp:200
+#: ../src/ui/tools/tweak-tool.cpp:213
 #, c-format
 msgid "%s. Drag or click to <b>paint objects</b> with color."
 msgstr "%s。ドラッグまたはクリックで<b>オブジェクトを色塗り</b>します。"
 
-#: ../src/ui/tools/tweak-tool.cpp:204
+#: ../src/ui/tools/tweak-tool.cpp:217
 #, c-format
 msgid "%s. Drag or click to <b>randomize colors</b>."
 msgstr "%s。ドラッグまたはクリックで<b>ランダムな色</b>をつけます。"
 
-#: ../src/ui/tools/tweak-tool.cpp:208
-#, c-format
-msgid ""
-"%s. Drag or click to <b>increase blur</b>; with Shift to <b>decrease</b>."
+#: ../src/ui/tools/tweak-tool.cpp:222
+#, fuzzy, c-format
+#| msgid ""
+#| "%s. Drag or click to <b>increase blur</b>; with Shift to <b>decrease</b>."
+msgid "%s. Drag or click to <b>increase blur</b>; with %s to <b>decrease</b>."
 msgstr ""
 "%s。ドラッグまたはクリックで<b>ぼかしを増やします</b>。Shift で<b>減らします"
 "</b>。"
 
-#: ../src/ui/tools/tweak-tool.cpp:1072
+#: ../src/ui/tools/tweak-tool.cpp:1087
 msgid "<b>Nothing selected!</b> Select objects to tweak."
 msgstr ""
 "<b>何も選択されていません!</b> 微調整するオブジェクトを選択してください。"
 
-#: ../src/ui/tools/tweak-tool.cpp:1102
+#: ../src/ui/tools/tweak-tool.cpp:1119
 #, fuzzy
 #| msgid "Move tweak"
 msgctxt "Undo"
 msgid "Move tweak"
 msgstr "微調整 移動"
 
-#: ../src/ui/tools/tweak-tool.cpp:1105
+#: ../src/ui/tools/tweak-tool.cpp:1122
 #, fuzzy
 #| msgid "Move in/out tweak"
 msgctxt "Undo"
 msgid "Move in/out tweak"
 msgstr "微調整 近づける/離す"
 
-#: ../src/ui/tools/tweak-tool.cpp:1108
+#: ../src/ui/tools/tweak-tool.cpp:1125
 #, fuzzy
 #| msgid "Move jitter tweak"
 msgctxt "Undo"
 msgid "Move jitter tweak"
 msgstr "微調整 揺れ"
 
-#: ../src/ui/tools/tweak-tool.cpp:1111
+#: ../src/ui/tools/tweak-tool.cpp:1128
 #, fuzzy
 #| msgid "Scale tweak"
 msgctxt "Undo"
 msgid "Scale tweak"
 msgstr "微調整 拡大縮小"
 
-#: ../src/ui/tools/tweak-tool.cpp:1114
+#: ../src/ui/tools/tweak-tool.cpp:1131
 #, fuzzy
 #| msgid "Rotate tweak"
 msgctxt "Undo"
 msgid "Rotate tweak"
 msgstr "微調整 回転"
 
-#: ../src/ui/tools/tweak-tool.cpp:1117
+#: ../src/ui/tools/tweak-tool.cpp:1134
 #, fuzzy
 #| msgid "Duplicate/delete tweak"
 msgctxt "Undo"
 msgid "Duplicate/delete tweak"
 msgstr "微調整 複製/削除"
 
-#: ../src/ui/tools/tweak-tool.cpp:1120
+#: ../src/ui/tools/tweak-tool.cpp:1137
 #, fuzzy
 #| msgid "Push path tweak"
 msgctxt "Undo"
 msgid "Push path tweak"
 msgstr "微調整 パスを押す"
 
-#: ../src/ui/tools/tweak-tool.cpp:1123
+#: ../src/ui/tools/tweak-tool.cpp:1140
 #, fuzzy
 #| msgid "Shrink/grow path tweak"
 msgctxt "Undo"
 msgid "Shrink/grow path tweak"
 msgstr "微調整 パスを縮める/広げる"
 
-#: ../src/ui/tools/tweak-tool.cpp:1126
+#: ../src/ui/tools/tweak-tool.cpp:1143
 #, fuzzy
 #| msgid "Attract/repel path tweak"
 msgctxt "Undo"
 msgid "Attract/repel path tweak"
 msgstr "微調整 パスを引き寄せる/押し出す"
 
-#: ../src/ui/tools/tweak-tool.cpp:1129
+#: ../src/ui/tools/tweak-tool.cpp:1146
 #, fuzzy
 #| msgid "Roughen path tweak"
 msgctxt "Undo"
 msgid "Roughen path tweak"
 msgstr "微調整 パスをラフに"
 
-#: ../src/ui/tools/tweak-tool.cpp:1132
+#: ../src/ui/tools/tweak-tool.cpp:1149
 #, fuzzy
 #| msgid "Color paint tweak"
 msgctxt "Undo"
 msgid "Color paint tweak"
 msgstr "微調整 色を塗る"
 
-#: ../src/ui/tools/tweak-tool.cpp:1135
+#: ../src/ui/tools/tweak-tool.cpp:1152
 #, fuzzy
 #| msgid "Color jitter tweak"
 msgctxt "Undo"
 msgid "Color jitter tweak"
 msgstr "微調整 色の揺れ"
 
-#: ../src/ui/tools/tweak-tool.cpp:1138
+#: ../src/ui/tools/tweak-tool.cpp:1155
 #, fuzzy
 #| msgid "Blur tweak"
 msgctxt "Undo"
@@ -37668,6 +38021,7 @@ msgid "Suffix"
 msgstr "サフィックス"
 
 #: ../src/ui/widget/export-lists.cpp:166 ../share/ui/page-properties.glade:78
+#: ../share/ui/advanced-tab.ui:15
 msgid "Format"
 msgstr "形式"
 
@@ -37760,47 +38114,47 @@ msgstr "ブレンドモード"
 msgid "Are you sure want to delete the \"%1\" font collection?\n"
 msgstr "“%1” フォントコレクションを削除してもよろしいですか？\n"
 
-#: ../src/ui/widget/font-list.cpp:50
+#: ../src/ui/widget/font-list.cpp:51
 msgid "Sans Serif"
 msgstr "サンセリフ"
 
-#: ../src/ui/widget/font-list.cpp:109
+#: ../src/ui/widget/font-list.cpp:110
 msgid "This font is missing"
 msgstr ""
 
-#: ../src/ui/widget/font-list.cpp:113
+#: ../src/ui/widget/font-list.cpp:114
 msgid "This is an alias or synthetic font"
 msgstr ""
 
-#: ../src/ui/widget/font-list.cpp:554
+#: ../src/ui/widget/font-list.cpp:555
 #, fuzzy
 #| msgid "Group 3"
 msgid "Group by family"
 msgstr "グループ 3"
 
-#: ../src/ui/widget/font-list.cpp:555
+#: ../src/ui/widget/font-list.cpp:556
 msgid "Sort alphabetically"
 msgstr "アルファベット順に並べ替え"
 
-#: ../src/ui/widget/font-list.cpp:556
+#: ../src/ui/widget/font-list.cpp:557
 msgid "Light to heavy"
 msgstr "ライト→ヘビー"
 
-#: ../src/ui/widget/font-list.cpp:557
+#: ../src/ui/widget/font-list.cpp:558
 msgid "Condensed to expanded"
 msgstr "凝縮から拡張まで"
 
-#: ../src/ui/widget/font-list.cpp:1161
+#: ../src/ui/widget/font-list.cpp:1162
 msgctxt "N-of-fonts"
 msgid "All fonts"
 msgstr "すべてのフォント"
 
-#: ../src/ui/widget/font-list.cpp:1161
+#: ../src/ui/widget/font-list.cpp:1162
 msgctxt "N-of-fonts"
 msgid "of"
 msgstr "/"
 
-#: ../src/ui/widget/font-list.cpp:1161
+#: ../src/ui/widget/font-list.cpp:1162
 msgctxt "N-of-fonts"
 msgid "fonts"
 msgstr "フォント"
@@ -38181,12 +38535,7 @@ msgstr "CSS 形式の機能設定 (例: \"wxyz\" または \"wxyz\" 3)"
 
 #. TRANSLATORS: “Grade” (GRAD in CSS) is an axis that can be used to alter stroke thicknesses (or other forms)
 #. without affecting the type's overall width, inter-letter spacing, or kerning — unlike altering weight.
-#: ../src/ui/widget/font-variations.cpp:56
-msgctxt "Variable font axis"
-msgid "Grade"
-msgstr "グレード"
-
-#: ../src/ui/widget/font-variations.cpp:56
+#: ../src/ui/widget/font-variations.cpp:53
 msgid ""
 "Alter stroke thicknesses (or other forms) without affecting the type’s "
 "overall width"
@@ -38194,441 +38543,211 @@ msgstr "文字全体の幅を変えずに、線の太さ（または他の形状
 
 #. TRANSLATORS: “Parametric Thick Stroke”, XOPQ, is a reference to its logical name, “X Opaque”,
 #. which describes how it alters the opaque stroke forms of glyphs typically in the X dimension
-#: ../src/ui/widget/font-variations.cpp:59
-msgctxt "Variable font axis"
-msgid "X opaque"
-msgstr "X 不透明度"
-
-#: ../src/ui/widget/font-variations.cpp:59
+#: ../src/ui/widget/font-variations.cpp:56
 msgid "Alter the opaque stroke forms of glyphs in the X dimension"
 msgstr "「グリフの不透明なストローク形状を X 軸方向に変化"
 
 #. TRANSLATORS: “Parametric Thin Stroke”, YOPQ, is a reference to its logical name, “Y Opaque”,
 #. which describes how it alters the opaque stroke forms of glyphs typically in the Y dimension
-#: ../src/ui/widget/font-variations.cpp:62
-msgctxt "Variable font axis"
-msgid "Y opaque"
-msgstr "Y 不透明度"
-
-#: ../src/ui/widget/font-variations.cpp:62
+#: ../src/ui/widget/font-variations.cpp:59
 msgid "Alter the opaque stroke forms of glyphs in the Y dimension"
 msgstr "「グリフの不透明なストローク形状を Y 軸方向に変化"
 
 #. TRANSLATORS: “Parametric Counter Width”, XTRA, is a reference to its logical name, “X-Transparent,”
 #. which describes how it alters a font’s transparent spaces (also known as negative shapes)
 #. inside and around all glyphs along the X dimension
-#: ../src/ui/widget/font-variations.cpp:66
-msgctxt "Variable font axis"
-msgid "X transparent"
-msgstr "X 透明度"
-
-#: ../src/ui/widget/font-variations.cpp:66
+#: ../src/ui/widget/font-variations.cpp:63
 msgid ""
 "Alter the transparent spaces inside and around all glyphs along the X "
 "dimension"
 msgstr "すべてのグリフの内側と周囲の透明なスペースを X 軸方向に変化"
 
-#: ../src/ui/widget/font-variations.cpp:67
-msgctxt "Variable font axis"
-msgid "Y transparent"
-msgstr "Y 透明度"
-
-#: ../src/ui/widget/font-variations.cpp:67
+#: ../src/ui/widget/font-variations.cpp:64
 msgid ""
 "Alter the transparent spaces inside and around all glyphs along the Y "
 "dimension"
 msgstr "すべてのグリフの内側と周囲の透明なスペースを Y 軸方向に変化"
 
 #. TRANSLATORS: Width/height of Chinese glyphs
-#: ../src/ui/widget/font-variations.cpp:69
-msgctxt "Variable font axis"
-msgid "X transparent Chinese"
-msgstr "中国語の X 透明度"
-
-#: ../src/ui/widget/font-variations.cpp:69
+#: ../src/ui/widget/font-variations.cpp:66
 msgid "Alter the width of Chinese glyphs"
 msgstr "中国語グリフの幅を変更"
 
-#: ../src/ui/widget/font-variations.cpp:70
-msgctxt "Variable font axis"
-msgid "Y transparent Chinese"
-msgstr "中国語の Y 透明度"
-
-#: ../src/ui/widget/font-variations.cpp:70
+#: ../src/ui/widget/font-variations.cpp:67
 msgid "Alter the height of Chinese glyphs"
 msgstr "中国語グリフの高さを変更"
 
 #. TRANSLATORS: “Parametric Lowercase Height”
-#: ../src/ui/widget/font-variations.cpp:72
-msgctxt "Variable font axis"
-msgid "Lowercase height"
-msgstr "小文字の高さ"
-
-#: ../src/ui/widget/font-variations.cpp:72
+#: ../src/ui/widget/font-variations.cpp:69
 msgid ""
 "Vary the height of counters and other spaces between the baseline and x-"
 "height"
 msgstr "カウンターの高さ、およびベースラインと X 方向の高さの間隔を変更"
 
 #. TRANSLATORS: “Parametric Uppercase Counter Height”
-#: ../src/ui/widget/font-variations.cpp:74
-msgctxt "Variable font axis"
-msgid "Uppercase height"
-msgstr "大文字の高さ"
-
-#: ../src/ui/widget/font-variations.cpp:74
+#: ../src/ui/widget/font-variations.cpp:71
 msgid "Vary the height of uppercase letterforms"
 msgstr "大文字アセンダーの高さを変更"
 
 #. TRANSLATORS: “Parametric Ascender Height”
-#: ../src/ui/widget/font-variations.cpp:76
-msgctxt "Variable font axis"
-msgid "Ascender height"
-msgstr "アセンダーの高さ"
-
-#: ../src/ui/widget/font-variations.cpp:76
+#: ../src/ui/widget/font-variations.cpp:73
 msgid "Vary the height of lowercase ascenders"
 msgstr "小文字アセンダーの高さを変更"
 
 #. TRANSLATORS: “Parametric Descender Depth”
-#: ../src/ui/widget/font-variations.cpp:78
-msgctxt "Variable font axis"
-msgid "Descender depth"
-msgstr "ディセンダーの深さ"
-
-#: ../src/ui/widget/font-variations.cpp:78
+#: ../src/ui/widget/font-variations.cpp:75
 msgid "Vary the depth of lowercase descenders"
 msgstr "小文字ディセンダーの深さを変更"
 
 #. TRANSLATORS: “Parametric Figure Height”
-#: ../src/ui/widget/font-variations.cpp:80
-msgctxt "Variable font axis"
-msgid "Figure height"
-msgstr "文字の高さ"
-
-#: ../src/ui/widget/font-variations.cpp:80
+#: ../src/ui/widget/font-variations.cpp:77
 msgid "Vary the height of figures"
 msgstr "図形の高さを変更"
 
 #. TRANSLATORS: "Serif rise" - found in the wild (https://github.com/googlefonts/amstelvar)
-#: ../src/ui/widget/font-variations.cpp:82
-msgctxt "Variable font axis"
-msgid "Serif rise"
-msgstr "セリフライズ"
-
-#: ../src/ui/widget/font-variations.cpp:82
+#: ../src/ui/widget/font-variations.cpp:79
 msgid "Vary the shape of the serifs"
 msgstr "セリフの形状を変更"
 
 #. TRANSLATORS: Flare - flaring of the stems
-#: ../src/ui/widget/font-variations.cpp:84
-msgctxt "Variable font axis"
-msgid "Flare"
-msgstr "フレア"
-
-#: ../src/ui/widget/font-variations.cpp:84
+#: ../src/ui/widget/font-variations.cpp:81
 msgid "Controls the flaring of the stems"
 msgstr "ステムのフレアを制御"
 
 #. TRANSLATORS: Volume - The volume axis works only in combination with the Flare axis. It transforms the serifs
 #. and adds a little more edge to details.
-#: ../src/ui/widget/font-variations.cpp:87
-msgctxt "Variable font axis"
-msgid "Volume"
-msgstr "ボリューム"
-
-#: ../src/ui/widget/font-variations.cpp:87
+#: ../src/ui/widget/font-variations.cpp:84
 msgid "Volume works in combination with flare to transform serifs"
 msgstr "ボリュームはフレアと組み合わせてセリフを変形"
 
-#: ../src/ui/widget/font-variations.cpp:89
-msgctxt "Variable font axis"
-msgid "Softness"
-msgstr "柔らかさ"
-
-#: ../src/ui/widget/font-variations.cpp:89
+#: ../src/ui/widget/font-variations.cpp:86
 msgid "Softness makes letterforms more soft and rounded"
 msgstr "ソフトネスにより文字の形をより柔らかく丸みを帯びたものにする"
 
-#: ../src/ui/widget/font-variations.cpp:91
-msgctxt "Variable font axis"
-msgid "Casual"
-msgstr "カジュアル"
-
-#: ../src/ui/widget/font-variations.cpp:91
+#: ../src/ui/widget/font-variations.cpp:88
 msgid "Adjust the letterforms from a more serious style to a more casual style"
 msgstr "文字の形を、堅いスタイルからよりカジュアルなスタイルに調整"
 
-#: ../src/ui/widget/font-variations.cpp:93
-msgctxt "Variable font axis"
-msgid "Cursive"
-msgstr "筆記体"
-
-#: ../src/ui/widget/font-variations.cpp:93
+#: ../src/ui/widget/font-variations.cpp:90
 msgid "Control the substitution of cursive forms"
 msgstr "筆記体の置換を制御"
 
-#: ../src/ui/widget/font-variations.cpp:95
-msgctxt "Variable font axis"
-msgid "Fill"
-msgstr "フィル"
-
-#: ../src/ui/widget/font-variations.cpp:95
+#: ../src/ui/widget/font-variations.cpp:92
 msgid "Fill can turn transparent forms opaque"
 msgstr "フィルによって透明な図形を不透明に変換可"
 
-#: ../src/ui/widget/font-variations.cpp:97
-msgctxt "Variable font axis"
-msgid "Monospace"
-msgstr "等幅"
-
-#: ../src/ui/widget/font-variations.cpp:97
+#: ../src/ui/widget/font-variations.cpp:94
 msgid "Adjust the glyphs from a proportional width to a fixed width"
 msgstr "グリフをプロポーショナルから固定幅に調整"
 
-#: ../src/ui/widget/font-variations.cpp:99
-msgctxt "Variable font axis"
-msgid "Wonky"
-msgstr "Wonky"
-
-#: ../src/ui/widget/font-variations.cpp:99
+#: ../src/ui/widget/font-variations.cpp:96
 msgid "Binary switch used to control substitution of “wonky” forms"
 msgstr "“wonky” な形の置換を制御するための 2 値スイッチ"
 
-#: ../src/ui/widget/font-variations.cpp:101
-#: ../src/ui/widget/font-variations.cpp:103
-msgctxt "Variable font axis"
-msgid "Element shape"
-msgstr "エレメントシェイプ"
-
-#: ../src/ui/widget/font-variations.cpp:101
+#: ../src/ui/widget/font-variations.cpp:98
 msgid "Selection of the base element glyphs are composed of"
 msgstr "グリフを構成する基本要素の選択"
 
-#: ../src/ui/widget/font-variations.cpp:103
+#: ../src/ui/widget/font-variations.cpp:100
 msgid "Controls element shape characteristics"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:105
-#: ../src/ui/widget/font-variations.cpp:107
-msgctxt "Variable font axis"
-msgid "Element grid"
-msgstr "エレメントグリッド"
-
-#: ../src/ui/widget/font-variations.cpp:105
-#: ../src/ui/widget/font-variations.cpp:107
+#: ../src/ui/widget/font-variations.cpp:102
+#: ../src/ui/widget/font-variations.cpp:104
 msgid "Controls how many elements are used per one grid unit"
 msgstr "ひとつのグリッド単位ごとに使用する要素数を制御"
 
-#: ../src/ui/widget/font-variations.cpp:109
-#, fuzzy
-#| msgid "Height"
-msgctxt "Variable font axis"
-msgid "Height"
-msgstr "高さ"
-
-#: ../src/ui/widget/font-variations.cpp:109
+#: ../src/ui/widget/font-variations.cpp:106
 #, fuzzy
 #| msgid "Controls the font file’s weight parameter"
 msgid "Controls the font file’s height parameter"
 msgstr "フォントファイル中のウェイトパラメータを制御"
 
-#: ../src/ui/widget/font-variations.cpp:111
-#, fuzzy
-#| msgid "Y-Axis"
-msgctxt "Variable font axis"
-msgid "Y-Axis"
-msgstr "Y 軸"
-
-#: ../src/ui/widget/font-variations.cpp:111
+#: ../src/ui/widget/font-variations.cpp:108
 #, fuzzy
 #| msgid "Controls the Y reflection"
 msgid "Controls stem thickness in vertical direction"
 msgstr "Y 軸反転を制御"
 
-#: ../src/ui/widget/font-variations.cpp:113
-#, fuzzy
-#| msgid "Vertical lines"
-msgctxt "Variable font axis"
-msgid "Vertical align"
-msgstr "垂直線"
-
-#: ../src/ui/widget/font-variations.cpp:113
+#: ../src/ui/widget/font-variations.cpp:110
 msgid "Controls vertical element alignment"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:115
-#, fuzzy
-#| msgid "Rounded"
-msgctxt "Variable font axis"
-msgid "Roundness"
-msgstr "丸形"
-
-#: ../src/ui/widget/font-variations.cpp:115
+#: ../src/ui/widget/font-variations.cpp:112
 #, fuzzy
 #| msgid "Color Blindness"
 msgid "Controls corner roundness"
 msgstr "色覚異常"
 
-#: ../src/ui/widget/font-variations.cpp:117
-#, fuzzy
-#| msgid "Ink Bleed"
-msgctxt "Variable font axis"
-msgid "Bleed"
-msgstr "インクのにじみ"
-
-#: ../src/ui/widget/font-variations.cpp:117
+#: ../src/ui/widget/font-variations.cpp:114
 #, fuzzy
 #| msgid "Controls the Y reflection"
 msgid "Controls ink bleed effect"
 msgstr "Y 軸反転を制御"
 
-#: ../src/ui/widget/font-variations.cpp:119
-#, fuzzy
-#| msgid "lines"
-msgctxt "Variable font axis"
-msgid "Scanlines"
-msgstr "本に 1 本"
-
-#: ../src/ui/widget/font-variations.cpp:119
+#: ../src/ui/widget/font-variations.cpp:116
 #, fuzzy
 #| msgid "Controls the Y reflection"
 msgid "Controls scanline effect"
 msgstr "Y 軸反転を制御"
 
-#: ../src/ui/widget/font-variations.cpp:121
-#, fuzzy
-#| msgid "Morphology"
-msgctxt "Variable font axis"
-msgid "Morph"
-msgstr "モフォロジー"
-
-#: ../src/ui/widget/font-variations.cpp:121
+#: ../src/ui/widget/font-variations.cpp:118
 msgid "Controls morphing characteristics"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:123
-#, fuzzy
-#| msgid "Extrude"
-msgctxt "Variable font axis"
-msgid "Extrusion depth"
-msgstr "押し出し"
-
-#: ../src/ui/widget/font-variations.cpp:123
+#: ../src/ui/widget/font-variations.cpp:120
 #, fuzzy
 #| msgid "Controls the depth of a shadow"
 msgid "Controls depth of extrusion"
 msgstr "影の深さを制御"
 
-#: ../src/ui/widget/font-variations.cpp:125
-#, fuzzy
-#| msgid "Highlights"
-msgctxt "Variable font axis"
-msgid "Edge highlight"
-msgstr "強調表示"
-
-#: ../src/ui/widget/font-variations.cpp:125
+#: ../src/ui/widget/font-variations.cpp:122
 #, fuzzy
 #| msgid "Combined Lighting"
 msgid "Controls edge highlighting"
 msgstr "複合照明"
 
-#: ../src/ui/widget/font-variations.cpp:127
-#, fuzzy
-#| msgid "Expansion"
-msgctxt "Variable font axis"
-msgid "Hyper expansion"
-msgstr "拡大"
-
-#: ../src/ui/widget/font-variations.cpp:127
+#: ../src/ui/widget/font-variations.cpp:124
 msgid "Controls hyper expansion characteristics"
 msgstr ""
 
-#: ../src/ui/widget/font-variations.cpp:129
-msgctxt "Variable font axis"
-msgid "Bounce"
-msgstr ""
-
-#: ../src/ui/widget/font-variations.cpp:129
+#: ../src/ui/widget/font-variations.cpp:126
 #, fuzzy
 #| msgid "Convoluted emboss effect"
 msgid "Controls bounce/spring effect"
 msgstr "畳込みによるエンボスエフェクトです"
 
-#: ../src/ui/widget/font-variations.cpp:131
-#, fuzzy
-#| msgctxt "Symbol"
-#| msgid "Information"
-msgctxt "Variable font axis"
-msgid "Informality"
-msgstr "案内所"
-
-#: ../src/ui/widget/font-variations.cpp:131
+#: ../src/ui/widget/font-variations.cpp:128
 #, fuzzy
 #| msgid "Indentation characters:"
 msgid "Controls informality characteristics"
 msgstr "インデント文字:"
 
-#: ../src/ui/widget/font-variations.cpp:133
-#, fuzzy
-#| msgid "Spacing"
-msgctxt "Variable font axis"
-msgid "Spacing"
-msgstr "間隔"
-
-#: ../src/ui/widget/font-variations.cpp:133
+#: ../src/ui/widget/font-variations.cpp:130
 #, fuzzy
 #| msgid "Contract letter spacing"
 msgid "Controls character spacing"
 msgstr "文字間隔を縮める"
 
-#: ../src/ui/widget/font-variations.cpp:135
-#, fuzzy
-#| msgid "Negative spacing"
-msgctxt "Variable font axis"
-msgid "Negative space"
-msgstr "狭い間隔"
-
-#: ../src/ui/widget/font-variations.cpp:135
+#: ../src/ui/widget/font-variations.cpp:132
 #, fuzzy
 #| msgid "Contract line spacing"
 msgid "Controls negative spacing"
 msgstr "行間隔を縮める"
 
-#: ../src/ui/widget/font-variations.cpp:137
-#, fuzzy
-#| msgid "X location"
-msgctxt "Variable font axis"
-msgid "X rotation"
-msgstr "X 軸位置"
-
-#: ../src/ui/widget/font-variations.cpp:137
+#: ../src/ui/widget/font-variations.cpp:134
 #, fuzzy
 #| msgid "Character rotation (degrees)"
 msgid "Controls character 3D horizontal rotation"
 msgstr "文字の回転 (度)"
 
-#: ../src/ui/widget/font-variations.cpp:139
-#, fuzzy
-#| msgid "Y location"
-msgctxt "Variable font axis"
-msgid "Y rotation"
-msgstr "Y 軸位置"
-
-#: ../src/ui/widget/font-variations.cpp:139
+#: ../src/ui/widget/font-variations.cpp:136
 #, fuzzy
 #| msgid "Character rotation (degrees)"
 msgid "Controls character 3D vertical rotation"
 msgstr "文字の回転 (度)"
 
-#: ../src/ui/widget/font-variations.cpp:141
-#, fuzzy
-#| msgid "Sharpen"
-msgctxt "Variable font axis"
-msgid "Sharpness"
-msgstr "シャープ"
-
-#: ../src/ui/widget/font-variations.cpp:141
+#: ../src/ui/widget/font-variations.cpp:138
 msgid "Controls sharpness characteristics"
 msgstr ""
 
@@ -38636,168 +38755,78 @@ msgstr ""
 #. Optical sizes in a variable font are different versions of a typeface optimized for use at singular specific sizes,
 #. such as 14 pt or 144 pt. Small (or body) optical sizes tend to have less stroke contrast, more open and wider spacing,
 #. and a taller x-height than those of their large (or display) counterparts.
-#: ../src/ui/widget/font-variations.cpp:146
-msgctxt "Variable font axis"
-msgid "Optical size"
-msgstr "オプティカルサイズ"
-
-#: ../src/ui/widget/font-variations.cpp:146
+#: ../src/ui/widget/font-variations.cpp:147
 msgid "Optimize the typeface for use at specific size"
 msgstr "特定のサイズを使用するために書体を最適化"
 
 #. TRANSLATORS: Slant controls the font file’s slant parameter for oblique styles.
-#: ../src/ui/widget/font-variations.cpp:148
-msgctxt "Variable font axis"
-msgid "Slant"
-msgstr "スラント"
-
-#: ../src/ui/widget/font-variations.cpp:148
+#: ../src/ui/widget/font-variations.cpp:149
 msgid "Controls the font file’s slant parameter for oblique styles"
 msgstr "フォントファイル中の斜体にするための傾斜パラメータを制御"
 
-#: ../src/ui/widget/font-variations.cpp:150
-msgctxt "Variable font axis"
-msgid "Italic"
-msgstr "イタリック"
-
-#: ../src/ui/widget/font-variations.cpp:150
+#: ../src/ui/widget/font-variations.cpp:151
 msgid "Turns on the font’s italic forms"
 msgstr "フォントの斜体を有効化"
 
 #. TRANSLATORS: Weight controls the font file’s weight parameter.
-#: ../src/ui/widget/font-variations.cpp:152
-msgctxt "Variable font axis"
-msgid "Weight"
-msgstr "ウェイト"
-
-#: ../src/ui/widget/font-variations.cpp:152
+#: ../src/ui/widget/font-variations.cpp:153
 msgid "Controls the font file’s weight parameter"
 msgstr "フォントファイル中のウェイトパラメータを制御"
 
 #. TRANSLATORS: Width controls the font file’s width parameter.
-#: ../src/ui/widget/font-variations.cpp:154
-msgctxt "Variable font axis"
-msgid "Width"
-msgstr "幅"
-
-#: ../src/ui/widget/font-variations.cpp:154
+#: ../src/ui/widget/font-variations.cpp:155
 msgid "Controls the font file’s width parameter"
 msgstr "フォントファイル中の幅パラメータを制御"
 
-#: ../src/ui/widget/font-variations.cpp:156
-msgctxt "Variable font axis"
-msgid "Tabular width"
-msgstr "タブ幅"
-
-#: ../src/ui/widget/font-variations.cpp:156
+#: ../src/ui/widget/font-variations.cpp:161
 msgid "Controls the tabular width"
 msgstr "タブ幅を制御"
 
-#: ../src/ui/widget/font-variations.cpp:157
-msgctxt "Variable font axis"
-msgid "Underline"
-msgstr "アンダーライン"
-
-#: ../src/ui/widget/font-variations.cpp:157
+#: ../src/ui/widget/font-variations.cpp:162
 msgid "Controls the weight of an underline"
 msgstr "フォントアンダーラインのウェイトを制御"
 
-#: ../src/ui/widget/font-variations.cpp:158
-msgctxt "Variable font axis"
-msgid "Shadow"
-msgstr "影"
-
-#: ../src/ui/widget/font-variations.cpp:158
+#: ../src/ui/widget/font-variations.cpp:163
 msgid "Controls the depth of a shadow"
 msgstr "影の深さを制御"
 
-#: ../src/ui/widget/font-variations.cpp:159
-msgctxt "Variable font axis"
-msgid "Reflection"
-msgstr "反転"
-
-#: ../src/ui/widget/font-variations.cpp:159
+#: ../src/ui/widget/font-variations.cpp:164
 msgid "Controls the Y reflection"
 msgstr "Y 軸反転を制御"
 
-#: ../src/ui/widget/font-variations.cpp:160
-msgctxt "Variable font axis"
-msgid "Outline"
-msgstr "アウトライン"
-
-#: ../src/ui/widget/font-variations.cpp:160
+#: ../src/ui/widget/font-variations.cpp:165
 msgid "Controls the weight of a font’s outline"
 msgstr "フォントアウトラインのウェイトを制御"
 
-#: ../src/ui/widget/font-variations.cpp:161
-msgctxt "Variable font axis"
-msgid "Engrave"
-msgstr "刻印"
-
-#: ../src/ui/widget/font-variations.cpp:161
+#: ../src/ui/widget/font-variations.cpp:166
 msgid "Controls the width of an engraving"
 msgstr "文字の太さを制御"
 
-#: ../src/ui/widget/font-variations.cpp:162
-msgctxt "Variable font axis"
-msgid "Emboss"
-msgstr "エンボス"
-
-#: ../src/ui/widget/font-variations.cpp:162
+#: ../src/ui/widget/font-variations.cpp:167
 msgid "Controls the depth of an emboss"
 msgstr "エンボスの深さを制御"
 
-#: ../src/ui/widget/font-variations.cpp:163
-msgctxt "Variable font axis"
-msgid "Relative X advance"
-msgstr "相対的な X 方向進み量"
-
-#: ../src/ui/widget/font-variations.cpp:163
+#: ../src/ui/widget/font-variations.cpp:168
 msgid "Controls the relative X advance - horizontal motion of the glyph"
 msgstr "相対的な X 方向の進み量を制御 (グリフの水平方向の動き)"
 
-#: ../src/ui/widget/font-variations.cpp:164
-msgctxt "Variable font axis"
-msgid "Relative Y advance"
-msgstr "相対的な Y 方向進み量"
-
-#: ../src/ui/widget/font-variations.cpp:164
+#: ../src/ui/widget/font-variations.cpp:169
 msgid "Controls the relative Y advance - vertical motion of the glyph"
 msgstr "相対的な Y 方向の進み量 (グリフの垂直方向の動き)"
 
-#: ../src/ui/widget/font-variations.cpp:165
-msgctxt "Variable font axis"
-msgid "Relative second"
-msgstr "相対秒"
-
-#: ../src/ui/widget/font-variations.cpp:165
+#: ../src/ui/widget/font-variations.cpp:170
 msgid "Controls the relative second value - as in one second of animation time"
 msgstr "相対的な秒数を制御 (アニメーション時間の 1秒をもとにする)"
 
-#: ../src/ui/widget/font-variations.cpp:166
-msgctxt "Variable font axis"
-msgid "Rotation"
-msgstr "回転"
-
-#: ../src/ui/widget/font-variations.cpp:166
+#: ../src/ui/widget/font-variations.cpp:171
 msgid "Controls the rotation of the glyph in degrees"
 msgstr "グリフの回転を角度で制御"
 
-#: ../src/ui/widget/font-variations.cpp:167
-msgctxt "Variable font axis"
-msgid "Unicode variation"
-msgstr "Unicode の種類"
-
-#: ../src/ui/widget/font-variations.cpp:167
+#: ../src/ui/widget/font-variations.cpp:172
 msgid "Controls the glyph’s unicode ID"
 msgstr "グリフの unicode ID を制御"
 
-#: ../src/ui/widget/font-variations.cpp:168
-msgctxt "Variable font axis"
-msgid "Feature variation"
-msgstr "機能の種類"
-
-#: ../src/ui/widget/font-variations.cpp:168
+#: ../src/ui/widget/font-variations.cpp:173
 msgid "Controls the glyph’s feature variation"
 msgstr "グリフ機能の種類を制御"
 
@@ -40346,6 +40375,18 @@ msgstr "変数"
 msgctxt "Font category"
 msgid "Oblique"
 msgstr "オブリーク"
+
+#: ../src/util/join.cpp:51
+msgid "%1, %2"
+msgstr ""
+
+#: ../src/util/join.cpp:57
+msgid "%1, %2, %3"
+msgstr ""
+
+#: ../src/util/join.cpp:64
+msgid "%1, %2, %3, %4"
+msgstr ""
 
 #: ../src/util/paper.cpp:35
 msgid "Failed to create the page file."
@@ -41926,10 +41967,6 @@ msgstr "新規テキストノード"
 msgid "Duplicate node"
 msgstr "ノードを複製"
 
-#: ../share/ui/dialog-xml.glade:61
-msgid "Delete node"
-msgstr "ノードを削除"
-
 #: ../share/ui/dialog-xml.glade:70
 msgid "Unindent node"
 msgstr "ノードのインデントを除去"
@@ -43036,6 +43073,28 @@ msgstr "隙間"
 
 #: ../share/ui/pattern-edit.glade:538
 msgid "Pitch"
+msgstr ""
+
+#: ../share/ui/advanced-tab.ui:33
+msgid ""
+"Format is how the data is stored in the actual document. If you use CMYK, "
+"then this will be the CMYK profile format, otherwise it will be sRGB.\n"
+"\n"
+"The actual format of the color is only important for non-CMYK uses if the "
+"svg is being used in another program or website that will use that data."
+msgstr ""
+
+#: ../share/ui/advanced-tab.ui:47
+#, fuzzy
+#| msgid "Interpolate"
+msgid "Interpolation"
+msgstr "補間"
+
+#: ../share/ui/advanced-tab.ui:65
+msgid ""
+"Interpolation controls how the colors are painted or 'rendered'. This has no "
+"effect for solid paints, but will produce different results for Gradients, "
+"Blending Modes and Filter Effects."
 msgstr ""
 
 #: ../share/ui/align-and-distribute.ui:11
@@ -45006,7 +45065,7 @@ msgid ""
 "Type in the size or sizes of a page's margins or press the button on the left"
 msgstr ""
 
-#: ../share/ui/toolbar-page.ui:113 ../share/ui/toolbar-page.ui:227
+#: ../share/ui/toolbar-page.ui:113 ../share/ui/toolbar-page.ui:229
 #: ../share/extensions/guides_creator.inx:23
 msgid "Margins"
 msgstr "マージン"
@@ -45045,13 +45104,15 @@ msgstr "ページを削除"
 msgid "Objects stick to pages"
 msgstr "オブジェクトをガイドに"
 
-#: ../share/ui/toolbar-page.ui:305
+#: ../share/ui/toolbar-page.ui:292
+#, fuzzy
+#| msgid "Page Bleed"
+msgid "Page Bleed:"
+msgstr "ページブリード"
+
+#: ../share/ui/toolbar-page.ui:298
 msgid "e.g. 1.2mm 2mm"
 msgstr "例: 1.2mm 2mm"
-
-#: ../share/ui/toolbar-page.ui:310
-msgid "Page Bleed"
-msgstr "ページブリード"
 
 #: ../share/ui/toolbar-paintbucket.ui:23
 msgid "Fill by"
@@ -55900,6 +55961,302 @@ msgid "Percentage"
 msgstr "パーセント"
 
 #, fuzzy
+#~| msgid "Color Selector"
+#~ msgid "Recolor selection"
+#~ msgstr "カラー選択"
+
+#~ msgctxt "Status line hint"
+#~ msgid "Shift, Ctrl, Alt"
+#~ msgstr "Shift, Ctrl, Alt"
+
+#~ msgctxt "Status line hint"
+#~ msgid "Shift, Ctrl"
+#~ msgstr "Shift, Ctrl"
+
+#~ msgctxt "Status line hint"
+#~ msgid "Ctrl, Alt"
+#~ msgstr "Ctrl, Alt"
+
+#~ msgctxt "Path node tip"
+#~ msgid "<b>Alt</b>: sculpt nodes"
+#~ msgstr "<b>Alt</b>: スカルプトノード"
+
+#, c-format
+#~ msgctxt "Path node tip"
+#~ msgid "<b>%s</b>: drag to shape the path. (more: Shift, Ctrl, Alt)"
+#~ msgstr "<b>%s</b>: ドラッグでパスを成形します。(もっと: Shift、Ctrl、Alt)"
+
+#~ msgid "<b>Shift</b>: draw around the starting point"
+#~ msgstr "<b>Shift</b>: 始点を中心に描画します"
+
+#~ msgid "<b>Ctrl</b>: snap angle"
+#~ msgstr "<b>Ctrl</b> で角度をスナップします"
+
+#~ msgid "<b>Alt</b>: lock spiral radius"
+#~ msgstr "<b>Alt</b> でらせんの半径を固定します"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Grade"
+#~ msgstr "グレード"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "X opaque"
+#~ msgstr "X 不透明度"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Y opaque"
+#~ msgstr "Y 不透明度"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "X transparent"
+#~ msgstr "X 透明度"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Y transparent"
+#~ msgstr "Y 透明度"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "X transparent Chinese"
+#~ msgstr "中国語の X 透明度"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Y transparent Chinese"
+#~ msgstr "中国語の Y 透明度"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Lowercase height"
+#~ msgstr "小文字の高さ"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Uppercase height"
+#~ msgstr "大文字の高さ"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Ascender height"
+#~ msgstr "アセンダーの高さ"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Descender depth"
+#~ msgstr "ディセンダーの深さ"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Figure height"
+#~ msgstr "文字の高さ"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Serif rise"
+#~ msgstr "セリフライズ"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Flare"
+#~ msgstr "フレア"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Volume"
+#~ msgstr "ボリューム"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Softness"
+#~ msgstr "柔らかさ"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Casual"
+#~ msgstr "カジュアル"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Cursive"
+#~ msgstr "筆記体"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Fill"
+#~ msgstr "フィル"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Monospace"
+#~ msgstr "等幅"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Wonky"
+#~ msgstr "Wonky"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Element shape"
+#~ msgstr "エレメントシェイプ"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Element grid"
+#~ msgstr "エレメントグリッド"
+
+#, fuzzy
+#~| msgid "Height"
+#~ msgctxt "Variable font axis"
+#~ msgid "Height"
+#~ msgstr "高さ"
+
+#, fuzzy
+#~| msgid "Y-Axis"
+#~ msgctxt "Variable font axis"
+#~ msgid "Y-Axis"
+#~ msgstr "Y 軸"
+
+#, fuzzy
+#~| msgid "Vertical lines"
+#~ msgctxt "Variable font axis"
+#~ msgid "Vertical align"
+#~ msgstr "垂直線"
+
+#, fuzzy
+#~| msgid "Rounded"
+#~ msgctxt "Variable font axis"
+#~ msgid "Roundness"
+#~ msgstr "丸形"
+
+#, fuzzy
+#~| msgid "Ink Bleed"
+#~ msgctxt "Variable font axis"
+#~ msgid "Bleed"
+#~ msgstr "インクのにじみ"
+
+#, fuzzy
+#~| msgid "lines"
+#~ msgctxt "Variable font axis"
+#~ msgid "Scanlines"
+#~ msgstr "本に 1 本"
+
+#, fuzzy
+#~| msgid "Morphology"
+#~ msgctxt "Variable font axis"
+#~ msgid "Morph"
+#~ msgstr "モフォロジー"
+
+#, fuzzy
+#~| msgid "Extrude"
+#~ msgctxt "Variable font axis"
+#~ msgid "Extrusion depth"
+#~ msgstr "押し出し"
+
+#, fuzzy
+#~| msgid "Highlights"
+#~ msgctxt "Variable font axis"
+#~ msgid "Edge highlight"
+#~ msgstr "強調表示"
+
+#, fuzzy
+#~| msgid "Expansion"
+#~ msgctxt "Variable font axis"
+#~ msgid "Hyper expansion"
+#~ msgstr "拡大"
+
+#, fuzzy
+#~| msgctxt "Symbol"
+#~| msgid "Information"
+#~ msgctxt "Variable font axis"
+#~ msgid "Informality"
+#~ msgstr "案内所"
+
+#, fuzzy
+#~| msgid "Spacing"
+#~ msgctxt "Variable font axis"
+#~ msgid "Spacing"
+#~ msgstr "間隔"
+
+#, fuzzy
+#~| msgid "Negative spacing"
+#~ msgctxt "Variable font axis"
+#~ msgid "Negative space"
+#~ msgstr "狭い間隔"
+
+#, fuzzy
+#~| msgid "X location"
+#~ msgctxt "Variable font axis"
+#~ msgid "X rotation"
+#~ msgstr "X 軸位置"
+
+#, fuzzy
+#~| msgid "Y location"
+#~ msgctxt "Variable font axis"
+#~ msgid "Y rotation"
+#~ msgstr "Y 軸位置"
+
+#, fuzzy
+#~| msgid "Sharpen"
+#~ msgctxt "Variable font axis"
+#~ msgid "Sharpness"
+#~ msgstr "シャープ"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Optical size"
+#~ msgstr "オプティカルサイズ"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Slant"
+#~ msgstr "スラント"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Italic"
+#~ msgstr "イタリック"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Weight"
+#~ msgstr "ウェイト"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Width"
+#~ msgstr "幅"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Tabular width"
+#~ msgstr "タブ幅"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Underline"
+#~ msgstr "アンダーライン"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Shadow"
+#~ msgstr "影"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Reflection"
+#~ msgstr "反転"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Outline"
+#~ msgstr "アウトライン"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Engrave"
+#~ msgstr "刻印"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Emboss"
+#~ msgstr "エンボス"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Relative X advance"
+#~ msgstr "相対的な X 方向進み量"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Relative Y advance"
+#~ msgstr "相対的な Y 方向進み量"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Relative second"
+#~ msgstr "相対秒"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Rotation"
+#~ msgstr "回転"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Unicode variation"
+#~ msgstr "Unicode の種類"
+
+#~ msgctxt "Variable font axis"
+#~ msgid "Feature variation"
+#~ msgstr "機能の種類"
+
+#, fuzzy
 #~| msgid "Line Height"
 #~ msgid "Line height"
 #~ msgstr "行の高さ"
@@ -56205,12 +56562,6 @@ msgstr "パーセント"
 
 #~ msgid "Cycle node type"
 #~ msgstr "ノードタイプを切り替え"
-
-#~ msgid "Drag handle"
-#~ msgstr "ハンドルをドラッグ"
-
-#~ msgid "Retract handle"
-#~ msgstr "ハンドルを引っ込める"
 
 #~ msgid "3D Box: Change perspective (angle of infinite axis)"
 #~ msgstr "3D ボックス: パースペクティブの変更 (無限長軸の角度)"
@@ -58301,9 +58652,6 @@ msgstr "パーセント"
 #~ msgid "Scale mesh to bounding box:"
 #~ msgstr "メッシュを境界枠の大きさに合わせる:"
 
-#~ msgid "Insert node"
-#~ msgstr "ノードを挿入"
-
 #~ msgid "Insert new nodes at min X into selected segments"
 #~ msgstr "選択セグメントの X 軸の最小位置の位置に新規ノードを挿入します"
 
@@ -59645,9 +59993,6 @@ msgstr "パーセント"
 #~ msgid "Check this to show movements between paths (Default: Unchecked)"
 #~ msgstr ""
 #~ "このオプションを有効にすると、パス間の動作を表示します (デフォルト: 無効)"
-
-#~ msgid "Interpolate"
-#~ msgstr "補間"
 
 #~ msgid "Motion"
 #~ msgstr "モーション"
@@ -63187,9 +63532,6 @@ msgstr "パーセント"
 #~ msgstr ""
 #~ "その他のポイント (中心点、ガイド原点、グラデーションハンドルなど) をスナッ"
 #~ "プ"
-
-#~ msgid "Snap an item's rotation center"
-#~ msgstr "アイテムの回転中心をスナップ"
 
 #~ msgid "Snap text anchors and baselines"
 #~ msgstr "テキストのアンカーとベースラインをスナップ"
